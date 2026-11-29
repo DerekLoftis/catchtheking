@@ -1,0 +1,1788 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//VIMS CCRM//CTK Tidal Flooding Calendar 2027//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:CTK 2027 high tides - Solomons Island MD
+X-WR-TIMEZONE:America/New_York
+REFRESH-INTERVAL;VALUE=DURATION:P7D
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:ctk2027-SLIM-20270121@vims.edu
+DTSTAMP:20261110T000000Z
+DTSTART;TZID=America/New_York:20270121T120300
+DTEND;TZID=America/New_York:20270121T140300
+SUMMARY:Highest tides of the month near Solomons Island MD (8% chance of 
+ flooding)
+DESCRIPTION:Predicted high tide 1.02 ft MLLW at 1:03 PM at NOAA gauge Sol
+ omons Island MD (8577330). Water there has been running about 0.70 ft ab
+ ove predictions. Flood level used 2.5 ft MLLW. Check the VIMS Tidewatch 
+ 36-hour forecast (MLLW) before you go: https://www.vims.edu/bayinfo/tide
+ watch/locations/noaa/slim/ . Map flooding with the Sea Level Rise app fo
+ r Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-SLIM-20270122@vims.edu
+DTSTAMP:20261110T000000Z
+DTSTART;TZID=America/New_York:20270122T125600
+DTEND;TZID=America/New_York:20270122T145600
+SUMMARY:Highest tides of the month near Solomons Island MD (8% chance of 
+ flooding)
+DESCRIPTION:Predicted high tide 1.03 ft MLLW at 1:56 PM at NOAA gauge Sol
+ omons Island MD (8577330). Water there has been running about 0.70 ft ab
+ ove predictions. Flood level used 2.5 ft MLLW. Check the VIMS Tidewatch 
+ 36-hour forecast (MLLW) before you go: https://www.vims.edu/bayinfo/tide
+ watch/locations/noaa/slim/ . Map flooding with the Sea Level Rise app fo
+ r Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-SLIM-20270123@vims.edu
+DTSTAMP:20261110T000000Z
+DTSTART;TZID=America/New_York:20270123T134700
+DTEND;TZID=America/New_York:20270123T154700
+SUMMARY:Highest tides of the month near Solomons Island MD (8% chance of 
+ flooding)
+DESCRIPTION:Predicted high tide 1.03 ft MLLW at 2:47 PM at NOAA gauge Sol
+ omons Island MD (8577330). Water there has been running about 0.70 ft ab
+ ove predictions. Flood level used 2.5 ft MLLW. Check the VIMS Tidewatch 
+ 36-hour forecast (MLLW) before you go: https://www.vims.edu/bayinfo/tide
+ watch/locations/noaa/slim/ . Map flooding with the Sea Level Rise app fo
+ r Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-SLIM-20270222@vims.edu
+DTSTAMP:20261110T000000Z
+DTSTART;TZID=America/New_York:20270222T140900
+DTEND;TZID=America/New_York:20270222T160900
+SUMMARY:Highest tides of the month near Solomons Island MD (12% chance of
+  flooding)
+DESCRIPTION:Predicted high tide 1.05 ft MLLW at 3:09 PM at NOAA gauge Sol
+ omons Island MD (8577330). Water there has been running about 0.70 ft ab
+ ove predictions. Flood level used 2.5 ft MLLW. Check the VIMS Tidewatch 
+ 36-hour forecast (MLLW) before you go: https://www.vims.edu/bayinfo/tide
+ watch/locations/noaa/slim/ . Map flooding with the Sea Level Rise app fo
+ r Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-SLIM-20270223@vims.edu
+DTSTAMP:20261110T000000Z
+DTSTART;TZID=America/New_York:20270223T023100
+DTEND;TZID=America/New_York:20270223T043100
+SUMMARY:Highest tides of the month near Solomons Island MD (12% chance of
+  flooding)
+DESCRIPTION:Predicted high tide 1.18 ft MLLW at 3:31 AM at NOAA gauge Sol
+ omons Island MD (8577330). Water there has been running about 0.70 ft ab
+ ove predictions. Flood level used 2.5 ft MLLW. Check the VIMS Tidewatch 
+ 36-hour forecast (MLLW) before you go: https://www.vims.edu/bayinfo/tide
+ watch/locations/noaa/slim/ . Map flooding with the Sea Level Rise app fo
+ r Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-SLIM-20270224@vims.edu
+DTSTAMP:20261110T000000Z
+DTSTART;TZID=America/New_York:20270224T032000
+DTEND;TZID=America/New_York:20270224T052000
+SUMMARY:Highest tides of the month near Solomons Island MD (11% chance of
+  flooding)
+DESCRIPTION:Predicted high tide 1.16 ft MLLW at 4:20 AM at NOAA gauge Sol
+ omons Island MD (8577330). Water there has been running about 0.70 ft ab
+ ove predictions. Flood level used 2.5 ft MLLW. Check the VIMS Tidewatch 
+ 36-hour forecast (MLLW) before you go: https://www.vims.edu/bayinfo/tide
+ watch/locations/noaa/slim/ . Map flooding with the Sea Level Rise app fo
+ r Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-SLIM-20270322@vims.edu
+DTSTAMP:20261110T000000Z
+DTSTART;TZID=America/New_York:20270322T013400
+DTEND;TZID=America/New_York:20270322T033400
+SUMMARY:Highest tides of the month near Solomons Island MD (22% chance of
+  flooding)
+DESCRIPTION:Predicted high tide 1.41 ft MLLW at 2:34 AM at NOAA gauge Sol
+ omons Island MD (8577330). Water there has been running about 0.70 ft ab
+ ove predictions. Flood level used 2.5 ft MLLW. Check the VIMS Tidewatch 
+ 36-hour forecast (MLLW) before you go: https://www.vims.edu/bayinfo/tide
+ watch/locations/noaa/slim/ . Map flooding with the Sea Level Rise app fo
+ r Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-SLIM-20270323@vims.edu
+DTSTAMP:20261110T000000Z
+DTSTART;TZID=America/New_York:20270323T022200
+DTEND;TZID=America/New_York:20270323T042200
+SUMMARY:Highest tides of the month near Solomons Island MD (24% chance of
+  flooding)
+DESCRIPTION:Predicted high tide 1.44 ft MLLW at 3:22 AM at NOAA gauge Sol
+ omons Island MD (8577330). Water there has been running about 0.70 ft ab
+ ove predictions. Flood level used 2.5 ft MLLW. Check the VIMS Tidewatch 
+ 36-hour forecast (MLLW) before you go: https://www.vims.edu/bayinfo/tide
+ watch/locations/noaa/slim/ . Map flooding with the Sea Level Rise app fo
+ r Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-SLIM-20270324@vims.edu
+DTSTAMP:20261110T000000Z
+DTSTART;TZID=America/New_York:20270324T030800
+DTEND;TZID=America/New_York:20270324T050800
+SUMMARY:Highest tides of the month near Solomons Island MD (23% chance of
+  flooding)
+DESCRIPTION:Predicted high tide 1.43 ft MLLW at 4:08 AM at NOAA gauge Sol
+ omons Island MD (8577330). Water there has been running about 0.70 ft ab
+ ove predictions. Flood level used 2.5 ft MLLW. Check the VIMS Tidewatch 
+ 36-hour forecast (MLLW) before you go: https://www.vims.edu/bayinfo/tide
+ watch/locations/noaa/slim/ . Map flooding with the Sea Level Rise app fo
+ r Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-SLIM-20270420@vims.edu
+DTSTAMP:20261110T000000Z
+DTSTART;TZID=America/New_York:20270420T011800
+DTEND;TZID=America/New_York:20270420T031800
+SUMMARY:Amplified tide near Solomons Island MD (35% chance of flooding)
+DESCRIPTION:Predicted high tide 1.61 ft MLLW at 2:18 AM at NOAA gauge Sol
+ omons Island MD (8577330). Water there has been running about 0.70 ft ab
+ ove predictions. Flood level used 2.5 ft MLLW. Check the VIMS Tidewatch 
+ 36-hour forecast (MLLW) before you go: https://www.vims.edu/bayinfo/tide
+ watch/locations/noaa/slim/ . Map flooding with the Sea Level Rise app fo
+ r Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-SLIM-20270421@vims.edu
+DTSTAMP:20261110T000000Z
+DTSTART;TZID=America/New_York:20270421T020300
+DTEND;TZID=America/New_York:20270421T040300
+SUMMARY:Amplified tide near Solomons Island MD (35% chance of flooding)
+DESCRIPTION:Predicted high tide 1.62 ft MLLW at 3:03 AM at NOAA gauge Sol
+ omons Island MD (8577330). Water there has been running about 0.70 ft ab
+ ove predictions. Flood level used 2.5 ft MLLW. Check the VIMS Tidewatch 
+ 36-hour forecast (MLLW) before you go: https://www.vims.edu/bayinfo/tide
+ watch/locations/noaa/slim/ . Map flooding with the Sea Level Rise app fo
+ r Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-SLIM-20270422@vims.edu
+DTSTAMP:20261110T000000Z
+DTSTART;TZID=America/New_York:20270422T024600
+DTEND;TZID=America/New_York:20270422T044600
+SUMMARY:Highest tides of the month near Solomons Island MD (33% chance of
+  flooding)
+DESCRIPTION:Predicted high tide 1.59 ft MLLW at 3:46 AM at NOAA gauge Sol
+ omons Island MD (8577330). Water there has been running about 0.70 ft ab
+ ove predictions. Flood level used 2.5 ft MLLW. Check the VIMS Tidewatch 
+ 36-hour forecast (MLLW) before you go: https://www.vims.edu/bayinfo/tide
+ watch/locations/noaa/slim/ . Map flooding with the Sea Level Rise app fo
+ r Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-SLIM-20270506@vims.edu
+DTSTAMP:20261110T000000Z
+DTSTART;TZID=America/New_York:20270506T013100
+DTEND;TZID=America/New_York:20270506T033100
+SUMMARY:Amplified tide near Solomons Island MD (36% chance of flooding)
+DESCRIPTION:Predicted high tide 1.63 ft MLLW at 2:31 AM at NOAA gauge Sol
+ omons Island MD (8577330). Water there has been running about 0.70 ft ab
+ ove predictions. Flood level used 2.5 ft MLLW. Check the VIMS Tidewatch 
+ 36-hour forecast (MLLW) before you go: https://www.vims.edu/bayinfo/tide
+ watch/locations/noaa/slim/ . Map flooding with the Sea Level Rise app fo
+ r Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-SLIM-20270507@vims.edu
+DTSTAMP:20261110T000000Z
+DTSTART;TZID=America/New_York:20270507T021500
+DTEND;TZID=America/New_York:20270507T041500
+SUMMARY:Amplified tide near Solomons Island MD (39% chance of flooding)
+DESCRIPTION:Predicted high tide 1.66 ft MLLW at 3:15 AM at NOAA gauge Sol
+ omons Island MD (8577330). Water there has been running about 0.70 ft ab
+ ove predictions. Flood level used 2.5 ft MLLW. Check the VIMS Tidewatch 
+ 36-hour forecast (MLLW) before you go: https://www.vims.edu/bayinfo/tide
+ watch/locations/noaa/slim/ . Map flooding with the Sea Level Rise app fo
+ r Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-SLIM-20270508@vims.edu
+DTSTAMP:20261110T000000Z
+DTSTART;TZID=America/New_York:20270508T030300
+DTEND;TZID=America/New_York:20270508T050300
+SUMMARY:Amplified tide near Solomons Island MD (39% chance of flooding)
+DESCRIPTION:Predicted high tide 1.66 ft MLLW at 4:03 AM at NOAA gauge Sol
+ omons Island MD (8577330). Water there has been running about 0.70 ft ab
+ ove predictions. Flood level used 2.5 ft MLLW. Check the VIMS Tidewatch 
+ 36-hour forecast (MLLW) before you go: https://www.vims.edu/bayinfo/tide
+ watch/locations/noaa/slim/ . Map flooding with the Sea Level Rise app fo
+ r Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-SLIM-20270509@vims.edu
+DTSTAMP:20261110T000000Z
+DTSTART;TZID=America/New_York:20270509T035300
+DTEND;TZID=America/New_York:20270509T055300
+SUMMARY:Amplified tide near Solomons Island MD (38% chance of flooding)
+DESCRIPTION:Predicted high tide 1.64 ft MLLW at 4:53 AM at NOAA gauge Sol
+ omons Island MD (8577330). Water there has been running about 0.70 ft ab
+ ove predictions. Flood level used 2.5 ft MLLW. Check the VIMS Tidewatch 
+ 36-hour forecast (MLLW) before you go: https://www.vims.edu/bayinfo/tide
+ watch/locations/noaa/slim/ . Map flooding with the Sea Level Rise app fo
+ r Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-SLIM-20270510@vims.edu
+DTSTAMP:20261110T000000Z
+DTSTART;TZID=America/New_York:20270510T044700
+DTEND;TZID=America/New_York:20270510T064700
+SUMMARY:Amplified tide near Solomons Island MD (34% chance of flooding)
+DESCRIPTION:Predicted high tide 1.60 ft MLLW at 5:47 AM at NOAA gauge Sol
+ omons Island MD (8577330). Water there has been running about 0.70 ft ab
+ ove predictions. Flood level used 2.5 ft MLLW. Check the VIMS Tidewatch 
+ 36-hour forecast (MLLW) before you go: https://www.vims.edu/bayinfo/tide
+ watch/locations/noaa/slim/ . Map flooding with the Sea Level Rise app fo
+ r Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-SLIM-20270517@vims.edu
+DTSTAMP:20261110T000000Z
+DTSTART;TZID=America/New_York:20270516T232800
+DTEND;TZID=America/New_York:20270517T012800
+SUMMARY:Amplified tide near Solomons Island MD (36% chance of flooding)
+DESCRIPTION:Predicted high tide 1.62 ft MLLW at 12:28 AM at NOAA gauge So
+ lomons Island MD (8577330). Water there has been running about 0.70 ft a
+ bove predictions. Flood level used 2.5 ft MLLW. Check the VIMS Tidewatch
+  36-hour forecast (MLLW) before you go: https://www.vims.edu/bayinfo/tid
+ ewatch/locations/noaa/slim/ . Map flooding with the Sea Level Rise app f
+ or Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-SLIM-20270518@vims.edu
+DTSTAMP:20261110T000000Z
+DTSTART;TZID=America/New_York:20270518T001700
+DTEND;TZID=America/New_York:20270518T021700
+SUMMARY:Amplified tide near Solomons Island MD (39% chance of flooding)
+DESCRIPTION:Predicted high tide 1.66 ft MLLW at 1:17 AM at NOAA gauge Sol
+ omons Island MD (8577330). Water there has been running about 0.70 ft ab
+ ove predictions. Flood level used 2.5 ft MLLW. Check the VIMS Tidewatch 
+ 36-hour forecast (MLLW) before you go: https://www.vims.edu/bayinfo/tide
+ watch/locations/noaa/slim/ . Map flooding with the Sea Level Rise app fo
+ r Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-SLIM-20270519@vims.edu
+DTSTAMP:20261110T000000Z
+DTSTART;TZID=America/New_York:20270519T010200
+DTEND;TZID=America/New_York:20270519T030200
+SUMMARY:Amplified tide near Solomons Island MD (40% chance of flooding)
+DESCRIPTION:Predicted high tide 1.67 ft MLLW at 2:02 AM at NOAA gauge Sol
+ omons Island MD (8577330). Water there has been running about 0.70 ft ab
+ ove predictions. Flood level used 2.5 ft MLLW. Check the VIMS Tidewatch 
+ 36-hour forecast (MLLW) before you go: https://www.vims.edu/bayinfo/tide
+ watch/locations/noaa/slim/ . Map flooding with the Sea Level Rise app fo
+ r Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-SLIM-20270520@vims.edu
+DTSTAMP:20261110T000000Z
+DTSTART;TZID=America/New_York:20270520T014500
+DTEND;TZID=America/New_York:20270520T034500
+SUMMARY:Amplified tide near Solomons Island MD (39% chance of flooding)
+DESCRIPTION:Predicted high tide 1.66 ft MLLW at 2:45 AM at NOAA gauge Sol
+ omons Island MD (8577330). Water there has been running about 0.70 ft ab
+ ove predictions. Flood level used 2.5 ft MLLW. Check the VIMS Tidewatch 
+ 36-hour forecast (MLLW) before you go: https://www.vims.edu/bayinfo/tide
+ watch/locations/noaa/slim/ . Map flooding with the Sea Level Rise app fo
+ r Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-SLIM-20270521@vims.edu
+DTSTAMP:20261110T000000Z
+DTSTART;TZID=America/New_York:20270521T022700
+DTEND;TZID=America/New_York:20270521T042700
+SUMMARY:Amplified tide near Solomons Island MD (36% chance of flooding)
+DESCRIPTION:Predicted high tide 1.63 ft MLLW at 3:27 AM at NOAA gauge Sol
+ omons Island MD (8577330). Water there has been running about 0.70 ft ab
+ ove predictions. Flood level used 2.5 ft MLLW. Check the VIMS Tidewatch 
+ 36-hour forecast (MLLW) before you go: https://www.vims.edu/bayinfo/tide
+ watch/locations/noaa/slim/ . Map flooding with the Sea Level Rise app fo
+ r Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-SLIM-20270603@vims.edu
+DTSTAMP:20261110T000000Z
+DTSTART;TZID=America/New_York:20270603T002200
+DTEND;TZID=America/New_York:20270603T022200
+SUMMARY:Amplified tide near Solomons Island MD (38% chance of flooding)
+DESCRIPTION:Predicted high tide 1.65 ft MLLW at 1:22 AM at NOAA gauge Sol
+ omons Island MD (8577330). Water there has been running about 0.70 ft ab
+ ove predictions. Flood level used 2.5 ft MLLW. Check the VIMS Tidewatch 
+ 36-hour forecast (MLLW) before you go: https://www.vims.edu/bayinfo/tide
+ watch/locations/noaa/slim/ . Map flooding with the Sea Level Rise app fo
+ r Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-SLIM-20270604@vims.edu
+DTSTAMP:20261110T000000Z
+DTSTART;TZID=America/New_York:20270604T010900
+DTEND;TZID=America/New_York:20270604T030900
+SUMMARY:Amplified tide near Solomons Island MD (42% chance of flooding)
+DESCRIPTION:Predicted high tide 1.70 ft MLLW at 2:09 AM at NOAA gauge Sol
+ omons Island MD (8577330). Water there has been running about 0.70 ft ab
+ ove predictions. Flood level used 2.5 ft MLLW. Check the VIMS Tidewatch 
+ 36-hour forecast (MLLW) before you go: https://www.vims.edu/bayinfo/tide
+ watch/locations/noaa/slim/ . Map flooding with the Sea Level Rise app fo
+ r Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-SLIM-20270605@vims.edu
+DTSTAMP:20261110T000000Z
+DTSTART;TZID=America/New_York:20270605T015800
+DTEND;TZID=America/New_York:20270605T035800
+SUMMARY:Amplified tide near Solomons Island MD (44% chance of flooding)
+DESCRIPTION:Predicted high tide 1.72 ft MLLW at 2:58 AM at NOAA gauge Sol
+ omons Island MD (8577330). Water there has been running about 0.70 ft ab
+ ove predictions. Flood level used 2.5 ft MLLW. Check the VIMS Tidewatch 
+ 36-hour forecast (MLLW) before you go: https://www.vims.edu/bayinfo/tide
+ watch/locations/noaa/slim/ . Map flooding with the Sea Level Rise app fo
+ r Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-SLIM-20270606@vims.edu
+DTSTAMP:20261110T000000Z
+DTSTART;TZID=America/New_York:20270606T025000
+DTEND;TZID=America/New_York:20270606T045000
+SUMMARY:Amplified tide near Solomons Island MD (44% chance of flooding)
+DESCRIPTION:Predicted high tide 1.72 ft MLLW at 3:50 AM at NOAA gauge Sol
+ omons Island MD (8577330). Water there has been running about 0.70 ft ab
+ ove predictions. Flood level used 2.5 ft MLLW. Check the VIMS Tidewatch 
+ 36-hour forecast (MLLW) before you go: https://www.vims.edu/bayinfo/tide
+ watch/locations/noaa/slim/ . Map flooding with the Sea Level Rise app fo
+ r Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-SLIM-20270607@vims.edu
+DTSTAMP:20261110T000000Z
+DTSTART;TZID=America/New_York:20270607T034400
+DTEND;TZID=America/New_York:20270607T054400
+SUMMARY:Amplified tide near Solomons Island MD (42% chance of flooding)
+DESCRIPTION:Predicted high tide 1.70 ft MLLW at 4:44 AM at NOAA gauge Sol
+ omons Island MD (8577330). Water there has been running about 0.70 ft ab
+ ove predictions. Flood level used 2.5 ft MLLW. Check the VIMS Tidewatch 
+ 36-hour forecast (MLLW) before you go: https://www.vims.edu/bayinfo/tide
+ watch/locations/noaa/slim/ . Map flooding with the Sea Level Rise app fo
+ r Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-SLIM-20270608@vims.edu
+DTSTAMP:20261110T000000Z
+DTSTART;TZID=America/New_York:20270608T043800
+DTEND;TZID=America/New_York:20270608T063800
+SUMMARY:Amplified tide near Solomons Island MD (40% chance of flooding)
+DESCRIPTION:Predicted high tide 1.67 ft MLLW at 5:38 AM at NOAA gauge Sol
+ omons Island MD (8577330). Water there has been running about 0.70 ft ab
+ ove predictions. Flood level used 2.5 ft MLLW. Check the VIMS Tidewatch 
+ 36-hour forecast (MLLW) before you go: https://www.vims.edu/bayinfo/tide
+ watch/locations/noaa/slim/ . Map flooding with the Sea Level Rise app fo
+ r Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-SLIM-20270609@vims.edu
+DTSTAMP:20261110T000000Z
+DTSTART;TZID=America/New_York:20270609T053300
+DTEND;TZID=America/New_York:20270609T073300
+SUMMARY:Amplified tide near Solomons Island MD (35% chance of flooding)
+DESCRIPTION:Predicted high tide 1.61 ft MLLW at 6:33 AM at NOAA gauge Sol
+ omons Island MD (8577330). Water there has been running about 0.70 ft ab
+ ove predictions. Flood level used 2.5 ft MLLW. Check the VIMS Tidewatch 
+ 36-hour forecast (MLLW) before you go: https://www.vims.edu/bayinfo/tide
+ watch/locations/noaa/slim/ . Map flooding with the Sea Level Rise app fo
+ r Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-SLIM-20270615@vims.edu
+DTSTAMP:20261110T000000Z
+DTSTART;TZID=America/New_York:20270614T231100
+DTEND;TZID=America/New_York:20270615T011100
+SUMMARY:Amplified tide near Solomons Island MD (35% chance of flooding)
+DESCRIPTION:Predicted high tide 1.61 ft MLLW at 12:11 AM at NOAA gauge So
+ lomons Island MD (8577330). Water there has been running about 0.70 ft a
+ bove predictions. Flood level used 2.5 ft MLLW. Check the VIMS Tidewatch
+  36-hour forecast (MLLW) before you go: https://www.vims.edu/bayinfo/tid
+ ewatch/locations/noaa/slim/ . Map flooding with the Sea Level Rise app f
+ or Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-SLIM-20270616@vims.edu
+DTSTAMP:20261110T000000Z
+DTSTART;TZID=America/New_York:20270616T000000
+DTEND;TZID=America/New_York:20270616T020000
+SUMMARY:Amplified tide near Solomons Island MD (36% chance of flooding)
+DESCRIPTION:Predicted high tide 1.62 ft MLLW at 1:00 AM at NOAA gauge Sol
+ omons Island MD (8577330). Water there has been running about 0.70 ft ab
+ ove predictions. Flood level used 2.5 ft MLLW. Check the VIMS Tidewatch 
+ 36-hour forecast (MLLW) before you go: https://www.vims.edu/bayinfo/tide
+ watch/locations/noaa/slim/ . Map flooding with the Sea Level Rise app fo
+ r Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-SLIM-20270617@vims.edu
+DTSTAMP:20261110T000000Z
+DTSTART;TZID=America/New_York:20270617T004600
+DTEND;TZID=America/New_York:20270617T024600
+SUMMARY:Amplified tide near Solomons Island MD (36% chance of flooding)
+DESCRIPTION:Predicted high tide 1.62 ft MLLW at 1:46 AM at NOAA gauge Sol
+ omons Island MD (8577330). Water there has been running about 0.70 ft ab
+ ove predictions. Flood level used 2.5 ft MLLW. Check the VIMS Tidewatch 
+ 36-hour forecast (MLLW) before you go: https://www.vims.edu/bayinfo/tide
+ watch/locations/noaa/slim/ . Map flooding with the Sea Level Rise app fo
+ r Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-SLIM-20270618@vims.edu
+DTSTAMP:20261110T000000Z
+DTSTART;TZID=America/New_York:20270618T012900
+DTEND;TZID=America/New_York:20270618T032900
+SUMMARY:Amplified tide near Solomons Island MD (35% chance of flooding)
+DESCRIPTION:Predicted high tide 1.61 ft MLLW at 2:29 AM at NOAA gauge Sol
+ omons Island MD (8577330). Water there has been running about 0.70 ft ab
+ ove predictions. Flood level used 2.5 ft MLLW. Check the VIMS Tidewatch 
+ 36-hour forecast (MLLW) before you go: https://www.vims.edu/bayinfo/tide
+ watch/locations/noaa/slim/ . Map flooding with the Sea Level Rise app fo
+ r Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-SLIM-20270702@vims.edu
+DTSTAMP:20261110T000000Z
+DTSTART;TZID=America/New_York:20270701T235900
+DTEND;TZID=America/New_York:20270702T015900
+SUMMARY:Amplified tide near Solomons Island MD (39% chance of flooding)
+DESCRIPTION:Predicted high tide 1.66 ft MLLW at 12:59 AM at NOAA gauge So
+ lomons Island MD (8577330). Water there has been running about 0.70 ft a
+ bove predictions. Flood level used 2.5 ft MLLW. Check the VIMS Tidewatch
+  36-hour forecast (MLLW) before you go: https://www.vims.edu/bayinfo/tid
+ ewatch/locations/noaa/slim/ . Map flooding with the Sea Level Rise app f
+ or Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-SLIM-20270703@vims.edu
+DTSTAMP:20261110T000000Z
+DTSTART;TZID=America/New_York:20270703T005100
+DTEND;TZID=America/New_York:20270703T025100
+SUMMARY:Amplified tide near Solomons Island MD (43% chance of flooding)
+DESCRIPTION:Predicted high tide 1.71 ft MLLW at 1:51 AM at NOAA gauge Sol
+ omons Island MD (8577330). Water there has been running about 0.70 ft ab
+ ove predictions. Flood level used 2.5 ft MLLW. Check the VIMS Tidewatch 
+ 36-hour forecast (MLLW) before you go: https://www.vims.edu/bayinfo/tide
+ watch/locations/noaa/slim/ . Map flooding with the Sea Level Rise app fo
+ r Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-SLIM-20270704@vims.edu
+DTSTAMP:20261110T000000Z
+DTSTART;TZID=America/New_York:20270704T014400
+DTEND;TZID=America/New_York:20270704T034400
+SUMMARY:Amplified tide near Solomons Island MD (46% chance of flooding)
+DESCRIPTION:Predicted high tide 1.74 ft MLLW at 2:44 AM at NOAA gauge Sol
+ omons Island MD (8577330). Water there has been running about 0.70 ft ab
+ ove predictions. Flood level used 2.5 ft MLLW. Check the VIMS Tidewatch 
+ 36-hour forecast (MLLW) before you go: https://www.vims.edu/bayinfo/tide
+ watch/locations/noaa/slim/ . Map flooding with the Sea Level Rise app fo
+ r Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-SLIM-20270705@vims.edu
+DTSTAMP:20261110T000000Z
+DTSTART;TZID=America/New_York:20270705T023700
+DTEND;TZID=America/New_York:20270705T043700
+SUMMARY:Amplified tide near Solomons Island MD (47% chance of flooding)
+DESCRIPTION:Predicted high tide 1.75 ft MLLW at 3:37 AM at NOAA gauge Sol
+ omons Island MD (8577330). Water there has been running about 0.70 ft ab
+ ove predictions. Flood level used 2.5 ft MLLW. Check the VIMS Tidewatch 
+ 36-hour forecast (MLLW) before you go: https://www.vims.edu/bayinfo/tide
+ watch/locations/noaa/slim/ . Map flooding with the Sea Level Rise app fo
+ r Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-SLIM-20270706@vims.edu
+DTSTAMP:20261110T000000Z
+DTSTART;TZID=America/New_York:20270706T032900
+DTEND;TZID=America/New_York:20270706T052900
+SUMMARY:Amplified tide near Solomons Island MD (46% chance of flooding)
+DESCRIPTION:Predicted high tide 1.74 ft MLLW at 4:29 AM at NOAA gauge Sol
+ omons Island MD (8577330). Water there has been running about 0.70 ft ab
+ ove predictions. Flood level used 2.5 ft MLLW. Check the VIMS Tidewatch 
+ 36-hour forecast (MLLW) before you go: https://www.vims.edu/bayinfo/tide
+ watch/locations/noaa/slim/ . Map flooding with the Sea Level Rise app fo
+ r Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-SLIM-20270707@vims.edu
+DTSTAMP:20261110T000000Z
+DTSTART;TZID=America/New_York:20270707T042000
+DTEND;TZID=America/New_York:20270707T062000
+SUMMARY:Amplified tide near Solomons Island MD (42% chance of flooding)
+DESCRIPTION:Predicted high tide 1.70 ft MLLW at 5:20 AM at NOAA gauge Sol
+ omons Island MD (8577330). Water there has been running about 0.70 ft ab
+ ove predictions. Flood level used 2.5 ft MLLW. Check the VIMS Tidewatch 
+ 36-hour forecast (MLLW) before you go: https://www.vims.edu/bayinfo/tide
+ watch/locations/noaa/slim/ . Map flooding with the Sea Level Rise app fo
+ r Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-SLIM-20270708@vims.edu
+DTSTAMP:20261110T000000Z
+DTSTART;TZID=America/New_York:20270708T051100
+DTEND;TZID=America/New_York:20270708T071100
+SUMMARY:Amplified tide near Solomons Island MD (38% chance of flooding)
+DESCRIPTION:Predicted high tide 1.65 ft MLLW at 6:11 AM at NOAA gauge Sol
+ omons Island MD (8577330). Water there has been running about 0.70 ft ab
+ ove predictions. Flood level used 2.5 ft MLLW. Check the VIMS Tidewatch 
+ 36-hour forecast (MLLW) before you go: https://www.vims.edu/bayinfo/tide
+ watch/locations/noaa/slim/ . Map flooding with the Sea Level Rise app fo
+ r Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-SLIM-20270717@vims.edu
+DTSTAMP:20261110T000000Z
+DTSTART;TZID=America/New_York:20270717T011000
+DTEND;TZID=America/New_York:20270717T031000
+SUMMARY:Amplified tide near Solomons Island MD (34% chance of flooding)
+DESCRIPTION:Predicted high tide 1.60 ft MLLW at 2:10 AM at NOAA gauge Sol
+ omons Island MD (8577330). Water there has been running about 0.70 ft ab
+ ove predictions. Flood level used 2.5 ft MLLW. Check the VIMS Tidewatch 
+ 36-hour forecast (MLLW) before you go: https://www.vims.edu/bayinfo/tide
+ watch/locations/noaa/slim/ . Map flooding with the Sea Level Rise app fo
+ r Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-SLIM-20270718@vims.edu
+DTSTAMP:20261110T000000Z
+DTSTART;TZID=America/New_York:20270718T015000
+DTEND;TZID=America/New_York:20270718T035000
+SUMMARY:Amplified tide near Solomons Island MD (34% chance of flooding)
+DESCRIPTION:Predicted high tide 1.60 ft MLLW at 2:50 AM at NOAA gauge Sol
+ omons Island MD (8577330). Water there has been running about 0.70 ft ab
+ ove predictions. Flood level used 2.5 ft MLLW. Check the VIMS Tidewatch 
+ 36-hour forecast (MLLW) before you go: https://www.vims.edu/bayinfo/tide
+ watch/locations/noaa/slim/ . Map flooding with the Sea Level Rise app fo
+ r Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-SLIM-20270719@vims.edu
+DTSTAMP:20261110T000000Z
+DTSTART;TZID=America/New_York:20270719T022700
+DTEND;TZID=America/New_York:20270719T042700
+SUMMARY:Amplified tide near Solomons Island MD (34% chance of flooding)
+DESCRIPTION:Predicted high tide 1.61 ft MLLW at 3:27 AM at NOAA gauge Sol
+ omons Island MD (8577330). Water there has been running about 0.70 ft ab
+ ove predictions. Flood level used 2.5 ft MLLW. Check the VIMS Tidewatch 
+ 36-hour forecast (MLLW) before you go: https://www.vims.edu/bayinfo/tide
+ watch/locations/noaa/slim/ . Map flooding with the Sea Level Rise app fo
+ r Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-SLIM-20270720@vims.edu
+DTSTAMP:20261110T000000Z
+DTSTART;TZID=America/New_York:20270720T030200
+DTEND;TZID=America/New_York:20270720T050200
+SUMMARY:Amplified tide near Solomons Island MD (34% chance of flooding)
+DESCRIPTION:Predicted high tide 1.60 ft MLLW at 4:02 AM at NOAA gauge Sol
+ omons Island MD (8577330). Water there has been running about 0.70 ft ab
+ ove predictions. Flood level used 2.5 ft MLLW. Check the VIMS Tidewatch 
+ 36-hour forecast (MLLW) before you go: https://www.vims.edu/bayinfo/tide
+ watch/locations/noaa/slim/ . Map flooding with the Sea Level Rise app fo
+ r Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-SLIM-20270729@vims.edu
+DTSTAMP:20261110T000000Z
+DTSTART;TZID=America/New_York:20270729T224400
+DTEND;TZID=America/New_York:20270730T004400
+SUMMARY:Amplified tide near Solomons Island MD (37% chance of flooding)
+DESCRIPTION:Predicted high tide 1.64 ft MLLW at 11:44 PM at NOAA gauge So
+ lomons Island MD (8577330). Water there has been running about 0.70 ft a
+ bove predictions. Flood level used 2.5 ft MLLW. Check the VIMS Tidewatch
+  36-hour forecast (MLLW) before you go: https://www.vims.edu/bayinfo/tid
+ ewatch/locations/noaa/slim/ . Map flooding with the Sea Level Rise app f
+ or Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-SLIM-20270731@vims.edu
+DTSTAMP:20261110T000000Z
+DTSTART;TZID=America/New_York:20270730T234100
+DTEND;TZID=America/New_York:20270731T014100
+SUMMARY:Amplified tide near Solomons Island MD (42% chance of flooding)
+DESCRIPTION:Predicted high tide 1.70 ft MLLW at 12:41 AM at NOAA gauge So
+ lomons Island MD (8577330). Water there has been running about 0.70 ft a
+ bove predictions. Flood level used 2.5 ft MLLW. Check the VIMS Tidewatch
+  36-hour forecast (MLLW) before you go: https://www.vims.edu/bayinfo/tid
+ ewatch/locations/noaa/slim/ . Map flooding with the Sea Level Rise app f
+ or Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-SLIM-20270801@vims.edu
+DTSTAMP:20261110T000000Z
+DTSTART;TZID=America/New_York:20270801T003500
+DTEND;TZID=America/New_York:20270801T023500
+SUMMARY:Amplified tide near Solomons Island MD (48% chance of flooding)
+DESCRIPTION:Predicted high tide 1.76 ft MLLW at 1:35 AM at NOAA gauge Sol
+ omons Island MD (8577330). Water there has been running about 0.70 ft ab
+ ove predictions. Flood level used 2.5 ft MLLW. Check the VIMS Tidewatch 
+ 36-hour forecast (MLLW) before you go: https://www.vims.edu/bayinfo/tide
+ watch/locations/noaa/slim/ . Map flooding with the Sea Level Rise app fo
+ r Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-SLIM-20270802@vims.edu
+DTSTAMP:20261110T000000Z
+DTSTART;TZID=America/New_York:20270802T012700
+DTEND;TZID=America/New_York:20270802T032700
+SUMMARY:Amplified tide near Solomons Island MD (51% chance of flooding)
+DESCRIPTION:Predicted high tide 1.79 ft MLLW at 2:27 AM at NOAA gauge Sol
+ omons Island MD (8577330). Water there has been running about 0.70 ft ab
+ ove predictions. Flood level used 2.5 ft MLLW. Check the VIMS Tidewatch 
+ 36-hour forecast (MLLW) before you go: https://www.vims.edu/bayinfo/tide
+ watch/locations/noaa/slim/ . Map flooding with the Sea Level Rise app fo
+ r Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-SLIM-20270803@vims.edu
+DTSTAMP:20261110T000000Z
+DTSTART;TZID=America/New_York:20270803T021800
+DTEND;TZID=America/New_York:20270803T041800
+SUMMARY:King tide near Solomons Island MD (52% chance of flooding)
+DESCRIPTION:Predicted high tide 1.80 ft MLLW at 3:18 AM at NOAA gauge Sol
+ omons Island MD (8577330). Water there has been running about 0.70 ft ab
+ ove predictions. Flood level used 2.5 ft MLLW. Check the VIMS Tidewatch 
+ 36-hour forecast (MLLW) before you go: https://www.vims.edu/bayinfo/tide
+ watch/locations/noaa/slim/ . Map flooding with the Sea Level Rise app fo
+ r Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-SLIM-20270804@vims.edu
+DTSTAMP:20261110T000000Z
+DTSTART;TZID=America/New_York:20270804T152600
+DTEND;TZID=America/New_York:20270804T172600
+SUMMARY:Amplified tide near Solomons Island MD (51% chance of flooding)
+DESCRIPTION:Predicted high tide 1.67 ft MLLW at 4:26 PM at NOAA gauge Sol
+ omons Island MD (8577330). Water there has been running about 0.70 ft ab
+ ove predictions. Flood level used 2.5 ft MLLW. Check the VIMS Tidewatch 
+ 36-hour forecast (MLLW) before you go: https://www.vims.edu/bayinfo/tide
+ watch/locations/noaa/slim/ . Map flooding with the Sea Level Rise app fo
+ r Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-SLIM-20270805@vims.edu
+DTSTAMP:20261110T000000Z
+DTSTART;TZID=America/New_York:20270805T162300
+DTEND;TZID=America/New_York:20270805T182300
+SUMMARY:Amplified tide near Solomons Island MD (48% chance of flooding)
+DESCRIPTION:Predicted high tide 1.68 ft MLLW at 5:23 PM at NOAA gauge Sol
+ omons Island MD (8577330). Water there has been running about 0.70 ft ab
+ ove predictions. Flood level used 2.5 ft MLLW. Check the VIMS Tidewatch 
+ 36-hour forecast (MLLW) before you go: https://www.vims.edu/bayinfo/tide
+ watch/locations/noaa/slim/ . Map flooding with the Sea Level Rise app fo
+ r Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-SLIM-20270806@vims.edu
+DTSTAMP:20261110T000000Z
+DTSTART;TZID=America/New_York:20270806T044400
+DTEND;TZID=America/New_York:20270806T064400
+SUMMARY:Amplified tide near Solomons Island MD (42% chance of flooding)
+DESCRIPTION:Predicted high tide 1.70 ft MLLW at 5:44 AM at NOAA gauge Sol
+ omons Island MD (8577330). Water there has been running about 0.70 ft ab
+ ove predictions. Flood level used 2.5 ft MLLW. Check the VIMS Tidewatch 
+ 36-hour forecast (MLLW) before you go: https://www.vims.edu/bayinfo/tide
+ watch/locations/noaa/slim/ . Map flooding with the Sea Level Rise app fo
+ r Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-SLIM-20270807@vims.edu
+DTSTAMP:20261110T000000Z
+DTSTART;TZID=America/New_York:20270807T182000
+DTEND;TZID=America/New_York:20270807T202000
+SUMMARY:Amplified tide near Solomons Island MD (38% chance of flooding)
+DESCRIPTION:Predicted high tide 1.65 ft MLLW at 7:20 PM at NOAA gauge Sol
+ omons Island MD (8577330). Water there has been running about 0.70 ft ab
+ ove predictions. Flood level used 2.5 ft MLLW. Check the VIMS Tidewatch 
+ 36-hour forecast (MLLW) before you go: https://www.vims.edu/bayinfo/tide
+ watch/locations/noaa/slim/ . Map flooding with the Sea Level Rise app fo
+ r Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-SLIM-20270808@vims.edu
+DTSTAMP:20261110T000000Z
+DTSTART;TZID=America/New_York:20270808T192200
+DTEND;TZID=America/New_York:20270808T212200
+SUMMARY:Amplified tide near Solomons Island MD (36% chance of flooding)
+DESCRIPTION:Predicted high tide 1.62 ft MLLW at 8:22 PM at NOAA gauge Sol
+ omons Island MD (8577330). Water there has been running about 0.70 ft ab
+ ove predictions. Flood level used 2.5 ft MLLW. Check the VIMS Tidewatch 
+ 36-hour forecast (MLLW) before you go: https://www.vims.edu/bayinfo/tide
+ watch/locations/noaa/slim/ . Map flooding with the Sea Level Rise app fo
+ r Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-SLIM-20270813@vims.edu
+DTSTAMP:20261110T000000Z
+DTSTART;TZID=America/New_York:20270812T231900
+DTEND;TZID=America/New_York:20270813T011900
+SUMMARY:Amplified tide near Solomons Island MD (34% chance of flooding)
+DESCRIPTION:Predicted high tide 1.61 ft MLLW at 12:19 AM at NOAA gauge So
+ lomons Island MD (8577330). Water there has been running about 0.70 ft a
+ bove predictions. Flood level used 2.5 ft MLLW. Check the VIMS Tidewatch
+  36-hour forecast (MLLW) before you go: https://www.vims.edu/bayinfo/tid
+ ewatch/locations/noaa/slim/ . Map flooding with the Sea Level Rise app f
+ or Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-SLIM-20270814@vims.edu
+DTSTAMP:20261110T000000Z
+DTSTART;TZID=America/New_York:20270814T000500
+DTEND;TZID=America/New_York:20270814T020500
+SUMMARY:Amplified tide near Solomons Island MD (36% chance of flooding)
+DESCRIPTION:Predicted high tide 1.63 ft MLLW at 1:05 AM at NOAA gauge Sol
+ omons Island MD (8577330). Water there has been running about 0.70 ft ab
+ ove predictions. Flood level used 2.5 ft MLLW. Check the VIMS Tidewatch 
+ 36-hour forecast (MLLW) before you go: https://www.vims.edu/bayinfo/tide
+ watch/locations/noaa/slim/ . Map flooding with the Sea Level Rise app fo
+ r Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-SLIM-20270815@vims.edu
+DTSTAMP:20261110T000000Z
+DTSTART;TZID=America/New_York:20270815T004500
+DTEND;TZID=America/New_York:20270815T024500
+SUMMARY:Amplified tide near Solomons Island MD (38% chance of flooding)
+DESCRIPTION:Predicted high tide 1.65 ft MLLW at 1:45 AM at NOAA gauge Sol
+ omons Island MD (8577330). Water there has been running about 0.70 ft ab
+ ove predictions. Flood level used 2.5 ft MLLW. Check the VIMS Tidewatch 
+ 36-hour forecast (MLLW) before you go: https://www.vims.edu/bayinfo/tide
+ watch/locations/noaa/slim/ . Map flooding with the Sea Level Rise app fo
+ r Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-SLIM-20270816@vims.edu
+DTSTAMP:20261110T000000Z
+DTSTART;TZID=America/New_York:20270816T012300
+DTEND;TZID=America/New_York:20270816T032300
+SUMMARY:Amplified tide near Solomons Island MD (40% chance of flooding)
+DESCRIPTION:Predicted high tide 1.67 ft MLLW at 2:23 AM at NOAA gauge Sol
+ omons Island MD (8577330). Water there has been running about 0.70 ft ab
+ ove predictions. Flood level used 2.5 ft MLLW. Check the VIMS Tidewatch 
+ 36-hour forecast (MLLW) before you go: https://www.vims.edu/bayinfo/tide
+ watch/locations/noaa/slim/ . Map flooding with the Sea Level Rise app fo
+ r Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-SLIM-20270817@vims.edu
+DTSTAMP:20261110T000000Z
+DTSTART;TZID=America/New_York:20270817T015700
+DTEND;TZID=America/New_York:20270817T035700
+SUMMARY:Amplified tide near Solomons Island MD (40% chance of flooding)
+DESCRIPTION:Predicted high tide 1.68 ft MLLW at 2:57 AM at NOAA gauge Sol
+ omons Island MD (8577330). Water there has been running about 0.70 ft ab
+ ove predictions. Flood level used 2.5 ft MLLW. Check the VIMS Tidewatch 
+ 36-hour forecast (MLLW) before you go: https://www.vims.edu/bayinfo/tide
+ watch/locations/noaa/slim/ . Map flooding with the Sea Level Rise app fo
+ r Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-SLIM-20270818@vims.edu
+DTSTAMP:20261110T000000Z
+DTSTART;TZID=America/New_York:20270818T023100
+DTEND;TZID=America/New_York:20270818T043100
+SUMMARY:Amplified tide near Solomons Island MD (40% chance of flooding)
+DESCRIPTION:Predicted high tide 1.68 ft MLLW at 3:31 AM at NOAA gauge Sol
+ omons Island MD (8577330). Water there has been running about 0.70 ft ab
+ ove predictions. Flood level used 2.5 ft MLLW. Check the VIMS Tidewatch 
+ 36-hour forecast (MLLW) before you go: https://www.vims.edu/bayinfo/tide
+ watch/locations/noaa/slim/ . Map flooding with the Sea Level Rise app fo
+ r Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-SLIM-20270819@vims.edu
+DTSTAMP:20261110T000000Z
+DTSTART;TZID=America/New_York:20270819T152000
+DTEND;TZID=America/New_York:20270819T172000
+SUMMARY:Amplified tide near Solomons Island MD (39% chance of flooding)
+DESCRIPTION:Predicted high tide 1.54 ft MLLW at 4:20 PM at NOAA gauge Sol
+ omons Island MD (8577330). Water there has been running about 0.70 ft ab
+ ove predictions. Flood level used 2.5 ft MLLW. Check the VIMS Tidewatch 
+ 36-hour forecast (MLLW) before you go: https://www.vims.edu/bayinfo/tide
+ watch/locations/noaa/slim/ . Map flooding with the Sea Level Rise app fo
+ r Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-SLIM-20270820@vims.edu
+DTSTAMP:20261110T000000Z
+DTSTART;TZID=America/New_York:20270820T155800
+DTEND;TZID=America/New_York:20270820T175800
+SUMMARY:Amplified tide near Solomons Island MD (38% chance of flooding)
+DESCRIPTION:Predicted high tide 1.56 ft MLLW at 4:58 PM at NOAA gauge Sol
+ omons Island MD (8577330). Water there has been running about 0.70 ft ab
+ ove predictions. Flood level used 2.5 ft MLLW. Check the VIMS Tidewatch 
+ 36-hour forecast (MLLW) before you go: https://www.vims.edu/bayinfo/tide
+ watch/locations/noaa/slim/ . Map flooding with the Sea Level Rise app fo
+ r Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-SLIM-20270821@vims.edu
+DTSTAMP:20261110T000000Z
+DTSTART;TZID=America/New_York:20270821T163600
+DTEND;TZID=America/New_York:20270821T183600
+SUMMARY:Amplified tide near Solomons Island MD (36% chance of flooding)
+DESCRIPTION:Predicted high tide 1.58 ft MLLW at 5:36 PM at NOAA gauge Sol
+ omons Island MD (8577330). Water there has been running about 0.70 ft ab
+ ove predictions. Flood level used 2.5 ft MLLW. Check the VIMS Tidewatch 
+ 36-hour forecast (MLLW) before you go: https://www.vims.edu/bayinfo/tide
+ watch/locations/noaa/slim/ . Map flooding with the Sea Level Rise app fo
+ r Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-SLIM-20270824@vims.edu
+DTSTAMP:20261110T000000Z
+DTSTART;TZID=America/New_York:20270824T190400
+DTEND;TZID=America/New_York:20270824T210400
+SUMMARY:Amplified tide near Solomons Island MD (34% chance of flooding)
+DESCRIPTION:Predicted high tide 1.60 ft MLLW at 8:04 PM at NOAA gauge Sol
+ omons Island MD (8577330). Water there has been running about 0.70 ft ab
+ ove predictions. Flood level used 2.5 ft MLLW. Check the VIMS Tidewatch 
+ 36-hour forecast (MLLW) before you go: https://www.vims.edu/bayinfo/tide
+ watch/locations/noaa/slim/ . Map flooding with the Sea Level Rise app fo
+ r Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-SLIM-20270825@vims.edu
+DTSTAMP:20261110T000000Z
+DTSTART;TZID=America/New_York:20270825T070300
+DTEND;TZID=America/New_York:20270825T090300
+SUMMARY:Amplified tide near Solomons Island MD (35% chance of flooding)
+DESCRIPTION:Predicted high tide 1.50 ft MLLW at 8:03 AM at NOAA gauge Sol
+ omons Island MD (8577330). Water there has been running about 0.70 ft ab
+ ove predictions. Flood level used 2.5 ft MLLW. Check the VIMS Tidewatch 
+ 36-hour forecast (MLLW) before you go: https://www.vims.edu/bayinfo/tide
+ watch/locations/noaa/slim/ . Map flooding with the Sea Level Rise app fo
+ r Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-SLIM-20270826@vims.edu
+DTSTAMP:20261110T000000Z
+DTSTART;TZID=America/New_York:20270826T212300
+DTEND;TZID=America/New_York:20270826T232300
+SUMMARY:Amplified tide near Solomons Island MD (38% chance of flooding)
+DESCRIPTION:Predicted high tide 1.65 ft MLLW at 10:23 PM at NOAA gauge So
+ lomons Island MD (8577330). Water there has been running about 0.70 ft a
+ bove predictions. Flood level used 2.5 ft MLLW. Check the VIMS Tidewatch
+  36-hour forecast (MLLW) before you go: https://www.vims.edu/bayinfo/tid
+ ewatch/locations/noaa/slim/ . Map flooding with the Sea Level Rise app f
+ or Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-SLIM-20270827@vims.edu
+DTSTAMP:20261110T000000Z
+DTSTART;TZID=America/New_York:20270827T222700
+DTEND;TZID=America/New_York:20270828T002700
+SUMMARY:Amplified tide near Solomons Island MD (43% chance of flooding)
+DESCRIPTION:Predicted high tide 1.71 ft MLLW at 11:27 PM at NOAA gauge So
+ lomons Island MD (8577330). Water there has been running about 0.70 ft a
+ bove predictions. Flood level used 2.5 ft MLLW. Check the VIMS Tidewatch
+  36-hour forecast (MLLW) before you go: https://www.vims.edu/bayinfo/tid
+ ewatch/locations/noaa/slim/ . Map flooding with the Sea Level Rise app f
+ or Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-SLIM-20270829@vims.edu
+DTSTAMP:20261110T000000Z
+DTSTART;TZID=America/New_York:20270829T112400
+DTEND;TZID=America/New_York:20270829T132400
+SUMMARY:Amplified tide near Solomons Island MD (49% chance of flooding)
+DESCRIPTION:Predicted high tide 1.63 ft MLLW at 12:24 PM at NOAA gauge So
+ lomons Island MD (8577330). Water there has been running about 0.70 ft a
+ bove predictions. Flood level used 2.5 ft MLLW. Check the VIMS Tidewatch
+  36-hour forecast (MLLW) before you go: https://www.vims.edu/bayinfo/tid
+ ewatch/locations/noaa/slim/ . Map flooding with the Sea Level Rise app f
+ or Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-SLIM-20270830@vims.edu
+DTSTAMP:20261110T000000Z
+DTSTART;TZID=America/New_York:20270830T122100
+DTEND;TZID=America/New_York:20270830T142100
+SUMMARY:King tide near Solomons Island MD (53% chance of flooding)
+DESCRIPTION:Predicted high tide 1.71 ft MLLW at 1:21 PM at NOAA gauge Sol
+ omons Island MD (8577330). Water there has been running about 0.70 ft ab
+ ove predictions. Flood level used 2.5 ft MLLW. Check the VIMS Tidewatch 
+ 36-hour forecast (MLLW) before you go: https://www.vims.edu/bayinfo/tide
+ watch/locations/noaa/slim/ . Map flooding with the Sea Level Rise app fo
+ r Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-SLIM-20270831@vims.edu
+DTSTAMP:20261110T000000Z
+DTSTART;TZID=America/New_York:20270831T131700
+DTEND;TZID=America/New_York:20270831T151700
+SUMMARY:King tide near Solomons Island MD (56% chance of flooding)
+DESCRIPTION:Predicted high tide 1.77 ft MLLW at 2:17 PM at NOAA gauge Sol
+ omons Island MD (8577330). Water there has been running about 0.70 ft ab
+ ove predictions. Flood level used 2.5 ft MLLW. Check the VIMS Tidewatch 
+ 36-hour forecast (MLLW) before you go: https://www.vims.edu/bayinfo/tide
+ watch/locations/noaa/slim/ . Map flooding with the Sea Level Rise app fo
+ r Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-SLIM-20270901@vims.edu
+DTSTAMP:20261110T000000Z
+DTSTART;TZID=America/New_York:20270901T141100
+DTEND;TZID=America/New_York:20270901T161100
+SUMMARY:King tide near Solomons Island MD (56% chance of flooding)
+DESCRIPTION:Predicted high tide 1.82 ft MLLW at 3:11 PM at NOAA gauge Sol
+ omons Island MD (8577330). Water there has been running about 0.70 ft ab
+ ove predictions. Flood level used 2.5 ft MLLW. Check the VIMS Tidewatch 
+ 36-hour forecast (MLLW) before you go: https://www.vims.edu/bayinfo/tide
+ watch/locations/noaa/slim/ . Map flooding with the Sea Level Rise app fo
+ r Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-SLIM-20270902@vims.edu
+DTSTAMP:20261110T000000Z
+DTSTART;TZID=America/New_York:20270902T150500
+DTEND;TZID=America/New_York:20270902T170500
+SUMMARY:King tide near Solomons Island MD (55% chance of flooding)
+DESCRIPTION:Predicted high tide 1.84 ft MLLW at 4:05 PM at NOAA gauge Sol
+ omons Island MD (8577330). Water there has been running about 0.70 ft ab
+ ove predictions. Flood level used 2.5 ft MLLW. Check the VIMS Tidewatch 
+ 36-hour forecast (MLLW) before you go: https://www.vims.edu/bayinfo/tide
+ watch/locations/noaa/slim/ . Map flooding with the Sea Level Rise app fo
+ r Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-SLIM-20270903@vims.edu
+DTSTAMP:20261110T000000Z
+DTSTART;TZID=America/New_York:20270903T155900
+DTEND;TZID=America/New_York:20270903T175900
+SUMMARY:King tide near Solomons Island MD (54% chance of flooding)
+DESCRIPTION:Predicted high tide 1.82 ft MLLW at 4:59 PM at NOAA gauge Sol
+ omons Island MD (8577330). Water there has been running about 0.70 ft ab
+ ove predictions. Flood level used 2.5 ft MLLW. Check the VIMS Tidewatch 
+ 36-hour forecast (MLLW) before you go: https://www.vims.edu/bayinfo/tide
+ watch/locations/noaa/slim/ . Map flooding with the Sea Level Rise app fo
+ r Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-SLIM-20270904@vims.edu
+DTSTAMP:20261110T000000Z
+DTSTART;TZID=America/New_York:20270904T165300
+DTEND;TZID=America/New_York:20270904T185300
+SUMMARY:Amplified tide near Solomons Island MD (51% chance of flooding)
+DESCRIPTION:Predicted high tide 1.79 ft MLLW at 5:53 PM at NOAA gauge Sol
+ omons Island MD (8577330). Water there has been running about 0.70 ft ab
+ ove predictions. Flood level used 2.5 ft MLLW. Check the VIMS Tidewatch 
+ 36-hour forecast (MLLW) before you go: https://www.vims.edu/bayinfo/tide
+ watch/locations/noaa/slim/ . Map flooding with the Sea Level Rise app fo
+ r Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-SLIM-20270905@vims.edu
+DTSTAMP:20261110T000000Z
+DTSTART;TZID=America/New_York:20270905T174900
+DTEND;TZID=America/New_York:20270905T194900
+SUMMARY:Amplified tide near Solomons Island MD (46% chance of flooding)
+DESCRIPTION:Predicted high tide 1.73 ft MLLW at 6:49 PM at NOAA gauge Sol
+ omons Island MD (8577330). Water there has been running about 0.70 ft ab
+ ove predictions. Flood level used 2.5 ft MLLW. Check the VIMS Tidewatch 
+ 36-hour forecast (MLLW) before you go: https://www.vims.edu/bayinfo/tide
+ watch/locations/noaa/slim/ . Map flooding with the Sea Level Rise app fo
+ r Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-SLIM-20270906@vims.edu
+DTSTAMP:20261110T000000Z
+DTSTART;TZID=America/New_York:20270906T184800
+DTEND;TZID=America/New_York:20270906T204800
+SUMMARY:Amplified tide near Solomons Island MD (40% chance of flooding)
+DESCRIPTION:Predicted high tide 1.67 ft MLLW at 7:48 PM at NOAA gauge Sol
+ omons Island MD (8577330). Water there has been running about 0.70 ft ab
+ ove predictions. Flood level used 2.5 ft MLLW. Check the VIMS Tidewatch 
+ 36-hour forecast (MLLW) before you go: https://www.vims.edu/bayinfo/tide
+ watch/locations/noaa/slim/ . Map flooding with the Sea Level Rise app fo
+ r Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-SLIM-20270907@vims.edu
+DTSTAMP:20261110T000000Z
+DTSTART;TZID=America/New_York:20270907T064900
+DTEND;TZID=America/New_York:20270907T084900
+SUMMARY:Amplified tide near Solomons Island MD (36% chance of flooding)
+DESCRIPTION:Predicted high tide 1.55 ft MLLW at 7:49 AM at NOAA gauge Sol
+ omons Island MD (8577330). Water there has been running about 0.70 ft ab
+ ove predictions. Flood level used 2.5 ft MLLW. Check the VIMS Tidewatch 
+ 36-hour forecast (MLLW) before you go: https://www.vims.edu/bayinfo/tide
+ watch/locations/noaa/slim/ . Map flooding with the Sea Level Rise app fo
+ r Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-SLIM-20270908@vims.edu
+DTSTAMP:20261110T000000Z
+DTSTART;TZID=America/New_York:20270908T075000
+DTEND;TZID=America/New_York:20270908T095000
+SUMMARY:Amplified tide near Solomons Island MD (34% chance of flooding)
+DESCRIPTION:Predicted high tide 1.51 ft MLLW at 8:50 AM at NOAA gauge Sol
+ omons Island MD (8577330). Water there has been running about 0.70 ft ab
+ ove predictions. Flood level used 2.5 ft MLLW. Check the VIMS Tidewatch 
+ 36-hour forecast (MLLW) before you go: https://www.vims.edu/bayinfo/tide
+ watch/locations/noaa/slim/ . Map flooding with the Sea Level Rise app fo
+ r Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-SLIM-20270909@vims.edu
+DTSTAMP:20261110T000000Z
+DTSTART;TZID=America/New_York:20270909T085200
+DTEND;TZID=America/New_York:20270909T105200
+SUMMARY:Amplified tide near Solomons Island MD (35% chance of flooding)
+DESCRIPTION:Predicted high tide 1.49 ft MLLW at 9:52 AM at NOAA gauge Sol
+ omons Island MD (8577330). Water there has been running about 0.70 ft ab
+ ove predictions. Flood level used 2.5 ft MLLW. Check the VIMS Tidewatch 
+ 36-hour forecast (MLLW) before you go: https://www.vims.edu/bayinfo/tide
+ watch/locations/noaa/slim/ . Map flooding with the Sea Level Rise app fo
+ r Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-SLIM-20270910@vims.edu
+DTSTAMP:20261110T000000Z
+DTSTART;TZID=America/New_York:20270910T095100
+DTEND;TZID=America/New_York:20270910T115100
+SUMMARY:Amplified tide near Solomons Island MD (37% chance of flooding)
+DESCRIPTION:Predicted high tide 1.50 ft MLLW at 10:51 AM at NOAA gauge So
+ lomons Island MD (8577330). Water there has been running about 0.70 ft a
+ bove predictions. Flood level used 2.5 ft MLLW. Check the VIMS Tidewatch
+  36-hour forecast (MLLW) before you go: https://www.vims.edu/bayinfo/tid
+ ewatch/locations/noaa/slim/ . Map flooding with the Sea Level Rise app f
+ or Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-SLIM-20270912@vims.edu
+DTSTAMP:20261110T000000Z
+DTSTART;TZID=America/New_York:20270912T113200
+DTEND;TZID=America/New_York:20270912T133200
+SUMMARY:Amplified tide near Solomons Island MD (39% chance of flooding)
+DESCRIPTION:Predicted high tide 1.55 ft MLLW at 12:32 PM at NOAA gauge So
+ lomons Island MD (8577330). Water there has been running about 0.70 ft a
+ bove predictions. Flood level used 2.5 ft MLLW. Check the VIMS Tidewatch
+  36-hour forecast (MLLW) before you go: https://www.vims.edu/bayinfo/tid
+ ewatch/locations/noaa/slim/ . Map flooding with the Sea Level Rise app f
+ or Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-SLIM-20270913@vims.edu
+DTSTAMP:20261110T000000Z
+DTSTART;TZID=America/New_York:20270913T121600
+DTEND;TZID=America/New_York:20270913T141600
+SUMMARY:Amplified tide near Solomons Island MD (41% chance of flooding)
+DESCRIPTION:Predicted high tide 1.59 ft MLLW at 1:16 PM at NOAA gauge Sol
+ omons Island MD (8577330). Water there has been running about 0.70 ft ab
+ ove predictions. Flood level used 2.5 ft MLLW. Check the VIMS Tidewatch 
+ 36-hour forecast (MLLW) before you go: https://www.vims.edu/bayinfo/tide
+ watch/locations/noaa/slim/ . Map flooding with the Sea Level Rise app fo
+ r Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-SLIM-20270914@vims.edu
+DTSTAMP:20261110T000000Z
+DTSTART;TZID=America/New_York:20270914T125700
+DTEND;TZID=America/New_York:20270914T145700
+SUMMARY:Amplified tide near Solomons Island MD (42% chance of flooding)
+DESCRIPTION:Predicted high tide 1.62 ft MLLW at 1:57 PM at NOAA gauge Sol
+ omons Island MD (8577330). Water there has been running about 0.70 ft ab
+ ove predictions. Flood level used 2.5 ft MLLW. Check the VIMS Tidewatch 
+ 36-hour forecast (MLLW) before you go: https://www.vims.edu/bayinfo/tide
+ watch/locations/noaa/slim/ . Map flooding with the Sea Level Rise app fo
+ r Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-SLIM-20270915@vims.edu
+DTSTAMP:20261110T000000Z
+DTSTART;TZID=America/New_York:20270915T133500
+DTEND;TZID=America/New_York:20270915T153500
+SUMMARY:Amplified tide near Solomons Island MD (42% chance of flooding)
+DESCRIPTION:Predicted high tide 1.65 ft MLLW at 2:35 PM at NOAA gauge Sol
+ omons Island MD (8577330). Water there has been running about 0.70 ft ab
+ ove predictions. Flood level used 2.5 ft MLLW. Check the VIMS Tidewatch 
+ 36-hour forecast (MLLW) before you go: https://www.vims.edu/bayinfo/tide
+ watch/locations/noaa/slim/ . Map flooding with the Sea Level Rise app fo
+ r Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-SLIM-20270916@vims.edu
+DTSTAMP:20261110T000000Z
+DTSTART;TZID=America/New_York:20270916T141200
+DTEND;TZID=America/New_York:20270916T161200
+SUMMARY:Amplified tide near Solomons Island MD (42% chance of flooding)
+DESCRIPTION:Predicted high tide 1.67 ft MLLW at 3:12 PM at NOAA gauge Sol
+ omons Island MD (8577330). Water there has been running about 0.70 ft ab
+ ove predictions. Flood level used 2.5 ft MLLW. Check the VIMS Tidewatch 
+ 36-hour forecast (MLLW) before you go: https://www.vims.edu/bayinfo/tide
+ watch/locations/noaa/slim/ . Map flooding with the Sea Level Rise app fo
+ r Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-SLIM-20270917@vims.edu
+DTSTAMP:20261110T000000Z
+DTSTART;TZID=America/New_York:20270917T144800
+DTEND;TZID=America/New_York:20270917T164800
+SUMMARY:Amplified tide near Solomons Island MD (41% chance of flooding)
+DESCRIPTION:Predicted high tide 1.69 ft MLLW at 3:48 PM at NOAA gauge Sol
+ omons Island MD (8577330). Water there has been running about 0.70 ft ab
+ ove predictions. Flood level used 2.5 ft MLLW. Check the VIMS Tidewatch 
+ 36-hour forecast (MLLW) before you go: https://www.vims.edu/bayinfo/tide
+ watch/locations/noaa/slim/ . Map flooding with the Sea Level Rise app fo
+ r Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-SLIM-20270918@vims.edu
+DTSTAMP:20261110T000000Z
+DTSTART;TZID=America/New_York:20270918T152600
+DTEND;TZID=America/New_York:20270918T172600
+SUMMARY:Amplified tide near Solomons Island MD (42% chance of flooding)
+DESCRIPTION:Predicted high tide 1.70 ft MLLW at 4:26 PM at NOAA gauge Sol
+ omons Island MD (8577330). Water there has been running about 0.70 ft ab
+ ove predictions. Flood level used 2.5 ft MLLW. Check the VIMS Tidewatch 
+ 36-hour forecast (MLLW) before you go: https://www.vims.edu/bayinfo/tide
+ watch/locations/noaa/slim/ . Map flooding with the Sea Level Rise app fo
+ r Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-SLIM-20270919@vims.edu
+DTSTAMP:20261110T000000Z
+DTSTART;TZID=America/New_York:20270919T160500
+DTEND;TZID=America/New_York:20270919T180500
+SUMMARY:Amplified tide near Solomons Island MD (42% chance of flooding)
+DESCRIPTION:Predicted high tide 1.70 ft MLLW at 5:05 PM at NOAA gauge Sol
+ omons Island MD (8577330). Water there has been running about 0.70 ft ab
+ ove predictions. Flood level used 2.5 ft MLLW. Check the VIMS Tidewatch 
+ 36-hour forecast (MLLW) before you go: https://www.vims.edu/bayinfo/tide
+ watch/locations/noaa/slim/ . Map flooding with the Sea Level Rise app fo
+ r Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-SLIM-20270920@vims.edu
+DTSTAMP:20261110T000000Z
+DTSTART;TZID=America/New_York:20270920T165000
+DTEND;TZID=America/New_York:20270920T185000
+SUMMARY:Amplified tide near Solomons Island MD (42% chance of flooding)
+DESCRIPTION:Predicted high tide 1.70 ft MLLW at 5:50 PM at NOAA gauge Sol
+ omons Island MD (8577330). Water there has been running about 0.70 ft ab
+ ove predictions. Flood level used 2.5 ft MLLW. Check the VIMS Tidewatch 
+ 36-hour forecast (MLLW) before you go: https://www.vims.edu/bayinfo/tide
+ watch/locations/noaa/slim/ . Map flooding with the Sea Level Rise app fo
+ r Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-SLIM-20270921@vims.edu
+DTSTAMP:20261110T000000Z
+DTSTART;TZID=America/New_York:20270921T174200
+DTEND;TZID=America/New_York:20270921T194200
+SUMMARY:Amplified tide near Solomons Island MD (40% chance of flooding)
+DESCRIPTION:Predicted high tide 1.68 ft MLLW at 6:42 PM at NOAA gauge Sol
+ omons Island MD (8577330). Water there has been running about 0.70 ft ab
+ ove predictions. Flood level used 2.5 ft MLLW. Check the VIMS Tidewatch 
+ 36-hour forecast (MLLW) before you go: https://www.vims.edu/bayinfo/tide
+ watch/locations/noaa/slim/ . Map flooding with the Sea Level Rise app fo
+ r Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-SLIM-20270922@vims.edu
+DTSTAMP:20261110T000000Z
+DTSTART;TZID=America/New_York:20270922T054700
+DTEND;TZID=America/New_York:20270922T074700
+SUMMARY:Amplified tide near Solomons Island MD (39% chance of flooding)
+DESCRIPTION:Predicted high tide 1.56 ft MLLW at 6:47 AM at NOAA gauge Sol
+ omons Island MD (8577330). Water there has been running about 0.70 ft ab
+ ove predictions. Flood level used 2.5 ft MLLW. Check the VIMS Tidewatch 
+ 36-hour forecast (MLLW) before you go: https://www.vims.edu/bayinfo/tide
+ watch/locations/noaa/slim/ . Map flooding with the Sea Level Rise app fo
+ r Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-SLIM-20270923@vims.edu
+DTSTAMP:20261110T000000Z
+DTSTART;TZID=America/New_York:20270923T064800
+DTEND;TZID=America/New_York:20270923T084800
+SUMMARY:Amplified tide near Solomons Island MD (38% chance of flooding)
+DESCRIPTION:Predicted high tide 1.53 ft MLLW at 7:48 AM at NOAA gauge Sol
+ omons Island MD (8577330). Water there has been running about 0.70 ft ab
+ ove predictions. Flood level used 2.5 ft MLLW. Check the VIMS Tidewatch 
+ 36-hour forecast (MLLW) before you go: https://www.vims.edu/bayinfo/tide
+ watch/locations/noaa/slim/ . Map flooding with the Sea Level Rise app fo
+ r Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-SLIM-20270924@vims.edu
+DTSTAMP:20261110T000000Z
+DTSTART;TZID=America/New_York:20270924T075900
+DTEND;TZID=America/New_York:20270924T095900
+SUMMARY:Amplified tide near Solomons Island MD (40% chance of flooding)
+DESCRIPTION:Predicted high tide 1.53 ft MLLW at 8:59 AM at NOAA gauge Sol
+ omons Island MD (8577330). Water there has been running about 0.70 ft ab
+ ove predictions. Flood level used 2.5 ft MLLW. Check the VIMS Tidewatch 
+ 36-hour forecast (MLLW) before you go: https://www.vims.edu/bayinfo/tide
+ watch/locations/noaa/slim/ . Map flooding with the Sea Level Rise app fo
+ r Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-SLIM-20270925@vims.edu
+DTSTAMP:20261110T000000Z
+DTSTART;TZID=America/New_York:20270925T091100
+DTEND;TZID=America/New_York:20270925T111100
+SUMMARY:Amplified tide near Solomons Island MD (43% chance of flooding)
+DESCRIPTION:Predicted high tide 1.57 ft MLLW at 10:11 AM at NOAA gauge So
+ lomons Island MD (8577330). Water there has been running about 0.70 ft a
+ bove predictions. Flood level used 2.5 ft MLLW. Check the VIMS Tidewatch
+  36-hour forecast (MLLW) before you go: https://www.vims.edu/bayinfo/tid
+ ewatch/locations/noaa/slim/ . Map flooding with the Sea Level Rise app f
+ or Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-SLIM-20270926@vims.edu
+DTSTAMP:20261110T000000Z
+DTSTART;TZID=America/New_York:20270926T101600
+DTEND;TZID=America/New_York:20270926T121600
+SUMMARY:Amplified tide near Solomons Island MD (38% chance of flooding)
+DESCRIPTION:Predicted high tide 1.64 ft MLLW at 11:16 AM at NOAA gauge So
+ lomons Island MD (8577330). Water there has been running about 0.70 ft a
+ bove predictions. Flood level used 2.5 ft MLLW. Check the VIMS Tidewatch
+  36-hour forecast (MLLW) before you go: https://www.vims.edu/bayinfo/tid
+ ewatch/locations/noaa/slim/ . Map flooding with the Sea Level Rise app f
+ or Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-SLIM-20270927@vims.edu
+DTSTAMP:20261110T000000Z
+DTSTART;TZID=America/New_York:20270927T111500
+DTEND;TZID=America/New_York:20270927T131500
+SUMMARY:Amplified tide near Solomons Island MD (48% chance of flooding)
+DESCRIPTION:Predicted high tide 1.73 ft MLLW at 12:15 PM at NOAA gauge So
+ lomons Island MD (8577330). Water there has been running about 0.70 ft a
+ bove predictions. Flood level used 2.5 ft MLLW. Check the VIMS Tidewatch
+  36-hour forecast (MLLW) before you go: https://www.vims.edu/bayinfo/tid
+ ewatch/locations/noaa/slim/ . Map flooding with the Sea Level Rise app f
+ or Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-SLIM-20270928@vims.edu
+DTSTAMP:20261110T000000Z
+DTSTART;TZID=America/New_York:20270928T121000
+DTEND;TZID=America/New_York:20270928T141000
+SUMMARY:King tide near Solomons Island MD (52% chance of flooding)
+DESCRIPTION:Predicted high tide 1.80 ft MLLW at 1:10 PM at NOAA gauge Sol
+ omons Island MD (8577330). Water there has been running about 0.70 ft ab
+ ove predictions. Flood level used 2.5 ft MLLW. Check the VIMS Tidewatch 
+ 36-hour forecast (MLLW) before you go: https://www.vims.edu/bayinfo/tide
+ watch/locations/noaa/slim/ . Map flooding with the Sea Level Rise app fo
+ r Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-SLIM-20270929@vims.edu
+DTSTAMP:20261110T000000Z
+DTSTART;TZID=America/New_York:20270929T130300
+DTEND;TZID=America/New_York:20270929T150300
+SUMMARY:King tide near Solomons Island MD (58% chance of flooding)
+DESCRIPTION:Predicted high tide 1.86 ft MLLW at 2:03 PM at NOAA gauge Sol
+ omons Island MD (8577330). Water there has been running about 0.70 ft ab
+ ove predictions. Flood level used 2.5 ft MLLW. Check the VIMS Tidewatch 
+ 36-hour forecast (MLLW) before you go: https://www.vims.edu/bayinfo/tide
+ watch/locations/noaa/slim/ . Map flooding with the Sea Level Rise app fo
+ r Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-SLIM-20270930@vims.edu
+DTSTAMP:20261110T000000Z
+DTSTART;TZID=America/New_York:20270930T135400
+DTEND;TZID=America/New_York:20270930T155400
+SUMMARY:King tide near Solomons Island MD (59% chance of flooding)
+DESCRIPTION:Predicted high tide 1.88 ft MLLW at 2:54 PM at NOAA gauge Sol
+ omons Island MD (8577330). Water there has been running about 0.70 ft ab
+ ove predictions. Flood level used 2.5 ft MLLW. Check the VIMS Tidewatch 
+ 36-hour forecast (MLLW) before you go: https://www.vims.edu/bayinfo/tide
+ watch/locations/noaa/slim/ . Map flooding with the Sea Level Rise app fo
+ r Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-SLIM-20271001@vims.edu
+DTSTAMP:20261110T000000Z
+DTSTART;TZID=America/New_York:20271001T144400
+DTEND;TZID=America/New_York:20271001T164400
+SUMMARY:King tide near Solomons Island MD (59% chance of flooding)
+DESCRIPTION:Predicted high tide 1.87 ft MLLW at 3:44 PM at NOAA gauge Sol
+ omons Island MD (8577330). Water there has been running about 0.70 ft ab
+ ove predictions. Flood level used 2.5 ft MLLW. Check the VIMS Tidewatch 
+ 36-hour forecast (MLLW) before you go: https://www.vims.edu/bayinfo/tide
+ watch/locations/noaa/slim/ . Map flooding with the Sea Level Rise app fo
+ r Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-SLIM-20271002@vims.edu
+DTSTAMP:20261110T000000Z
+DTSTART;TZID=America/New_York:20271002T153400
+DTEND;TZID=America/New_York:20271002T173400
+SUMMARY:King tide near Solomons Island MD (55% chance of flooding)
+DESCRIPTION:Predicted high tide 1.83 ft MLLW at 4:34 PM at NOAA gauge Sol
+ omons Island MD (8577330). Water there has been running about 0.70 ft ab
+ ove predictions. Flood level used 2.5 ft MLLW. Check the VIMS Tidewatch 
+ 36-hour forecast (MLLW) before you go: https://www.vims.edu/bayinfo/tide
+ watch/locations/noaa/slim/ . Map flooding with the Sea Level Rise app fo
+ r Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-SLIM-20271003@vims.edu
+DTSTAMP:20261110T000000Z
+DTSTART;TZID=America/New_York:20271003T162500
+DTEND;TZID=America/New_York:20271003T182500
+SUMMARY:Amplified tide near Solomons Island MD (49% chance of flooding)
+DESCRIPTION:Predicted high tide 1.77 ft MLLW at 5:25 PM at NOAA gauge Sol
+ omons Island MD (8577330). Water there has been running about 0.70 ft ab
+ ove predictions. Flood level used 2.5 ft MLLW. Check the VIMS Tidewatch 
+ 36-hour forecast (MLLW) before you go: https://www.vims.edu/bayinfo/tide
+ watch/locations/noaa/slim/ . Map flooding with the Sea Level Rise app fo
+ r Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-SLIM-20271004@vims.edu
+DTSTAMP:20261110T000000Z
+DTSTART;TZID=America/New_York:20271004T171700
+DTEND;TZID=America/New_York:20271004T191700
+SUMMARY:Amplified tide near Solomons Island MD (42% chance of flooding)
+DESCRIPTION:Predicted high tide 1.70 ft MLLW at 6:17 PM at NOAA gauge Sol
+ omons Island MD (8577330). Water there has been running about 0.70 ft ab
+ ove predictions. Flood level used 2.5 ft MLLW. Check the VIMS Tidewatch 
+ 36-hour forecast (MLLW) before you go: https://www.vims.edu/bayinfo/tide
+ watch/locations/noaa/slim/ . Map flooding with the Sea Level Rise app fo
+ r Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-SLIM-20271005@vims.edu
+DTSTAMP:20261110T000000Z
+DTSTART;TZID=America/New_York:20271005T181200
+DTEND;TZID=America/New_York:20271005T201200
+SUMMARY:Amplified tide near Solomons Island MD (36% chance of flooding)
+DESCRIPTION:Predicted high tide 1.63 ft MLLW at 7:12 PM at NOAA gauge Sol
+ omons Island MD (8577330). Water there has been running about 0.70 ft ab
+ ove predictions. Flood level used 2.5 ft MLLW. Check the VIMS Tidewatch 
+ 36-hour forecast (MLLW) before you go: https://www.vims.edu/bayinfo/tide
+ watch/locations/noaa/slim/ . Map flooding with the Sea Level Rise app fo
+ r Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-SLIM-20271013@vims.edu
+DTSTAMP:20261110T000000Z
+DTSTART;TZID=America/New_York:20271013T122500
+DTEND;TZID=America/New_York:20271013T142500
+SUMMARY:Amplified tide near Solomons Island MD (35% chance of flooding)
+DESCRIPTION:Predicted high tide 1.61 ft MLLW at 1:25 PM at NOAA gauge Sol
+ omons Island MD (8577330). Water there has been running about 0.70 ft ab
+ ove predictions. Flood level used 2.5 ft MLLW. Check the VIMS Tidewatch 
+ 36-hour forecast (MLLW) before you go: https://www.vims.edu/bayinfo/tide
+ watch/locations/noaa/slim/ . Map flooding with the Sea Level Rise app fo
+ r Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-SLIM-20271014@vims.edu
+DTSTAMP:20261110T000000Z
+DTSTART;TZID=America/New_York:20271014T130300
+DTEND;TZID=America/New_York:20271014T150300
+SUMMARY:Amplified tide near Solomons Island MD (37% chance of flooding)
+DESCRIPTION:Predicted high tide 1.64 ft MLLW at 2:03 PM at NOAA gauge Sol
+ omons Island MD (8577330). Water there has been running about 0.70 ft ab
+ ove predictions. Flood level used 2.5 ft MLLW. Check the VIMS Tidewatch 
+ 36-hour forecast (MLLW) before you go: https://www.vims.edu/bayinfo/tide
+ watch/locations/noaa/slim/ . Map flooding with the Sea Level Rise app fo
+ r Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-SLIM-20271015@vims.edu
+DTSTAMP:20261110T000000Z
+DTSTART;TZID=America/New_York:20271015T134100
+DTEND;TZID=America/New_York:20271015T154100
+SUMMARY:Amplified tide near Solomons Island MD (39% chance of flooding)
+DESCRIPTION:Predicted high tide 1.67 ft MLLW at 2:41 PM at NOAA gauge Sol
+ omons Island MD (8577330). Water there has been running about 0.70 ft ab
+ ove predictions. Flood level used 2.5 ft MLLW. Check the VIMS Tidewatch 
+ 36-hour forecast (MLLW) before you go: https://www.vims.edu/bayinfo/tide
+ watch/locations/noaa/slim/ . Map flooding with the Sea Level Rise app fo
+ r Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-SLIM-20271016@vims.edu
+DTSTAMP:20261110T000000Z
+DTSTART;TZID=America/New_York:20271016T141900
+DTEND;TZID=America/New_York:20271016T161900
+SUMMARY:Amplified tide near Solomons Island MD (40% chance of flooding)
+DESCRIPTION:Predicted high tide 1.68 ft MLLW at 3:19 PM at NOAA gauge Sol
+ omons Island MD (8577330). Water there has been running about 0.70 ft ab
+ ove predictions. Flood level used 2.5 ft MLLW. Check the VIMS Tidewatch 
+ 36-hour forecast (MLLW) before you go: https://www.vims.edu/bayinfo/tide
+ watch/locations/noaa/slim/ . Map flooding with the Sea Level Rise app fo
+ r Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-SLIM-20271017@vims.edu
+DTSTAMP:20261110T000000Z
+DTSTART;TZID=America/New_York:20271017T145900
+DTEND;TZID=America/New_York:20271017T165900
+SUMMARY:Amplified tide near Solomons Island MD (40% chance of flooding)
+DESCRIPTION:Predicted high tide 1.68 ft MLLW at 3:59 PM at NOAA gauge Sol
+ omons Island MD (8577330). Water there has been running about 0.70 ft ab
+ ove predictions. Flood level used 2.5 ft MLLW. Check the VIMS Tidewatch 
+ 36-hour forecast (MLLW) before you go: https://www.vims.edu/bayinfo/tide
+ watch/locations/noaa/slim/ . Map flooding with the Sea Level Rise app fo
+ r Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-SLIM-20271018@vims.edu
+DTSTAMP:20261110T000000Z
+DTSTART;TZID=America/New_York:20271018T154300
+DTEND;TZID=America/New_York:20271018T174300
+SUMMARY:Amplified tide near Solomons Island MD (40% chance of flooding)
+DESCRIPTION:Predicted high tide 1.67 ft MLLW at 4:43 PM at NOAA gauge Sol
+ omons Island MD (8577330). Water there has been running about 0.70 ft ab
+ ove predictions. Flood level used 2.5 ft MLLW. Check the VIMS Tidewatch 
+ 36-hour forecast (MLLW) before you go: https://www.vims.edu/bayinfo/tide
+ watch/locations/noaa/slim/ . Map flooding with the Sea Level Rise app fo
+ r Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-SLIM-20271019@vims.edu
+DTSTAMP:20261110T000000Z
+DTSTART;TZID=America/New_York:20271019T163300
+DTEND;TZID=America/New_York:20271019T183300
+SUMMARY:Amplified tide near Solomons Island MD (37% chance of flooding)
+DESCRIPTION:Predicted high tide 1.64 ft MLLW at 5:33 PM at NOAA gauge Sol
+ omons Island MD (8577330). Water there has been running about 0.70 ft ab
+ ove predictions. Flood level used 2.5 ft MLLW. Check the VIMS Tidewatch 
+ 36-hour forecast (MLLW) before you go: https://www.vims.edu/bayinfo/tide
+ watch/locations/noaa/slim/ . Map flooding with the Sea Level Rise app fo
+ r Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-SLIM-20271020@vims.edu
+DTSTAMP:20261110T000000Z
+DTSTART;TZID=America/New_York:20271020T172800
+DTEND;TZID=America/New_York:20271020T192800
+SUMMARY:Amplified tide near Solomons Island MD (34% chance of flooding)
+DESCRIPTION:Predicted high tide 1.61 ft MLLW at 6:28 PM at NOAA gauge Sol
+ omons Island MD (8577330). Water there has been running about 0.70 ft ab
+ ove predictions. Flood level used 2.5 ft MLLW. Check the VIMS Tidewatch 
+ 36-hour forecast (MLLW) before you go: https://www.vims.edu/bayinfo/tide
+ watch/locations/noaa/slim/ . Map flooding with the Sea Level Rise app fo
+ r Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-SLIM-20271026@vims.edu
+DTSTAMP:20261110T000000Z
+DTSTART;TZID=America/New_York:20271026T110500
+DTEND;TZID=America/New_York:20271026T130500
+SUMMARY:Amplified tide near Solomons Island MD (38% chance of flooding)
+DESCRIPTION:Predicted high tide 1.65 ft MLLW at 12:05 PM at NOAA gauge So
+ lomons Island MD (8577330). Water there has been running about 0.70 ft a
+ bove predictions. Flood level used 2.5 ft MLLW. Check the VIMS Tidewatch
+  36-hour forecast (MLLW) before you go: https://www.vims.edu/bayinfo/tid
+ ewatch/locations/noaa/slim/ . Map flooding with the Sea Level Rise app f
+ or Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-SLIM-20271027@vims.edu
+DTSTAMP:20261110T000000Z
+DTSTART;TZID=America/New_York:20271027T115800
+DTEND;TZID=America/New_York:20271027T135800
+SUMMARY:Amplified tide near Solomons Island MD (42% chance of flooding)
+DESCRIPTION:Predicted high tide 1.70 ft MLLW at 12:58 PM at NOAA gauge So
+ lomons Island MD (8577330). Water there has been running about 0.70 ft a
+ bove predictions. Flood level used 2.5 ft MLLW. Check the VIMS Tidewatch
+  36-hour forecast (MLLW) before you go: https://www.vims.edu/bayinfo/tid
+ ewatch/locations/noaa/slim/ . Map flooding with the Sea Level Rise app f
+ or Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-SLIM-20271028@vims.edu
+DTSTAMP:20261110T000000Z
+DTSTART;TZID=America/New_York:20271028T124900
+DTEND;TZID=America/New_York:20271028T144900
+SUMMARY:Amplified tide near Solomons Island MD (45% chance of flooding)
+DESCRIPTION:Predicted high tide 1.73 ft MLLW at 1:49 PM at NOAA gauge Sol
+ omons Island MD (8577330). Water there has been running about 0.70 ft ab
+ ove predictions. Flood level used 2.5 ft MLLW. Check the VIMS Tidewatch 
+ 36-hour forecast (MLLW) before you go: https://www.vims.edu/bayinfo/tide
+ watch/locations/noaa/slim/ . Map flooding with the Sea Level Rise app fo
+ r Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-SLIM-20271029@vims.edu
+DTSTAMP:20261110T000000Z
+DTSTART;TZID=America/New_York:20271029T133700
+DTEND;TZID=America/New_York:20271029T153700
+SUMMARY:Amplified tide near Solomons Island MD (44% chance of flooding)
+DESCRIPTION:Predicted high tide 1.72 ft MLLW at 2:37 PM at NOAA gauge Sol
+ omons Island MD (8577330). Water there has been running about 0.70 ft ab
+ ove predictions. Flood level used 2.5 ft MLLW. Check the VIMS Tidewatch 
+ 36-hour forecast (MLLW) before you go: https://www.vims.edu/bayinfo/tide
+ watch/locations/noaa/slim/ . Map flooding with the Sea Level Rise app fo
+ r Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-SLIM-20271030@vims.edu
+DTSTAMP:20261110T000000Z
+DTSTART;TZID=America/New_York:20271030T142500
+DTEND;TZID=America/New_York:20271030T162500
+SUMMARY:Amplified tide near Solomons Island MD (41% chance of flooding)
+DESCRIPTION:Predicted high tide 1.68 ft MLLW at 3:25 PM at NOAA gauge Sol
+ omons Island MD (8577330). Water there has been running about 0.70 ft ab
+ ove predictions. Flood level used 2.5 ft MLLW. Check the VIMS Tidewatch 
+ 36-hour forecast (MLLW) before you go: https://www.vims.edu/bayinfo/tide
+ watch/locations/noaa/slim/ . Map flooding with the Sea Level Rise app fo
+ r Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-SLIM-20271031@vims.edu
+DTSTAMP:20261110T000000Z
+DTSTART;TZID=America/New_York:20271031T151200
+DTEND;TZID=America/New_York:20271031T171200
+SUMMARY:Amplified tide near Solomons Island MD (36% chance of flooding)
+DESCRIPTION:Predicted high tide 1.63 ft MLLW at 4:12 PM at NOAA gauge Sol
+ omons Island MD (8577330). Water there has been running about 0.70 ft ab
+ ove predictions. Flood level used 2.5 ft MLLW. Check the VIMS Tidewatch 
+ 36-hour forecast (MLLW) before you go: https://www.vims.edu/bayinfo/tide
+ watch/locations/noaa/slim/ . Map flooding with the Sea Level Rise app fo
+ r Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-SLIM-20271101@vims.edu
+DTSTAMP:20261110T000000Z
+DTSTART;TZID=America/New_York:20271101T155900
+DTEND;TZID=America/New_York:20271101T175900
+SUMMARY:Highest tides of the month near Solomons Island MD (31% chance of
+  flooding)
+DESCRIPTION:Predicted high tide 1.56 ft MLLW at 4:59 PM at NOAA gauge Sol
+ omons Island MD (8577330). Water there has been running about 0.70 ft ab
+ ove predictions. Flood level used 2.5 ft MLLW. Check the VIMS Tidewatch 
+ 36-hour forecast (MLLW) before you go: https://www.vims.edu/bayinfo/tide
+ watch/locations/noaa/slim/ . Map flooding with the Sea Level Rise app fo
+ r Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-SLIM-20271102@vims.edu
+DTSTAMP:20261110T000000Z
+DTSTART;TZID=America/New_York:20271102T164700
+DTEND;TZID=America/New_York:20271102T184700
+SUMMARY:Highest tides of the month near Solomons Island MD (27% chance of
+  flooding)
+DESCRIPTION:Predicted high tide 1.50 ft MLLW at 5:47 PM at NOAA gauge Sol
+ omons Island MD (8577330). Water there has been running about 0.70 ft ab
+ ove predictions. Flood level used 2.5 ft MLLW. Check the VIMS Tidewatch 
+ 36-hour forecast (MLLW) before you go: https://www.vims.edu/bayinfo/tide
+ watch/locations/noaa/slim/ . Map flooding with the Sea Level Rise app fo
+ r Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-SLIM-20271103@vims.edu
+DTSTAMP:20261110T000000Z
+DTSTART;TZID=America/New_York:20271103T173700
+DTEND;TZID=America/New_York:20271103T193700
+SUMMARY:Highest tides of the month near Solomons Island MD (23% chance of
+  flooding)
+DESCRIPTION:Predicted high tide 1.43 ft MLLW at 6:37 PM at NOAA gauge Sol
+ omons Island MD (8577330). Water there has been running about 0.70 ft ab
+ ove predictions. Flood level used 2.5 ft MLLW. Check the VIMS Tidewatch 
+ 36-hour forecast (MLLW) before you go: https://www.vims.edu/bayinfo/tide
+ watch/locations/noaa/slim/ . Map flooding with the Sea Level Rise app fo
+ r Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-SLIM-20271213@vims.edu
+DTSTAMP:20261110T000000Z
+DTSTART;TZID=America/New_York:20271213T123500
+DTEND;TZID=America/New_York:20271213T143500
+SUMMARY:Highest tides of the month near Solomons Island MD (12% chance of
+  flooding)
+DESCRIPTION:Predicted high tide 1.20 ft MLLW at 1:35 PM at NOAA gauge Sol
+ omons Island MD (8577330). Water there has been running about 0.70 ft ab
+ ove predictions. Flood level used 2.5 ft MLLW. Check the VIMS Tidewatch 
+ 36-hour forecast (MLLW) before you go: https://www.vims.edu/bayinfo/tide
+ watch/locations/noaa/slim/ . Map flooding with the Sea Level Rise app fo
+ r Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-SLIM-20271214@vims.edu
+DTSTAMP:20261110T000000Z
+DTSTART;TZID=America/New_York:20271214T132500
+DTEND;TZID=America/New_York:20271214T152500
+SUMMARY:Highest tides of the month near Solomons Island MD (13% chance of
+  flooding)
+DESCRIPTION:Predicted high tide 1.21 ft MLLW at 2:25 PM at NOAA gauge Sol
+ omons Island MD (8577330). Water there has been running about 0.70 ft ab
+ ove predictions. Flood level used 2.5 ft MLLW. Check the VIMS Tidewatch 
+ 36-hour forecast (MLLW) before you go: https://www.vims.edu/bayinfo/tide
+ watch/locations/noaa/slim/ . Map flooding with the Sea Level Rise app fo
+ r Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-SLIM-20271215@vims.edu
+DTSTAMP:20261110T000000Z
+DTSTART;TZID=America/New_York:20271215T141700
+DTEND;TZID=America/New_York:20271215T161700
+SUMMARY:Highest tides of the month near Solomons Island MD (12% chance of
+  flooding)
+DESCRIPTION:Predicted high tide 1.20 ft MLLW at 3:17 PM at NOAA gauge Sol
+ omons Island MD (8577330). Water there has been running about 0.70 ft ab
+ ove predictions. Flood level used 2.5 ft MLLW. Check the VIMS Tidewatch 
+ 36-hour forecast (MLLW) before you go: https://www.vims.edu/bayinfo/tide
+ watch/locations/noaa/slim/ . Map flooding with the Sea Level Rise app fo
+ r Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-SLIM-weekend@vims.edu
+DTSTAMP:20261110T000000Z
+DTSTART;VALUE=DATE:20271001
+DTEND;VALUE=DATE:20271004
+SUMMARY:Catch the King 2027 flood mapping weekend
+DESCRIPTION:Map the king tide with the Sea Level Rise app: https://www.vi
+ ms.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

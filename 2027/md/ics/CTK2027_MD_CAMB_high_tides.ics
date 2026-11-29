@@ -1,0 +1,1986 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//VIMS CCRM//Maryland Tidal Flooding Calendar 2027//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:2027 high tides (MD) - Cambridge
+X-WR-TIMEZONE:America/New_York
+REFRESH-INTERVAL;VALUE=DURATION:P7D
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:ctk2027-md-CAMB-20270121@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270121T135500
+DTEND;TZID=America/New_York:20270121T155500
+SUMMARY:Highest tides of the month near Cambridge (10% chance of flooding)
+DESCRIPTION:Predicted high tide 1.70 ft MLLW at 2:55 PM at NOAA gauge Cam
+ bridge (8571892). Water there has been running about 0.62 ft above predi
+ ctions. Flood level used 3.0 ft MLLW. Check the National Weather Service
+  water level forecast for Cambridge before you go: https://water.noaa.go
+ v/gauges/camm2 . Map flooding with the Sea Level Rise app for Catch the 
+ King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-md-CAMB-20270122@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270122T144900
+DTEND;TZID=America/New_York:20270122T164900
+SUMMARY:Highest tides of the month near Cambridge (10% chance of flooding)
+DESCRIPTION:Predicted high tide 1.72 ft MLLW at 3:49 PM at NOAA gauge Cam
+ bridge (8571892). Water there has been running about 0.62 ft above predi
+ ctions. Flood level used 3.0 ft MLLW. Check the National Weather Service
+  water level forecast for Cambridge before you go: https://water.noaa.go
+ v/gauges/camm2 . Map flooding with the Sea Level Rise app for Catch the 
+ King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-md-CAMB-20270123@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270123T154000
+DTEND;TZID=America/New_York:20270123T174000
+SUMMARY:Highest tides of the month near Cambridge (9% chance of flooding)
+DESCRIPTION:Predicted high tide 1.69 ft MLLW at 4:40 PM at NOAA gauge Cam
+ bridge (8571892). Water there has been running about 0.62 ft above predi
+ ctions. Flood level used 3.0 ft MLLW. Check the National Weather Service
+  water level forecast for Cambridge before you go: https://water.noaa.go
+ v/gauges/camm2 . Map flooding with the Sea Level Rise app for Catch the 
+ King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-md-CAMB-20270222@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270222T160400
+DTEND;TZID=America/New_York:20270222T180400
+SUMMARY:Highest tides of the month near Cambridge (10% chance of flooding)
+DESCRIPTION:Predicted high tide 1.59 ft MLLW at 5:04 PM at NOAA gauge Cam
+ bridge (8571892). Water there has been running about 0.62 ft above predi
+ ctions. Flood level used 3.0 ft MLLW. Check the National Weather Service
+  water level forecast for Cambridge before you go: https://water.noaa.go
+ v/gauges/camm2 . Map flooding with the Sea Level Rise app for Catch the 
+ King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-md-CAMB-20270223@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270223T042600
+DTEND;TZID=America/New_York:20270223T062600
+SUMMARY:Highest tides of the month near Cambridge (11% chance of flooding)
+DESCRIPTION:Predicted high tide 1.75 ft MLLW at 5:26 AM at NOAA gauge Cam
+ bridge (8571892). Water there has been running about 0.62 ft above predi
+ ctions. Flood level used 3.0 ft MLLW. Check the National Weather Service
+  water level forecast for Cambridge before you go: https://water.noaa.go
+ v/gauges/camm2 . Map flooding with the Sea Level Rise app for Catch the 
+ King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-md-CAMB-20270224@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270224T051600
+DTEND;TZID=America/New_York:20270224T071600
+SUMMARY:Highest tides of the month near Cambridge (11% chance of flooding)
+DESCRIPTION:Predicted high tide 1.73 ft MLLW at 6:16 AM at NOAA gauge Cam
+ bridge (8571892). Water there has been running about 0.62 ft above predi
+ ctions. Flood level used 3.0 ft MLLW. Check the National Weather Service
+  water level forecast for Cambridge before you go: https://water.noaa.go
+ v/gauges/camm2 . Map flooding with the Sea Level Rise app for Catch the 
+ King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-md-CAMB-20270323@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270323T041800
+DTEND;TZID=America/New_York:20270323T061800
+SUMMARY:Highest tides of the month near Cambridge (23% chance of flooding)
+DESCRIPTION:Predicted high tide 2.02 ft MLLW at 5:18 AM at NOAA gauge Cam
+ bridge (8571892). Water there has been running about 0.62 ft above predi
+ ctions. Flood level used 3.0 ft MLLW. Check the National Weather Service
+  water level forecast for Cambridge before you go: https://water.noaa.go
+ v/gauges/camm2 . Map flooding with the Sea Level Rise app for Catch the 
+ King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-md-CAMB-20270324@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270324T050400
+DTEND;TZID=America/New_York:20270324T070400
+SUMMARY:Highest tides of the month near Cambridge (23% chance of flooding)
+DESCRIPTION:Predicted high tide 2.01 ft MLLW at 6:04 AM at NOAA gauge Cam
+ bridge (8571892). Water there has been running about 0.62 ft above predi
+ ctions. Flood level used 3.0 ft MLLW. Check the National Weather Service
+  water level forecast for Cambridge before you go: https://water.noaa.go
+ v/gauges/camm2 . Map flooding with the Sea Level Rise app for Catch the 
+ King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-md-CAMB-20270325@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270325T054800
+DTEND;TZID=America/New_York:20270325T074800
+SUMMARY:Highest tides of the month near Cambridge (20% chance of flooding)
+DESCRIPTION:Predicted high tide 1.96 ft MLLW at 6:48 AM at NOAA gauge Cam
+ bridge (8571892). Water there has been running about 0.62 ft above predi
+ ctions. Flood level used 3.0 ft MLLW. Check the National Weather Service
+  water level forecast for Cambridge before you go: https://water.noaa.go
+ v/gauges/camm2 . Map flooding with the Sea Level Rise app for Catch the 
+ King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-md-CAMB-20270420@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270420T031400
+DTEND;TZID=America/New_York:20270420T051400
+SUMMARY:Amplified tide near Cambridge (37% chance of flooding)
+DESCRIPTION:Predicted high tide 2.21 ft MLLW at 4:14 AM at NOAA gauge Cam
+ bridge (8571892). Water there has been running about 0.62 ft above predi
+ ctions. Flood level used 3.0 ft MLLW. Check the National Weather Service
+  water level forecast for Cambridge before you go: https://water.noaa.go
+ v/gauges/camm2 . Map flooding with the Sea Level Rise app for Catch the 
+ King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-md-CAMB-20270421@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270421T035800
+DTEND;TZID=America/New_York:20270421T055800
+SUMMARY:Amplified tide near Cambridge (38% chance of flooding)
+DESCRIPTION:Predicted high tide 2.22 ft MLLW at 4:58 AM at NOAA gauge Cam
+ bridge (8571892). Water there has been running about 0.62 ft above predi
+ ctions. Flood level used 3.0 ft MLLW. Check the National Weather Service
+  water level forecast for Cambridge before you go: https://water.noaa.go
+ v/gauges/camm2 . Map flooding with the Sea Level Rise app for Catch the 
+ King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-md-CAMB-20270422@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270422T044000
+DTEND;TZID=America/New_York:20270422T064000
+SUMMARY:Amplified tide near Cambridge (35% chance of flooding)
+DESCRIPTION:Predicted high tide 2.19 ft MLLW at 5:40 AM at NOAA gauge Cam
+ bridge (8571892). Water there has been running about 0.62 ft above predi
+ ctions. Flood level used 3.0 ft MLLW. Check the National Weather Service
+  water level forecast for Cambridge before you go: https://water.noaa.go
+ v/gauges/camm2 . Map flooding with the Sea Level Rise app for Catch the 
+ King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-md-CAMB-20270505@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270505T024200
+DTEND;TZID=America/New_York:20270505T044200
+SUMMARY:Amplified tide near Cambridge (34% chance of flooding)
+DESCRIPTION:Predicted high tide 2.17 ft MLLW at 3:42 AM at NOAA gauge Cam
+ bridge (8571892). Water there has been running about 0.62 ft above predi
+ ctions. Flood level used 3.0 ft MLLW. Check the National Weather Service
+  water level forecast for Cambridge before you go: https://water.noaa.go
+ v/gauges/camm2 . Map flooding with the Sea Level Rise app for Catch the 
+ King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-md-CAMB-20270506@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270506T032300
+DTEND;TZID=America/New_York:20270506T052300
+SUMMARY:Amplified tide near Cambridge (40% chance of flooding)
+DESCRIPTION:Predicted high tide 2.24 ft MLLW at 4:23 AM at NOAA gauge Cam
+ bridge (8571892). Water there has been running about 0.62 ft above predi
+ ctions. Flood level used 3.0 ft MLLW. Check the National Weather Service
+  water level forecast for Cambridge before you go: https://water.noaa.go
+ v/gauges/camm2 . Map flooding with the Sea Level Rise app for Catch the 
+ King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-md-CAMB-20270507@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270507T040600
+DTEND;TZID=America/New_York:20270507T060600
+SUMMARY:Amplified tide near Cambridge (44% chance of flooding)
+DESCRIPTION:Predicted high tide 2.29 ft MLLW at 5:06 AM at NOAA gauge Cam
+ bridge (8571892). Water there has been running about 0.62 ft above predi
+ ctions. Flood level used 3.0 ft MLLW. Check the National Weather Service
+  water level forecast for Cambridge before you go: https://water.noaa.go
+ v/gauges/camm2 . Map flooding with the Sea Level Rise app for Catch the 
+ King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-md-CAMB-20270508@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270508T045200
+DTEND;TZID=America/New_York:20270508T065200
+SUMMARY:Amplified tide near Cambridge (45% chance of flooding)
+DESCRIPTION:Predicted high tide 2.29 ft MLLW at 5:52 AM at NOAA gauge Cam
+ bridge (8571892). Water there has been running about 0.62 ft above predi
+ ctions. Flood level used 3.0 ft MLLW. Check the National Weather Service
+  water level forecast for Cambridge before you go: https://water.noaa.go
+ v/gauges/camm2 . Map flooding with the Sea Level Rise app for Catch the 
+ King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-md-CAMB-20270509@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270509T054100
+DTEND;TZID=America/New_York:20270509T074100
+SUMMARY:Amplified tide near Cambridge (42% chance of flooding)
+DESCRIPTION:Predicted high tide 2.27 ft MLLW at 6:41 AM at NOAA gauge Cam
+ bridge (8571892). Water there has been running about 0.62 ft above predi
+ ctions. Flood level used 3.0 ft MLLW. Check the National Weather Service
+  water level forecast for Cambridge before you go: https://water.noaa.go
+ v/gauges/camm2 . Map flooding with the Sea Level Rise app for Catch the 
+ King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-md-CAMB-20270510@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270510T063400
+DTEND;TZID=America/New_York:20270510T083400
+SUMMARY:Amplified tide near Cambridge (37% chance of flooding)
+DESCRIPTION:Predicted high tide 2.20 ft MLLW at 7:34 AM at NOAA gauge Cam
+ bridge (8571892). Water there has been running about 0.62 ft above predi
+ ctions. Flood level used 3.0 ft MLLW. Check the National Weather Service
+  water level forecast for Cambridge before you go: https://water.noaa.go
+ v/gauges/camm2 . Map flooding with the Sea Level Rise app for Catch the 
+ King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-md-CAMB-20270517@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270517T012300
+DTEND;TZID=America/New_York:20270517T032300
+SUMMARY:Amplified tide near Cambridge (36% chance of flooding)
+DESCRIPTION:Predicted high tide 2.20 ft MLLW at 2:23 AM at NOAA gauge Cam
+ bridge (8571892). Water there has been running about 0.62 ft above predi
+ ctions. Flood level used 3.0 ft MLLW. Check the National Weather Service
+  water level forecast for Cambridge before you go: https://water.noaa.go
+ v/gauges/camm2 . Map flooding with the Sea Level Rise app for Catch the 
+ King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-md-CAMB-20270518@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270518T021100
+DTEND;TZID=America/New_York:20270518T041100
+SUMMARY:Amplified tide near Cambridge (42% chance of flooding)
+DESCRIPTION:Predicted high tide 2.27 ft MLLW at 3:11 AM at NOAA gauge Cam
+ bridge (8571892). Water there has been running about 0.62 ft above predi
+ ctions. Flood level used 3.0 ft MLLW. Check the National Weather Service
+  water level forecast for Cambridge before you go: https://water.noaa.go
+ v/gauges/camm2 . Map flooding with the Sea Level Rise app for Catch the 
+ King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-md-CAMB-20270519@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270519T025600
+DTEND;TZID=America/New_York:20270519T045600
+SUMMARY:Amplified tide near Cambridge (44% chance of flooding)
+DESCRIPTION:Predicted high tide 2.29 ft MLLW at 3:56 AM at NOAA gauge Cam
+ bridge (8571892). Water there has been running about 0.62 ft above predi
+ ctions. Flood level used 3.0 ft MLLW. Check the National Weather Service
+  water level forecast for Cambridge before you go: https://water.noaa.go
+ v/gauges/camm2 . Map flooding with the Sea Level Rise app for Catch the 
+ King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-md-CAMB-20270520@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270520T033800
+DTEND;TZID=America/New_York:20270520T053800
+SUMMARY:Amplified tide near Cambridge (42% chance of flooding)
+DESCRIPTION:Predicted high tide 2.27 ft MLLW at 4:38 AM at NOAA gauge Cam
+ bridge (8571892). Water there has been running about 0.62 ft above predi
+ ctions. Flood level used 3.0 ft MLLW. Check the National Weather Service
+  water level forecast for Cambridge before you go: https://water.noaa.go
+ v/gauges/camm2 . Map flooding with the Sea Level Rise app for Catch the 
+ King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-md-CAMB-20270521@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270521T041800
+DTEND;TZID=America/New_York:20270521T061800
+SUMMARY:Amplified tide near Cambridge (38% chance of flooding)
+DESCRIPTION:Predicted high tide 2.23 ft MLLW at 5:18 AM at NOAA gauge Cam
+ bridge (8571892). Water there has been running about 0.62 ft above predi
+ ctions. Flood level used 3.0 ft MLLW. Check the National Weather Service
+  water level forecast for Cambridge before you go: https://water.noaa.go
+ v/gauges/camm2 . Map flooding with the Sea Level Rise app for Catch the 
+ King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-md-CAMB-20270522@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270522T045700
+DTEND;TZID=America/New_York:20270522T065700
+SUMMARY:Amplified tide near Cambridge (35% chance of flooding)
+DESCRIPTION:Predicted high tide 2.18 ft MLLW at 5:57 AM at NOAA gauge Cam
+ bridge (8571892). Water there has been running about 0.62 ft above predi
+ ctions. Flood level used 3.0 ft MLLW. Check the National Weather Service
+  water level forecast for Cambridge before you go: https://water.noaa.go
+ v/gauges/camm2 . Map flooding with the Sea Level Rise app for Catch the 
+ King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-md-CAMB-20270602@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270602T012800
+DTEND;TZID=America/New_York:20270602T032800
+SUMMARY:Amplified tide near Cambridge (36% chance of flooding)
+DESCRIPTION:Predicted high tide 2.19 ft MLLW at 2:28 AM at NOAA gauge Cam
+ bridge (8571892). Water there has been running about 0.62 ft above predi
+ ctions. Flood level used 3.0 ft MLLW. Check the National Weather Service
+  water level forecast for Cambridge before you go: https://water.noaa.go
+ v/gauges/camm2 . Map flooding with the Sea Level Rise app for Catch the 
+ King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-md-CAMB-20270603@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270603T021300
+DTEND;TZID=America/New_York:20270603T041300
+SUMMARY:Amplified tide near Cambridge (44% chance of flooding)
+DESCRIPTION:Predicted high tide 2.29 ft MLLW at 3:13 AM at NOAA gauge Cam
+ bridge (8571892). Water there has been running about 0.62 ft above predi
+ ctions. Flood level used 3.0 ft MLLW. Check the National Weather Service
+  water level forecast for Cambridge before you go: https://water.noaa.go
+ v/gauges/camm2 . Map flooding with the Sea Level Rise app for Catch the 
+ King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-md-CAMB-20270604@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270604T030000
+DTEND;TZID=America/New_York:20270604T050000
+SUMMARY:King tide near Cambridge (50% chance of flooding)
+DESCRIPTION:Predicted high tide 2.35 ft MLLW at 4:00 AM at NOAA gauge Cam
+ bridge (8571892). Water there has been running about 0.62 ft above predi
+ ctions. Flood level used 3.0 ft MLLW. Check the National Weather Service
+  water level forecast for Cambridge before you go: https://water.noaa.go
+ v/gauges/camm2 . Map flooding with the Sea Level Rise app for Catch the 
+ King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-md-CAMB-20270605@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270605T034800
+DTEND;TZID=America/New_York:20270605T054800
+SUMMARY:King tide near Cambridge (53% chance of flooding)
+DESCRIPTION:Predicted high tide 2.39 ft MLLW at 4:48 AM at NOAA gauge Cam
+ bridge (8571892). Water there has been running about 0.62 ft above predi
+ ctions. Flood level used 3.0 ft MLLW. Check the National Weather Service
+  water level forecast for Cambridge before you go: https://water.noaa.go
+ v/gauges/camm2 . Map flooding with the Sea Level Rise app for Catch the 
+ King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-md-CAMB-20270606@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270606T043800
+DTEND;TZID=America/New_York:20270606T063800
+SUMMARY:King tide near Cambridge (53% chance of flooding)
+DESCRIPTION:Predicted high tide 2.39 ft MLLW at 5:38 AM at NOAA gauge Cam
+ bridge (8571892). Water there has been running about 0.62 ft above predi
+ ctions. Flood level used 3.0 ft MLLW. Check the National Weather Service
+  water level forecast for Cambridge before you go: https://water.noaa.go
+ v/gauges/camm2 . Map flooding with the Sea Level Rise app for Catch the 
+ King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-md-CAMB-20270607@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270607T053000
+DTEND;TZID=America/New_York:20270607T073000
+SUMMARY:King tide near Cambridge (49% chance of flooding)
+DESCRIPTION:Predicted high tide 2.35 ft MLLW at 6:30 AM at NOAA gauge Cam
+ bridge (8571892). Water there has been running about 0.62 ft above predi
+ ctions. Flood level used 3.0 ft MLLW. Check the National Weather Service
+  water level forecast for Cambridge before you go: https://water.noaa.go
+ v/gauges/camm2 . Map flooding with the Sea Level Rise app for Catch the 
+ King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-md-CAMB-20270608@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270608T062400
+DTEND;TZID=America/New_York:20270608T082400
+SUMMARY:Amplified tide near Cambridge (43% chance of flooding)
+DESCRIPTION:Predicted high tide 2.28 ft MLLW at 7:24 AM at NOAA gauge Cam
+ bridge (8571892). Water there has been running about 0.62 ft above predi
+ ctions. Flood level used 3.0 ft MLLW. Check the National Weather Service
+  water level forecast for Cambridge before you go: https://water.noaa.go
+ v/gauges/camm2 . Map flooding with the Sea Level Rise app for Catch the 
+ King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-md-CAMB-20270609@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270609T071800
+DTEND;TZID=America/New_York:20270609T091800
+SUMMARY:Amplified tide near Cambridge (35% chance of flooding)
+DESCRIPTION:Predicted high tide 2.18 ft MLLW at 8:18 AM at NOAA gauge Cam
+ bridge (8571892). Water there has been running about 0.62 ft above predi
+ ctions. Flood level used 3.0 ft MLLW. Check the National Weather Service
+  water level forecast for Cambridge before you go: https://water.noaa.go
+ v/gauges/camm2 . Map flooding with the Sea Level Rise app for Catch the 
+ King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-md-CAMB-20270614@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270614T001200
+DTEND;TZID=America/New_York:20270614T021200
+SUMMARY:Amplified tide near Cambridge (35% chance of flooding)
+DESCRIPTION:Predicted high tide 2.18 ft MLLW at 1:12 AM at NOAA gauge Cam
+ bridge (8571892). Water there has been running about 0.62 ft above predi
+ ctions. Flood level used 3.0 ft MLLW. Check the National Weather Service
+  water level forecast for Cambridge before you go: https://water.noaa.go
+ v/gauges/camm2 . Map flooding with the Sea Level Rise app for Catch the 
+ King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-md-CAMB-20270615@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270615T010500
+DTEND;TZID=America/New_York:20270615T030500
+SUMMARY:Amplified tide near Cambridge (39% chance of flooding)
+DESCRIPTION:Predicted high tide 2.23 ft MLLW at 2:05 AM at NOAA gauge Cam
+ bridge (8571892). Water there has been running about 0.62 ft above predi
+ ctions. Flood level used 3.0 ft MLLW. Check the National Weather Service
+  water level forecast for Cambridge before you go: https://water.noaa.go
+ v/gauges/camm2 . Map flooding with the Sea Level Rise app for Catch the 
+ King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-md-CAMB-20270616@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270616T015400
+DTEND;TZID=America/New_York:20270616T035400
+SUMMARY:Amplified tide near Cambridge (41% chance of flooding)
+DESCRIPTION:Predicted high tide 2.25 ft MLLW at 2:54 AM at NOAA gauge Cam
+ bridge (8571892). Water there has been running about 0.62 ft above predi
+ ctions. Flood level used 3.0 ft MLLW. Check the National Weather Service
+  water level forecast for Cambridge before you go: https://water.noaa.go
+ v/gauges/camm2 . Map flooding with the Sea Level Rise app for Catch the 
+ King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-md-CAMB-20270617@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270617T023700
+DTEND;TZID=America/New_York:20270617T043700
+SUMMARY:Amplified tide near Cambridge (40% chance of flooding)
+DESCRIPTION:Predicted high tide 2.25 ft MLLW at 3:37 AM at NOAA gauge Cam
+ bridge (8571892). Water there has been running about 0.62 ft above predi
+ ctions. Flood level used 3.0 ft MLLW. Check the National Weather Service
+  water level forecast for Cambridge before you go: https://water.noaa.go
+ v/gauges/camm2 . Map flooding with the Sea Level Rise app for Catch the 
+ King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-md-CAMB-20270618@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270618T031800
+DTEND;TZID=America/New_York:20270618T051800
+SUMMARY:Amplified tide near Cambridge (39% chance of flooding)
+DESCRIPTION:Predicted high tide 2.23 ft MLLW at 4:18 AM at NOAA gauge Cam
+ bridge (8571892). Water there has been running about 0.62 ft above predi
+ ctions. Flood level used 3.0 ft MLLW. Check the National Weather Service
+  water level forecast for Cambridge before you go: https://water.noaa.go
+ v/gauges/camm2 . Map flooding with the Sea Level Rise app for Catch the 
+ King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-md-CAMB-20270619@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270619T035700
+DTEND;TZID=America/New_York:20270619T055700
+SUMMARY:Amplified tide near Cambridge (37% chance of flooding)
+DESCRIPTION:Predicted high tide 2.21 ft MLLW at 4:57 AM at NOAA gauge Cam
+ bridge (8571892). Water there has been running about 0.62 ft above predi
+ ctions. Flood level used 3.0 ft MLLW. Check the National Weather Service
+  water level forecast for Cambridge before you go: https://water.noaa.go
+ v/gauges/camm2 . Map flooding with the Sea Level Rise app for Catch the 
+ King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-md-CAMB-20270620@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270620T043500
+DTEND;TZID=America/New_York:20270620T063500
+SUMMARY:Amplified tide near Cambridge (36% chance of flooding)
+DESCRIPTION:Predicted high tide 2.19 ft MLLW at 5:35 AM at NOAA gauge Cam
+ bridge (8571892). Water there has been running about 0.62 ft above predi
+ ctions. Flood level used 3.0 ft MLLW. Check the National Weather Service
+  water level forecast for Cambridge before you go: https://water.noaa.go
+ v/gauges/camm2 . Map flooding with the Sea Level Rise app for Catch the 
+ King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-md-CAMB-20270621@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270621T051300
+DTEND;TZID=America/New_York:20270621T071300
+SUMMARY:Amplified tide near Cambridge (35% chance of flooding)
+DESCRIPTION:Predicted high tide 2.17 ft MLLW at 6:13 AM at NOAA gauge Cam
+ bridge (8571892). Water there has been running about 0.62 ft above predi
+ ctions. Flood level used 3.0 ft MLLW. Check the National Weather Service
+  water level forecast for Cambridge before you go: https://water.noaa.go
+ v/gauges/camm2 . Map flooding with the Sea Level Rise app for Catch the 
+ King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-md-CAMB-20270701@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270701T005700
+DTEND;TZID=America/New_York:20270701T025700
+SUMMARY:Amplified tide near Cambridge (40% chance of flooding)
+DESCRIPTION:Predicted high tide 2.24 ft MLLW at 1:57 AM at NOAA gauge Cam
+ bridge (8571892). Water there has been running about 0.62 ft above predi
+ ctions. Flood level used 3.0 ft MLLW. Check the National Weather Service
+  water level forecast for Cambridge before you go: https://water.noaa.go
+ v/gauges/camm2 . Map flooding with the Sea Level Rise app for Catch the 
+ King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-md-CAMB-20270702@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270702T014900
+DTEND;TZID=America/New_York:20270702T034900
+SUMMARY:Amplified tide near Cambridge (48% chance of flooding)
+DESCRIPTION:Predicted high tide 2.33 ft MLLW at 2:49 AM at NOAA gauge Cam
+ bridge (8571892). Water there has been running about 0.62 ft above predi
+ ctions. Flood level used 3.0 ft MLLW. Check the National Weather Service
+  water level forecast for Cambridge before you go: https://water.noaa.go
+ v/gauges/camm2 . Map flooding with the Sea Level Rise app for Catch the 
+ King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-md-CAMB-20270703@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270703T024100
+DTEND;TZID=America/New_York:20270703T044100
+SUMMARY:King tide near Cambridge (54% chance of flooding)
+DESCRIPTION:Predicted high tide 2.40 ft MLLW at 3:41 AM at NOAA gauge Cam
+ bridge (8571892). Water there has been running about 0.62 ft above predi
+ ctions. Flood level used 3.0 ft MLLW. Check the National Weather Service
+  water level forecast for Cambridge before you go: https://water.noaa.go
+ v/gauges/camm2 . Map flooding with the Sea Level Rise app for Catch the 
+ King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-md-CAMB-20270704@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270704T033300
+DTEND;TZID=America/New_York:20270704T053300
+SUMMARY:King tide near Cambridge (57% chance of flooding)
+DESCRIPTION:Predicted high tide 2.43 ft MLLW at 4:33 AM at NOAA gauge Cam
+ bridge (8571892). Water there has been running about 0.62 ft above predi
+ ctions. Flood level used 3.0 ft MLLW. Check the National Weather Service
+  water level forecast for Cambridge before you go: https://water.noaa.go
+ v/gauges/camm2 . Map flooding with the Sea Level Rise app for Catch the 
+ King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-md-CAMB-20270705@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270705T042500
+DTEND;TZID=America/New_York:20270705T062500
+SUMMARY:King tide near Cambridge (57% chance of flooding)
+DESCRIPTION:Predicted high tide 2.43 ft MLLW at 5:25 AM at NOAA gauge Cam
+ bridge (8571892). Water there has been running about 0.62 ft above predi
+ ctions. Flood level used 3.0 ft MLLW. Check the National Weather Service
+  water level forecast for Cambridge before you go: https://water.noaa.go
+ v/gauges/camm2 . Map flooding with the Sea Level Rise app for Catch the 
+ King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-md-CAMB-20270706@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270706T051700
+DTEND;TZID=America/New_York:20270706T071700
+SUMMARY:King tide near Cambridge (53% chance of flooding)
+DESCRIPTION:Predicted high tide 2.39 ft MLLW at 6:17 AM at NOAA gauge Cam
+ bridge (8571892). Water there has been running about 0.62 ft above predi
+ ctions. Flood level used 3.0 ft MLLW. Check the National Weather Service
+  water level forecast for Cambridge before you go: https://water.noaa.go
+ v/gauges/camm2 . Map flooding with the Sea Level Rise app for Catch the 
+ King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-md-CAMB-20270707@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270707T060800
+DTEND;TZID=America/New_York:20270707T080800
+SUMMARY:Amplified tide near Cambridge (46% chance of flooding)
+DESCRIPTION:Predicted high tide 2.31 ft MLLW at 7:08 AM at NOAA gauge Cam
+ bridge (8571892). Water there has been running about 0.62 ft above predi
+ ctions. Flood level used 3.0 ft MLLW. Check the National Weather Service
+  water level forecast for Cambridge before you go: https://water.noaa.go
+ v/gauges/camm2 . Map flooding with the Sea Level Rise app for Catch the 
+ King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-md-CAMB-20270708@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270708T065900
+DTEND;TZID=America/New_York:20270708T085900
+SUMMARY:Amplified tide near Cambridge (36% chance of flooding)
+DESCRIPTION:Predicted high tide 2.20 ft MLLW at 7:59 AM at NOAA gauge Cam
+ bridge (8571892). Water there has been running about 0.62 ft above predi
+ ctions. Flood level used 3.0 ft MLLW. Check the National Weather Service
+  water level forecast for Cambridge before you go: https://water.noaa.go
+ v/gauges/camm2 . Map flooding with the Sea Level Rise app for Catch the 
+ King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-md-CAMB-20270711@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270711T225100
+DTEND;TZID=America/New_York:20270712T005100
+SUMMARY:Amplified tide near Cambridge (33% chance of flooding)
+DESCRIPTION:Predicted high tide 2.15 ft MLLW at 11:51 PM at NOAA gauge Ca
+ mbridge (8571892). Water there has been running about 0.62 ft above pred
+ ictions. Flood level used 3.0 ft MLLW. Check the National Weather Servic
+ e water level forecast for Cambridge before you go: https://water.noaa.g
+ ov/gauges/camm2 . Map flooding with the Sea Level Rise app for Catch the
+  King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-md-CAMB-20270713@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270712T235100
+DTEND;TZID=America/New_York:20270713T015100
+SUMMARY:Amplified tide near Cambridge (35% chance of flooding)
+DESCRIPTION:Predicted high tide 2.17 ft MLLW at 12:51 AM at NOAA gauge Ca
+ mbridge (8571892). Water there has been running about 0.62 ft above pred
+ ictions. Flood level used 3.0 ft MLLW. Check the National Weather Servic
+ e water level forecast for Cambridge before you go: https://water.noaa.g
+ ov/gauges/camm2 . Map flooding with the Sea Level Rise app for Catch the
+  King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-md-CAMB-20270714@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270714T004500
+DTEND;TZID=America/New_York:20270714T024500
+SUMMARY:Amplified tide near Cambridge (36% chance of flooding)
+DESCRIPTION:Predicted high tide 2.19 ft MLLW at 1:45 AM at NOAA gauge Cam
+ bridge (8571892). Water there has been running about 0.62 ft above predi
+ ctions. Flood level used 3.0 ft MLLW. Check the National Weather Service
+  water level forecast for Cambridge before you go: https://water.noaa.go
+ v/gauges/camm2 . Map flooding with the Sea Level Rise app for Catch the 
+ King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-md-CAMB-20270715@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270715T013400
+DTEND;TZID=America/New_York:20270715T033400
+SUMMARY:Amplified tide near Cambridge (36% chance of flooding)
+DESCRIPTION:Predicted high tide 2.20 ft MLLW at 2:34 AM at NOAA gauge Cam
+ bridge (8571892). Water there has been running about 0.62 ft above predi
+ ctions. Flood level used 3.0 ft MLLW. Check the National Weather Service
+  water level forecast for Cambridge before you go: https://water.noaa.go
+ v/gauges/camm2 . Map flooding with the Sea Level Rise app for Catch the 
+ King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-md-CAMB-20270716@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270716T021800
+DTEND;TZID=America/New_York:20270716T041800
+SUMMARY:Amplified tide near Cambridge (37% chance of flooding)
+DESCRIPTION:Predicted high tide 2.20 ft MLLW at 3:18 AM at NOAA gauge Cam
+ bridge (8571892). Water there has been running about 0.62 ft above predi
+ ctions. Flood level used 3.0 ft MLLW. Check the National Weather Service
+  water level forecast for Cambridge before you go: https://water.noaa.go
+ v/gauges/camm2 . Map flooding with the Sea Level Rise app for Catch the 
+ King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-md-CAMB-20270717@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270717T025900
+DTEND;TZID=America/New_York:20270717T045900
+SUMMARY:Amplified tide near Cambridge (37% chance of flooding)
+DESCRIPTION:Predicted high tide 2.21 ft MLLW at 3:59 AM at NOAA gauge Cam
+ bridge (8571892). Water there has been running about 0.62 ft above predi
+ ctions. Flood level used 3.0 ft MLLW. Check the National Weather Service
+  water level forecast for Cambridge before you go: https://water.noaa.go
+ v/gauges/camm2 . Map flooding with the Sea Level Rise app for Catch the 
+ King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-md-CAMB-20270718@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270718T033700
+DTEND;TZID=America/New_York:20270718T053700
+SUMMARY:Amplified tide near Cambridge (38% chance of flooding)
+DESCRIPTION:Predicted high tide 2.23 ft MLLW at 4:37 AM at NOAA gauge Cam
+ bridge (8571892). Water there has been running about 0.62 ft above predi
+ ctions. Flood level used 3.0 ft MLLW. Check the National Weather Service
+  water level forecast for Cambridge before you go: https://water.noaa.go
+ v/gauges/camm2 . Map flooding with the Sea Level Rise app for Catch the 
+ King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-md-CAMB-20270719@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270719T041300
+DTEND;TZID=America/New_York:20270719T061300
+SUMMARY:Amplified tide near Cambridge (39% chance of flooding)
+DESCRIPTION:Predicted high tide 2.23 ft MLLW at 5:13 AM at NOAA gauge Cam
+ bridge (8571892). Water there has been running about 0.62 ft above predi
+ ctions. Flood level used 3.0 ft MLLW. Check the National Weather Service
+  water level forecast for Cambridge before you go: https://water.noaa.go
+ v/gauges/camm2 . Map flooding with the Sea Level Rise app for Catch the 
+ King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-md-CAMB-20270720@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270720T044800
+DTEND;TZID=America/New_York:20270720T064800
+SUMMARY:Amplified tide near Cambridge (39% chance of flooding)
+DESCRIPTION:Predicted high tide 2.23 ft MLLW at 5:48 AM at NOAA gauge Cam
+ bridge (8571892). Water there has been running about 0.62 ft above predi
+ ctions. Flood level used 3.0 ft MLLW. Check the National Weather Service
+  water level forecast for Cambridge before you go: https://water.noaa.go
+ v/gauges/camm2 . Map flooding with the Sea Level Rise app for Catch the 
+ King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-md-CAMB-20270721@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270721T052200
+DTEND;TZID=America/New_York:20270721T072200
+SUMMARY:Amplified tide near Cambridge (37% chance of flooding)
+DESCRIPTION:Predicted high tide 2.21 ft MLLW at 6:22 AM at NOAA gauge Cam
+ bridge (8571892). Water there has been running about 0.62 ft above predi
+ ctions. Flood level used 3.0 ft MLLW. Check the National Weather Service
+  water level forecast for Cambridge before you go: https://water.noaa.go
+ v/gauges/camm2 . Map flooding with the Sea Level Rise app for Catch the 
+ King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-md-CAMB-20270722@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270722T055500
+DTEND;TZID=America/New_York:20270722T075500
+SUMMARY:Amplified tide near Cambridge (34% chance of flooding)
+DESCRIPTION:Predicted high tide 2.17 ft MLLW at 6:55 AM at NOAA gauge Cam
+ bridge (8571892). Water there has been running about 0.62 ft above predi
+ ctions. Flood level used 3.0 ft MLLW. Check the National Weather Service
+  water level forecast for Cambridge before you go: https://water.noaa.go
+ v/gauges/camm2 . Map flooding with the Sea Level Rise app for Catch the 
+ King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-md-CAMB-20270729@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270728T233100
+DTEND;TZID=America/New_York:20270729T013100
+SUMMARY:Amplified tide near Cambridge (36% chance of flooding)
+DESCRIPTION:Predicted high tide 2.20 ft MLLW at 12:31 AM at NOAA gauge Ca
+ mbridge (8571892). Water there has been running about 0.62 ft above pred
+ ictions. Flood level used 3.0 ft MLLW. Check the National Weather Servic
+ e water level forecast for Cambridge before you go: https://water.noaa.g
+ ov/gauges/camm2 . Map flooding with the Sea Level Rise app for Catch the
+  King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-md-CAMB-20270730@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270730T003300
+DTEND;TZID=America/New_York:20270730T023300
+SUMMARY:Amplified tide near Cambridge (43% chance of flooding)
+DESCRIPTION:Predicted high tide 2.28 ft MLLW at 1:33 AM at NOAA gauge Cam
+ bridge (8571892). Water there has been running about 0.62 ft above predi
+ ctions. Flood level used 3.0 ft MLLW. Check the National Weather Service
+  water level forecast for Cambridge before you go: https://water.noaa.go
+ v/gauges/camm2 . Map flooding with the Sea Level Rise app for Catch the 
+ King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-md-CAMB-20270731@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270731T013100
+DTEND;TZID=America/New_York:20270731T033100
+SUMMARY:King tide near Cambridge (51% chance of flooding)
+DESCRIPTION:Predicted high tide 2.37 ft MLLW at 2:31 AM at NOAA gauge Cam
+ bridge (8571892). Water there has been running about 0.62 ft above predi
+ ctions. Flood level used 3.0 ft MLLW. Check the National Weather Service
+  water level forecast for Cambridge before you go: https://water.noaa.go
+ v/gauges/camm2 . Map flooding with the Sea Level Rise app for Catch the 
+ King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-md-CAMB-20270801@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270801T022600
+DTEND;TZID=America/New_York:20270801T042600
+SUMMARY:King tide near Cambridge (57% chance of flooding)
+DESCRIPTION:Predicted high tide 2.44 ft MLLW at 3:26 AM at NOAA gauge Cam
+ bridge (8571892). Water there has been running about 0.62 ft above predi
+ ctions. Flood level used 3.0 ft MLLW. Check the National Weather Service
+  water level forecast for Cambridge before you go: https://water.noaa.go
+ v/gauges/camm2 . Map flooding with the Sea Level Rise app for Catch the 
+ King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-md-CAMB-20270802@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270802T031800
+DTEND;TZID=America/New_York:20270802T051800
+SUMMARY:King tide near Cambridge (60% chance of flooding)
+DESCRIPTION:Predicted high tide 2.47 ft MLLW at 4:18 AM at NOAA gauge Cam
+ bridge (8571892). Water there has been running about 0.62 ft above predi
+ ctions. Flood level used 3.0 ft MLLW. Check the National Weather Service
+  water level forecast for Cambridge before you go: https://water.noaa.go
+ v/gauges/camm2 . Map flooding with the Sea Level Rise app for Catch the 
+ King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-md-CAMB-20270803@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270803T040800
+DTEND;TZID=America/New_York:20270803T060800
+SUMMARY:King tide near Cambridge (60% chance of flooding)
+DESCRIPTION:Predicted high tide 2.46 ft MLLW at 5:08 AM at NOAA gauge Cam
+ bridge (8571892). Water there has been running about 0.62 ft above predi
+ ctions. Flood level used 3.0 ft MLLW. Check the National Weather Service
+  water level forecast for Cambridge before you go: https://water.noaa.go
+ v/gauges/camm2 . Map flooding with the Sea Level Rise app for Catch the 
+ King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-md-CAMB-20270804@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270804T045700
+DTEND;TZID=America/New_York:20270804T065700
+SUMMARY:King tide near Cambridge (55% chance of flooding)
+DESCRIPTION:Predicted high tide 2.41 ft MLLW at 5:57 AM at NOAA gauge Cam
+ bridge (8571892). Water there has been running about 0.62 ft above predi
+ ctions. Flood level used 3.0 ft MLLW. Check the National Weather Service
+  water level forecast for Cambridge before you go: https://water.noaa.go
+ v/gauges/camm2 . Map flooding with the Sea Level Rise app for Catch the 
+ King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-md-CAMB-20270805@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270805T054600
+DTEND;TZID=America/New_York:20270805T074600
+SUMMARY:Amplified tide near Cambridge (47% chance of flooding)
+DESCRIPTION:Predicted high tide 2.32 ft MLLW at 6:46 AM at NOAA gauge Cam
+ bridge (8571892). Water there has been running about 0.62 ft above predi
+ ctions. Flood level used 3.0 ft MLLW. Check the National Weather Service
+  water level forecast for Cambridge before you go: https://water.noaa.go
+ v/gauges/camm2 . Map flooding with the Sea Level Rise app for Catch the 
+ King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-md-CAMB-20270806@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270806T191600
+DTEND;TZID=America/New_York:20270806T211600
+SUMMARY:Amplified tide near Cambridge (39% chance of flooding)
+DESCRIPTION:Predicted high tide 2.23 ft MLLW at 8:16 PM at NOAA gauge Cam
+ bridge (8571892). Water there has been running about 0.62 ft above predi
+ ctions. Flood level used 3.0 ft MLLW. Check the National Weather Service
+  water level forecast for Cambridge before you go: https://water.noaa.go
+ v/gauges/camm2 . Map flooding with the Sea Level Rise app for Catch the 
+ King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-md-CAMB-20270807@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270807T072200
+DTEND;TZID=America/New_York:20270807T092200
+SUMMARY:Amplified tide near Cambridge (38% chance of flooding)
+DESCRIPTION:Predicted high tide 2.08 ft MLLW at 8:22 AM at NOAA gauge Cam
+ bridge (8571892). Water there has been running about 0.62 ft above predi
+ ctions. Flood level used 3.0 ft MLLW. Check the National Weather Service
+  water level forecast for Cambridge before you go: https://water.noaa.go
+ v/gauges/camm2 . Map flooding with the Sea Level Rise app for Catch the 
+ King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-md-CAMB-20270808@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270808T211700
+DTEND;TZID=America/New_York:20270808T231700
+SUMMARY:Amplified tide near Cambridge (36% chance of flooding)
+DESCRIPTION:Predicted high tide 2.20 ft MLLW at 10:17 PM at NOAA gauge Ca
+ mbridge (8571892). Water there has been running about 0.62 ft above pred
+ ictions. Flood level used 3.0 ft MLLW. Check the National Weather Servic
+ e water level forecast for Cambridge before you go: https://water.noaa.g
+ ov/gauges/camm2 . Map flooding with the Sea Level Rise app for Catch the
+  King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-md-CAMB-20270809@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270809T222000
+DTEND;TZID=America/New_York:20270810T002000
+SUMMARY:Amplified tide near Cambridge (34% chance of flooding)
+DESCRIPTION:Predicted high tide 2.17 ft MLLW at 11:20 PM at NOAA gauge Ca
+ mbridge (8571892). Water there has been running about 0.62 ft above pred
+ ictions. Flood level used 3.0 ft MLLW. Check the National Weather Servic
+ e water level forecast for Cambridge before you go: https://water.noaa.g
+ ov/gauges/camm2 . Map flooding with the Sea Level Rise app for Catch the
+  King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-md-CAMB-20270811@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270810T232300
+DTEND;TZID=America/New_York:20270811T012300
+SUMMARY:Amplified tide near Cambridge (33% chance of flooding)
+DESCRIPTION:Predicted high tide 2.15 ft MLLW at 12:23 AM at NOAA gauge Ca
+ mbridge (8571892). Water there has been running about 0.62 ft above pred
+ ictions. Flood level used 3.0 ft MLLW. Check the National Weather Servic
+ e water level forecast for Cambridge before you go: https://water.noaa.g
+ ov/gauges/camm2 . Map flooding with the Sea Level Rise app for Catch the
+  King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-md-CAMB-20270812@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270812T002000
+DTEND;TZID=America/New_York:20270812T022000
+SUMMARY:Amplified tide near Cambridge (33% chance of flooding)
+DESCRIPTION:Predicted high tide 2.15 ft MLLW at 1:20 AM at NOAA gauge Cam
+ bridge (8571892). Water there has been running about 0.62 ft above predi
+ ctions. Flood level used 3.0 ft MLLW. Check the National Weather Service
+  water level forecast for Cambridge before you go: https://water.noaa.go
+ v/gauges/camm2 . Map flooding with the Sea Level Rise app for Catch the 
+ King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-md-CAMB-20270813@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270813T011000
+DTEND;TZID=America/New_York:20270813T031000
+SUMMARY:Amplified tide near Cambridge (35% chance of flooding)
+DESCRIPTION:Predicted high tide 2.18 ft MLLW at 2:10 AM at NOAA gauge Cam
+ bridge (8571892). Water there has been running about 0.62 ft above predi
+ ctions. Flood level used 3.0 ft MLLW. Check the National Weather Service
+  water level forecast for Cambridge before you go: https://water.noaa.go
+ v/gauges/camm2 . Map flooding with the Sea Level Rise app for Catch the 
+ King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-md-CAMB-20270814@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270814T015500
+DTEND;TZID=America/New_York:20270814T035500
+SUMMARY:Amplified tide near Cambridge (37% chance of flooding)
+DESCRIPTION:Predicted high tide 2.21 ft MLLW at 2:55 AM at NOAA gauge Cam
+ bridge (8571892). Water there has been running about 0.62 ft above predi
+ ctions. Flood level used 3.0 ft MLLW. Check the National Weather Service
+  water level forecast for Cambridge before you go: https://water.noaa.go
+ v/gauges/camm2 . Map flooding with the Sea Level Rise app for Catch the 
+ King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-md-CAMB-20270815@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270815T023500
+DTEND;TZID=America/New_York:20270815T043500
+SUMMARY:Amplified tide near Cambridge (40% chance of flooding)
+DESCRIPTION:Predicted high tide 2.25 ft MLLW at 3:35 AM at NOAA gauge Cam
+ bridge (8571892). Water there has been running about 0.62 ft above predi
+ ctions. Flood level used 3.0 ft MLLW. Check the National Weather Service
+  water level forecast for Cambridge before you go: https://water.noaa.go
+ v/gauges/camm2 . Map flooding with the Sea Level Rise app for Catch the 
+ King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-md-CAMB-20270816@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270816T031200
+DTEND;TZID=America/New_York:20270816T051200
+SUMMARY:Amplified tide near Cambridge (43% chance of flooding)
+DESCRIPTION:Predicted high tide 2.28 ft MLLW at 4:12 AM at NOAA gauge Cam
+ bridge (8571892). Water there has been running about 0.62 ft above predi
+ ctions. Flood level used 3.0 ft MLLW. Check the National Weather Service
+  water level forecast for Cambridge before you go: https://water.noaa.go
+ v/gauges/camm2 . Map flooding with the Sea Level Rise app for Catch the 
+ King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-md-CAMB-20270817@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270817T034600
+DTEND;TZID=America/New_York:20270817T054600
+SUMMARY:Amplified tide near Cambridge (44% chance of flooding)
+DESCRIPTION:Predicted high tide 2.29 ft MLLW at 4:46 AM at NOAA gauge Cam
+ bridge (8571892). Water there has been running about 0.62 ft above predi
+ ctions. Flood level used 3.0 ft MLLW. Check the National Weather Service
+  water level forecast for Cambridge before you go: https://water.noaa.go
+ v/gauges/camm2 . Map flooding with the Sea Level Rise app for Catch the 
+ King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-md-CAMB-20270818@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270818T041900
+DTEND;TZID=America/New_York:20270818T061900
+SUMMARY:Amplified tide near Cambridge (43% chance of flooding)
+DESCRIPTION:Predicted high tide 2.27 ft MLLW at 5:19 AM at NOAA gauge Cam
+ bridge (8571892). Water there has been running about 0.62 ft above predi
+ ctions. Flood level used 3.0 ft MLLW. Check the National Weather Service
+  water level forecast for Cambridge before you go: https://water.noaa.go
+ v/gauges/camm2 . Map flooding with the Sea Level Rise app for Catch the 
+ King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-md-CAMB-20270819@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270819T045000
+DTEND;TZID=America/New_York:20270819T065000
+SUMMARY:Amplified tide near Cambridge (40% chance of flooding)
+DESCRIPTION:Predicted high tide 2.24 ft MLLW at 5:50 AM at NOAA gauge Cam
+ bridge (8571892). Water there has been running about 0.62 ft above predi
+ ctions. Flood level used 3.0 ft MLLW. Check the National Weather Service
+  water level forecast for Cambridge before you go: https://water.noaa.go
+ v/gauges/camm2 . Map flooding with the Sea Level Rise app for Catch the 
+ King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-md-CAMB-20270820@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270820T052200
+DTEND;TZID=America/New_York:20270820T072200
+SUMMARY:Amplified tide near Cambridge (36% chance of flooding)
+DESCRIPTION:Predicted high tide 2.20 ft MLLW at 6:22 AM at NOAA gauge Cam
+ bridge (8571892). Water there has been running about 0.62 ft above predi
+ ctions. Flood level used 3.0 ft MLLW. Check the National Weather Service
+  water level forecast for Cambridge before you go: https://water.noaa.go
+ v/gauges/camm2 . Map flooding with the Sea Level Rise app for Catch the 
+ King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-md-CAMB-20270822@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270822T191200
+DTEND;TZID=America/New_York:20270822T211200
+SUMMARY:Amplified tide near Cambridge (34% chance of flooding)
+DESCRIPTION:Predicted high tide 2.16 ft MLLW at 8:12 PM at NOAA gauge Cam
+ bridge (8571892). Water there has been running about 0.62 ft above predi
+ ctions. Flood level used 3.0 ft MLLW. Check the National Weather Service
+  water level forecast for Cambridge before you go: https://water.noaa.go
+ v/gauges/camm2 . Map flooding with the Sea Level Rise app for Catch the 
+ King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-md-CAMB-20270823@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270823T200000
+DTEND;TZID=America/New_York:20270823T220000
+SUMMARY:Amplified tide near Cambridge (35% chance of flooding)
+DESCRIPTION:Predicted high tide 2.18 ft MLLW at 9:00 PM at NOAA gauge Cam
+ bridge (8571892). Water there has been running about 0.62 ft above predi
+ ctions. Flood level used 3.0 ft MLLW. Check the National Weather Service
+  water level forecast for Cambridge before you go: https://water.noaa.go
+ v/gauges/camm2 . Map flooding with the Sea Level Rise app for Catch the 
+ King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-md-CAMB-20270824@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270824T205500
+DTEND;TZID=America/New_York:20270824T225500
+SUMMARY:Amplified tide near Cambridge (36% chance of flooding)
+DESCRIPTION:Predicted high tide 2.19 ft MLLW at 9:55 PM at NOAA gauge Cam
+ bridge (8571892). Water there has been running about 0.62 ft above predi
+ ctions. Flood level used 3.0 ft MLLW. Check the National Weather Service
+  water level forecast for Cambridge before you go: https://water.noaa.go
+ v/gauges/camm2 . Map flooding with the Sea Level Rise app for Catch the 
+ King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-md-CAMB-20270825@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270825T215900
+DTEND;TZID=America/New_York:20270825T235900
+SUMMARY:Amplified tide near Cambridge (37% chance of flooding)
+DESCRIPTION:Predicted high tide 2.21 ft MLLW at 10:59 PM at NOAA gauge Ca
+ mbridge (8571892). Water there has been running about 0.62 ft above pred
+ ictions. Flood level used 3.0 ft MLLW. Check the National Weather Servic
+ e water level forecast for Cambridge before you go: https://water.noaa.g
+ ov/gauges/camm2 . Map flooding with the Sea Level Rise app for Catch the
+  King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-md-CAMB-20270827@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270826T230800
+DTEND;TZID=America/New_York:20270827T010800
+SUMMARY:Amplified tide near Cambridge (41% chance of flooding)
+DESCRIPTION:Predicted high tide 2.25 ft MLLW at 12:08 AM at NOAA gauge Ca
+ mbridge (8571892). Water there has been running about 0.62 ft above pred
+ ictions. Flood level used 3.0 ft MLLW. Check the National Weather Servic
+ e water level forecast for Cambridge before you go: https://water.noaa.g
+ ov/gauges/camm2 . Map flooding with the Sea Level Rise app for Catch the
+  King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-md-CAMB-20270828@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270828T001400
+DTEND;TZID=America/New_York:20270828T021400
+SUMMARY:Amplified tide near Cambridge (47% chance of flooding)
+DESCRIPTION:Predicted high tide 2.32 ft MLLW at 1:14 AM at NOAA gauge Cam
+ bridge (8571892). Water there has been running about 0.62 ft above predi
+ ctions. Flood level used 3.0 ft MLLW. Check the National Weather Service
+  water level forecast for Cambridge before you go: https://water.noaa.go
+ v/gauges/camm2 . Map flooding with the Sea Level Rise app for Catch the 
+ King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-md-CAMB-20270829@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270829T011500
+DTEND;TZID=America/New_York:20270829T031500
+SUMMARY:King tide near Cambridge (54% chance of flooding)
+DESCRIPTION:Predicted high tide 2.39 ft MLLW at 2:15 AM at NOAA gauge Cam
+ bridge (8571892). Water there has been running about 0.62 ft above predi
+ ctions. Flood level used 3.0 ft MLLW. Check the National Weather Service
+  water level forecast for Cambridge before you go: https://water.noaa.go
+ v/gauges/camm2 . Map flooding with the Sea Level Rise app for Catch the 
+ King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-md-CAMB-20270830@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270830T020900
+DTEND;TZID=America/New_York:20270830T040900
+SUMMARY:King tide near Cambridge (58% chance of flooding)
+DESCRIPTION:Predicted high tide 2.45 ft MLLW at 3:09 AM at NOAA gauge Cam
+ bridge (8571892). Water there has been running about 0.62 ft above predi
+ ctions. Flood level used 3.0 ft MLLW. Check the National Weather Service
+  water level forecast for Cambridge before you go: https://water.noaa.go
+ v/gauges/camm2 . Map flooding with the Sea Level Rise app for Catch the 
+ King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-md-CAMB-20270831@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270831T025900
+DTEND;TZID=America/New_York:20270831T045900
+SUMMARY:King tide near Cambridge (60% chance of flooding)
+DESCRIPTION:Predicted high tide 2.46 ft MLLW at 3:59 AM at NOAA gauge Cam
+ bridge (8571892). Water there has been running about 0.62 ft above predi
+ ctions. Flood level used 3.0 ft MLLW. Check the National Weather Service
+  water level forecast for Cambridge before you go: https://water.noaa.go
+ v/gauges/camm2 . Map flooding with the Sea Level Rise app for Catch the 
+ King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-md-CAMB-20270901@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270901T160900
+DTEND;TZID=America/New_York:20270901T180900
+SUMMARY:King tide near Cambridge (57% chance of flooding)
+DESCRIPTION:Predicted high tide 2.34 ft MLLW at 5:09 PM at NOAA gauge Cam
+ bridge (8571892). Water there has been running about 0.62 ft above predi
+ ctions. Flood level used 3.0 ft MLLW. Check the National Weather Service
+  water level forecast for Cambridge before you go: https://water.noaa.go
+ v/gauges/camm2 . Map flooding with the Sea Level Rise app for Catch the 
+ King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-md-CAMB-20270902@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270902T170200
+DTEND;TZID=America/New_York:20270902T190200
+SUMMARY:King tide near Cambridge (54% chance of flooding)
+DESCRIPTION:Predicted high tide 2.40 ft MLLW at 6:02 PM at NOAA gauge Cam
+ bridge (8571892). Water there has been running about 0.62 ft above predi
+ ctions. Flood level used 3.0 ft MLLW. Check the National Weather Service
+  water level forecast for Cambridge before you go: https://water.noaa.go
+ v/gauges/camm2 . Map flooding with the Sea Level Rise app for Catch the 
+ King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-md-CAMB-20270903@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270903T175500
+DTEND;TZID=America/New_York:20270903T195500
+SUMMARY:King tide near Cambridge (55% chance of flooding)
+DESCRIPTION:Predicted high tide 2.41 ft MLLW at 6:55 PM at NOAA gauge Cam
+ bridge (8571892). Water there has been running about 0.62 ft above predi
+ ctions. Flood level used 3.0 ft MLLW. Check the National Weather Service
+  water level forecast for Cambridge before you go: https://water.noaa.go
+ v/gauges/camm2 . Map flooding with the Sea Level Rise app for Catch the 
+ King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-md-CAMB-20270904@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270904T184800
+DTEND;TZID=America/New_York:20270904T204800
+SUMMARY:King tide near Cambridge (52% chance of flooding)
+DESCRIPTION:Predicted high tide 2.37 ft MLLW at 7:48 PM at NOAA gauge Cam
+ bridge (8571892). Water there has been running about 0.62 ft above predi
+ ctions. Flood level used 3.0 ft MLLW. Check the National Weather Service
+  water level forecast for Cambridge before you go: https://water.noaa.go
+ v/gauges/camm2 . Map flooding with the Sea Level Rise app for Catch the 
+ King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-md-CAMB-20270905@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270905T194300
+DTEND;TZID=America/New_York:20270905T214300
+SUMMARY:Amplified tide near Cambridge (46% chance of flooding)
+DESCRIPTION:Predicted high tide 2.30 ft MLLW at 8:43 PM at NOAA gauge Cam
+ bridge (8571892). Water there has been running about 0.62 ft above predi
+ ctions. Flood level used 3.0 ft MLLW. Check the National Weather Service
+  water level forecast for Cambridge before you go: https://water.noaa.go
+ v/gauges/camm2 . Map flooding with the Sea Level Rise app for Catch the 
+ King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-md-CAMB-20270906@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270906T204100
+DTEND;TZID=America/New_York:20270906T224100
+SUMMARY:Amplified tide near Cambridge (38% chance of flooding)
+DESCRIPTION:Predicted high tide 2.22 ft MLLW at 9:41 PM at NOAA gauge Cam
+ bridge (8571892). Water there has been running about 0.62 ft above predi
+ ctions. Flood level used 3.0 ft MLLW. Check the National Weather Service
+  water level forecast for Cambridge before you go: https://water.noaa.go
+ v/gauges/camm2 . Map flooding with the Sea Level Rise app for Catch the 
+ King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-md-CAMB-20270907@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270907T214300
+DTEND;TZID=America/New_York:20270907T234300
+SUMMARY:Amplified tide near Cambridge (33% chance of flooding)
+DESCRIPTION:Predicted high tide 2.15 ft MLLW at 10:43 PM at NOAA gauge Ca
+ mbridge (8571892). Water there has been running about 0.62 ft above pred
+ ictions. Flood level used 3.0 ft MLLW. Check the National Weather Servic
+ e water level forecast for Cambridge before you go: https://water.noaa.g
+ ov/gauges/camm2 . Map flooding with the Sea Level Rise app for Catch the
+  King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-md-CAMB-20270911@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270911T003800
+DTEND;TZID=America/New_York:20270911T023800
+SUMMARY:Amplified tide near Cambridge (33% chance of flooding)
+DESCRIPTION:Predicted high tide 2.16 ft MLLW at 1:38 AM at NOAA gauge Cam
+ bridge (8571892). Water there has been running about 0.62 ft above predi
+ ctions. Flood level used 3.0 ft MLLW. Check the National Weather Service
+  water level forecast for Cambridge before you go: https://water.noaa.go
+ v/gauges/camm2 . Map flooding with the Sea Level Rise app for Catch the 
+ King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-md-CAMB-20270912@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270912T012400
+DTEND;TZID=America/New_York:20270912T032400
+SUMMARY:Amplified tide near Cambridge (37% chance of flooding)
+DESCRIPTION:Predicted high tide 2.21 ft MLLW at 2:24 AM at NOAA gauge Cam
+ bridge (8571892). Water there has been running about 0.62 ft above predi
+ ctions. Flood level used 3.0 ft MLLW. Check the National Weather Service
+  water level forecast for Cambridge before you go: https://water.noaa.go
+ v/gauges/camm2 . Map flooding with the Sea Level Rise app for Catch the 
+ King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-md-CAMB-20270913@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270913T020300
+DTEND;TZID=America/New_York:20270913T040300
+SUMMARY:Amplified tide near Cambridge (40% chance of flooding)
+DESCRIPTION:Predicted high tide 2.24 ft MLLW at 3:03 AM at NOAA gauge Cam
+ bridge (8571892). Water there has been running about 0.62 ft above predi
+ ctions. Flood level used 3.0 ft MLLW. Check the National Weather Service
+  water level forecast for Cambridge before you go: https://water.noaa.go
+ v/gauges/camm2 . Map flooding with the Sea Level Rise app for Catch the 
+ King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-md-CAMB-20270914@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270914T024000
+DTEND;TZID=America/New_York:20270914T044000
+SUMMARY:Amplified tide near Cambridge (41% chance of flooding)
+DESCRIPTION:Predicted high tide 2.26 ft MLLW at 3:40 AM at NOAA gauge Cam
+ bridge (8571892). Water there has been running about 0.62 ft above predi
+ ctions. Flood level used 3.0 ft MLLW. Check the National Weather Service
+  water level forecast for Cambridge before you go: https://water.noaa.go
+ v/gauges/camm2 . Map flooding with the Sea Level Rise app for Catch the 
+ King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-md-CAMB-20270915@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270915T153000
+DTEND;TZID=America/New_York:20270915T173000
+SUMMARY:Amplified tide near Cambridge (41% chance of flooding)
+DESCRIPTION:Predicted high tide 2.11 ft MLLW at 4:30 PM at NOAA gauge Cam
+ bridge (8571892). Water there has been running about 0.62 ft above predi
+ ctions. Flood level used 3.0 ft MLLW. Check the National Weather Service
+  water level forecast for Cambridge before you go: https://water.noaa.go
+ v/gauges/camm2 . Map flooding with the Sea Level Rise app for Catch the 
+ King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-md-CAMB-20270916@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270916T160600
+DTEND;TZID=America/New_York:20270916T180600
+SUMMARY:Amplified tide near Cambridge (39% chance of flooding)
+DESCRIPTION:Predicted high tide 2.18 ft MLLW at 5:06 PM at NOAA gauge Cam
+ bridge (8571892). Water there has been running about 0.62 ft above predi
+ ctions. Flood level used 3.0 ft MLLW. Check the National Weather Service
+  water level forecast for Cambridge before you go: https://water.noaa.go
+ v/gauges/camm2 . Map flooding with the Sea Level Rise app for Catch the 
+ King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-md-CAMB-20270917@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270917T164100
+DTEND;TZID=America/New_York:20270917T184100
+SUMMARY:Amplified tide near Cambridge (39% chance of flooding)
+DESCRIPTION:Predicted high tide 2.23 ft MLLW at 5:41 PM at NOAA gauge Cam
+ bridge (8571892). Water there has been running about 0.62 ft above predi
+ ctions. Flood level used 3.0 ft MLLW. Check the National Weather Service
+  water level forecast for Cambridge before you go: https://water.noaa.go
+ v/gauges/camm2 . Map flooding with the Sea Level Rise app for Catch the 
+ King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-md-CAMB-20270918@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270918T171800
+DTEND;TZID=America/New_York:20270918T191800
+SUMMARY:Amplified tide near Cambridge (42% chance of flooding)
+DESCRIPTION:Predicted high tide 2.27 ft MLLW at 6:18 PM at NOAA gauge Cam
+ bridge (8571892). Water there has been running about 0.62 ft above predi
+ ctions. Flood level used 3.0 ft MLLW. Check the National Weather Service
+  water level forecast for Cambridge before you go: https://water.noaa.go
+ v/gauges/camm2 . Map flooding with the Sea Level Rise app for Catch the 
+ King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-md-CAMB-20270919@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270919T175900
+DTEND;TZID=America/New_York:20270919T195900
+SUMMARY:Amplified tide near Cambridge (44% chance of flooding)
+DESCRIPTION:Predicted high tide 2.29 ft MLLW at 6:59 PM at NOAA gauge Cam
+ bridge (8571892). Water there has been running about 0.62 ft above predi
+ ctions. Flood level used 3.0 ft MLLW. Check the National Weather Service
+  water level forecast for Cambridge before you go: https://water.noaa.go
+ v/gauges/camm2 . Map flooding with the Sea Level Rise app for Catch the 
+ King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-md-CAMB-20270920@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270920T184300
+DTEND;TZID=America/New_York:20270920T204300
+SUMMARY:Amplified tide near Cambridge (44% chance of flooding)
+DESCRIPTION:Predicted high tide 2.29 ft MLLW at 7:43 PM at NOAA gauge Cam
+ bridge (8571892). Water there has been running about 0.62 ft above predi
+ ctions. Flood level used 3.0 ft MLLW. Check the National Weather Service
+  water level forecast for Cambridge before you go: https://water.noaa.go
+ v/gauges/camm2 . Map flooding with the Sea Level Rise app for Catch the 
+ King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-md-CAMB-20270921@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270921T193400
+DTEND;TZID=America/New_York:20270921T213400
+SUMMARY:Amplified tide near Cambridge (43% chance of flooding)
+DESCRIPTION:Predicted high tide 2.27 ft MLLW at 8:34 PM at NOAA gauge Cam
+ bridge (8571892). Water there has been running about 0.62 ft above predi
+ ctions. Flood level used 3.0 ft MLLW. Check the National Weather Service
+  water level forecast for Cambridge before you go: https://water.noaa.go
+ v/gauges/camm2 . Map flooding with the Sea Level Rise app for Catch the 
+ King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-md-CAMB-20270922@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270922T203100
+DTEND;TZID=America/New_York:20270922T223100
+SUMMARY:Amplified tide near Cambridge (40% chance of flooding)
+DESCRIPTION:Predicted high tide 2.25 ft MLLW at 9:31 PM at NOAA gauge Cam
+ bridge (8571892). Water there has been running about 0.62 ft above predi
+ ctions. Flood level used 3.0 ft MLLW. Check the National Weather Service
+  water level forecast for Cambridge before you go: https://water.noaa.go
+ v/gauges/camm2 . Map flooding with the Sea Level Rise app for Catch the 
+ King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-md-CAMB-20270923@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270923T213800
+DTEND;TZID=America/New_York:20270923T233800
+SUMMARY:Amplified tide near Cambridge (38% chance of flooding)
+DESCRIPTION:Predicted high tide 2.23 ft MLLW at 10:38 PM at NOAA gauge Ca
+ mbridge (8571892). Water there has been running about 0.62 ft above pred
+ ictions. Flood level used 3.0 ft MLLW. Check the National Weather Servic
+ e water level forecast for Cambridge before you go: https://water.noaa.g
+ ov/gauges/camm2 . Map flooding with the Sea Level Rise app for Catch the
+  King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-md-CAMB-20270924@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270924T225000
+DTEND;TZID=America/New_York:20270925T005000
+SUMMARY:Amplified tide near Cambridge (40% chance of flooding)
+DESCRIPTION:Predicted high tide 2.24 ft MLLW at 11:50 PM at NOAA gauge Ca
+ mbridge (8571892). Water there has been running about 0.62 ft above pred
+ ictions. Flood level used 3.0 ft MLLW. Check the National Weather Servic
+ e water level forecast for Cambridge before you go: https://water.noaa.g
+ ov/gauges/camm2 . Map flooding with the Sea Level Rise app for Catch the
+  King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-md-CAMB-20270926@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270925T235800
+DTEND;TZID=America/New_York:20270926T015800
+SUMMARY:Amplified tide near Cambridge (43% chance of flooding)
+DESCRIPTION:Predicted high tide 2.28 ft MLLW at 12:58 AM at NOAA gauge Ca
+ mbridge (8571892). Water there has been running about 0.62 ft above pred
+ ictions. Flood level used 3.0 ft MLLW. Check the National Weather Servic
+ e water level forecast for Cambridge before you go: https://water.noaa.g
+ ov/gauges/camm2 . Map flooding with the Sea Level Rise app for Catch the
+  King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-md-CAMB-20270927@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270927T005700
+DTEND;TZID=America/New_York:20270927T025700
+SUMMARY:Amplified tide near Cambridge (47% chance of flooding)
+DESCRIPTION:Predicted high tide 2.32 ft MLLW at 1:57 AM at NOAA gauge Cam
+ bridge (8571892). Water there has been running about 0.62 ft above predi
+ ctions. Flood level used 3.0 ft MLLW. Check the National Weather Service
+  water level forecast for Cambridge before you go: https://water.noaa.go
+ v/gauges/camm2 . Map flooding with the Sea Level Rise app for Catch the 
+ King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-md-CAMB-20270928@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270928T140800
+DTEND;TZID=America/New_York:20270928T160800
+SUMMARY:Amplified tide near Cambridge (48% chance of flooding)
+DESCRIPTION:Predicted high tide 2.29 ft MLLW at 3:08 PM at NOAA gauge Cam
+ bridge (8571892). Water there has been running about 0.62 ft above predi
+ ctions. Flood level used 3.0 ft MLLW. Check the National Weather Service
+  water level forecast for Cambridge before you go: https://water.noaa.go
+ v/gauges/camm2 . Map flooding with the Sea Level Rise app for Catch the 
+ King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-md-CAMB-20270929@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270929T150100
+DTEND;TZID=America/New_York:20270929T170100
+SUMMARY:King tide near Cambridge (54% chance of flooding)
+DESCRIPTION:Predicted high tide 2.40 ft MLLW at 4:01 PM at NOAA gauge Cam
+ bridge (8571892). Water there has been running about 0.62 ft above predi
+ ctions. Flood level used 3.0 ft MLLW. Check the National Weather Service
+  water level forecast for Cambridge before you go: https://water.noaa.go
+ v/gauges/camm2 . Map flooding with the Sea Level Rise app for Catch the 
+ King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-md-CAMB-20270930@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270930T155100
+DTEND;TZID=America/New_York:20270930T175100
+SUMMARY:King tide near Cambridge (60% chance of flooding)
+DESCRIPTION:Predicted high tide 2.47 ft MLLW at 4:51 PM at NOAA gauge Cam
+ bridge (8571892). Water there has been running about 0.62 ft above predi
+ ctions. Flood level used 3.0 ft MLLW. Check the National Weather Service
+  water level forecast for Cambridge before you go: https://water.noaa.go
+ v/gauges/camm2 . Map flooding with the Sea Level Rise app for Catch the 
+ King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-md-CAMB-20271001@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271001T164100
+DTEND;TZID=America/New_York:20271001T184100
+SUMMARY:King tide near Cambridge (61% chance of flooding)
+DESCRIPTION:Predicted high tide 2.48 ft MLLW at 5:41 PM at NOAA gauge Cam
+ bridge (8571892). Water there has been running about 0.62 ft above predi
+ ctions. Flood level used 3.0 ft MLLW. Check the National Weather Service
+  water level forecast for Cambridge before you go: https://water.noaa.go
+ v/gauges/camm2 . Map flooding with the Sea Level Rise app for Catch the 
+ King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-md-CAMB-20271002@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271002T172900
+DTEND;TZID=America/New_York:20271002T192900
+SUMMARY:King tide near Cambridge (57% chance of flooding)
+DESCRIPTION:Predicted high tide 2.44 ft MLLW at 6:29 PM at NOAA gauge Cam
+ bridge (8571892). Water there has been running about 0.62 ft above predi
+ ctions. Flood level used 3.0 ft MLLW. Check the National Weather Service
+  water level forecast for Cambridge before you go: https://water.noaa.go
+ v/gauges/camm2 . Map flooding with the Sea Level Rise app for Catch the 
+ King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-md-CAMB-20271003@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271003T181800
+DTEND;TZID=America/New_York:20271003T201800
+SUMMARY:King tide near Cambridge (50% chance of flooding)
+DESCRIPTION:Predicted high tide 2.35 ft MLLW at 7:18 PM at NOAA gauge Cam
+ bridge (8571892). Water there has been running about 0.62 ft above predi
+ ctions. Flood level used 3.0 ft MLLW. Check the National Weather Service
+  water level forecast for Cambridge before you go: https://water.noaa.go
+ v/gauges/camm2 . Map flooding with the Sea Level Rise app for Catch the 
+ King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-md-CAMB-20271004@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271004T190900
+DTEND;TZID=America/New_York:20271004T210900
+SUMMARY:Amplified tide near Cambridge (40% chance of flooding)
+DESCRIPTION:Predicted high tide 2.25 ft MLLW at 8:09 PM at NOAA gauge Cam
+ bridge (8571892). Water there has been running about 0.62 ft above predi
+ ctions. Flood level used 3.0 ft MLLW. Check the National Weather Service
+  water level forecast for Cambridge before you go: https://water.noaa.go
+ v/gauges/camm2 . Map flooding with the Sea Level Rise app for Catch the 
+ King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-md-CAMB-20271014@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271014T145900
+DTEND;TZID=America/New_York:20271014T165900
+SUMMARY:Amplified tide near Cambridge (35% chance of flooding)
+DESCRIPTION:Predicted high tide 2.18 ft MLLW at 3:59 PM at NOAA gauge Cam
+ bridge (8571892). Water there has been running about 0.62 ft above predi
+ ctions. Flood level used 3.0 ft MLLW. Check the National Weather Service
+  water level forecast for Cambridge before you go: https://water.noaa.go
+ v/gauges/camm2 . Map flooding with the Sea Level Rise app for Catch the 
+ King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-md-CAMB-20271015@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271015T153500
+DTEND;TZID=America/New_York:20271015T173500
+SUMMARY:Amplified tide near Cambridge (39% chance of flooding)
+DESCRIPTION:Predicted high tide 2.24 ft MLLW at 4:35 PM at NOAA gauge Cam
+ bridge (8571892). Water there has been running about 0.62 ft above predi
+ ctions. Flood level used 3.0 ft MLLW. Check the National Weather Service
+  water level forecast for Cambridge before you go: https://water.noaa.go
+ v/gauges/camm2 . Map flooding with the Sea Level Rise app for Catch the 
+ King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-md-CAMB-20271016@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271016T161200
+DTEND;TZID=America/New_York:20271016T181200
+SUMMARY:Amplified tide near Cambridge (43% chance of flooding)
+DESCRIPTION:Predicted high tide 2.28 ft MLLW at 5:12 PM at NOAA gauge Cam
+ bridge (8571892). Water there has been running about 0.62 ft above predi
+ ctions. Flood level used 3.0 ft MLLW. Check the National Weather Service
+  water level forecast for Cambridge before you go: https://water.noaa.go
+ v/gauges/camm2 . Map flooding with the Sea Level Rise app for Catch the 
+ King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-md-CAMB-20271017@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271017T165100
+DTEND;TZID=America/New_York:20271017T185100
+SUMMARY:Amplified tide near Cambridge (44% chance of flooding)
+DESCRIPTION:Predicted high tide 2.29 ft MLLW at 5:51 PM at NOAA gauge Cam
+ bridge (8571892). Water there has been running about 0.62 ft above predi
+ ctions. Flood level used 3.0 ft MLLW. Check the National Weather Service
+  water level forecast for Cambridge before you go: https://water.noaa.go
+ v/gauges/camm2 . Map flooding with the Sea Level Rise app for Catch the 
+ King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-md-CAMB-20271018@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271018T173500
+DTEND;TZID=America/New_York:20271018T193500
+SUMMARY:Amplified tide near Cambridge (44% chance of flooding)
+DESCRIPTION:Predicted high tide 2.29 ft MLLW at 6:35 PM at NOAA gauge Cam
+ bridge (8571892). Water there has been running about 0.62 ft above predi
+ ctions. Flood level used 3.0 ft MLLW. Check the National Weather Service
+  water level forecast for Cambridge before you go: https://water.noaa.go
+ v/gauges/camm2 . Map flooding with the Sea Level Rise app for Catch the 
+ King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-md-CAMB-20271019@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271019T182200
+DTEND;TZID=America/New_York:20271019T202200
+SUMMARY:Amplified tide near Cambridge (41% chance of flooding)
+DESCRIPTION:Predicted high tide 2.25 ft MLLW at 7:22 PM at NOAA gauge Cam
+ bridge (8571892). Water there has been running about 0.62 ft above predi
+ ctions. Flood level used 3.0 ft MLLW. Check the National Weather Service
+  water level forecast for Cambridge before you go: https://water.noaa.go
+ v/gauges/camm2 . Map flooding with the Sea Level Rise app for Catch the 
+ King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-md-CAMB-20271020@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271020T191600
+DTEND;TZID=America/New_York:20271020T211600
+SUMMARY:Amplified tide near Cambridge (37% chance of flooding)
+DESCRIPTION:Predicted high tide 2.21 ft MLLW at 8:16 PM at NOAA gauge Cam
+ bridge (8571892). Water there has been running about 0.62 ft above predi
+ ctions. Flood level used 3.0 ft MLLW. Check the National Weather Service
+  water level forecast for Cambridge before you go: https://water.noaa.go
+ v/gauges/camm2 . Map flooding with the Sea Level Rise app for Catch the 
+ King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-md-CAMB-20271021@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271021T201500
+DTEND;TZID=America/New_York:20271021T221500
+SUMMARY:Amplified tide near Cambridge (33% chance of flooding)
+DESCRIPTION:Predicted high tide 2.15 ft MLLW at 9:15 PM at NOAA gauge Cam
+ bridge (8571892). Water there has been running about 0.62 ft above predi
+ ctions. Flood level used 3.0 ft MLLW. Check the National Weather Service
+  water level forecast for Cambridge before you go: https://water.noaa.go
+ v/gauges/camm2 . Map flooding with the Sea Level Rise app for Catch the 
+ King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-md-CAMB-20271027@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271027T135600
+DTEND;TZID=America/New_York:20271027T155600
+SUMMARY:Amplified tide near Cambridge (42% chance of flooding)
+DESCRIPTION:Predicted high tide 2.27 ft MLLW at 2:56 PM at NOAA gauge Cam
+ bridge (8571892). Water there has been running about 0.62 ft above predi
+ ctions. Flood level used 3.0 ft MLLW. Check the National Weather Service
+  water level forecast for Cambridge before you go: https://water.noaa.go
+ v/gauges/camm2 . Map flooding with the Sea Level Rise app for Catch the 
+ King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-md-CAMB-20271028@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271028T144600
+DTEND;TZID=America/New_York:20271028T164600
+SUMMARY:Amplified tide near Cambridge (49% chance of flooding)
+DESCRIPTION:Predicted high tide 2.34 ft MLLW at 3:46 PM at NOAA gauge Cam
+ bridge (8571892). Water there has been running about 0.62 ft above predi
+ ctions. Flood level used 3.0 ft MLLW. Check the National Weather Service
+  water level forecast for Cambridge before you go: https://water.noaa.go
+ v/gauges/camm2 . Map flooding with the Sea Level Rise app for Catch the 
+ King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-md-CAMB-20271029@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271029T153400
+DTEND;TZID=America/New_York:20271029T173400
+SUMMARY:King tide near Cambridge (50% chance of flooding)
+DESCRIPTION:Predicted high tide 2.36 ft MLLW at 4:34 PM at NOAA gauge Cam
+ bridge (8571892). Water there has been running about 0.62 ft above predi
+ ctions. Flood level used 3.0 ft MLLW. Check the National Weather Service
+  water level forecast for Cambridge before you go: https://water.noaa.go
+ v/gauges/camm2 . Map flooding with the Sea Level Rise app for Catch the 
+ King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-md-CAMB-20271030@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271030T162000
+DTEND;TZID=America/New_York:20271030T182000
+SUMMARY:Amplified tide near Cambridge (47% chance of flooding)
+DESCRIPTION:Predicted high tide 2.32 ft MLLW at 5:20 PM at NOAA gauge Cam
+ bridge (8571892). Water there has been running about 0.62 ft above predi
+ ctions. Flood level used 3.0 ft MLLW. Check the National Weather Service
+  water level forecast for Cambridge before you go: https://water.noaa.go
+ v/gauges/camm2 . Map flooding with the Sea Level Rise app for Catch the 
+ King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-md-CAMB-20271031@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271031T170500
+DTEND;TZID=America/New_York:20271031T190500
+SUMMARY:Amplified tide near Cambridge (40% chance of flooding)
+DESCRIPTION:Predicted high tide 2.25 ft MLLW at 6:05 PM at NOAA gauge Cam
+ bridge (8571892). Water there has been running about 0.62 ft above predi
+ ctions. Flood level used 3.0 ft MLLW. Check the National Weather Service
+  water level forecast for Cambridge before you go: https://water.noaa.go
+ v/gauges/camm2 . Map flooding with the Sea Level Rise app for Catch the 
+ King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-md-CAMB-20271101@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271101T175000
+DTEND;TZID=America/New_York:20271101T195000
+SUMMARY:Amplified tide near Cambridge (33% chance of flooding)
+DESCRIPTION:Predicted high tide 2.15 ft MLLW at 6:50 PM at NOAA gauge Cam
+ bridge (8571892). Water there has been running about 0.62 ft above predi
+ ctions. Flood level used 3.0 ft MLLW. Check the National Weather Service
+  water level forecast for Cambridge before you go: https://water.noaa.go
+ v/gauges/camm2 . Map flooding with the Sea Level Rise app for Catch the 
+ King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-md-CAMB-20271114@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271114T144700
+DTEND;TZID=America/New_York:20271114T164700
+SUMMARY:Highest tides of the month near Cambridge (31% chance of flooding)
+DESCRIPTION:Predicted high tide 2.13 ft MLLW at 3:47 PM at NOAA gauge Cam
+ bridge (8571892). Water there has been running about 0.62 ft above predi
+ ctions. Flood level used 3.0 ft MLLW. Check the National Weather Service
+  water level forecast for Cambridge before you go: https://water.noaa.go
+ v/gauges/camm2 . Map flooding with the Sea Level Rise app for Catch the 
+ King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-md-CAMB-20271115@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271115T153100
+DTEND;TZID=America/New_York:20271115T173100
+SUMMARY:Highest tides of the month near Cambridge (31% chance of flooding)
+DESCRIPTION:Predicted high tide 2.13 ft MLLW at 4:31 PM at NOAA gauge Cam
+ bridge (8571892). Water there has been running about 0.62 ft above predi
+ ctions. Flood level used 3.0 ft MLLW. Check the National Weather Service
+  water level forecast for Cambridge before you go: https://water.noaa.go
+ v/gauges/camm2 . Map flooding with the Sea Level Rise app for Catch the 
+ King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-md-CAMB-20271116@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271116T161800
+DTEND;TZID=America/New_York:20271116T181800
+SUMMARY:Highest tides of the month near Cambridge (29% chance of flooding)
+DESCRIPTION:Predicted high tide 2.11 ft MLLW at 5:18 PM at NOAA gauge Cam
+ bridge (8571892). Water there has been running about 0.62 ft above predi
+ ctions. Flood level used 3.0 ft MLLW. Check the National Weather Service
+  water level forecast for Cambridge before you go: https://water.noaa.go
+ v/gauges/camm2 . Map flooding with the Sea Level Rise app for Catch the 
+ King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-md-CAMB-20271213@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271213T142700
+DTEND;TZID=America/New_York:20271213T162700
+SUMMARY:Highest tides of the month near Cambridge (16% chance of flooding)
+DESCRIPTION:Predicted high tide 1.88 ft MLLW at 3:27 PM at NOAA gauge Cam
+ bridge (8571892). Water there has been running about 0.62 ft above predi
+ ctions. Flood level used 3.0 ft MLLW. Check the National Weather Service
+  water level forecast for Cambridge before you go: https://water.noaa.go
+ v/gauges/camm2 . Map flooding with the Sea Level Rise app for Catch the 
+ King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-md-CAMB-20271214@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271214T151500
+DTEND;TZID=America/New_York:20271214T171500
+SUMMARY:Highest tides of the month near Cambridge (16% chance of flooding)
+DESCRIPTION:Predicted high tide 1.89 ft MLLW at 4:15 PM at NOAA gauge Cam
+ bridge (8571892). Water there has been running about 0.62 ft above predi
+ ctions. Flood level used 3.0 ft MLLW. Check the National Weather Service
+  water level forecast for Cambridge before you go: https://water.noaa.go
+ v/gauges/camm2 . Map flooding with the Sea Level Rise app for Catch the 
+ King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-md-CAMB-20271215@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271215T160500
+DTEND;TZID=America/New_York:20271215T180500
+SUMMARY:Highest tides of the month near Cambridge (16% chance of flooding)
+DESCRIPTION:Predicted high tide 1.87 ft MLLW at 5:05 PM at NOAA gauge Cam
+ bridge (8571892). Water there has been running about 0.62 ft above predi
+ ctions. Flood level used 3.0 ft MLLW. Check the National Weather Service
+  water level forecast for Cambridge before you go: https://water.noaa.go
+ v/gauges/camm2 . Map flooding with the Sea Level Rise app for Catch the 
+ King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,1469 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//VIMS CCRM//Maryland Tidal Flooding Calendar 2027//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:2027 high tides (MD) - Washington DC
+X-WR-TIMEZONE:America/New_York
+REFRESH-INTERVAL;VALUE=DURATION:P7D
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:ctk2027-md-WADC-20270121@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270121T175100
+DTEND;TZID=America/New_York:20270121T195100
+SUMMARY:Highest tides of the month near Washington DC (6% chance of flood
+ ing)
+DESCRIPTION:Predicted high tide 2.60 ft MLLW at 6:51 PM at NOAA gauge Was
+ hington DC (8594900). Water there has been running about 0.65 ft above p
+ redictions. Flood level used 4.2 ft MLLW. Check the National Weather Ser
+ vice water level forecast for Washington DC before you go: https://water
+ .noaa.gov/gauges/wasd2 . Map flooding with the Sea Level Rise app for Ca
+ tch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-md-WADC-20270122@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270122T184800
+DTEND;TZID=America/New_York:20270122T204800
+SUMMARY:Highest tides of the month near Washington DC (6% chance of flood
+ ing)
+DESCRIPTION:Predicted high tide 2.62 ft MLLW at 7:48 PM at NOAA gauge Was
+ hington DC (8594900). Water there has been running about 0.65 ft above p
+ redictions. Flood level used 4.2 ft MLLW. Check the National Weather Ser
+ vice water level forecast for Washington DC before you go: https://water
+ .noaa.gov/gauges/wasd2 . Map flooding with the Sea Level Rise app for Ca
+ tch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-md-WADC-20270123@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270123T194200
+DTEND;TZID=America/New_York:20270123T214200
+SUMMARY:Highest tides of the month near Washington DC (6% chance of flood
+ ing)
+DESCRIPTION:Predicted high tide 2.59 ft MLLW at 8:42 PM at NOAA gauge Was
+ hington DC (8594900). Water there has been running about 0.65 ft above p
+ redictions. Flood level used 4.2 ft MLLW. Check the National Weather Ser
+ vice water level forecast for Washington DC before you go: https://water
+ .noaa.gov/gauges/wasd2 . Map flooding with the Sea Level Rise app for Ca
+ tch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-md-WADC-20270222@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270222T075000
+DTEND;TZID=America/New_York:20270222T095000
+SUMMARY:Highest tides of the month near Washington DC (9% chance of flood
+ ing)
+DESCRIPTION:Predicted high tide 2.77 ft MLLW at 8:50 AM at NOAA gauge Was
+ hington DC (8594900). Water there has been running about 0.65 ft above p
+ redictions. Flood level used 4.2 ft MLLW. Check the National Weather Ser
+ vice water level forecast for Washington DC before you go: https://water
+ .noaa.gov/gauges/wasd2 . Map flooding with the Sea Level Rise app for Ca
+ tch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-md-WADC-20270223@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270223T083800
+DTEND;TZID=America/New_York:20270223T103800
+SUMMARY:Highest tides of the month near Washington DC (9% chance of flood
+ ing)
+DESCRIPTION:Predicted high tide 2.79 ft MLLW at 9:38 AM at NOAA gauge Was
+ hington DC (8594900). Water there has been running about 0.65 ft above p
+ redictions. Flood level used 4.2 ft MLLW. Check the National Weather Ser
+ vice water level forecast for Washington DC before you go: https://water
+ .noaa.gov/gauges/wasd2 . Map flooding with the Sea Level Rise app for Ca
+ tch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-md-WADC-20270224@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270224T092600
+DTEND;TZID=America/New_York:20270224T112600
+SUMMARY:Highest tides of the month near Washington DC (9% chance of flood
+ ing)
+DESCRIPTION:Predicted high tide 2.77 ft MLLW at 10:26 AM at NOAA gauge Wa
+ shington DC (8594900). Water there has been running about 0.65 ft above 
+ predictions. Flood level used 4.2 ft MLLW. Check the National Weather Se
+ rvice water level forecast for Washington DC before you go: https://wate
+ r.noaa.gov/gauges/wasd2 . Map flooding with the Sea Level Rise app for C
+ atch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-md-WADC-20270323@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270323T082600
+DTEND;TZID=America/New_York:20270323T102600
+SUMMARY:Highest tides of the month near Washington DC (24% chance of floo
+ ding)
+DESCRIPTION:Predicted high tide 3.17 ft MLLW at 9:26 AM at NOAA gauge Was
+ hington DC (8594900). Water there has been running about 0.65 ft above p
+ redictions. Flood level used 4.2 ft MLLW. Check the National Weather Ser
+ vice water level forecast for Washington DC before you go: https://water
+ .noaa.gov/gauges/wasd2 . Map flooding with the Sea Level Rise app for Ca
+ tch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-md-WADC-20270324@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270324T091000
+DTEND;TZID=America/New_York:20270324T111000
+SUMMARY:Highest tides of the month near Washington DC (24% chance of floo
+ ding)
+DESCRIPTION:Predicted high tide 3.16 ft MLLW at 10:10 AM at NOAA gauge Wa
+ shington DC (8594900). Water there has been running about 0.65 ft above 
+ predictions. Flood level used 4.2 ft MLLW. Check the National Weather Se
+ rvice water level forecast for Washington DC before you go: https://wate
+ r.noaa.gov/gauges/wasd2 . Map flooding with the Sea Level Rise app for C
+ atch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-md-WADC-20270325@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270325T095500
+DTEND;TZID=America/New_York:20270325T115500
+SUMMARY:Highest tides of the month near Washington DC (21% chance of floo
+ ding)
+DESCRIPTION:Predicted high tide 3.12 ft MLLW at 10:55 AM at NOAA gauge Wa
+ shington DC (8594900). Water there has been running about 0.65 ft above 
+ predictions. Flood level used 4.2 ft MLLW. Check the National Weather Se
+ rvice water level forecast for Washington DC before you go: https://wate
+ r.noaa.gov/gauges/wasd2 . Map flooding with the Sea Level Rise app for C
+ atch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-md-WADC-20270409@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270409T091100
+DTEND;TZID=America/New_York:20270409T111100
+SUMMARY:Amplified tide near Washington DC (32% chance of flooding)
+DESCRIPTION:Predicted high tide 3.30 ft MLLW at 10:11 AM at NOAA gauge Wa
+ shington DC (8594900). Water there has been running about 0.65 ft above 
+ predictions. Flood level used 4.2 ft MLLW. Check the National Weather Se
+ rvice water level forecast for Washington DC before you go: https://wate
+ r.noaa.gov/gauges/wasd2 . Map flooding with the Sea Level Rise app for C
+ atch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-md-WADC-20270410@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270410T095500
+DTEND;TZID=America/New_York:20270410T115500
+SUMMARY:Amplified tide near Washington DC (33% chance of flooding)
+DESCRIPTION:Predicted high tide 3.31 ft MLLW at 10:55 AM at NOAA gauge Wa
+ shington DC (8594900). Water there has been running about 0.65 ft above 
+ predictions. Flood level used 4.2 ft MLLW. Check the National Weather Se
+ rvice water level forecast for Washington DC before you go: https://wate
+ r.noaa.gov/gauges/wasd2 . Map flooding with the Sea Level Rise app for C
+ atch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-md-WADC-20270419@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270419T063000
+DTEND;TZID=America/New_York:20270419T083000
+SUMMARY:Amplified tide near Washington DC (37% chance of flooding)
+DESCRIPTION:Predicted high tide 3.37 ft MLLW at 7:30 AM at NOAA gauge Was
+ hington DC (8594900). Water there has been running about 0.65 ft above p
+ redictions. Flood level used 4.2 ft MLLW. Check the National Weather Ser
+ vice water level forecast for Washington DC before you go: https://water
+ .noaa.gov/gauges/wasd2 . Map flooding with the Sea Level Rise app for Ca
+ tch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-md-WADC-20270420@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270420T071700
+DTEND;TZID=America/New_York:20270420T091700
+SUMMARY:Amplified tide near Washington DC (43% chance of flooding)
+DESCRIPTION:Predicted high tide 3.45 ft MLLW at 8:17 AM at NOAA gauge Was
+ hington DC (8594900). Water there has been running about 0.65 ft above p
+ redictions. Flood level used 4.2 ft MLLW. Check the National Weather Ser
+ vice water level forecast for Washington DC before you go: https://water
+ .noaa.gov/gauges/wasd2 . Map flooding with the Sea Level Rise app for Ca
+ tch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-md-WADC-20270421@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270421T080100
+DTEND;TZID=America/New_York:20270421T100100
+SUMMARY:Amplified tide near Washington DC (45% chance of flooding)
+DESCRIPTION:Predicted high tide 3.47 ft MLLW at 9:01 AM at NOAA gauge Was
+ hington DC (8594900). Water there has been running about 0.65 ft above p
+ redictions. Flood level used 4.2 ft MLLW. Check the National Weather Ser
+ vice water level forecast for Washington DC before you go: https://water
+ .noaa.gov/gauges/wasd2 . Map flooding with the Sea Level Rise app for Ca
+ tch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-md-WADC-20270422@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270422T084300
+DTEND;TZID=America/New_York:20270422T104300
+SUMMARY:Amplified tide near Washington DC (43% chance of flooding)
+DESCRIPTION:Predicted high tide 3.44 ft MLLW at 9:43 AM at NOAA gauge Was
+ hington DC (8594900). Water there has been running about 0.65 ft above p
+ redictions. Flood level used 4.2 ft MLLW. Check the National Weather Ser
+ vice water level forecast for Washington DC before you go: https://water
+ .noaa.gov/gauges/wasd2 . Map flooding with the Sea Level Rise app for Ca
+ tch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-md-WADC-20270423@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270423T092500
+DTEND;TZID=America/New_York:20270423T112500
+SUMMARY:Amplified tide near Washington DC (37% chance of flooding)
+DESCRIPTION:Predicted high tide 3.37 ft MLLW at 10:25 AM at NOAA gauge Wa
+ shington DC (8594900). Water there has been running about 0.65 ft above 
+ predictions. Flood level used 4.2 ft MLLW. Check the National Weather Se
+ rvice water level forecast for Washington DC before you go: https://wate
+ r.noaa.gov/gauges/wasd2 . Map flooding with the Sea Level Rise app for C
+ atch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-md-WADC-20270505@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270505T064200
+DTEND;TZID=America/New_York:20270505T084200
+SUMMARY:Amplified tide near Washington DC (39% chance of flooding)
+DESCRIPTION:Predicted high tide 3.40 ft MLLW at 7:42 AM at NOAA gauge Was
+ hington DC (8594900). Water there has been running about 0.65 ft above p
+ redictions. Flood level used 4.2 ft MLLW. Check the National Weather Ser
+ vice water level forecast for Washington DC before you go: https://water
+ .noaa.gov/gauges/wasd2 . Map flooding with the Sea Level Rise app for Ca
+ tch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-md-WADC-20270506@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270506T072300
+DTEND;TZID=America/New_York:20270506T092300
+SUMMARY:Amplified tide near Washington DC (48% chance of flooding)
+DESCRIPTION:Predicted high tide 3.50 ft MLLW at 8:23 AM at NOAA gauge Was
+ hington DC (8594900). Water there has been running about 0.65 ft above p
+ redictions. Flood level used 4.2 ft MLLW. Check the National Weather Ser
+ vice water level forecast for Washington DC before you go: https://water
+ .noaa.gov/gauges/wasd2 . Map flooding with the Sea Level Rise app for Ca
+ tch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-md-WADC-20270507@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270507T080500
+DTEND;TZID=America/New_York:20270507T100500
+SUMMARY:King tide near Washington DC (52% chance of flooding)
+DESCRIPTION:Predicted high tide 3.55 ft MLLW at 9:05 AM at NOAA gauge Was
+ hington DC (8594900). Water there has been running about 0.65 ft above p
+ redictions. Flood level used 4.2 ft MLLW. Check the National Weather Ser
+ vice water level forecast for Washington DC before you go: https://water
+ .noaa.gov/gauges/wasd2 . Map flooding with the Sea Level Rise app for Ca
+ tch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-md-WADC-20270508@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270508T085000
+DTEND;TZID=America/New_York:20270508T105000
+SUMMARY:King tide near Washington DC (53% chance of flooding)
+DESCRIPTION:Predicted high tide 3.56 ft MLLW at 9:50 AM at NOAA gauge Was
+ hington DC (8594900). Water there has been running about 0.65 ft above p
+ redictions. Flood level used 4.2 ft MLLW. Check the National Weather Ser
+ vice water level forecast for Washington DC before you go: https://water
+ .noaa.gov/gauges/wasd2 . Map flooding with the Sea Level Rise app for Ca
+ tch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-md-WADC-20270509@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270509T093900
+DTEND;TZID=America/New_York:20270509T113900
+SUMMARY:Amplified tide near Washington DC (49% chance of flooding)
+DESCRIPTION:Predicted high tide 3.51 ft MLLW at 10:39 AM at NOAA gauge Wa
+ shington DC (8594900). Water there has been running about 0.65 ft above 
+ predictions. Flood level used 4.2 ft MLLW. Check the National Weather Se
+ rvice water level forecast for Washington DC before you go: https://wate
+ r.noaa.gov/gauges/wasd2 . Map flooding with the Sea Level Rise app for C
+ atch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-md-WADC-20270510@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270510T103200
+DTEND;TZID=America/New_York:20270510T123200
+SUMMARY:Amplified tide near Washington DC (41% chance of flooding)
+DESCRIPTION:Predicted high tide 3.42 ft MLLW at 11:32 AM at NOAA gauge Wa
+ shington DC (8594900). Water there has been running about 0.65 ft above 
+ predictions. Flood level used 4.2 ft MLLW. Check the National Weather Se
+ rvice water level forecast for Washington DC before you go: https://wate
+ r.noaa.gov/gauges/wasd2 . Map flooding with the Sea Level Rise app for C
+ atch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-md-WADC-20270511@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270511T113100
+DTEND;TZID=America/New_York:20270511T133100
+SUMMARY:Amplified tide near Washington DC (32% chance of flooding)
+DESCRIPTION:Predicted high tide 3.31 ft MLLW at 12:31 PM at NOAA gauge Wa
+ shington DC (8594900). Water there has been running about 0.65 ft above 
+ predictions. Flood level used 4.2 ft MLLW. Check the National Weather Se
+ rvice water level forecast for Washington DC before you go: https://wate
+ r.noaa.gov/gauges/wasd2 . Map flooding with the Sea Level Rise app for C
+ atch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-md-WADC-20270516@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270516T042800
+DTEND;TZID=America/New_York:20270516T062800
+SUMMARY:Amplified tide near Washington DC (34% chance of flooding)
+DESCRIPTION:Predicted high tide 3.33 ft MLLW at 5:28 AM at NOAA gauge Was
+ hington DC (8594900). Water there has been running about 0.65 ft above p
+ redictions. Flood level used 4.2 ft MLLW. Check the National Weather Ser
+ vice water level forecast for Washington DC before you go: https://water
+ .noaa.gov/gauges/wasd2 . Map flooding with the Sea Level Rise app for Ca
+ tch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-md-WADC-20270517@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270517T051900
+DTEND;TZID=America/New_York:20270517T071900
+SUMMARY:Amplified tide near Washington DC (42% chance of flooding)
+DESCRIPTION:Predicted high tide 3.44 ft MLLW at 6:19 AM at NOAA gauge Was
+ hington DC (8594900). Water there has been running about 0.65 ft above p
+ redictions. Flood level used 4.2 ft MLLW. Check the National Weather Ser
+ vice water level forecast for Washington DC before you go: https://water
+ .noaa.gov/gauges/wasd2 . Map flooding with the Sea Level Rise app for Ca
+ tch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-md-WADC-20270518@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270518T060800
+DTEND;TZID=America/New_York:20270518T080800
+SUMMARY:Amplified tide near Washington DC (49% chance of flooding)
+DESCRIPTION:Predicted high tide 3.51 ft MLLW at 7:08 AM at NOAA gauge Was
+ hington DC (8594900). Water there has been running about 0.65 ft above p
+ redictions. Flood level used 4.2 ft MLLW. Check the National Weather Ser
+ vice water level forecast for Washington DC before you go: https://water
+ .noaa.gov/gauges/wasd2 . Map flooding with the Sea Level Rise app for Ca
+ tch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-md-WADC-20270519@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270519T065300
+DTEND;TZID=America/New_York:20270519T085300
+SUMMARY:Amplified tide near Washington DC (52% chance of flooding)
+DESCRIPTION:Predicted high tide 3.55 ft MLLW at 7:53 AM at NOAA gauge Was
+ hington DC (8594900). Water there has been running about 0.65 ft above p
+ redictions. Flood level used 4.2 ft MLLW. Check the National Weather Ser
+ vice water level forecast for Washington DC before you go: https://water
+ .noaa.gov/gauges/wasd2 . Map flooding with the Sea Level Rise app for Ca
+ tch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-md-WADC-20270520@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270520T073700
+DTEND;TZID=America/New_York:20270520T093700
+SUMMARY:Amplified tide near Washington DC (51% chance of flooding)
+DESCRIPTION:Predicted high tide 3.54 ft MLLW at 8:37 AM at NOAA gauge Was
+ hington DC (8594900). Water there has been running about 0.65 ft above p
+ redictions. Flood level used 4.2 ft MLLW. Check the National Weather Ser
+ vice water level forecast for Washington DC before you go: https://water
+ .noaa.gov/gauges/wasd2 . Map flooding with the Sea Level Rise app for Ca
+ tch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-md-WADC-20270521@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270521T081800
+DTEND;TZID=America/New_York:20270521T101800
+SUMMARY:Amplified tide near Washington DC (48% chance of flooding)
+DESCRIPTION:Predicted high tide 3.50 ft MLLW at 9:18 AM at NOAA gauge Was
+ hington DC (8594900). Water there has been running about 0.65 ft above p
+ redictions. Flood level used 4.2 ft MLLW. Check the National Weather Ser
+ vice water level forecast for Washington DC before you go: https://water
+ .noaa.gov/gauges/wasd2 . Map flooding with the Sea Level Rise app for Ca
+ tch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-md-WADC-20270522@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270522T085800
+DTEND;TZID=America/New_York:20270522T105800
+SUMMARY:Amplified tide near Washington DC (41% chance of flooding)
+DESCRIPTION:Predicted high tide 3.42 ft MLLW at 9:58 AM at NOAA gauge Was
+ hington DC (8594900). Water there has been running about 0.65 ft above p
+ redictions. Flood level used 4.2 ft MLLW. Check the National Weather Ser
+ vice water level forecast for Washington DC before you go: https://water
+ .noaa.gov/gauges/wasd2 . Map flooding with the Sea Level Rise app for Ca
+ tch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-md-WADC-20270523@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270523T093800
+DTEND;TZID=America/New_York:20270523T113800
+SUMMARY:Amplified tide near Washington DC (34% chance of flooding)
+DESCRIPTION:Predicted high tide 3.33 ft MLLW at 10:38 AM at NOAA gauge Wa
+ shington DC (8594900). Water there has been running about 0.65 ft above 
+ predictions. Flood level used 4.2 ft MLLW. Check the National Weather Se
+ rvice water level forecast for Washington DC before you go: https://wate
+ r.noaa.gov/gauges/wasd2 . Map flooding with the Sea Level Rise app for C
+ atch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-md-WADC-20270602@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270602T052200
+DTEND;TZID=America/New_York:20270602T072200
+SUMMARY:Amplified tide near Washington DC (39% chance of flooding)
+DESCRIPTION:Predicted high tide 3.40 ft MLLW at 6:22 AM at NOAA gauge Was
+ hington DC (8594900). Water there has been running about 0.65 ft above p
+ redictions. Flood level used 4.2 ft MLLW. Check the National Weather Ser
+ vice water level forecast for Washington DC before you go: https://water
+ .noaa.gov/gauges/wasd2 . Map flooding with the Sea Level Rise app for Ca
+ tch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-md-WADC-20270603@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270603T060900
+DTEND;TZID=America/New_York:20270603T080900
+SUMMARY:Amplified tide near Washington DC (49% chance of flooding)
+DESCRIPTION:Predicted high tide 3.52 ft MLLW at 7:09 AM at NOAA gauge Was
+ hington DC (8594900). Water there has been running about 0.65 ft above p
+ redictions. Flood level used 4.2 ft MLLW. Check the National Weather Ser
+ vice water level forecast for Washington DC before you go: https://water
+ .noaa.gov/gauges/wasd2 . Map flooding with the Sea Level Rise app for Ca
+ tch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-md-WADC-20270604@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270604T065600
+DTEND;TZID=America/New_York:20270604T085600
+SUMMARY:King tide near Washington DC (56% chance of flooding)
+DESCRIPTION:Predicted high tide 3.60 ft MLLW at 7:56 AM at NOAA gauge Was
+ hington DC (8594900). Water there has been running about 0.65 ft above p
+ redictions. Flood level used 4.2 ft MLLW. Check the National Weather Ser
+ vice water level forecast for Washington DC before you go: https://water
+ .noaa.gov/gauges/wasd2 . Map flooding with the Sea Level Rise app for Ca
+ tch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-md-WADC-20270605@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270605T074500
+DTEND;TZID=America/New_York:20270605T094500
+SUMMARY:King tide near Washington DC (58% chance of flooding)
+DESCRIPTION:Predicted high tide 3.62 ft MLLW at 8:45 AM at NOAA gauge Was
+ hington DC (8594900). Water there has been running about 0.65 ft above p
+ redictions. Flood level used 4.2 ft MLLW. Check the National Weather Ser
+ vice water level forecast for Washington DC before you go: https://water
+ .noaa.gov/gauges/wasd2 . Map flooding with the Sea Level Rise app for Ca
+ tch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-md-WADC-20270606@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270606T083400
+DTEND;TZID=America/New_York:20270606T103400
+SUMMARY:King tide near Washington DC (56% chance of flooding)
+DESCRIPTION:Predicted high tide 3.59 ft MLLW at 9:34 AM at NOAA gauge Was
+ hington DC (8594900). Water there has been running about 0.65 ft above p
+ redictions. Flood level used 4.2 ft MLLW. Check the National Weather Ser
+ vice water level forecast for Washington DC before you go: https://water
+ .noaa.gov/gauges/wasd2 . Map flooding with the Sea Level Rise app for Ca
+ tch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-md-WADC-20270607@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270607T092700
+DTEND;TZID=America/New_York:20270607T112700
+SUMMARY:Amplified tide near Washington DC (49% chance of flooding)
+DESCRIPTION:Predicted high tide 3.51 ft MLLW at 10:27 AM at NOAA gauge Wa
+ shington DC (8594900). Water there has been running about 0.65 ft above 
+ predictions. Flood level used 4.2 ft MLLW. Check the National Weather Se
+ rvice water level forecast for Washington DC before you go: https://wate
+ r.noaa.gov/gauges/wasd2 . Map flooding with the Sea Level Rise app for C
+ atch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-md-WADC-20270608@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270608T102400
+DTEND;TZID=America/New_York:20270608T122400
+SUMMARY:Amplified tide near Washington DC (39% chance of flooding)
+DESCRIPTION:Predicted high tide 3.40 ft MLLW at 11:24 AM at NOAA gauge Wa
+ shington DC (8594900). Water there has been running about 0.65 ft above 
+ predictions. Flood level used 4.2 ft MLLW. Check the National Weather Se
+ rvice water level forecast for Washington DC before you go: https://wate
+ r.noaa.gov/gauges/wasd2 . Map flooding with the Sea Level Rise app for C
+ atch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-md-WADC-20270614@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270614T040500
+DTEND;TZID=America/New_York:20270614T060500
+SUMMARY:Amplified tide near Washington DC (34% chance of flooding)
+DESCRIPTION:Predicted high tide 3.33 ft MLLW at 5:05 AM at NOAA gauge Was
+ hington DC (8594900). Water there has been running about 0.65 ft above p
+ redictions. Flood level used 4.2 ft MLLW. Check the National Weather Ser
+ vice water level forecast for Washington DC before you go: https://water
+ .noaa.gov/gauges/wasd2 . Map flooding with the Sea Level Rise app for Ca
+ tch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-md-WADC-20270615@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270615T045700
+DTEND;TZID=America/New_York:20270615T065700
+SUMMARY:Amplified tide near Washington DC (39% chance of flooding)
+DESCRIPTION:Predicted high tide 3.39 ft MLLW at 5:57 AM at NOAA gauge Was
+ hington DC (8594900). Water there has been running about 0.65 ft above p
+ redictions. Flood level used 4.2 ft MLLW. Check the National Weather Ser
+ vice water level forecast for Washington DC before you go: https://water
+ .noaa.gov/gauges/wasd2 . Map flooding with the Sea Level Rise app for Ca
+ tch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-md-WADC-20270616@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270616T054600
+DTEND;TZID=America/New_York:20270616T074600
+SUMMARY:Amplified tide near Washington DC (42% chance of flooding)
+DESCRIPTION:Predicted high tide 3.43 ft MLLW at 6:46 AM at NOAA gauge Was
+ hington DC (8594900). Water there has been running about 0.65 ft above p
+ redictions. Flood level used 4.2 ft MLLW. Check the National Weather Ser
+ vice water level forecast for Washington DC before you go: https://water
+ .noaa.gov/gauges/wasd2 . Map flooding with the Sea Level Rise app for Ca
+ tch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-md-WADC-20270617@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270617T063200
+DTEND;TZID=America/New_York:20270617T083200
+SUMMARY:Amplified tide near Washington DC (43% chance of flooding)
+DESCRIPTION:Predicted high tide 3.45 ft MLLW at 7:32 AM at NOAA gauge Was
+ hington DC (8594900). Water there has been running about 0.65 ft above p
+ redictions. Flood level used 4.2 ft MLLW. Check the National Weather Ser
+ vice water level forecast for Washington DC before you go: https://water
+ .noaa.gov/gauges/wasd2 . Map flooding with the Sea Level Rise app for Ca
+ tch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-md-WADC-20270618@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270618T071500
+DTEND;TZID=America/New_York:20270618T091500
+SUMMARY:Amplified tide near Washington DC (42% chance of flooding)
+DESCRIPTION:Predicted high tide 3.43 ft MLLW at 8:15 AM at NOAA gauge Was
+ hington DC (8594900). Water there has been running about 0.65 ft above p
+ redictions. Flood level used 4.2 ft MLLW. Check the National Weather Ser
+ vice water level forecast for Washington DC before you go: https://water
+ .noaa.gov/gauges/wasd2 . Map flooding with the Sea Level Rise app for Ca
+ tch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-md-WADC-20270619@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270619T075600
+DTEND;TZID=America/New_York:20270619T095600
+SUMMARY:Amplified tide near Washington DC (39% chance of flooding)
+DESCRIPTION:Predicted high tide 3.39 ft MLLW at 8:56 AM at NOAA gauge Was
+ hington DC (8594900). Water there has been running about 0.65 ft above p
+ redictions. Flood level used 4.2 ft MLLW. Check the National Weather Ser
+ vice water level forecast for Washington DC before you go: https://water
+ .noaa.gov/gauges/wasd2 . Map flooding with the Sea Level Rise app for Ca
+ tch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-md-WADC-20270620@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270620T083600
+DTEND;TZID=America/New_York:20270620T103600
+SUMMARY:Amplified tide near Washington DC (34% chance of flooding)
+DESCRIPTION:Predicted high tide 3.33 ft MLLW at 9:36 AM at NOAA gauge Was
+ hington DC (8594900). Water there has been running about 0.65 ft above p
+ redictions. Flood level used 4.2 ft MLLW. Check the National Weather Ser
+ vice water level forecast for Washington DC before you go: https://water
+ .noaa.gov/gauges/wasd2 . Map flooding with the Sea Level Rise app for Ca
+ tch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-md-WADC-20270701@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270701T044700
+DTEND;TZID=America/New_York:20270701T064700
+SUMMARY:Amplified tide near Washington DC (38% chance of flooding)
+DESCRIPTION:Predicted high tide 3.38 ft MLLW at 5:47 AM at NOAA gauge Was
+ hington DC (8594900). Water there has been running about 0.65 ft above p
+ redictions. Flood level used 4.2 ft MLLW. Check the National Weather Ser
+ vice water level forecast for Washington DC before you go: https://water
+ .noaa.gov/gauges/wasd2 . Map flooding with the Sea Level Rise app for Ca
+ tch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-md-WADC-20270702@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270702T054200
+DTEND;TZID=America/New_York:20270702T074200
+SUMMARY:Amplified tide near Washington DC (46% chance of flooding)
+DESCRIPTION:Predicted high tide 3.48 ft MLLW at 6:42 AM at NOAA gauge Was
+ hington DC (8594900). Water there has been running about 0.65 ft above p
+ redictions. Flood level used 4.2 ft MLLW. Check the National Weather Ser
+ vice water level forecast for Washington DC before you go: https://water
+ .noaa.gov/gauges/wasd2 . Map flooding with the Sea Level Rise app for Ca
+ tch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-md-WADC-20270703@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270703T063600
+DTEND;TZID=America/New_York:20270703T083600
+SUMMARY:Amplified tide near Washington DC (51% chance of flooding)
+DESCRIPTION:Predicted high tide 3.54 ft MLLW at 7:36 AM at NOAA gauge Was
+ hington DC (8594900). Water there has been running about 0.65 ft above p
+ redictions. Flood level used 4.2 ft MLLW. Check the National Weather Ser
+ vice water level forecast for Washington DC before you go: https://water
+ .noaa.gov/gauges/wasd2 . Map flooding with the Sea Level Rise app for Ca
+ tch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-md-WADC-20270704@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270704T072900
+DTEND;TZID=America/New_York:20270704T092900
+SUMMARY:King tide near Washington DC (53% chance of flooding)
+DESCRIPTION:Predicted high tide 3.56 ft MLLW at 8:29 AM at NOAA gauge Was
+ hington DC (8594900). Water there has been running about 0.65 ft above p
+ redictions. Flood level used 4.2 ft MLLW. Check the National Weather Ser
+ vice water level forecast for Washington DC before you go: https://water
+ .noaa.gov/gauges/wasd2 . Map flooding with the Sea Level Rise app for Ca
+ tch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-md-WADC-20270705@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270705T082300
+DTEND;TZID=America/New_York:20270705T102300
+SUMMARY:Amplified tide near Washington DC (50% chance of flooding)
+DESCRIPTION:Predicted high tide 3.52 ft MLLW at 9:23 AM at NOAA gauge Was
+ hington DC (8594900). Water there has been running about 0.65 ft above p
+ redictions. Flood level used 4.2 ft MLLW. Check the National Weather Ser
+ vice water level forecast for Washington DC before you go: https://water
+ .noaa.gov/gauges/wasd2 . Map flooding with the Sea Level Rise app for Ca
+ tch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-md-WADC-20270706@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270706T091600
+DTEND;TZID=America/New_York:20270706T111600
+SUMMARY:Amplified tide near Washington DC (43% chance of flooding)
+DESCRIPTION:Predicted high tide 3.44 ft MLLW at 10:16 AM at NOAA gauge Wa
+ shington DC (8594900). Water there has been running about 0.65 ft above 
+ predictions. Flood level used 4.2 ft MLLW. Check the National Weather Se
+ rvice water level forecast for Washington DC before you go: https://wate
+ r.noaa.gov/gauges/wasd2 . Map flooding with the Sea Level Rise app for C
+ atch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-md-WADC-20270707@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270707T101200
+DTEND;TZID=America/New_York:20270707T121200
+SUMMARY:Amplified tide near Washington DC (34% chance of flooding)
+DESCRIPTION:Predicted high tide 3.33 ft MLLW at 11:12 AM at NOAA gauge Wa
+ shington DC (8594900). Water there has been running about 0.65 ft above 
+ predictions. Flood level used 4.2 ft MLLW. Check the National Weather Se
+ rvice water level forecast for Washington DC before you go: https://wate
+ r.noaa.gov/gauges/wasd2 . Map flooding with the Sea Level Rise app for C
+ atch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-md-WADC-20270730@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270730T042100
+DTEND;TZID=America/New_York:20270730T062100
+SUMMARY:Amplified tide near Washington DC (33% chance of flooding)
+DESCRIPTION:Predicted high tide 3.32 ft MLLW at 5:21 AM at NOAA gauge Was
+ hington DC (8594900). Water there has been running about 0.65 ft above p
+ redictions. Flood level used 4.2 ft MLLW. Check the National Weather Ser
+ vice water level forecast for Washington DC before you go: https://water
+ .noaa.gov/gauges/wasd2 . Map flooding with the Sea Level Rise app for Ca
+ tch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-md-WADC-20270731@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270731T052300
+DTEND;TZID=America/New_York:20270731T072300
+SUMMARY:Amplified tide near Washington DC (40% chance of flooding)
+DESCRIPTION:Predicted high tide 3.40 ft MLLW at 6:23 AM at NOAA gauge Was
+ hington DC (8594900). Water there has been running about 0.65 ft above p
+ redictions. Flood level used 4.2 ft MLLW. Check the National Weather Ser
+ vice water level forecast for Washington DC before you go: https://water
+ .noaa.gov/gauges/wasd2 . Map flooding with the Sea Level Rise app for Ca
+ tch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-md-WADC-20270801@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270801T062100
+DTEND;TZID=America/New_York:20270801T082100
+SUMMARY:Amplified tide near Washington DC (45% chance of flooding)
+DESCRIPTION:Predicted high tide 3.47 ft MLLW at 7:21 AM at NOAA gauge Was
+ hington DC (8594900). Water there has been running about 0.65 ft above p
+ redictions. Flood level used 4.2 ft MLLW. Check the National Weather Ser
+ vice water level forecast for Washington DC before you go: https://water
+ .noaa.gov/gauges/wasd2 . Map flooding with the Sea Level Rise app for Ca
+ tch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-md-WADC-20270802@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270802T071700
+DTEND;TZID=America/New_York:20270802T091700
+SUMMARY:Amplified tide near Washington DC (48% chance of flooding)
+DESCRIPTION:Predicted high tide 3.50 ft MLLW at 8:17 AM at NOAA gauge Was
+ hington DC (8594900). Water there has been running about 0.65 ft above p
+ redictions. Flood level used 4.2 ft MLLW. Check the National Weather Ser
+ vice water level forecast for Washington DC before you go: https://water
+ .noaa.gov/gauges/wasd2 . Map flooding with the Sea Level Rise app for Ca
+ tch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-md-WADC-20270803@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270803T081100
+DTEND;TZID=America/New_York:20270803T101100
+SUMMARY:Amplified tide near Washington DC (47% chance of flooding)
+DESCRIPTION:Predicted high tide 3.49 ft MLLW at 9:11 AM at NOAA gauge Was
+ hington DC (8594900). Water there has been running about 0.65 ft above p
+ redictions. Flood level used 4.2 ft MLLW. Check the National Weather Ser
+ vice water level forecast for Washington DC before you go: https://water
+ .noaa.gov/gauges/wasd2 . Map flooding with the Sea Level Rise app for Ca
+ tch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-md-WADC-20270804@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270804T090300
+DTEND;TZID=America/New_York:20270804T110300
+SUMMARY:Amplified tide near Washington DC (42% chance of flooding)
+DESCRIPTION:Predicted high tide 3.43 ft MLLW at 10:03 AM at NOAA gauge Wa
+ shington DC (8594900). Water there has been running about 0.65 ft above 
+ predictions. Flood level used 4.2 ft MLLW. Check the National Weather Se
+ rvice water level forecast for Washington DC before you go: https://wate
+ r.noaa.gov/gauges/wasd2 . Map flooding with the Sea Level Rise app for C
+ atch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-md-WADC-20270805@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270805T095500
+DTEND;TZID=America/New_York:20270805T115500
+SUMMARY:Amplified tide near Washington DC (38% chance of flooding)
+DESCRIPTION:Predicted high tide 3.32 ft MLLW at 10:55 AM at NOAA gauge Wa
+ shington DC (8594900). Water there has been running about 0.65 ft above 
+ predictions. Flood level used 4.2 ft MLLW. Check the National Weather Se
+ rvice water level forecast for Washington DC before you go: https://wate
+ r.noaa.gov/gauges/wasd2 . Map flooding with the Sea Level Rise app for C
+ atch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-md-WADC-20270807@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270806T232000
+DTEND;TZID=America/New_York:20270807T012000
+SUMMARY:Amplified tide near Washington DC (37% chance of flooding)
+DESCRIPTION:Predicted high tide 3.37 ft MLLW at 12:20 AM at NOAA gauge Wa
+ shington DC (8594900). Water there has been running about 0.65 ft above 
+ predictions. Flood level used 4.2 ft MLLW. Check the National Weather Se
+ rvice water level forecast for Washington DC before you go: https://wate
+ r.noaa.gov/gauges/wasd2 . Map flooding with the Sea Level Rise app for C
+ atch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-md-WADC-20270808@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270808T001300
+DTEND;TZID=America/New_York:20270808T021300
+SUMMARY:Amplified tide near Washington DC (33% chance of flooding)
+DESCRIPTION:Predicted high tide 3.32 ft MLLW at 1:13 AM at NOAA gauge Was
+ hington DC (8594900). Water there has been running about 0.65 ft above p
+ redictions. Flood level used 4.2 ft MLLW. Check the National Weather Ser
+ vice water level forecast for Washington DC before you go: https://water
+ .noaa.gov/gauges/wasd2 . Map flooding with the Sea Level Rise app for Ca
+ tch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-md-WADC-20270823@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270822T230300
+DTEND;TZID=America/New_York:20270823T010300
+SUMMARY:Amplified tide near Washington DC (32% chance of flooding)
+DESCRIPTION:Predicted high tide 3.31 ft MLLW at 12:03 AM at NOAA gauge Wa
+ shington DC (8594900). Water there has been running about 0.65 ft above 
+ predictions. Flood level used 4.2 ft MLLW. Check the National Weather Se
+ rvice water level forecast for Washington DC before you go: https://wate
+ r.noaa.gov/gauges/wasd2 . Map flooding with the Sea Level Rise app for C
+ atch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-md-WADC-20270824@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270823T234900
+DTEND;TZID=America/New_York:20270824T014900
+SUMMARY:Amplified tide near Washington DC (35% chance of flooding)
+DESCRIPTION:Predicted high tide 3.34 ft MLLW at 12:49 AM at NOAA gauge Wa
+ shington DC (8594900). Water there has been running about 0.65 ft above 
+ predictions. Flood level used 4.2 ft MLLW. Check the National Weather Se
+ rvice water level forecast for Washington DC before you go: https://wate
+ r.noaa.gov/gauges/wasd2 . Map flooding with the Sea Level Rise app for C
+ atch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-md-WADC-20270825@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270825T003900
+DTEND;TZID=America/New_York:20270825T023900
+SUMMARY:Amplified tide near Washington DC (34% chance of flooding)
+DESCRIPTION:Predicted high tide 3.33 ft MLLW at 1:39 AM at NOAA gauge Was
+ hington DC (8594900). Water there has been running about 0.65 ft above p
+ redictions. Flood level used 4.2 ft MLLW. Check the National Weather Ser
+ vice water level forecast for Washington DC before you go: https://water
+ .noaa.gov/gauges/wasd2 . Map flooding with the Sea Level Rise app for Ca
+ tch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-md-WADC-20270829@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270829T051000
+DTEND;TZID=America/New_York:20270829T071000
+SUMMARY:Amplified tide near Washington DC (36% chance of flooding)
+DESCRIPTION:Predicted high tide 3.35 ft MLLW at 6:10 AM at NOAA gauge Was
+ hington DC (8594900). Water there has been running about 0.65 ft above p
+ redictions. Flood level used 4.2 ft MLLW. Check the National Weather Ser
+ vice water level forecast for Washington DC before you go: https://water
+ .noaa.gov/gauges/wasd2 . Map flooding with the Sea Level Rise app for Ca
+ tch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-md-WADC-20270830@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270830T060900
+DTEND;TZID=America/New_York:20270830T080900
+SUMMARY:Amplified tide near Washington DC (42% chance of flooding)
+DESCRIPTION:Predicted high tide 3.44 ft MLLW at 7:09 AM at NOAA gauge Was
+ hington DC (8594900). Water there has been running about 0.65 ft above p
+ redictions. Flood level used 4.2 ft MLLW. Check the National Weather Ser
+ vice water level forecast for Washington DC before you go: https://water
+ .noaa.gov/gauges/wasd2 . Map flooding with the Sea Level Rise app for Ca
+ tch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-md-WADC-20270831@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270831T070500
+DTEND;TZID=America/New_York:20270831T090500
+SUMMARY:Amplified tide near Washington DC (47% chance of flooding)
+DESCRIPTION:Predicted high tide 3.49 ft MLLW at 8:05 AM at NOAA gauge Was
+ hington DC (8594900). Water there has been running about 0.65 ft above p
+ redictions. Flood level used 4.2 ft MLLW. Check the National Weather Ser
+ vice water level forecast for Washington DC before you go: https://water
+ .noaa.gov/gauges/wasd2 . Map flooding with the Sea Level Rise app for Ca
+ tch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-md-WADC-20270901@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270901T075600
+DTEND;TZID=America/New_York:20270901T095600
+SUMMARY:Amplified tide near Washington DC (51% chance of flooding)
+DESCRIPTION:Predicted high tide 3.50 ft MLLW at 8:56 AM at NOAA gauge Was
+ hington DC (8594900). Water there has been running about 0.65 ft above p
+ redictions. Flood level used 4.2 ft MLLW. Check the National Weather Ser
+ vice water level forecast for Washington DC before you go: https://water
+ .noaa.gov/gauges/wasd2 . Map flooding with the Sea Level Rise app for Ca
+ tch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-md-WADC-20270902@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270902T084500
+DTEND;TZID=America/New_York:20270902T104500
+SUMMARY:King tide near Washington DC (54% chance of flooding)
+DESCRIPTION:Predicted high tide 3.44 ft MLLW at 9:45 AM at NOAA gauge Was
+ hington DC (8594900). Water there has been running about 0.65 ft above p
+ redictions. Flood level used 4.2 ft MLLW. Check the National Weather Ser
+ vice water level forecast for Washington DC before you go: https://water
+ .noaa.gov/gauges/wasd2 . Map flooding with the Sea Level Rise app for Ca
+ tch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-md-WADC-20270903@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270903T215800
+DTEND;TZID=America/New_York:20270903T235800
+SUMMARY:Amplified tide near Washington DC (52% chance of flooding)
+DESCRIPTION:Predicted high tide 3.55 ft MLLW at 10:58 PM at NOAA gauge Wa
+ shington DC (8594900). Water there has been running about 0.65 ft above 
+ predictions. Flood level used 4.2 ft MLLW. Check the National Weather Se
+ rvice water level forecast for Washington DC before you go: https://wate
+ r.noaa.gov/gauges/wasd2 . Map flooding with the Sea Level Rise app for C
+ atch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-md-WADC-20270904@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270904T224800
+DTEND;TZID=America/New_York:20270905T004800
+SUMMARY:Amplified tide near Washington DC (46% chance of flooding)
+DESCRIPTION:Predicted high tide 3.48 ft MLLW at 11:48 PM at NOAA gauge Wa
+ shington DC (8594900). Water there has been running about 0.65 ft above 
+ predictions. Flood level used 4.2 ft MLLW. Check the National Weather Se
+ rvice water level forecast for Washington DC before you go: https://wate
+ r.noaa.gov/gauges/wasd2 . Map flooding with the Sea Level Rise app for C
+ atch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-md-WADC-20270906@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270905T234000
+DTEND;TZID=America/New_York:20270906T014000
+SUMMARY:Amplified tide near Washington DC (38% chance of flooding)
+DESCRIPTION:Predicted high tide 3.38 ft MLLW at 12:40 AM at NOAA gauge Wa
+ shington DC (8594900). Water there has been running about 0.65 ft above 
+ predictions. Flood level used 4.2 ft MLLW. Check the National Weather Se
+ rvice water level forecast for Washington DC before you go: https://wate
+ r.noaa.gov/gauges/wasd2 . Map flooding with the Sea Level Rise app for C
+ atch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-md-WADC-20270917@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270917T204500
+DTEND;TZID=America/New_York:20270917T224500
+SUMMARY:Amplified tide near Washington DC (35% chance of flooding)
+DESCRIPTION:Predicted high tide 3.34 ft MLLW at 9:45 PM at NOAA gauge Was
+ hington DC (8594900). Water there has been running about 0.65 ft above p
+ redictions. Flood level used 4.2 ft MLLW. Check the National Weather Ser
+ vice water level forecast for Washington DC before you go: https://water
+ .noaa.gov/gauges/wasd2 . Map flooding with the Sea Level Rise app for Ca
+ tch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-md-WADC-20270918@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270918T211600
+DTEND;TZID=America/New_York:20270918T231600
+SUMMARY:Amplified tide near Washington DC (39% chance of flooding)
+DESCRIPTION:Predicted high tide 3.40 ft MLLW at 10:16 PM at NOAA gauge Wa
+ shington DC (8594900). Water there has been running about 0.65 ft above 
+ predictions. Flood level used 4.2 ft MLLW. Check the National Weather Se
+ rvice water level forecast for Washington DC before you go: https://wate
+ r.noaa.gov/gauges/wasd2 . Map flooding with the Sea Level Rise app for C
+ atch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-md-WADC-20270919@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270919T215300
+DTEND;TZID=America/New_York:20270919T235300
+SUMMARY:Amplified tide near Washington DC (43% chance of flooding)
+DESCRIPTION:Predicted high tide 3.44 ft MLLW at 10:53 PM at NOAA gauge Wa
+ shington DC (8594900). Water there has been running about 0.65 ft above 
+ predictions. Flood level used 4.2 ft MLLW. Check the National Weather Se
+ rvice water level forecast for Washington DC before you go: https://wate
+ r.noaa.gov/gauges/wasd2 . Map flooding with the Sea Level Rise app for C
+ atch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-md-WADC-20270920@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270920T223500
+DTEND;TZID=America/New_York:20270921T003500
+SUMMARY:Amplified tide near Washington DC (44% chance of flooding)
+DESCRIPTION:Predicted high tide 3.45 ft MLLW at 11:35 PM at NOAA gauge Wa
+ shington DC (8594900). Water there has been running about 0.65 ft above 
+ predictions. Flood level used 4.2 ft MLLW. Check the National Weather Se
+ rvice water level forecast for Washington DC before you go: https://wate
+ r.noaa.gov/gauges/wasd2 . Map flooding with the Sea Level Rise app for C
+ atch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-md-WADC-20270922@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270921T232300
+DTEND;TZID=America/New_York:20270922T012300
+SUMMARY:Amplified tide near Washington DC (42% chance of flooding)
+DESCRIPTION:Predicted high tide 3.43 ft MLLW at 12:23 AM at NOAA gauge Wa
+ shington DC (8594900). Water there has been running about 0.65 ft above 
+ predictions. Flood level used 4.2 ft MLLW. Check the National Weather Se
+ rvice water level forecast for Washington DC before you go: https://wate
+ r.noaa.gov/gauges/wasd2 . Map flooding with the Sea Level Rise app for C
+ atch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-md-WADC-20270923@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270923T001700
+DTEND;TZID=America/New_York:20270923T021700
+SUMMARY:Amplified tide near Washington DC (37% chance of flooding)
+DESCRIPTION:Predicted high tide 3.36 ft MLLW at 1:17 AM at NOAA gauge Was
+ hington DC (8594900). Water there has been running about 0.65 ft above p
+ redictions. Flood level used 4.2 ft MLLW. Check the National Weather Ser
+ vice water level forecast for Washington DC before you go: https://water
+ .noaa.gov/gauges/wasd2 . Map flooding with the Sea Level Rise app for Ca
+ tch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-md-WADC-20270928@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270928T182400
+DTEND;TZID=America/New_York:20270928T202400
+SUMMARY:Amplified tide near Washington DC (42% chance of flooding)
+DESCRIPTION:Predicted high tide 3.44 ft MLLW at 7:24 PM at NOAA gauge Was
+ hington DC (8594900). Water there has been running about 0.65 ft above p
+ redictions. Flood level used 4.2 ft MLLW. Check the National Weather Ser
+ vice water level forecast for Washington DC before you go: https://water
+ .noaa.gov/gauges/wasd2 . Map flooding with the Sea Level Rise app for Ca
+ tch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-md-WADC-20270929@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270929T191300
+DTEND;TZID=America/New_York:20270929T211300
+SUMMARY:King tide near Washington DC (55% chance of flooding)
+DESCRIPTION:Predicted high tide 3.58 ft MLLW at 8:13 PM at NOAA gauge Was
+ hington DC (8594900). Water there has been running about 0.65 ft above p
+ redictions. Flood level used 4.2 ft MLLW. Check the National Weather Ser
+ vice water level forecast for Washington DC before you go: https://water
+ .noaa.gov/gauges/wasd2 . Map flooding with the Sea Level Rise app for Ca
+ tch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-md-WADC-20270930@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270930T195900
+DTEND;TZID=America/New_York:20270930T215900
+SUMMARY:King tide near Washington DC (60% chance of flooding)
+DESCRIPTION:Predicted high tide 3.65 ft MLLW at 8:59 PM at NOAA gauge Was
+ hington DC (8594900). Water there has been running about 0.65 ft above p
+ redictions. Flood level used 4.2 ft MLLW. Check the National Weather Ser
+ vice water level forecast for Washington DC before you go: https://water
+ .noaa.gov/gauges/wasd2 . Map flooding with the Sea Level Rise app for Ca
+ tch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-md-WADC-20271001@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271001T204500
+DTEND;TZID=America/New_York:20271001T224500
+SUMMARY:King tide near Washington DC (60% chance of flooding)
+DESCRIPTION:Predicted high tide 3.65 ft MLLW at 9:45 PM at NOAA gauge Was
+ hington DC (8594900). Water there has been running about 0.65 ft above p
+ redictions. Flood level used 4.2 ft MLLW. Check the National Weather Ser
+ vice water level forecast for Washington DC before you go: https://water
+ .noaa.gov/gauges/wasd2 . Map flooding with the Sea Level Rise app for Ca
+ tch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-md-WADC-20271002@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271002T213000
+DTEND;TZID=America/New_York:20271002T233000
+SUMMARY:King tide near Washington DC (55% chance of flooding)
+DESCRIPTION:Predicted high tide 3.59 ft MLLW at 10:30 PM at NOAA gauge Wa
+ shington DC (8594900). Water there has been running about 0.65 ft above 
+ predictions. Flood level used 4.2 ft MLLW. Check the National Weather Se
+ rvice water level forecast for Washington DC before you go: https://wate
+ r.noaa.gov/gauges/wasd2 . Map flooding with the Sea Level Rise app for C
+ atch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-md-WADC-20271003@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271003T221700
+DTEND;TZID=America/New_York:20271004T001700
+SUMMARY:Amplified tide near Washington DC (47% chance of flooding)
+DESCRIPTION:Predicted high tide 3.48 ft MLLW at 11:17 PM at NOAA gauge Wa
+ shington DC (8594900). Water there has been running about 0.65 ft above 
+ predictions. Flood level used 4.2 ft MLLW. Check the National Weather Se
+ rvice water level forecast for Washington DC before you go: https://wate
+ r.noaa.gov/gauges/wasd2 . Map flooding with the Sea Level Rise app for C
+ atch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-md-WADC-20271005@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271004T230600
+DTEND;TZID=America/New_York:20271005T010600
+SUMMARY:Amplified tide near Washington DC (36% chance of flooding)
+DESCRIPTION:Predicted high tide 3.35 ft MLLW at 12:06 AM at NOAA gauge Wa
+ shington DC (8594900). Water there has been running about 0.65 ft above 
+ predictions. Flood level used 4.2 ft MLLW. Check the National Weather Se
+ rvice water level forecast for Washington DC before you go: https://wate
+ r.noaa.gov/gauges/wasd2 . Map flooding with the Sea Level Rise app for C
+ atch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-md-WADC-20271015@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271015T194200
+DTEND;TZID=America/New_York:20271015T214200
+SUMMARY:Amplified tide near Washington DC (35% chance of flooding)
+DESCRIPTION:Predicted high tide 3.34 ft MLLW at 8:42 PM at NOAA gauge Was
+ hington DC (8594900). Water there has been running about 0.65 ft above p
+ redictions. Flood level used 4.2 ft MLLW. Check the National Weather Ser
+ vice water level forecast for Washington DC before you go: https://water
+ .noaa.gov/gauges/wasd2 . Map flooding with the Sea Level Rise app for Ca
+ tch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-md-WADC-20271016@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271016T201400
+DTEND;TZID=America/New_York:20271016T221400
+SUMMARY:Amplified tide near Washington DC (39% chance of flooding)
+DESCRIPTION:Predicted high tide 3.40 ft MLLW at 9:14 PM at NOAA gauge Was
+ hington DC (8594900). Water there has been running about 0.65 ft above p
+ redictions. Flood level used 4.2 ft MLLW. Check the National Weather Ser
+ vice water level forecast for Washington DC before you go: https://water
+ .noaa.gov/gauges/wasd2 . Map flooding with the Sea Level Rise app for Ca
+ tch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-md-WADC-20271017@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271017T204900
+DTEND;TZID=America/New_York:20271017T224900
+SUMMARY:Amplified tide near Washington DC (42% chance of flooding)
+DESCRIPTION:Predicted high tide 3.43 ft MLLW at 9:49 PM at NOAA gauge Was
+ hington DC (8594900). Water there has been running about 0.65 ft above p
+ redictions. Flood level used 4.2 ft MLLW. Check the National Weather Ser
+ vice water level forecast for Washington DC before you go: https://water
+ .noaa.gov/gauges/wasd2 . Map flooding with the Sea Level Rise app for Ca
+ tch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-md-WADC-20271018@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271018T212900
+DTEND;TZID=America/New_York:20271018T232900
+SUMMARY:Amplified tide near Washington DC (43% chance of flooding)
+DESCRIPTION:Predicted high tide 3.44 ft MLLW at 10:29 PM at NOAA gauge Wa
+ shington DC (8594900). Water there has been running about 0.65 ft above 
+ predictions. Flood level used 4.2 ft MLLW. Check the National Weather Se
+ rvice water level forecast for Washington DC before you go: https://wate
+ r.noaa.gov/gauges/wasd2 . Map flooding with the Sea Level Rise app for C
+ atch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-md-WADC-20271019@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271019T221500
+DTEND;TZID=America/New_York:20271020T001500
+SUMMARY:Amplified tide near Washington DC (40% chance of flooding)
+DESCRIPTION:Predicted high tide 3.40 ft MLLW at 11:15 PM at NOAA gauge Wa
+ shington DC (8594900). Water there has been running about 0.65 ft above 
+ predictions. Flood level used 4.2 ft MLLW. Check the National Weather Se
+ rvice water level forecast for Washington DC before you go: https://wate
+ r.noaa.gov/gauges/wasd2 . Map flooding with the Sea Level Rise app for C
+ atch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-md-WADC-20271021@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271020T230700
+DTEND;TZID=America/New_York:20271021T010700
+SUMMARY:Amplified tide near Washington DC (33% chance of flooding)
+DESCRIPTION:Predicted high tide 3.32 ft MLLW at 12:07 AM at NOAA gauge Wa
+ shington DC (8594900). Water there has been running about 0.65 ft above 
+ predictions. Flood level used 4.2 ft MLLW. Check the National Weather Se
+ rvice water level forecast for Washington DC before you go: https://wate
+ r.noaa.gov/gauges/wasd2 . Map flooding with the Sea Level Rise app for C
+ atch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-md-WADC-20271027@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271027T180300
+DTEND;TZID=America/New_York:20271027T200300
+SUMMARY:Amplified tide near Washington DC (37% chance of flooding)
+DESCRIPTION:Predicted high tide 3.36 ft MLLW at 7:03 PM at NOAA gauge Was
+ hington DC (8594900). Water there has been running about 0.65 ft above p
+ redictions. Flood level used 4.2 ft MLLW. Check the National Weather Ser
+ vice water level forecast for Washington DC before you go: https://water
+ .noaa.gov/gauges/wasd2 . Map flooding with the Sea Level Rise app for Ca
+ tch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-md-WADC-20271028@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271028T185200
+DTEND;TZID=America/New_York:20271028T205200
+SUMMARY:Amplified tide near Washington DC (44% chance of flooding)
+DESCRIPTION:Predicted high tide 3.46 ft MLLW at 7:52 PM at NOAA gauge Was
+ hington DC (8594900). Water there has been running about 0.65 ft above p
+ redictions. Flood level used 4.2 ft MLLW. Check the National Weather Ser
+ vice water level forecast for Washington DC before you go: https://water
+ .noaa.gov/gauges/wasd2 . Map flooding with the Sea Level Rise app for Ca
+ tch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-md-WADC-20271029@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271029T193700
+DTEND;TZID=America/New_York:20271029T213700
+SUMMARY:Amplified tide near Washington DC (48% chance of flooding)
+DESCRIPTION:Predicted high tide 3.50 ft MLLW at 8:37 PM at NOAA gauge Was
+ hington DC (8594900). Water there has been running about 0.65 ft above p
+ redictions. Flood level used 4.2 ft MLLW. Check the National Weather Ser
+ vice water level forecast for Washington DC before you go: https://water
+ .noaa.gov/gauges/wasd2 . Map flooding with the Sea Level Rise app for Ca
+ tch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-md-WADC-20271030@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271030T202100
+DTEND;TZID=America/New_York:20271030T222100
+SUMMARY:Amplified tide near Washington DC (46% chance of flooding)
+DESCRIPTION:Predicted high tide 3.47 ft MLLW at 9:21 PM at NOAA gauge Was
+ hington DC (8594900). Water there has been running about 0.65 ft above p
+ redictions. Flood level used 4.2 ft MLLW. Check the National Weather Ser
+ vice water level forecast for Washington DC before you go: https://water
+ .noaa.gov/gauges/wasd2 . Map flooding with the Sea Level Rise app for Ca
+ tch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-md-WADC-20271031@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271031T210500
+DTEND;TZID=America/New_York:20271031T230500
+SUMMARY:Amplified tide near Washington DC (38% chance of flooding)
+DESCRIPTION:Predicted high tide 3.39 ft MLLW at 10:05 PM at NOAA gauge Wa
+ shington DC (8594900). Water there has been running about 0.65 ft above 
+ predictions. Flood level used 4.2 ft MLLW. Check the National Weather Se
+ rvice water level forecast for Washington DC before you go: https://wate
+ r.noaa.gov/gauges/wasd2 . Map flooding with the Sea Level Rise app for C
+ atch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-md-WADC-20271114@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271114T184700
+DTEND;TZID=America/New_York:20271114T204700
+SUMMARY:Highest tides of the month near Washington DC (26% chance of floo
+ ding)
+DESCRIPTION:Predicted high tide 3.21 ft MLLW at 7:47 PM at NOAA gauge Was
+ hington DC (8594900). Water there has been running about 0.65 ft above p
+ redictions. Flood level used 4.2 ft MLLW. Check the National Weather Ser
+ vice water level forecast for Washington DC before you go: https://water
+ .noaa.gov/gauges/wasd2 . Map flooding with the Sea Level Rise app for Ca
+ tch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-md-WADC-20271115@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271115T192800
+DTEND;TZID=America/New_York:20271115T212800
+SUMMARY:Highest tides of the month near Washington DC (27% chance of floo
+ ding)
+DESCRIPTION:Predicted high tide 3.22 ft MLLW at 8:28 PM at NOAA gauge Was
+ hington DC (8594900). Water there has been running about 0.65 ft above p
+ redictions. Flood level used 4.2 ft MLLW. Check the National Weather Ser
+ vice water level forecast for Washington DC before you go: https://water
+ .noaa.gov/gauges/wasd2 . Map flooding with the Sea Level Rise app for Ca
+ tch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-md-WADC-20271116@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271116T201300
+DTEND;TZID=America/New_York:20271116T221300
+SUMMARY:Highest tides of the month near Washington DC (26% chance of floo
+ ding)
+DESCRIPTION:Predicted high tide 3.19 ft MLLW at 9:13 PM at NOAA gauge Was
+ hington DC (8594900). Water there has been running about 0.65 ft above p
+ redictions. Flood level used 4.2 ft MLLW. Check the National Weather Ser
+ vice water level forecast for Washington DC before you go: https://water
+ .noaa.gov/gauges/wasd2 . Map flooding with the Sea Level Rise app for Ca
+ tch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-md-WADC-20271213@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271213T182500
+DTEND;TZID=America/New_York:20271213T202500
+SUMMARY:Highest tides of the month near Washington DC (12% chance of floo
+ ding)
+DESCRIPTION:Predicted high tide 2.87 ft MLLW at 7:25 PM at NOAA gauge Was
+ hington DC (8594900). Water there has been running about 0.65 ft above p
+ redictions. Flood level used 4.2 ft MLLW. Check the National Weather Ser
+ vice water level forecast for Washington DC before you go: https://water
+ .noaa.gov/gauges/wasd2 . Map flooding with the Sea Level Rise app for Ca
+ tch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-md-WADC-20271214@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271214T191200
+DTEND;TZID=America/New_York:20271214T211200
+SUMMARY:Highest tides of the month near Washington DC (12% chance of floo
+ ding)
+DESCRIPTION:Predicted high tide 2.88 ft MLLW at 8:12 PM at NOAA gauge Was
+ hington DC (8594900). Water there has been running about 0.65 ft above p
+ redictions. Flood level used 4.2 ft MLLW. Check the National Weather Ser
+ vice water level forecast for Washington DC before you go: https://water
+ .noaa.gov/gauges/wasd2 . Map flooding with the Sea Level Rise app for Ca
+ tch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-md-WADC-20271215@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271215T200200
+DTEND;TZID=America/New_York:20271215T220200
+SUMMARY:Highest tides of the month near Washington DC (10% chance of floo
+ ding)
+DESCRIPTION:Predicted high tide 2.83 ft MLLW at 9:02 PM at NOAA gauge Was
+ hington DC (8594900). Water there has been running about 0.65 ft above p
+ redictions. Flood level used 4.2 ft MLLW. Check the National Weather Ser
+ vice water level forecast for Washington DC before you go: https://water
+ .noaa.gov/gauges/wasd2 . Map flooding with the Sea Level Rise app for Ca
+ tch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

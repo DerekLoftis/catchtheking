@@ -1,0 +1,26 @@
+{
+  "_comment": "One entry per published calendar. tools/build_index.py reads this to build the home page and the subscribe page. Gauges are read from each calendar's ics/ folder.",
+  "calendars": [
+    {
+      "year": "2027", "state": "va", "name": "Virginia",
+      "title": "Virginia Tidal Flooding Calendar 2027",
+      "blurb": "12 NOAA tide gauges from the Potomac to the Eastern Shore and Hampton Roads. Catch the King 2027 is October 1 to 3.",
+      "pdf": "VA_Tidal_Flooding_Calendar_2027_print.pdf",
+      "xlsx": "VA_Tidal_Flooding_Calendar_2027_data.xlsx"
+    },
+    {
+      "year": "2027", "state": "md", "name": "Maryland",
+      "title": "Maryland Tidal Flooding Calendar 2027",
+      "blurb": "12 NOAA tide gauges: all eight in Maryland plus Washington DC, Dahlgren, Lewes and Delaware City.",
+      "pdf": "MD_Tidal_Flooding_Calendar_2027_print.pdf",
+      "xlsx": "MD_Tidal_Flooding_Calendar_2027_data.xlsx"
+    },
+    {
+      "year": "2027", "state": "ga", "name": "Georgia (Skidaway Island)",
+      "title": "Georgia Tidal Flooding Calendar 2027",
+      "blurb": "Five NOAA tide stations around Skidaway Island and Savannah, tied to the Fort Pulaski gauge.",
+      "pdf": "GA_Tidal_Flooding_Calendar_2027_print.pdf",
+      "xlsx": "GA_Tidal_Flooding_Calendar_2027_data.xlsx"
+    }
+  ]
+}

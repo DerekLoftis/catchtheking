@@ -1,0 +1,1688 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//VIMS CCRM//CTK Tidal Flooding Calendar 2027//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:CTK 2027 high tides - Dahlgren
+X-WR-TIMEZONE:America/New_York
+REFRESH-INTERVAL;VALUE=DURATION:P7D
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:ctk2027-DAHL-20270121@vims.edu
+DTSTAMP:20261110T000000Z
+DTSTART;TZID=America/New_York:20270121T124300
+DTEND;TZID=America/New_York:20270121T144300
+SUMMARY:Highest tides of the month near Dahlgren (12% chance of flooding)
+DESCRIPTION:Predicted high tide 1.65 ft MLLW at 1:43 PM at NOAA gauge Dah
+ lgren (8635027). Water there has been running about 0.75 ft above predic
+ tions. Flood level used 3.0 ft MLLW. Check the VIMS Tidewatch 36-hour fo
+ recast (MLLW) before you go: https://www.vims.edu/bayinfo/tidewatch/loca
+ tions/noaa/dahl/ . Map flooding with the Sea Level Rise app for Catch th
+ e King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-DAHL-20270122@vims.edu
+DTSTAMP:20261110T000000Z
+DTSTART;TZID=America/New_York:20270122T133900
+DTEND;TZID=America/New_York:20270122T153900
+SUMMARY:Highest tides of the month near Dahlgren (14% chance of flooding)
+DESCRIPTION:Predicted high tide 1.69 ft MLLW at 2:39 PM at NOAA gauge Dah
+ lgren (8635027). Water there has been running about 0.75 ft above predic
+ tions. Flood level used 3.0 ft MLLW. Check the VIMS Tidewatch 36-hour fo
+ recast (MLLW) before you go: https://www.vims.edu/bayinfo/tidewatch/loca
+ tions/noaa/dahl/ . Map flooding with the Sea Level Rise app for Catch th
+ e King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-DAHL-20270123@vims.edu
+DTSTAMP:20261110T000000Z
+DTSTART;TZID=America/New_York:20270123T143200
+DTEND;TZID=America/New_York:20270123T163200
+SUMMARY:Highest tides of the month near Dahlgren (14% chance of flooding)
+DESCRIPTION:Predicted high tide 1.68 ft MLLW at 3:32 PM at NOAA gauge Dah
+ lgren (8635027). Water there has been running about 0.75 ft above predic
+ tions. Flood level used 3.0 ft MLLW. Check the VIMS Tidewatch 36-hour fo
+ recast (MLLW) before you go: https://www.vims.edu/bayinfo/tidewatch/loca
+ tions/noaa/dahl/ . Map flooding with the Sea Level Rise app for Catch th
+ e King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-DAHL-20270222@vims.edu
+DTSTAMP:20261110T000000Z
+DTSTART;TZID=America/New_York:20270222T150200
+DTEND;TZID=America/New_York:20270222T170200
+SUMMARY:Highest tides of the month near Dahlgren (17% chance of flooding)
+DESCRIPTION:Predicted high tide 1.63 ft MLLW at 4:02 PM at NOAA gauge Dah
+ lgren (8635027). Water there has been running about 0.75 ft above predic
+ tions. Flood level used 3.0 ft MLLW. Check the VIMS Tidewatch 36-hour fo
+ recast (MLLW) before you go: https://www.vims.edu/bayinfo/tidewatch/loca
+ tions/noaa/dahl/ . Map flooding with the Sea Level Rise app for Catch th
+ e King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-DAHL-20270223@vims.edu
+DTSTAMP:20261110T000000Z
+DTSTART;TZID=America/New_York:20270223T032500
+DTEND;TZID=America/New_York:20270223T052500
+SUMMARY:Highest tides of the month near Dahlgren (18% chance of flooding)
+DESCRIPTION:Predicted high tide 1.77 ft MLLW at 4:25 AM at NOAA gauge Dah
+ lgren (8635027). Water there has been running about 0.75 ft above predic
+ tions. Flood level used 3.0 ft MLLW. Check the VIMS Tidewatch 36-hour fo
+ recast (MLLW) before you go: https://www.vims.edu/bayinfo/tidewatch/loca
+ tions/noaa/dahl/ . Map flooding with the Sea Level Rise app for Catch th
+ e King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-DAHL-20270224@vims.edu
+DTSTAMP:20261110T000000Z
+DTSTART;TZID=America/New_York:20270224T041200
+DTEND;TZID=America/New_York:20270224T061200
+SUMMARY:Highest tides of the month near Dahlgren (16% chance of flooding)
+DESCRIPTION:Predicted high tide 1.74 ft MLLW at 5:12 AM at NOAA gauge Dah
+ lgren (8635027). Water there has been running about 0.75 ft above predic
+ tions. Flood level used 3.0 ft MLLW. Check the VIMS Tidewatch 36-hour fo
+ recast (MLLW) before you go: https://www.vims.edu/bayinfo/tidewatch/loca
+ tions/noaa/dahl/ . Map flooding with the Sea Level Rise app for Catch th
+ e King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-DAHL-20270322@vims.edu
+DTSTAMP:20261110T000000Z
+DTSTART;TZID=America/New_York:20270322T022900
+DTEND;TZID=America/New_York:20270322T042900
+SUMMARY:Highest tides of the month near Dahlgren (25% chance of flooding)
+DESCRIPTION:Predicted high tide 1.91 ft MLLW at 3:29 AM at NOAA gauge Dah
+ lgren (8635027). Water there has been running about 0.75 ft above predic
+ tions. Flood level used 3.0 ft MLLW. Check the VIMS Tidewatch 36-hour fo
+ recast (MLLW) before you go: https://www.vims.edu/bayinfo/tidewatch/loca
+ tions/noaa/dahl/ . Map flooding with the Sea Level Rise app for Catch th
+ e King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-DAHL-20270323@vims.edu
+DTSTAMP:20261110T000000Z
+DTSTART;TZID=America/New_York:20270323T031500
+DTEND;TZID=America/New_York:20270323T051500
+SUMMARY:Highest tides of the month near Dahlgren (28% chance of flooding)
+DESCRIPTION:Predicted high tide 1.95 ft MLLW at 4:15 AM at NOAA gauge Dah
+ lgren (8635027). Water there has been running about 0.75 ft above predic
+ tions. Flood level used 3.0 ft MLLW. Check the VIMS Tidewatch 36-hour fo
+ recast (MLLW) before you go: https://www.vims.edu/bayinfo/tidewatch/loca
+ tions/noaa/dahl/ . Map flooding with the Sea Level Rise app for Catch th
+ e King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-DAHL-20270324@vims.edu
+DTSTAMP:20261110T000000Z
+DTSTART;TZID=America/New_York:20270324T035900
+DTEND;TZID=America/New_York:20270324T055900
+SUMMARY:Highest tides of the month near Dahlgren (27% chance of flooding)
+DESCRIPTION:Predicted high tide 1.94 ft MLLW at 4:59 AM at NOAA gauge Dah
+ lgren (8635027). Water there has been running about 0.75 ft above predic
+ tions. Flood level used 3.0 ft MLLW. Check the VIMS Tidewatch 36-hour fo
+ recast (MLLW) before you go: https://www.vims.edu/bayinfo/tidewatch/loca
+ tions/noaa/dahl/ . Map flooding with the Sea Level Rise app for Catch th
+ e King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-DAHL-20270420@vims.edu
+DTSTAMP:20261110T000000Z
+DTSTART;TZID=America/New_York:20270420T020700
+DTEND;TZID=America/New_York:20270420T040700
+SUMMARY:Amplified tide near Dahlgren (35% chance of flooding)
+DESCRIPTION:Predicted high tide 2.05 ft MLLW at 3:07 AM at NOAA gauge Dah
+ lgren (8635027). Water there has been running about 0.75 ft above predic
+ tions. Flood level used 3.0 ft MLLW. Check the VIMS Tidewatch 36-hour fo
+ recast (MLLW) before you go: https://www.vims.edu/bayinfo/tidewatch/loca
+ tions/noaa/dahl/ . Map flooding with the Sea Level Rise app for Catch th
+ e King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-DAHL-20270421@vims.edu
+DTSTAMP:20261110T000000Z
+DTSTART;TZID=America/New_York:20270421T025100
+DTEND;TZID=America/New_York:20270421T045100
+SUMMARY:Amplified tide near Dahlgren (36% chance of flooding)
+DESCRIPTION:Predicted high tide 2.06 ft MLLW at 3:51 AM at NOAA gauge Dah
+ lgren (8635027). Water there has been running about 0.75 ft above predic
+ tions. Flood level used 3.0 ft MLLW. Check the VIMS Tidewatch 36-hour fo
+ recast (MLLW) before you go: https://www.vims.edu/bayinfo/tidewatch/loca
+ tions/noaa/dahl/ . Map flooding with the Sea Level Rise app for Catch th
+ e King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-DAHL-20270422@vims.edu
+DTSTAMP:20261110T000000Z
+DTSTART;TZID=America/New_York:20270422T033200
+DTEND;TZID=America/New_York:20270422T053200
+SUMMARY:Amplified tide near Dahlgren (34% chance of flooding)
+DESCRIPTION:Predicted high tide 2.03 ft MLLW at 4:32 AM at NOAA gauge Dah
+ lgren (8635027). Water there has been running about 0.75 ft above predic
+ tions. Flood level used 3.0 ft MLLW. Check the VIMS Tidewatch 36-hour fo
+ recast (MLLW) before you go: https://www.vims.edu/bayinfo/tidewatch/loca
+ tions/noaa/dahl/ . Map flooding with the Sea Level Rise app for Catch th
+ e King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-DAHL-20270506@vims.edu
+DTSTAMP:20261110T000000Z
+DTSTART;TZID=America/New_York:20270506T021100
+DTEND;TZID=America/New_York:20270506T041100
+SUMMARY:Amplified tide near Dahlgren (35% chance of flooding)
+DESCRIPTION:Predicted high tide 2.04 ft MLLW at 3:11 AM at NOAA gauge Dah
+ lgren (8635027). Water there has been running about 0.75 ft above predic
+ tions. Flood level used 3.0 ft MLLW. Check the VIMS Tidewatch 36-hour fo
+ recast (MLLW) before you go: https://www.vims.edu/bayinfo/tidewatch/loca
+ tions/noaa/dahl/ . Map flooding with the Sea Level Rise app for Catch th
+ e King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-DAHL-20270507@vims.edu
+DTSTAMP:20261110T000000Z
+DTSTART;TZID=America/New_York:20270507T025500
+DTEND;TZID=America/New_York:20270507T045500
+SUMMARY:Amplified tide near Dahlgren (39% chance of flooding)
+DESCRIPTION:Predicted high tide 2.10 ft MLLW at 3:55 AM at NOAA gauge Dah
+ lgren (8635027). Water there has been running about 0.75 ft above predic
+ tions. Flood level used 3.0 ft MLLW. Check the VIMS Tidewatch 36-hour fo
+ recast (MLLW) before you go: https://www.vims.edu/bayinfo/tidewatch/loca
+ tions/noaa/dahl/ . Map flooding with the Sea Level Rise app for Catch th
+ e King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-DAHL-20270508@vims.edu
+DTSTAMP:20261110T000000Z
+DTSTART;TZID=America/New_York:20270508T034100
+DTEND;TZID=America/New_York:20270508T054100
+SUMMARY:Amplified tide near Dahlgren (40% chance of flooding)
+DESCRIPTION:Predicted high tide 2.11 ft MLLW at 4:41 AM at NOAA gauge Dah
+ lgren (8635027). Water there has been running about 0.75 ft above predic
+ tions. Flood level used 3.0 ft MLLW. Check the VIMS Tidewatch 36-hour fo
+ recast (MLLW) before you go: https://www.vims.edu/bayinfo/tidewatch/loca
+ tions/noaa/dahl/ . Map flooding with the Sea Level Rise app for Catch th
+ e King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-DAHL-20270509@vims.edu
+DTSTAMP:20261110T000000Z
+DTSTART;TZID=America/New_York:20270509T043100
+DTEND;TZID=America/New_York:20270509T063100
+SUMMARY:Amplified tide near Dahlgren (38% chance of flooding)
+DESCRIPTION:Predicted high tide 2.09 ft MLLW at 5:31 AM at NOAA gauge Dah
+ lgren (8635027). Water there has been running about 0.75 ft above predic
+ tions. Flood level used 3.0 ft MLLW. Check the VIMS Tidewatch 36-hour fo
+ recast (MLLW) before you go: https://www.vims.edu/bayinfo/tidewatch/loca
+ tions/noaa/dahl/ . Map flooding with the Sea Level Rise app for Catch th
+ e King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-DAHL-20270510@vims.edu
+DTSTAMP:20261110T000000Z
+DTSTART;TZID=America/New_York:20270510T052400
+DTEND;TZID=America/New_York:20270510T072400
+SUMMARY:Amplified tide near Dahlgren (34% chance of flooding)
+DESCRIPTION:Predicted high tide 2.04 ft MLLW at 6:24 AM at NOAA gauge Dah
+ lgren (8635027). Water there has been running about 0.75 ft above predic
+ tions. Flood level used 3.0 ft MLLW. Check the VIMS Tidewatch 36-hour fo
+ recast (MLLW) before you go: https://www.vims.edu/bayinfo/tidewatch/loca
+ tions/noaa/dahl/ . Map flooding with the Sea Level Rise app for Catch th
+ e King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-DAHL-20270517@vims.edu
+DTSTAMP:20261110T000000Z
+DTSTART;TZID=America/New_York:20270517T001100
+DTEND;TZID=America/New_York:20270517T021100
+SUMMARY:Amplified tide near Dahlgren (31% chance of flooding)
+DESCRIPTION:Predicted high tide 2.00 ft MLLW at 1:11 AM at NOAA gauge Dah
+ lgren (8635027). Water there has been running about 0.75 ft above predic
+ tions. Flood level used 3.0 ft MLLW. Check the VIMS Tidewatch 36-hour fo
+ recast (MLLW) before you go: https://www.vims.edu/bayinfo/tidewatch/loca
+ tions/noaa/dahl/ . Map flooding with the Sea Level Rise app for Catch th
+ e King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-DAHL-20270518@vims.edu
+DTSTAMP:20261110T000000Z
+DTSTART;TZID=America/New_York:20270518T010000
+DTEND;TZID=America/New_York:20270518T030000
+SUMMARY:Amplified tide near Dahlgren (35% chance of flooding)
+DESCRIPTION:Predicted high tide 2.05 ft MLLW at 2:00 AM at NOAA gauge Dah
+ lgren (8635027). Water there has been running about 0.75 ft above predic
+ tions. Flood level used 3.0 ft MLLW. Check the VIMS Tidewatch 36-hour fo
+ recast (MLLW) before you go: https://www.vims.edu/bayinfo/tidewatch/loca
+ tions/noaa/dahl/ . Map flooding with the Sea Level Rise app for Catch th
+ e King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-DAHL-20270519@vims.edu
+DTSTAMP:20261110T000000Z
+DTSTART;TZID=America/New_York:20270519T014500
+DTEND;TZID=America/New_York:20270519T034500
+SUMMARY:Amplified tide near Dahlgren (37% chance of flooding)
+DESCRIPTION:Predicted high tide 2.07 ft MLLW at 2:45 AM at NOAA gauge Dah
+ lgren (8635027). Water there has been running about 0.75 ft above predic
+ tions. Flood level used 3.0 ft MLLW. Check the VIMS Tidewatch 36-hour fo
+ recast (MLLW) before you go: https://www.vims.edu/bayinfo/tidewatch/loca
+ tions/noaa/dahl/ . Map flooding with the Sea Level Rise app for Catch th
+ e King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-DAHL-20270520@vims.edu
+DTSTAMP:20261110T000000Z
+DTSTART;TZID=America/New_York:20270520T022700
+DTEND;TZID=America/New_York:20270520T042700
+SUMMARY:Amplified tide near Dahlgren (36% chance of flooding)
+DESCRIPTION:Predicted high tide 2.05 ft MLLW at 3:27 AM at NOAA gauge Dah
+ lgren (8635027). Water there has been running about 0.75 ft above predic
+ tions. Flood level used 3.0 ft MLLW. Check the VIMS Tidewatch 36-hour fo
+ recast (MLLW) before you go: https://www.vims.edu/bayinfo/tidewatch/loca
+ tions/noaa/dahl/ . Map flooding with the Sea Level Rise app for Catch th
+ e King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-DAHL-20270521@vims.edu
+DTSTAMP:20261110T000000Z
+DTSTART;TZID=America/New_York:20270521T030700
+DTEND;TZID=America/New_York:20270521T050700
+SUMMARY:Amplified tide near Dahlgren (33% chance of flooding)
+DESCRIPTION:Predicted high tide 2.02 ft MLLW at 4:07 AM at NOAA gauge Dah
+ lgren (8635027). Water there has been running about 0.75 ft above predic
+ tions. Flood level used 3.0 ft MLLW. Check the VIMS Tidewatch 36-hour fo
+ recast (MLLW) before you go: https://www.vims.edu/bayinfo/tidewatch/loca
+ tions/noaa/dahl/ . Map flooding with the Sea Level Rise app for Catch th
+ e King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-DAHL-20270603@vims.edu
+DTSTAMP:20261110T000000Z
+DTSTART;TZID=America/New_York:20270603T005600
+DTEND;TZID=America/New_York:20270603T025600
+SUMMARY:Amplified tide near Dahlgren (35% chance of flooding)
+DESCRIPTION:Predicted high tide 2.05 ft MLLW at 1:56 AM at NOAA gauge Dah
+ lgren (8635027). Water there has been running about 0.75 ft above predic
+ tions. Flood level used 3.0 ft MLLW. Check the VIMS Tidewatch 36-hour fo
+ recast (MLLW) before you go: https://www.vims.edu/bayinfo/tidewatch/loca
+ tions/noaa/dahl/ . Map flooding with the Sea Level Rise app for Catch th
+ e King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-DAHL-20270604@vims.edu
+DTSTAMP:20261110T000000Z
+DTSTART;TZID=America/New_York:20270604T014500
+DTEND;TZID=America/New_York:20270604T034500
+SUMMARY:Amplified tide near Dahlgren (42% chance of flooding)
+DESCRIPTION:Predicted high tide 2.13 ft MLLW at 2:45 AM at NOAA gauge Dah
+ lgren (8635027). Water there has been running about 0.75 ft above predic
+ tions. Flood level used 3.0 ft MLLW. Check the VIMS Tidewatch 36-hour fo
+ recast (MLLW) before you go: https://www.vims.edu/bayinfo/tidewatch/loca
+ tions/noaa/dahl/ . Map flooding with the Sea Level Rise app for Catch th
+ e King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-DAHL-20270605@vims.edu
+DTSTAMP:20261110T000000Z
+DTSTART;TZID=America/New_York:20270605T023600
+DTEND;TZID=America/New_York:20270605T043600
+SUMMARY:Amplified tide near Dahlgren (46% chance of flooding)
+DESCRIPTION:Predicted high tide 2.18 ft MLLW at 3:36 AM at NOAA gauge Dah
+ lgren (8635027). Water there has been running about 0.75 ft above predic
+ tions. Flood level used 3.0 ft MLLW. Check the VIMS Tidewatch 36-hour fo
+ recast (MLLW) before you go: https://www.vims.edu/bayinfo/tidewatch/loca
+ tions/noaa/dahl/ . Map flooding with the Sea Level Rise app for Catch th
+ e King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-DAHL-20270606@vims.edu
+DTSTAMP:20261110T000000Z
+DTSTART;TZID=America/New_York:20270606T032800
+DTEND;TZID=America/New_York:20270606T052800
+SUMMARY:Amplified tide near Dahlgren (47% chance of flooding)
+DESCRIPTION:Predicted high tide 2.19 ft MLLW at 4:28 AM at NOAA gauge Dah
+ lgren (8635027). Water there has been running about 0.75 ft above predic
+ tions. Flood level used 3.0 ft MLLW. Check the VIMS Tidewatch 36-hour fo
+ recast (MLLW) before you go: https://www.vims.edu/bayinfo/tidewatch/loca
+ tions/noaa/dahl/ . Map flooding with the Sea Level Rise app for Catch th
+ e King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-DAHL-20270607@vims.edu
+DTSTAMP:20261110T000000Z
+DTSTART;TZID=America/New_York:20270607T042100
+DTEND;TZID=America/New_York:20270607T062100
+SUMMARY:Amplified tide near Dahlgren (44% chance of flooding)
+DESCRIPTION:Predicted high tide 2.17 ft MLLW at 5:21 AM at NOAA gauge Dah
+ lgren (8635027). Water there has been running about 0.75 ft above predic
+ tions. Flood level used 3.0 ft MLLW. Check the VIMS Tidewatch 36-hour fo
+ recast (MLLW) before you go: https://www.vims.edu/bayinfo/tidewatch/loca
+ tions/noaa/dahl/ . Map flooding with the Sea Level Rise app for Catch th
+ e King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-DAHL-20270608@vims.edu
+DTSTAMP:20261110T000000Z
+DTSTART;TZID=America/New_York:20270608T051600
+DTEND;TZID=America/New_York:20270608T071600
+SUMMARY:Amplified tide near Dahlgren (40% chance of flooding)
+DESCRIPTION:Predicted high tide 2.10 ft MLLW at 6:16 AM at NOAA gauge Dah
+ lgren (8635027). Water there has been running about 0.75 ft above predic
+ tions. Flood level used 3.0 ft MLLW. Check the VIMS Tidewatch 36-hour fo
+ recast (MLLW) before you go: https://www.vims.edu/bayinfo/tidewatch/loca
+ tions/noaa/dahl/ . Map flooding with the Sea Level Rise app for Catch th
+ e King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-DAHL-20270609@vims.edu
+DTSTAMP:20261110T000000Z
+DTSTART;TZID=America/New_York:20270609T061200
+DTEND;TZID=America/New_York:20270609T081200
+SUMMARY:Amplified tide near Dahlgren (33% chance of flooding)
+DESCRIPTION:Predicted high tide 2.02 ft MLLW at 7:12 AM at NOAA gauge Dah
+ lgren (8635027). Water there has been running about 0.75 ft above predic
+ tions. Flood level used 3.0 ft MLLW. Check the VIMS Tidewatch 36-hour fo
+ recast (MLLW) before you go: https://www.vims.edu/bayinfo/tidewatch/loca
+ tions/noaa/dahl/ . Map flooding with the Sea Level Rise app for Catch th
+ e King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-DAHL-20270616@vims.edu
+DTSTAMP:20261110T000000Z
+DTSTART;TZID=America/New_York:20270616T003700
+DTEND;TZID=America/New_York:20270616T023700
+SUMMARY:Amplified tide near Dahlgren (32% chance of flooding)
+DESCRIPTION:Predicted high tide 2.01 ft MLLW at 1:37 AM at NOAA gauge Dah
+ lgren (8635027). Water there has been running about 0.75 ft above predic
+ tions. Flood level used 3.0 ft MLLW. Check the VIMS Tidewatch 36-hour fo
+ recast (MLLW) before you go: https://www.vims.edu/bayinfo/tidewatch/loca
+ tions/noaa/dahl/ . Map flooding with the Sea Level Rise app for Catch th
+ e King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-DAHL-20270617@vims.edu
+DTSTAMP:20261110T000000Z
+DTSTART;TZID=America/New_York:20270617T012300
+DTEND;TZID=America/New_York:20270617T032300
+SUMMARY:Amplified tide near Dahlgren (32% chance of flooding)
+DESCRIPTION:Predicted high tide 2.01 ft MLLW at 2:23 AM at NOAA gauge Dah
+ lgren (8635027). Water there has been running about 0.75 ft above predic
+ tions. Flood level used 3.0 ft MLLW. Check the VIMS Tidewatch 36-hour fo
+ recast (MLLW) before you go: https://www.vims.edu/bayinfo/tidewatch/loca
+ tions/noaa/dahl/ . Map flooding with the Sea Level Rise app for Catch th
+ e King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-DAHL-20270618@vims.edu
+DTSTAMP:20261110T000000Z
+DTSTART;TZID=America/New_York:20270618T020500
+DTEND;TZID=America/New_York:20270618T040500
+SUMMARY:Amplified tide near Dahlgren (31% chance of flooding)
+DESCRIPTION:Predicted high tide 2.00 ft MLLW at 3:05 AM at NOAA gauge Dah
+ lgren (8635027). Water there has been running about 0.75 ft above predic
+ tions. Flood level used 3.0 ft MLLW. Check the VIMS Tidewatch 36-hour fo
+ recast (MLLW) before you go: https://www.vims.edu/bayinfo/tidewatch/loca
+ tions/noaa/dahl/ . Map flooding with the Sea Level Rise app for Catch th
+ e King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-DAHL-20270701@vims.edu
+DTSTAMP:20261110T000000Z
+DTSTART;TZID=America/New_York:20270630T233300
+DTEND;TZID=America/New_York:20270701T013300
+SUMMARY:Amplified tide near Dahlgren (32% chance of flooding)
+DESCRIPTION:Predicted high tide 2.01 ft MLLW at 12:33 AM at NOAA gauge Da
+ hlgren (8635027). Water there has been running about 0.75 ft above predi
+ ctions. Flood level used 3.0 ft MLLW. Check the VIMS Tidewatch 36-hour f
+ orecast (MLLW) before you go: https://www.vims.edu/bayinfo/tidewatch/loc
+ ations/noaa/dahl/ . Map flooding with the Sea Level Rise app for Catch t
+ he King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-DAHL-20270702@vims.edu
+DTSTAMP:20261110T000000Z
+DTSTART;TZID=America/New_York:20270702T003100
+DTEND;TZID=America/New_York:20270702T023100
+SUMMARY:Amplified tide near Dahlgren (40% chance of flooding)
+DESCRIPTION:Predicted high tide 2.10 ft MLLW at 1:31 AM at NOAA gauge Dah
+ lgren (8635027). Water there has been running about 0.75 ft above predic
+ tions. Flood level used 3.0 ft MLLW. Check the VIMS Tidewatch 36-hour fo
+ recast (MLLW) before you go: https://www.vims.edu/bayinfo/tidewatch/loca
+ tions/noaa/dahl/ . Map flooding with the Sea Level Rise app for Catch th
+ e King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-DAHL-20270703@vims.edu
+DTSTAMP:20261110T000000Z
+DTSTART;TZID=America/New_York:20270703T012600
+DTEND;TZID=America/New_York:20270703T032600
+SUMMARY:Amplified tide near Dahlgren (46% chance of flooding)
+DESCRIPTION:Predicted high tide 2.19 ft MLLW at 2:26 AM at NOAA gauge Dah
+ lgren (8635027). Water there has been running about 0.75 ft above predic
+ tions. Flood level used 3.0 ft MLLW. Check the VIMS Tidewatch 36-hour fo
+ recast (MLLW) before you go: https://www.vims.edu/bayinfo/tidewatch/loca
+ tions/noaa/dahl/ . Map flooding with the Sea Level Rise app for Catch th
+ e King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-DAHL-20270704@vims.edu
+DTSTAMP:20261110T000000Z
+DTSTART;TZID=America/New_York:20270704T022100
+DTEND;TZID=America/New_York:20270704T042100
+SUMMARY:King tide near Dahlgren (51% chance of flooding)
+DESCRIPTION:Predicted high tide 2.24 ft MLLW at 3:21 AM at NOAA gauge Dah
+ lgren (8635027). Water there has been running about 0.75 ft above predic
+ tions. Flood level used 3.0 ft MLLW. Check the VIMS Tidewatch 36-hour fo
+ recast (MLLW) before you go: https://www.vims.edu/bayinfo/tidewatch/loca
+ tions/noaa/dahl/ . Map flooding with the Sea Level Rise app for Catch th
+ e King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-DAHL-20270705@vims.edu
+DTSTAMP:20261110T000000Z
+DTSTART;TZID=America/New_York:20270705T031600
+DTEND;TZID=America/New_York:20270705T051600
+SUMMARY:King tide near Dahlgren (53% chance of flooding)
+DESCRIPTION:Predicted high tide 2.25 ft MLLW at 4:16 AM at NOAA gauge Dah
+ lgren (8635027). Water there has been running about 0.75 ft above predic
+ tions. Flood level used 3.0 ft MLLW. Check the VIMS Tidewatch 36-hour fo
+ recast (MLLW) before you go: https://www.vims.edu/bayinfo/tidewatch/loca
+ tions/noaa/dahl/ . Map flooding with the Sea Level Rise app for Catch th
+ e King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-DAHL-20270706@vims.edu
+DTSTAMP:20261110T000000Z
+DTSTART;TZID=America/New_York:20270706T040900
+DTEND;TZID=America/New_York:20270706T060900
+SUMMARY:King tide near Dahlgren (51% chance of flooding)
+DESCRIPTION:Predicted high tide 2.23 ft MLLW at 5:09 AM at NOAA gauge Dah
+ lgren (8635027). Water there has been running about 0.75 ft above predic
+ tions. Flood level used 3.0 ft MLLW. Check the VIMS Tidewatch 36-hour fo
+ recast (MLLW) before you go: https://www.vims.edu/bayinfo/tidewatch/loca
+ tions/noaa/dahl/ . Map flooding with the Sea Level Rise app for Catch th
+ e King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-DAHL-20270707@vims.edu
+DTSTAMP:20261110T000000Z
+DTSTART;TZID=America/New_York:20270707T050300
+DTEND;TZID=America/New_York:20270707T070300
+SUMMARY:Amplified tide near Dahlgren (44% chance of flooding)
+DESCRIPTION:Predicted high tide 2.16 ft MLLW at 6:03 AM at NOAA gauge Dah
+ lgren (8635027). Water there has been running about 0.75 ft above predic
+ tions. Flood level used 3.0 ft MLLW. Check the VIMS Tidewatch 36-hour fo
+ recast (MLLW) before you go: https://www.vims.edu/bayinfo/tidewatch/loca
+ tions/noaa/dahl/ . Map flooding with the Sea Level Rise app for Catch th
+ e King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-DAHL-20270708@vims.edu
+DTSTAMP:20261110T000000Z
+DTSTART;TZID=America/New_York:20270708T055600
+DTEND;TZID=America/New_York:20270708T075600
+SUMMARY:Amplified tide near Dahlgren (37% chance of flooding)
+DESCRIPTION:Predicted high tide 2.07 ft MLLW at 6:56 AM at NOAA gauge Dah
+ lgren (8635027). Water there has been running about 0.75 ft above predic
+ tions. Flood level used 3.0 ft MLLW. Check the VIMS Tidewatch 36-hour fo
+ recast (MLLW) before you go: https://www.vims.edu/bayinfo/tidewatch/loca
+ tions/noaa/dahl/ . Map flooding with the Sea Level Rise app for Catch th
+ e King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-DAHL-20270709@vims.edu
+DTSTAMP:20261110T000000Z
+DTSTART;TZID=America/New_York:20270709T193000
+DTEND;TZID=America/New_York:20270709T213000
+SUMMARY:Amplified tide near Dahlgren (34% chance of flooding)
+DESCRIPTION:Predicted high tide 2.04 ft MLLW at 8:30 PM at NOAA gauge Dah
+ lgren (8635027). Water there has been running about 0.75 ft above predic
+ tions. Flood level used 3.0 ft MLLW. Check the VIMS Tidewatch 36-hour fo
+ recast (MLLW) before you go: https://www.vims.edu/bayinfo/tidewatch/loca
+ tions/noaa/dahl/ . Map flooding with the Sea Level Rise app for Catch th
+ e King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-DAHL-20270710@vims.edu
+DTSTAMP:20261110T000000Z
+DTSTART;TZID=America/New_York:20270710T202800
+DTEND;TZID=America/New_York:20270710T222800
+SUMMARY:Amplified tide near Dahlgren (33% chance of flooding)
+DESCRIPTION:Predicted high tide 2.02 ft MLLW at 9:28 PM at NOAA gauge Dah
+ lgren (8635027). Water there has been running about 0.75 ft above predic
+ tions. Flood level used 3.0 ft MLLW. Check the VIMS Tidewatch 36-hour fo
+ recast (MLLW) before you go: https://www.vims.edu/bayinfo/tidewatch/loca
+ tions/noaa/dahl/ . Map flooding with the Sea Level Rise app for Catch th
+ e King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-DAHL-20270730@vims.edu
+DTSTAMP:20261110T000000Z
+DTSTART;TZID=America/New_York:20270729T230800
+DTEND;TZID=America/New_York:20270730T010800
+SUMMARY:Amplified tide near Dahlgren (37% chance of flooding)
+DESCRIPTION:Predicted high tide 2.07 ft MLLW at 12:08 AM at NOAA gauge Da
+ hlgren (8635027). Water there has been running about 0.75 ft above predi
+ ctions. Flood level used 3.0 ft MLLW. Check the VIMS Tidewatch 36-hour f
+ orecast (MLLW) before you go: https://www.vims.edu/bayinfo/tidewatch/loc
+ ations/noaa/dahl/ . Map flooding with the Sea Level Rise app for Catch t
+ he King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-DAHL-20270731@vims.edu
+DTSTAMP:20261110T000000Z
+DTSTART;TZID=America/New_York:20270731T001200
+DTEND;TZID=America/New_York:20270731T021200
+SUMMARY:Amplified tide near Dahlgren (44% chance of flooding)
+DESCRIPTION:Predicted high tide 2.16 ft MLLW at 1:12 AM at NOAA gauge Dah
+ lgren (8635027). Water there has been running about 0.75 ft above predic
+ tions. Flood level used 3.0 ft MLLW. Check the VIMS Tidewatch 36-hour fo
+ recast (MLLW) before you go: https://www.vims.edu/bayinfo/tidewatch/loca
+ tions/noaa/dahl/ . Map flooding with the Sea Level Rise app for Catch th
+ e King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-DAHL-20270801@vims.edu
+DTSTAMP:20261110T000000Z
+DTSTART;TZID=America/New_York:20270801T011200
+DTEND;TZID=America/New_York:20270801T031200
+SUMMARY:King tide near Dahlgren (52% chance of flooding)
+DESCRIPTION:Predicted high tide 2.25 ft MLLW at 2:12 AM at NOAA gauge Dah
+ lgren (8635027). Water there has been running about 0.75 ft above predic
+ tions. Flood level used 3.0 ft MLLW. Check the VIMS Tidewatch 36-hour fo
+ recast (MLLW) before you go: https://www.vims.edu/bayinfo/tidewatch/loca
+ tions/noaa/dahl/ . Map flooding with the Sea Level Rise app for Catch th
+ e King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-DAHL-20270802@vims.edu
+DTSTAMP:20261110T000000Z
+DTSTART;TZID=America/New_York:20270802T020800
+DTEND;TZID=America/New_York:20270802T040800
+SUMMARY:King tide near Dahlgren (57% chance of flooding)
+DESCRIPTION:Predicted high tide 2.30 ft MLLW at 3:08 AM at NOAA gauge Dah
+ lgren (8635027). Water there has been running about 0.75 ft above predic
+ tions. Flood level used 3.0 ft MLLW. Check the VIMS Tidewatch 36-hour fo
+ recast (MLLW) before you go: https://www.vims.edu/bayinfo/tidewatch/loca
+ tions/noaa/dahl/ . Map flooding with the Sea Level Rise app for Catch th
+ e King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-DAHL-20270803@vims.edu
+DTSTAMP:20261110T000000Z
+DTSTART;TZID=America/New_York:20270803T030100
+DTEND;TZID=America/New_York:20270803T050100
+SUMMARY:King tide near Dahlgren (58% chance of flooding)
+DESCRIPTION:Predicted high tide 2.32 ft MLLW at 4:01 AM at NOAA gauge Dah
+ lgren (8635027). Water there has been running about 0.75 ft above predic
+ tions. Flood level used 3.0 ft MLLW. Check the VIMS Tidewatch 36-hour fo
+ recast (MLLW) before you go: https://www.vims.edu/bayinfo/tidewatch/loca
+ tions/noaa/dahl/ . Map flooding with the Sea Level Rise app for Catch th
+ e King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-DAHL-20270804@vims.edu
+DTSTAMP:20261110T000000Z
+DTSTART;TZID=America/New_York:20270804T162100
+DTEND;TZID=America/New_York:20270804T182100
+SUMMARY:King tide near Dahlgren (56% chance of flooding)
+DESCRIPTION:Predicted high tide 2.21 ft MLLW at 5:21 PM at NOAA gauge Dah
+ lgren (8635027). Water there has been running about 0.75 ft above predic
+ tions. Flood level used 3.0 ft MLLW. Check the VIMS Tidewatch 36-hour fo
+ recast (MLLW) before you go: https://www.vims.edu/bayinfo/tidewatch/loca
+ tions/noaa/dahl/ . Map flooding with the Sea Level Rise app for Catch th
+ e King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-DAHL-20270805@vims.edu
+DTSTAMP:20261110T000000Z
+DTSTART;TZID=America/New_York:20270805T171400
+DTEND;TZID=America/New_York:20270805T191400
+SUMMARY:King tide near Dahlgren (51% chance of flooding)
+DESCRIPTION:Predicted high tide 2.23 ft MLLW at 6:14 PM at NOAA gauge Dah
+ lgren (8635027). Water there has been running about 0.75 ft above predic
+ tions. Flood level used 3.0 ft MLLW. Check the VIMS Tidewatch 36-hour fo
+ recast (MLLW) before you go: https://www.vims.edu/bayinfo/tidewatch/loca
+ tions/noaa/dahl/ . Map flooding with the Sea Level Rise app for Catch th
+ e King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-DAHL-20270806@vims.edu
+DTSTAMP:20261110T000000Z
+DTSTART;TZID=America/New_York:20270806T180700
+DTEND;TZID=America/New_York:20270806T200700
+SUMMARY:King tide near Dahlgren (49% chance of flooding)
+DESCRIPTION:Predicted high tide 2.21 ft MLLW at 7:07 PM at NOAA gauge Dah
+ lgren (8635027). Water there has been running about 0.75 ft above predic
+ tions. Flood level used 3.0 ft MLLW. Check the VIMS Tidewatch 36-hour fo
+ recast (MLLW) before you go: https://www.vims.edu/bayinfo/tidewatch/loca
+ tions/noaa/dahl/ . Map flooding with the Sea Level Rise app for Catch th
+ e King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-DAHL-20270807@vims.edu
+DTSTAMP:20261110T000000Z
+DTSTART;TZID=America/New_York:20270807T190000
+DTEND;TZID=America/New_York:20270807T210000
+SUMMARY:Amplified tide near Dahlgren (44% chance of flooding)
+DESCRIPTION:Predicted high tide 2.16 ft MLLW at 8:00 PM at NOAA gauge Dah
+ lgren (8635027). Water there has been running about 0.75 ft above predic
+ tions. Flood level used 3.0 ft MLLW. Check the VIMS Tidewatch 36-hour fo
+ recast (MLLW) before you go: https://www.vims.edu/bayinfo/tidewatch/loca
+ tions/noaa/dahl/ . Map flooding with the Sea Level Rise app for Catch th
+ e King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-DAHL-20270808@vims.edu
+DTSTAMP:20261110T000000Z
+DTSTART;TZID=America/New_York:20270808T195600
+DTEND;TZID=America/New_York:20270808T215600
+SUMMARY:Amplified tide near Dahlgren (39% chance of flooding)
+DESCRIPTION:Predicted high tide 2.09 ft MLLW at 8:56 PM at NOAA gauge Dah
+ lgren (8635027). Water there has been running about 0.75 ft above predic
+ tions. Flood level used 3.0 ft MLLW. Check the VIMS Tidewatch 36-hour fo
+ recast (MLLW) before you go: https://www.vims.edu/bayinfo/tidewatch/loca
+ tions/noaa/dahl/ . Map flooding with the Sea Level Rise app for Catch th
+ e King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-DAHL-20270809@vims.edu
+DTSTAMP:20261110T000000Z
+DTSTART;TZID=America/New_York:20270809T205400
+DTEND;TZID=America/New_York:20270809T225400
+SUMMARY:Amplified tide near Dahlgren (33% chance of flooding)
+DESCRIPTION:Predicted high tide 2.02 ft MLLW at 9:54 PM at NOAA gauge Dah
+ lgren (8635027). Water there has been running about 0.75 ft above predic
+ tions. Flood level used 3.0 ft MLLW. Check the VIMS Tidewatch 36-hour fo
+ recast (MLLW) before you go: https://www.vims.edu/bayinfo/tidewatch/loca
+ tions/noaa/dahl/ . Map flooding with the Sea Level Rise app for Catch th
+ e King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-DAHL-20270815@vims.edu
+DTSTAMP:20261110T000000Z
+DTSTART;TZID=America/New_York:20270815T012200
+DTEND;TZID=America/New_York:20270815T032200
+SUMMARY:Amplified tide near Dahlgren (33% chance of flooding)
+DESCRIPTION:Predicted high tide 2.02 ft MLLW at 2:22 AM at NOAA gauge Dah
+ lgren (8635027). Water there has been running about 0.75 ft above predic
+ tions. Flood level used 3.0 ft MLLW. Check the VIMS Tidewatch 36-hour fo
+ recast (MLLW) before you go: https://www.vims.edu/bayinfo/tidewatch/loca
+ tions/noaa/dahl/ . Map flooding with the Sea Level Rise app for Catch th
+ e King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-DAHL-20270816@vims.edu
+DTSTAMP:20261110T000000Z
+DTSTART;TZID=America/New_York:20270816T020100
+DTEND;TZID=America/New_York:20270816T040100
+SUMMARY:Amplified tide near Dahlgren (35% chance of flooding)
+DESCRIPTION:Predicted high tide 2.05 ft MLLW at 3:01 AM at NOAA gauge Dah
+ lgren (8635027). Water there has been running about 0.75 ft above predic
+ tions. Flood level used 3.0 ft MLLW. Check the VIMS Tidewatch 36-hour fo
+ recast (MLLW) before you go: https://www.vims.edu/bayinfo/tidewatch/loca
+ tions/noaa/dahl/ . Map flooding with the Sea Level Rise app for Catch th
+ e King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-DAHL-20270817@vims.edu
+DTSTAMP:20261110T000000Z
+DTSTART;TZID=America/New_York:20270817T023700
+DTEND;TZID=America/New_York:20270817T043700
+SUMMARY:Amplified tide near Dahlgren (36% chance of flooding)
+DESCRIPTION:Predicted high tide 2.06 ft MLLW at 3:37 AM at NOAA gauge Dah
+ lgren (8635027). Water there has been running about 0.75 ft above predic
+ tions. Flood level used 3.0 ft MLLW. Check the VIMS Tidewatch 36-hour fo
+ recast (MLLW) before you go: https://www.vims.edu/bayinfo/tidewatch/loca
+ tions/noaa/dahl/ . Map flooding with the Sea Level Rise app for Catch th
+ e King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-DAHL-20270818@vims.edu
+DTSTAMP:20261110T000000Z
+DTSTART;TZID=America/New_York:20270818T153000
+DTEND;TZID=America/New_York:20270818T173000
+SUMMARY:Amplified tide near Dahlgren (35% chance of flooding)
+DESCRIPTION:Predicted high tide 1.94 ft MLLW at 4:30 PM at NOAA gauge Dah
+ lgren (8635027). Water there has been running about 0.75 ft above predic
+ tions. Flood level used 3.0 ft MLLW. Check the VIMS Tidewatch 36-hour fo
+ recast (MLLW) before you go: https://www.vims.edu/bayinfo/tidewatch/loca
+ tions/noaa/dahl/ . Map flooding with the Sea Level Rise app for Catch th
+ e King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-DAHL-20270819@vims.edu
+DTSTAMP:20261110T000000Z
+DTSTART;TZID=America/New_York:20270819T160200
+DTEND;TZID=America/New_York:20270819T180200
+SUMMARY:Amplified tide near Dahlgren (34% chance of flooding)
+DESCRIPTION:Predicted high tide 1.97 ft MLLW at 5:02 PM at NOAA gauge Dah
+ lgren (8635027). Water there has been running about 0.75 ft above predic
+ tions. Flood level used 3.0 ft MLLW. Check the VIMS Tidewatch 36-hour fo
+ recast (MLLW) before you go: https://www.vims.edu/bayinfo/tidewatch/loca
+ tions/noaa/dahl/ . Map flooding with the Sea Level Rise app for Catch th
+ e King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-DAHL-20270821@vims.edu
+DTSTAMP:20261110T000000Z
+DTSTART;TZID=America/New_York:20270821T171000
+DTEND;TZID=America/New_York:20270821T191000
+SUMMARY:Amplified tide near Dahlgren (33% chance of flooding)
+DESCRIPTION:Predicted high tide 2.02 ft MLLW at 6:10 PM at NOAA gauge Dah
+ lgren (8635027). Water there has been running about 0.75 ft above predic
+ tions. Flood level used 3.0 ft MLLW. Check the VIMS Tidewatch 36-hour fo
+ recast (MLLW) before you go: https://www.vims.edu/bayinfo/tidewatch/loca
+ tions/noaa/dahl/ . Map flooding with the Sea Level Rise app for Catch th
+ e King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-DAHL-20270822@vims.edu
+DTSTAMP:20261110T000000Z
+DTSTART;TZID=America/New_York:20270822T174900
+DTEND;TZID=America/New_York:20270822T194900
+SUMMARY:Amplified tide near Dahlgren (35% chance of flooding)
+DESCRIPTION:Predicted high tide 2.05 ft MLLW at 6:49 PM at NOAA gauge Dah
+ lgren (8635027). Water there has been running about 0.75 ft above predic
+ tions. Flood level used 3.0 ft MLLW. Check the VIMS Tidewatch 36-hour fo
+ recast (MLLW) before you go: https://www.vims.edu/bayinfo/tidewatch/loca
+ tions/noaa/dahl/ . Map flooding with the Sea Level Rise app for Catch th
+ e King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-DAHL-20270823@vims.edu
+DTSTAMP:20261110T000000Z
+DTSTART;TZID=America/New_York:20270823T183400
+DTEND;TZID=America/New_York:20270823T203400
+SUMMARY:Amplified tide near Dahlgren (36% chance of flooding)
+DESCRIPTION:Predicted high tide 2.06 ft MLLW at 7:34 PM at NOAA gauge Dah
+ lgren (8635027). Water there has been running about 0.75 ft above predic
+ tions. Flood level used 3.0 ft MLLW. Check the VIMS Tidewatch 36-hour fo
+ recast (MLLW) before you go: https://www.vims.edu/bayinfo/tidewatch/loca
+ tions/noaa/dahl/ . Map flooding with the Sea Level Rise app for Catch th
+ e King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-DAHL-20270824@vims.edu
+DTSTAMP:20261110T000000Z
+DTSTART;TZID=America/New_York:20270824T192600
+DTEND;TZID=America/New_York:20270824T212600
+SUMMARY:Amplified tide near Dahlgren (36% chance of flooding)
+DESCRIPTION:Predicted high tide 2.06 ft MLLW at 8:26 PM at NOAA gauge Dah
+ lgren (8635027). Water there has been running about 0.75 ft above predic
+ tions. Flood level used 3.0 ft MLLW. Check the VIMS Tidewatch 36-hour fo
+ recast (MLLW) before you go: https://www.vims.edu/bayinfo/tidewatch/loca
+ tions/noaa/dahl/ . Map flooding with the Sea Level Rise app for Catch th
+ e King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-DAHL-20270825@vims.edu
+DTSTAMP:20261110T000000Z
+DTSTART;TZID=America/New_York:20270825T202700
+DTEND;TZID=America/New_York:20270825T222700
+SUMMARY:Amplified tide near Dahlgren (35% chance of flooding)
+DESCRIPTION:Predicted high tide 2.05 ft MLLW at 9:27 PM at NOAA gauge Dah
+ lgren (8635027). Water there has been running about 0.75 ft above predic
+ tions. Flood level used 3.0 ft MLLW. Check the VIMS Tidewatch 36-hour fo
+ recast (MLLW) before you go: https://www.vims.edu/bayinfo/tidewatch/loca
+ tions/noaa/dahl/ . Map flooding with the Sea Level Rise app for Catch th
+ e King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-DAHL-20270826@vims.edu
+DTSTAMP:20261110T000000Z
+DTSTART;TZID=America/New_York:20270826T213700
+DTEND;TZID=America/New_York:20270826T233700
+SUMMARY:Amplified tide near Dahlgren (37% chance of flooding)
+DESCRIPTION:Predicted high tide 2.07 ft MLLW at 10:37 PM at NOAA gauge Da
+ hlgren (8635027). Water there has been running about 0.75 ft above predi
+ ctions. Flood level used 3.0 ft MLLW. Check the VIMS Tidewatch 36-hour f
+ orecast (MLLW) before you go: https://www.vims.edu/bayinfo/tidewatch/loc
+ ations/noaa/dahl/ . Map flooding with the Sea Level Rise app for Catch t
+ he King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-DAHL-20270827@vims.edu
+DTSTAMP:20261110T000000Z
+DTSTART;TZID=America/New_York:20270827T225100
+DTEND;TZID=America/New_York:20270828T005100
+SUMMARY:Amplified tide near Dahlgren (41% chance of flooding)
+DESCRIPTION:Predicted high tide 2.12 ft MLLW at 11:51 PM at NOAA gauge Da
+ hlgren (8635027). Water there has been running about 0.75 ft above predi
+ ctions. Flood level used 3.0 ft MLLW. Check the VIMS Tidewatch 36-hour f
+ orecast (MLLW) before you go: https://www.vims.edu/bayinfo/tidewatch/loc
+ ations/noaa/dahl/ . Map flooding with the Sea Level Rise app for Catch t
+ he King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-DAHL-20270829@vims.edu
+DTSTAMP:20261110T000000Z
+DTSTART;TZID=America/New_York:20270828T235900
+DTEND;TZID=America/New_York:20270829T015900
+SUMMARY:King tide near Dahlgren (48% chance of flooding)
+DESCRIPTION:Predicted high tide 2.20 ft MLLW at 12:59 AM at NOAA gauge Da
+ hlgren (8635027). Water there has been running about 0.75 ft above predi
+ ctions. Flood level used 3.0 ft MLLW. Check the VIMS Tidewatch 36-hour f
+ orecast (MLLW) before you go: https://www.vims.edu/bayinfo/tidewatch/loc
+ ations/noaa/dahl/ . Map flooding with the Sea Level Rise app for Catch t
+ he King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-DAHL-20270830@vims.edu
+DTSTAMP:20261110T000000Z
+DTSTART;TZID=America/New_York:20270830T132400
+DTEND;TZID=America/New_York:20270830T152400
+SUMMARY:King tide near Dahlgren (55% chance of flooding)
+DESCRIPTION:Predicted high tide 2.14 ft MLLW at 2:24 PM at NOAA gauge Dah
+ lgren (8635027). Water there has been running about 0.75 ft above predic
+ tions. Flood level used 3.0 ft MLLW. Check the VIMS Tidewatch 36-hour fo
+ recast (MLLW) before you go: https://www.vims.edu/bayinfo/tidewatch/loca
+ tions/noaa/dahl/ . Map flooding with the Sea Level Rise app for Catch th
+ e King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-DAHL-20270831@vims.edu
+DTSTAMP:20261110T000000Z
+DTSTART;TZID=America/New_York:20270831T141700
+DTEND;TZID=America/New_York:20270831T161700
+SUMMARY:King tide near Dahlgren (59% chance of flooding)
+DESCRIPTION:Predicted high tide 2.27 ft MLLW at 3:17 PM at NOAA gauge Dah
+ lgren (8635027). Water there has been running about 0.75 ft above predic
+ tions. Flood level used 3.0 ft MLLW. Check the VIMS Tidewatch 36-hour fo
+ recast (MLLW) before you go: https://www.vims.edu/bayinfo/tidewatch/loca
+ tions/noaa/dahl/ . Map flooding with the Sea Level Rise app for Catch th
+ e King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-DAHL-20270901@vims.edu
+DTSTAMP:20261110T000000Z
+DTSTART;TZID=America/New_York:20270901T150800
+DTEND;TZID=America/New_York:20270901T170800
+SUMMARY:King tide near Dahlgren (62% chance of flooding)
+DESCRIPTION:Predicted high tide 2.35 ft MLLW at 4:08 PM at NOAA gauge Dah
+ lgren (8635027). Water there has been running about 0.75 ft above predic
+ tions. Flood level used 3.0 ft MLLW. Check the VIMS Tidewatch 36-hour fo
+ recast (MLLW) before you go: https://www.vims.edu/bayinfo/tidewatch/loca
+ tions/noaa/dahl/ . Map flooding with the Sea Level Rise app for Catch th
+ e King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-DAHL-20270902@vims.edu
+DTSTAMP:20261110T000000Z
+DTSTART;TZID=America/New_York:20270902T155800
+DTEND;TZID=America/New_York:20270902T175800
+SUMMARY:King tide near Dahlgren (65% chance of flooding)
+DESCRIPTION:Predicted high tide 2.39 ft MLLW at 4:58 PM at NOAA gauge Dah
+ lgren (8635027). Water there has been running about 0.75 ft above predic
+ tions. Flood level used 3.0 ft MLLW. Check the VIMS Tidewatch 36-hour fo
+ recast (MLLW) before you go: https://www.vims.edu/bayinfo/tidewatch/loca
+ tions/noaa/dahl/ . Map flooding with the Sea Level Rise app for Catch th
+ e King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-DAHL-20270903@vims.edu
+DTSTAMP:20261110T000000Z
+DTSTART;TZID=America/New_York:20270903T164700
+DTEND;TZID=America/New_York:20270903T184700
+SUMMARY:King tide near Dahlgren (63% chance of flooding)
+DESCRIPTION:Predicted high tide 2.37 ft MLLW at 5:47 PM at NOAA gauge Dah
+ lgren (8635027). Water there has been running about 0.75 ft above predic
+ tions. Flood level used 3.0 ft MLLW. Check the VIMS Tidewatch 36-hour fo
+ recast (MLLW) before you go: https://www.vims.edu/bayinfo/tidewatch/loca
+ tions/noaa/dahl/ . Map flooding with the Sea Level Rise app for Catch th
+ e King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-DAHL-20270904@vims.edu
+DTSTAMP:20261110T000000Z
+DTSTART;TZID=America/New_York:20270904T173700
+DTEND;TZID=America/New_York:20270904T193700
+SUMMARY:King tide near Dahlgren (58% chance of flooding)
+DESCRIPTION:Predicted high tide 2.31 ft MLLW at 6:37 PM at NOAA gauge Dah
+ lgren (8635027). Water there has been running about 0.75 ft above predic
+ tions. Flood level used 3.0 ft MLLW. Check the VIMS Tidewatch 36-hour fo
+ recast (MLLW) before you go: https://www.vims.edu/bayinfo/tidewatch/loca
+ tions/noaa/dahl/ . Map flooding with the Sea Level Rise app for Catch th
+ e King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-DAHL-20270905@vims.edu
+DTSTAMP:20261110T000000Z
+DTSTART;TZID=America/New_York:20270905T182700
+DTEND;TZID=America/New_York:20270905T202700
+SUMMARY:King tide near Dahlgren (50% chance of flooding)
+DESCRIPTION:Predicted high tide 2.22 ft MLLW at 7:27 PM at NOAA gauge Dah
+ lgren (8635027). Water there has been running about 0.75 ft above predic
+ tions. Flood level used 3.0 ft MLLW. Check the VIMS Tidewatch 36-hour fo
+ recast (MLLW) before you go: https://www.vims.edu/bayinfo/tidewatch/loca
+ tions/noaa/dahl/ . Map flooding with the Sea Level Rise app for Catch th
+ e King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-DAHL-20270906@vims.edu
+DTSTAMP:20261110T000000Z
+DTSTART;TZID=America/New_York:20270906T192000
+DTEND;TZID=America/New_York:20270906T212000
+SUMMARY:Amplified tide near Dahlgren (40% chance of flooding)
+DESCRIPTION:Predicted high tide 2.11 ft MLLW at 8:20 PM at NOAA gauge Dah
+ lgren (8635027). Water there has been running about 0.75 ft above predic
+ tions. Flood level used 3.0 ft MLLW. Check the VIMS Tidewatch 36-hour fo
+ recast (MLLW) before you go: https://www.vims.edu/bayinfo/tidewatch/loca
+ tions/noaa/dahl/ . Map flooding with the Sea Level Rise app for Catch th
+ e King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-DAHL-20270907@vims.edu
+DTSTAMP:20261110T000000Z
+DTSTART;TZID=America/New_York:20270907T201600
+DTEND;TZID=America/New_York:20270907T221600
+SUMMARY:Amplified tide near Dahlgren (33% chance of flooding)
+DESCRIPTION:Predicted high tide 2.01 ft MLLW at 9:16 PM at NOAA gauge Dah
+ lgren (8635027). Water there has been running about 0.75 ft above predic
+ tions. Flood level used 3.0 ft MLLW. Check the VIMS Tidewatch 36-hour fo
+ recast (MLLW) before you go: https://www.vims.edu/bayinfo/tidewatch/loca
+ tions/noaa/dahl/ . Map flooding with the Sea Level Rise app for Catch th
+ e King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-DAHL-20270913@vims.edu
+DTSTAMP:20261110T000000Z
+DTSTART;TZID=America/New_York:20270913T131200
+DTEND;TZID=America/New_York:20270913T151200
+SUMMARY:Amplified tide near Dahlgren (32% chance of flooding)
+DESCRIPTION:Predicted high tide 1.92 ft MLLW at 2:12 PM at NOAA gauge Dah
+ lgren (8635027). Water there has been running about 0.75 ft above predic
+ tions. Flood level used 3.0 ft MLLW. Check the VIMS Tidewatch 36-hour fo
+ recast (MLLW) before you go: https://www.vims.edu/bayinfo/tidewatch/loca
+ tions/noaa/dahl/ . Map flooding with the Sea Level Rise app for Catch th
+ e King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-DAHL-20270914@vims.edu
+DTSTAMP:20261110T000000Z
+DTSTART;TZID=America/New_York:20270914T135000
+DTEND;TZID=America/New_York:20270914T155000
+SUMMARY:Amplified tide near Dahlgren (34% chance of flooding)
+DESCRIPTION:Predicted high tide 1.99 ft MLLW at 2:50 PM at NOAA gauge Dah
+ lgren (8635027). Water there has been running about 0.75 ft above predic
+ tions. Flood level used 3.0 ft MLLW. Check the VIMS Tidewatch 36-hour fo
+ recast (MLLW) before you go: https://www.vims.edu/bayinfo/tidewatch/loca
+ tions/noaa/dahl/ . Map flooding with the Sea Level Rise app for Catch th
+ e King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-DAHL-20270915@vims.edu
+DTSTAMP:20261110T000000Z
+DTSTART;TZID=America/New_York:20270915T142400
+DTEND;TZID=America/New_York:20270915T162400
+SUMMARY:Amplified tide near Dahlgren (35% chance of flooding)
+DESCRIPTION:Predicted high tide 2.05 ft MLLW at 3:24 PM at NOAA gauge Dah
+ lgren (8635027). Water there has been running about 0.75 ft above predic
+ tions. Flood level used 3.0 ft MLLW. Check the VIMS Tidewatch 36-hour fo
+ recast (MLLW) before you go: https://www.vims.edu/bayinfo/tidewatch/loca
+ tions/noaa/dahl/ . Map flooding with the Sea Level Rise app for Catch th
+ e King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-DAHL-20270916@vims.edu
+DTSTAMP:20261110T000000Z
+DTSTART;TZID=America/New_York:20270916T145600
+DTEND;TZID=America/New_York:20270916T165600
+SUMMARY:Amplified tide near Dahlgren (39% chance of flooding)
+DESCRIPTION:Predicted high tide 2.10 ft MLLW at 3:56 PM at NOAA gauge Dah
+ lgren (8635027). Water there has been running about 0.75 ft above predic
+ tions. Flood level used 3.0 ft MLLW. Check the VIMS Tidewatch 36-hour fo
+ recast (MLLW) before you go: https://www.vims.edu/bayinfo/tidewatch/loca
+ tions/noaa/dahl/ . Map flooding with the Sea Level Rise app for Catch th
+ e King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-DAHL-20270917@vims.edu
+DTSTAMP:20261110T000000Z
+DTSTART;TZID=America/New_York:20270917T152800
+DTEND;TZID=America/New_York:20270917T172800
+SUMMARY:Amplified tide near Dahlgren (42% chance of flooding)
+DESCRIPTION:Predicted high tide 2.13 ft MLLW at 4:28 PM at NOAA gauge Dah
+ lgren (8635027). Water there has been running about 0.75 ft above predic
+ tions. Flood level used 3.0 ft MLLW. Check the VIMS Tidewatch 36-hour fo
+ recast (MLLW) before you go: https://www.vims.edu/bayinfo/tidewatch/loca
+ tions/noaa/dahl/ . Map flooding with the Sea Level Rise app for Catch th
+ e King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-DAHL-20270918@vims.edu
+DTSTAMP:20261110T000000Z
+DTSTART;TZID=America/New_York:20270918T160300
+DTEND;TZID=America/New_York:20270918T180300
+SUMMARY:Amplified tide near Dahlgren (43% chance of flooding)
+DESCRIPTION:Predicted high tide 2.15 ft MLLW at 5:03 PM at NOAA gauge Dah
+ lgren (8635027). Water there has been running about 0.75 ft above predic
+ tions. Flood level used 3.0 ft MLLW. Check the VIMS Tidewatch 36-hour fo
+ recast (MLLW) before you go: https://www.vims.edu/bayinfo/tidewatch/loca
+ tions/noaa/dahl/ . Map flooding with the Sea Level Rise app for Catch th
+ e King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-DAHL-20270919@vims.edu
+DTSTAMP:20261110T000000Z
+DTSTART;TZID=America/New_York:20270919T164000
+DTEND;TZID=America/New_York:20270919T184000
+SUMMARY:Amplified tide near Dahlgren (44% chance of flooding)
+DESCRIPTION:Predicted high tide 2.16 ft MLLW at 5:40 PM at NOAA gauge Dah
+ lgren (8635027). Water there has been running about 0.75 ft above predic
+ tions. Flood level used 3.0 ft MLLW. Check the VIMS Tidewatch 36-hour fo
+ recast (MLLW) before you go: https://www.vims.edu/bayinfo/tidewatch/loca
+ tions/noaa/dahl/ . Map flooding with the Sea Level Rise app for Catch th
+ e King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-DAHL-20270920@vims.edu
+DTSTAMP:20261110T000000Z
+DTSTART;TZID=America/New_York:20270920T172300
+DTEND;TZID=America/New_York:20270920T192300
+SUMMARY:Amplified tide near Dahlgren (43% chance of flooding)
+DESCRIPTION:Predicted high tide 2.16 ft MLLW at 6:23 PM at NOAA gauge Dah
+ lgren (8635027). Water there has been running about 0.75 ft above predic
+ tions. Flood level used 3.0 ft MLLW. Check the VIMS Tidewatch 36-hour fo
+ recast (MLLW) before you go: https://www.vims.edu/bayinfo/tidewatch/loca
+ tions/noaa/dahl/ . Map flooding with the Sea Level Rise app for Catch th
+ e King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-DAHL-20270921@vims.edu
+DTSTAMP:20261110T000000Z
+DTSTART;TZID=America/New_York:20270921T181100
+DTEND;TZID=America/New_York:20270921T201100
+SUMMARY:Amplified tide near Dahlgren (42% chance of flooding)
+DESCRIPTION:Predicted high tide 2.13 ft MLLW at 7:11 PM at NOAA gauge Dah
+ lgren (8635027). Water there has been running about 0.75 ft above predic
+ tions. Flood level used 3.0 ft MLLW. Check the VIMS Tidewatch 36-hour fo
+ recast (MLLW) before you go: https://www.vims.edu/bayinfo/tidewatch/loca
+ tions/noaa/dahl/ . Map flooding with the Sea Level Rise app for Catch th
+ e King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-DAHL-20270922@vims.edu
+DTSTAMP:20261110T000000Z
+DTSTART;TZID=America/New_York:20270922T190600
+DTEND;TZID=America/New_York:20270922T210600
+SUMMARY:Amplified tide near Dahlgren (39% chance of flooding)
+DESCRIPTION:Predicted high tide 2.10 ft MLLW at 8:06 PM at NOAA gauge Dah
+ lgren (8635027). Water there has been running about 0.75 ft above predic
+ tions. Flood level used 3.0 ft MLLW. Check the VIMS Tidewatch 36-hour fo
+ recast (MLLW) before you go: https://www.vims.edu/bayinfo/tidewatch/loca
+ tions/noaa/dahl/ . Map flooding with the Sea Level Rise app for Catch th
+ e King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-DAHL-20270923@vims.edu
+DTSTAMP:20261110T000000Z
+DTSTART;TZID=America/New_York:20270923T201000
+DTEND;TZID=America/New_York:20270923T221000
+SUMMARY:Amplified tide near Dahlgren (37% chance of flooding)
+DESCRIPTION:Predicted high tide 2.07 ft MLLW at 9:10 PM at NOAA gauge Dah
+ lgren (8635027). Water there has been running about 0.75 ft above predic
+ tions. Flood level used 3.0 ft MLLW. Check the VIMS Tidewatch 36-hour fo
+ recast (MLLW) before you go: https://www.vims.edu/bayinfo/tidewatch/loca
+ tions/noaa/dahl/ . Map flooding with the Sea Level Rise app for Catch th
+ e King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-DAHL-20270924@vims.edu
+DTSTAMP:20261110T000000Z
+DTSTART;TZID=America/New_York:20270924T212400
+DTEND;TZID=America/New_York:20270924T232400
+SUMMARY:Amplified tide near Dahlgren (36% chance of flooding)
+DESCRIPTION:Predicted high tide 2.06 ft MLLW at 10:24 PM at NOAA gauge Da
+ hlgren (8635027). Water there has been running about 0.75 ft above predi
+ ctions. Flood level used 3.0 ft MLLW. Check the VIMS Tidewatch 36-hour f
+ orecast (MLLW) before you go: https://www.vims.edu/bayinfo/tidewatch/loc
+ ations/noaa/dahl/ . Map flooding with the Sea Level Rise app for Catch t
+ he King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-DAHL-20270925@vims.edu
+DTSTAMP:20261110T000000Z
+DTSTART;TZID=America/New_York:20270925T223900
+DTEND;TZID=America/New_York:20270926T003900
+SUMMARY:Amplified tide near Dahlgren (38% chance of flooding)
+DESCRIPTION:Predicted high tide 2.09 ft MLLW at 11:39 PM at NOAA gauge Da
+ hlgren (8635027). Water there has been running about 0.75 ft above predi
+ ctions. Flood level used 3.0 ft MLLW. Check the VIMS Tidewatch 36-hour f
+ orecast (MLLW) before you go: https://www.vims.edu/bayinfo/tidewatch/loc
+ ations/noaa/dahl/ . Map flooding with the Sea Level Rise app for Catch t
+ he King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-DAHL-20270927@vims.edu
+DTSTAMP:20261110T000000Z
+DTSTART;TZID=America/New_York:20270927T121400
+DTEND;TZID=America/New_York:20270927T141400
+SUMMARY:Amplified tide near Dahlgren (43% chance of flooding)
+DESCRIPTION:Predicted high tide 2.12 ft MLLW at 1:14 PM at NOAA gauge Dah
+ lgren (8635027). Water there has been running about 0.75 ft above predic
+ tions. Flood level used 3.0 ft MLLW. Check the VIMS Tidewatch 36-hour fo
+ recast (MLLW) before you go: https://www.vims.edu/bayinfo/tidewatch/loca
+ tions/noaa/dahl/ . Map flooding with the Sea Level Rise app for Catch th
+ e King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-DAHL-20270928@vims.edu
+DTSTAMP:20261110T000000Z
+DTSTART;TZID=America/New_York:20270928T130800
+DTEND;TZID=America/New_York:20270928T150800
+SUMMARY:King tide near Dahlgren (53% chance of flooding)
+DESCRIPTION:Predicted high tide 2.25 ft MLLW at 2:08 PM at NOAA gauge Dah
+ lgren (8635027). Water there has been running about 0.75 ft above predic
+ tions. Flood level used 3.0 ft MLLW. Check the VIMS Tidewatch 36-hour fo
+ recast (MLLW) before you go: https://www.vims.edu/bayinfo/tidewatch/loca
+ tions/noaa/dahl/ . Map flooding with the Sea Level Rise app for Catch th
+ e King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-DAHL-20270929@vims.edu
+DTSTAMP:20261110T000000Z
+DTSTART;TZID=America/New_York:20270929T135800
+DTEND;TZID=America/New_York:20270929T155800
+SUMMARY:King tide near Dahlgren (62% chance of flooding)
+DESCRIPTION:Predicted high tide 2.36 ft MLLW at 2:58 PM at NOAA gauge Dah
+ lgren (8635027). Water there has been running about 0.75 ft above predic
+ tions. Flood level used 3.0 ft MLLW. Check the VIMS Tidewatch 36-hour fo
+ recast (MLLW) before you go: https://www.vims.edu/bayinfo/tidewatch/loca
+ tions/noaa/dahl/ . Map flooding with the Sea Level Rise app for Catch th
+ e King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-DAHL-20270930@vims.edu
+DTSTAMP:20261110T000000Z
+DTSTART;TZID=America/New_York:20270930T144600
+DTEND;TZID=America/New_York:20270930T164600
+SUMMARY:King tide near Dahlgren (66% chance of flooding)
+DESCRIPTION:Predicted high tide 2.41 ft MLLW at 3:46 PM at NOAA gauge Dah
+ lgren (8635027). Water there has been running about 0.75 ft above predic
+ tions. Flood level used 3.0 ft MLLW. Check the VIMS Tidewatch 36-hour fo
+ recast (MLLW) before you go: https://www.vims.edu/bayinfo/tidewatch/loca
+ tions/noaa/dahl/ . Map flooding with the Sea Level Rise app for Catch th
+ e King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-DAHL-20271001@vims.edu
+DTSTAMP:20261110T000000Z
+DTSTART;TZID=America/New_York:20271001T153300
+DTEND;TZID=America/New_York:20271001T173300
+SUMMARY:King tide near Dahlgren (66% chance of flooding)
+DESCRIPTION:Predicted high tide 2.41 ft MLLW at 4:33 PM at NOAA gauge Dah
+ lgren (8635027). Water there has been running about 0.75 ft above predic
+ tions. Flood level used 3.0 ft MLLW. Check the VIMS Tidewatch 36-hour fo
+ recast (MLLW) before you go: https://www.vims.edu/bayinfo/tidewatch/loca
+ tions/noaa/dahl/ . Map flooding with the Sea Level Rise app for Catch th
+ e King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-DAHL-20271002@vims.edu
+DTSTAMP:20261110T000000Z
+DTSTART;TZID=America/New_York:20271002T162000
+DTEND;TZID=America/New_York:20271002T182000
+SUMMARY:King tide near Dahlgren (61% chance of flooding)
+DESCRIPTION:Predicted high tide 2.35 ft MLLW at 5:20 PM at NOAA gauge Dah
+ lgren (8635027). Water there has been running about 0.75 ft above predic
+ tions. Flood level used 3.0 ft MLLW. Check the VIMS Tidewatch 36-hour fo
+ recast (MLLW) before you go: https://www.vims.edu/bayinfo/tidewatch/loca
+ tions/noaa/dahl/ . Map flooding with the Sea Level Rise app for Catch th
+ e King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-DAHL-20271003@vims.edu
+DTSTAMP:20261110T000000Z
+DTSTART;TZID=America/New_York:20271003T170600
+DTEND;TZID=America/New_York:20271003T190600
+SUMMARY:King tide near Dahlgren (53% chance of flooding)
+DESCRIPTION:Predicted high tide 2.26 ft MLLW at 6:06 PM at NOAA gauge Dah
+ lgren (8635027). Water there has been running about 0.75 ft above predic
+ tions. Flood level used 3.0 ft MLLW. Check the VIMS Tidewatch 36-hour fo
+ recast (MLLW) before you go: https://www.vims.edu/bayinfo/tidewatch/loca
+ tions/noaa/dahl/ . Map flooding with the Sea Level Rise app for Catch th
+ e King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-DAHL-20271004@vims.edu
+DTSTAMP:20261110T000000Z
+DTSTART;TZID=America/New_York:20271004T175400
+DTEND;TZID=America/New_York:20271004T195400
+SUMMARY:Amplified tide near Dahlgren (42% chance of flooding)
+DESCRIPTION:Predicted high tide 2.14 ft MLLW at 6:54 PM at NOAA gauge Dah
+ lgren (8635027). Water there has been running about 0.75 ft above predic
+ tions. Flood level used 3.0 ft MLLW. Check the VIMS Tidewatch 36-hour fo
+ recast (MLLW) before you go: https://www.vims.edu/bayinfo/tidewatch/loca
+ tions/noaa/dahl/ . Map flooding with the Sea Level Rise app for Catch th
+ e King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-DAHL-20271005@vims.edu
+DTSTAMP:20261110T000000Z
+DTSTART;TZID=America/New_York:20271005T184300
+DTEND;TZID=America/New_York:20271005T204300
+SUMMARY:Amplified tide near Dahlgren (34% chance of flooding)
+DESCRIPTION:Predicted high tide 2.03 ft MLLW at 7:43 PM at NOAA gauge Dah
+ lgren (8635027). Water there has been running about 0.75 ft above predic
+ tions. Flood level used 3.0 ft MLLW. Check the VIMS Tidewatch 36-hour fo
+ recast (MLLW) before you go: https://www.vims.edu/bayinfo/tidewatch/loca
+ tions/noaa/dahl/ . Map flooding with the Sea Level Rise app for Catch th
+ e King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-DAHL-20271014@vims.edu
+DTSTAMP:20261110T000000Z
+DTSTART;TZID=America/New_York:20271014T134800
+DTEND;TZID=America/New_York:20271014T154800
+SUMMARY:Amplified tide near Dahlgren (36% chance of flooding)
+DESCRIPTION:Predicted high tide 2.06 ft MLLW at 2:48 PM at NOAA gauge Dah
+ lgren (8635027). Water there has been running about 0.75 ft above predic
+ tions. Flood level used 3.0 ft MLLW. Check the VIMS Tidewatch 36-hour fo
+ recast (MLLW) before you go: https://www.vims.edu/bayinfo/tidewatch/loca
+ tions/noaa/dahl/ . Map flooding with the Sea Level Rise app for Catch th
+ e King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-DAHL-20271015@vims.edu
+DTSTAMP:20261110T000000Z
+DTSTART;TZID=America/New_York:20271015T142200
+DTEND;TZID=America/New_York:20271015T162200
+SUMMARY:Amplified tide near Dahlgren (40% chance of flooding)
+DESCRIPTION:Predicted high tide 2.11 ft MLLW at 3:22 PM at NOAA gauge Dah
+ lgren (8635027). Water there has been running about 0.75 ft above predic
+ tions. Flood level used 3.0 ft MLLW. Check the VIMS Tidewatch 36-hour fo
+ recast (MLLW) before you go: https://www.vims.edu/bayinfo/tidewatch/loca
+ tions/noaa/dahl/ . Map flooding with the Sea Level Rise app for Catch th
+ e King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-DAHL-20271016@vims.edu
+DTSTAMP:20261110T000000Z
+DTSTART;TZID=America/New_York:20271016T145800
+DTEND;TZID=America/New_York:20271016T165800
+SUMMARY:Amplified tide near Dahlgren (43% chance of flooding)
+DESCRIPTION:Predicted high tide 2.15 ft MLLW at 3:58 PM at NOAA gauge Dah
+ lgren (8635027). Water there has been running about 0.75 ft above predic
+ tions. Flood level used 3.0 ft MLLW. Check the VIMS Tidewatch 36-hour fo
+ recast (MLLW) before you go: https://www.vims.edu/bayinfo/tidewatch/loca
+ tions/noaa/dahl/ . Map flooding with the Sea Level Rise app for Catch th
+ e King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-DAHL-20271017@vims.edu
+DTSTAMP:20261110T000000Z
+DTSTART;TZID=America/New_York:20271017T153600
+DTEND;TZID=America/New_York:20271017T173600
+SUMMARY:Amplified tide near Dahlgren (43% chance of flooding)
+DESCRIPTION:Predicted high tide 2.16 ft MLLW at 4:36 PM at NOAA gauge Dah
+ lgren (8635027). Water there has been running about 0.75 ft above predic
+ tions. Flood level used 3.0 ft MLLW. Check the VIMS Tidewatch 36-hour fo
+ recast (MLLW) before you go: https://www.vims.edu/bayinfo/tidewatch/loca
+ tions/noaa/dahl/ . Map flooding with the Sea Level Rise app for Catch th
+ e King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-DAHL-20271018@vims.edu
+DTSTAMP:20261110T000000Z
+DTSTART;TZID=America/New_York:20271018T161800
+DTEND;TZID=America/New_York:20271018T181800
+SUMMARY:Amplified tide near Dahlgren (43% chance of flooding)
+DESCRIPTION:Predicted high tide 2.15 ft MLLW at 5:18 PM at NOAA gauge Dah
+ lgren (8635027). Water there has been running about 0.75 ft above predic
+ tions. Flood level used 3.0 ft MLLW. Check the VIMS Tidewatch 36-hour fo
+ recast (MLLW) before you go: https://www.vims.edu/bayinfo/tidewatch/loca
+ tions/noaa/dahl/ . Map flooding with the Sea Level Rise app for Catch th
+ e King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-DAHL-20271019@vims.edu
+DTSTAMP:20261110T000000Z
+DTSTART;TZID=America/New_York:20271019T170500
+DTEND;TZID=America/New_York:20271019T190500
+SUMMARY:Amplified tide near Dahlgren (41% chance of flooding)
+DESCRIPTION:Predicted high tide 2.12 ft MLLW at 6:05 PM at NOAA gauge Dah
+ lgren (8635027). Water there has been running about 0.75 ft above predic
+ tions. Flood level used 3.0 ft MLLW. Check the VIMS Tidewatch 36-hour fo
+ recast (MLLW) before you go: https://www.vims.edu/bayinfo/tidewatch/loca
+ tions/noaa/dahl/ . Map flooding with the Sea Level Rise app for Catch th
+ e King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-DAHL-20271020@vims.edu
+DTSTAMP:20261110T000000Z
+DTSTART;TZID=America/New_York:20271020T175700
+DTEND;TZID=America/New_York:20271020T195700
+SUMMARY:Amplified tide near Dahlgren (37% chance of flooding)
+DESCRIPTION:Predicted high tide 2.07 ft MLLW at 6:57 PM at NOAA gauge Dah
+ lgren (8635027). Water there has been running about 0.75 ft above predic
+ tions. Flood level used 3.0 ft MLLW. Check the VIMS Tidewatch 36-hour fo
+ recast (MLLW) before you go: https://www.vims.edu/bayinfo/tidewatch/loca
+ tions/noaa/dahl/ . Map flooding with the Sea Level Rise app for Catch th
+ e King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-DAHL-20271021@vims.edu
+DTSTAMP:20261110T000000Z
+DTSTART;TZID=America/New_York:20271021T185500
+DTEND;TZID=America/New_York:20271021T205500
+SUMMARY:Amplified tide near Dahlgren (32% chance of flooding)
+DESCRIPTION:Predicted high tide 2.01 ft MLLW at 7:55 PM at NOAA gauge Dah
+ lgren (8635027). Water there has been running about 0.75 ft above predic
+ tions. Flood level used 3.0 ft MLLW. Check the VIMS Tidewatch 36-hour fo
+ recast (MLLW) before you go: https://www.vims.edu/bayinfo/tidewatch/loca
+ tions/noaa/dahl/ . Map flooding with the Sea Level Rise app for Catch th
+ e King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-DAHL-20271026@vims.edu
+DTSTAMP:20261110T000000Z
+DTSTART;TZID=America/New_York:20271026T115800
+DTEND;TZID=America/New_York:20271026T135800
+SUMMARY:Amplified tide near Dahlgren (37% chance of flooding)
+DESCRIPTION:Predicted high tide 2.07 ft MLLW at 12:58 PM at NOAA gauge Da
+ hlgren (8635027). Water there has been running about 0.75 ft above predi
+ ctions. Flood level used 3.0 ft MLLW. Check the VIMS Tidewatch 36-hour f
+ orecast (MLLW) before you go: https://www.vims.edu/bayinfo/tidewatch/loc
+ ations/noaa/dahl/ . Map flooding with the Sea Level Rise app for Catch t
+ he King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-DAHL-20271027@vims.edu
+DTSTAMP:20261110T000000Z
+DTSTART;TZID=America/New_York:20271027T125000
+DTEND;TZID=America/New_York:20271027T145000
+SUMMARY:Amplified tide near Dahlgren (45% chance of flooding)
+DESCRIPTION:Predicted high tide 2.17 ft MLLW at 1:50 PM at NOAA gauge Dah
+ lgren (8635027). Water there has been running about 0.75 ft above predic
+ tions. Flood level used 3.0 ft MLLW. Check the VIMS Tidewatch 36-hour fo
+ recast (MLLW) before you go: https://www.vims.edu/bayinfo/tidewatch/loca
+ tions/noaa/dahl/ . Map flooding with the Sea Level Rise app for Catch th
+ e King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-DAHL-20271028@vims.edu
+DTSTAMP:20261110T000000Z
+DTSTART;TZID=America/New_York:20271028T133900
+DTEND;TZID=America/New_York:20271028T153900
+SUMMARY:King tide near Dahlgren (51% chance of flooding)
+DESCRIPTION:Predicted high tide 2.23 ft MLLW at 2:39 PM at NOAA gauge Dah
+ lgren (8635027). Water there has been running about 0.75 ft above predic
+ tions. Flood level used 3.0 ft MLLW. Check the VIMS Tidewatch 36-hour fo
+ recast (MLLW) before you go: https://www.vims.edu/bayinfo/tidewatch/loca
+ tions/noaa/dahl/ . Map flooding with the Sea Level Rise app for Catch th
+ e King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-DAHL-20271029@vims.edu
+DTSTAMP:20261110T000000Z
+DTSTART;TZID=America/New_York:20271029T142500
+DTEND;TZID=America/New_York:20271029T162500
+SUMMARY:King tide near Dahlgren (52% chance of flooding)
+DESCRIPTION:Predicted high tide 2.25 ft MLLW at 3:25 PM at NOAA gauge Dah
+ lgren (8635027). Water there has been running about 0.75 ft above predic
+ tions. Flood level used 3.0 ft MLLW. Check the VIMS Tidewatch 36-hour fo
+ recast (MLLW) before you go: https://www.vims.edu/bayinfo/tidewatch/loca
+ tions/noaa/dahl/ . Map flooding with the Sea Level Rise app for Catch th
+ e King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-DAHL-20271030@vims.edu
+DTSTAMP:20261110T000000Z
+DTSTART;TZID=America/New_York:20271030T151000
+DTEND;TZID=America/New_York:20271030T171000
+SUMMARY:King tide near Dahlgren (49% chance of flooding)
+DESCRIPTION:Predicted high tide 2.21 ft MLLW at 4:10 PM at NOAA gauge Dah
+ lgren (8635027). Water there has been running about 0.75 ft above predic
+ tions. Flood level used 3.0 ft MLLW. Check the VIMS Tidewatch 36-hour fo
+ recast (MLLW) before you go: https://www.vims.edu/bayinfo/tidewatch/loca
+ tions/noaa/dahl/ . Map flooding with the Sea Level Rise app for Catch th
+ e King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-DAHL-20271031@vims.edu
+DTSTAMP:20261110T000000Z
+DTSTART;TZID=America/New_York:20271031T155400
+DTEND;TZID=America/New_York:20271031T175400
+SUMMARY:Amplified tide near Dahlgren (42% chance of flooding)
+DESCRIPTION:Predicted high tide 2.14 ft MLLW at 4:54 PM at NOAA gauge Dah
+ lgren (8635027). Water there has been running about 0.75 ft above predic
+ tions. Flood level used 3.0 ft MLLW. Check the VIMS Tidewatch 36-hour fo
+ recast (MLLW) before you go: https://www.vims.edu/bayinfo/tidewatch/loca
+ tions/noaa/dahl/ . Map flooding with the Sea Level Rise app for Catch th
+ e King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-DAHL-20271101@vims.edu
+DTSTAMP:20261110T000000Z
+DTSTART;TZID=America/New_York:20271101T163800
+DTEND;TZID=America/New_York:20271101T183800
+SUMMARY:Amplified tide near Dahlgren (34% chance of flooding)
+DESCRIPTION:Predicted high tide 2.04 ft MLLW at 5:38 PM at NOAA gauge Dah
+ lgren (8635027). Water there has been running about 0.75 ft above predic
+ tions. Flood level used 3.0 ft MLLW. Check the VIMS Tidewatch 36-hour fo
+ recast (MLLW) before you go: https://www.vims.edu/bayinfo/tidewatch/loca
+ tions/noaa/dahl/ . Map flooding with the Sea Level Rise app for Catch th
+ e King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-DAHL-20271114@vims.edu
+DTSTAMP:20261110T000000Z
+DTSTART;TZID=America/New_York:20271114T133200
+DTEND;TZID=America/New_York:20271114T153200
+SUMMARY:Highest tides of the month near Dahlgren (31% chance of flooding)
+DESCRIPTION:Predicted high tide 1.99 ft MLLW at 2:32 PM at NOAA gauge Dah
+ lgren (8635027). Water there has been running about 0.75 ft above predic
+ tions. Flood level used 3.0 ft MLLW. Check the VIMS Tidewatch 36-hour fo
+ recast (MLLW) before you go: https://www.vims.edu/bayinfo/tidewatch/loca
+ tions/noaa/dahl/ . Map flooding with the Sea Level Rise app for Catch th
+ e King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-DAHL-20271115@vims.edu
+DTSTAMP:20261110T000000Z
+DTSTART;TZID=America/New_York:20271115T141600
+DTEND;TZID=America/New_York:20271115T161600
+SUMMARY:Amplified tide near Dahlgren (32% chance of flooding)
+DESCRIPTION:Predicted high tide 2.00 ft MLLW at 3:16 PM at NOAA gauge Dah
+ lgren (8635027). Water there has been running about 0.75 ft above predic
+ tions. Flood level used 3.0 ft MLLW. Check the VIMS Tidewatch 36-hour fo
+ recast (MLLW) before you go: https://www.vims.edu/bayinfo/tidewatch/loca
+ tions/noaa/dahl/ . Map flooding with the Sea Level Rise app for Catch th
+ e King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-DAHL-20271116@vims.edu
+DTSTAMP:20261110T000000Z
+DTSTART;TZID=America/New_York:20271116T150400
+DTEND;TZID=America/New_York:20271116T170400
+SUMMARY:Highest tides of the month near Dahlgren (30% chance of flooding)
+DESCRIPTION:Predicted high tide 1.99 ft MLLW at 4:04 PM at NOAA gauge Dah
+ lgren (8635027). Water there has been running about 0.75 ft above predic
+ tions. Flood level used 3.0 ft MLLW. Check the VIMS Tidewatch 36-hour fo
+ recast (MLLW) before you go: https://www.vims.edu/bayinfo/tidewatch/loca
+ tions/noaa/dahl/ . Map flooding with the Sea Level Rise app for Catch th
+ e King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-DAHL-20271213@vims.edu
+DTSTAMP:20261110T000000Z
+DTSTART;TZID=America/New_York:20271213T131200
+DTEND;TZID=America/New_York:20271213T151200
+SUMMARY:Highest tides of the month near Dahlgren (18% chance of flooding)
+DESCRIPTION:Predicted high tide 1.78 ft MLLW at 2:12 PM at NOAA gauge Dah
+ lgren (8635027). Water there has been running about 0.75 ft above predic
+ tions. Flood level used 3.0 ft MLLW. Check the VIMS Tidewatch 36-hour fo
+ recast (MLLW) before you go: https://www.vims.edu/bayinfo/tidewatch/loca
+ tions/noaa/dahl/ . Map flooding with the Sea Level Rise app for Catch th
+ e King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-DAHL-20271214@vims.edu
+DTSTAMP:20261110T000000Z
+DTSTART;TZID=America/New_York:20271214T140200
+DTEND;TZID=America/New_York:20271214T160200
+SUMMARY:Highest tides of the month near Dahlgren (19% chance of flooding)
+DESCRIPTION:Predicted high tide 1.80 ft MLLW at 3:02 PM at NOAA gauge Dah
+ lgren (8635027). Water there has been running about 0.75 ft above predic
+ tions. Flood level used 3.0 ft MLLW. Check the VIMS Tidewatch 36-hour fo
+ recast (MLLW) before you go: https://www.vims.edu/bayinfo/tidewatch/loca
+ tions/noaa/dahl/ . Map flooding with the Sea Level Rise app for Catch th
+ e King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-DAHL-20271215@vims.edu
+DTSTAMP:20261110T000000Z
+DTSTART;TZID=America/New_York:20271215T145400
+DTEND;TZID=America/New_York:20271215T165400
+SUMMARY:Highest tides of the month near Dahlgren (19% chance of flooding)
+DESCRIPTION:Predicted high tide 1.79 ft MLLW at 3:54 PM at NOAA gauge Dah
+ lgren (8635027). Water there has been running about 0.75 ft above predic
+ tions. Flood level used 3.0 ft MLLW. Check the VIMS Tidewatch 36-hour fo
+ recast (MLLW) before you go: https://www.vims.edu/bayinfo/tidewatch/loca
+ tions/noaa/dahl/ . Map flooding with the Sea Level Rise app for Catch th
+ e King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-DAHL-weekend@vims.edu
+DTSTAMP:20261110T000000Z
+DTSTART;VALUE=DATE:20271001
+DTEND;VALUE=DATE:20271004
+SUMMARY:Catch the King 2027 flood mapping weekend
+DESCRIPTION:Map the king tide with the Sea Level Rise app: https://www.vi
+ ms.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

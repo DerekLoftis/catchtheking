@@ -1,0 +1,932 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//VIMS CCRM//CTK Tidal Flooding Calendar 2027//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:CTK 2027 high tides - Kiptopeke
+X-WR-TIMEZONE:America/New_York
+REFRESH-INTERVAL;VALUE=DURATION:P7D
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:ctk2027-KIPT-20270121@vims.edu
+DTSTAMP:20261110T000000Z
+DTSTART;TZID=America/New_York:20270121T061600
+DTEND;TZID=America/New_York:20270121T081600
+SUMMARY:Highest tides of the month near Kiptopeke (16% chance of flooding)
+DESCRIPTION:Predicted high tide 2.98 ft MLLW at 7:16 AM at NOAA gauge Kip
+ topeke (8632200). Water there has been running about 0.52 ft above predi
+ ctions. Flood level used 4.0 ft MLLW. Check the VIMS Tidewatch 36-hour f
+ orecast (MLLW) before you go: https://www.vims.edu/bayinfo/tidewatch/loc
+ ations/noaa/kipt/ . Map flooding with the Sea Level Rise app for Catch t
+ he King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-KIPT-20270122@vims.edu
+DTSTAMP:20261110T000000Z
+DTSTART;TZID=America/New_York:20270122T071100
+DTEND;TZID=America/New_York:20270122T091100
+SUMMARY:Highest tides of the month near Kiptopeke (18% chance of flooding)
+DESCRIPTION:Predicted high tide 3.05 ft MLLW at 8:11 AM at NOAA gauge Kip
+ topeke (8632200). Water there has been running about 0.52 ft above predi
+ ctions. Flood level used 4.0 ft MLLW. Check the VIMS Tidewatch 36-hour f
+ orecast (MLLW) before you go: https://www.vims.edu/bayinfo/tidewatch/loc
+ ations/noaa/kipt/ . Map flooding with the Sea Level Rise app for Catch t
+ he King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-KIPT-20270123@vims.edu
+DTSTAMP:20261110T000000Z
+DTSTART;TZID=America/New_York:20270123T080200
+DTEND;TZID=America/New_York:20270123T100200
+SUMMARY:Highest tides of the month near Kiptopeke (17% chance of flooding)
+DESCRIPTION:Predicted high tide 3.03 ft MLLW at 9:02 AM at NOAA gauge Kip
+ topeke (8632200). Water there has been running about 0.52 ft above predi
+ ctions. Flood level used 4.0 ft MLLW. Check the VIMS Tidewatch 36-hour f
+ orecast (MLLW) before you go: https://www.vims.edu/bayinfo/tidewatch/loc
+ ations/noaa/kipt/ . Map flooding with the Sea Level Rise app for Catch t
+ he King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-KIPT-20270219@vims.edu
+DTSTAMP:20261110T000000Z
+DTSTART;TZID=America/New_York:20270219T060500
+DTEND;TZID=America/New_York:20270219T080500
+SUMMARY:Highest tides of the month near Kiptopeke (13% chance of flooding)
+DESCRIPTION:Predicted high tide 2.90 ft MLLW at 7:05 AM at NOAA gauge Kip
+ topeke (8632200). Water there has been running about 0.52 ft above predi
+ ctions. Flood level used 4.0 ft MLLW. Check the VIMS Tidewatch 36-hour f
+ orecast (MLLW) before you go: https://www.vims.edu/bayinfo/tidewatch/loc
+ ations/noaa/kipt/ . Map flooding with the Sea Level Rise app for Catch t
+ he King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-KIPT-20270220@vims.edu
+DTSTAMP:20261110T000000Z
+DTSTART;TZID=America/New_York:20270220T065600
+DTEND;TZID=America/New_York:20270220T085600
+SUMMARY:Highest tides of the month near Kiptopeke (14% chance of flooding)
+DESCRIPTION:Predicted high tide 2.95 ft MLLW at 7:56 AM at NOAA gauge Kip
+ topeke (8632200). Water there has been running about 0.52 ft above predi
+ ctions. Flood level used 4.0 ft MLLW. Check the VIMS Tidewatch 36-hour f
+ orecast (MLLW) before you go: https://www.vims.edu/bayinfo/tidewatch/loc
+ ations/noaa/kipt/ . Map flooding with the Sea Level Rise app for Catch t
+ he King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-KIPT-20270221@vims.edu
+DTSTAMP:20261110T000000Z
+DTSTART;TZID=America/New_York:20270221T074400
+DTEND;TZID=America/New_York:20270221T094400
+SUMMARY:Highest tides of the month near Kiptopeke (13% chance of flooding)
+DESCRIPTION:Predicted high tide 2.92 ft MLLW at 8:44 AM at NOAA gauge Kip
+ topeke (8632200). Water there has been running about 0.52 ft above predi
+ ctions. Flood level used 4.0 ft MLLW. Check the VIMS Tidewatch 36-hour f
+ orecast (MLLW) before you go: https://www.vims.edu/bayinfo/tidewatch/loc
+ ations/noaa/kipt/ . Map flooding with the Sea Level Rise app for Catch t
+ he King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-KIPT-20270322@vims.edu
+DTSTAMP:20261110T000000Z
+DTSTART;TZID=America/New_York:20270322T204300
+DTEND;TZID=America/New_York:20270322T224300
+SUMMARY:Highest tides of the month near Kiptopeke (23% chance of flooding)
+DESCRIPTION:Predicted high tide 3.14 ft MLLW at 9:43 PM at NOAA gauge Kip
+ topeke (8632200). Water there has been running about 0.52 ft above predi
+ ctions. Flood level used 4.0 ft MLLW. Check the VIMS Tidewatch 36-hour f
+ orecast (MLLW) before you go: https://www.vims.edu/bayinfo/tidewatch/loc
+ ations/noaa/kipt/ . Map flooding with the Sea Level Rise app for Catch t
+ he King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-KIPT-20270323@vims.edu
+DTSTAMP:20261110T000000Z
+DTSTART;TZID=America/New_York:20270323T212600
+DTEND;TZID=America/New_York:20270323T232600
+SUMMARY:Highest tides of the month near Kiptopeke (23% chance of flooding)
+DESCRIPTION:Predicted high tide 3.14 ft MLLW at 10:26 PM at NOAA gauge Ki
+ ptopeke (8632200). Water there has been running about 0.52 ft above pred
+ ictions. Flood level used 4.0 ft MLLW. Check the VIMS Tidewatch 36-hour 
+ forecast (MLLW) before you go: https://www.vims.edu/bayinfo/tidewatch/lo
+ cations/noaa/kipt/ . Map flooding with the Sea Level Rise app for Catch 
+ the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-KIPT-20270324@vims.edu
+DTSTAMP:20261110T000000Z
+DTSTART;TZID=America/New_York:20270324T220800
+DTEND;TZID=America/New_York:20270325T000800
+SUMMARY:Highest tides of the month near Kiptopeke (19% chance of flooding)
+DESCRIPTION:Predicted high tide 3.06 ft MLLW at 11:08 PM at NOAA gauge Ki
+ ptopeke (8632200). Water there has been running about 0.52 ft above pred
+ ictions. Flood level used 4.0 ft MLLW. Check the VIMS Tidewatch 36-hour 
+ forecast (MLLW) before you go: https://www.vims.edu/bayinfo/tidewatch/lo
+ cations/noaa/kipt/ . Map flooding with the Sea Level Rise app for Catch 
+ the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-KIPT-20270419@vims.edu
+DTSTAMP:20261110T000000Z
+DTSTART;TZID=America/New_York:20270419T193600
+DTEND;TZID=America/New_York:20270419T213600
+SUMMARY:Highest tides of the month near Kiptopeke (29% chance of flooding)
+DESCRIPTION:Predicted high tide 3.24 ft MLLW at 8:36 PM at NOAA gauge Kip
+ topeke (8632200). Water there has been running about 0.52 ft above predi
+ ctions. Flood level used 4.0 ft MLLW. Check the VIMS Tidewatch 36-hour f
+ orecast (MLLW) before you go: https://www.vims.edu/bayinfo/tidewatch/loc
+ ations/noaa/kipt/ . Map flooding with the Sea Level Rise app for Catch t
+ he King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-KIPT-20270420@vims.edu
+DTSTAMP:20261110T000000Z
+DTSTART;TZID=America/New_York:20270420T201900
+DTEND;TZID=America/New_York:20270420T221900
+SUMMARY:Highest tides of the month near Kiptopeke (31% chance of flooding)
+DESCRIPTION:Predicted high tide 3.27 ft MLLW at 9:19 PM at NOAA gauge Kip
+ topeke (8632200). Water there has been running about 0.52 ft above predi
+ ctions. Flood level used 4.0 ft MLLW. Check the VIMS Tidewatch 36-hour f
+ orecast (MLLW) before you go: https://www.vims.edu/bayinfo/tidewatch/loc
+ ations/noaa/kipt/ . Map flooding with the Sea Level Rise app for Catch t
+ he King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-KIPT-20270421@vims.edu
+DTSTAMP:20261110T000000Z
+DTSTART;TZID=America/New_York:20270421T205900
+DTEND;TZID=America/New_York:20270421T225900
+SUMMARY:Highest tides of the month near Kiptopeke (28% chance of flooding)
+DESCRIPTION:Predicted high tide 3.22 ft MLLW at 9:59 PM at NOAA gauge Kip
+ topeke (8632200). Water there has been running about 0.52 ft above predi
+ ctions. Flood level used 4.0 ft MLLW. Check the VIMS Tidewatch 36-hour f
+ orecast (MLLW) before you go: https://www.vims.edu/bayinfo/tidewatch/loc
+ ations/noaa/kipt/ . Map flooding with the Sea Level Rise app for Catch t
+ he King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-KIPT-20270506@vims.edu
+DTSTAMP:20261110T000000Z
+DTSTART;TZID=America/New_York:20270506T202400
+DTEND;TZID=America/New_York:20270506T222400
+SUMMARY:Amplified tide near Kiptopeke (34% chance of flooding)
+DESCRIPTION:Predicted high tide 3.30 ft MLLW at 9:24 PM at NOAA gauge Kip
+ topeke (8632200). Water there has been running about 0.52 ft above predi
+ ctions. Flood level used 4.0 ft MLLW. Check the VIMS Tidewatch 36-hour f
+ orecast (MLLW) before you go: https://www.vims.edu/bayinfo/tidewatch/loc
+ ations/noaa/kipt/ . Map flooding with the Sea Level Rise app for Catch t
+ he King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-KIPT-20270507@vims.edu
+DTSTAMP:20261110T000000Z
+DTSTART;TZID=America/New_York:20270507T211100
+DTEND;TZID=America/New_York:20270507T231100
+SUMMARY:Amplified tide near Kiptopeke (36% chance of flooding)
+DESCRIPTION:Predicted high tide 3.33 ft MLLW at 10:11 PM at NOAA gauge Ki
+ ptopeke (8632200). Water there has been running about 0.52 ft above pred
+ ictions. Flood level used 4.0 ft MLLW. Check the VIMS Tidewatch 36-hour 
+ forecast (MLLW) before you go: https://www.vims.edu/bayinfo/tidewatch/lo
+ cations/noaa/kipt/ . Map flooding with the Sea Level Rise app for Catch 
+ the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-KIPT-20270508@vims.edu
+DTSTAMP:20261110T000000Z
+DTSTART;TZID=America/New_York:20270508T220200
+DTEND;TZID=America/New_York:20270509T000200
+SUMMARY:Highest tides of the month near Kiptopeke (33% chance of flooding)
+DESCRIPTION:Predicted high tide 3.29 ft MLLW at 11:02 PM at NOAA gauge Ki
+ ptopeke (8632200). Water there has been running about 0.52 ft above pred
+ ictions. Flood level used 4.0 ft MLLW. Check the VIMS Tidewatch 36-hour 
+ forecast (MLLW) before you go: https://www.vims.edu/bayinfo/tidewatch/lo
+ cations/noaa/kipt/ . Map flooding with the Sea Level Rise app for Catch 
+ the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-KIPT-20270604@vims.edu
+DTSTAMP:20261110T000000Z
+DTSTART;TZID=America/New_York:20270604T200600
+DTEND;TZID=America/New_York:20270604T220600
+SUMMARY:Amplified tide near Kiptopeke (41% chance of flooding)
+DESCRIPTION:Predicted high tide 3.38 ft MLLW at 9:06 PM at NOAA gauge Kip
+ topeke (8632200). Water there has been running about 0.52 ft above predi
+ ctions. Flood level used 4.0 ft MLLW. Check the VIMS Tidewatch 36-hour f
+ orecast (MLLW) before you go: https://www.vims.edu/bayinfo/tidewatch/loc
+ ations/noaa/kipt/ . Map flooding with the Sea Level Rise app for Catch t
+ he King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-KIPT-20270605@vims.edu
+DTSTAMP:20261110T000000Z
+DTSTART;TZID=America/New_York:20270605T205800
+DTEND;TZID=America/New_York:20270605T225800
+SUMMARY:Amplified tide near Kiptopeke (43% chance of flooding)
+DESCRIPTION:Predicted high tide 3.40 ft MLLW at 9:58 PM at NOAA gauge Kip
+ topeke (8632200). Water there has been running about 0.52 ft above predi
+ ctions. Flood level used 4.0 ft MLLW. Check the VIMS Tidewatch 36-hour f
+ orecast (MLLW) before you go: https://www.vims.edu/bayinfo/tidewatch/loc
+ ations/noaa/kipt/ . Map flooding with the Sea Level Rise app for Catch t
+ he King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-KIPT-20270606@vims.edu
+DTSTAMP:20261110T000000Z
+DTSTART;TZID=America/New_York:20270606T215200
+DTEND;TZID=America/New_York:20270606T235200
+SUMMARY:Amplified tide near Kiptopeke (38% chance of flooding)
+DESCRIPTION:Predicted high tide 3.35 ft MLLW at 10:52 PM at NOAA gauge Ki
+ ptopeke (8632200). Water there has been running about 0.52 ft above pred
+ ictions. Flood level used 4.0 ft MLLW. Check the VIMS Tidewatch 36-hour 
+ forecast (MLLW) before you go: https://www.vims.edu/bayinfo/tidewatch/lo
+ cations/noaa/kipt/ . Map flooding with the Sea Level Rise app for Catch 
+ the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-KIPT-20270702@vims.edu
+DTSTAMP:20261110T000000Z
+DTSTART;TZID=America/New_York:20270702T185500
+DTEND;TZID=America/New_York:20270702T205500
+SUMMARY:Amplified tide near Kiptopeke (36% chance of flooding)
+DESCRIPTION:Predicted high tide 3.33 ft MLLW at 7:55 PM at NOAA gauge Kip
+ topeke (8632200). Water there has been running about 0.52 ft above predi
+ ctions. Flood level used 4.0 ft MLLW. Check the VIMS Tidewatch 36-hour f
+ orecast (MLLW) before you go: https://www.vims.edu/bayinfo/tidewatch/loc
+ ations/noaa/kipt/ . Map flooding with the Sea Level Rise app for Catch t
+ he King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-KIPT-20270703@vims.edu
+DTSTAMP:20261110T000000Z
+DTSTART;TZID=America/New_York:20270703T195200
+DTEND;TZID=America/New_York:20270703T215200
+SUMMARY:Amplified tide near Kiptopeke (44% chance of flooding)
+DESCRIPTION:Predicted high tide 3.41 ft MLLW at 8:52 PM at NOAA gauge Kip
+ topeke (8632200). Water there has been running about 0.52 ft above predi
+ ctions. Flood level used 4.0 ft MLLW. Check the VIMS Tidewatch 36-hour f
+ orecast (MLLW) before you go: https://www.vims.edu/bayinfo/tidewatch/loc
+ ations/noaa/kipt/ . Map flooding with the Sea Level Rise app for Catch t
+ he King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-KIPT-20270704@vims.edu
+DTSTAMP:20261110T000000Z
+DTSTART;TZID=America/New_York:20270704T204700
+DTEND;TZID=America/New_York:20270704T224700
+SUMMARY:Amplified tide near Kiptopeke (46% chance of flooding)
+DESCRIPTION:Predicted high tide 3.44 ft MLLW at 9:47 PM at NOAA gauge Kip
+ topeke (8632200). Water there has been running about 0.52 ft above predi
+ ctions. Flood level used 4.0 ft MLLW. Check the VIMS Tidewatch 36-hour f
+ orecast (MLLW) before you go: https://www.vims.edu/bayinfo/tidewatch/loc
+ ations/noaa/kipt/ . Map flooding with the Sea Level Rise app for Catch t
+ he King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-KIPT-20270705@vims.edu
+DTSTAMP:20261110T000000Z
+DTSTART;TZID=America/New_York:20270705T214000
+DTEND;TZID=America/New_York:20270705T234000
+SUMMARY:Amplified tide near Kiptopeke (42% chance of flooding)
+DESCRIPTION:Predicted high tide 3.39 ft MLLW at 10:40 PM at NOAA gauge Ki
+ ptopeke (8632200). Water there has been running about 0.52 ft above pred
+ ictions. Flood level used 4.0 ft MLLW. Check the VIMS Tidewatch 36-hour 
+ forecast (MLLW) before you go: https://www.vims.edu/bayinfo/tidewatch/lo
+ cations/noaa/kipt/ . Map flooding with the Sea Level Rise app for Catch 
+ the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-KIPT-20270731@vims.edu
+DTSTAMP:20261110T000000Z
+DTSTART;TZID=America/New_York:20270731T184100
+DTEND;TZID=America/New_York:20270731T204100
+SUMMARY:Amplified tide near Kiptopeke (42% chance of flooding)
+DESCRIPTION:Predicted high tide 3.40 ft MLLW at 7:41 PM at NOAA gauge Kip
+ topeke (8632200). Water there has been running about 0.52 ft above predi
+ ctions. Flood level used 4.0 ft MLLW. Check the VIMS Tidewatch 36-hour f
+ orecast (MLLW) before you go: https://www.vims.edu/bayinfo/tidewatch/loc
+ ations/noaa/kipt/ . Map flooding with the Sea Level Rise app for Catch t
+ he King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-KIPT-20270801@vims.edu
+DTSTAMP:20261110T000000Z
+DTSTART;TZID=America/New_York:20270801T193800
+DTEND;TZID=America/New_York:20270801T213800
+SUMMARY:Amplified tide near Kiptopeke (50% chance of flooding)
+DESCRIPTION:Predicted high tide 3.48 ft MLLW at 8:38 PM at NOAA gauge Kip
+ topeke (8632200). Water there has been running about 0.52 ft above predi
+ ctions. Flood level used 4.0 ft MLLW. Check the VIMS Tidewatch 36-hour f
+ orecast (MLLW) before you go: https://www.vims.edu/bayinfo/tidewatch/loc
+ ations/noaa/kipt/ . Map flooding with the Sea Level Rise app for Catch t
+ he King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-KIPT-20270802@vims.edu
+DTSTAMP:20261110T000000Z
+DTSTART;TZID=America/New_York:20270802T203200
+DTEND;TZID=America/New_York:20270802T223200
+SUMMARY:King tide near Kiptopeke (52% chance of flooding)
+DESCRIPTION:Predicted high tide 3.50 ft MLLW at 9:32 PM at NOAA gauge Kip
+ topeke (8632200). Water there has been running about 0.52 ft above predi
+ ctions. Flood level used 4.0 ft MLLW. Check the VIMS Tidewatch 36-hour f
+ orecast (MLLW) before you go: https://www.vims.edu/bayinfo/tidewatch/loc
+ ations/noaa/kipt/ . Map flooding with the Sea Level Rise app for Catch t
+ he King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-KIPT-20270803@vims.edu
+DTSTAMP:20261110T000000Z
+DTSTART;TZID=America/New_York:20270803T212300
+DTEND;TZID=America/New_York:20270803T232300
+SUMMARY:Amplified tide near Kiptopeke (46% chance of flooding)
+DESCRIPTION:Predicted high tide 3.44 ft MLLW at 10:23 PM at NOAA gauge Ki
+ ptopeke (8632200). Water there has been running about 0.52 ft above pred
+ ictions. Flood level used 4.0 ft MLLW. Check the VIMS Tidewatch 36-hour 
+ forecast (MLLW) before you go: https://www.vims.edu/bayinfo/tidewatch/lo
+ cations/noaa/kipt/ . Map flooding with the Sea Level Rise app for Catch 
+ the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-KIPT-20270828@vims.edu
+DTSTAMP:20261110T000000Z
+DTSTART;TZID=America/New_York:20270828T172900
+DTEND;TZID=America/New_York:20270828T192900
+SUMMARY:Amplified tide near Kiptopeke (38% chance of flooding)
+DESCRIPTION:Predicted high tide 3.35 ft MLLW at 6:29 PM at NOAA gauge Kip
+ topeke (8632200). Water there has been running about 0.52 ft above predi
+ ctions. Flood level used 4.0 ft MLLW. Check the VIMS Tidewatch 36-hour f
+ orecast (MLLW) before you go: https://www.vims.edu/bayinfo/tidewatch/loc
+ ations/noaa/kipt/ . Map flooding with the Sea Level Rise app for Catch t
+ he King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-KIPT-20270829@vims.edu
+DTSTAMP:20261110T000000Z
+DTSTART;TZID=America/New_York:20270829T182800
+DTEND;TZID=America/New_York:20270829T202800
+SUMMARY:Amplified tide near Kiptopeke (49% chance of flooding)
+DESCRIPTION:Predicted high tide 3.46 ft MLLW at 7:28 PM at NOAA gauge Kip
+ topeke (8632200). Water there has been running about 0.52 ft above predi
+ ctions. Flood level used 4.0 ft MLLW. Check the VIMS Tidewatch 36-hour f
+ orecast (MLLW) before you go: https://www.vims.edu/bayinfo/tidewatch/loc
+ ations/noaa/kipt/ . Map flooding with the Sea Level Rise app for Catch t
+ he King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-KIPT-20270830@vims.edu
+DTSTAMP:20261110T000000Z
+DTSTART;TZID=America/New_York:20270830T192200
+DTEND;TZID=America/New_York:20270830T212200
+SUMMARY:King tide near Kiptopeke (55% chance of flooding)
+DESCRIPTION:Predicted high tide 3.52 ft MLLW at 8:22 PM at NOAA gauge Kip
+ topeke (8632200). Water there has been running about 0.52 ft above predi
+ ctions. Flood level used 4.0 ft MLLW. Check the VIMS Tidewatch 36-hour f
+ orecast (MLLW) before you go: https://www.vims.edu/bayinfo/tidewatch/loc
+ ations/noaa/kipt/ . Map flooding with the Sea Level Rise app for Catch t
+ he King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-KIPT-20270831@vims.edu
+DTSTAMP:20261110T000000Z
+DTSTART;TZID=America/New_York:20270831T201300
+DTEND;TZID=America/New_York:20270831T221300
+SUMMARY:King tide near Kiptopeke (53% chance of flooding)
+DESCRIPTION:Predicted high tide 3.51 ft MLLW at 9:13 PM at NOAA gauge Kip
+ topeke (8632200). Water there has been running about 0.52 ft above predi
+ ctions. Flood level used 4.0 ft MLLW. Check the VIMS Tidewatch 36-hour f
+ orecast (MLLW) before you go: https://www.vims.edu/bayinfo/tidewatch/loc
+ ations/noaa/kipt/ . Map flooding with the Sea Level Rise app for Catch t
+ he King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-KIPT-20270901@vims.edu
+DTSTAMP:20261110T000000Z
+DTSTART;TZID=America/New_York:20270901T083800
+DTEND;TZID=America/New_York:20270901T103800
+SUMMARY:King tide near Kiptopeke (53% chance of flooding)
+DESCRIPTION:Predicted high tide 3.51 ft MLLW at 9:38 AM at NOAA gauge Kip
+ topeke (8632200). Water there has been running about 0.52 ft above predi
+ ctions. Flood level used 4.0 ft MLLW. Check the VIMS Tidewatch 36-hour f
+ orecast (MLLW) before you go: https://www.vims.edu/bayinfo/tidewatch/loc
+ ations/noaa/kipt/ . Map flooding with the Sea Level Rise app for Catch t
+ he King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-KIPT-20270902@vims.edu
+DTSTAMP:20261110T000000Z
+DTSTART;TZID=America/New_York:20270902T092700
+DTEND;TZID=America/New_York:20270902T112700
+SUMMARY:King tide near Kiptopeke (61% chance of flooding)
+DESCRIPTION:Predicted high tide 3.61 ft MLLW at 10:27 AM at NOAA gauge Ki
+ ptopeke (8632200). Water there has been running about 0.52 ft above pred
+ ictions. Flood level used 4.0 ft MLLW. Check the VIMS Tidewatch 36-hour 
+ forecast (MLLW) before you go: https://www.vims.edu/bayinfo/tidewatch/lo
+ cations/noaa/kipt/ . Map flooding with the Sea Level Rise app for Catch 
+ the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-KIPT-20270903@vims.edu
+DTSTAMP:20261110T000000Z
+DTSTART;TZID=America/New_York:20270903T101600
+DTEND;TZID=America/New_York:20270903T121600
+SUMMARY:King tide near Kiptopeke (62% chance of flooding)
+DESCRIPTION:Predicted high tide 3.61 ft MLLW at 11:16 AM at NOAA gauge Ki
+ ptopeke (8632200). Water there has been running about 0.52 ft above pred
+ ictions. Flood level used 4.0 ft MLLW. Check the VIMS Tidewatch 36-hour 
+ forecast (MLLW) before you go: https://www.vims.edu/bayinfo/tidewatch/lo
+ cations/noaa/kipt/ . Map flooding with the Sea Level Rise app for Catch 
+ the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-KIPT-20270904@vims.edu
+DTSTAMP:20261110T000000Z
+DTSTART;TZID=America/New_York:20270904T110500
+DTEND;TZID=America/New_York:20270904T130500
+SUMMARY:King tide near Kiptopeke (56% chance of flooding)
+DESCRIPTION:Predicted high tide 3.54 ft MLLW at 12:05 PM at NOAA gauge Ki
+ ptopeke (8632200). Water there has been running about 0.52 ft above pred
+ ictions. Flood level used 4.0 ft MLLW. Check the VIMS Tidewatch 36-hour 
+ forecast (MLLW) before you go: https://www.vims.edu/bayinfo/tidewatch/lo
+ cations/noaa/kipt/ . Map flooding with the Sea Level Rise app for Catch 
+ the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-KIPT-20270905@vims.edu
+DTSTAMP:20261110T000000Z
+DTSTART;TZID=America/New_York:20270905T115500
+DTEND;TZID=America/New_York:20270905T135500
+SUMMARY:Amplified tide near Kiptopeke (42% chance of flooding)
+DESCRIPTION:Predicted high tide 3.40 ft MLLW at 12:55 PM at NOAA gauge Ki
+ ptopeke (8632200). Water there has been running about 0.52 ft above pred
+ ictions. Flood level used 4.0 ft MLLW. Check the VIMS Tidewatch 36-hour 
+ forecast (MLLW) before you go: https://www.vims.edu/bayinfo/tidewatch/lo
+ cations/noaa/kipt/ . Map flooding with the Sea Level Rise app for Catch 
+ the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-KIPT-20270919@vims.edu
+DTSTAMP:20261110T000000Z
+DTSTART;TZID=America/New_York:20270919T101500
+DTEND;TZID=America/New_York:20270919T121500
+SUMMARY:Amplified tide near Kiptopeke (35% chance of flooding)
+DESCRIPTION:Predicted high tide 3.32 ft MLLW at 11:15 AM at NOAA gauge Ki
+ ptopeke (8632200). Water there has been running about 0.52 ft above pred
+ ictions. Flood level used 4.0 ft MLLW. Check the VIMS Tidewatch 36-hour 
+ forecast (MLLW) before you go: https://www.vims.edu/bayinfo/tidewatch/lo
+ cations/noaa/kipt/ . Map flooding with the Sea Level Rise app for Catch 
+ the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-KIPT-20270920@vims.edu
+DTSTAMP:20261110T000000Z
+DTSTART;TZID=America/New_York:20270920T105800
+DTEND;TZID=America/New_York:20270920T125800
+SUMMARY:Amplified tide near Kiptopeke (35% chance of flooding)
+DESCRIPTION:Predicted high tide 3.32 ft MLLW at 11:58 AM at NOAA gauge Ki
+ ptopeke (8632200). Water there has been running about 0.52 ft above pred
+ ictions. Flood level used 4.0 ft MLLW. Check the VIMS Tidewatch 36-hour 
+ forecast (MLLW) before you go: https://www.vims.edu/bayinfo/tidewatch/lo
+ cations/noaa/kipt/ . Map flooding with the Sea Level Rise app for Catch 
+ the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-KIPT-20270926@vims.edu
+DTSTAMP:20261110T000000Z
+DTSTART;TZID=America/New_York:20270926T171600
+DTEND;TZID=America/New_York:20270926T191600
+SUMMARY:Amplified tide near Kiptopeke (35% chance of flooding)
+DESCRIPTION:Predicted high tide 3.32 ft MLLW at 6:16 PM at NOAA gauge Kip
+ topeke (8632200). Water there has been running about 0.52 ft above predi
+ ctions. Flood level used 4.0 ft MLLW. Check the VIMS Tidewatch 36-hour f
+ orecast (MLLW) before you go: https://www.vims.edu/bayinfo/tidewatch/loc
+ ations/noaa/kipt/ . Map flooding with the Sea Level Rise app for Catch t
+ he King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-KIPT-20270927@vims.edu
+DTSTAMP:20261110T000000Z
+DTSTART;TZID=America/New_York:20270927T181100
+DTEND;TZID=America/New_York:20270927T201100
+SUMMARY:Amplified tide near Kiptopeke (41% chance of flooding)
+DESCRIPTION:Predicted high tide 3.38 ft MLLW at 7:11 PM at NOAA gauge Kip
+ topeke (8632200). Water there has been running about 0.52 ft above predi
+ ctions. Flood level used 4.0 ft MLLW. Check the VIMS Tidewatch 36-hour f
+ orecast (MLLW) before you go: https://www.vims.edu/bayinfo/tidewatch/loc
+ ations/noaa/kipt/ . Map flooding with the Sea Level Rise app for Catch t
+ he King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-KIPT-20270928@vims.edu
+DTSTAMP:20261110T000000Z
+DTSTART;TZID=America/New_York:20270928T063800
+DTEND;TZID=America/New_York:20270928T083800
+SUMMARY:Amplified tide near Kiptopeke (43% chance of flooding)
+DESCRIPTION:Predicted high tide 3.41 ft MLLW at 7:38 AM at NOAA gauge Kip
+ topeke (8632200). Water there has been running about 0.52 ft above predi
+ ctions. Flood level used 4.0 ft MLLW. Check the VIMS Tidewatch 36-hour f
+ orecast (MLLW) before you go: https://www.vims.edu/bayinfo/tidewatch/loc
+ ations/noaa/kipt/ . Map flooding with the Sea Level Rise app for Catch t
+ he King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-KIPT-20270929@vims.edu
+DTSTAMP:20261110T000000Z
+DTSTART;TZID=America/New_York:20270929T072900
+DTEND;TZID=America/New_York:20270929T092900
+SUMMARY:King tide near Kiptopeke (62% chance of flooding)
+DESCRIPTION:Predicted high tide 3.62 ft MLLW at 8:29 AM at NOAA gauge Kip
+ topeke (8632200). Water there has been running about 0.52 ft above predi
+ ctions. Flood level used 4.0 ft MLLW. Check the VIMS Tidewatch 36-hour f
+ orecast (MLLW) before you go: https://www.vims.edu/bayinfo/tidewatch/loc
+ ations/noaa/kipt/ . Map flooding with the Sea Level Rise app for Catch t
+ he King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-KIPT-20270930@vims.edu
+DTSTAMP:20261110T000000Z
+DTSTART;TZID=America/New_York:20270930T081700
+DTEND;TZID=America/New_York:20270930T101700
+SUMMARY:King tide near Kiptopeke (73% chance of flooding)
+DESCRIPTION:Predicted high tide 3.75 ft MLLW at 9:17 AM at NOAA gauge Kip
+ topeke (8632200). Water there has been running about 0.52 ft above predi
+ ctions. Flood level used 4.0 ft MLLW. Check the VIMS Tidewatch 36-hour f
+ orecast (MLLW) before you go: https://www.vims.edu/bayinfo/tidewatch/loc
+ ations/noaa/kipt/ . Map flooding with the Sea Level Rise app for Catch t
+ he King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-KIPT-20271001@vims.edu
+DTSTAMP:20261110T000000Z
+DTSTART;TZID=America/New_York:20271001T090300
+DTEND;TZID=America/New_York:20271001T110300
+SUMMARY:King tide near Kiptopeke (75% chance of flooding)
+DESCRIPTION:Predicted high tide 3.78 ft MLLW at 10:03 AM at NOAA gauge Ki
+ ptopeke (8632200). Water there has been running about 0.52 ft above pred
+ ictions. Flood level used 4.0 ft MLLW. Check the VIMS Tidewatch 36-hour 
+ forecast (MLLW) before you go: https://www.vims.edu/bayinfo/tidewatch/lo
+ cations/noaa/kipt/ . Map flooding with the Sea Level Rise app for Catch 
+ the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-KIPT-20271002@vims.edu
+DTSTAMP:20261110T000000Z
+DTSTART;TZID=America/New_York:20271002T094800
+DTEND;TZID=America/New_York:20271002T114800
+SUMMARY:King tide near Kiptopeke (70% chance of flooding)
+DESCRIPTION:Predicted high tide 3.71 ft MLLW at 10:48 AM at NOAA gauge Ki
+ ptopeke (8632200). Water there has been running about 0.52 ft above pred
+ ictions. Flood level used 4.0 ft MLLW. Check the VIMS Tidewatch 36-hour 
+ forecast (MLLW) before you go: https://www.vims.edu/bayinfo/tidewatch/lo
+ cations/noaa/kipt/ . Map flooding with the Sea Level Rise app for Catch 
+ the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-KIPT-20271003@vims.edu
+DTSTAMP:20261110T000000Z
+DTSTART;TZID=America/New_York:20271003T103400
+DTEND;TZID=America/New_York:20271003T123400
+SUMMARY:King tide near Kiptopeke (58% chance of flooding)
+DESCRIPTION:Predicted high tide 3.57 ft MLLW at 11:34 AM at NOAA gauge Ki
+ ptopeke (8632200). Water there has been running about 0.52 ft above pred
+ ictions. Flood level used 4.0 ft MLLW. Check the VIMS Tidewatch 36-hour 
+ forecast (MLLW) before you go: https://www.vims.edu/bayinfo/tidewatch/lo
+ cations/noaa/kipt/ . Map flooding with the Sea Level Rise app for Catch 
+ the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-KIPT-20271004@vims.edu
+DTSTAMP:20261110T000000Z
+DTSTART;TZID=America/New_York:20271004T112200
+DTEND;TZID=America/New_York:20271004T132200
+SUMMARY:Amplified tide near Kiptopeke (41% chance of flooding)
+DESCRIPTION:Predicted high tide 3.38 ft MLLW at 12:22 PM at NOAA gauge Ki
+ ptopeke (8632200). Water there has been running about 0.52 ft above pred
+ ictions. Flood level used 4.0 ft MLLW. Check the VIMS Tidewatch 36-hour 
+ forecast (MLLW) before you go: https://www.vims.edu/bayinfo/tidewatch/lo
+ cations/noaa/kipt/ . Map flooding with the Sea Level Rise app for Catch 
+ the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-KIPT-20271015@vims.edu
+DTSTAMP:20261110T000000Z
+DTSTART;TZID=America/New_York:20271015T075400
+DTEND;TZID=America/New_York:20271015T095400
+SUMMARY:Amplified tide near Kiptopeke (37% chance of flooding)
+DESCRIPTION:Predicted high tide 3.33 ft MLLW at 8:54 AM at NOAA gauge Kip
+ topeke (8632200). Water there has been running about 0.52 ft above predi
+ ctions. Flood level used 4.0 ft MLLW. Check the VIMS Tidewatch 36-hour f
+ orecast (MLLW) before you go: https://www.vims.edu/bayinfo/tidewatch/loc
+ ations/noaa/kipt/ . Map flooding with the Sea Level Rise app for Catch t
+ he King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-KIPT-20271016@vims.edu
+DTSTAMP:20261110T000000Z
+DTSTART;TZID=America/New_York:20271016T083000
+DTEND;TZID=America/New_York:20271016T103000
+SUMMARY:Amplified tide near Kiptopeke (43% chance of flooding)
+DESCRIPTION:Predicted high tide 3.41 ft MLLW at 9:30 AM at NOAA gauge Kip
+ topeke (8632200). Water there has been running about 0.52 ft above predi
+ ctions. Flood level used 4.0 ft MLLW. Check the VIMS Tidewatch 36-hour f
+ orecast (MLLW) before you go: https://www.vims.edu/bayinfo/tidewatch/loc
+ ations/noaa/kipt/ . Map flooding with the Sea Level Rise app for Catch t
+ he King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-KIPT-20271017@vims.edu
+DTSTAMP:20261110T000000Z
+DTSTART;TZID=America/New_York:20271017T090900
+DTEND;TZID=America/New_York:20271017T110900
+SUMMARY:Amplified tide near Kiptopeke (47% chance of flooding)
+DESCRIPTION:Predicted high tide 3.45 ft MLLW at 10:09 AM at NOAA gauge Ki
+ ptopeke (8632200). Water there has been running about 0.52 ft above pred
+ ictions. Flood level used 4.0 ft MLLW. Check the VIMS Tidewatch 36-hour 
+ forecast (MLLW) before you go: https://www.vims.edu/bayinfo/tidewatch/lo
+ cations/noaa/kipt/ . Map flooding with the Sea Level Rise app for Catch 
+ the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-KIPT-20271018@vims.edu
+DTSTAMP:20261110T000000Z
+DTSTART;TZID=America/New_York:20271018T095100
+DTEND;TZID=America/New_York:20271018T115100
+SUMMARY:Amplified tide near Kiptopeke (46% chance of flooding)
+DESCRIPTION:Predicted high tide 3.44 ft MLLW at 10:51 AM at NOAA gauge Ki
+ ptopeke (8632200). Water there has been running about 0.52 ft above pred
+ ictions. Flood level used 4.0 ft MLLW. Check the VIMS Tidewatch 36-hour 
+ forecast (MLLW) before you go: https://www.vims.edu/bayinfo/tidewatch/lo
+ cations/noaa/kipt/ . Map flooding with the Sea Level Rise app for Catch 
+ the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-KIPT-20271019@vims.edu
+DTSTAMP:20261110T000000Z
+DTSTART;TZID=America/New_York:20271019T103900
+DTEND;TZID=America/New_York:20271019T123900
+SUMMARY:Amplified tide near Kiptopeke (43% chance of flooding)
+DESCRIPTION:Predicted high tide 3.40 ft MLLW at 11:39 AM at NOAA gauge Ki
+ ptopeke (8632200). Water there has been running about 0.52 ft above pred
+ ictions. Flood level used 4.0 ft MLLW. Check the VIMS Tidewatch 36-hour 
+ forecast (MLLW) before you go: https://www.vims.edu/bayinfo/tidewatch/lo
+ cations/noaa/kipt/ . Map flooding with the Sea Level Rise app for Catch 
+ the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-KIPT-20271020@vims.edu
+DTSTAMP:20261110T000000Z
+DTSTART;TZID=America/New_York:20271020T113200
+DTEND;TZID=America/New_York:20271020T133200
+SUMMARY:Amplified tide near Kiptopeke (36% chance of flooding)
+DESCRIPTION:Predicted high tide 3.33 ft MLLW at 12:32 PM at NOAA gauge Ki
+ ptopeke (8632200). Water there has been running about 0.52 ft above pred
+ ictions. Flood level used 4.0 ft MLLW. Check the VIMS Tidewatch 36-hour 
+ forecast (MLLW) before you go: https://www.vims.edu/bayinfo/tidewatch/lo
+ cations/noaa/kipt/ . Map flooding with the Sea Level Rise app for Catch 
+ the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-KIPT-20271027@vims.edu
+DTSTAMP:20261110T000000Z
+DTSTART;TZID=America/New_York:20271027T062200
+DTEND;TZID=America/New_York:20271027T082200
+SUMMARY:Amplified tide near Kiptopeke (48% chance of flooding)
+DESCRIPTION:Predicted high tide 3.46 ft MLLW at 7:22 AM at NOAA gauge Kip
+ topeke (8632200). Water there has been running about 0.52 ft above predi
+ ctions. Flood level used 4.0 ft MLLW. Check the VIMS Tidewatch 36-hour f
+ orecast (MLLW) before you go: https://www.vims.edu/bayinfo/tidewatch/loc
+ ations/noaa/kipt/ . Map flooding with the Sea Level Rise app for Catch t
+ he King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-KIPT-20271028@vims.edu
+DTSTAMP:20261110T000000Z
+DTSTART;TZID=America/New_York:20271028T071000
+DTEND;TZID=America/New_York:20271028T091000
+SUMMARY:King tide near Kiptopeke (61% chance of flooding)
+DESCRIPTION:Predicted high tide 3.60 ft MLLW at 8:10 AM at NOAA gauge Kip
+ topeke (8632200). Water there has been running about 0.52 ft above predi
+ ctions. Flood level used 4.0 ft MLLW. Check the VIMS Tidewatch 36-hour f
+ orecast (MLLW) before you go: https://www.vims.edu/bayinfo/tidewatch/loc
+ ations/noaa/kipt/ . Map flooding with the Sea Level Rise app for Catch t
+ he King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-KIPT-20271029@vims.edu
+DTSTAMP:20261110T000000Z
+DTSTART;TZID=America/New_York:20271029T075600
+DTEND;TZID=America/New_York:20271029T095600
+SUMMARY:King tide near Kiptopeke (65% chance of flooding)
+DESCRIPTION:Predicted high tide 3.65 ft MLLW at 8:56 AM at NOAA gauge Kip
+ topeke (8632200). Water there has been running about 0.52 ft above predi
+ ctions. Flood level used 4.0 ft MLLW. Check the VIMS Tidewatch 36-hour f
+ orecast (MLLW) before you go: https://www.vims.edu/bayinfo/tidewatch/loc
+ ations/noaa/kipt/ . Map flooding with the Sea Level Rise app for Catch t
+ he King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-KIPT-20271030@vims.edu
+DTSTAMP:20261110T000000Z
+DTSTART;TZID=America/New_York:20271030T084000
+DTEND;TZID=America/New_York:20271030T104000
+SUMMARY:King tide near Kiptopeke (62% chance of flooding)
+DESCRIPTION:Predicted high tide 3.62 ft MLLW at 9:40 AM at NOAA gauge Kip
+ topeke (8632200). Water there has been running about 0.52 ft above predi
+ ctions. Flood level used 4.0 ft MLLW. Check the VIMS Tidewatch 36-hour f
+ orecast (MLLW) before you go: https://www.vims.edu/bayinfo/tidewatch/loc
+ ations/noaa/kipt/ . Map flooding with the Sea Level Rise app for Catch t
+ he King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-KIPT-20271031@vims.edu
+DTSTAMP:20261110T000000Z
+DTSTART;TZID=America/New_York:20271031T092300
+DTEND;TZID=America/New_York:20271031T112300
+SUMMARY:King tide near Kiptopeke (53% chance of flooding)
+DESCRIPTION:Predicted high tide 3.51 ft MLLW at 10:23 AM at NOAA gauge Ki
+ ptopeke (8632200). Water there has been running about 0.52 ft above pred
+ ictions. Flood level used 4.0 ft MLLW. Check the VIMS Tidewatch 36-hour 
+ forecast (MLLW) before you go: https://www.vims.edu/bayinfo/tidewatch/lo
+ cations/noaa/kipt/ . Map flooding with the Sea Level Rise app for Catch 
+ the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-KIPT-20271101@vims.edu
+DTSTAMP:20261110T000000Z
+DTSTART;TZID=America/New_York:20271101T100600
+DTEND;TZID=America/New_York:20271101T120600
+SUMMARY:Amplified tide near Kiptopeke (38% chance of flooding)
+DESCRIPTION:Predicted high tide 3.35 ft MLLW at 11:06 AM at NOAA gauge Ki
+ ptopeke (8632200). Water there has been running about 0.52 ft above pred
+ ictions. Flood level used 4.0 ft MLLW. Check the VIMS Tidewatch 36-hour 
+ forecast (MLLW) before you go: https://www.vims.edu/bayinfo/tidewatch/lo
+ cations/noaa/kipt/ . Map flooding with the Sea Level Rise app for Catch 
+ the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-KIPT-20271114@vims.edu
+DTSTAMP:20261110T000000Z
+DTSTART;TZID=America/New_York:20271114T070400
+DTEND;TZID=America/New_York:20271114T090400
+SUMMARY:Amplified tide near Kiptopeke (37% chance of flooding)
+DESCRIPTION:Predicted high tide 3.33 ft MLLW at 8:04 AM at NOAA gauge Kip
+ topeke (8632200). Water there has been running about 0.52 ft above predi
+ ctions. Flood level used 4.0 ft MLLW. Check the VIMS Tidewatch 36-hour f
+ orecast (MLLW) before you go: https://www.vims.edu/bayinfo/tidewatch/loc
+ ations/noaa/kipt/ . Map flooding with the Sea Level Rise app for Catch t
+ he King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-KIPT-20271115@vims.edu
+DTSTAMP:20261110T000000Z
+DTSTART;TZID=America/New_York:20271115T074900
+DTEND;TZID=America/New_York:20271115T094900
+SUMMARY:Amplified tide near Kiptopeke (40% chance of flooding)
+DESCRIPTION:Predicted high tide 3.37 ft MLLW at 8:49 AM at NOAA gauge Kip
+ topeke (8632200). Water there has been running about 0.52 ft above predi
+ ctions. Flood level used 4.0 ft MLLW. Check the VIMS Tidewatch 36-hour f
+ orecast (MLLW) before you go: https://www.vims.edu/bayinfo/tidewatch/loc
+ ations/noaa/kipt/ . Map flooding with the Sea Level Rise app for Catch t
+ he King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-KIPT-20271116@vims.edu
+DTSTAMP:20261110T000000Z
+DTSTART;TZID=America/New_York:20271116T083600
+DTEND;TZID=America/New_York:20271116T103600
+SUMMARY:Amplified tide near Kiptopeke (38% chance of flooding)
+DESCRIPTION:Predicted high tide 3.35 ft MLLW at 9:36 AM at NOAA gauge Kip
+ topeke (8632200). Water there has been running about 0.52 ft above predi
+ ctions. Flood level used 4.0 ft MLLW. Check the VIMS Tidewatch 36-hour f
+ orecast (MLLW) before you go: https://www.vims.edu/bayinfo/tidewatch/loc
+ ations/noaa/kipt/ . Map flooding with the Sea Level Rise app for Catch t
+ he King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-KIPT-20271213@vims.edu
+DTSTAMP:20261110T000000Z
+DTSTART;TZID=America/New_York:20271213T064500
+DTEND;TZID=America/New_York:20271213T084500
+SUMMARY:Highest tides of the month near Kiptopeke (21% chance of flooding)
+DESCRIPTION:Predicted high tide 3.11 ft MLLW at 7:45 AM at NOAA gauge Kip
+ topeke (8632200). Water there has been running about 0.52 ft above predi
+ ctions. Flood level used 4.0 ft MLLW. Check the VIMS Tidewatch 36-hour f
+ orecast (MLLW) before you go: https://www.vims.edu/bayinfo/tidewatch/loc
+ ations/noaa/kipt/ . Map flooding with the Sea Level Rise app for Catch t
+ he King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-KIPT-20271214@vims.edu
+DTSTAMP:20261110T000000Z
+DTSTART;TZID=America/New_York:20271214T073500
+DTEND;TZID=America/New_York:20271214T093500
+SUMMARY:Highest tides of the month near Kiptopeke (25% chance of flooding)
+DESCRIPTION:Predicted high tide 3.17 ft MLLW at 8:35 AM at NOAA gauge Kip
+ topeke (8632200). Water there has been running about 0.52 ft above predi
+ ctions. Flood level used 4.0 ft MLLW. Check the VIMS Tidewatch 36-hour f
+ orecast (MLLW) before you go: https://www.vims.edu/bayinfo/tidewatch/loc
+ ations/noaa/kipt/ . Map flooding with the Sea Level Rise app for Catch t
+ he King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-KIPT-20271215@vims.edu
+DTSTAMP:20261110T000000Z
+DTSTART;TZID=America/New_York:20271215T082500
+DTEND;TZID=America/New_York:20271215T102500
+SUMMARY:Highest tides of the month near Kiptopeke (24% chance of flooding)
+DESCRIPTION:Predicted high tide 3.16 ft MLLW at 9:25 AM at NOAA gauge Kip
+ topeke (8632200). Water there has been running about 0.52 ft above predi
+ ctions. Flood level used 4.0 ft MLLW. Check the VIMS Tidewatch 36-hour f
+ orecast (MLLW) before you go: https://www.vims.edu/bayinfo/tidewatch/loc
+ ations/noaa/kipt/ . Map flooding with the Sea Level Rise app for Catch t
+ he King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-KIPT-weekend@vims.edu
+DTSTAMP:20261110T000000Z
+DTSTART;VALUE=DATE:20271001
+DTEND;VALUE=DATE:20271004
+SUMMARY:Catch the King 2027 flood mapping weekend
+DESCRIPTION:Map the king tide with the Sea Level Rise app: https://www.vi
+ ms.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR
