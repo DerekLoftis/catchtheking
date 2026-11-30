@@ -1,0 +1,949 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//VIMS CCRM//Pennsylvania Tidal Flooding Calendar 2027//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:2027 high tides (PA) - Morrisville and Trenton
+X-WR-TIMEZONE:America/New_York
+REFRESH-INTERVAL;VALUE=DURATION:P7D
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:ctk2027-pa-TREN-20270122@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270122T132300
+DTEND;TZID=America/New_York:20270122T152300
+SUMMARY:Highest tides of the month near Morrisville and Trenton (7% chanc
+ e of flooding)
+DESCRIPTION:Predicted high tide 8.82 ft MLLW at 2:23 PM at NOAA tide stat
+ ion Morrisville and Trenton (8539993). Predicted only: no water level se
+ nsor here\, so the chance comes from the NOAA gauge at Newbold (Bristol 
+ area). Check the National Weather Service water level forecast for Newbo
+ ld (Bristol area) before you go: https://water.noaa.gov/gauges/nblp1 . M
+ ap flooding with the Sea Level Rise app for Catch the King: https://www.
+ vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-pa-TREN-20270123@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270123T141500
+DTEND;TZID=America/New_York:20270123T161500
+SUMMARY:Highest tides of the month near Morrisville and Trenton (8% chanc
+ e of flooding)
+DESCRIPTION:Predicted high tide 8.82 ft MLLW at 3:15 PM at NOAA tide stat
+ ion Morrisville and Trenton (8539993). Predicted only: no water level se
+ nsor here\, so the chance comes from the NOAA gauge at Newbold (Bristol 
+ area). Check the National Weather Service water level forecast for Newbo
+ ld (Bristol area) before you go: https://water.noaa.gov/gauges/nblp1 . M
+ ap flooding with the Sea Level Rise app for Catch the King: https://www.
+ vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-pa-TREN-20270124@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270124T150600
+DTEND;TZID=America/New_York:20270124T170600
+SUMMARY:Highest tides of the month near Morrisville and Trenton (6% chanc
+ e of flooding)
+DESCRIPTION:Predicted high tide 8.74 ft MLLW at 4:06 PM at NOAA tide stat
+ ion Morrisville and Trenton (8539993). Predicted only: no water level se
+ nsor here\, so the chance comes from the NOAA gauge at Newbold (Bristol 
+ area). Check the National Weather Service water level forecast for Newbo
+ ld (Bristol area) before you go: https://water.noaa.gov/gauges/nblp1 . M
+ ap flooding with the Sea Level Rise app for Catch the King: https://www.
+ vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-pa-TREN-20270220@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270220T130600
+DTEND;TZID=America/New_York:20270220T150600
+SUMMARY:Highest tides of the month near Morrisville and Trenton (9% chanc
+ e of flooding)
+DESCRIPTION:Predicted high tide 8.88 ft MLLW at 2:06 PM at NOAA tide stat
+ ion Morrisville and Trenton (8539993). Predicted only: no water level se
+ nsor here\, so the chance comes from the NOAA gauge at Newbold (Bristol 
+ area). Check the National Weather Service water level forecast for Newbo
+ ld (Bristol area) before you go: https://water.noaa.gov/gauges/nblp1 . M
+ ap flooding with the Sea Level Rise app for Catch the King: https://www.
+ vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-pa-TREN-20270221@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270221T135600
+DTEND;TZID=America/New_York:20270221T155600
+SUMMARY:Highest tides of the month near Morrisville and Trenton (9% chanc
+ e of flooding)
+DESCRIPTION:Predicted high tide 8.91 ft MLLW at 2:56 PM at NOAA tide stat
+ ion Morrisville and Trenton (8539993). Predicted only: no water level se
+ nsor here\, so the chance comes from the NOAA gauge at Newbold (Bristol 
+ area). Check the National Weather Service water level forecast for Newbo
+ ld (Bristol area) before you go: https://water.noaa.gov/gauges/nblp1 . M
+ ap flooding with the Sea Level Rise app for Catch the King: https://www.
+ vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-pa-TREN-20270222@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270222T144600
+DTEND;TZID=America/New_York:20270222T164600
+SUMMARY:Highest tides of the month near Morrisville and Trenton (8% chanc
+ e of flooding)
+DESCRIPTION:Predicted high tide 8.83 ft MLLW at 3:46 PM at NOAA tide stat
+ ion Morrisville and Trenton (8539993). Predicted only: no water level se
+ nsor here\, so the chance comes from the NOAA gauge at Newbold (Bristol 
+ area). Check the National Weather Service water level forecast for Newbo
+ ld (Bristol area) before you go: https://water.noaa.gov/gauges/nblp1 . M
+ ap flooding with the Sea Level Rise app for Catch the King: https://www.
+ vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-pa-TREN-20270323@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270323T030100
+DTEND;TZID=America/New_York:20270323T050100
+SUMMARY:Highest tides of the month near Morrisville and Trenton (26% chan
+ ce of flooding)
+DESCRIPTION:Predicted high tide 9.27 ft MLLW at 4:01 AM at NOAA tide stat
+ ion Morrisville and Trenton (8539993). Predicted only: no water level se
+ nsor here\, so the chance comes from the NOAA gauge at Newbold (Bristol 
+ area). Check the National Weather Service water level forecast for Newbo
+ ld (Bristol area) before you go: https://water.noaa.gov/gauges/nblp1 . M
+ ap flooding with the Sea Level Rise app for Catch the King: https://www.
+ vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-pa-TREN-20270324@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270324T034600
+DTEND;TZID=America/New_York:20270324T054600
+SUMMARY:Highest tides of the month near Morrisville and Trenton (25% chan
+ ce of flooding)
+DESCRIPTION:Predicted high tide 9.26 ft MLLW at 4:46 AM at NOAA tide stat
+ ion Morrisville and Trenton (8539993). Predicted only: no water level se
+ nsor here\, so the chance comes from the NOAA gauge at Newbold (Bristol 
+ area). Check the National Weather Service water level forecast for Newbo
+ ld (Bristol area) before you go: https://water.noaa.gov/gauges/nblp1 . M
+ ap flooding with the Sea Level Rise app for Catch the King: https://www.
+ vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-pa-TREN-20270325@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270325T043000
+DTEND;TZID=America/New_York:20270325T063000
+SUMMARY:Highest tides of the month near Morrisville and Trenton (18% chan
+ ce of flooding)
+DESCRIPTION:Predicted high tide 9.16 ft MLLW at 5:30 AM at NOAA tide stat
+ ion Morrisville and Trenton (8539993). Predicted only: no water level se
+ nsor here\, so the chance comes from the NOAA gauge at Newbold (Bristol 
+ area). Check the National Weather Service water level forecast for Newbo
+ ld (Bristol area) before you go: https://water.noaa.gov/gauges/nblp1 . M
+ ap flooding with the Sea Level Rise app for Catch the King: https://www.
+ vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-pa-TREN-20270410@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270410T041400
+DTEND;TZID=America/New_York:20270410T061400
+SUMMARY:Amplified tide near Morrisville and Trenton (30% chance of floodi
+ ng)
+DESCRIPTION:Predicted high tide 9.33 ft MLLW at 5:14 AM at NOAA tide stat
+ ion Morrisville and Trenton (8539993). Predicted only: no water level se
+ nsor here\, so the chance comes from the NOAA gauge at Newbold (Bristol 
+ area). Check the National Weather Service water level forecast for Newbo
+ ld (Bristol area) before you go: https://water.noaa.gov/gauges/nblp1 . M
+ ap flooding with the Sea Level Rise app for Catch the King: https://www.
+ vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-pa-TREN-20270411@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270411T045700
+DTEND;TZID=America/New_York:20270411T065700
+SUMMARY:Amplified tide near Morrisville and Trenton (29% chance of floodi
+ ng)
+DESCRIPTION:Predicted high tide 9.32 ft MLLW at 5:57 AM at NOAA tide stat
+ ion Morrisville and Trenton (8539993). Predicted only: no water level se
+ nsor here\, so the chance comes from the NOAA gauge at Newbold (Bristol 
+ area). Check the National Weather Service water level forecast for Newbo
+ ld (Bristol area) before you go: https://water.noaa.gov/gauges/nblp1 . M
+ ap flooding with the Sea Level Rise app for Catch the King: https://www.
+ vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-pa-TREN-20270419@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270419T010300
+DTEND;TZID=America/New_York:20270419T030300
+SUMMARY:Amplified tide near Morrisville and Trenton (40% chance of floodi
+ ng)
+DESCRIPTION:Predicted high tide 9.48 ft MLLW at 2:03 AM at NOAA tide stat
+ ion Morrisville and Trenton (8539993). Predicted only: no water level se
+ nsor here\, so the chance comes from the NOAA gauge at Newbold (Bristol 
+ area). Check the National Weather Service water level forecast for Newbo
+ ld (Bristol area) before you go: https://water.noaa.gov/gauges/nblp1 . M
+ ap flooding with the Sea Level Rise app for Catch the King: https://www.
+ vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-pa-TREN-20270420@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270420T015000
+DTEND;TZID=America/New_York:20270420T035000
+SUMMARY:King tide near Morrisville and Trenton (52% chance of flooding)
+DESCRIPTION:Predicted high tide 9.65 ft MLLW at 2:50 AM at NOAA tide stat
+ ion Morrisville and Trenton (8539993). Predicted only: no water level se
+ nsor here\, so the chance comes from the NOAA gauge at Newbold (Bristol 
+ area). Check the National Weather Service water level forecast for Newbo
+ ld (Bristol area) before you go: https://water.noaa.gov/gauges/nblp1 . M
+ ap flooding with the Sea Level Rise app for Catch the King: https://www.
+ vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-pa-TREN-20270421@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270421T023500
+DTEND;TZID=America/New_York:20270421T043500
+SUMMARY:King tide near Morrisville and Trenton (53% chance of flooding)
+DESCRIPTION:Predicted high tide 9.68 ft MLLW at 3:35 AM at NOAA tide stat
+ ion Morrisville and Trenton (8539993). Predicted only: no water level se
+ nsor here\, so the chance comes from the NOAA gauge at Newbold (Bristol 
+ area). Check the National Weather Service water level forecast for Newbo
+ ld (Bristol area) before you go: https://water.noaa.gov/gauges/nblp1 . M
+ ap flooding with the Sea Level Rise app for Catch the King: https://www.
+ vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-pa-TREN-20270422@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270422T031900
+DTEND;TZID=America/New_York:20270422T051900
+SUMMARY:Amplified tide near Morrisville and Trenton (48% chance of floodi
+ ng)
+DESCRIPTION:Predicted high tide 9.59 ft MLLW at 4:19 AM at NOAA tide stat
+ ion Morrisville and Trenton (8539993). Predicted only: no water level se
+ nsor here\, so the chance comes from the NOAA gauge at Newbold (Bristol 
+ area). Check the National Weather Service water level forecast for Newbo
+ ld (Bristol area) before you go: https://water.noaa.gov/gauges/nblp1 . M
+ ap flooding with the Sea Level Rise app for Catch the King: https://www.
+ vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-pa-TREN-20270423@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270423T040200
+DTEND;TZID=America/New_York:20270423T060200
+SUMMARY:Amplified tide near Morrisville and Trenton (34% chance of floodi
+ ng)
+DESCRIPTION:Predicted high tide 9.42 ft MLLW at 5:02 AM at NOAA tide stat
+ ion Morrisville and Trenton (8539993). Predicted only: no water level se
+ nsor here\, so the chance comes from the NOAA gauge at Newbold (Bristol 
+ area). Check the National Weather Service water level forecast for Newbo
+ ld (Bristol area) before you go: https://water.noaa.gov/gauges/nblp1 . M
+ ap flooding with the Sea Level Rise app for Catch the King: https://www.
+ vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-pa-TREN-20270506@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270506T021100
+DTEND;TZID=America/New_York:20270506T041100
+SUMMARY:Amplified tide near Morrisville and Trenton (31% chance of floodi
+ ng)
+DESCRIPTION:Predicted high tide 9.34 ft MLLW at 3:11 AM at NOAA tide stat
+ ion Morrisville and Trenton (8539993). Predicted only: no water level se
+ nsor here\, so the chance comes from the NOAA gauge at Newbold (Bristol 
+ area). Check the National Weather Service water level forecast for Newbo
+ ld (Bristol area) before you go: https://water.noaa.gov/gauges/nblp1 . M
+ ap flooding with the Sea Level Rise app for Catch the King: https://www.
+ vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-pa-TREN-20270507@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270507T024800
+DTEND;TZID=America/New_York:20270507T044800
+SUMMARY:Amplified tide near Morrisville and Trenton (39% chance of floodi
+ ng)
+DESCRIPTION:Predicted high tide 9.47 ft MLLW at 3:48 AM at NOAA tide stat
+ ion Morrisville and Trenton (8539993). Predicted only: no water level se
+ nsor here\, so the chance comes from the NOAA gauge at Newbold (Bristol 
+ area). Check the National Weather Service water level forecast for Newbo
+ ld (Bristol area) before you go: https://water.noaa.gov/gauges/nblp1 . M
+ ap flooding with the Sea Level Rise app for Catch the King: https://www.
+ vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-pa-TREN-20270508@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270508T032600
+DTEND;TZID=America/New_York:20270508T052600
+SUMMARY:Amplified tide near Morrisville and Trenton (44% chance of floodi
+ ng)
+DESCRIPTION:Predicted high tide 9.54 ft MLLW at 4:26 AM at NOAA tide stat
+ ion Morrisville and Trenton (8539993). Predicted only: no water level se
+ nsor here\, so the chance comes from the NOAA gauge at Newbold (Bristol 
+ area). Check the National Weather Service water level forecast for Newbo
+ ld (Bristol area) before you go: https://water.noaa.gov/gauges/nblp1 . M
+ ap flooding with the Sea Level Rise app for Catch the King: https://www.
+ vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-pa-TREN-20270509@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270509T040800
+DTEND;TZID=America/New_York:20270509T060800
+SUMMARY:Amplified tide near Morrisville and Trenton (41% chance of floodi
+ ng)
+DESCRIPTION:Predicted high tide 9.53 ft MLLW at 5:08 AM at NOAA tide stat
+ ion Morrisville and Trenton (8539993). Predicted only: no water level se
+ nsor here\, so the chance comes from the NOAA gauge at Newbold (Bristol 
+ area). Check the National Weather Service water level forecast for Newbo
+ ld (Bristol area) before you go: https://water.noaa.gov/gauges/nblp1 . M
+ ap flooding with the Sea Level Rise app for Catch the King: https://www.
+ vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-pa-TREN-20270510@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270510T045800
+DTEND;TZID=America/New_York:20270510T065800
+SUMMARY:Amplified tide near Morrisville and Trenton (33% chance of floodi
+ ng)
+DESCRIPTION:Predicted high tide 9.40 ft MLLW at 5:58 AM at NOAA tide stat
+ ion Morrisville and Trenton (8539993). Predicted only: no water level se
+ nsor here\, so the chance comes from the NOAA gauge at Newbold (Bristol 
+ area). Check the National Weather Service water level forecast for Newbo
+ ld (Bristol area) before you go: https://water.noaa.gov/gauges/nblp1 . M
+ ap flooding with the Sea Level Rise app for Catch the King: https://www.
+ vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-pa-TREN-20270517@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270516T235000
+DTEND;TZID=America/New_York:20270517T015000
+SUMMARY:Amplified tide near Morrisville and Trenton (39% chance of floodi
+ ng)
+DESCRIPTION:Predicted high tide 9.48 ft MLLW at 12:50 AM at NOAA tide sta
+ tion Morrisville and Trenton (8539993). Predicted only: no water level s
+ ensor here\, so the chance comes from the NOAA gauge at Newbold (Bristol
+  area). Check the National Weather Service water level forecast for Newb
+ old (Bristol area) before you go: https://water.noaa.gov/gauges/nblp1 . 
+ Map flooding with the Sea Level Rise app for Catch the King: https://www
+ .vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-pa-TREN-20270518@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270518T003900
+DTEND;TZID=America/New_York:20270518T023900
+SUMMARY:King tide near Morrisville and Trenton (54% chance of flooding)
+DESCRIPTION:Predicted high tide 9.69 ft MLLW at 1:39 AM at NOAA tide stat
+ ion Morrisville and Trenton (8539993). Predicted only: no water level se
+ nsor here\, so the chance comes from the NOAA gauge at Newbold (Bristol 
+ area). Check the National Weather Service water level forecast for Newbo
+ ld (Bristol area) before you go: https://water.noaa.gov/gauges/nblp1 . M
+ ap flooding with the Sea Level Rise app for Catch the King: https://www.
+ vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-pa-TREN-20270519@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270519T012600
+DTEND;TZID=America/New_York:20270519T032600
+SUMMARY:King tide near Morrisville and Trenton (58% chance of flooding)
+DESCRIPTION:Predicted high tide 9.77 ft MLLW at 2:26 AM at NOAA tide stat
+ ion Morrisville and Trenton (8539993). Predicted only: no water level se
+ nsor here\, so the chance comes from the NOAA gauge at Newbold (Bristol 
+ area). Check the National Weather Service water level forecast for Newbo
+ ld (Bristol area) before you go: https://water.noaa.gov/gauges/nblp1 . M
+ ap flooding with the Sea Level Rise app for Catch the King: https://www.
+ vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-pa-TREN-20270520@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270520T021100
+DTEND;TZID=America/New_York:20270520T041100
+SUMMARY:King tide near Morrisville and Trenton (56% chance of flooding)
+DESCRIPTION:Predicted high tide 9.72 ft MLLW at 3:11 AM at NOAA tide stat
+ ion Morrisville and Trenton (8539993). Predicted only: no water level se
+ nsor here\, so the chance comes from the NOAA gauge at Newbold (Bristol 
+ area). Check the National Weather Service water level forecast for Newbo
+ ld (Bristol area) before you go: https://water.noaa.gov/gauges/nblp1 . M
+ ap flooding with the Sea Level Rise app for Catch the King: https://www.
+ vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-pa-TREN-20270521@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270521T025400
+DTEND;TZID=America/New_York:20270521T045400
+SUMMARY:Amplified tide near Morrisville and Trenton (47% chance of floodi
+ ng)
+DESCRIPTION:Predicted high tide 9.57 ft MLLW at 3:54 AM at NOAA tide stat
+ ion Morrisville and Trenton (8539993). Predicted only: no water level se
+ nsor here\, so the chance comes from the NOAA gauge at Newbold (Bristol 
+ area). Check the National Weather Service water level forecast for Newbo
+ ld (Bristol area) before you go: https://water.noaa.gov/gauges/nblp1 . M
+ ap flooding with the Sea Level Rise app for Catch the King: https://www.
+ vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-pa-TREN-20270522@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270522T033600
+DTEND;TZID=America/New_York:20270522T053600
+SUMMARY:Amplified tide near Morrisville and Trenton (32% chance of floodi
+ ng)
+DESCRIPTION:Predicted high tide 9.37 ft MLLW at 4:36 AM at NOAA tide stat
+ ion Morrisville and Trenton (8539993). Predicted only: no water level se
+ nsor here\, so the chance comes from the NOAA gauge at Newbold (Bristol 
+ area). Check the National Weather Service water level forecast for Newbo
+ ld (Bristol area) before you go: https://water.noaa.gov/gauges/nblp1 . M
+ ap flooding with the Sea Level Rise app for Catch the King: https://www.
+ vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-pa-TREN-20270603@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270603T005700
+DTEND;TZID=America/New_York:20270603T025700
+SUMMARY:Amplified tide near Morrisville and Trenton (29% chance of floodi
+ ng)
+DESCRIPTION:Predicted high tide 9.32 ft MLLW at 1:57 AM at NOAA tide stat
+ ion Morrisville and Trenton (8539993). Predicted only: no water level se
+ nsor here\, so the chance comes from the NOAA gauge at Newbold (Bristol 
+ area). Check the National Weather Service water level forecast for Newbo
+ ld (Bristol area) before you go: https://water.noaa.gov/gauges/nblp1 . M
+ ap flooding with the Sea Level Rise app for Catch the King: https://www.
+ vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-pa-TREN-20270604@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270604T014200
+DTEND;TZID=America/New_York:20270604T034200
+SUMMARY:Amplified tide near Morrisville and Trenton (40% chance of floodi
+ ng)
+DESCRIPTION:Predicted high tide 9.48 ft MLLW at 2:42 AM at NOAA tide stat
+ ion Morrisville and Trenton (8539993). Predicted only: no water level se
+ nsor here\, so the chance comes from the NOAA gauge at Newbold (Bristol 
+ area). Check the National Weather Service water level forecast for Newbo
+ ld (Bristol area) before you go: https://water.noaa.gov/gauges/nblp1 . M
+ ap flooding with the Sea Level Rise app for Catch the King: https://www.
+ vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-pa-TREN-20270605@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270605T022700
+DTEND;TZID=America/New_York:20270605T042700
+SUMMARY:Amplified tide near Morrisville and Trenton (47% chance of floodi
+ ng)
+DESCRIPTION:Predicted high tide 9.57 ft MLLW at 3:27 AM at NOAA tide stat
+ ion Morrisville and Trenton (8539993). Predicted only: no water level se
+ nsor here\, so the chance comes from the NOAA gauge at Newbold (Bristol 
+ area). Check the National Weather Service water level forecast for Newbo
+ ld (Bristol area) before you go: https://water.noaa.gov/gauges/nblp1 . M
+ ap flooding with the Sea Level Rise app for Catch the King: https://www.
+ vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-pa-TREN-20270606@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270606T031400
+DTEND;TZID=America/New_York:20270606T051400
+SUMMARY:Amplified tide near Morrisville and Trenton (47% chance of floodi
+ ng)
+DESCRIPTION:Predicted high tide 9.57 ft MLLW at 4:14 AM at NOAA tide stat
+ ion Morrisville and Trenton (8539993). Predicted only: no water level se
+ nsor here\, so the chance comes from the NOAA gauge at Newbold (Bristol 
+ area). Check the National Weather Service water level forecast for Newbo
+ ld (Bristol area) before you go: https://water.noaa.gov/gauges/nblp1 . M
+ ap flooding with the Sea Level Rise app for Catch the King: https://www.
+ vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-pa-TREN-20270607@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270607T040400
+DTEND;TZID=America/New_York:20270607T060400
+SUMMARY:Amplified tide near Morrisville and Trenton (40% chance of floodi
+ ng)
+DESCRIPTION:Predicted high tide 9.48 ft MLLW at 5:04 AM at NOAA tide stat
+ ion Morrisville and Trenton (8539993). Predicted only: no water level se
+ nsor here\, so the chance comes from the NOAA gauge at Newbold (Bristol 
+ area). Check the National Weather Service water level forecast for Newbo
+ ld (Bristol area) before you go: https://water.noaa.gov/gauges/nblp1 . M
+ ap flooding with the Sea Level Rise app for Catch the King: https://www.
+ vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-pa-TREN-20270608@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270608T045800
+DTEND;TZID=America/New_York:20270608T065800
+SUMMARY:Amplified tide near Morrisville and Trenton (29% chance of floodi
+ ng)
+DESCRIPTION:Predicted high tide 9.32 ft MLLW at 5:58 AM at NOAA tide stat
+ ion Morrisville and Trenton (8539993). Predicted only: no water level se
+ nsor here\, so the chance comes from the NOAA gauge at Newbold (Bristol 
+ area). Check the National Weather Service water level forecast for Newbo
+ ld (Bristol area) before you go: https://water.noaa.gov/gauges/nblp1 . M
+ ap flooding with the Sea Level Rise app for Catch the King: https://www.
+ vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-pa-TREN-20270615@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270614T232500
+DTEND;TZID=America/New_York:20270615T012500
+SUMMARY:Amplified tide near Morrisville and Trenton (33% chance of floodi
+ ng)
+DESCRIPTION:Predicted high tide 9.40 ft MLLW at 12:25 AM at NOAA tide sta
+ tion Morrisville and Trenton (8539993). Predicted only: no water level s
+ ensor here\, so the chance comes from the NOAA gauge at Newbold (Bristol
+  area). Check the National Weather Service water level forecast for Newb
+ old (Bristol area) before you go: https://water.noaa.gov/gauges/nblp1 . 
+ Map flooding with the Sea Level Rise app for Catch the King: https://www
+ .vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-pa-TREN-20270616@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270616T001400
+DTEND;TZID=America/New_York:20270616T021400
+SUMMARY:Amplified tide near Morrisville and Trenton (41% chance of floodi
+ ng)
+DESCRIPTION:Predicted high tide 9.53 ft MLLW at 1:14 AM at NOAA tide stat
+ ion Morrisville and Trenton (8539993). Predicted only: no water level se
+ nsor here\, so the chance comes from the NOAA gauge at Newbold (Bristol 
+ area). Check the National Weather Service water level forecast for Newbo
+ ld (Bristol area) before you go: https://water.noaa.gov/gauges/nblp1 . M
+ ap flooding with the Sea Level Rise app for Catch the King: https://www.
+ vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-pa-TREN-20270617@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270617T010200
+DTEND;TZID=America/New_York:20270617T030200
+SUMMARY:Amplified tide near Morrisville and Trenton (44% chance of floodi
+ ng)
+DESCRIPTION:Predicted high tide 9.54 ft MLLW at 2:02 AM at NOAA tide stat
+ ion Morrisville and Trenton (8539993). Predicted only: no water level se
+ nsor here\, so the chance comes from the NOAA gauge at Newbold (Bristol 
+ area). Check the National Weather Service water level forecast for Newbo
+ ld (Bristol area) before you go: https://water.noaa.gov/gauges/nblp1 . M
+ ap flooding with the Sea Level Rise app for Catch the King: https://www.
+ vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-pa-TREN-20270618@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270618T014700
+DTEND;TZID=America/New_York:20270618T034700
+SUMMARY:Amplified tide near Morrisville and Trenton (39% chance of floodi
+ ng)
+DESCRIPTION:Predicted high tide 9.47 ft MLLW at 2:47 AM at NOAA tide stat
+ ion Morrisville and Trenton (8539993). Predicted only: no water level se
+ nsor here\, so the chance comes from the NOAA gauge at Newbold (Bristol 
+ area). Check the National Weather Service water level forecast for Newbo
+ ld (Bristol area) before you go: https://water.noaa.gov/gauges/nblp1 . M
+ ap flooding with the Sea Level Rise app for Catch the King: https://www.
+ vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-pa-TREN-20270619@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270619T023100
+DTEND;TZID=America/New_York:20270619T043100
+SUMMARY:Amplified tide near Morrisville and Trenton (29% chance of floodi
+ ng)
+DESCRIPTION:Predicted high tide 9.32 ft MLLW at 3:31 AM at NOAA tide stat
+ ion Morrisville and Trenton (8539993). Predicted only: no water level se
+ nsor here\, so the chance comes from the NOAA gauge at Newbold (Bristol 
+ area). Check the National Weather Service water level forecast for Newbo
+ ld (Bristol area) before you go: https://water.noaa.gov/gauges/nblp1 . M
+ ap flooding with the Sea Level Rise app for Catch the King: https://www.
+ vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-pa-TREN-20270703@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270703T011900
+DTEND;TZID=America/New_York:20270703T031900
+SUMMARY:Amplified tide near Morrisville and Trenton (32% chance of floodi
+ ng)
+DESCRIPTION:Predicted high tide 9.38 ft MLLW at 2:19 AM at NOAA tide stat
+ ion Morrisville and Trenton (8539993). Predicted only: no water level se
+ nsor here\, so the chance comes from the NOAA gauge at Newbold (Bristol 
+ area). Check the National Weather Service water level forecast for Newbo
+ ld (Bristol area) before you go: https://water.noaa.gov/gauges/nblp1 . M
+ ap flooding with the Sea Level Rise app for Catch the King: https://www.
+ vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-pa-TREN-20270704@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270704T021000
+DTEND;TZID=America/New_York:20270704T041000
+SUMMARY:Amplified tide near Morrisville and Trenton (38% chance of floodi
+ ng)
+DESCRIPTION:Predicted high tide 9.46 ft MLLW at 3:10 AM at NOAA tide stat
+ ion Morrisville and Trenton (8539993). Predicted only: no water level se
+ nsor here\, so the chance comes from the NOAA gauge at Newbold (Bristol 
+ area). Check the National Weather Service water level forecast for Newbo
+ ld (Bristol area) before you go: https://water.noaa.gov/gauges/nblp1 . M
+ ap flooding with the Sea Level Rise app for Catch the King: https://www.
+ vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-pa-TREN-20270705@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270705T030200
+DTEND;TZID=America/New_York:20270705T050200
+SUMMARY:Amplified tide near Morrisville and Trenton (37% chance of floodi
+ ng)
+DESCRIPTION:Predicted high tide 9.45 ft MLLW at 4:02 AM at NOAA tide stat
+ ion Morrisville and Trenton (8539993). Predicted only: no water level se
+ nsor here\, so the chance comes from the NOAA gauge at Newbold (Bristol 
+ area). Check the National Weather Service water level forecast for Newbo
+ ld (Bristol area) before you go: https://water.noaa.gov/gauges/nblp1 . M
+ ap flooding with the Sea Level Rise app for Catch the King: https://www.
+ vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-pa-TREN-20270706@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270706T035400
+DTEND;TZID=America/New_York:20270706T055400
+SUMMARY:Amplified tide near Morrisville and Trenton (31% chance of floodi
+ ng)
+DESCRIPTION:Predicted high tide 9.36 ft MLLW at 4:54 AM at NOAA tide stat
+ ion Morrisville and Trenton (8539993). Predicted only: no water level se
+ nsor here\, so the chance comes from the NOAA gauge at Newbold (Bristol 
+ area). Check the National Weather Service water level forecast for Newbo
+ ld (Bristol area) before you go: https://water.noaa.gov/gauges/nblp1 . M
+ ap flooding with the Sea Level Rise app for Catch the King: https://www.
+ vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-pa-TREN-20270802@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270802T015400
+DTEND;TZID=America/New_York:20270802T035400
+SUMMARY:Amplified tide near Morrisville and Trenton (29% chance of floodi
+ ng)
+DESCRIPTION:Predicted high tide 9.32 ft MLLW at 2:54 AM at NOAA tide stat
+ ion Morrisville and Trenton (8539993). Predicted only: no water level se
+ nsor here\, so the chance comes from the NOAA gauge at Newbold (Bristol 
+ area). Check the National Weather Service water level forecast for Newbo
+ ld (Bristol area) before you go: https://water.noaa.gov/gauges/nblp1 . M
+ ap flooding with the Sea Level Rise app for Catch the King: https://www.
+ vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-pa-TREN-20270803@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270803T024700
+DTEND;TZID=America/New_York:20270803T044700
+SUMMARY:Amplified tide near Morrisville and Trenton (30% chance of floodi
+ ng)
+DESCRIPTION:Predicted high tide 9.34 ft MLLW at 3:47 AM at NOAA tide stat
+ ion Morrisville and Trenton (8539993). Predicted only: no water level se
+ nsor here\, so the chance comes from the NOAA gauge at Newbold (Bristol 
+ area). Check the National Weather Service water level forecast for Newbo
+ ld (Bristol area) before you go: https://water.noaa.gov/gauges/nblp1 . M
+ ap flooding with the Sea Level Rise app for Catch the King: https://www.
+ vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-pa-TREN-20270804@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270804T033800
+DTEND;TZID=America/New_York:20270804T053800
+SUMMARY:Highest tides of the month near Morrisville and Trenton (24% chan
+ ce of flooding)
+DESCRIPTION:Predicted high tide 9.25 ft MLLW at 4:38 AM at NOAA tide stat
+ ion Morrisville and Trenton (8539993). Predicted only: no water level se
+ nsor here\, so the chance comes from the NOAA gauge at Newbold (Bristol 
+ area). Check the National Weather Service water level forecast for Newbo
+ ld (Bristol area) before you go: https://water.noaa.gov/gauges/nblp1 . M
+ ap flooding with the Sea Level Rise app for Catch the King: https://www.
+ vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-pa-TREN-20270901@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270901T022900
+DTEND;TZID=America/New_York:20270901T042900
+SUMMARY:Highest tides of the month near Morrisville and Trenton (24% chan
+ ce of flooding)
+DESCRIPTION:Predicted high tide 9.25 ft MLLW at 3:29 AM at NOAA tide stat
+ ion Morrisville and Trenton (8539993). Predicted only: no water level se
+ nsor here\, so the chance comes from the NOAA gauge at Newbold (Bristol 
+ area). Check the National Weather Service water level forecast for Newbo
+ ld (Bristol area) before you go: https://water.noaa.gov/gauges/nblp1 . M
+ ap flooding with the Sea Level Rise app for Catch the King: https://www.
+ vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-pa-TREN-20270902@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270902T154800
+DTEND;TZID=America/New_York:20270902T174800
+SUMMARY:Highest tides of the month near Morrisville and Trenton (18% chan
+ ce of flooding)
+DESCRIPTION:Predicted high tide 9.06 ft MLLW at 4:48 PM at NOAA tide stat
+ ion Morrisville and Trenton (8539993). Predicted only: no water level se
+ nsor here\, so the chance comes from the NOAA gauge at Newbold (Bristol 
+ area). Check the National Weather Service water level forecast for Newbo
+ ld (Bristol area) before you go: https://water.noaa.gov/gauges/nblp1 . M
+ ap flooding with the Sea Level Rise app for Catch the King: https://www.
+ vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-pa-TREN-20270903@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270903T163600
+DTEND;TZID=America/New_York:20270903T183600
+SUMMARY:Highest tides of the month near Morrisville and Trenton (14% chan
+ ce of flooding)
+DESCRIPTION:Predicted high tide 9.08 ft MLLW at 5:36 PM at NOAA tide stat
+ ion Morrisville and Trenton (8539993). Predicted only: no water level se
+ nsor here\, so the chance comes from the NOAA gauge at Newbold (Bristol 
+ area). Check the National Weather Service water level forecast for Newbo
+ ld (Bristol area) before you go: https://water.noaa.gov/gauges/nblp1 . M
+ ap flooding with the Sea Level Rise app for Catch the King: https://www.
+ vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-pa-TREN-20271001@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271001T152300
+DTEND;TZID=America/New_York:20271001T172300
+SUMMARY:Amplified tide near Morrisville and Trenton (30% chance of floodi
+ ng)
+DESCRIPTION:Predicted high tide 9.33 ft MLLW at 4:23 PM at NOAA tide stat
+ ion Morrisville and Trenton (8539993). Predicted only: no water level se
+ nsor here\, so the chance comes from the NOAA gauge at Newbold (Bristol 
+ area). Check the National Weather Service water level forecast for Newbo
+ ld (Bristol area) before you go: https://water.noaa.gov/gauges/nblp1 . M
+ ap flooding with the Sea Level Rise app for Catch the King: https://www.
+ vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-pa-TREN-20271028@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271028T132600
+DTEND;TZID=America/New_York:20271028T152600
+SUMMARY:Highest tides of the month near Morrisville and Trenton (24% chan
+ ce of flooding)
+DESCRIPTION:Predicted high tide 9.25 ft MLLW at 2:26 PM at NOAA tide stat
+ ion Morrisville and Trenton (8539993). Predicted only: no water level se
+ nsor here\, so the chance comes from the NOAA gauge at Newbold (Bristol 
+ area). Check the National Weather Service water level forecast for Newbo
+ ld (Bristol area) before you go: https://water.noaa.gov/gauges/nblp1 . M
+ ap flooding with the Sea Level Rise app for Catch the King: https://www.
+ vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-pa-TREN-20271029@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271029T141300
+DTEND;TZID=America/New_York:20271029T161300
+SUMMARY:Amplified tide near Morrisville and Trenton (31% chance of floodi
+ ng)
+DESCRIPTION:Predicted high tide 9.35 ft MLLW at 3:13 PM at NOAA tide stat
+ ion Morrisville and Trenton (8539993). Predicted only: no water level se
+ nsor here\, so the chance comes from the NOAA gauge at Newbold (Bristol 
+ area). Check the National Weather Service water level forecast for Newbo
+ ld (Bristol area) before you go: https://water.noaa.gov/gauges/nblp1 . M
+ ap flooding with the Sea Level Rise app for Catch the King: https://www.
+ vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-pa-TREN-20271030@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271030T145800
+DTEND;TZID=America/New_York:20271030T165800
+SUMMARY:Amplified tide near Morrisville and Trenton (28% chance of floodi
+ ng)
+DESCRIPTION:Predicted high tide 9.30 ft MLLW at 3:58 PM at NOAA tide stat
+ ion Morrisville and Trenton (8539993). Predicted only: no water level se
+ nsor here\, so the chance comes from the NOAA gauge at Newbold (Bristol 
+ area). Check the National Weather Service water level forecast for Newbo
+ ld (Bristol area) before you go: https://water.noaa.gov/gauges/nblp1 . M
+ ap flooding with the Sea Level Rise app for Catch the King: https://www.
+ vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-pa-TREN-20271126@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271126T120300
+DTEND;TZID=America/New_York:20271126T140300
+SUMMARY:Highest tides of the month near Morrisville and Trenton (14% chan
+ ce of flooding)
+DESCRIPTION:Predicted high tide 9.06 ft MLLW at 1:03 PM at NOAA tide stat
+ ion Morrisville and Trenton (8539993). Predicted only: no water level se
+ nsor here\, so the chance comes from the NOAA gauge at Newbold (Bristol 
+ area). Check the National Weather Service water level forecast for Newbo
+ ld (Bristol area) before you go: https://water.noaa.gov/gauges/nblp1 . M
+ ap flooding with the Sea Level Rise app for Catch the King: https://www.
+ vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-pa-TREN-20271127@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271127T125000
+DTEND;TZID=America/New_York:20271127T145000
+SUMMARY:Highest tides of the month near Morrisville and Trenton (15% chan
+ ce of flooding)
+DESCRIPTION:Predicted high tide 9.09 ft MLLW at 1:50 PM at NOAA tide stat
+ ion Morrisville and Trenton (8539993). Predicted only: no water level se
+ nsor here\, so the chance comes from the NOAA gauge at Newbold (Bristol 
+ area). Check the National Weather Service water level forecast for Newbo
+ ld (Bristol area) before you go: https://water.noaa.gov/gauges/nblp1 . M
+ ap flooding with the Sea Level Rise app for Catch the King: https://www.
+ vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-pa-TREN-20271128@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271128T133500
+DTEND;TZID=America/New_York:20271128T153500
+SUMMARY:Highest tides of the month near Morrisville and Trenton (12% chan
+ ce of flooding)
+DESCRIPTION:Predicted high tide 9.00 ft MLLW at 2:35 PM at NOAA tide stat
+ ion Morrisville and Trenton (8539993). Predicted only: no water level se
+ nsor here\, so the chance comes from the NOAA gauge at Newbold (Bristol 
+ area). Check the National Weather Service water level forecast for Newbo
+ ld (Bristol area) before you go: https://water.noaa.gov/gauges/nblp1 . M
+ ap flooding with the Sea Level Rise app for Catch the King: https://www.
+ vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-pa-TREN-20271214@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271214T135300
+DTEND;TZID=America/New_York:20271214T155300
+SUMMARY:Highest tides of the month near Morrisville and Trenton (6% chanc
+ e of flooding)
+DESCRIPTION:Predicted high tide 8.73 ft MLLW at 2:53 PM at NOAA tide stat
+ ion Morrisville and Trenton (8539993). Predicted only: no water level se
+ nsor here\, so the chance comes from the NOAA gauge at Newbold (Bristol 
+ area). Check the National Weather Service water level forecast for Newbo
+ ld (Bristol area) before you go: https://water.noaa.gov/gauges/nblp1 . M
+ ap flooding with the Sea Level Rise app for Catch the King: https://www.
+ vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-pa-TREN-20271215@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271215T143900
+DTEND;TZID=America/New_York:20271215T163900
+SUMMARY:Highest tides of the month near Morrisville and Trenton (6% chanc
+ e of flooding)
+DESCRIPTION:Predicted high tide 8.73 ft MLLW at 3:39 PM at NOAA tide stat
+ ion Morrisville and Trenton (8539993). Predicted only: no water level se
+ nsor here\, so the chance comes from the NOAA gauge at Newbold (Bristol 
+ area). Check the National Weather Service water level forecast for Newbo
+ ld (Bristol area) before you go: https://water.noaa.gov/gauges/nblp1 . M
+ ap flooding with the Sea Level Rise app for Catch the King: https://www.
+ vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-pa-TREN-20271216@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271216T152900
+DTEND;TZID=America/New_York:20271216T172900
+SUMMARY:Highest tides of the month near Morrisville and Trenton (5% chanc
+ e of flooding)
+DESCRIPTION:Predicted high tide 8.66 ft MLLW at 4:29 PM at NOAA tide stat
+ ion Morrisville and Trenton (8539993). Predicted only: no water level se
+ nsor here\, so the chance comes from the NOAA gauge at Newbold (Bristol 
+ area). Check the National Weather Service water level forecast for Newbo
+ ld (Bristol area) before you go: https://water.noaa.gov/gauges/nblp1 . M
+ ap flooding with the Sea Level Rise app for Catch the King: https://www.
+ vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

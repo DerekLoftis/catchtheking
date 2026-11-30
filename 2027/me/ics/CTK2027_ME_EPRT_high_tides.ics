@@ -1,0 +1,614 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//VIMS CCRM//Maine Tidal Flooding Calendar 2027//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:2027 high tides (ME) - Eastport
+X-WR-TIMEZONE:America/New_York
+REFRESH-INTERVAL;VALUE=DURATION:P7D
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:ctk2027-me-EPRT-20270122@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270122T091000
+DTEND;TZID=America/New_York:20270122T111000
+SUMMARY:King tide near Eastport (66% chance of flooding)
+DESCRIPTION:Predicted high tide 21.41 ft MLLW at 10:10 AM at NOAA gauge E
+ astport (8410140). Water there has been running about 0.70 ft above pred
+ ictions. Flood level used 22.0 ft MLLW. Check the National Weather Servi
+ ce water level forecast for Eastport before you go: https://water.noaa.g
+ ov/gauges/psbm1 . Map flooding with the Sea Level Rise app for Catch the
+  King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-me-EPRT-20270123@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270123T100300
+DTEND;TZID=America/New_York:20270123T120300
+SUMMARY:King tide near Eastport (91% chance of flooding)
+DESCRIPTION:Predicted high tide 21.78 ft MLLW at 11:03 AM at NOAA gauge E
+ astport (8410140). Water there has been running about 0.70 ft above pred
+ ictions. Flood level used 22.0 ft MLLW. Check the National Weather Servi
+ ce water level forecast for Eastport before you go: https://water.noaa.g
+ ov/gauges/psbm1 . Map flooding with the Sea Level Rise app for Catch the
+  King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-me-EPRT-20270124@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270124T105500
+DTEND;TZID=America/New_York:20270124T125500
+SUMMARY:King tide near Eastport (89% chance of flooding)
+DESCRIPTION:Predicted high tide 21.75 ft MLLW at 11:55 AM at NOAA gauge E
+ astport (8410140). Water there has been running about 0.70 ft above pred
+ ictions. Flood level used 22.0 ft MLLW. Check the National Weather Servi
+ ce water level forecast for Eastport before you go: https://water.noaa.g
+ ov/gauges/psbm1 . Map flooding with the Sea Level Rise app for Catch the
+  King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-me-EPRT-20270125@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270125T114700
+DTEND;TZID=America/New_York:20270125T134700
+SUMMARY:King tide near Eastport (56% chance of flooding)
+DESCRIPTION:Predicted high tide 21.30 ft MLLW at 12:47 PM at NOAA gauge E
+ astport (8410140). Water there has been running about 0.70 ft above pred
+ ictions. Flood level used 22.0 ft MLLW. Check the National Weather Servi
+ ce water level forecast for Eastport before you go: https://water.noaa.g
+ ov/gauges/psbm1 . Map flooding with the Sea Level Rise app for Catch the
+  King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-me-EPRT-20270220@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270220T085600
+DTEND;TZID=America/New_York:20270220T105600
+SUMMARY:Amplified tide near Eastport (35% chance of flooding)
+DESCRIPTION:Predicted high tide 21.09 ft MLLW at 9:56 AM at NOAA gauge Ea
+ stport (8410140). Water there has been running about 0.70 ft above predi
+ ctions. Flood level used 22.0 ft MLLW. Check the National Weather Servic
+ e water level forecast for Eastport before you go: https://water.noaa.go
+ v/gauges/psbm1 . Map flooding with the Sea Level Rise app for Catch the 
+ King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-me-EPRT-20270221@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270221T094800
+DTEND;TZID=America/New_York:20270221T114800
+SUMMARY:King tide near Eastport (73% chance of flooding)
+DESCRIPTION:Predicted high tide 21.50 ft MLLW at 10:48 AM at NOAA gauge E
+ astport (8410140). Water there has been running about 0.70 ft above pred
+ ictions. Flood level used 22.0 ft MLLW. Check the National Weather Servi
+ ce water level forecast for Eastport before you go: https://water.noaa.g
+ ov/gauges/psbm1 . Map flooding with the Sea Level Rise app for Catch the
+  King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-me-EPRT-20270222@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270222T103700
+DTEND;TZID=America/New_York:20270222T123700
+SUMMARY:King tide near Eastport (70% chance of flooding)
+DESCRIPTION:Predicted high tide 21.46 ft MLLW at 11:37 AM at NOAA gauge E
+ astport (8410140). Water there has been running about 0.70 ft above pred
+ ictions. Flood level used 22.0 ft MLLW. Check the National Weather Servi
+ ce water level forecast for Eastport before you go: https://water.noaa.g
+ ov/gauges/psbm1 . Map flooding with the Sea Level Rise app for Catch the
+  King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-me-EPRT-20270322@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270322T103000
+DTEND;TZID=America/New_York:20270322T123000
+SUMMARY:Highest tides of the month near Eastport (21% chance of flooding)
+DESCRIPTION:Predicted high tide 20.81 ft MLLW at 11:30 AM at NOAA gauge E
+ astport (8410140). Water there has been running about 0.70 ft above pred
+ ictions. Flood level used 22.0 ft MLLW. Check the National Weather Servi
+ ce water level forecast for Eastport before you go: https://water.noaa.g
+ ov/gauges/psbm1 . Map flooding with the Sea Level Rise app for Catch the
+  King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-me-EPRT-20270323@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270323T111700
+DTEND;TZID=America/New_York:20270323T131700
+SUMMARY:Highest tides of the month near Eastport (10% chance of flooding)
+DESCRIPTION:Predicted high tide 20.70 ft MLLW at 12:17 PM at NOAA gauge E
+ astport (8410140). Water there has been running about 0.70 ft above pred
+ ictions. Flood level used 22.0 ft MLLW. Check the National Weather Servi
+ ce water level forecast for Eastport before you go: https://water.noaa.g
+ ov/gauges/psbm1 . Map flooding with the Sea Level Rise app for Catch the
+  King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-me-EPRT-20270324@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270323T233700
+DTEND;TZID=America/New_York:20270324T013700
+SUMMARY:Highest tides of the month near Eastport (23% chance of flooding)
+DESCRIPTION:Predicted high tide 20.95 ft MLLW at 12:37 AM at NOAA gauge E
+ astport (8410140). Water there has been running about 0.70 ft above pred
+ ictions. Flood level used 22.0 ft MLLW. Check the National Weather Servi
+ ce water level forecast for Eastport before you go: https://water.noaa.g
+ ov/gauges/psbm1 . Map flooding with the Sea Level Rise app for Catch the
+  King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-me-EPRT-20270418@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270418T205600
+DTEND;TZID=America/New_York:20270418T225600
+SUMMARY:Highest tides of the month near Eastport (1% chance of flooding)
+DESCRIPTION:Predicted high tide 19.80 ft MLLW at 9:56 PM at NOAA gauge Ea
+ stport (8410140). Water there has been running about 0.70 ft above predi
+ ctions. Flood level used 22.0 ft MLLW. Check the National Weather Servic
+ e water level forecast for Eastport before you go: https://water.noaa.go
+ v/gauges/psbm1 . Map flooding with the Sea Level Rise app for Catch the 
+ King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-me-EPRT-20270419@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270419T214400
+DTEND;TZID=America/New_York:20270419T234400
+SUMMARY:Highest tides of the month near Eastport (3% chance of flooding)
+DESCRIPTION:Predicted high tide 20.36 ft MLLW at 10:44 PM at NOAA gauge E
+ astport (8410140). Water there has been running about 0.70 ft above pred
+ ictions. Flood level used 22.0 ft MLLW. Check the National Weather Servi
+ ce water level forecast for Eastport before you go: https://water.noaa.g
+ ov/gauges/psbm1 . Map flooding with the Sea Level Rise app for Catch the
+  King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-me-EPRT-20270420@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270420T222900
+DTEND;TZID=America/New_York:20270421T002900
+SUMMARY:Highest tides of the month near Eastport (7% chance of flooding)
+DESCRIPTION:Predicted high tide 20.59 ft MLLW at 11:29 PM at NOAA gauge E
+ astport (8410140). Water there has been running about 0.70 ft above pred
+ ictions. Flood level used 22.0 ft MLLW. Check the National Weather Servi
+ ce water level forecast for Eastport before you go: https://water.noaa.g
+ ov/gauges/psbm1 . Map flooding with the Sea Level Rise app for Catch the
+  King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-me-EPRT-20270508@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270507T232700
+DTEND;TZID=America/New_York:20270508T012700
+SUMMARY:Highest tides of the month near Eastport (6% chance of flooding)
+DESCRIPTION:Predicted high tide 20.57 ft MLLW at 12:27 AM at NOAA gauge E
+ astport (8410140). Water there has been running about 0.70 ft above pred
+ ictions. Flood level used 22.0 ft MLLW. Check the National Weather Servi
+ ce water level forecast for Eastport before you go: https://water.noaa.g
+ ov/gauges/psbm1 . Map flooding with the Sea Level Rise app for Catch the
+  King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-me-EPRT-20270509@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270509T001500
+DTEND;TZID=America/New_York:20270509T021500
+SUMMARY:Highest tides of the month near Eastport (6% chance of flooding)
+DESCRIPTION:Predicted high tide 20.54 ft MLLW at 1:15 AM at NOAA gauge Ea
+ stport (8410140). Water there has been running about 0.70 ft above predi
+ ctions. Flood level used 22.0 ft MLLW. Check the National Weather Servic
+ e water level forecast for Eastport before you go: https://water.noaa.go
+ v/gauges/psbm1 . Map flooding with the Sea Level Rise app for Catch the 
+ King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-me-EPRT-20270510@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270510T010600
+DTEND;TZID=America/New_York:20270510T030600
+SUMMARY:Highest tides of the month near Eastport (2% chance of flooding)
+DESCRIPTION:Predicted high tide 20.28 ft MLLW at 2:06 AM at NOAA gauge Ea
+ stport (8410140). Water there has been running about 0.70 ft above predi
+ ctions. Flood level used 22.0 ft MLLW. Check the National Weather Servic
+ e water level forecast for Eastport before you go: https://water.noaa.go
+ v/gauges/psbm1 . Map flooding with the Sea Level Rise app for Catch the 
+ King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-me-EPRT-20270606@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270605T230800
+DTEND;TZID=America/New_York:20270606T010800
+SUMMARY:Highest tides of the month near Eastport (22% chance of flooding)
+DESCRIPTION:Predicted high tide 20.93 ft MLLW at 12:08 AM at NOAA gauge E
+ astport (8410140). Water there has been running about 0.70 ft above pred
+ ictions. Flood level used 22.0 ft MLLW. Check the National Weather Servi
+ ce water level forecast for Eastport before you go: https://water.noaa.g
+ ov/gauges/psbm1 . Map flooding with the Sea Level Rise app for Catch the
+  King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-me-EPRT-20270607@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270606T235900
+DTEND;TZID=America/New_York:20270607T015900
+SUMMARY:Highest tides of the month near Eastport (26% chance of flooding)
+DESCRIPTION:Predicted high tide 20.98 ft MLLW at 12:59 AM at NOAA gauge E
+ astport (8410140). Water there has been running about 0.70 ft above pred
+ ictions. Flood level used 22.0 ft MLLW. Check the National Weather Servi
+ ce water level forecast for Eastport before you go: https://water.noaa.g
+ ov/gauges/psbm1 . Map flooding with the Sea Level Rise app for Catch the
+  King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-me-EPRT-20270608@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270608T005300
+DTEND;TZID=America/New_York:20270608T025300
+SUMMARY:Highest tides of the month near Eastport (14% chance of flooding)
+DESCRIPTION:Predicted high tide 20.78 ft MLLW at 1:53 AM at NOAA gauge Ea
+ stport (8410140). Water there has been running about 0.70 ft above predi
+ ctions. Flood level used 22.0 ft MLLW. Check the National Weather Servic
+ e water level forecast for Eastport before you go: https://water.noaa.go
+ v/gauges/psbm1 . Map flooding with the Sea Level Rise app for Catch the 
+ King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-me-EPRT-20270704@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270704T225100
+DTEND;TZID=America/New_York:20270705T005100
+SUMMARY:Amplified tide near Eastport (50% chance of flooding)
+DESCRIPTION:Predicted high tide 21.23 ft MLLW at 11:51 PM at NOAA gauge E
+ astport (8410140). Water there has been running about 0.70 ft above pred
+ ictions. Flood level used 22.0 ft MLLW. Check the National Weather Servi
+ ce water level forecast for Eastport before you go: https://water.noaa.g
+ ov/gauges/psbm1 . Map flooding with the Sea Level Rise app for Catch the
+  King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-me-EPRT-20270706@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270705T234400
+DTEND;TZID=America/New_York:20270706T014400
+SUMMARY:King tide near Eastport (65% chance of flooding)
+DESCRIPTION:Predicted high tide 21.39 ft MLLW at 12:44 AM at NOAA gauge E
+ astport (8410140). Water there has been running about 0.70 ft above pred
+ ictions. Flood level used 22.0 ft MLLW. Check the National Weather Servi
+ ce water level forecast for Eastport before you go: https://water.noaa.g
+ ov/gauges/psbm1 . Map flooding with the Sea Level Rise app for Catch the
+  King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-me-EPRT-20270707@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270707T003800
+DTEND;TZID=America/New_York:20270707T023800
+SUMMARY:Amplified tide near Eastport (50% chance of flooding)
+DESCRIPTION:Predicted high tide 21.24 ft MLLW at 1:38 AM at NOAA gauge Ea
+ stport (8410140). Water there has been running about 0.70 ft above predi
+ ctions. Flood level used 22.0 ft MLLW. Check the National Weather Servic
+ e water level forecast for Eastport before you go: https://water.noaa.go
+ v/gauges/psbm1 . Map flooding with the Sea Level Rise app for Catch the 
+ King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-me-EPRT-20270708@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270708T013300
+DTEND;TZID=America/New_York:20270708T033300
+SUMMARY:Highest tides of the month near Eastport (14% chance of flooding)
+DESCRIPTION:Predicted high tide 20.78 ft MLLW at 2:33 AM at NOAA gauge Ea
+ stport (8410140). Water there has been running about 0.70 ft above predi
+ ctions. Flood level used 22.0 ft MLLW. Check the National Weather Servic
+ e water level forecast for Eastport before you go: https://water.noaa.go
+ v/gauges/psbm1 . Map flooding with the Sea Level Rise app for Catch the 
+ King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-me-EPRT-20270802@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270802T223500
+DTEND;TZID=America/New_York:20270803T003500
+SUMMARY:King tide near Eastport (67% chance of flooding)
+DESCRIPTION:Predicted high tide 21.42 ft MLLW at 11:35 PM at NOAA gauge E
+ astport (8410140). Water there has been running about 0.70 ft above pred
+ ictions. Flood level used 22.0 ft MLLW. Check the National Weather Servi
+ ce water level forecast for Eastport before you go: https://water.noaa.g
+ ov/gauges/psbm1 . Map flooding with the Sea Level Rise app for Catch the
+  King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-me-EPRT-20270804@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270803T232800
+DTEND;TZID=America/New_York:20270804T012800
+SUMMARY:King tide near Eastport (82% chance of flooding)
+DESCRIPTION:Predicted high tide 21.61 ft MLLW at 12:28 AM at NOAA gauge E
+ astport (8410140). Water there has been running about 0.70 ft above pred
+ ictions. Flood level used 22.0 ft MLLW. Check the National Weather Servi
+ ce water level forecast for Eastport before you go: https://water.noaa.g
+ ov/gauges/psbm1 . Map flooding with the Sea Level Rise app for Catch the
+  King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-me-EPRT-20270805@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270805T002000
+DTEND;TZID=America/New_York:20270805T022000
+SUMMARY:King tide near Eastport (66% chance of flooding)
+DESCRIPTION:Predicted high tide 21.41 ft MLLW at 1:20 AM at NOAA gauge Ea
+ stport (8410140). Water there has been running about 0.70 ft above predi
+ ctions. Flood level used 22.0 ft MLLW. Check the National Weather Servic
+ e water level forecast for Eastport before you go: https://water.noaa.go
+ v/gauges/psbm1 . Map flooding with the Sea Level Rise app for Catch the 
+ King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-me-EPRT-20270806@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270806T011300
+DTEND;TZID=America/New_York:20270806T031300
+SUMMARY:Highest tides of the month near Eastport (16% chance of flooding)
+DESCRIPTION:Predicted high tide 20.83 ft MLLW at 2:13 AM at NOAA gauge Ea
+ stport (8410140). Water there has been running about 0.70 ft above predi
+ ctions. Flood level used 22.0 ft MLLW. Check the National Weather Servic
+ e water level forecast for Eastport before you go: https://water.noaa.go
+ v/gauges/psbm1 . Map flooding with the Sea Level Rise app for Catch the 
+ King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-me-EPRT-20270831@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270831T221800
+DTEND;TZID=America/New_York:20270901T001800
+SUMMARY:King tide near Eastport (61% chance of flooding)
+DESCRIPTION:Predicted high tide 21.35 ft MLLW at 11:18 PM at NOAA gauge E
+ astport (8410140). Water there has been running about 0.70 ft above pred
+ ictions. Flood level used 22.0 ft MLLW. Check the National Weather Servi
+ ce water level forecast for Eastport before you go: https://water.noaa.g
+ ov/gauges/psbm1 . Map flooding with the Sea Level Rise app for Catch the
+  King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-me-EPRT-20270901@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270901T104600
+DTEND;TZID=America/New_York:20270901T124600
+SUMMARY:Highest tides of the month near Eastport (18% chance of flooding)
+DESCRIPTION:Predicted high tide 20.86 ft MLLW at 11:46 AM at NOAA gauge E
+ astport (8410140). Water there has been running about 0.70 ft above pred
+ ictions. Flood level used 22.0 ft MLLW. Check the National Weather Servi
+ ce water level forecast for Eastport before you go: https://water.noaa.g
+ ov/gauges/psbm1 . Map flooding with the Sea Level Rise app for Catch the
+  King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-me-EPRT-20270902@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270901T230900
+DTEND;TZID=America/New_York:20270902T010900
+SUMMARY:King tide near Eastport (70% chance of flooding)
+DESCRIPTION:Predicted high tide 21.46 ft MLLW at 12:09 AM at NOAA gauge E
+ astport (8410140). Water there has been running about 0.70 ft above pred
+ ictions. Flood level used 22.0 ft MLLW. Check the National Weather Servi
+ ce water level forecast for Eastport before you go: https://water.noaa.g
+ ov/gauges/psbm1 . Map flooding with the Sea Level Rise app for Catch the
+  King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-me-EPRT-20270903@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270903T122300
+DTEND;TZID=America/New_York:20270903T142300
+SUMMARY:Amplified tide near Eastport (40% chance of flooding)
+DESCRIPTION:Predicted high tide 21.14 ft MLLW at 1:23 PM at NOAA gauge Ea
+ stport (8410140). Water there has been running about 0.70 ft above predi
+ ctions. Flood level used 22.0 ft MLLW. Check the National Weather Servic
+ e water level forecast for Eastport before you go: https://water.noaa.go
+ v/gauges/psbm1 . Map flooding with the Sea Level Rise app for Catch the 
+ King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-me-EPRT-20270930@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270930T102300
+DTEND;TZID=America/New_York:20270930T122300
+SUMMARY:Amplified tide near Eastport (46% chance of flooding)
+DESCRIPTION:Predicted high tide 21.20 ft MLLW at 11:23 AM at NOAA gauge E
+ astport (8410140). Water there has been running about 0.70 ft above pred
+ ictions. Flood level used 22.0 ft MLLW. Check the National Weather Servi
+ ce water level forecast for Eastport before you go: https://water.noaa.g
+ ov/gauges/psbm1 . Map flooding with the Sea Level Rise app for Catch the
+  King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-me-EPRT-20271001@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271001T111000
+DTEND;TZID=America/New_York:20271001T131000
+SUMMARY:King tide near Eastport (62% chance of flooding)
+DESCRIPTION:Predicted high tide 21.35 ft MLLW at 12:10 PM at NOAA gauge E
+ astport (8410140). Water there has been running about 0.70 ft above pred
+ ictions. Flood level used 22.0 ft MLLW. Check the National Weather Servi
+ ce water level forecast for Eastport before you go: https://water.noaa.g
+ ov/gauges/psbm1 . Map flooding with the Sea Level Rise app for Catch the
+  King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-me-EPRT-20271002@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271002T115600
+DTEND;TZID=America/New_York:20271002T135600
+SUMMARY:Amplified tide near Eastport (32% chance of flooding)
+DESCRIPTION:Predicted high tide 21.07 ft MLLW at 12:56 PM at NOAA gauge E
+ astport (8410140). Water there has been running about 0.70 ft above pred
+ ictions. Flood level used 22.0 ft MLLW. Check the National Weather Servi
+ ce water level forecast for Eastport before you go: https://water.noaa.g
+ ov/gauges/psbm1 . Map flooding with the Sea Level Rise app for Catch the
+  King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-me-EPRT-20271003@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271003T124300
+DTEND;TZID=America/New_York:20271003T144300
+SUMMARY:Highest tides of the month near Eastport (3% chance of flooding)
+DESCRIPTION:Predicted high tide 20.43 ft MLLW at 1:43 PM at NOAA gauge Ea
+ stport (8410140). Water there has been running about 0.70 ft above predi
+ ctions. Flood level used 22.0 ft MLLW. Check the National Weather Servic
+ e water level forecast for Eastport before you go: https://water.noaa.go
+ v/gauges/psbm1 . Map flooding with the Sea Level Rise app for Catch the 
+ King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-me-EPRT-20271029@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271029T100200
+DTEND;TZID=America/New_York:20271029T120200
+SUMMARY:Amplified tide near Eastport (28% chance of flooding)
+DESCRIPTION:Predicted high tide 21.02 ft MLLW at 11:02 AM at NOAA gauge E
+ astport (8410140). Water there has been running about 0.70 ft above pred
+ ictions. Flood level used 22.0 ft MLLW. Check the National Weather Servi
+ ce water level forecast for Eastport before you go: https://water.noaa.g
+ ov/gauges/psbm1 . Map flooding with the Sea Level Rise app for Catch the
+  King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-me-EPRT-20271126@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271126T075500
+DTEND;TZID=America/New_York:20271126T095500
+SUMMARY:Highest tides of the month near Eastport (2% chance of flooding)
+DESCRIPTION:Predicted high tide 20.18 ft MLLW at 8:55 AM at NOAA gauge Ea
+ stport (8410140). Water there has been running about 0.70 ft above predi
+ ctions. Flood level used 22.0 ft MLLW. Check the National Weather Servic
+ e water level forecast for Eastport before you go: https://water.noaa.go
+ v/gauges/psbm1 . Map flooding with the Sea Level Rise app for Catch the 
+ King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-me-EPRT-20271127@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271127T084200
+DTEND;TZID=America/New_York:20271127T104200
+SUMMARY:Highest tides of the month near Eastport (3% chance of flooding)
+DESCRIPTION:Predicted high tide 20.35 ft MLLW at 9:42 AM at NOAA gauge Ea
+ stport (8410140). Water there has been running about 0.70 ft above predi
+ ctions. Flood level used 22.0 ft MLLW. Check the National Weather Servic
+ e water level forecast for Eastport before you go: https://water.noaa.go
+ v/gauges/psbm1 . Map flooding with the Sea Level Rise app for Catch the 
+ King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-me-EPRT-20271128@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271128T092800
+DTEND;TZID=America/New_York:20271128T112800
+SUMMARY:Highest tides of the month near Eastport (2% chance of flooding)
+DESCRIPTION:Predicted high tide 20.29 ft MLLW at 10:28 AM at NOAA gauge E
+ astport (8410140). Water there has been running about 0.70 ft above pred
+ ictions. Flood level used 22.0 ft MLLW. Check the National Weather Servi
+ ce water level forecast for Eastport before you go: https://water.noaa.g
+ ov/gauges/psbm1 . Map flooding with the Sea Level Rise app for Catch the
+  King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-me-EPRT-20271214@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271214T094500
+DTEND;TZID=America/New_York:20271214T114500
+SUMMARY:Highest tides of the month near Eastport (8% chance of flooding)
+DESCRIPTION:Predicted high tide 20.65 ft MLLW at 10:45 AM at NOAA gauge E
+ astport (8410140). Water there has been running about 0.70 ft above pred
+ ictions. Flood level used 22.0 ft MLLW. Check the National Weather Servi
+ ce water level forecast for Eastport before you go: https://water.noaa.g
+ ov/gauges/psbm1 . Map flooding with the Sea Level Rise app for Catch the
+  King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-me-EPRT-20271215@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271215T103400
+DTEND;TZID=America/New_York:20271215T123400
+SUMMARY:Highest tides of the month near Eastport (19% chance of flooding)
+DESCRIPTION:Predicted high tide 20.88 ft MLLW at 11:34 AM at NOAA gauge E
+ astport (8410140). Water there has been running about 0.70 ft above pred
+ ictions. Flood level used 22.0 ft MLLW. Check the National Weather Servi
+ ce water level forecast for Eastport before you go: https://water.noaa.g
+ ov/gauges/psbm1 . Map flooding with the Sea Level Rise app for Catch the
+  King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-me-EPRT-20271216@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271216T112400
+DTEND;TZID=America/New_York:20271216T132400
+SUMMARY:Highest tides of the month near Eastport (17% chance of flooding)
+DESCRIPTION:Predicted high tide 20.84 ft MLLW at 12:24 PM at NOAA gauge E
+ astport (8410140). Water there has been running about 0.70 ft above pred
+ ictions. Flood level used 22.0 ft MLLW. Check the National Weather Servi
+ ce water level forecast for Eastport before you go: https://water.noaa.g
+ ov/gauges/psbm1 . Map flooding with the Sea Level Rise app for Catch the
+  King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,876 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//VIMS CCRM//Massachusetts Tidal Flooding Calendar 2027//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:2027 high tides (MA) - Popponesset Bay (Mashpee)
+X-WR-TIMEZONE:America/New_York
+REFRESH-INTERVAL;VALUE=DURATION:P7D
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:ctk2027-ma-POPP-20270121@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270121T103600
+DTEND;TZID=America/New_York:20270121T123600
+SUMMARY:Amplified tide near Popponesset Bay (Mashpee) (27% chance of floo
+ ding)
+DESCRIPTION:Predicted high tide 2.70 ft MLLW at 11:36 AM at NOAA tide sta
+ tion Popponesset Bay (Mashpee) (8447742). Predicted only: no water level
+  sensor here\, so the chance comes from the NOAA gauge at Woods Hole. Ch
+ eck the National Weather Service water level forecast for Woods Hole bef
+ ore you go: https://water.noaa.gov/gauges/bzbm3 . Map flooding with the 
+ Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-POPP-20270122@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270122T113200
+DTEND;TZID=America/New_York:20270122T133200
+SUMMARY:Amplified tide near Popponesset Bay (Mashpee) (45% chance of floo
+ ding)
+DESCRIPTION:Predicted high tide 2.78 ft MLLW at 12:32 PM at NOAA tide sta
+ tion Popponesset Bay (Mashpee) (8447742). Predicted only: no water level
+  sensor here\, so the chance comes from the NOAA gauge at Woods Hole. Ch
+ eck the National Weather Service water level forecast for Woods Hole bef
+ ore you go: https://water.noaa.gov/gauges/bzbm3 . Map flooding with the 
+ Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-POPP-20270123@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270123T122700
+DTEND;TZID=America/New_York:20270123T142700
+SUMMARY:King tide near Popponesset Bay (Mashpee) (51% chance of flooding)
+DESCRIPTION:Predicted high tide 2.81 ft MLLW at 1:27 PM at NOAA tide stat
+ ion Popponesset Bay (Mashpee) (8447742). Predicted only: no water level 
+ sensor here\, so the chance comes from the NOAA gauge at Woods Hole. Che
+ ck the National Weather Service water level forecast for Woods Hole befo
+ re you go: https://water.noaa.gov/gauges/bzbm3 . Map flooding with the S
+ ea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-POPP-20270124@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270124T132100
+DTEND;TZID=America/New_York:20270124T152100
+SUMMARY:Amplified tide near Popponesset Bay (Mashpee) (45% chance of floo
+ ding)
+DESCRIPTION:Predicted high tide 2.78 ft MLLW at 2:21 PM at NOAA tide stat
+ ion Popponesset Bay (Mashpee) (8447742). Predicted only: no water level 
+ sensor here\, so the chance comes from the NOAA gauge at Woods Hole. Che
+ ck the National Weather Service water level forecast for Woods Hole befo
+ re you go: https://water.noaa.gov/gauges/bzbm3 . Map flooding with the S
+ ea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-POPP-20270125@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270125T141400
+DTEND;TZID=America/New_York:20270125T161400
+SUMMARY:Amplified tide near Popponesset Bay (Mashpee) (25% chance of floo
+ ding)
+DESCRIPTION:Predicted high tide 2.69 ft MLLW at 3:14 PM at NOAA tide stat
+ ion Popponesset Bay (Mashpee) (8447742). Predicted only: no water level 
+ sensor here\, so the chance comes from the NOAA gauge at Woods Hole. Che
+ ck the National Weather Service water level forecast for Woods Hole befo
+ re you go: https://water.noaa.gov/gauges/bzbm3 . Map flooding with the S
+ ea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-POPP-20270220@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270220T112000
+DTEND;TZID=America/New_York:20270220T132000
+SUMMARY:Amplified tide near Popponesset Bay (Mashpee) (27% chance of floo
+ ding)
+DESCRIPTION:Predicted high tide 2.70 ft MLLW at 12:20 PM at NOAA tide sta
+ tion Popponesset Bay (Mashpee) (8447742). Predicted only: no water level
+  sensor here\, so the chance comes from the NOAA gauge at Woods Hole. Ch
+ eck the National Weather Service water level forecast for Woods Hole bef
+ ore you go: https://water.noaa.gov/gauges/bzbm3 . Map flooding with the 
+ Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-POPP-20270221@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270221T121300
+DTEND;TZID=America/New_York:20270221T141300
+SUMMARY:Amplified tide near Popponesset Bay (Mashpee) (33% chance of floo
+ ding)
+DESCRIPTION:Predicted high tide 2.73 ft MLLW at 1:13 PM at NOAA tide stat
+ ion Popponesset Bay (Mashpee) (8447742). Predicted only: no water level 
+ sensor here\, so the chance comes from the NOAA gauge at Woods Hole. Che
+ ck the National Weather Service water level forecast for Woods Hole befo
+ re you go: https://water.noaa.gov/gauges/bzbm3 . Map flooding with the S
+ ea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-POPP-20270222@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270222T130500
+DTEND;TZID=America/New_York:20270222T150500
+SUMMARY:Amplified tide near Popponesset Bay (Mashpee) (25% chance of floo
+ ding)
+DESCRIPTION:Predicted high tide 2.70 ft MLLW at 2:05 PM at NOAA tide stat
+ ion Popponesset Bay (Mashpee) (8447742). Predicted only: no water level 
+ sensor here\, so the chance comes from the NOAA gauge at Woods Hole. Che
+ ck the National Weather Service water level forecast for Woods Hole befo
+ re you go: https://water.noaa.gov/gauges/bzbm3 . Map flooding with the S
+ ea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-POPP-20270322@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270322T125800
+DTEND;TZID=America/New_York:20270322T145800
+SUMMARY:Highest tides of the month near Popponesset Bay (Mashpee) (16% ch
+ ance of flooding)
+DESCRIPTION:Predicted high tide 2.61 ft MLLW at 1:58 PM at NOAA tide stat
+ ion Popponesset Bay (Mashpee) (8447742). Predicted only: no water level 
+ sensor here\, so the chance comes from the NOAA gauge at Woods Hole. Che
+ ck the National Weather Service water level forecast for Woods Hole befo
+ re you go: https://water.noaa.gov/gauges/bzbm3 . Map flooding with the S
+ ea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-POPP-20270323@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270323T134700
+DTEND;TZID=America/New_York:20270323T154700
+SUMMARY:Highest tides of the month near Popponesset Bay (Mashpee) (18% ch
+ ance of flooding)
+DESCRIPTION:Predicted high tide 2.57 ft MLLW at 2:47 PM at NOAA tide stat
+ ion Popponesset Bay (Mashpee) (8447742). Predicted only: no water level 
+ sensor here\, so the chance comes from the NOAA gauge at Woods Hole. Che
+ ck the National Weather Service water level forecast for Woods Hole befo
+ re you go: https://water.noaa.gov/gauges/bzbm3 . Map flooding with the S
+ ea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-POPP-20270324@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270324T143400
+DTEND;TZID=America/New_York:20270324T163400
+SUMMARY:Highest tides of the month near Popponesset Bay (Mashpee) (18% ch
+ ance of flooding)
+DESCRIPTION:Predicted high tide 2.49 ft MLLW at 3:34 PM at NOAA tide stat
+ ion Popponesset Bay (Mashpee) (8447742). Predicted only: no water level 
+ sensor here\, so the chance comes from the NOAA gauge at Woods Hole. Che
+ ck the National Weather Service water level forecast for Woods Hole befo
+ re you go: https://water.noaa.gov/gauges/bzbm3 . Map flooding with the S
+ ea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-POPP-20270420@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270420T124200
+DTEND;TZID=America/New_York:20270420T144200
+SUMMARY:Highest tides of the month near Popponesset Bay (Mashpee) (16% ch
+ ance of flooding)
+DESCRIPTION:Predicted high tide 2.46 ft MLLW at 1:42 PM at NOAA tide stat
+ ion Popponesset Bay (Mashpee) (8447742). Predicted only: no water level 
+ sensor here\, so the chance comes from the NOAA gauge at Woods Hole. Che
+ ck the National Weather Service water level forecast for Woods Hole befo
+ re you go: https://water.noaa.gov/gauges/bzbm3 . Map flooding with the S
+ ea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-POPP-20270421@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270421T005500
+DTEND;TZID=America/New_York:20270421T025500
+SUMMARY:Highest tides of the month near Popponesset Bay (Mashpee) (18% ch
+ ance of flooding)
+DESCRIPTION:Predicted high tide 2.63 ft MLLW at 1:55 AM at NOAA tide stat
+ ion Popponesset Bay (Mashpee) (8447742). Predicted only: no water level 
+ sensor here\, so the chance comes from the NOAA gauge at Woods Hole. Che
+ ck the National Weather Service water level forecast for Woods Hole befo
+ re you go: https://water.noaa.gov/gauges/bzbm3 . Map flooding with the S
+ ea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-POPP-20270422@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270422T013700
+DTEND;TZID=America/New_York:20270422T033700
+SUMMARY:Highest tides of the month near Popponesset Bay (Mashpee) (17% ch
+ ance of flooding)
+DESCRIPTION:Predicted high tide 2.62 ft MLLW at 2:37 AM at NOAA tide stat
+ ion Popponesset Bay (Mashpee) (8447742). Predicted only: no water level 
+ sensor here\, so the chance comes from the NOAA gauge at Woods Hole. Che
+ ck the National Weather Service water level forecast for Woods Hole befo
+ re you go: https://water.noaa.gov/gauges/bzbm3 . Map flooding with the S
+ ea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-POPP-20270507@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270507T010400
+DTEND;TZID=America/New_York:20270507T030400
+SUMMARY:Amplified tide near Popponesset Bay (Mashpee) (21% chance of floo
+ ding)
+DESCRIPTION:Predicted high tide 2.65 ft MLLW at 2:04 AM at NOAA tide stat
+ ion Popponesset Bay (Mashpee) (8447742). Predicted only: no water level 
+ sensor here\, so the chance comes from the NOAA gauge at Woods Hole. Che
+ ck the National Weather Service water level forecast for Woods Hole befo
+ re you go: https://water.noaa.gov/gauges/bzbm3 . Map flooding with the S
+ ea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-POPP-20270508@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270508T014900
+DTEND;TZID=America/New_York:20270508T034900
+SUMMARY:Amplified tide near Popponesset Bay (Mashpee) (26% chance of floo
+ ding)
+DESCRIPTION:Predicted high tide 2.70 ft MLLW at 2:49 AM at NOAA tide stat
+ ion Popponesset Bay (Mashpee) (8447742). Predicted only: no water level 
+ sensor here\, so the chance comes from the NOAA gauge at Woods Hole. Che
+ ck the National Weather Service water level forecast for Woods Hole befo
+ re you go: https://water.noaa.gov/gauges/bzbm3 . Map flooding with the S
+ ea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-POPP-20270509@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270509T023800
+DTEND;TZID=America/New_York:20270509T043800
+SUMMARY:Amplified tide near Popponesset Bay (Mashpee) (29% chance of floo
+ ding)
+DESCRIPTION:Predicted high tide 2.71 ft MLLW at 3:38 AM at NOAA tide stat
+ ion Popponesset Bay (Mashpee) (8447742). Predicted only: no water level 
+ sensor here\, so the chance comes from the NOAA gauge at Woods Hole. Che
+ ck the National Weather Service water level forecast for Woods Hole befo
+ re you go: https://water.noaa.gov/gauges/bzbm3 . Map flooding with the S
+ ea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-POPP-20270510@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270510T032900
+DTEND;TZID=America/New_York:20270510T052900
+SUMMARY:Amplified tide near Popponesset Bay (Mashpee) (24% chance of floo
+ ding)
+DESCRIPTION:Predicted high tide 2.68 ft MLLW at 4:29 AM at NOAA tide stat
+ ion Popponesset Bay (Mashpee) (8447742). Predicted only: no water level 
+ sensor here\, so the chance comes from the NOAA gauge at Woods Hole. Che
+ ck the National Weather Service water level forecast for Woods Hole befo
+ re you go: https://water.noaa.gov/gauges/bzbm3 . Map flooding with the S
+ ea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-POPP-20270604@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270603T234900
+DTEND;TZID=America/New_York:20270604T014900
+SUMMARY:Amplified tide near Popponesset Bay (Mashpee) (22% chance of floo
+ ding)
+DESCRIPTION:Predicted high tide 2.66 ft MLLW at 12:49 AM at NOAA tide sta
+ tion Popponesset Bay (Mashpee) (8447742). Predicted only: no water level
+  sensor here\, so the chance comes from the NOAA gauge at Woods Hole. Ch
+ eck the National Weather Service water level forecast for Woods Hole bef
+ ore you go: https://water.noaa.gov/gauges/bzbm3 . Map flooding with the 
+ Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-POPP-20270605@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270605T003800
+DTEND;TZID=America/New_York:20270605T023800
+SUMMARY:Amplified tide near Popponesset Bay (Mashpee) (36% chance of floo
+ ding)
+DESCRIPTION:Predicted high tide 2.74 ft MLLW at 1:38 AM at NOAA tide stat
+ ion Popponesset Bay (Mashpee) (8447742). Predicted only: no water level 
+ sensor here\, so the chance comes from the NOAA gauge at Woods Hole. Che
+ ck the National Weather Service water level forecast for Woods Hole befo
+ re you go: https://water.noaa.gov/gauges/bzbm3 . Map flooding with the S
+ ea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-POPP-20270606@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270606T012900
+DTEND;TZID=America/New_York:20270606T032900
+SUMMARY:Amplified tide near Popponesset Bay (Mashpee) (47% chance of floo
+ ding)
+DESCRIPTION:Predicted high tide 2.79 ft MLLW at 2:29 AM at NOAA tide stat
+ ion Popponesset Bay (Mashpee) (8447742). Predicted only: no water level 
+ sensor here\, so the chance comes from the NOAA gauge at Woods Hole. Che
+ ck the National Weather Service water level forecast for Woods Hole befo
+ re you go: https://water.noaa.gov/gauges/bzbm3 . Map flooding with the S
+ ea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-POPP-20270607@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270607T022200
+DTEND;TZID=America/New_York:20270607T042200
+SUMMARY:Amplified tide near Popponesset Bay (Mashpee) (48% chance of floo
+ ding)
+DESCRIPTION:Predicted high tide 2.80 ft MLLW at 3:22 AM at NOAA tide stat
+ ion Popponesset Bay (Mashpee) (8447742). Predicted only: no water level 
+ sensor here\, so the chance comes from the NOAA gauge at Woods Hole. Che
+ ck the National Weather Service water level forecast for Woods Hole befo
+ re you go: https://water.noaa.gov/gauges/bzbm3 . Map flooding with the S
+ ea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-POPP-20270608@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270608T031700
+DTEND;TZID=America/New_York:20270608T051700
+SUMMARY:Amplified tide near Popponesset Bay (Mashpee) (40% chance of floo
+ ding)
+DESCRIPTION:Predicted high tide 2.76 ft MLLW at 4:17 AM at NOAA tide stat
+ ion Popponesset Bay (Mashpee) (8447742). Predicted only: no water level 
+ sensor here\, so the chance comes from the NOAA gauge at Woods Hole. Che
+ ck the National Weather Service water level forecast for Woods Hole befo
+ re you go: https://water.noaa.gov/gauges/bzbm3 . Map flooding with the S
+ ea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-POPP-20270609@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270609T041300
+DTEND;TZID=America/New_York:20270609T061300
+SUMMARY:Amplified tide near Popponesset Bay (Mashpee) (25% chance of floo
+ ding)
+DESCRIPTION:Predicted high tide 2.69 ft MLLW at 5:13 AM at NOAA tide stat
+ ion Popponesset Bay (Mashpee) (8447742). Predicted only: no water level 
+ sensor here\, so the chance comes from the NOAA gauge at Woods Hole. Che
+ ck the National Weather Service water level forecast for Woods Hole befo
+ re you go: https://water.noaa.gov/gauges/bzbm3 . Map flooding with the S
+ ea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-POPP-20270703@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270702T232400
+DTEND;TZID=America/New_York:20270703T012400
+SUMMARY:Amplified tide near Popponesset Bay (Mashpee) (26% chance of floo
+ ding)
+DESCRIPTION:Predicted high tide 2.70 ft MLLW at 12:24 AM at NOAA tide sta
+ tion Popponesset Bay (Mashpee) (8447742). Predicted only: no water level
+  sensor here\, so the chance comes from the NOAA gauge at Woods Hole. Ch
+ eck the National Weather Service water level forecast for Woods Hole bef
+ ore you go: https://water.noaa.gov/gauges/bzbm3 . Map flooding with the 
+ Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-POPP-20270704@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270704T001700
+DTEND;TZID=America/New_York:20270704T021700
+SUMMARY:Amplified tide near Popponesset Bay (Mashpee) (46% chance of floo
+ ding)
+DESCRIPTION:Predicted high tide 2.79 ft MLLW at 1:17 AM at NOAA tide stat
+ ion Popponesset Bay (Mashpee) (8447742). Predicted only: no water level 
+ sensor here\, so the chance comes from the NOAA gauge at Woods Hole. Che
+ ck the National Weather Service water level forecast for Woods Hole befo
+ re you go: https://water.noaa.gov/gauges/bzbm3 . Map flooding with the S
+ ea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-POPP-20270705@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270705T011200
+DTEND;TZID=America/New_York:20270705T031200
+SUMMARY:King tide near Popponesset Bay (Mashpee) (58% chance of flooding)
+DESCRIPTION:Predicted high tide 2.83 ft MLLW at 2:12 AM at NOAA tide stat
+ ion Popponesset Bay (Mashpee) (8447742). Predicted only: no water level 
+ sensor here\, so the chance comes from the NOAA gauge at Woods Hole. Che
+ ck the National Weather Service water level forecast for Woods Hole befo
+ re you go: https://water.noaa.gov/gauges/bzbm3 . Map flooding with the S
+ ea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-POPP-20270706@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270706T020800
+DTEND;TZID=America/New_York:20270706T040800
+SUMMARY:King tide near Popponesset Bay (Mashpee) (59% chance of flooding)
+DESCRIPTION:Predicted high tide 2.84 ft MLLW at 3:08 AM at NOAA tide stat
+ ion Popponesset Bay (Mashpee) (8447742). Predicted only: no water level 
+ sensor here\, so the chance comes from the NOAA gauge at Woods Hole. Che
+ ck the National Weather Service water level forecast for Woods Hole befo
+ re you go: https://water.noaa.gov/gauges/bzbm3 . Map flooding with the S
+ ea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-POPP-20270707@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270707T030300
+DTEND;TZID=America/New_York:20270707T050300
+SUMMARY:Amplified tide near Popponesset Bay (Mashpee) (49% chance of floo
+ ding)
+DESCRIPTION:Predicted high tide 2.80 ft MLLW at 4:03 AM at NOAA tide stat
+ ion Popponesset Bay (Mashpee) (8447742). Predicted only: no water level 
+ sensor here\, so the chance comes from the NOAA gauge at Woods Hole. Che
+ ck the National Weather Service water level forecast for Woods Hole befo
+ re you go: https://water.noaa.gov/gauges/bzbm3 . Map flooding with the S
+ ea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-POPP-20270708@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270708T035900
+DTEND;TZID=America/New_York:20270708T055900
+SUMMARY:Amplified tide near Popponesset Bay (Mashpee) (29% chance of floo
+ ding)
+DESCRIPTION:Predicted high tide 2.71 ft MLLW at 4:59 AM at NOAA tide stat
+ ion Popponesset Bay (Mashpee) (8447742). Predicted only: no water level 
+ sensor here\, so the chance comes from the NOAA gauge at Woods Hole. Che
+ ck the National Weather Service water level forecast for Woods Hole befo
+ re you go: https://water.noaa.gov/gauges/bzbm3 . Map flooding with the S
+ ea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-POPP-20270801@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270731T230500
+DTEND;TZID=America/New_York:20270801T010500
+SUMMARY:Amplified tide near Popponesset Bay (Mashpee) (25% chance of floo
+ ding)
+DESCRIPTION:Predicted high tide 2.69 ft MLLW at 12:05 AM at NOAA tide sta
+ tion Popponesset Bay (Mashpee) (8447742). Predicted only: no water level
+  sensor here\, so the chance comes from the NOAA gauge at Woods Hole. Ch
+ eck the National Weather Service water level forecast for Woods Hole bef
+ ore you go: https://water.noaa.gov/gauges/bzbm3 . Map flooding with the 
+ Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-POPP-20270802@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270802T000200
+DTEND;TZID=America/New_York:20270802T020200
+SUMMARY:Amplified tide near Popponesset Bay (Mashpee) (46% chance of floo
+ ding)
+DESCRIPTION:Predicted high tide 2.78 ft MLLW at 1:02 AM at NOAA tide stat
+ ion Popponesset Bay (Mashpee) (8447742). Predicted only: no water level 
+ sensor here\, so the chance comes from the NOAA gauge at Woods Hole. Che
+ ck the National Weather Service water level forecast for Woods Hole befo
+ re you go: https://water.noaa.gov/gauges/bzbm3 . Map flooding with the S
+ ea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-POPP-20270803@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270803T005700
+DTEND;TZID=America/New_York:20270803T025700
+SUMMARY:King tide near Popponesset Bay (Mashpee) (57% chance of flooding)
+DESCRIPTION:Predicted high tide 2.83 ft MLLW at 1:57 AM at NOAA tide stat
+ ion Popponesset Bay (Mashpee) (8447742). Predicted only: no water level 
+ sensor here\, so the chance comes from the NOAA gauge at Woods Hole. Che
+ ck the National Weather Service water level forecast for Woods Hole befo
+ re you go: https://water.noaa.gov/gauges/bzbm3 . Map flooding with the S
+ ea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-POPP-20270804@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270804T015200
+DTEND;TZID=America/New_York:20270804T035200
+SUMMARY:King tide near Popponesset Bay (Mashpee) (57% chance of flooding)
+DESCRIPTION:Predicted high tide 2.83 ft MLLW at 2:52 AM at NOAA tide stat
+ ion Popponesset Bay (Mashpee) (8447742). Predicted only: no water level 
+ sensor here\, so the chance comes from the NOAA gauge at Woods Hole. Che
+ ck the National Weather Service water level forecast for Woods Hole befo
+ re you go: https://water.noaa.gov/gauges/bzbm3 . Map flooding with the S
+ ea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-POPP-20270805@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270805T151900
+DTEND;TZID=America/New_York:20270805T171900
+SUMMARY:Amplified tide near Popponesset Bay (Mashpee) (45% chance of floo
+ ding)
+DESCRIPTION:Predicted high tide 2.65 ft MLLW at 4:19 PM at NOAA tide stat
+ ion Popponesset Bay (Mashpee) (8447742). Predicted only: no water level 
+ sensor here\, so the chance comes from the NOAA gauge at Woods Hole. Che
+ ck the National Weather Service water level forecast for Woods Hole befo
+ re you go: https://water.noaa.gov/gauges/bzbm3 . Map flooding with the S
+ ea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-POPP-20270806@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270806T161000
+DTEND;TZID=America/New_York:20270806T181000
+SUMMARY:Amplified tide near Popponesset Bay (Mashpee) (24% chance of floo
+ ding)
+DESCRIPTION:Predicted high tide 2.65 ft MLLW at 5:10 PM at NOAA tide stat
+ ion Popponesset Bay (Mashpee) (8447742). Predicted only: no water level 
+ sensor here\, so the chance comes from the NOAA gauge at Woods Hole. Che
+ ck the National Weather Service water level forecast for Woods Hole befo
+ re you go: https://water.noaa.gov/gauges/bzbm3 . Map flooding with the S
+ ea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-POPP-20270829@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270829T225000
+DTEND;TZID=America/New_York:20270830T005000
+SUMMARY:Amplified tide near Popponesset Bay (Mashpee) (21% chance of floo
+ ding)
+DESCRIPTION:Predicted high tide 2.66 ft MLLW at 11:50 PM at NOAA tide sta
+ tion Popponesset Bay (Mashpee) (8447742). Predicted only: no water level
+  sensor here\, so the chance comes from the NOAA gauge at Woods Hole. Ch
+ eck the National Weather Service water level forecast for Woods Hole bef
+ ore you go: https://water.noaa.gov/gauges/bzbm3 . Map flooding with the 
+ Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-POPP-20270831@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270830T234800
+DTEND;TZID=America/New_York:20270831T014800
+SUMMARY:Amplified tide near Popponesset Bay (Mashpee) (34% chance of floo
+ ding)
+DESCRIPTION:Predicted high tide 2.74 ft MLLW at 12:48 AM at NOAA tide sta
+ tion Popponesset Bay (Mashpee) (8447742). Predicted only: no water level
+  sensor here\, so the chance comes from the NOAA gauge at Woods Hole. Ch
+ eck the National Weather Service water level forecast for Woods Hole bef
+ ore you go: https://water.noaa.gov/gauges/bzbm3 . Map flooding with the 
+ Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-POPP-20270901@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270901T131300
+DTEND;TZID=America/New_York:20270901T151300
+SUMMARY:Amplified tide near Popponesset Bay (Mashpee) (45% chance of floo
+ ding)
+DESCRIPTION:Predicted high tide 2.65 ft MLLW at 2:13 PM at NOAA tide stat
+ ion Popponesset Bay (Mashpee) (8447742). Predicted only: no water level 
+ sensor here\, so the chance comes from the NOAA gauge at Woods Hole. Che
+ ck the National Weather Service water level forecast for Woods Hole befo
+ re you go: https://water.noaa.gov/gauges/bzbm3 . Map flooding with the S
+ ea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-POPP-20270902@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270902T140300
+DTEND;TZID=America/New_York:20270902T160300
+SUMMARY:Amplified tide near Popponesset Bay (Mashpee) (40% chance of floo
+ ding)
+DESCRIPTION:Predicted high tide 2.71 ft MLLW at 3:03 PM at NOAA tide stat
+ ion Popponesset Bay (Mashpee) (8447742). Predicted only: no water level 
+ sensor here\, so the chance comes from the NOAA gauge at Woods Hole. Che
+ ck the National Weather Service water level forecast for Woods Hole befo
+ re you go: https://water.noaa.gov/gauges/bzbm3 . Map flooding with the S
+ ea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-POPP-20270903@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270903T145200
+DTEND;TZID=America/New_York:20270903T165200
+SUMMARY:Amplified tide near Popponesset Bay (Mashpee) (31% chance of floo
+ ding)
+DESCRIPTION:Predicted high tide 2.72 ft MLLW at 3:52 PM at NOAA tide stat
+ ion Popponesset Bay (Mashpee) (8447742). Predicted only: no water level 
+ sensor here\, so the chance comes from the NOAA gauge at Woods Hole. Che
+ ck the National Weather Service water level forecast for Woods Hole befo
+ re you go: https://water.noaa.gov/gauges/bzbm3 . Map flooding with the S
+ ea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-POPP-20270904@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270904T154000
+DTEND;TZID=America/New_York:20270904T174000
+SUMMARY:Amplified tide near Popponesset Bay (Mashpee) (23% chance of floo
+ ding)
+DESCRIPTION:Predicted high tide 2.67 ft MLLW at 4:40 PM at NOAA tide stat
+ ion Popponesset Bay (Mashpee) (8447742). Predicted only: no water level 
+ sensor here\, so the chance comes from the NOAA gauge at Woods Hole. Che
+ ck the National Weather Service water level forecast for Woods Hole befo
+ re you go: https://water.noaa.gov/gauges/bzbm3 . Map flooding with the S
+ ea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-POPP-20270930@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270930T124900
+DTEND;TZID=America/New_York:20270930T144900
+SUMMARY:Amplified tide near Popponesset Bay (Mashpee) (31% chance of floo
+ ding)
+DESCRIPTION:Predicted high tide 2.72 ft MLLW at 1:49 PM at NOAA tide stat
+ ion Popponesset Bay (Mashpee) (8447742). Predicted only: no water level 
+ sensor here\, so the chance comes from the NOAA gauge at Woods Hole. Che
+ ck the National Weather Service water level forecast for Woods Hole befo
+ re you go: https://water.noaa.gov/gauges/bzbm3 . Map flooding with the S
+ ea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-POPP-20271001@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271001T133600
+DTEND;TZID=America/New_York:20271001T153600
+SUMMARY:Amplified tide near Popponesset Bay (Mashpee) (37% chance of floo
+ ding)
+DESCRIPTION:Predicted high tide 2.75 ft MLLW at 2:36 PM at NOAA tide stat
+ ion Popponesset Bay (Mashpee) (8447742). Predicted only: no water level 
+ sensor here\, so the chance comes from the NOAA gauge at Woods Hole. Che
+ ck the National Weather Service water level forecast for Woods Hole befo
+ re you go: https://water.noaa.gov/gauges/bzbm3 . Map flooding with the S
+ ea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-POPP-20271002@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271002T142300
+DTEND;TZID=America/New_York:20271002T162300
+SUMMARY:Amplified tide near Popponesset Bay (Mashpee) (31% chance of floo
+ ding)
+DESCRIPTION:Predicted high tide 2.72 ft MLLW at 3:23 PM at NOAA tide stat
+ ion Popponesset Bay (Mashpee) (8447742). Predicted only: no water level 
+ sensor here\, so the chance comes from the NOAA gauge at Woods Hole. Che
+ ck the National Weather Service water level forecast for Woods Hole befo
+ re you go: https://water.noaa.gov/gauges/bzbm3 . Map flooding with the S
+ ea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-POPP-20271003@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271003T151000
+DTEND;TZID=America/New_York:20271003T171000
+SUMMARY:Highest tides of the month near Popponesset Bay (Mashpee) (20% ch
+ ance of flooding)
+DESCRIPTION:Predicted high tide 2.65 ft MLLW at 4:10 PM at NOAA tide stat
+ ion Popponesset Bay (Mashpee) (8447742). Predicted only: no water level 
+ sensor here\, so the chance comes from the NOAA gauge at Woods Hole. Che
+ ck the National Weather Service water level forecast for Woods Hole befo
+ re you go: https://water.noaa.gov/gauges/bzbm3 . Map flooding with the S
+ ea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-POPP-20271028@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271028T114000
+DTEND;TZID=America/New_York:20271028T134000
+SUMMARY:Amplified tide near Popponesset Bay (Mashpee) (22% chance of floo
+ ding)
+DESCRIPTION:Predicted high tide 2.67 ft MLLW at 12:40 PM at NOAA tide sta
+ tion Popponesset Bay (Mashpee) (8447742). Predicted only: no water level
+  sensor here\, so the chance comes from the NOAA gauge at Woods Hole. Ch
+ eck the National Weather Service water level forecast for Woods Hole bef
+ ore you go: https://water.noaa.gov/gauges/bzbm3 . Map flooding with the 
+ Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-POPP-20271029@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271029T122700
+DTEND;TZID=America/New_York:20271029T142700
+SUMMARY:Amplified tide near Popponesset Bay (Mashpee) (29% chance of floo
+ ding)
+DESCRIPTION:Predicted high tide 2.71 ft MLLW at 1:27 PM at NOAA tide stat
+ ion Popponesset Bay (Mashpee) (8447742). Predicted only: no water level 
+ sensor here\, so the chance comes from the NOAA gauge at Woods Hole. Che
+ ck the National Weather Service water level forecast for Woods Hole befo
+ re you go: https://water.noaa.gov/gauges/bzbm3 . Map flooding with the S
+ ea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-POPP-20271030@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271030T131200
+DTEND;TZID=America/New_York:20271030T151200
+SUMMARY:Amplified tide near Popponesset Bay (Mashpee) (28% chance of floo
+ ding)
+DESCRIPTION:Predicted high tide 2.71 ft MLLW at 2:12 PM at NOAA tide stat
+ ion Popponesset Bay (Mashpee) (8447742). Predicted only: no water level 
+ sensor here\, so the chance comes from the NOAA gauge at Woods Hole. Che
+ ck the National Weather Service water level forecast for Woods Hole befo
+ re you go: https://water.noaa.gov/gauges/bzbm3 . Map flooding with the S
+ ea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-POPP-20271031@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271031T135700
+DTEND;TZID=America/New_York:20271031T155700
+SUMMARY:Amplified tide near Popponesset Bay (Mashpee) (22% chance of floo
+ ding)
+DESCRIPTION:Predicted high tide 2.66 ft MLLW at 2:57 PM at NOAA tide stat
+ ion Popponesset Bay (Mashpee) (8447742). Predicted only: no water level 
+ sensor here\, so the chance comes from the NOAA gauge at Woods Hole. Che
+ ck the National Weather Service water level forecast for Woods Hole befo
+ re you go: https://water.noaa.gov/gauges/bzbm3 . Map flooding with the S
+ ea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-POPP-20271115@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271115T122700
+DTEND;TZID=America/New_York:20271115T142700
+SUMMARY:Highest tides of the month near Popponesset Bay (Mashpee) (18% ch
+ ance of flooding)
+DESCRIPTION:Predicted high tide 2.63 ft MLLW at 1:27 PM at NOAA tide stat
+ ion Popponesset Bay (Mashpee) (8447742). Predicted only: no water level 
+ sensor here\, so the chance comes from the NOAA gauge at Woods Hole. Che
+ ck the National Weather Service water level forecast for Woods Hole befo
+ re you go: https://water.noaa.gov/gauges/bzbm3 . Map flooding with the S
+ ea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-POPP-20271116@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271116T131300
+DTEND;TZID=America/New_York:20271116T151300
+SUMMARY:Amplified tide near Popponesset Bay (Mashpee) (21% chance of floo
+ ding)
+DESCRIPTION:Predicted high tide 2.65 ft MLLW at 2:13 PM at NOAA tide stat
+ ion Popponesset Bay (Mashpee) (8447742). Predicted only: no water level 
+ sensor here\, so the chance comes from the NOAA gauge at Woods Hole. Che
+ ck the National Weather Service water level forecast for Woods Hole befo
+ re you go: https://water.noaa.gov/gauges/bzbm3 . Map flooding with the S
+ ea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-POPP-20271117@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271117T140200
+DTEND;TZID=America/New_York:20271117T160200
+SUMMARY:Highest tides of the month near Popponesset Bay (Mashpee) (19% ch
+ ance of flooding)
+DESCRIPTION:Predicted high tide 2.64 ft MLLW at 3:02 PM at NOAA tide stat
+ ion Popponesset Bay (Mashpee) (8447742). Predicted only: no water level 
+ sensor here\, so the chance comes from the NOAA gauge at Woods Hole. Che
+ ck the National Weather Service water level forecast for Woods Hole befo
+ re you go: https://water.noaa.gov/gauges/bzbm3 . Map flooding with the S
+ ea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-POPP-20271214@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271214T120500
+DTEND;TZID=America/New_York:20271214T140500
+SUMMARY:Amplified tide near Popponesset Bay (Mashpee) (26% chance of floo
+ ding)
+DESCRIPTION:Predicted high tide 2.70 ft MLLW at 1:05 PM at NOAA tide stat
+ ion Popponesset Bay (Mashpee) (8447742). Predicted only: no water level 
+ sensor here\, so the chance comes from the NOAA gauge at Woods Hole. Che
+ ck the National Weather Service water level forecast for Woods Hole befo
+ re you go: https://water.noaa.gov/gauges/bzbm3 . Map flooding with the S
+ ea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-POPP-20271215@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271215T125600
+DTEND;TZID=America/New_York:20271215T145600
+SUMMARY:Amplified tide near Popponesset Bay (Mashpee) (33% chance of floo
+ ding)
+DESCRIPTION:Predicted high tide 2.73 ft MLLW at 1:56 PM at NOAA tide stat
+ ion Popponesset Bay (Mashpee) (8447742). Predicted only: no water level 
+ sensor here\, so the chance comes from the NOAA gauge at Woods Hole. Che
+ ck the National Weather Service water level forecast for Woods Hole befo
+ re you go: https://water.noaa.gov/gauges/bzbm3 . Map flooding with the S
+ ea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-POPP-20271216@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271216T134800
+DTEND;TZID=America/New_York:20271216T154800
+SUMMARY:Amplified tide near Popponesset Bay (Mashpee) (30% chance of floo
+ ding)
+DESCRIPTION:Predicted high tide 2.71 ft MLLW at 2:48 PM at NOAA tide stat
+ ion Popponesset Bay (Mashpee) (8447742). Predicted only: no water level 
+ sensor here\, so the chance comes from the NOAA gauge at Woods Hole. Che
+ ck the National Weather Service water level forecast for Woods Hole befo
+ re you go: https://water.noaa.gov/gauges/bzbm3 . Map flooding with the S
+ ea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-POPP-20271217@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271217T144100
+DTEND;TZID=America/New_York:20271217T164100
+SUMMARY:Amplified tide near Popponesset Bay (Mashpee) (21% chance of floo
+ ding)
+DESCRIPTION:Predicted high tide 2.66 ft MLLW at 3:41 PM at NOAA tide stat
+ ion Popponesset Bay (Mashpee) (8447742). Predicted only: no water level 
+ sensor here\, so the chance comes from the NOAA gauge at Woods Hole. Che
+ ck the National Weather Service water level forecast for Woods Hole befo
+ re you go: https://water.noaa.gov/gauges/bzbm3 . Map flooding with the S
+ ea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,1314 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//VIMS CCRM//Massachusetts Tidal Flooding Calendar 2027//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:2027 high tides (MA) - Hull
+X-WR-TIMEZONE:America/New_York
+REFRESH-INTERVAL;VALUE=DURATION:P7D
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:ctk2027-ma-HULL-20270120@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270120T074000
+DTEND;TZID=America/New_York:20270120T094000
+SUMMARY:Amplified tide near Hull (42% chance of flooding)
+DESCRIPTION:Predicted high tide 10.49 ft MLLW at 8:40 AM at NOAA tide sta
+ tion Hull (8444351). Predicted only: no water level sensor here\, so the
+  chance comes from the NOAA gauge at Boston. Check the National Weather 
+ Service water level forecast for Boston before you go: https://water.noa
+ a.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise app for Catch 
+ the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-HULL-20270121@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270121T083800
+DTEND;TZID=America/New_York:20270121T103800
+SUMMARY:King tide near Hull (83% chance of flooding)
+DESCRIPTION:Predicted high tide 10.93 ft MLLW at 9:38 AM at NOAA tide sta
+ tion Hull (8444351). Predicted only: no water level sensor here\, so the
+  chance comes from the NOAA gauge at Boston. Check the National Weather 
+ Service water level forecast for Boston before you go: https://water.noa
+ a.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise app for Catch 
+ the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-HULL-20270122@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270122T093400
+DTEND;TZID=America/New_York:20270122T113400
+SUMMARY:King tide near Hull (95% chance of flooding)
+DESCRIPTION:Predicted high tide 11.23 ft MLLW at 10:34 AM at NOAA tide st
+ ation Hull (8444351). Predicted only: no water level sensor here\, so th
+ e chance comes from the NOAA gauge at Boston. Check the National Weather
+  Service water level forecast for Boston before you go: https://water.no
+ aa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise app for Catch
+  the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-HULL-20270123@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270123T102900
+DTEND;TZID=America/New_York:20270123T122900
+SUMMARY:King tide near Hull (97% chance of flooding)
+DESCRIPTION:Predicted high tide 11.34 ft MLLW at 11:29 AM at NOAA tide st
+ ation Hull (8444351). Predicted only: no water level sensor here\, so th
+ e chance comes from the NOAA gauge at Boston. Check the National Weather
+  Service water level forecast for Boston before you go: https://water.no
+ aa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise app for Catch
+  the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-HULL-20270124@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270124T112300
+DTEND;TZID=America/New_York:20270124T132300
+SUMMARY:King tide near Hull (95% chance of flooding)
+DESCRIPTION:Predicted high tide 11.22 ft MLLW at 12:23 PM at NOAA tide st
+ ation Hull (8444351). Predicted only: no water level sensor here\, so th
+ e chance comes from the NOAA gauge at Boston. Check the National Weather
+  Service water level forecast for Boston before you go: https://water.no
+ aa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise app for Catch
+  the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-HULL-20270125@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270125T121600
+DTEND;TZID=America/New_York:20270125T141600
+SUMMARY:King tide near Hull (80% chance of flooding)
+DESCRIPTION:Predicted high tide 10.88 ft MLLW at 1:16 PM at NOAA tide sta
+ tion Hull (8444351). Predicted only: no water level sensor here\, so the
+  chance comes from the NOAA gauge at Boston. Check the National Weather 
+ Service water level forecast for Boston before you go: https://water.noa
+ a.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise app for Catch 
+ the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-HULL-20270219@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270219T082700
+DTEND;TZID=America/New_York:20270219T102700
+SUMMARY:King tide near Hull (57% chance of flooding)
+DESCRIPTION:Predicted high tide 10.62 ft MLLW at 9:27 AM at NOAA tide sta
+ tion Hull (8444351). Predicted only: no water level sensor here\, so the
+  chance comes from the NOAA gauge at Boston. Check the National Weather 
+ Service water level forecast for Boston before you go: https://water.noa
+ a.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise app for Catch 
+ the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-HULL-20270220@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270220T092200
+DTEND;TZID=America/New_York:20270220T112200
+SUMMARY:King tide near Hull (83% chance of flooding)
+DESCRIPTION:Predicted high tide 10.93 ft MLLW at 10:22 AM at NOAA tide st
+ ation Hull (8444351). Predicted only: no water level sensor here\, so th
+ e chance comes from the NOAA gauge at Boston. Check the National Weather
+  Service water level forecast for Boston before you go: https://water.no
+ aa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise app for Catch
+  the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-HULL-20270221@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270221T101500
+DTEND;TZID=America/New_York:20270221T121500
+SUMMARY:King tide near Hull (89% chance of flooding)
+DESCRIPTION:Predicted high tide 11.02 ft MLLW at 11:15 AM at NOAA tide st
+ ation Hull (8444351). Predicted only: no water level sensor here\, so th
+ e chance comes from the NOAA gauge at Boston. Check the National Weather
+  Service water level forecast for Boston before you go: https://water.no
+ aa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise app for Catch
+  the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-HULL-20270222@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270222T110700
+DTEND;TZID=America/New_York:20270222T130700
+SUMMARY:King tide near Hull (81% chance of flooding)
+DESCRIPTION:Predicted high tide 10.89 ft MLLW at 12:07 PM at NOAA tide st
+ ation Hull (8444351). Predicted only: no water level sensor here\, so th
+ e chance comes from the NOAA gauge at Boston. Check the National Weather
+  Service water level forecast for Boston before you go: https://water.no
+ aa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise app for Catch
+  the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-HULL-20270223@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270223T115700
+DTEND;TZID=America/New_York:20270223T135700
+SUMMARY:King tide near Hull (49% chance of flooding)
+DESCRIPTION:Predicted high tide 10.55 ft MLLW at 12:57 PM at NOAA tide st
+ ation Hull (8444351). Predicted only: no water level sensor here\, so th
+ e chance comes from the NOAA gauge at Boston. Check the National Weather
+  Service water level forecast for Boston before you go: https://water.no
+ aa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise app for Catch
+  the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-HULL-20270224@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270224T002000
+DTEND;TZID=America/New_York:20270224T022000
+SUMMARY:Amplified tide near Hull (39% chance of flooding)
+DESCRIPTION:Predicted high tide 10.46 ft MLLW at 1:20 AM at NOAA tide sta
+ tion Hull (8444351). Predicted only: no water level sensor here\, so the
+  chance comes from the NOAA gauge at Boston. Check the National Weather 
+ Service water level forecast for Boston before you go: https://water.noa
+ a.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise app for Catch 
+ the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-HULL-20270321@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270321T101000
+DTEND;TZID=America/New_York:20270321T121000
+SUMMARY:Amplified tide near Hull (43% chance of flooding)
+DESCRIPTION:Predicted high tide 10.49 ft MLLW at 11:10 AM at NOAA tide st
+ ation Hull (8444351). Predicted only: no water level sensor here\, so th
+ e chance comes from the NOAA gauge at Boston. Check the National Weather
+  Service water level forecast for Boston before you go: https://water.no
+ aa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise app for Catch
+  the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-HULL-20270322@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270322T110000
+DTEND;TZID=America/New_York:20270322T130000
+SUMMARY:Amplified tide near Hull (47% chance of flooding)
+DESCRIPTION:Predicted high tide 10.54 ft MLLW at 12:00 PM at NOAA tide st
+ ation Hull (8444351). Predicted only: no water level sensor here\, so th
+ e chance comes from the NOAA gauge at Boston. Check the National Weather
+  Service water level forecast for Boston before you go: https://water.no
+ aa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise app for Catch
+  the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-HULL-20270323@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270322T232200
+DTEND;TZID=America/New_York:20270323T012200
+SUMMARY:King tide near Hull (56% chance of flooding)
+DESCRIPTION:Predicted high tide 10.61 ft MLLW at 12:22 AM at NOAA tide st
+ ation Hull (8444351). Predicted only: no water level sensor here\, so th
+ e chance comes from the NOAA gauge at Boston. Check the National Weather
+  Service water level forecast for Boston before you go: https://water.no
+ aa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise app for Catch
+  the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-HULL-20270324@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270324T000600
+DTEND;TZID=America/New_York:20270324T020600
+SUMMARY:King tide near Hull (61% chance of flooding)
+DESCRIPTION:Predicted high tide 10.66 ft MLLW at 1:06 AM at NOAA tide sta
+ tion Hull (8444351). Predicted only: no water level sensor here\, so the
+  chance comes from the NOAA gauge at Boston. Check the National Weather 
+ Service water level forecast for Boston before you go: https://water.noa
+ a.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise app for Catch 
+ the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-HULL-20270325@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270325T005000
+DTEND;TZID=America/New_York:20270325T025000
+SUMMARY:Amplified tide near Hull (44% chance of flooding)
+DESCRIPTION:Predicted high tide 10.51 ft MLLW at 1:50 AM at NOAA tide sta
+ tion Hull (8444351). Predicted only: no water level sensor here\, so the
+  chance comes from the NOAA gauge at Boston. Check the National Weather 
+ Service water level forecast for Boston before you go: https://water.noa
+ a.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise app for Catch 
+ the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-HULL-20270409@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270409T001700
+DTEND;TZID=America/New_York:20270409T021700
+SUMMARY:Amplified tide near Hull (33% chance of flooding)
+DESCRIPTION:Predicted high tide 10.39 ft MLLW at 1:17 AM at NOAA tide sta
+ tion Hull (8444351). Predicted only: no water level sensor here\, so the
+  chance comes from the NOAA gauge at Boston. Check the National Weather 
+ Service water level forecast for Boston before you go: https://water.noa
+ a.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise app for Catch 
+ the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-HULL-20270410@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270410T010000
+DTEND;TZID=America/New_York:20270410T030000
+SUMMARY:Amplified tide near Hull (40% chance of flooding)
+DESCRIPTION:Predicted high tide 10.47 ft MLLW at 2:00 AM at NOAA tide sta
+ tion Hull (8444351). Predicted only: no water level sensor here\, so the
+  chance comes from the NOAA gauge at Boston. Check the National Weather 
+ Service water level forecast for Boston before you go: https://water.noa
+ a.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise app for Catch 
+ the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-HULL-20270411@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270411T014600
+DTEND;TZID=America/New_York:20270411T034600
+SUMMARY:Amplified tide near Hull (34% chance of flooding)
+DESCRIPTION:Predicted high tide 10.41 ft MLLW at 2:46 AM at NOAA tide sta
+ tion Hull (8444351). Predicted only: no water level sensor here\, so the
+  chance comes from the NOAA gauge at Boston. Check the National Weather 
+ Service water level forecast for Boston before you go: https://water.noa
+ a.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise app for Catch 
+ the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-HULL-20270418@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270418T212700
+DTEND;TZID=America/New_York:20270418T232700
+SUMMARY:Highest tides of the month near Hull (18% chance of flooding)
+DESCRIPTION:Predicted high tide 10.20 ft MLLW at 10:27 PM at NOAA tide st
+ ation Hull (8444351). Predicted only: no water level sensor here\, so th
+ e chance comes from the NOAA gauge at Boston. Check the National Weather
+  Service water level forecast for Boston before you go: https://water.no
+ aa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise app for Catch
+  the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-HULL-20270419@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270419T221300
+DTEND;TZID=America/New_York:20270420T001300
+SUMMARY:Amplified tide near Hull (44% chance of flooding)
+DESCRIPTION:Predicted high tide 10.51 ft MLLW at 11:13 PM at NOAA tide st
+ ation Hull (8444351). Predicted only: no water level sensor here\, so th
+ e chance comes from the NOAA gauge at Boston. Check the National Weather
+  Service water level forecast for Boston before you go: https://water.no
+ aa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise app for Catch
+  the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-HULL-20270420@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270420T225700
+DTEND;TZID=America/New_York:20270421T005700
+SUMMARY:King tide near Hull (57% chance of flooding)
+DESCRIPTION:Predicted high tide 10.62 ft MLLW at 11:57 PM at NOAA tide st
+ ation Hull (8444351). Predicted only: no water level sensor here\, so th
+ e chance comes from the NOAA gauge at Boston. Check the National Weather
+  Service water level forecast for Boston before you go: https://water.no
+ aa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise app for Catch
+  the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-HULL-20270422@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270421T233900
+DTEND;TZID=America/New_York:20270422T013900
+SUMMARY:King tide near Hull (51% chance of flooding)
+DESCRIPTION:Predicted high tide 10.57 ft MLLW at 12:39 AM at NOAA tide st
+ ation Hull (8444351). Predicted only: no water level sensor here\, so th
+ e chance comes from the NOAA gauge at Boston. Check the National Weather
+  Service water level forecast for Boston before you go: https://water.no
+ aa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise app for Catch
+  the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-HULL-20270423@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270423T002100
+DTEND;TZID=America/New_York:20270423T022100
+SUMMARY:Amplified tide near Hull (32% chance of flooding)
+DESCRIPTION:Predicted high tide 10.38 ft MLLW at 1:21 AM at NOAA tide sta
+ tion Hull (8444351). Predicted only: no water level sensor here\, so the
+  chance comes from the NOAA gauge at Boston. Check the National Weather 
+ Service water level forecast for Boston before you go: https://water.noa
+ a.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise app for Catch 
+ the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-HULL-20270505@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270505T222300
+DTEND;TZID=America/New_York:20270506T002300
+SUMMARY:Amplified tide near Hull (34% chance of flooding)
+DESCRIPTION:Predicted high tide 10.41 ft MLLW at 11:23 PM at NOAA tide st
+ ation Hull (8444351). Predicted only: no water level sensor here\, so th
+ e chance comes from the NOAA gauge at Boston. Check the National Weather
+  Service water level forecast for Boston before you go: https://water.no
+ aa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise app for Catch
+  the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-HULL-20270507@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270506T230600
+DTEND;TZID=America/New_York:20270507T010600
+SUMMARY:King tide near Hull (68% chance of flooding)
+DESCRIPTION:Predicted high tide 10.73 ft MLLW at 12:06 AM at NOAA tide st
+ ation Hull (8444351). Predicted only: no water level sensor here\, so th
+ e chance comes from the NOAA gauge at Boston. Check the National Weather
+  Service water level forecast for Boston before you go: https://water.no
+ aa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise app for Catch
+  the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-HULL-20270508@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270507T235100
+DTEND;TZID=America/New_York:20270508T015100
+SUMMARY:King tide near Hull (83% chance of flooding)
+DESCRIPTION:Predicted high tide 10.92 ft MLLW at 12:51 AM at NOAA tide st
+ ation Hull (8444351). Predicted only: no water level sensor here\, so th
+ e chance comes from the NOAA gauge at Boston. Check the National Weather
+  Service water level forecast for Boston before you go: https://water.no
+ aa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise app for Catch
+  the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-HULL-20270509@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270509T004000
+DTEND;TZID=America/New_York:20270509T024000
+SUMMARY:King tide near Hull (85% chance of flooding)
+DESCRIPTION:Predicted high tide 10.96 ft MLLW at 1:40 AM at NOAA tide sta
+ tion Hull (8444351). Predicted only: no water level sensor here\, so the
+  chance comes from the NOAA gauge at Boston. Check the National Weather 
+ Service water level forecast for Boston before you go: https://water.noa
+ a.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise app for Catch 
+ the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-HULL-20270510@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270510T013100
+DTEND;TZID=America/New_York:20270510T033100
+SUMMARY:King tide near Hull (77% chance of flooding)
+DESCRIPTION:Predicted high tide 10.84 ft MLLW at 2:31 AM at NOAA tide sta
+ tion Hull (8444351). Predicted only: no water level sensor here\, so the
+  chance comes from the NOAA gauge at Boston. Check the National Weather 
+ Service water level forecast for Boston before you go: https://water.noa
+ a.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise app for Catch 
+ the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-HULL-20270511@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270511T022600
+DTEND;TZID=America/New_York:20270511T042600
+SUMMARY:King tide near Hull (52% chance of flooding)
+DESCRIPTION:Predicted high tide 10.58 ft MLLW at 3:26 AM at NOAA tide sta
+ tion Hull (8444351). Predicted only: no water level sensor here\, so the
+  chance comes from the NOAA gauge at Boston. Check the National Weather 
+ Service water level forecast for Boston before you go: https://water.noa
+ a.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise app for Catch 
+ the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-HULL-20270518@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270518T214900
+DTEND;TZID=America/New_York:20270518T234900
+SUMMARY:Amplified tide near Hull (33% chance of flooding)
+DESCRIPTION:Predicted high tide 10.39 ft MLLW at 10:49 PM at NOAA tide st
+ ation Hull (8444351). Predicted only: no water level sensor here\, so th
+ e chance comes from the NOAA gauge at Boston. Check the National Weather
+  Service water level forecast for Boston before you go: https://water.no
+ aa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise app for Catch
+  the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-HULL-20270519@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270519T223300
+DTEND;TZID=America/New_York:20270520T003300
+SUMMARY:Amplified tide near Hull (33% chance of flooding)
+DESCRIPTION:Predicted high tide 10.40 ft MLLW at 11:33 PM at NOAA tide st
+ ation Hull (8444351). Predicted only: no water level sensor here\, so th
+ e chance comes from the NOAA gauge at Boston. Check the National Weather
+  Service water level forecast for Boston before you go: https://water.no
+ aa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise app for Catch
+  the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-HULL-20270603@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270603T215100
+DTEND;TZID=America/New_York:20270603T235100
+SUMMARY:King tide near Hull (71% chance of flooding)
+DESCRIPTION:Predicted high tide 10.76 ft MLLW at 10:51 PM at NOAA tide st
+ ation Hull (8444351). Predicted only: no water level sensor here\, so th
+ e chance comes from the NOAA gauge at Boston. Check the National Weather
+  Service water level forecast for Boston before you go: https://water.no
+ aa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise app for Catch
+  the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-HULL-20270604@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270604T224000
+DTEND;TZID=America/New_York:20270605T004000
+SUMMARY:King tide near Hull (92% chance of flooding)
+DESCRIPTION:Predicted high tide 11.09 ft MLLW at 11:40 PM at NOAA tide st
+ ation Hull (8444351). Predicted only: no water level sensor here\, so th
+ e chance comes from the NOAA gauge at Boston. Check the National Weather
+  Service water level forecast for Boston before you go: https://water.no
+ aa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise app for Catch
+  the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-HULL-20270606@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270605T233100
+DTEND;TZID=America/New_York:20270606T013100
+SUMMARY:King tide near Hull (96% chance of flooding)
+DESCRIPTION:Predicted high tide 11.28 ft MLLW at 12:31 AM at NOAA tide st
+ ation Hull (8444351). Predicted only: no water level sensor here\, so th
+ e chance comes from the NOAA gauge at Boston. Check the National Weather
+  Service water level forecast for Boston before you go: https://water.no
+ aa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise app for Catch
+  the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-HULL-20270607@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270607T002400
+DTEND;TZID=America/New_York:20270607T022400
+SUMMARY:King tide near Hull (96% chance of flooding)
+DESCRIPTION:Predicted high tide 11.30 ft MLLW at 1:24 AM at NOAA tide sta
+ tion Hull (8444351). Predicted only: no water level sensor here\, so the
+  chance comes from the NOAA gauge at Boston. Check the National Weather 
+ Service water level forecast for Boston before you go: https://water.noa
+ a.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise app for Catch 
+ the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-HULL-20270608@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270608T011900
+DTEND;TZID=America/New_York:20270608T031900
+SUMMARY:King tide near Hull (94% chance of flooding)
+DESCRIPTION:Predicted high tide 11.16 ft MLLW at 2:19 AM at NOAA tide sta
+ tion Hull (8444351). Predicted only: no water level sensor here\, so the
+  chance comes from the NOAA gauge at Boston. Check the National Weather 
+ Service water level forecast for Boston before you go: https://water.noa
+ a.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise app for Catch 
+ the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-HULL-20270609@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270609T021500
+DTEND;TZID=America/New_York:20270609T041500
+SUMMARY:King tide near Hull (79% chance of flooding)
+DESCRIPTION:Predicted high tide 10.86 ft MLLW at 3:15 AM at NOAA tide sta
+ tion Hull (8444351). Predicted only: no water level sensor here\, so the
+  chance comes from the NOAA gauge at Boston. Check the National Weather 
+ Service water level forecast for Boston before you go: https://water.noa
+ a.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise app for Catch 
+ the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-HULL-20270610@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270610T031400
+DTEND;TZID=America/New_York:20270610T051400
+SUMMARY:Amplified tide near Hull (36% chance of flooding)
+DESCRIPTION:Predicted high tide 10.43 ft MLLW at 4:14 AM at NOAA tide sta
+ tion Hull (8444351). Predicted only: no water level sensor here\, so the
+  chance comes from the NOAA gauge at Boston. Check the National Weather 
+ Service water level forecast for Boston before you go: https://water.noa
+ a.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise app for Catch 
+ the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-HULL-20270701@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270701T203200
+DTEND;TZID=America/New_York:20270701T223200
+SUMMARY:Amplified tide near Hull (41% chance of flooding)
+DESCRIPTION:Predicted high tide 10.47 ft MLLW at 9:32 PM at NOAA tide sta
+ tion Hull (8444351). Predicted only: no water level sensor here\, so the
+  chance comes from the NOAA gauge at Boston. Check the National Weather 
+ Service water level forecast for Boston before you go: https://water.noa
+ a.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise app for Catch 
+ the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-HULL-20270702@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270702T212600
+DTEND;TZID=America/New_York:20270702T232600
+SUMMARY:King tide near Hull (82% chance of flooding)
+DESCRIPTION:Predicted high tide 10.91 ft MLLW at 10:26 PM at NOAA tide st
+ ation Hull (8444351). Predicted only: no water level sensor here\, so th
+ e chance comes from the NOAA gauge at Boston. Check the National Weather
+  Service water level forecast for Boston before you go: https://water.no
+ aa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise app for Catch
+  the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-HULL-20270703@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270703T221900
+DTEND;TZID=America/New_York:20270704T001900
+SUMMARY:King tide near Hull (96% chance of flooding)
+DESCRIPTION:Predicted high tide 11.26 ft MLLW at 11:19 PM at NOAA tide st
+ ation Hull (8444351). Predicted only: no water level sensor here\, so th
+ e chance comes from the NOAA gauge at Boston. Check the National Weather
+  Service water level forecast for Boston before you go: https://water.no
+ aa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise app for Catch
+  the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-HULL-20270705@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270704T231400
+DTEND;TZID=America/New_York:20270705T011400
+SUMMARY:King tide near Hull (98% chance of flooding)
+DESCRIPTION:Predicted high tide 11.46 ft MLLW at 12:14 AM at NOAA tide st
+ ation Hull (8444351). Predicted only: no water level sensor here\, so th
+ e chance comes from the NOAA gauge at Boston. Check the National Weather
+  Service water level forecast for Boston before you go: https://water.no
+ aa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise app for Catch
+  the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-HULL-20270706@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270706T001000
+DTEND;TZID=America/New_York:20270706T021000
+SUMMARY:King tide near Hull (98% chance of flooding)
+DESCRIPTION:Predicted high tide 11.48 ft MLLW at 1:10 AM at NOAA tide sta
+ tion Hull (8444351). Predicted only: no water level sensor here\, so the
+  chance comes from the NOAA gauge at Boston. Check the National Weather 
+ Service water level forecast for Boston before you go: https://water.noa
+ a.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise app for Catch 
+ the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-HULL-20270707@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270707T010500
+DTEND;TZID=America/New_York:20270707T030500
+SUMMARY:King tide near Hull (97% chance of flooding)
+DESCRIPTION:Predicted high tide 11.31 ft MLLW at 2:05 AM at NOAA tide sta
+ tion Hull (8444351). Predicted only: no water level sensor here\, so the
+  chance comes from the NOAA gauge at Boston. Check the National Weather 
+ Service water level forecast for Boston before you go: https://water.noa
+ a.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise app for Catch 
+ the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-HULL-20270708@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270708T020100
+DTEND;TZID=America/New_York:20270708T040100
+SUMMARY:King tide near Hull (85% chance of flooding)
+DESCRIPTION:Predicted high tide 10.96 ft MLLW at 3:01 AM at NOAA tide sta
+ tion Hull (8444351). Predicted only: no water level sensor here\, so the
+  chance comes from the NOAA gauge at Boston. Check the National Weather 
+ Service water level forecast for Boston before you go: https://water.noa
+ a.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise app for Catch 
+ the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-HULL-20270709@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270709T025800
+DTEND;TZID=America/New_York:20270709T045800
+SUMMARY:Amplified tide near Hull (37% chance of flooding)
+DESCRIPTION:Predicted high tide 10.44 ft MLLW at 3:58 AM at NOAA tide sta
+ tion Hull (8444351). Predicted only: no water level sensor here\, so the
+  chance comes from the NOAA gauge at Boston. Check the National Weather 
+ Service water level forecast for Boston before you go: https://water.noa
+ a.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise app for Catch 
+ the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-HULL-20270730@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270730T200800
+DTEND;TZID=America/New_York:20270730T220800
+SUMMARY:Amplified tide near Hull (39% chance of flooding)
+DESCRIPTION:Predicted high tide 10.46 ft MLLW at 9:08 PM at NOAA tide sta
+ tion Hull (8444351). Predicted only: no water level sensor here\, so the
+  chance comes from the NOAA gauge at Boston. Check the National Weather 
+ Service water level forecast for Boston before you go: https://water.noa
+ a.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise app for Catch 
+ the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-HULL-20270731@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270731T210700
+DTEND;TZID=America/New_York:20270731T230700
+SUMMARY:King tide near Hull (81% chance of flooding)
+DESCRIPTION:Predicted high tide 10.89 ft MLLW at 10:07 PM at NOAA tide st
+ ation Hull (8444351). Predicted only: no water level sensor here\, so th
+ e chance comes from the NOAA gauge at Boston. Check the National Weather
+  Service water level forecast for Boston before you go: https://water.no
+ aa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise app for Catch
+  the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-HULL-20270801@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270801T220400
+DTEND;TZID=America/New_York:20270802T000400
+SUMMARY:King tide near Hull (96% chance of flooding)
+DESCRIPTION:Predicted high tide 11.25 ft MLLW at 11:04 PM at NOAA tide st
+ ation Hull (8444351). Predicted only: no water level sensor here\, so th
+ e chance comes from the NOAA gauge at Boston. Check the National Weather
+  Service water level forecast for Boston before you go: https://water.no
+ aa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise app for Catch
+  the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-HULL-20270802@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270802T225900
+DTEND;TZID=America/New_York:20270803T005900
+SUMMARY:King tide near Hull (98% chance of flooding)
+DESCRIPTION:Predicted high tide 11.45 ft MLLW at 11:59 PM at NOAA tide st
+ ation Hull (8444351). Predicted only: no water level sensor here\, so th
+ e chance comes from the NOAA gauge at Boston. Check the National Weather
+  Service water level forecast for Boston before you go: https://water.no
+ aa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise app for Catch
+  the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-HULL-20270804@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270803T235400
+DTEND;TZID=America/New_York:20270804T015400
+SUMMARY:King tide near Hull (98% chance of flooding)
+DESCRIPTION:Predicted high tide 11.45 ft MLLW at 12:54 AM at NOAA tide st
+ ation Hull (8444351). Predicted only: no water level sensor here\, so th
+ e chance comes from the NOAA gauge at Boston. Check the National Weather
+  Service water level forecast for Boston before you go: https://water.no
+ aa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise app for Catch
+  the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-HULL-20270805@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270805T004900
+DTEND;TZID=America/New_York:20270805T024900
+SUMMARY:King tide near Hull (95% chance of flooding)
+DESCRIPTION:Predicted high tide 11.23 ft MLLW at 1:49 AM at NOAA tide sta
+ tion Hull (8444351). Predicted only: no water level sensor here\, so the
+  chance comes from the NOAA gauge at Boston. Check the National Weather 
+ Service water level forecast for Boston before you go: https://water.noa
+ a.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise app for Catch 
+ the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-HULL-20270806@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270806T141200
+DTEND;TZID=America/New_York:20270806T161200
+SUMMARY:King tide near Hull (76% chance of flooding)
+DESCRIPTION:Predicted high tide 10.69 ft MLLW at 3:12 PM at NOAA tide sta
+ tion Hull (8444351). Predicted only: no water level sensor here\, so the
+  chance comes from the NOAA gauge at Boston. Check the National Weather 
+ Service water level forecast for Boston before you go: https://water.noa
+ a.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise app for Catch 
+ the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-HULL-20270807@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270807T150400
+DTEND;TZID=America/New_York:20270807T170400
+SUMMARY:Amplified tide near Hull (42% chance of flooding)
+DESCRIPTION:Predicted high tide 10.48 ft MLLW at 4:04 PM at NOAA tide sta
+ tion Hull (8444351). Predicted only: no water level sensor here\, so the
+  chance comes from the NOAA gauge at Boston. Check the National Weather 
+ Service water level forecast for Boston before you go: https://water.noa
+ a.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise app for Catch 
+ the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-HULL-20270829@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270829T205200
+DTEND;TZID=America/New_York:20270829T225200
+SUMMARY:King tide near Hull (69% chance of flooding)
+DESCRIPTION:Predicted high tide 10.73 ft MLLW at 9:52 PM at NOAA tide sta
+ tion Hull (8444351). Predicted only: no water level sensor here\, so the
+  chance comes from the NOAA gauge at Boston. Check the National Weather 
+ Service water level forecast for Boston before you go: https://water.noa
+ a.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise app for Catch 
+ the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-HULL-20270830@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270830T215000
+DTEND;TZID=America/New_York:20270830T235000
+SUMMARY:King tide near Hull (91% chance of flooding)
+DESCRIPTION:Predicted high tide 11.06 ft MLLW at 10:50 PM at NOAA tide st
+ ation Hull (8444351). Predicted only: no water level sensor here\, so th
+ e chance comes from the NOAA gauge at Boston. Check the National Weather
+  Service water level forecast for Boston before you go: https://water.no
+ aa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise app for Catch
+  the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-HULL-20270831@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270831T224400
+DTEND;TZID=America/New_York:20270901T004400
+SUMMARY:King tide near Hull (95% chance of flooding)
+DESCRIPTION:Predicted high tide 11.22 ft MLLW at 11:44 PM at NOAA tide st
+ ation Hull (8444351). Predicted only: no water level sensor here\, so th
+ e chance comes from the NOAA gauge at Boston. Check the National Weather
+  Service water level forecast for Boston before you go: https://water.no
+ aa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise app for Catch
+  the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-HULL-20270901@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270901T111500
+DTEND;TZID=America/New_York:20270901T131500
+SUMMARY:King tide near Hull (66% chance of flooding)
+DESCRIPTION:Predicted high tide 10.71 ft MLLW at 12:15 PM at NOAA tide st
+ ation Hull (8444351). Predicted only: no water level sensor here\, so th
+ e chance comes from the NOAA gauge at Boston. Check the National Weather
+  Service water level forecast for Boston before you go: https://water.no
+ aa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise app for Catch
+  the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-HULL-20270902@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270901T233800
+DTEND;TZID=America/New_York:20270902T013800
+SUMMARY:King tide near Hull (94% chance of flooding)
+DESCRIPTION:Predicted high tide 11.17 ft MLLW at 12:38 AM at NOAA tide st
+ ation Hull (8444351). Predicted only: no water level sensor here\, so th
+ e chance comes from the NOAA gauge at Boston. Check the National Weather
+  Service water level forecast for Boston before you go: https://water.no
+ aa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise app for Catch
+  the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-HULL-20270903@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270903T125400
+DTEND;TZID=America/New_York:20270903T145400
+SUMMARY:King tide near Hull (87% chance of flooding)
+DESCRIPTION:Predicted high tide 10.99 ft MLLW at 1:54 PM at NOAA tide sta
+ tion Hull (8444351). Predicted only: no water level sensor here\, so the
+  chance comes from the NOAA gauge at Boston. Check the National Weather 
+ Service water level forecast for Boston before you go: https://water.noa
+ a.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise app for Catch 
+ the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-HULL-20270904@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270904T134200
+DTEND;TZID=America/New_York:20270904T154200
+SUMMARY:King tide near Hull (74% chance of flooding)
+DESCRIPTION:Predicted high tide 10.80 ft MLLW at 2:42 PM at NOAA tide sta
+ tion Hull (8444351). Predicted only: no water level sensor here\, so the
+  chance comes from the NOAA gauge at Boston. Check the National Weather 
+ Service water level forecast for Boston before you go: https://water.noa
+ a.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise app for Catch 
+ the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-HULL-20270905@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270905T143100
+DTEND;TZID=America/New_York:20270905T163100
+SUMMARY:Amplified tide near Hull (37% chance of flooding)
+DESCRIPTION:Predicted high tide 10.44 ft MLLW at 3:31 PM at NOAA tide sta
+ tion Hull (8444351). Predicted only: no water level sensor here\, so the
+  chance comes from the NOAA gauge at Boston. Check the National Weather 
+ Service water level forecast for Boston before you go: https://water.noa
+ a.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise app for Catch 
+ the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-HULL-20270927@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270927T203900
+DTEND;TZID=America/New_York:20270927T223900
+SUMMARY:Amplified tide near Hull (35% chance of flooding)
+DESCRIPTION:Predicted high tide 10.42 ft MLLW at 9:39 PM at NOAA tide sta
+ tion Hull (8444351). Predicted only: no water level sensor here\, so the
+  chance comes from the NOAA gauge at Boston. Check the National Weather 
+ Service water level forecast for Boston before you go: https://water.noa
+ a.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise app for Catch 
+ the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-HULL-20270928@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270928T213600
+DTEND;TZID=America/New_York:20270928T233600
+SUMMARY:King tide near Hull (61% chance of flooding)
+DESCRIPTION:Predicted high tide 10.66 ft MLLW at 10:36 PM at NOAA tide st
+ ation Hull (8444351). Predicted only: no water level sensor here\, so th
+ e chance comes from the NOAA gauge at Boston. Check the National Weather
+  Service water level forecast for Boston before you go: https://water.no
+ aa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise app for Catch
+  the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-HULL-20270929@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270929T100300
+DTEND;TZID=America/New_York:20270929T120300
+SUMMARY:King tide near Hull (70% chance of flooding)
+DESCRIPTION:Predicted high tide 10.66 ft MLLW at 11:03 AM at NOAA tide st
+ ation Hull (8444351). Predicted only: no water level sensor here\, so th
+ e chance comes from the NOAA gauge at Boston. Check the National Weather
+  Service water level forecast for Boston before you go: https://water.no
+ aa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise app for Catch
+  the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-HULL-20270930@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270930T105100
+DTEND;TZID=America/New_York:20270930T125100
+SUMMARY:King tide near Hull (88% chance of flooding)
+DESCRIPTION:Predicted high tide 11.00 ft MLLW at 11:51 AM at NOAA tide st
+ ation Hull (8444351). Predicted only: no water level sensor here\, so th
+ e chance comes from the NOAA gauge at Boston. Check the National Weather
+  Service water level forecast for Boston before you go: https://water.no
+ aa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise app for Catch
+  the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-HULL-20271001@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271001T113800
+DTEND;TZID=America/New_York:20271001T133800
+SUMMARY:King tide near Hull (93% chance of flooding)
+DESCRIPTION:Predicted high tide 11.11 ft MLLW at 12:38 PM at NOAA tide st
+ ation Hull (8444351). Predicted only: no water level sensor here\, so th
+ e chance comes from the NOAA gauge at Boston. Check the National Weather
+  Service water level forecast for Boston before you go: https://water.no
+ aa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise app for Catch
+  the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-HULL-20271002@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271002T122500
+DTEND;TZID=America/New_York:20271002T142500
+SUMMARY:King tide near Hull (88% chance of flooding)
+DESCRIPTION:Predicted high tide 11.00 ft MLLW at 1:25 PM at NOAA tide sta
+ tion Hull (8444351). Predicted only: no water level sensor here\, so the
+  chance comes from the NOAA gauge at Boston. Check the National Weather 
+ Service water level forecast for Boston before you go: https://water.noa
+ a.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise app for Catch 
+ the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-HULL-20271003@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271003T131200
+DTEND;TZID=America/New_York:20271003T151200
+SUMMARY:King tide near Hull (65% chance of flooding)
+DESCRIPTION:Predicted high tide 10.70 ft MLLW at 2:12 PM at NOAA tide sta
+ tion Hull (8444351). Predicted only: no water level sensor here\, so the
+  chance comes from the NOAA gauge at Boston. Check the National Weather 
+ Service water level forecast for Boston before you go: https://water.noa
+ a.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise app for Catch 
+ the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-HULL-20271027@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271027T085300
+DTEND;TZID=America/New_York:20271027T105300
+SUMMARY:Amplified tide near Hull (34% chance of flooding)
+DESCRIPTION:Predicted high tide 10.40 ft MLLW at 9:53 AM at NOAA tide sta
+ tion Hull (8444351). Predicted only: no water level sensor here\, so the
+  chance comes from the NOAA gauge at Boston. Check the National Weather 
+ Service water level forecast for Boston before you go: https://water.noa
+ a.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise app for Catch 
+ the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-HULL-20271028@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271028T094200
+DTEND;TZID=America/New_York:20271028T114200
+SUMMARY:King tide near Hull (73% chance of flooding)
+DESCRIPTION:Predicted high tide 10.78 ft MLLW at 10:42 AM at NOAA tide st
+ ation Hull (8444351). Predicted only: no water level sensor here\, so th
+ e chance comes from the NOAA gauge at Boston. Check the National Weather
+  Service water level forecast for Boston before you go: https://water.no
+ aa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise app for Catch
+  the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-HULL-20271029@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271029T102900
+DTEND;TZID=America/New_York:20271029T122900
+SUMMARY:King tide near Hull (86% chance of flooding)
+DESCRIPTION:Predicted high tide 10.96 ft MLLW at 11:29 AM at NOAA tide st
+ ation Hull (8444351). Predicted only: no water level sensor here\, so th
+ e chance comes from the NOAA gauge at Boston. Check the National Weather
+  Service water level forecast for Boston before you go: https://water.no
+ aa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise app for Catch
+  the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-HULL-20271030@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271030T111400
+DTEND;TZID=America/New_York:20271030T131400
+SUMMARY:King tide near Hull (84% chance of flooding)
+DESCRIPTION:Predicted high tide 10.94 ft MLLW at 12:14 PM at NOAA tide st
+ ation Hull (8444351). Predicted only: no water level sensor here\, so th
+ e chance comes from the NOAA gauge at Boston. Check the National Weather
+  Service water level forecast for Boston before you go: https://water.no
+ aa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise app for Catch
+  the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-HULL-20271031@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271031T115900
+DTEND;TZID=America/New_York:20271031T135900
+SUMMARY:King tide near Hull (70% chance of flooding)
+DESCRIPTION:Predicted high tide 10.75 ft MLLW at 12:59 PM at NOAA tide st
+ ation Hull (8444351). Predicted only: no water level sensor here\, so th
+ e chance comes from the NOAA gauge at Boston. Check the National Weather
+  Service water level forecast for Boston before you go: https://water.no
+ aa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise app for Catch
+  the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-HULL-20271101@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271101T124400
+DTEND;TZID=America/New_York:20271101T144400
+SUMMARY:Amplified tide near Hull (37% chance of flooding)
+DESCRIPTION:Predicted high tide 10.44 ft MLLW at 1:44 PM at NOAA tide sta
+ tion Hull (8444351). Predicted only: no water level sensor here\, so the
+  chance comes from the NOAA gauge at Boston. Check the National Weather 
+ Service water level forecast for Boston before you go: https://water.noa
+ a.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise app for Catch 
+ the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-HULL-20271114@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271114T094600
+DTEND;TZID=America/New_York:20271114T114600
+SUMMARY:Amplified tide near Hull (40% chance of flooding)
+DESCRIPTION:Predicted high tide 10.46 ft MLLW at 10:46 AM at NOAA tide st
+ ation Hull (8444351). Predicted only: no water level sensor here\, so th
+ e chance comes from the NOAA gauge at Boston. Check the National Weather
+  Service water level forecast for Boston before you go: https://water.no
+ aa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise app for Catch
+  the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-HULL-20271115@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271115T102900
+DTEND;TZID=America/New_York:20271115T122900
+SUMMARY:King tide near Hull (60% chance of flooding)
+DESCRIPTION:Predicted high tide 10.65 ft MLLW at 11:29 AM at NOAA tide st
+ ation Hull (8444351). Predicted only: no water level sensor here\, so th
+ e chance comes from the NOAA gauge at Boston. Check the National Weather
+  Service water level forecast for Boston before you go: https://water.no
+ aa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise app for Catch
+  the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-HULL-20271116@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271116T111500
+DTEND;TZID=America/New_York:20271116T131500
+SUMMARY:King tide near Hull (68% chance of flooding)
+DESCRIPTION:Predicted high tide 10.72 ft MLLW at 12:15 PM at NOAA tide st
+ ation Hull (8444351). Predicted only: no water level sensor here\, so th
+ e chance comes from the NOAA gauge at Boston. Check the National Weather
+  Service water level forecast for Boston before you go: https://water.no
+ aa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise app for Catch
+  the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-HULL-20271117@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271117T120400
+DTEND;TZID=America/New_York:20271117T140400
+SUMMARY:King tide near Hull (62% chance of flooding)
+DESCRIPTION:Predicted high tide 10.67 ft MLLW at 1:04 PM at NOAA tide sta
+ tion Hull (8444351). Predicted only: no water level sensor here\, so the
+  chance comes from the NOAA gauge at Boston. Check the National Weather 
+ Service water level forecast for Boston before you go: https://water.noa
+ a.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise app for Catch 
+ the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-HULL-20271118@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271118T125600
+DTEND;TZID=America/New_York:20271118T145600
+SUMMARY:Amplified tide near Hull (43% chance of flooding)
+DESCRIPTION:Predicted high tide 10.49 ft MLLW at 1:56 PM at NOAA tide sta
+ tion Hull (8444351). Predicted only: no water level sensor here\, so the
+  chance comes from the NOAA gauge at Boston. Check the National Weather 
+ Service water level forecast for Boston before you go: https://water.noa
+ a.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise app for Catch 
+ the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-HULL-20271126@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271126T082300
+DTEND;TZID=America/New_York:20271126T102300
+SUMMARY:Amplified tide near Hull (45% chance of flooding)
+DESCRIPTION:Predicted high tide 10.51 ft MLLW at 9:23 AM at NOAA tide sta
+ tion Hull (8444351). Predicted only: no water level sensor here\, so the
+  chance comes from the NOAA gauge at Boston. Check the National Weather 
+ Service water level forecast for Boston before you go: https://water.noa
+ a.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise app for Catch 
+ the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-HULL-20271127@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271127T090900
+DTEND;TZID=America/New_York:20271127T110900
+SUMMARY:King tide near Hull (52% chance of flooding)
+DESCRIPTION:Predicted high tide 10.58 ft MLLW at 10:09 AM at NOAA tide st
+ ation Hull (8444351). Predicted only: no water level sensor here\, so th
+ e chance comes from the NOAA gauge at Boston. Check the National Weather
+  Service water level forecast for Boston before you go: https://water.no
+ aa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise app for Catch
+  the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-HULL-20271128@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271128T095400
+DTEND;TZID=America/New_York:20271128T115400
+SUMMARY:Amplified tide near Hull (45% chance of flooding)
+DESCRIPTION:Predicted high tide 10.52 ft MLLW at 10:54 AM at NOAA tide st
+ ation Hull (8444351). Predicted only: no water level sensor here\, so th
+ e chance comes from the NOAA gauge at Boston. Check the National Weather
+  Service water level forecast for Boston before you go: https://water.no
+ aa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise app for Catch
+  the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-HULL-20271129@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271129T103800
+DTEND;TZID=America/New_York:20271129T123800
+SUMMARY:Amplified tide near Hull (29% chance of flooding)
+DESCRIPTION:Predicted high tide 10.36 ft MLLW at 11:38 AM at NOAA tide st
+ ation Hull (8444351). Predicted only: no water level sensor here\, so th
+ e chance comes from the NOAA gauge at Boston. Check the National Weather
+  Service water level forecast for Boston before you go: https://water.no
+ aa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise app for Catch
+  the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-HULL-20271213@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271213T092000
+DTEND;TZID=America/New_York:20271213T112000
+SUMMARY:King tide near Hull (59% chance of flooding)
+DESCRIPTION:Predicted high tide 10.64 ft MLLW at 10:20 AM at NOAA tide st
+ ation Hull (8444351). Predicted only: no water level sensor here\, so th
+ e chance comes from the NOAA gauge at Boston. Check the National Weather
+  Service water level forecast for Boston before you go: https://water.no
+ aa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise app for Catch
+  the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-HULL-20271214@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271214T100700
+DTEND;TZID=America/New_York:20271214T120700
+SUMMARY:King tide near Hull (82% chance of flooding)
+DESCRIPTION:Predicted high tide 10.91 ft MLLW at 11:07 AM at NOAA tide st
+ ation Hull (8444351). Predicted only: no water level sensor here\, so th
+ e chance comes from the NOAA gauge at Boston. Check the National Weather
+  Service water level forecast for Boston before you go: https://water.no
+ aa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise app for Catch
+  the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-HULL-20271215@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271215T105800
+DTEND;TZID=America/New_York:20271215T125800
+SUMMARY:King tide near Hull (89% chance of flooding)
+DESCRIPTION:Predicted high tide 11.02 ft MLLW at 11:58 AM at NOAA tide st
+ ation Hull (8444351). Predicted only: no water level sensor here\, so th
+ e chance comes from the NOAA gauge at Boston. Check the National Weather
+  Service water level forecast for Boston before you go: https://water.no
+ aa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise app for Catch
+  the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-HULL-20271216@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271216T115000
+DTEND;TZID=America/New_York:20271216T135000
+SUMMARY:King tide near Hull (86% chance of flooding)
+DESCRIPTION:Predicted high tide 10.97 ft MLLW at 12:50 PM at NOAA tide st
+ ation Hull (8444351). Predicted only: no water level sensor here\, so th
+ e chance comes from the NOAA gauge at Boston. Check the National Weather
+  Service water level forecast for Boston before you go: https://water.no
+ aa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise app for Catch
+  the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-HULL-20271217@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271217T124300
+DTEND;TZID=America/New_York:20271217T144300
+SUMMARY:King tide near Hull (70% chance of flooding)
+DESCRIPTION:Predicted high tide 10.74 ft MLLW at 1:43 PM at NOAA tide sta
+ tion Hull (8444351). Predicted only: no water level sensor here\, so the
+  chance comes from the NOAA gauge at Boston. Check the National Weather 
+ Service water level forecast for Boston before you go: https://water.noa
+ a.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise app for Catch 
+ the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-HULL-20271218@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271218T133900
+DTEND;TZID=America/New_York:20271218T153900
+SUMMARY:Amplified tide near Hull (29% chance of flooding)
+DESCRIPTION:Predicted high tide 10.36 ft MLLW at 2:39 PM at NOAA tide sta
+ tion Hull (8444351). Predicted only: no water level sensor here\, so the
+  chance comes from the NOAA gauge at Boston. Check the National Weather 
+ Service water level forecast for Boston before you go: https://water.noa
+ a.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise app for Catch 
+ the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

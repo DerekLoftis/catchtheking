@@ -1,0 +1,679 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//VIMS CCRM//Massachusetts Tidal Flooding Calendar 2027//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:2027 high tides (MA) - New Bedford Harbor
+X-WR-TIMEZONE:America/New_York
+REFRESH-INTERVAL;VALUE=DURATION:P7D
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:ctk2027-ma-NBED-20270122@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270122T062900
+DTEND;TZID=America/New_York:20270122T082900
+SUMMARY:Highest tides of the month near New Bedford Harbor (15% chance of
+  flooding)
+DESCRIPTION:Predicted high tide 4.68 ft MLLW at 7:29 AM at NOAA gauge New
+  Bedford Harbor (8447636). Water there has been running about 0.55 ft ab
+ ove predictions. Flood level used 5.5 ft MLLW. Check the National Weathe
+ r Service water level forecast for New Bedford Harbor before you go: htt
+ ps://water.noaa.gov/gauges/nbdm3 . Map flooding with the Sea Level Rise 
+ app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-NBED-20270123@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270123T072000
+DTEND;TZID=America/New_York:20270123T092000
+SUMMARY:Highest tides of the month near New Bedford Harbor (16% chance of
+  flooding)
+DESCRIPTION:Predicted high tide 4.69 ft MLLW at 8:20 AM at NOAA gauge New
+  Bedford Harbor (8447636). Water there has been running about 0.55 ft ab
+ ove predictions. Flood level used 5.5 ft MLLW. Check the National Weathe
+ r Service water level forecast for New Bedford Harbor before you go: htt
+ ps://water.noaa.gov/gauges/nbdm3 . Map flooding with the Sea Level Rise 
+ app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-NBED-20270124@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270124T080900
+DTEND;TZID=America/New_York:20270124T100900
+SUMMARY:Highest tides of the month near New Bedford Harbor (10% chance of
+  flooding)
+DESCRIPTION:Predicted high tide 4.55 ft MLLW at 9:09 AM at NOAA gauge New
+  Bedford Harbor (8447636). Water there has been running about 0.55 ft ab
+ ove predictions. Flood level used 5.5 ft MLLW. Check the National Weathe
+ r Service water level forecast for New Bedford Harbor before you go: htt
+ ps://water.noaa.gov/gauges/nbdm3 . Map flooding with the Sea Level Rise 
+ app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-NBED-20270220@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270220T061200
+DTEND;TZID=America/New_York:20270220T081200
+SUMMARY:Highest tides of the month near New Bedford Harbor (8% chance of 
+ flooding)
+DESCRIPTION:Predicted high tide 4.48 ft MLLW at 7:12 AM at NOAA gauge New
+  Bedford Harbor (8447636). Water there has been running about 0.55 ft ab
+ ove predictions. Flood level used 5.5 ft MLLW. Check the National Weathe
+ r Service water level forecast for New Bedford Harbor before you go: htt
+ ps://water.noaa.gov/gauges/nbdm3 . Map flooding with the Sea Level Rise 
+ app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-NBED-20270221@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270221T070000
+DTEND;TZID=America/New_York:20270221T090000
+SUMMARY:Highest tides of the month near New Bedford Harbor (10% chance of
+  flooding)
+DESCRIPTION:Predicted high tide 4.47 ft MLLW at 8:00 AM at NOAA gauge New
+  Bedford Harbor (8447636). Water there has been running about 0.55 ft ab
+ ove predictions. Flood level used 5.5 ft MLLW. Check the National Weathe
+ r Service water level forecast for New Bedford Harbor before you go: htt
+ ps://water.noaa.gov/gauges/nbdm3 . Map flooding with the Sea Level Rise 
+ app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-NBED-20270222@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270222T201000
+DTEND;TZID=America/New_York:20270222T221000
+SUMMARY:Highest tides of the month near New Bedford Harbor (10% chance of
+  flooding)
+DESCRIPTION:Predicted high tide 4.56 ft MLLW at 9:10 PM at NOAA gauge New
+  Bedford Harbor (8447636). Water there has been running about 0.55 ft ab
+ ove predictions. Flood level used 5.5 ft MLLW. Check the National Weathe
+ r Service water level forecast for New Bedford Harbor before you go: htt
+ ps://water.noaa.gov/gauges/nbdm3 . Map flooding with the Sea Level Rise 
+ app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-NBED-20270321@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270321T191200
+DTEND;TZID=America/New_York:20270321T211200
+SUMMARY:Highest tides of the month near New Bedford Harbor (11% chance of
+  flooding)
+DESCRIPTION:Predicted high tide 4.59 ft MLLW at 8:12 PM at NOAA gauge New
+  Bedford Harbor (8447636). Water there has been running about 0.55 ft ab
+ ove predictions. Flood level used 5.5 ft MLLW. Check the National Weathe
+ r Service water level forecast for New Bedford Harbor before you go: htt
+ ps://water.noaa.gov/gauges/nbdm3 . Map flooding with the Sea Level Rise 
+ app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-NBED-20270322@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270322T195900
+DTEND;TZID=America/New_York:20270322T215900
+SUMMARY:Highest tides of the month near New Bedford Harbor (17% chance of
+  flooding)
+DESCRIPTION:Predicted high tide 4.71 ft MLLW at 8:59 PM at NOAA gauge New
+  Bedford Harbor (8447636). Water there has been running about 0.55 ft ab
+ ove predictions. Flood level used 5.5 ft MLLW. Check the National Weathe
+ r Service water level forecast for New Bedford Harbor before you go: htt
+ ps://water.noaa.gov/gauges/nbdm3 . Map flooding with the Sea Level Rise 
+ app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-NBED-20270323@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270323T204500
+DTEND;TZID=America/New_York:20270323T224500
+SUMMARY:Highest tides of the month near New Bedford Harbor (13% chance of
+  flooding)
+DESCRIPTION:Predicted high tide 4.64 ft MLLW at 9:45 PM at NOAA gauge New
+  Bedford Harbor (8447636). Water there has been running about 0.55 ft ab
+ ove predictions. Flood level used 5.5 ft MLLW. Check the National Weathe
+ r Service water level forecast for New Bedford Harbor before you go: htt
+ ps://water.noaa.gov/gauges/nbdm3 . Map flooding with the Sea Level Rise 
+ app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-NBED-20270419@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270419T185100
+DTEND;TZID=America/New_York:20270419T205100
+SUMMARY:Highest tides of the month near New Bedford Harbor (13% chance of
+  flooding)
+DESCRIPTION:Predicted high tide 4.65 ft MLLW at 7:51 PM at NOAA gauge New
+  Bedford Harbor (8447636). Water there has been running about 0.55 ft ab
+ ove predictions. Flood level used 5.5 ft MLLW. Check the National Weathe
+ r Service water level forecast for New Bedford Harbor before you go: htt
+ ps://water.noaa.gov/gauges/nbdm3 . Map flooding with the Sea Level Rise 
+ app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-NBED-20270420@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270420T193600
+DTEND;TZID=America/New_York:20270420T213600
+SUMMARY:Highest tides of the month near New Bedford Harbor (15% chance of
+  flooding)
+DESCRIPTION:Predicted high tide 4.68 ft MLLW at 8:36 PM at NOAA gauge New
+  Bedford Harbor (8447636). Water there has been running about 0.55 ft ab
+ ove predictions. Flood level used 5.5 ft MLLW. Check the National Weathe
+ r Service water level forecast for New Bedford Harbor before you go: htt
+ ps://water.noaa.gov/gauges/nbdm3 . Map flooding with the Sea Level Rise 
+ app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-NBED-20270421@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270421T202000
+DTEND;TZID=America/New_York:20270421T222000
+SUMMARY:Highest tides of the month near New Bedford Harbor (10% chance of
+  flooding)
+DESCRIPTION:Predicted high tide 4.55 ft MLLW at 9:20 PM at NOAA gauge New
+  Bedford Harbor (8447636). Water there has been running about 0.55 ft ab
+ ove predictions. Flood level used 5.5 ft MLLW. Check the National Weathe
+ r Service water level forecast for New Bedford Harbor before you go: htt
+ ps://water.noaa.gov/gauges/nbdm3 . Map flooding with the Sea Level Rise 
+ app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-NBED-20270506@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270506T195200
+DTEND;TZID=America/New_York:20270506T215200
+SUMMARY:Highest tides of the month near New Bedford Harbor (10% chance of
+  flooding)
+DESCRIPTION:Predicted high tide 4.56 ft MLLW at 8:52 PM at NOAA gauge New
+  Bedford Harbor (8447636). Water there has been running about 0.55 ft ab
+ ove predictions. Flood level used 5.5 ft MLLW. Check the National Weathe
+ r Service water level forecast for New Bedford Harbor before you go: htt
+ ps://water.noaa.gov/gauges/nbdm3 . Map flooding with the Sea Level Rise 
+ app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-NBED-20270507@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270507T204000
+DTEND;TZID=America/New_York:20270507T224000
+SUMMARY:Highest tides of the month near New Bedford Harbor (11% chance of
+  flooding)
+DESCRIPTION:Predicted high tide 4.58 ft MLLW at 9:40 PM at NOAA gauge New
+  Bedford Harbor (8447636). Water there has been running about 0.55 ft ab
+ ove predictions. Flood level used 5.5 ft MLLW. Check the National Weathe
+ r Service water level forecast for New Bedford Harbor before you go: htt
+ ps://water.noaa.gov/gauges/nbdm3 . Map flooding with the Sea Level Rise 
+ app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-NBED-20270508@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270508T213100
+DTEND;TZID=America/New_York:20270508T233100
+SUMMARY:Highest tides of the month near New Bedford Harbor (9% chance of 
+ flooding)
+DESCRIPTION:Predicted high tide 4.52 ft MLLW at 10:31 PM at NOAA gauge Ne
+ w Bedford Harbor (8447636). Water there has been running about 0.55 ft a
+ bove predictions. Flood level used 5.5 ft MLLW. Check the National Weath
+ er Service water level forecast for New Bedford Harbor before you go: ht
+ tps://water.noaa.gov/gauges/nbdm3 . Map flooding with the Sea Level Rise
+  app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-NBED-20270604@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270604T193300
+DTEND;TZID=America/New_York:20270604T213300
+SUMMARY:Highest tides of the month near New Bedford Harbor (18% chance of
+  flooding)
+DESCRIPTION:Predicted high tide 4.74 ft MLLW at 8:33 PM at NOAA gauge New
+  Bedford Harbor (8447636). Water there has been running about 0.55 ft ab
+ ove predictions. Flood level used 5.5 ft MLLW. Check the National Weathe
+ r Service water level forecast for New Bedford Harbor before you go: htt
+ ps://water.noaa.gov/gauges/nbdm3 . Map flooding with the Sea Level Rise 
+ app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-NBED-20270605@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270605T202500
+DTEND;TZID=America/New_York:20270605T222500
+SUMMARY:Amplified tide near New Bedford Harbor (24% chance of flooding)
+DESCRIPTION:Predicted high tide 4.82 ft MLLW at 9:25 PM at NOAA gauge New
+  Bedford Harbor (8447636). Water there has been running about 0.55 ft ab
+ ove predictions. Flood level used 5.5 ft MLLW. Check the National Weathe
+ r Service water level forecast for New Bedford Harbor before you go: htt
+ ps://water.noaa.gov/gauges/nbdm3 . Map flooding with the Sea Level Rise 
+ app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-NBED-20270606@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270606T211800
+DTEND;TZID=America/New_York:20270606T231800
+SUMMARY:Highest tides of the month near New Bedford Harbor (21% chance of
+  flooding)
+DESCRIPTION:Predicted high tide 4.79 ft MLLW at 10:18 PM at NOAA gauge Ne
+ w Bedford Harbor (8447636). Water there has been running about 0.55 ft a
+ bove predictions. Flood level used 5.5 ft MLLW. Check the National Weath
+ er Service water level forecast for New Bedford Harbor before you go: ht
+ tps://water.noaa.gov/gauges/nbdm3 . Map flooding with the Sea Level Rise
+  app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-NBED-20270703@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270703T191700
+DTEND;TZID=America/New_York:20270703T211700
+SUMMARY:Amplified tide near New Bedford Harbor (28% chance of flooding)
+DESCRIPTION:Predicted high tide 4.87 ft MLLW at 8:17 PM at NOAA gauge New
+  Bedford Harbor (8447636). Water there has been running about 0.55 ft ab
+ ove predictions. Flood level used 5.5 ft MLLW. Check the National Weathe
+ r Service water level forecast for New Bedford Harbor before you go: htt
+ ps://water.noaa.gov/gauges/nbdm3 . Map flooding with the Sea Level Rise 
+ app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-NBED-20270704@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270704T201000
+DTEND;TZID=America/New_York:20270704T221000
+SUMMARY:Amplified tide near New Bedford Harbor (39% chance of flooding)
+DESCRIPTION:Predicted high tide 4.98 ft MLLW at 9:10 PM at NOAA gauge New
+  Bedford Harbor (8447636). Water there has been running about 0.55 ft ab
+ ove predictions. Flood level used 5.5 ft MLLW. Check the National Weathe
+ r Service water level forecast for New Bedford Harbor before you go: htt
+ ps://water.noaa.gov/gauges/nbdm3 . Map flooding with the Sea Level Rise 
+ app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-NBED-20270705@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270705T210200
+DTEND;TZID=America/New_York:20270705T230200
+SUMMARY:Amplified tide near New Bedford Harbor (37% chance of flooding)
+DESCRIPTION:Predicted high tide 4.96 ft MLLW at 10:02 PM at NOAA gauge Ne
+ w Bedford Harbor (8447636). Water there has been running about 0.55 ft a
+ bove predictions. Flood level used 5.5 ft MLLW. Check the National Weath
+ er Service water level forecast for New Bedford Harbor before you go: ht
+ tps://water.noaa.gov/gauges/nbdm3 . Map flooding with the Sea Level Rise
+  app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-NBED-20270706@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270706T215400
+DTEND;TZID=America/New_York:20270706T235400
+SUMMARY:Amplified tide near New Bedford Harbor (22% chance of flooding)
+DESCRIPTION:Predicted high tide 4.80 ft MLLW at 10:54 PM at NOAA gauge Ne
+ w Bedford Harbor (8447636). Water there has been running about 0.55 ft a
+ bove predictions. Flood level used 5.5 ft MLLW. Check the National Weath
+ er Service water level forecast for New Bedford Harbor before you go: ht
+ tps://water.noaa.gov/gauges/nbdm3 . Map flooding with the Sea Level Rise
+  app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-NBED-20270801@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270801T190100
+DTEND;TZID=America/New_York:20270801T210100
+SUMMARY:Amplified tide near New Bedford Harbor (33% chance of flooding)
+DESCRIPTION:Predicted high tide 4.92 ft MLLW at 8:01 PM at NOAA gauge New
+  Bedford Harbor (8447636). Water there has been running about 0.55 ft ab
+ ove predictions. Flood level used 5.5 ft MLLW. Check the National Weathe
+ r Service water level forecast for New Bedford Harbor before you go: htt
+ ps://water.noaa.gov/gauges/nbdm3 . Map flooding with the Sea Level Rise 
+ app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-NBED-20270802@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270802T195200
+DTEND;TZID=America/New_York:20270802T215200
+SUMMARY:Amplified tide near New Bedford Harbor (46% chance of flooding)
+DESCRIPTION:Predicted high tide 5.03 ft MLLW at 8:52 PM at NOAA gauge New
+  Bedford Harbor (8447636). Water there has been running about 0.55 ft ab
+ ove predictions. Flood level used 5.5 ft MLLW. Check the National Weathe
+ r Service water level forecast for New Bedford Harbor before you go: htt
+ ps://water.noaa.gov/gauges/nbdm3 . Map flooding with the Sea Level Rise 
+ app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-NBED-20270803@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270803T204200
+DTEND;TZID=America/New_York:20270803T224200
+SUMMARY:Amplified tide near New Bedford Harbor (38% chance of flooding)
+DESCRIPTION:Predicted high tide 4.97 ft MLLW at 9:42 PM at NOAA gauge New
+  Bedford Harbor (8447636). Water there has been running about 0.55 ft ab
+ ove predictions. Flood level used 5.5 ft MLLW. Check the National Weathe
+ r Service water level forecast for New Bedford Harbor before you go: htt
+ ps://water.noaa.gov/gauges/nbdm3 . Map flooding with the Sea Level Rise 
+ app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-NBED-20270804@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270804T090900
+DTEND;TZID=America/New_York:20270804T110900
+SUMMARY:Amplified tide near New Bedford Harbor (23% chance of flooding)
+DESCRIPTION:Predicted high tide 4.81 ft MLLW at 10:09 AM at NOAA gauge Ne
+ w Bedford Harbor (8447636). Water there has been running about 0.55 ft a
+ bove predictions. Flood level used 5.5 ft MLLW. Check the National Weath
+ er Service water level forecast for New Bedford Harbor before you go: ht
+ tps://water.noaa.gov/gauges/nbdm3 . Map flooding with the Sea Level Rise
+  app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-NBED-20270805@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270805T100000
+DTEND;TZID=America/New_York:20270805T120000
+SUMMARY:Amplified tide near New Bedford Harbor (25% chance of flooding)
+DESCRIPTION:Predicted high tide 4.82 ft MLLW at 11:00 AM at NOAA gauge Ne
+ w Bedford Harbor (8447636). Water there has been running about 0.55 ft a
+ bove predictions. Flood level used 5.5 ft MLLW. Check the National Weath
+ er Service water level forecast for New Bedford Harbor before you go: ht
+ tps://water.noaa.gov/gauges/nbdm3 . Map flooding with the Sea Level Rise
+  app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-NBED-20270830@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270830T184200
+DTEND;TZID=America/New_York:20270830T204200
+SUMMARY:Amplified tide near New Bedford Harbor (25% chance of flooding)
+DESCRIPTION:Predicted high tide 4.83 ft MLLW at 7:42 PM at NOAA gauge New
+  Bedford Harbor (8447636). Water there has been running about 0.55 ft ab
+ ove predictions. Flood level used 5.5 ft MLLW. Check the National Weathe
+ r Service water level forecast for New Bedford Harbor before you go: htt
+ ps://water.noaa.gov/gauges/nbdm3 . Map flooding with the Sea Level Rise 
+ app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-NBED-20270831@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270831T070600
+DTEND;TZID=America/New_York:20270831T090600
+SUMMARY:Amplified tide near New Bedford Harbor (30% chance of flooding)
+DESCRIPTION:Predicted high tide 4.74 ft MLLW at 8:06 AM at NOAA gauge New
+  Bedford Harbor (8447636). Water there has been running about 0.55 ft ab
+ ove predictions. Flood level used 5.5 ft MLLW. Check the National Weathe
+ r Service water level forecast for New Bedford Harbor before you go: htt
+ ps://water.noaa.gov/gauges/nbdm3 . Map flooding with the Sea Level Rise 
+ app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-NBED-20270901@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270901T075600
+DTEND;TZID=America/New_York:20270901T095600
+SUMMARY:Amplified tide near New Bedford Harbor (40% chance of flooding)
+DESCRIPTION:Predicted high tide 4.99 ft MLLW at 8:56 AM at NOAA gauge New
+  Bedford Harbor (8447636). Water there has been running about 0.55 ft ab
+ ove predictions. Flood level used 5.5 ft MLLW. Check the National Weathe
+ r Service water level forecast for New Bedford Harbor before you go: htt
+ ps://water.noaa.gov/gauges/nbdm3 . Map flooding with the Sea Level Rise 
+ app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-NBED-20270902@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270902T084500
+DTEND;TZID=America/New_York:20270902T104500
+SUMMARY:King tide near New Bedford Harbor (53% chance of flooding)
+DESCRIPTION:Predicted high tide 5.09 ft MLLW at 9:45 AM at NOAA gauge New
+  Bedford Harbor (8447636). Water there has been running about 0.55 ft ab
+ ove predictions. Flood level used 5.5 ft MLLW. Check the National Weathe
+ r Service water level forecast for New Bedford Harbor before you go: htt
+ ps://water.noaa.gov/gauges/nbdm3 . Map flooding with the Sea Level Rise 
+ app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-NBED-20270903@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270903T093500
+DTEND;TZID=America/New_York:20270903T113500
+SUMMARY:Amplified tide near New Bedford Harbor (43% chance of flooding)
+DESCRIPTION:Predicted high tide 5.01 ft MLLW at 10:35 AM at NOAA gauge Ne
+ w Bedford Harbor (8447636). Water there has been running about 0.55 ft a
+ bove predictions. Flood level used 5.5 ft MLLW. Check the National Weath
+ er Service water level forecast for New Bedford Harbor before you go: ht
+ tps://water.noaa.gov/gauges/nbdm3 . Map flooding with the Sea Level Rise
+  app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-NBED-20270929@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270929T064600
+DTEND;TZID=America/New_York:20270929T084600
+SUMMARY:Amplified tide near New Bedford Harbor (35% chance of flooding)
+DESCRIPTION:Predicted high tide 4.95 ft MLLW at 7:46 AM at NOAA gauge New
+  Bedford Harbor (8447636). Water there has been running about 0.55 ft ab
+ ove predictions. Flood level used 5.5 ft MLLW. Check the National Weathe
+ r Service water level forecast for New Bedford Harbor before you go: htt
+ ps://water.noaa.gov/gauges/nbdm3 . Map flooding with the Sea Level Rise 
+ app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-NBED-20270930@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270930T073400
+DTEND;TZID=America/New_York:20270930T093400
+SUMMARY:King tide near New Bedford Harbor (60% chance of flooding)
+DESCRIPTION:Predicted high tide 5.13 ft MLLW at 8:34 AM at NOAA gauge New
+  Bedford Harbor (8447636). Water there has been running about 0.55 ft ab
+ ove predictions. Flood level used 5.5 ft MLLW. Check the National Weathe
+ r Service water level forecast for New Bedford Harbor before you go: htt
+ ps://water.noaa.gov/gauges/nbdm3 . Map flooding with the Sea Level Rise 
+ app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-NBED-20271001@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271001T082100
+DTEND;TZID=America/New_York:20271001T102100
+SUMMARY:King tide near New Bedford Harbor (59% chance of flooding)
+DESCRIPTION:Predicted high tide 5.13 ft MLLW at 9:21 AM at NOAA gauge New
+  Bedford Harbor (8447636). Water there has been running about 0.55 ft ab
+ ove predictions. Flood level used 5.5 ft MLLW. Check the National Weathe
+ r Service water level forecast for New Bedford Harbor before you go: htt
+ ps://water.noaa.gov/gauges/nbdm3 . Map flooding with the Sea Level Rise 
+ app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-NBED-20271002@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271002T090900
+DTEND;TZID=America/New_York:20271002T110900
+SUMMARY:Amplified tide near New Bedford Harbor (35% chance of flooding)
+DESCRIPTION:Predicted high tide 4.95 ft MLLW at 10:09 AM at NOAA gauge Ne
+ w Bedford Harbor (8447636). Water there has been running about 0.55 ft a
+ bove predictions. Flood level used 5.5 ft MLLW. Check the National Weath
+ er Service water level forecast for New Bedford Harbor before you go: ht
+ tps://water.noaa.gov/gauges/nbdm3 . Map flooding with the Sea Level Rise
+  app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-NBED-20271028@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271028T062500
+DTEND;TZID=America/New_York:20271028T082500
+SUMMARY:Amplified tide near New Bedford Harbor (30% chance of flooding)
+DESCRIPTION:Predicted high tide 4.89 ft MLLW at 7:25 AM at NOAA gauge New
+  Bedford Harbor (8447636). Water there has been running about 0.55 ft ab
+ ove predictions. Flood level used 5.5 ft MLLW. Check the National Weathe
+ r Service water level forecast for New Bedford Harbor before you go: htt
+ ps://water.noaa.gov/gauges/nbdm3 . Map flooding with the Sea Level Rise 
+ app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-NBED-20271029@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271029T071200
+DTEND;TZID=America/New_York:20271029T091200
+SUMMARY:Amplified tide near New Bedford Harbor (38% chance of flooding)
+DESCRIPTION:Predicted high tide 4.97 ft MLLW at 8:12 AM at NOAA gauge New
+  Bedford Harbor (8447636). Water there has been running about 0.55 ft ab
+ ove predictions. Flood level used 5.5 ft MLLW. Check the National Weathe
+ r Service water level forecast for New Bedford Harbor before you go: htt
+ ps://water.noaa.gov/gauges/nbdm3 . Map flooding with the Sea Level Rise 
+ app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-NBED-20271030@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271030T075800
+DTEND;TZID=America/New_York:20271030T095800
+SUMMARY:Amplified tide near New Bedford Harbor (30% chance of flooding)
+DESCRIPTION:Predicted high tide 4.88 ft MLLW at 8:58 AM at NOAA gauge New
+  Bedford Harbor (8447636). Water there has been running about 0.55 ft ab
+ ove predictions. Flood level used 5.5 ft MLLW. Check the National Weathe
+ r Service water level forecast for New Bedford Harbor before you go: htt
+ ps://water.noaa.gov/gauges/nbdm3 . Map flooding with the Sea Level Rise 
+ app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-NBED-20271126@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271126T050600
+DTEND;TZID=America/New_York:20271126T070600
+SUMMARY:Highest tides of the month near New Bedford Harbor (9% chance of 
+ flooding)
+DESCRIPTION:Predicted high tide 4.52 ft MLLW at 6:06 AM at NOAA gauge New
+  Bedford Harbor (8447636). Water there has been running about 0.55 ft ab
+ ove predictions. Flood level used 5.5 ft MLLW. Check the National Weathe
+ r Service water level forecast for New Bedford Harbor before you go: htt
+ ps://water.noaa.gov/gauges/nbdm3 . Map flooding with the Sea Level Rise 
+ app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-NBED-20271127@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271127T055300
+DTEND;TZID=America/New_York:20271127T075300
+SUMMARY:Highest tides of the month near New Bedford Harbor (9% chance of 
+ flooding)
+DESCRIPTION:Predicted high tide 4.53 ft MLLW at 6:53 AM at NOAA gauge New
+  Bedford Harbor (8447636). Water there has been running about 0.55 ft ab
+ ove predictions. Flood level used 5.5 ft MLLW. Check the National Weathe
+ r Service water level forecast for New Bedford Harbor before you go: htt
+ ps://water.noaa.gov/gauges/nbdm3 . Map flooding with the Sea Level Rise 
+ app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-NBED-20271128@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271128T063900
+DTEND;TZID=America/New_York:20271128T083900
+SUMMARY:Highest tides of the month near New Bedford Harbor (7% chance of 
+ flooding)
+DESCRIPTION:Predicted high tide 4.43 ft MLLW at 7:39 AM at NOAA gauge New
+  Bedford Harbor (8447636). Water there has been running about 0.55 ft ab
+ ove predictions. Flood level used 5.5 ft MLLW. Check the National Weathe
+ r Service water level forecast for New Bedford Harbor before you go: htt
+ ps://water.noaa.gov/gauges/nbdm3 . Map flooding with the Sea Level Rise 
+ app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-NBED-20271214@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271214T070000
+DTEND;TZID=America/New_York:20271214T090000
+SUMMARY:Highest tides of the month near New Bedford Harbor (8% chance of 
+ flooding)
+DESCRIPTION:Predicted high tide 4.50 ft MLLW at 8:00 AM at NOAA gauge New
+  Bedford Harbor (8447636). Water there has been running about 0.55 ft ab
+ ove predictions. Flood level used 5.5 ft MLLW. Check the National Weathe
+ r Service water level forecast for New Bedford Harbor before you go: htt
+ ps://water.noaa.gov/gauges/nbdm3 . Map flooding with the Sea Level Rise 
+ app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-NBED-20271215@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271215T075100
+DTEND;TZID=America/New_York:20271215T095100
+SUMMARY:Highest tides of the month near New Bedford Harbor (9% chance of 
+ flooding)
+DESCRIPTION:Predicted high tide 4.54 ft MLLW at 8:51 AM at NOAA gauge New
+  Bedford Harbor (8447636). Water there has been running about 0.55 ft ab
+ ove predictions. Flood level used 5.5 ft MLLW. Check the National Weathe
+ r Service water level forecast for New Bedford Harbor before you go: htt
+ ps://water.noaa.gov/gauges/nbdm3 . Map flooding with the Sea Level Rise 
+ app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-NBED-20271216@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271216T084200
+DTEND;TZID=America/New_York:20271216T104200
+SUMMARY:Highest tides of the month near New Bedford Harbor (8% chance of 
+ flooding)
+DESCRIPTION:Predicted high tide 4.47 ft MLLW at 9:42 AM at NOAA gauge New
+  Bedford Harbor (8447636). Water there has been running about 0.55 ft ab
+ ove predictions. Flood level used 5.5 ft MLLW. Check the National Weathe
+ r Service water level forecast for New Bedford Harbor before you go: htt
+ ps://water.noaa.gov/gauges/nbdm3 . Map flooding with the Sea Level Rise 
+ app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

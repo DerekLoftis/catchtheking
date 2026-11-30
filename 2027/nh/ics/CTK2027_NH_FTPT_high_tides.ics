@@ -1,0 +1,1123 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//VIMS CCRM//New Hampshire Tidal Flooding Calendar 2027//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:2027 high tides (NH) - Fort Point (New Castle)
+X-WR-TIMEZONE:America/New_York
+REFRESH-INTERVAL;VALUE=DURATION:P7D
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:ctk2027-nh-FTPT-20270120@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270120T073200
+DTEND;TZID=America/New_York:20270120T093200
+SUMMARY:Amplified tide near Fort Point (New Castle) (37% chance of floodi
+ ng)
+DESCRIPTION:Predicted high tide 10.04 ft MLLW at 8:32 AM at NOAA tide sta
+ tion Fort Point (New Castle) (8423898). Predicted only: no water level s
+ ensor here\, so the chance comes from the NOAA gauge at Seavey Island (P
+ ortsmouth Harbor). Check the National Weather Service water level foreca
+ st for Seavey Island (Portsmouth Harbor) before you go: https://water.no
+ aa.gov/gauges/seim1 . Map flooding with the Sea Level Rise app for Catch
+  the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nh-FTPT-20270121@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270121T083100
+DTEND;TZID=America/New_York:20270121T103100
+SUMMARY:King tide near Fort Point (New Castle) (79% chance of flooding)
+DESCRIPTION:Predicted high tide 10.50 ft MLLW at 9:31 AM at NOAA tide sta
+ tion Fort Point (New Castle) (8423898). Predicted only: no water level s
+ ensor here\, so the chance comes from the NOAA gauge at Seavey Island (P
+ ortsmouth Harbor). Check the National Weather Service water level foreca
+ st for Seavey Island (Portsmouth Harbor) before you go: https://water.no
+ aa.gov/gauges/seim1 . Map flooding with the Sea Level Rise app for Catch
+  the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nh-FTPT-20270122@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270122T092800
+DTEND;TZID=America/New_York:20270122T112800
+SUMMARY:King tide near Fort Point (New Castle) (94% chance of flooding)
+DESCRIPTION:Predicted high tide 10.83 ft MLLW at 10:28 AM at NOAA tide st
+ ation Fort Point (New Castle) (8423898). Predicted only: no water level 
+ sensor here\, so the chance comes from the NOAA gauge at Seavey Island (
+ Portsmouth Harbor). Check the National Weather Service water level forec
+ ast for Seavey Island (Portsmouth Harbor) before you go: https://water.n
+ oaa.gov/gauges/seim1 . Map flooding with the Sea Level Rise app for Catc
+ h the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nh-FTPT-20270123@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270123T102200
+DTEND;TZID=America/New_York:20270123T122200
+SUMMARY:King tide near Fort Point (New Castle) (97% chance of flooding)
+DESCRIPTION:Predicted high tide 10.97 ft MLLW at 11:22 AM at NOAA tide st
+ ation Fort Point (New Castle) (8423898). Predicted only: no water level 
+ sensor here\, so the chance comes from the NOAA gauge at Seavey Island (
+ Portsmouth Harbor). Check the National Weather Service water level forec
+ ast for Seavey Island (Portsmouth Harbor) before you go: https://water.n
+ oaa.gov/gauges/seim1 . Map flooding with the Sea Level Rise app for Catc
+ h the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nh-FTPT-20270124@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270124T111500
+DTEND;TZID=America/New_York:20270124T131500
+SUMMARY:King tide near Fort Point (New Castle) (95% chance of flooding)
+DESCRIPTION:Predicted high tide 10.85 ft MLLW at 12:15 PM at NOAA tide st
+ ation Fort Point (New Castle) (8423898). Predicted only: no water level 
+ sensor here\, so the chance comes from the NOAA gauge at Seavey Island (
+ Portsmouth Harbor). Check the National Weather Service water level forec
+ ast for Seavey Island (Portsmouth Harbor) before you go: https://water.n
+ oaa.gov/gauges/seim1 . Map flooding with the Sea Level Rise app for Catc
+ h the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nh-FTPT-20270125@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270125T120800
+DTEND;TZID=America/New_York:20270125T140800
+SUMMARY:King tide near Fort Point (New Castle) (79% chance of flooding)
+DESCRIPTION:Predicted high tide 10.49 ft MLLW at 1:08 PM at NOAA tide sta
+ tion Fort Point (New Castle) (8423898). Predicted only: no water level s
+ ensor here\, so the chance comes from the NOAA gauge at Seavey Island (P
+ ortsmouth Harbor). Check the National Weather Service water level foreca
+ st for Seavey Island (Portsmouth Harbor) before you go: https://water.no
+ aa.gov/gauges/seim1 . Map flooding with the Sea Level Rise app for Catch
+  the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nh-FTPT-20270219@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270219T082100
+DTEND;TZID=America/New_York:20270219T102100
+SUMMARY:King tide near Fort Point (New Castle) (58% chance of flooding)
+DESCRIPTION:Predicted high tide 10.25 ft MLLW at 9:21 AM at NOAA tide sta
+ tion Fort Point (New Castle) (8423898). Predicted only: no water level s
+ ensor here\, so the chance comes from the NOAA gauge at Seavey Island (P
+ ortsmouth Harbor). Check the National Weather Service water level foreca
+ st for Seavey Island (Portsmouth Harbor) before you go: https://water.no
+ aa.gov/gauges/seim1 . Map flooding with the Sea Level Rise app for Catch
+  the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nh-FTPT-20270220@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270220T091700
+DTEND;TZID=America/New_York:20270220T111700
+SUMMARY:King tide near Fort Point (New Castle) (83% chance of flooding)
+DESCRIPTION:Predicted high tide 10.56 ft MLLW at 10:17 AM at NOAA tide st
+ ation Fort Point (New Castle) (8423898). Predicted only: no water level 
+ sensor here\, so the chance comes from the NOAA gauge at Seavey Island (
+ Portsmouth Harbor). Check the National Weather Service water level forec
+ ast for Seavey Island (Portsmouth Harbor) before you go: https://water.n
+ oaa.gov/gauges/seim1 . Map flooding with the Sea Level Rise app for Catc
+ h the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nh-FTPT-20270221@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270221T101000
+DTEND;TZID=America/New_York:20270221T121000
+SUMMARY:King tide near Fort Point (New Castle) (88% chance of flooding)
+DESCRIPTION:Predicted high tide 10.66 ft MLLW at 11:10 AM at NOAA tide st
+ ation Fort Point (New Castle) (8423898). Predicted only: no water level 
+ sensor here\, so the chance comes from the NOAA gauge at Seavey Island (
+ Portsmouth Harbor). Check the National Weather Service water level forec
+ ast for Seavey Island (Portsmouth Harbor) before you go: https://water.n
+ oaa.gov/gauges/seim1 . Map flooding with the Sea Level Rise app for Catc
+ h the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nh-FTPT-20270222@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270222T110000
+DTEND;TZID=America/New_York:20270222T130000
+SUMMARY:King tide near Fort Point (New Castle) (80% chance of flooding)
+DESCRIPTION:Predicted high tide 10.51 ft MLLW at 12:00 PM at NOAA tide st
+ ation Fort Point (New Castle) (8423898). Predicted only: no water level 
+ sensor here\, so the chance comes from the NOAA gauge at Seavey Island (
+ Portsmouth Harbor). Check the National Weather Service water level forec
+ ast for Seavey Island (Portsmouth Harbor) before you go: https://water.n
+ oaa.gov/gauges/seim1 . Map flooding with the Sea Level Rise app for Catc
+ h the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nh-FTPT-20270223@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270223T114900
+DTEND;TZID=America/New_York:20270223T134900
+SUMMARY:Amplified tide near Fort Point (New Castle) (45% chance of floodi
+ ng)
+DESCRIPTION:Predicted high tide 10.13 ft MLLW at 12:49 PM at NOAA tide st
+ ation Fort Point (New Castle) (8423898). Predicted only: no water level 
+ sensor here\, so the chance comes from the NOAA gauge at Seavey Island (
+ Portsmouth Harbor). Check the National Weather Service water level forec
+ ast for Seavey Island (Portsmouth Harbor) before you go: https://water.n
+ oaa.gov/gauges/seim1 . Map flooding with the Sea Level Rise app for Catc
+ h the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nh-FTPT-20270224@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270224T001200
+DTEND;TZID=America/New_York:20270224T021200
+SUMMARY:Amplified tide near Fort Point (New Castle) (36% chance of floodi
+ ng)
+DESCRIPTION:Predicted high tide 10.04 ft MLLW at 1:12 AM at NOAA tide sta
+ tion Fort Point (New Castle) (8423898). Predicted only: no water level s
+ ensor here\, so the chance comes from the NOAA gauge at Seavey Island (P
+ ortsmouth Harbor). Check the National Weather Service water level foreca
+ st for Seavey Island (Portsmouth Harbor) before you go: https://water.no
+ aa.gov/gauges/seim1 . Map flooding with the Sea Level Rise app for Catch
+  the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nh-FTPT-20270321@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270321T100500
+DTEND;TZID=America/New_York:20270321T120500
+SUMMARY:Amplified tide near Fort Point (New Castle) (43% chance of floodi
+ ng)
+DESCRIPTION:Predicted high tide 10.11 ft MLLW at 11:05 AM at NOAA tide st
+ ation Fort Point (New Castle) (8423898). Predicted only: no water level 
+ sensor here\, so the chance comes from the NOAA gauge at Seavey Island (
+ Portsmouth Harbor). Check the National Weather Service water level forec
+ ast for Seavey Island (Portsmouth Harbor) before you go: https://water.n
+ oaa.gov/gauges/seim1 . Map flooding with the Sea Level Rise app for Catc
+ h the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nh-FTPT-20270322@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270322T105500
+DTEND;TZID=America/New_York:20270322T125500
+SUMMARY:Amplified tide near Fort Point (New Castle) (45% chance of floodi
+ ng)
+DESCRIPTION:Predicted high tide 10.13 ft MLLW at 11:55 AM at NOAA tide st
+ ation Fort Point (New Castle) (8423898). Predicted only: no water level 
+ sensor here\, so the chance comes from the NOAA gauge at Seavey Island (
+ Portsmouth Harbor). Check the National Weather Service water level forec
+ ast for Seavey Island (Portsmouth Harbor) before you go: https://water.n
+ oaa.gov/gauges/seim1 . Map flooding with the Sea Level Rise app for Catc
+ h the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nh-FTPT-20270323@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270322T231700
+DTEND;TZID=America/New_York:20270323T011700
+SUMMARY:King tide near Fort Point (New Castle) (50% chance of flooding)
+DESCRIPTION:Predicted high tide 10.18 ft MLLW at 12:17 AM at NOAA tide st
+ ation Fort Point (New Castle) (8423898). Predicted only: no water level 
+ sensor here\, so the chance comes from the NOAA gauge at Seavey Island (
+ Portsmouth Harbor). Check the National Weather Service water level forec
+ ast for Seavey Island (Portsmouth Harbor) before you go: https://water.n
+ oaa.gov/gauges/seim1 . Map flooding with the Sea Level Rise app for Catc
+ h the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nh-FTPT-20270324@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270324T000000
+DTEND;TZID=America/New_York:20270324T020000
+SUMMARY:King tide near Fort Point (New Castle) (54% chance of flooding)
+DESCRIPTION:Predicted high tide 10.22 ft MLLW at 1:00 AM at NOAA tide sta
+ tion Fort Point (New Castle) (8423898). Predicted only: no water level s
+ ensor here\, so the chance comes from the NOAA gauge at Seavey Island (P
+ ortsmouth Harbor). Check the National Weather Service water level foreca
+ st for Seavey Island (Portsmouth Harbor) before you go: https://water.no
+ aa.gov/gauges/seim1 . Map flooding with the Sea Level Rise app for Catch
+  the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nh-FTPT-20270325@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270325T004300
+DTEND;TZID=America/New_York:20270325T024300
+SUMMARY:Amplified tide near Fort Point (New Castle) (38% chance of floodi
+ ng)
+DESCRIPTION:Predicted high tide 10.05 ft MLLW at 1:43 AM at NOAA tide sta
+ tion Fort Point (New Castle) (8423898). Predicted only: no water level s
+ ensor here\, so the chance comes from the NOAA gauge at Seavey Island (P
+ ortsmouth Harbor). Check the National Weather Service water level foreca
+ st for Seavey Island (Portsmouth Harbor) before you go: https://water.no
+ aa.gov/gauges/seim1 . Map flooding with the Sea Level Rise app for Catch
+  the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nh-FTPT-20270418@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270418T212200
+DTEND;TZID=America/New_York:20270418T232200
+SUMMARY:Highest tides of the month near Fort Point (New Castle) (17% chan
+ ce of flooding)
+DESCRIPTION:Predicted high tide 9.77 ft MLLW at 10:22 PM at NOAA tide sta
+ tion Fort Point (New Castle) (8423898). Predicted only: no water level s
+ ensor here\, so the chance comes from the NOAA gauge at Seavey Island (P
+ ortsmouth Harbor). Check the National Weather Service water level foreca
+ st for Seavey Island (Portsmouth Harbor) before you go: https://water.no
+ aa.gov/gauges/seim1 . Map flooding with the Sea Level Rise app for Catch
+  the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nh-FTPT-20270419@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270419T220800
+DTEND;TZID=America/New_York:20270420T000800
+SUMMARY:Amplified tide near Fort Point (New Castle) (39% chance of floodi
+ ng)
+DESCRIPTION:Predicted high tide 10.06 ft MLLW at 11:08 PM at NOAA tide st
+ ation Fort Point (New Castle) (8423898). Predicted only: no water level 
+ sensor here\, so the chance comes from the NOAA gauge at Seavey Island (
+ Portsmouth Harbor). Check the National Weather Service water level forec
+ ast for Seavey Island (Portsmouth Harbor) before you go: https://water.n
+ oaa.gov/gauges/seim1 . Map flooding with the Sea Level Rise app for Catc
+ h the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nh-FTPT-20270420@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270420T225200
+DTEND;TZID=America/New_York:20270421T005200
+SUMMARY:King tide near Fort Point (New Castle) (47% chance of flooding)
+DESCRIPTION:Predicted high tide 10.16 ft MLLW at 11:52 PM at NOAA tide st
+ ation Fort Point (New Castle) (8423898). Predicted only: no water level 
+ sensor here\, so the chance comes from the NOAA gauge at Seavey Island (
+ Portsmouth Harbor). Check the National Weather Service water level forec
+ ast for Seavey Island (Portsmouth Harbor) before you go: https://water.n
+ oaa.gov/gauges/seim1 . Map flooding with the Sea Level Rise app for Catc
+ h the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nh-FTPT-20270422@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270421T233400
+DTEND;TZID=America/New_York:20270422T013400
+SUMMARY:Amplified tide near Fort Point (New Castle) (42% chance of floodi
+ ng)
+DESCRIPTION:Predicted high tide 10.09 ft MLLW at 12:34 AM at NOAA tide st
+ ation Fort Point (New Castle) (8423898). Predicted only: no water level 
+ sensor here\, so the chance comes from the NOAA gauge at Seavey Island (
+ Portsmouth Harbor). Check the National Weather Service water level forec
+ ast for Seavey Island (Portsmouth Harbor) before you go: https://water.n
+ oaa.gov/gauges/seim1 . Map flooding with the Sea Level Rise app for Catc
+ h the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nh-FTPT-20270506@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270506T225600
+DTEND;TZID=America/New_York:20270507T005600
+SUMMARY:Amplified tide near Fort Point (New Castle) (45% chance of floodi
+ ng)
+DESCRIPTION:Predicted high tide 10.14 ft MLLW at 11:56 PM at NOAA tide st
+ ation Fort Point (New Castle) (8423898). Predicted only: no water level 
+ sensor here\, so the chance comes from the NOAA gauge at Seavey Island (
+ Portsmouth Harbor). Check the National Weather Service water level forec
+ ast for Seavey Island (Portsmouth Harbor) before you go: https://water.n
+ oaa.gov/gauges/seim1 . Map flooding with the Sea Level Rise app for Catc
+ h the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nh-FTPT-20270508@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270507T234100
+DTEND;TZID=America/New_York:20270508T014100
+SUMMARY:King tide near Fort Point (New Castle) (65% chance of flooding)
+DESCRIPTION:Predicted high tide 10.33 ft MLLW at 12:41 AM at NOAA tide st
+ ation Fort Point (New Castle) (8423898). Predicted only: no water level 
+ sensor here\, so the chance comes from the NOAA gauge at Seavey Island (
+ Portsmouth Harbor). Check the National Weather Service water level forec
+ ast for Seavey Island (Portsmouth Harbor) before you go: https://water.n
+ oaa.gov/gauges/seim1 . Map flooding with the Sea Level Rise app for Catc
+ h the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nh-FTPT-20270509@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270509T002900
+DTEND;TZID=America/New_York:20270509T022900
+SUMMARY:King tide near Fort Point (New Castle) (71% chance of flooding)
+DESCRIPTION:Predicted high tide 10.37 ft MLLW at 1:29 AM at NOAA tide sta
+ tion Fort Point (New Castle) (8423898). Predicted only: no water level s
+ ensor here\, so the chance comes from the NOAA gauge at Seavey Island (P
+ ortsmouth Harbor). Check the National Weather Service water level foreca
+ st for Seavey Island (Portsmouth Harbor) before you go: https://water.no
+ aa.gov/gauges/seim1 . Map flooding with the Sea Level Rise app for Catch
+  the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nh-FTPT-20270510@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270510T012000
+DTEND;TZID=America/New_York:20270510T032000
+SUMMARY:King tide near Fort Point (New Castle) (59% chance of flooding)
+DESCRIPTION:Predicted high tide 10.27 ft MLLW at 2:20 AM at NOAA tide sta
+ tion Fort Point (New Castle) (8423898). Predicted only: no water level s
+ ensor here\, so the chance comes from the NOAA gauge at Seavey Island (P
+ ortsmouth Harbor). Check the National Weather Service water level foreca
+ st for Seavey Island (Portsmouth Harbor) before you go: https://water.no
+ aa.gov/gauges/seim1 . Map flooding with the Sea Level Rise app for Catch
+  the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nh-FTPT-20270511@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270511T021600
+DTEND;TZID=America/New_York:20270511T041600
+SUMMARY:Amplified tide near Fort Point (New Castle) (35% chance of floodi
+ ng)
+DESCRIPTION:Predicted high tide 10.03 ft MLLW at 3:16 AM at NOAA tide sta
+ tion Fort Point (New Castle) (8423898). Predicted only: no water level s
+ ensor here\, so the chance comes from the NOAA gauge at Seavey Island (P
+ ortsmouth Harbor). Check the National Weather Service water level foreca
+ st for Seavey Island (Portsmouth Harbor) before you go: https://water.no
+ aa.gov/gauges/seim1 . Map flooding with the Sea Level Rise app for Catch
+  the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nh-FTPT-20270603@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270603T214100
+DTEND;TZID=America/New_York:20270603T234100
+SUMMARY:King tide near Fort Point (New Castle) (47% chance of flooding)
+DESCRIPTION:Predicted high tide 10.16 ft MLLW at 10:41 PM at NOAA tide st
+ ation Fort Point (New Castle) (8423898). Predicted only: no water level 
+ sensor here\, so the chance comes from the NOAA gauge at Seavey Island (
+ Portsmouth Harbor). Check the National Weather Service water level forec
+ ast for Seavey Island (Portsmouth Harbor) before you go: https://water.n
+ oaa.gov/gauges/seim1 . Map flooding with the Sea Level Rise app for Catc
+ h the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nh-FTPT-20270604@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270604T223000
+DTEND;TZID=America/New_York:20270605T003000
+SUMMARY:King tide near Fort Point (New Castle) (79% chance of flooding)
+DESCRIPTION:Predicted high tide 10.49 ft MLLW at 11:30 PM at NOAA tide st
+ ation Fort Point (New Castle) (8423898). Predicted only: no water level 
+ sensor here\, so the chance comes from the NOAA gauge at Seavey Island (
+ Portsmouth Harbor). Check the National Weather Service water level forec
+ ast for Seavey Island (Portsmouth Harbor) before you go: https://water.n
+ oaa.gov/gauges/seim1 . Map flooding with the Sea Level Rise app for Catc
+ h the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nh-FTPT-20270606@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270605T232200
+DTEND;TZID=America/New_York:20270606T012200
+SUMMARY:King tide near Fort Point (New Castle) (90% chance of flooding)
+DESCRIPTION:Predicted high tide 10.69 ft MLLW at 12:22 AM at NOAA tide st
+ ation Fort Point (New Castle) (8423898). Predicted only: no water level 
+ sensor here\, so the chance comes from the NOAA gauge at Seavey Island (
+ Portsmouth Harbor). Check the National Weather Service water level forec
+ ast for Seavey Island (Portsmouth Harbor) before you go: https://water.n
+ oaa.gov/gauges/seim1 . Map flooding with the Sea Level Rise app for Catc
+ h the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nh-FTPT-20270607@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270607T001400
+DTEND;TZID=America/New_York:20270607T021400
+SUMMARY:King tide near Fort Point (New Castle) (92% chance of flooding)
+DESCRIPTION:Predicted high tide 10.74 ft MLLW at 1:14 AM at NOAA tide sta
+ tion Fort Point (New Castle) (8423898). Predicted only: no water level s
+ ensor here\, so the chance comes from the NOAA gauge at Seavey Island (P
+ ortsmouth Harbor). Check the National Weather Service water level foreca
+ st for Seavey Island (Portsmouth Harbor) before you go: https://water.no
+ aa.gov/gauges/seim1 . Map flooding with the Sea Level Rise app for Catch
+  the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nh-FTPT-20270608@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270608T010900
+DTEND;TZID=America/New_York:20270608T030900
+SUMMARY:King tide near Fort Point (New Castle) (86% chance of flooding)
+DESCRIPTION:Predicted high tide 10.61 ft MLLW at 2:09 AM at NOAA tide sta
+ tion Fort Point (New Castle) (8423898). Predicted only: no water level s
+ ensor here\, so the chance comes from the NOAA gauge at Seavey Island (P
+ ortsmouth Harbor). Check the National Weather Service water level foreca
+ st for Seavey Island (Portsmouth Harbor) before you go: https://water.no
+ aa.gov/gauges/seim1 . Map flooding with the Sea Level Rise app for Catch
+  the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nh-FTPT-20270609@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270609T020700
+DTEND;TZID=America/New_York:20270609T040700
+SUMMARY:King tide near Fort Point (New Castle) (65% chance of flooding)
+DESCRIPTION:Predicted high tide 10.32 ft MLLW at 3:07 AM at NOAA tide sta
+ tion Fort Point (New Castle) (8423898). Predicted only: no water level s
+ ensor here\, so the chance comes from the NOAA gauge at Seavey Island (P
+ ortsmouth Harbor). Check the National Weather Service water level foreca
+ st for Seavey Island (Portsmouth Harbor) before you go: https://water.no
+ aa.gov/gauges/seim1 . Map flooding with the Sea Level Rise app for Catch
+  the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nh-FTPT-20270702@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270702T211600
+DTEND;TZID=America/New_York:20270702T231600
+SUMMARY:King tide near Fort Point (New Castle) (66% chance of flooding)
+DESCRIPTION:Predicted high tide 10.33 ft MLLW at 10:16 PM at NOAA tide st
+ ation Fort Point (New Castle) (8423898). Predicted only: no water level 
+ sensor here\, so the chance comes from the NOAA gauge at Seavey Island (
+ Portsmouth Harbor). Check the National Weather Service water level forec
+ ast for Seavey Island (Portsmouth Harbor) before you go: https://water.n
+ oaa.gov/gauges/seim1 . Map flooding with the Sea Level Rise app for Catc
+ h the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nh-FTPT-20270703@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270703T221100
+DTEND;TZID=America/New_York:20270704T001100
+SUMMARY:King tide near Fort Point (New Castle) (90% chance of flooding)
+DESCRIPTION:Predicted high tide 10.69 ft MLLW at 11:11 PM at NOAA tide st
+ ation Fort Point (New Castle) (8423898). Predicted only: no water level 
+ sensor here\, so the chance comes from the NOAA gauge at Seavey Island (
+ Portsmouth Harbor). Check the National Weather Service water level forec
+ ast for Seavey Island (Portsmouth Harbor) before you go: https://water.n
+ oaa.gov/gauges/seim1 . Map flooding with the Sea Level Rise app for Catc
+ h the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nh-FTPT-20270705@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270704T230600
+DTEND;TZID=America/New_York:20270705T010600
+SUMMARY:King tide near Fort Point (New Castle) (96% chance of flooding)
+DESCRIPTION:Predicted high tide 10.91 ft MLLW at 12:06 AM at NOAA tide st
+ ation Fort Point (New Castle) (8423898). Predicted only: no water level 
+ sensor here\, so the chance comes from the NOAA gauge at Seavey Island (
+ Portsmouth Harbor). Check the National Weather Service water level forec
+ ast for Seavey Island (Portsmouth Harbor) before you go: https://water.n
+ oaa.gov/gauges/seim1 . Map flooding with the Sea Level Rise app for Catc
+ h the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nh-FTPT-20270706@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270706T000100
+DTEND;TZID=America/New_York:20270706T020100
+SUMMARY:King tide near Fort Point (New Castle) (96% chance of flooding)
+DESCRIPTION:Predicted high tide 10.96 ft MLLW at 1:01 AM at NOAA tide sta
+ tion Fort Point (New Castle) (8423898). Predicted only: no water level s
+ ensor here\, so the chance comes from the NOAA gauge at Seavey Island (P
+ ortsmouth Harbor). Check the National Weather Service water level foreca
+ st for Seavey Island (Portsmouth Harbor) before you go: https://water.no
+ aa.gov/gauges/seim1 . Map flooding with the Sea Level Rise app for Catch
+  the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nh-FTPT-20270707@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270707T005700
+DTEND;TZID=America/New_York:20270707T025700
+SUMMARY:King tide near Fort Point (New Castle) (93% chance of flooding)
+DESCRIPTION:Predicted high tide 10.80 ft MLLW at 1:57 AM at NOAA tide sta
+ tion Fort Point (New Castle) (8423898). Predicted only: no water level s
+ ensor here\, so the chance comes from the NOAA gauge at Seavey Island (P
+ ortsmouth Harbor). Check the National Weather Service water level foreca
+ st for Seavey Island (Portsmouth Harbor) before you go: https://water.no
+ aa.gov/gauges/seim1 . Map flooding with the Sea Level Rise app for Catch
+  the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nh-FTPT-20270708@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270708T015300
+DTEND;TZID=America/New_York:20270708T035300
+SUMMARY:King tide near Fort Point (New Castle) (74% chance of flooding)
+DESCRIPTION:Predicted high tide 10.43 ft MLLW at 2:53 AM at NOAA tide sta
+ tion Fort Point (New Castle) (8423898). Predicted only: no water level s
+ ensor here\, so the chance comes from the NOAA gauge at Seavey Island (P
+ ortsmouth Harbor). Check the National Weather Service water level foreca
+ st for Seavey Island (Portsmouth Harbor) before you go: https://water.no
+ aa.gov/gauges/seim1 . Map flooding with the Sea Level Rise app for Catch
+  the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nh-FTPT-20270731@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270731T205800
+DTEND;TZID=America/New_York:20270731T225800
+SUMMARY:King tide near Fort Point (New Castle) (69% chance of flooding)
+DESCRIPTION:Predicted high tide 10.36 ft MLLW at 9:58 PM at NOAA tide sta
+ tion Fort Point (New Castle) (8423898). Predicted only: no water level s
+ ensor here\, so the chance comes from the NOAA gauge at Seavey Island (P
+ ortsmouth Harbor). Check the National Weather Service water level foreca
+ st for Seavey Island (Portsmouth Harbor) before you go: https://water.no
+ aa.gov/gauges/seim1 . Map flooding with the Sea Level Rise app for Catch
+  the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nh-FTPT-20270801@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270801T215600
+DTEND;TZID=America/New_York:20270801T235600
+SUMMARY:King tide near Fort Point (New Castle) (91% chance of flooding)
+DESCRIPTION:Predicted high tide 10.73 ft MLLW at 10:56 PM at NOAA tide st
+ ation Fort Point (New Castle) (8423898). Predicted only: no water level 
+ sensor here\, so the chance comes from the NOAA gauge at Seavey Island (
+ Portsmouth Harbor). Check the National Weather Service water level forec
+ ast for Seavey Island (Portsmouth Harbor) before you go: https://water.n
+ oaa.gov/gauges/seim1 . Map flooding with the Sea Level Rise app for Catc
+ h the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nh-FTPT-20270802@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270802T225200
+DTEND;TZID=America/New_York:20270803T005200
+SUMMARY:King tide near Fort Point (New Castle) (96% chance of flooding)
+DESCRIPTION:Predicted high tide 10.95 ft MLLW at 11:52 PM at NOAA tide st
+ ation Fort Point (New Castle) (8423898). Predicted only: no water level 
+ sensor here\, so the chance comes from the NOAA gauge at Seavey Island (
+ Portsmouth Harbor). Check the National Weather Service water level forec
+ ast for Seavey Island (Portsmouth Harbor) before you go: https://water.n
+ oaa.gov/gauges/seim1 . Map flooding with the Sea Level Rise app for Catc
+ h the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nh-FTPT-20270804@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270803T234700
+DTEND;TZID=America/New_York:20270804T014700
+SUMMARY:King tide near Fort Point (New Castle) (96% chance of flooding)
+DESCRIPTION:Predicted high tide 10.95 ft MLLW at 12:47 AM at NOAA tide st
+ ation Fort Point (New Castle) (8423898). Predicted only: no water level 
+ sensor here\, so the chance comes from the NOAA gauge at Seavey Island (
+ Portsmouth Harbor). Check the National Weather Service water level forec
+ ast for Seavey Island (Portsmouth Harbor) before you go: https://water.n
+ oaa.gov/gauges/seim1 . Map flooding with the Sea Level Rise app for Catc
+ h the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nh-FTPT-20270805@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270805T004100
+DTEND;TZID=America/New_York:20270805T024100
+SUMMARY:King tide near Fort Point (New Castle) (91% chance of flooding)
+DESCRIPTION:Predicted high tide 10.73 ft MLLW at 1:41 AM at NOAA tide sta
+ tion Fort Point (New Castle) (8423898). Predicted only: no water level s
+ ensor here\, so the chance comes from the NOAA gauge at Seavey Island (P
+ ortsmouth Harbor). Check the National Weather Service water level foreca
+ st for Seavey Island (Portsmouth Harbor) before you go: https://water.no
+ aa.gov/gauges/seim1 . Map flooding with the Sea Level Rise app for Catch
+  the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nh-FTPT-20270806@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270806T140500
+DTEND;TZID=America/New_York:20270806T160500
+SUMMARY:King tide near Fort Point (New Castle) (61% chance of flooding)
+DESCRIPTION:Predicted high tide 10.16 ft MLLW at 3:05 PM at NOAA tide sta
+ tion Fort Point (New Castle) (8423898). Predicted only: no water level s
+ ensor here\, so the chance comes from the NOAA gauge at Seavey Island (P
+ ortsmouth Harbor). Check the National Weather Service water level foreca
+ st for Seavey Island (Portsmouth Harbor) before you go: https://water.no
+ aa.gov/gauges/seim1 . Map flooding with the Sea Level Rise app for Catch
+  the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nh-FTPT-20270829@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270829T204500
+DTEND;TZID=America/New_York:20270829T224500
+SUMMARY:King tide near Fort Point (New Castle) (57% chance of flooding)
+DESCRIPTION:Predicted high tide 10.24 ft MLLW at 9:45 PM at NOAA tide sta
+ tion Fort Point (New Castle) (8423898). Predicted only: no water level s
+ ensor here\, so the chance comes from the NOAA gauge at Seavey Island (P
+ ortsmouth Harbor). Check the National Weather Service water level foreca
+ st for Seavey Island (Portsmouth Harbor) before you go: https://water.no
+ aa.gov/gauges/seim1 . Map flooding with the Sea Level Rise app for Catch
+  the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nh-FTPT-20270830@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270830T214300
+DTEND;TZID=America/New_York:20270830T234300
+SUMMARY:King tide near Fort Point (New Castle) (84% chance of flooding)
+DESCRIPTION:Predicted high tide 10.57 ft MLLW at 10:43 PM at NOAA tide st
+ ation Fort Point (New Castle) (8423898). Predicted only: no water level 
+ sensor here\, so the chance comes from the NOAA gauge at Seavey Island (
+ Portsmouth Harbor). Check the National Weather Service water level forec
+ ast for Seavey Island (Portsmouth Harbor) before you go: https://water.n
+ oaa.gov/gauges/seim1 . Map flooding with the Sea Level Rise app for Catc
+ h the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nh-FTPT-20270831@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270831T223800
+DTEND;TZID=America/New_York:20270901T003800
+SUMMARY:King tide near Fort Point (New Castle) (92% chance of flooding)
+DESCRIPTION:Predicted high tide 10.73 ft MLLW at 11:38 PM at NOAA tide st
+ ation Fort Point (New Castle) (8423898). Predicted only: no water level 
+ sensor here\, so the chance comes from the NOAA gauge at Seavey Island (
+ Portsmouth Harbor). Check the National Weather Service water level forec
+ ast for Seavey Island (Portsmouth Harbor) before you go: https://water.n
+ oaa.gov/gauges/seim1 . Map flooding with the Sea Level Rise app for Catc
+ h the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nh-FTPT-20270901@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270901T111000
+DTEND;TZID=America/New_York:20270901T131000
+SUMMARY:King tide near Fort Point (New Castle) (51% chance of flooding)
+DESCRIPTION:Predicted high tide 10.19 ft MLLW at 12:10 PM at NOAA tide st
+ ation Fort Point (New Castle) (8423898). Predicted only: no water level 
+ sensor here\, so the chance comes from the NOAA gauge at Seavey Island (
+ Portsmouth Harbor). Check the National Weather Service water level forec
+ ast for Seavey Island (Portsmouth Harbor) before you go: https://water.n
+ oaa.gov/gauges/seim1 . Map flooding with the Sea Level Rise app for Catc
+ h the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nh-FTPT-20270902@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270901T233100
+DTEND;TZID=America/New_York:20270902T013100
+SUMMARY:King tide near Fort Point (New Castle) (89% chance of flooding)
+DESCRIPTION:Predicted high tide 10.67 ft MLLW at 12:31 AM at NOAA tide st
+ ation Fort Point (New Castle) (8423898). Predicted only: no water level 
+ sensor here\, so the chance comes from the NOAA gauge at Seavey Island (
+ Portsmouth Harbor). Check the National Weather Service water level forec
+ ast for Seavey Island (Portsmouth Harbor) before you go: https://water.n
+ oaa.gov/gauges/seim1 . Map flooding with the Sea Level Rise app for Catc
+ h the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nh-FTPT-20270903@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270903T124600
+DTEND;TZID=America/New_York:20270903T144600
+SUMMARY:King tide near Fort Point (New Castle) (77% chance of flooding)
+DESCRIPTION:Predicted high tide 10.46 ft MLLW at 1:46 PM at NOAA tide sta
+ tion Fort Point (New Castle) (8423898). Predicted only: no water level s
+ ensor here\, so the chance comes from the NOAA gauge at Seavey Island (P
+ ortsmouth Harbor). Check the National Weather Service water level foreca
+ st for Seavey Island (Portsmouth Harbor) before you go: https://water.no
+ aa.gov/gauges/seim1 . Map flooding with the Sea Level Rise app for Catch
+  the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nh-FTPT-20270904@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270904T133400
+DTEND;TZID=America/New_York:20270904T153400
+SUMMARY:King tide near Fort Point (New Castle) (59% chance of flooding)
+DESCRIPTION:Predicted high tide 10.27 ft MLLW at 2:34 PM at NOAA tide sta
+ tion Fort Point (New Castle) (8423898). Predicted only: no water level s
+ ensor here\, so the chance comes from the NOAA gauge at Seavey Island (P
+ ortsmouth Harbor). Check the National Weather Service water level foreca
+ st for Seavey Island (Portsmouth Harbor) before you go: https://water.no
+ aa.gov/gauges/seim1 . Map flooding with the Sea Level Rise app for Catch
+  the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nh-FTPT-20270928@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270928T213000
+DTEND;TZID=America/New_York:20270928T233000
+SUMMARY:King tide near Fort Point (New Castle) (50% chance of flooding)
+DESCRIPTION:Predicted high tide 10.18 ft MLLW at 10:30 PM at NOAA tide st
+ ation Fort Point (New Castle) (8423898). Predicted only: no water level 
+ sensor here\, so the chance comes from the NOAA gauge at Seavey Island (
+ Portsmouth Harbor). Check the National Weather Service water level forec
+ ast for Seavey Island (Portsmouth Harbor) before you go: https://water.n
+ oaa.gov/gauges/seim1 . Map flooding with the Sea Level Rise app for Catc
+ h the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nh-FTPT-20270929@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270929T095800
+DTEND;TZID=America/New_York:20270929T115800
+SUMMARY:King tide near Fort Point (New Castle) (58% chance of flooding)
+DESCRIPTION:Predicted high tide 10.15 ft MLLW at 10:58 AM at NOAA tide st
+ ation Fort Point (New Castle) (8423898). Predicted only: no water level 
+ sensor here\, so the chance comes from the NOAA gauge at Seavey Island (
+ Portsmouth Harbor). Check the National Weather Service water level forec
+ ast for Seavey Island (Portsmouth Harbor) before you go: https://water.n
+ oaa.gov/gauges/seim1 . Map flooding with the Sea Level Rise app for Catc
+ h the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nh-FTPT-20270930@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270930T104600
+DTEND;TZID=America/New_York:20270930T124600
+SUMMARY:King tide near Fort Point (New Castle) (79% chance of flooding)
+DESCRIPTION:Predicted high tide 10.49 ft MLLW at 11:46 AM at NOAA tide st
+ ation Fort Point (New Castle) (8423898). Predicted only: no water level 
+ sensor here\, so the chance comes from the NOAA gauge at Seavey Island (
+ Portsmouth Harbor). Check the National Weather Service water level forec
+ ast for Seavey Island (Portsmouth Harbor) before you go: https://water.n
+ oaa.gov/gauges/seim1 . Map flooding with the Sea Level Rise app for Catc
+ h the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nh-FTPT-20271001@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271001T113200
+DTEND;TZID=America/New_York:20271001T133200
+SUMMARY:King tide near Fort Point (New Castle) (86% chance of flooding)
+DESCRIPTION:Predicted high tide 10.60 ft MLLW at 12:32 PM at NOAA tide st
+ ation Fort Point (New Castle) (8423898). Predicted only: no water level 
+ sensor here\, so the chance comes from the NOAA gauge at Seavey Island (
+ Portsmouth Harbor). Check the National Weather Service water level forec
+ ast for Seavey Island (Portsmouth Harbor) before you go: https://water.n
+ oaa.gov/gauges/seim1 . Map flooding with the Sea Level Rise app for Catc
+ h the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nh-FTPT-20271002@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271002T121800
+DTEND;TZID=America/New_York:20271002T141800
+SUMMARY:King tide near Fort Point (New Castle) (78% chance of flooding)
+DESCRIPTION:Predicted high tide 10.47 ft MLLW at 1:18 PM at NOAA tide sta
+ tion Fort Point (New Castle) (8423898). Predicted only: no water level s
+ ensor here\, so the chance comes from the NOAA gauge at Seavey Island (P
+ ortsmouth Harbor). Check the National Weather Service water level foreca
+ st for Seavey Island (Portsmouth Harbor) before you go: https://water.no
+ aa.gov/gauges/seim1 . Map flooding with the Sea Level Rise app for Catch
+  the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nh-FTPT-20271003@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271003T130400
+DTEND;TZID=America/New_York:20271003T150400
+SUMMARY:King tide near Fort Point (New Castle) (47% chance of flooding)
+DESCRIPTION:Predicted high tide 10.16 ft MLLW at 2:04 PM at NOAA tide sta
+ tion Fort Point (New Castle) (8423898). Predicted only: no water level s
+ ensor here\, so the chance comes from the NOAA gauge at Seavey Island (P
+ ortsmouth Harbor). Check the National Weather Service water level foreca
+ st for Seavey Island (Portsmouth Harbor) before you go: https://water.no
+ aa.gov/gauges/seim1 . Map flooding with the Sea Level Rise app for Catch
+  the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nh-FTPT-20271028@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271028T093700
+DTEND;TZID=America/New_York:20271028T113700
+SUMMARY:King tide near Fort Point (New Castle) (62% chance of flooding)
+DESCRIPTION:Predicted high tide 10.29 ft MLLW at 10:37 AM at NOAA tide st
+ ation Fort Point (New Castle) (8423898). Predicted only: no water level 
+ sensor here\, so the chance comes from the NOAA gauge at Seavey Island (
+ Portsmouth Harbor). Check the National Weather Service water level forec
+ ast for Seavey Island (Portsmouth Harbor) before you go: https://water.n
+ oaa.gov/gauges/seim1 . Map flooding with the Sea Level Rise app for Catc
+ h the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nh-FTPT-20271029@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271029T102400
+DTEND;TZID=America/New_York:20271029T122400
+SUMMARY:King tide near Fort Point (New Castle) (77% chance of flooding)
+DESCRIPTION:Predicted high tide 10.47 ft MLLW at 11:24 AM at NOAA tide st
+ ation Fort Point (New Castle) (8423898). Predicted only: no water level 
+ sensor here\, so the chance comes from the NOAA gauge at Seavey Island (
+ Portsmouth Harbor). Check the National Weather Service water level forec
+ ast for Seavey Island (Portsmouth Harbor) before you go: https://water.n
+ oaa.gov/gauges/seim1 . Map flooding with the Sea Level Rise app for Catc
+ h the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nh-FTPT-20271030@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271030T110900
+DTEND;TZID=America/New_York:20271030T130900
+SUMMARY:King tide near Fort Point (New Castle) (75% chance of flooding)
+DESCRIPTION:Predicted high tide 10.45 ft MLLW at 12:09 PM at NOAA tide st
+ ation Fort Point (New Castle) (8423898). Predicted only: no water level 
+ sensor here\, so the chance comes from the NOAA gauge at Seavey Island (
+ Portsmouth Harbor). Check the National Weather Service water level forec
+ ast for Seavey Island (Portsmouth Harbor) before you go: https://water.n
+ oaa.gov/gauges/seim1 . Map flooding with the Sea Level Rise app for Catc
+ h the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nh-FTPT-20271031@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271031T115300
+DTEND;TZID=America/New_York:20271031T135300
+SUMMARY:King tide near Fort Point (New Castle) (58% chance of flooding)
+DESCRIPTION:Predicted high tide 10.25 ft MLLW at 12:53 PM at NOAA tide st
+ ation Fort Point (New Castle) (8423898). Predicted only: no water level 
+ sensor here\, so the chance comes from the NOAA gauge at Seavey Island (
+ Portsmouth Harbor). Check the National Weather Service water level forec
+ ast for Seavey Island (Portsmouth Harbor) before you go: https://water.n
+ oaa.gov/gauges/seim1 . Map flooding with the Sea Level Rise app for Catc
+ h the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nh-FTPT-20271115@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271115T101900
+DTEND;TZID=America/New_York:20271115T121900
+SUMMARY:Amplified tide near Fort Point (New Castle) (40% chance of floodi
+ ng)
+DESCRIPTION:Predicted high tide 10.08 ft MLLW at 11:19 AM at NOAA tide st
+ ation Fort Point (New Castle) (8423898). Predicted only: no water level 
+ sensor here\, so the chance comes from the NOAA gauge at Seavey Island (
+ Portsmouth Harbor). Check the National Weather Service water level forec
+ ast for Seavey Island (Portsmouth Harbor) before you go: https://water.n
+ oaa.gov/gauges/seim1 . Map flooding with the Sea Level Rise app for Catc
+ h the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nh-FTPT-20271116@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271116T110400
+DTEND;TZID=America/New_York:20271116T130400
+SUMMARY:King tide near Fort Point (New Castle) (48% chance of flooding)
+DESCRIPTION:Predicted high tide 10.17 ft MLLW at 12:04 PM at NOAA tide st
+ ation Fort Point (New Castle) (8423898). Predicted only: no water level 
+ sensor here\, so the chance comes from the NOAA gauge at Seavey Island (
+ Portsmouth Harbor). Check the National Weather Service water level forec
+ ast for Seavey Island (Portsmouth Harbor) before you go: https://water.n
+ oaa.gov/gauges/seim1 . Map flooding with the Sea Level Rise app for Catc
+ h the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nh-FTPT-20271117@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271117T115200
+DTEND;TZID=America/New_York:20271117T135200
+SUMMARY:Amplified tide near Fort Point (New Castle) (45% chance of floodi
+ ng)
+DESCRIPTION:Predicted high tide 10.13 ft MLLW at 12:52 PM at NOAA tide st
+ ation Fort Point (New Castle) (8423898). Predicted only: no water level 
+ sensor here\, so the chance comes from the NOAA gauge at Seavey Island (
+ Portsmouth Harbor). Check the National Weather Service water level forec
+ ast for Seavey Island (Portsmouth Harbor) before you go: https://water.n
+ oaa.gov/gauges/seim1 . Map flooding with the Sea Level Rise app for Catc
+ h the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nh-FTPT-20271126@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271126T081900
+DTEND;TZID=America/New_York:20271126T101900
+SUMMARY:Amplified tide near Fort Point (New Castle) (40% chance of floodi
+ ng)
+DESCRIPTION:Predicted high tide 10.08 ft MLLW at 9:19 AM at NOAA tide sta
+ tion Fort Point (New Castle) (8423898). Predicted only: no water level s
+ ensor here\, so the chance comes from the NOAA gauge at Seavey Island (P
+ ortsmouth Harbor). Check the National Weather Service water level foreca
+ st for Seavey Island (Portsmouth Harbor) before you go: https://water.no
+ aa.gov/gauges/seim1 . Map flooding with the Sea Level Rise app for Catch
+  the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nh-FTPT-20271127@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271127T090500
+DTEND;TZID=America/New_York:20271127T110500
+SUMMARY:Amplified tide near Fort Point (New Castle) (45% chance of floodi
+ ng)
+DESCRIPTION:Predicted high tide 10.14 ft MLLW at 10:05 AM at NOAA tide st
+ ation Fort Point (New Castle) (8423898). Predicted only: no water level 
+ sensor here\, so the chance comes from the NOAA gauge at Seavey Island (
+ Portsmouth Harbor). Check the National Weather Service water level forec
+ ast for Seavey Island (Portsmouth Harbor) before you go: https://water.n
+ oaa.gov/gauges/seim1 . Map flooding with the Sea Level Rise app for Catc
+ h the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nh-FTPT-20271128@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271128T095000
+DTEND;TZID=America/New_York:20271128T115000
+SUMMARY:Amplified tide near Fort Point (New Castle) (39% chance of floodi
+ ng)
+DESCRIPTION:Predicted high tide 10.07 ft MLLW at 10:50 AM at NOAA tide st
+ ation Fort Point (New Castle) (8423898). Predicted only: no water level 
+ sensor here\, so the chance comes from the NOAA gauge at Seavey Island (
+ Portsmouth Harbor). Check the National Weather Service water level forec
+ ast for Seavey Island (Portsmouth Harbor) before you go: https://water.n
+ oaa.gov/gauges/seim1 . Map flooding with the Sea Level Rise app for Catc
+ h the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nh-FTPT-20271213@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271213T091100
+DTEND;TZID=America/New_York:20271213T111100
+SUMMARY:Amplified tide near Fort Point (New Castle) (43% chance of floodi
+ ng)
+DESCRIPTION:Predicted high tide 10.10 ft MLLW at 10:11 AM at NOAA tide st
+ ation Fort Point (New Castle) (8423898). Predicted only: no water level 
+ sensor here\, so the chance comes from the NOAA gauge at Seavey Island (
+ Portsmouth Harbor). Check the National Weather Service water level forec
+ ast for Seavey Island (Portsmouth Harbor) before you go: https://water.n
+ oaa.gov/gauges/seim1 . Map flooding with the Sea Level Rise app for Catc
+ h the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nh-FTPT-20271214@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271214T095900
+DTEND;TZID=America/New_York:20271214T115900
+SUMMARY:King tide near Fort Point (New Castle) (71% chance of flooding)
+DESCRIPTION:Predicted high tide 10.38 ft MLLW at 10:59 AM at NOAA tide st
+ ation Fort Point (New Castle) (8423898). Predicted only: no water level 
+ sensor here\, so the chance comes from the NOAA gauge at Seavey Island (
+ Portsmouth Harbor). Check the National Weather Service water level forec
+ ast for Seavey Island (Portsmouth Harbor) before you go: https://water.n
+ oaa.gov/gauges/seim1 . Map flooding with the Sea Level Rise app for Catc
+ h the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nh-FTPT-20271215@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271215T104800
+DTEND;TZID=America/New_York:20271215T124800
+SUMMARY:King tide near Fort Point (New Castle) (81% chance of flooding)
+DESCRIPTION:Predicted high tide 10.53 ft MLLW at 11:48 AM at NOAA tide st
+ ation Fort Point (New Castle) (8423898). Predicted only: no water level 
+ sensor here\, so the chance comes from the NOAA gauge at Seavey Island (
+ Portsmouth Harbor). Check the National Weather Service water level forec
+ ast for Seavey Island (Portsmouth Harbor) before you go: https://water.n
+ oaa.gov/gauges/seim1 . Map flooding with the Sea Level Rise app for Catc
+ h the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nh-FTPT-20271216@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271216T114000
+DTEND;TZID=America/New_York:20271216T134000
+SUMMARY:King tide near Fort Point (New Castle) (79% chance of flooding)
+DESCRIPTION:Predicted high tide 10.50 ft MLLW at 12:40 PM at NOAA tide st
+ ation Fort Point (New Castle) (8423898). Predicted only: no water level 
+ sensor here\, so the chance comes from the NOAA gauge at Seavey Island (
+ Portsmouth Harbor). Check the National Weather Service water level forec
+ ast for Seavey Island (Portsmouth Harbor) before you go: https://water.n
+ oaa.gov/gauges/seim1 . Map flooding with the Sea Level Rise app for Catc
+ h the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nh-FTPT-20271217@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271217T123300
+DTEND;TZID=America/New_York:20271217T143300
+SUMMARY:King tide near Fort Point (New Castle) (61% chance of flooding)
+DESCRIPTION:Predicted high tide 10.28 ft MLLW at 1:33 PM at NOAA tide sta
+ tion Fort Point (New Castle) (8423898). Predicted only: no water level s
+ ensor here\, so the chance comes from the NOAA gauge at Seavey Island (P
+ ortsmouth Harbor). Check the National Weather Service water level foreca
+ st for Seavey Island (Portsmouth Harbor) before you go: https://water.no
+ aa.gov/gauges/seim1 . Map flooding with the Sea Level Rise app for Catch
+  the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

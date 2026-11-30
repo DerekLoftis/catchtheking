@@ -1,0 +1,1258 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//VIMS CCRM//Massachusetts Tidal Flooding Calendar 2027//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:2027 high tides (MA) - Duxbury Harbor
+X-WR-TIMEZONE:America/New_York
+REFRESH-INTERVAL;VALUE=DURATION:P7D
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:ctk2027-ma-DUXB-20270120@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270120T075400
+DTEND;TZID=America/New_York:20270120T095400
+SUMMARY:Amplified tide near Duxbury Harbor (47% chance of flooding)
+DESCRIPTION:Predicted high tide 11.31 ft MLLW at 8:54 AM at NOAA tide sta
+ tion Duxbury Harbor (8446166). Predicted only: no water level sensor her
+ e\, so the chance comes from the NOAA gauge at Boston. Check the Nationa
+ l Weather Service water level forecast for Boston before you go: https:/
+ /water.noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise app 
+ for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-DUXB-20270121@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270121T085100
+DTEND;TZID=America/New_York:20270121T105100
+SUMMARY:King tide near Duxbury Harbor (83% chance of flooding)
+DESCRIPTION:Predicted high tide 11.69 ft MLLW at 9:51 AM at NOAA tide sta
+ tion Duxbury Harbor (8446166). Predicted only: no water level sensor her
+ e\, so the chance comes from the NOAA gauge at Boston. Check the Nationa
+ l Weather Service water level forecast for Boston before you go: https:/
+ /water.noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise app 
+ for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-DUXB-20270122@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270122T094700
+DTEND;TZID=America/New_York:20270122T114700
+SUMMARY:King tide near Duxbury Harbor (95% chance of flooding)
+DESCRIPTION:Predicted high tide 11.99 ft MLLW at 10:47 AM at NOAA tide st
+ ation Duxbury Harbor (8446166). Predicted only: no water level sensor he
+ re\, so the chance comes from the NOAA gauge at Boston. Check the Nation
+ al Weather Service water level forecast for Boston before you go: https:
+ //water.noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise app
+  for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-DUXB-20270123@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270123T104000
+DTEND;TZID=America/New_York:20270123T124000
+SUMMARY:King tide near Duxbury Harbor (97% chance of flooding)
+DESCRIPTION:Predicted high tide 12.13 ft MLLW at 11:40 AM at NOAA tide st
+ ation Duxbury Harbor (8446166). Predicted only: no water level sensor he
+ re\, so the chance comes from the NOAA gauge at Boston. Check the Nation
+ al Weather Service water level forecast for Boston before you go: https:
+ //water.noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise app
+  for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-DUXB-20270124@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270124T113200
+DTEND;TZID=America/New_York:20270124T133200
+SUMMARY:King tide near Duxbury Harbor (95% chance of flooding)
+DESCRIPTION:Predicted high tide 12.03 ft MLLW at 12:32 PM at NOAA tide st
+ ation Duxbury Harbor (8446166). Predicted only: no water level sensor he
+ re\, so the chance comes from the NOAA gauge at Boston. Check the Nation
+ al Weather Service water level forecast for Boston before you go: https:
+ //water.noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise app
+  for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-DUXB-20270125@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270125T122300
+DTEND;TZID=America/New_York:20270125T142300
+SUMMARY:King tide near Duxbury Harbor (83% chance of flooding)
+DESCRIPTION:Predicted high tide 11.69 ft MLLW at 1:23 PM at NOAA tide sta
+ tion Duxbury Harbor (8446166). Predicted only: no water level sensor her
+ e\, so the chance comes from the NOAA gauge at Boston. Check the Nationa
+ l Weather Service water level forecast for Boston before you go: https:/
+ /water.noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise app 
+ for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-DUXB-20270126@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270126T131500
+DTEND;TZID=America/New_York:20270126T151500
+SUMMARY:Amplified tide near Duxbury Harbor (32% chance of flooding)
+DESCRIPTION:Predicted high tide 11.16 ft MLLW at 2:15 PM at NOAA tide sta
+ tion Duxbury Harbor (8446166). Predicted only: no water level sensor her
+ e\, so the chance comes from the NOAA gauge at Boston. Check the Nationa
+ l Weather Service water level forecast for Boston before you go: https:/
+ /water.noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise app 
+ for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-DUXB-20270218@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270218T073700
+DTEND;TZID=America/New_York:20270218T093700
+SUMMARY:Amplified tide near Duxbury Harbor (27% chance of flooding)
+DESCRIPTION:Predicted high tide 11.11 ft MLLW at 8:37 AM at NOAA tide sta
+ tion Duxbury Harbor (8446166). Predicted only: no water level sensor her
+ e\, so the chance comes from the NOAA gauge at Boston. Check the Nationa
+ l Weather Service water level forecast for Boston before you go: https:/
+ /water.noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise app 
+ for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-DUXB-20270219@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270219T083600
+DTEND;TZID=America/New_York:20270219T103600
+SUMMARY:King tide near Duxbury Harbor (58% chance of flooding)
+DESCRIPTION:Predicted high tide 11.40 ft MLLW at 9:36 AM at NOAA tide sta
+ tion Duxbury Harbor (8446166). Predicted only: no water level sensor her
+ e\, so the chance comes from the NOAA gauge at Boston. Check the Nationa
+ l Weather Service water level forecast for Boston before you go: https:/
+ /water.noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise app 
+ for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-DUXB-20270220@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270220T093300
+DTEND;TZID=America/New_York:20270220T113300
+SUMMARY:King tide near Duxbury Harbor (77% chance of flooding)
+DESCRIPTION:Predicted high tide 11.62 ft MLLW at 10:33 AM at NOAA tide st
+ ation Duxbury Harbor (8446166). Predicted only: no water level sensor he
+ re\, so the chance comes from the NOAA gauge at Boston. Check the Nation
+ al Weather Service water level forecast for Boston before you go: https:
+ //water.noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise app
+  for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-DUXB-20270221@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270221T102600
+DTEND;TZID=America/New_York:20270221T122600
+SUMMARY:King tide near Duxbury Harbor (82% chance of flooding)
+DESCRIPTION:Predicted high tide 11.68 ft MLLW at 11:26 AM at NOAA tide st
+ ation Duxbury Harbor (8446166). Predicted only: no water level sensor he
+ re\, so the chance comes from the NOAA gauge at Boston. Check the Nation
+ al Weather Service water level forecast for Boston before you go: https:
+ //water.noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise app
+  for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-DUXB-20270222@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270222T111500
+DTEND;TZID=America/New_York:20270222T131500
+SUMMARY:King tide near Duxbury Harbor (71% chance of flooding)
+DESCRIPTION:Predicted high tide 11.55 ft MLLW at 12:15 PM at NOAA tide st
+ ation Duxbury Harbor (8446166). Predicted only: no water level sensor he
+ re\, so the chance comes from the NOAA gauge at Boston. Check the Nation
+ al Weather Service water level forecast for Boston before you go: https:
+ //water.noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise app
+  for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-DUXB-20270223@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270223T120300
+DTEND;TZID=America/New_York:20270223T140300
+SUMMARY:Amplified tide near Duxbury Harbor (37% chance of flooding)
+DESCRIPTION:Predicted high tide 11.21 ft MLLW at 1:03 PM at NOAA tide sta
+ tion Duxbury Harbor (8446166). Predicted only: no water level sensor her
+ e\, so the chance comes from the NOAA gauge at Boston. Check the Nationa
+ l Weather Service water level forecast for Boston before you go: https:/
+ /water.noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise app 
+ for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-DUXB-20270224@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270224T002600
+DTEND;TZID=America/New_York:20270224T022600
+SUMMARY:Amplified tide near Duxbury Harbor (38% chance of flooding)
+DESCRIPTION:Predicted high tide 11.23 ft MLLW at 1:26 AM at NOAA tide sta
+ tion Duxbury Harbor (8446166). Predicted only: no water level sensor her
+ e\, so the chance comes from the NOAA gauge at Boston. Check the Nationa
+ l Weather Service water level forecast for Boston before you go: https:/
+ /water.noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise app 
+ for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-DUXB-20270323@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270322T233100
+DTEND;TZID=America/New_York:20270323T013100
+SUMMARY:Amplified tide near Duxbury Harbor (35% chance of flooding)
+DESCRIPTION:Predicted high tide 11.19 ft MLLW at 12:31 AM at NOAA tide st
+ ation Duxbury Harbor (8446166). Predicted only: no water level sensor he
+ re\, so the chance comes from the NOAA gauge at Boston. Check the Nation
+ al Weather Service water level forecast for Boston before you go: https:
+ //water.noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise app
+  for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-DUXB-20270324@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270324T001500
+DTEND;TZID=America/New_York:20270324T021500
+SUMMARY:Amplified tide near Duxbury Harbor (47% chance of flooding)
+DESCRIPTION:Predicted high tide 11.31 ft MLLW at 1:15 AM at NOAA tide sta
+ tion Duxbury Harbor (8446166). Predicted only: no water level sensor her
+ e\, so the chance comes from the NOAA gauge at Boston. Check the Nationa
+ l Weather Service water level forecast for Boston before you go: https:/
+ /water.noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise app 
+ for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-DUXB-20270325@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270325T005700
+DTEND;TZID=America/New_York:20270325T025700
+SUMMARY:Amplified tide near Duxbury Harbor (40% chance of flooding)
+DESCRIPTION:Predicted high tide 11.24 ft MLLW at 1:57 AM at NOAA tide sta
+ tion Duxbury Harbor (8446166). Predicted only: no water level sensor her
+ e\, so the chance comes from the NOAA gauge at Boston. Check the Nationa
+ l Weather Service water level forecast for Boston before you go: https:/
+ /water.noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise app 
+ for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-DUXB-20270409@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270409T003100
+DTEND;TZID=America/New_York:20270409T023100
+SUMMARY:Amplified tide near Duxbury Harbor (33% chance of flooding)
+DESCRIPTION:Predicted high tide 11.17 ft MLLW at 1:31 AM at NOAA tide sta
+ tion Duxbury Harbor (8446166). Predicted only: no water level sensor her
+ e\, so the chance comes from the NOAA gauge at Boston. Check the Nationa
+ l Weather Service water level forecast for Boston before you go: https:/
+ /water.noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise app 
+ for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-DUXB-20270410@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270410T011600
+DTEND;TZID=America/New_York:20270410T031600
+SUMMARY:King tide near Duxbury Harbor (55% chance of flooding)
+DESCRIPTION:Predicted high tide 11.37 ft MLLW at 2:16 AM at NOAA tide sta
+ tion Duxbury Harbor (8446166). Predicted only: no water level sensor her
+ e\, so the chance comes from the NOAA gauge at Boston. Check the Nationa
+ l Weather Service water level forecast for Boston before you go: https:/
+ /water.noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise app 
+ for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-DUXB-20270411@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270411T020500
+DTEND;TZID=America/New_York:20270411T040500
+SUMMARY:King tide near Duxbury Harbor (60% chance of flooding)
+DESCRIPTION:Predicted high tide 11.41 ft MLLW at 3:05 AM at NOAA tide sta
+ tion Duxbury Harbor (8446166). Predicted only: no water level sensor her
+ e\, so the chance comes from the NOAA gauge at Boston. Check the Nationa
+ l Weather Service water level forecast for Boston before you go: https:/
+ /water.noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise app 
+ for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-DUXB-20270412@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270412T025800
+DTEND;TZID=America/New_York:20270412T045800
+SUMMARY:Amplified tide near Duxbury Harbor (47% chance of flooding)
+DESCRIPTION:Predicted high tide 11.32 ft MLLW at 3:58 AM at NOAA tide sta
+ tion Duxbury Harbor (8446166). Predicted only: no water level sensor her
+ e\, so the chance comes from the NOAA gauge at Boston. Check the Nationa
+ l Weather Service water level forecast for Boston before you go: https:/
+ /water.noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise app 
+ for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-DUXB-20270413@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270413T035400
+DTEND;TZID=America/New_York:20270413T055400
+SUMMARY:Amplified tide near Duxbury Harbor (28% chance of flooding)
+DESCRIPTION:Predicted high tide 11.12 ft MLLW at 4:54 AM at NOAA tide sta
+ tion Duxbury Harbor (8446166). Predicted only: no water level sensor her
+ e\, so the chance comes from the NOAA gauge at Boston. Check the Nationa
+ l Weather Service water level forecast for Boston before you go: https:/
+ /water.noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise app 
+ for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-DUXB-20270421@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270420T230600
+DTEND;TZID=America/New_York:20270421T010600
+SUMMARY:Amplified tide near Duxbury Harbor (34% chance of flooding)
+DESCRIPTION:Predicted high tide 11.19 ft MLLW at 12:06 AM at NOAA tide st
+ ation Duxbury Harbor (8446166). Predicted only: no water level sensor he
+ re\, so the chance comes from the NOAA gauge at Boston. Check the Nation
+ al Weather Service water level forecast for Boston before you go: https:
+ //water.noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise app
+  for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-DUXB-20270422@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270421T234800
+DTEND;TZID=America/New_York:20270422T014800
+SUMMARY:Amplified tide near Duxbury Harbor (33% chance of flooding)
+DESCRIPTION:Predicted high tide 11.17 ft MLLW at 12:48 AM at NOAA tide st
+ ation Duxbury Harbor (8446166). Predicted only: no water level sensor he
+ re\, so the chance comes from the NOAA gauge at Boston. Check the Nation
+ al Weather Service water level forecast for Boston before you go: https:
+ //water.noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise app
+  for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-DUXB-20270507@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270506T232100
+DTEND;TZID=America/New_York:20270507T012100
+SUMMARY:King tide near Duxbury Harbor (58% chance of flooding)
+DESCRIPTION:Predicted high tide 11.40 ft MLLW at 12:21 AM at NOAA tide st
+ ation Duxbury Harbor (8446166). Predicted only: no water level sensor he
+ re\, so the chance comes from the NOAA gauge at Boston. Check the Nation
+ al Weather Service water level forecast for Boston before you go: https:
+ //water.noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise app
+  for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-DUXB-20270508@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270508T000700
+DTEND;TZID=America/New_York:20270508T020700
+SUMMARY:King tide near Duxbury Harbor (85% chance of flooding)
+DESCRIPTION:Predicted high tide 11.72 ft MLLW at 1:07 AM at NOAA tide sta
+ tion Duxbury Harbor (8446166). Predicted only: no water level sensor her
+ e\, so the chance comes from the NOAA gauge at Boston. Check the Nationa
+ l Weather Service water level forecast for Boston before you go: https:/
+ /water.noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise app 
+ for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-DUXB-20270509@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270509T005500
+DTEND;TZID=America/New_York:20270509T025500
+SUMMARY:King tide near Duxbury Harbor (92% chance of flooding)
+DESCRIPTION:Predicted high tide 11.89 ft MLLW at 1:55 AM at NOAA tide sta
+ tion Duxbury Harbor (8446166). Predicted only: no water level sensor her
+ e\, so the chance comes from the NOAA gauge at Boston. Check the Nationa
+ l Weather Service water level forecast for Boston before you go: https:/
+ /water.noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise app 
+ for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-DUXB-20270510@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270510T014600
+DTEND;TZID=America/New_York:20270510T034600
+SUMMARY:King tide near Duxbury Harbor (91% chance of flooding)
+DESCRIPTION:Predicted high tide 11.86 ft MLLW at 2:46 AM at NOAA tide sta
+ tion Duxbury Harbor (8446166). Predicted only: no water level sensor her
+ e\, so the chance comes from the NOAA gauge at Boston. Check the Nationa
+ l Weather Service water level forecast for Boston before you go: https:/
+ /water.noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise app 
+ for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-DUXB-20270511@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270511T024100
+DTEND;TZID=America/New_York:20270511T044100
+SUMMARY:King tide near Duxbury Harbor (82% chance of flooding)
+DESCRIPTION:Predicted high tide 11.68 ft MLLW at 3:41 AM at NOAA tide sta
+ tion Duxbury Harbor (8446166). Predicted only: no water level sensor her
+ e\, so the chance comes from the NOAA gauge at Boston. Check the Nationa
+ l Weather Service water level forecast for Boston before you go: https:/
+ /water.noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise app 
+ for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-DUXB-20270512@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270512T033900
+DTEND;TZID=America/New_York:20270512T053900
+SUMMARY:King tide near Duxbury Harbor (54% chance of flooding)
+DESCRIPTION:Predicted high tide 11.37 ft MLLW at 4:39 AM at NOAA tide sta
+ tion Duxbury Harbor (8446166). Predicted only: no water level sensor her
+ e\, so the chance comes from the NOAA gauge at Boston. Check the Nationa
+ l Weather Service water level forecast for Boston before you go: https:/
+ /water.noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise app 
+ for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-DUXB-20270603@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270603T220700
+DTEND;TZID=America/New_York:20270604T000700
+SUMMARY:King tide near Duxbury Harbor (53% chance of flooding)
+DESCRIPTION:Predicted high tide 11.36 ft MLLW at 11:07 PM at NOAA tide st
+ ation Duxbury Harbor (8446166). Predicted only: no water level sensor he
+ re\, so the chance comes from the NOAA gauge at Boston. Check the Nation
+ al Weather Service water level forecast for Boston before you go: https:
+ //water.noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise app
+  for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-DUXB-20270604@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270604T225600
+DTEND;TZID=America/New_York:20270605T005600
+SUMMARY:King tide near Duxbury Harbor (88% chance of flooding)
+DESCRIPTION:Predicted high tide 11.79 ft MLLW at 11:56 PM at NOAA tide st
+ ation Duxbury Harbor (8446166). Predicted only: no water level sensor he
+ re\, so the chance comes from the NOAA gauge at Boston. Check the Nation
+ al Weather Service water level forecast for Boston before you go: https:
+ //water.noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise app
+  for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-DUXB-20270606@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270605T234600
+DTEND;TZID=America/New_York:20270606T014600
+SUMMARY:King tide near Duxbury Harbor (96% chance of flooding)
+DESCRIPTION:Predicted high tide 12.10 ft MLLW at 12:46 AM at NOAA tide st
+ ation Duxbury Harbor (8446166). Predicted only: no water level sensor he
+ re\, so the chance comes from the NOAA gauge at Boston. Check the Nation
+ al Weather Service water level forecast for Boston before you go: https:
+ //water.noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise app
+  for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-DUXB-20270607@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270607T003700
+DTEND;TZID=America/New_York:20270607T023700
+SUMMARY:King tide near Duxbury Harbor (98% chance of flooding)
+DESCRIPTION:Predicted high tide 12.23 ft MLLW at 1:37 AM at NOAA tide sta
+ tion Duxbury Harbor (8446166). Predicted only: no water level sensor her
+ e\, so the chance comes from the NOAA gauge at Boston. Check the Nationa
+ l Weather Service water level forecast for Boston before you go: https:/
+ /water.noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise app 
+ for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-DUXB-20270608@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270608T013000
+DTEND;TZID=America/New_York:20270608T033000
+SUMMARY:King tide near Duxbury Harbor (97% chance of flooding)
+DESCRIPTION:Predicted high tide 12.16 ft MLLW at 2:30 AM at NOAA tide sta
+ tion Duxbury Harbor (8446166). Predicted only: no water level sensor her
+ e\, so the chance comes from the NOAA gauge at Boston. Check the Nationa
+ l Weather Service water level forecast for Boston before you go: https:/
+ /water.noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise app 
+ for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-DUXB-20270609@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270609T022500
+DTEND;TZID=America/New_York:20270609T042500
+SUMMARY:King tide near Duxbury Harbor (92% chance of flooding)
+DESCRIPTION:Predicted high tide 11.88 ft MLLW at 3:25 AM at NOAA tide sta
+ tion Duxbury Harbor (8446166). Predicted only: no water level sensor her
+ e\, so the chance comes from the NOAA gauge at Boston. Check the Nationa
+ l Weather Service water level forecast for Boston before you go: https:/
+ /water.noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise app 
+ for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-DUXB-20270610@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270610T032300
+DTEND;TZID=America/New_York:20270610T052300
+SUMMARY:King tide near Duxbury Harbor (64% chance of flooding)
+DESCRIPTION:Predicted high tide 11.46 ft MLLW at 4:23 AM at NOAA tide sta
+ tion Duxbury Harbor (8446166). Predicted only: no water level sensor her
+ e\, so the chance comes from the NOAA gauge at Boston. Check the Nationa
+ l Weather Service water level forecast for Boston before you go: https:/
+ /water.noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise app 
+ for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-DUXB-20270701@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270701T204900
+DTEND;TZID=America/New_York:20270701T224900
+SUMMARY:Amplified tide near Duxbury Harbor (28% chance of flooding)
+DESCRIPTION:Predicted high tide 11.12 ft MLLW at 9:49 PM at NOAA tide sta
+ tion Duxbury Harbor (8446166). Predicted only: no water level sensor her
+ e\, so the chance comes from the NOAA gauge at Boston. Check the Nationa
+ l Weather Service water level forecast for Boston before you go: https:/
+ /water.noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise app 
+ for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-DUXB-20270702@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270702T214200
+DTEND;TZID=America/New_York:20270702T234200
+SUMMARY:King tide near Duxbury Harbor (73% chance of flooding)
+DESCRIPTION:Predicted high tide 11.56 ft MLLW at 10:42 PM at NOAA tide st
+ ation Duxbury Harbor (8446166). Predicted only: no water level sensor he
+ re\, so the chance comes from the NOAA gauge at Boston. Check the Nation
+ al Weather Service water level forecast for Boston before you go: https:
+ //water.noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise app
+  for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-DUXB-20270703@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270703T223600
+DTEND;TZID=America/New_York:20270704T003600
+SUMMARY:King tide near Duxbury Harbor (94% chance of flooding)
+DESCRIPTION:Predicted high tide 11.97 ft MLLW at 11:36 PM at NOAA tide st
+ ation Duxbury Harbor (8446166). Predicted only: no water level sensor he
+ re\, so the chance comes from the NOAA gauge at Boston. Check the Nation
+ al Weather Service water level forecast for Boston before you go: https:
+ //water.noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise app
+  for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-DUXB-20270705@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270704T232900
+DTEND;TZID=America/New_York:20270705T012900
+SUMMARY:King tide near Duxbury Harbor (98% chance of flooding)
+DESCRIPTION:Predicted high tide 12.27 ft MLLW at 12:29 AM at NOAA tide st
+ ation Duxbury Harbor (8446166). Predicted only: no water level sensor he
+ re\, so the chance comes from the NOAA gauge at Boston. Check the Nation
+ al Weather Service water level forecast for Boston before you go: https:
+ //water.noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise app
+  for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-DUXB-20270706@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270706T002100
+DTEND;TZID=America/New_York:20270706T022100
+SUMMARY:King tide near Duxbury Harbor (98% chance of flooding)
+DESCRIPTION:Predicted high tide 12.37 ft MLLW at 1:21 AM at NOAA tide sta
+ tion Duxbury Harbor (8446166). Predicted only: no water level sensor her
+ e\, so the chance comes from the NOAA gauge at Boston. Check the Nationa
+ l Weather Service water level forecast for Boston before you go: https:/
+ /water.noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise app 
+ for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-DUXB-20270707@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270707T011400
+DTEND;TZID=America/New_York:20270707T031400
+SUMMARY:King tide near Duxbury Harbor (98% chance of flooding)
+DESCRIPTION:Predicted high tide 12.23 ft MLLW at 2:14 AM at NOAA tide sta
+ tion Duxbury Harbor (8446166). Predicted only: no water level sensor her
+ e\, so the chance comes from the NOAA gauge at Boston. Check the Nationa
+ l Weather Service water level forecast for Boston before you go: https:/
+ /water.noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise app 
+ for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-DUXB-20270708@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270708T020800
+DTEND;TZID=America/New_York:20270708T040800
+SUMMARY:King tide near Duxbury Harbor (92% chance of flooding)
+DESCRIPTION:Predicted high tide 11.87 ft MLLW at 3:08 AM at NOAA tide sta
+ tion Duxbury Harbor (8446166). Predicted only: no water level sensor her
+ e\, so the chance comes from the NOAA gauge at Boston. Check the Nationa
+ l Weather Service water level forecast for Boston before you go: https:/
+ /water.noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise app 
+ for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-DUXB-20270709@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270709T030400
+DTEND;TZID=America/New_York:20270709T050400
+SUMMARY:Amplified tide near Duxbury Harbor (51% chance of flooding)
+DESCRIPTION:Predicted high tide 11.34 ft MLLW at 4:04 AM at NOAA tide sta
+ tion Duxbury Harbor (8446166). Predicted only: no water level sensor her
+ e\, so the chance comes from the NOAA gauge at Boston. Check the Nationa
+ l Weather Service water level forecast for Boston before you go: https:/
+ /water.noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise app 
+ for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-DUXB-20270730@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270730T202500
+DTEND;TZID=America/New_York:20270730T222500
+SUMMARY:Amplified tide near Duxbury Harbor (33% chance of flooding)
+DESCRIPTION:Predicted high tide 11.17 ft MLLW at 9:25 PM at NOAA tide sta
+ tion Duxbury Harbor (8446166). Predicted only: no water level sensor her
+ e\, so the chance comes from the NOAA gauge at Boston. Check the Nationa
+ l Weather Service water level forecast for Boston before you go: https:/
+ /water.noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise app 
+ for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-DUXB-20270731@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270731T212200
+DTEND;TZID=America/New_York:20270731T232200
+SUMMARY:King tide near Duxbury Harbor (76% chance of flooding)
+DESCRIPTION:Predicted high tide 11.59 ft MLLW at 10:22 PM at NOAA tide st
+ ation Duxbury Harbor (8446166). Predicted only: no water level sensor he
+ re\, so the chance comes from the NOAA gauge at Boston. Check the Nation
+ al Weather Service water level forecast for Boston before you go: https:
+ //water.noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise app
+  for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-DUXB-20270801@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270801T221800
+DTEND;TZID=America/New_York:20270802T001800
+SUMMARY:King tide near Duxbury Harbor (94% chance of flooding)
+DESCRIPTION:Predicted high tide 11.96 ft MLLW at 11:18 PM at NOAA tide st
+ ation Duxbury Harbor (8446166). Predicted only: no water level sensor he
+ re\, so the chance comes from the NOAA gauge at Boston. Check the Nation
+ al Weather Service water level forecast for Boston before you go: https:
+ //water.noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise app
+  for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-DUXB-20270803@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270802T231300
+DTEND;TZID=America/New_York:20270803T011300
+SUMMARY:King tide near Duxbury Harbor (97% chance of flooding)
+DESCRIPTION:Predicted high tide 12.20 ft MLLW at 12:13 AM at NOAA tide st
+ ation Duxbury Harbor (8446166). Predicted only: no water level sensor he
+ re\, so the chance comes from the NOAA gauge at Boston. Check the Nation
+ al Weather Service water level forecast for Boston before you go: https:
+ //water.noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise app
+  for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-DUXB-20270804@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270804T000500
+DTEND;TZID=America/New_York:20270804T020500
+SUMMARY:King tide near Duxbury Harbor (98% chance of flooding)
+DESCRIPTION:Predicted high tide 12.24 ft MLLW at 1:05 AM at NOAA tide sta
+ tion Duxbury Harbor (8446166). Predicted only: no water level sensor her
+ e\, so the chance comes from the NOAA gauge at Boston. Check the Nationa
+ l Weather Service water level forecast for Boston before you go: https:/
+ /water.noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise app 
+ for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-DUXB-20270805@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270805T005700
+DTEND;TZID=America/New_York:20270805T025700
+SUMMARY:King tide near Duxbury Harbor (96% chance of flooding)
+DESCRIPTION:Predicted high tide 12.04 ft MLLW at 1:57 AM at NOAA tide sta
+ tion Duxbury Harbor (8446166). Predicted only: no water level sensor her
+ e\, so the chance comes from the NOAA gauge at Boston. Check the Nationa
+ l Weather Service water level forecast for Boston before you go: https:/
+ /water.noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise app 
+ for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-DUXB-20270806@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270806T141700
+DTEND;TZID=America/New_York:20270806T161700
+SUMMARY:King tide near Duxbury Harbor (77% chance of flooding)
+DESCRIPTION:Predicted high tide 11.47 ft MLLW at 3:17 PM at NOAA tide sta
+ tion Duxbury Harbor (8446166). Predicted only: no water level sensor her
+ e\, so the chance comes from the NOAA gauge at Boston. Check the Nationa
+ l Weather Service water level forecast for Boston before you go: https:/
+ /water.noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise app 
+ for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-DUXB-20270807@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270807T150800
+DTEND;TZID=America/New_York:20270807T170800
+SUMMARY:Amplified tide near Duxbury Harbor (50% chance of flooding)
+DESCRIPTION:Predicted high tide 11.33 ft MLLW at 4:08 PM at NOAA tide sta
+ tion Duxbury Harbor (8446166). Predicted only: no water level sensor her
+ e\, so the chance comes from the NOAA gauge at Boston. Check the Nationa
+ l Weather Service water level forecast for Boston before you go: https:/
+ /water.noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise app 
+ for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-DUXB-20270829@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270829T210500
+DTEND;TZID=America/New_York:20270829T230500
+SUMMARY:King tide near Duxbury Harbor (62% chance of flooding)
+DESCRIPTION:Predicted high tide 11.44 ft MLLW at 10:05 PM at NOAA tide st
+ ation Duxbury Harbor (8446166). Predicted only: no water level sensor he
+ re\, so the chance comes from the NOAA gauge at Boston. Check the Nation
+ al Weather Service water level forecast for Boston before you go: https:
+ //water.noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise app
+  for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-DUXB-20270830@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270830T220200
+DTEND;TZID=America/New_York:20270831T000200
+SUMMARY:King tide near Duxbury Harbor (85% chance of flooding)
+DESCRIPTION:Predicted high tide 11.72 ft MLLW at 11:02 PM at NOAA tide st
+ ation Duxbury Harbor (8446166). Predicted only: no water level sensor he
+ re\, so the chance comes from the NOAA gauge at Boston. Check the Nation
+ al Weather Service water level forecast for Boston before you go: https:
+ //water.noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise app
+  for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-DUXB-20270831@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270831T225700
+DTEND;TZID=America/New_York:20270901T005700
+SUMMARY:King tide near Duxbury Harbor (92% chance of flooding)
+DESCRIPTION:Predicted high tide 11.87 ft MLLW at 11:57 PM at NOAA tide st
+ ation Duxbury Harbor (8446166). Predicted only: no water level sensor he
+ re\, so the chance comes from the NOAA gauge at Boston. Check the Nation
+ al Weather Service water level forecast for Boston before you go: https:
+ //water.noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise app
+  for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-DUXB-20270901@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270901T112500
+DTEND;TZID=America/New_York:20270901T132500
+SUMMARY:Amplified tide near Duxbury Harbor (44% chance of flooding)
+DESCRIPTION:Predicted high tide 11.28 ft MLLW at 12:25 PM at NOAA tide st
+ ation Duxbury Harbor (8446166). Predicted only: no water level sensor he
+ re\, so the chance comes from the NOAA gauge at Boston. Check the Nation
+ al Weather Service water level forecast for Boston before you go: https:
+ //water.noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise app
+  for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-DUXB-20270902@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270901T234800
+DTEND;TZID=America/New_York:20270902T014800
+SUMMARY:King tide near Duxbury Harbor (90% chance of flooding)
+DESCRIPTION:Predicted high tide 11.84 ft MLLW at 12:48 AM at NOAA tide st
+ ation Duxbury Harbor (8446166). Predicted only: no water level sensor he
+ re\, so the chance comes from the NOAA gauge at Boston. Check the Nation
+ al Weather Service water level forecast for Boston before you go: https:
+ //water.noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise app
+  for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-DUXB-20270903@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270903T130000
+DTEND;TZID=America/New_York:20270903T150000
+SUMMARY:King tide near Duxbury Harbor (86% chance of flooding)
+DESCRIPTION:Predicted high tide 11.74 ft MLLW at 2:00 PM at NOAA tide sta
+ tion Duxbury Harbor (8446166). Predicted only: no water level sensor her
+ e\, so the chance comes from the NOAA gauge at Boston. Check the Nationa
+ l Weather Service water level forecast for Boston before you go: https:/
+ /water.noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise app 
+ for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-DUXB-20270904@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270904T134800
+DTEND;TZID=America/New_York:20270904T154800
+SUMMARY:King tide near Duxbury Harbor (77% chance of flooding)
+DESCRIPTION:Predicted high tide 11.62 ft MLLW at 2:48 PM at NOAA tide sta
+ tion Duxbury Harbor (8446166). Predicted only: no water level sensor her
+ e\, so the chance comes from the NOAA gauge at Boston. Check the Nationa
+ l Weather Service water level forecast for Boston before you go: https:/
+ /water.noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise app 
+ for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-DUXB-20270905@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270905T143700
+DTEND;TZID=America/New_York:20270905T163700
+SUMMARY:Amplified tide near Duxbury Harbor (46% chance of flooding)
+DESCRIPTION:Predicted high tide 11.30 ft MLLW at 3:37 PM at NOAA tide sta
+ tion Duxbury Harbor (8446166). Predicted only: no water level sensor her
+ e\, so the chance comes from the NOAA gauge at Boston. Check the Nationa
+ l Weather Service water level forecast for Boston before you go: https:/
+ /water.noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise app 
+ for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-DUXB-20270928@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270928T214700
+DTEND;TZID=America/New_York:20270928T234700
+SUMMARY:Amplified tide near Duxbury Harbor (40% chance of flooding)
+DESCRIPTION:Predicted high tide 11.24 ft MLLW at 10:47 PM at NOAA tide st
+ ation Duxbury Harbor (8446166). Predicted only: no water level sensor he
+ re\, so the chance comes from the NOAA gauge at Boston. Check the Nation
+ al Weather Service water level forecast for Boston before you go: https:
+ //water.noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise app
+  for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-DUXB-20270929@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270929T101400
+DTEND;TZID=America/New_York:20270929T121400
+SUMMARY:Amplified tide near Duxbury Harbor (44% chance of flooding)
+DESCRIPTION:Predicted high tide 11.19 ft MLLW at 11:14 AM at NOAA tide st
+ ation Duxbury Harbor (8446166). Predicted only: no water level sensor he
+ re\, so the chance comes from the NOAA gauge at Boston. Check the Nation
+ al Weather Service water level forecast for Boston before you go: https:
+ //water.noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise app
+  for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-DUXB-20270930@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270930T110300
+DTEND;TZID=America/New_York:20270930T130300
+SUMMARY:King tide near Duxbury Harbor (76% chance of flooding)
+DESCRIPTION:Predicted high tide 11.59 ft MLLW at 12:03 PM at NOAA tide st
+ ation Duxbury Harbor (8446166). Predicted only: no water level sensor he
+ re\, so the chance comes from the NOAA gauge at Boston. Check the Nation
+ al Weather Service water level forecast for Boston before you go: https:
+ //water.noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise app
+  for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-DUXB-20271001@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271001T114900
+DTEND;TZID=America/New_York:20271001T134900
+SUMMARY:King tide near Duxbury Harbor (88% chance of flooding)
+DESCRIPTION:Predicted high tide 11.79 ft MLLW at 12:49 PM at NOAA tide st
+ ation Duxbury Harbor (8446166). Predicted only: no water level sensor he
+ re\, so the chance comes from the NOAA gauge at Boston. Check the Nation
+ al Weather Service water level forecast for Boston before you go: https:
+ //water.noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise app
+  for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-DUXB-20271002@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271002T123300
+DTEND;TZID=America/New_York:20271002T143300
+SUMMARY:King tide near Duxbury Harbor (86% chance of flooding)
+DESCRIPTION:Predicted high tide 11.74 ft MLLW at 1:33 PM at NOAA tide sta
+ tion Duxbury Harbor (8446166). Predicted only: no water level sensor her
+ e\, so the chance comes from the NOAA gauge at Boston. Check the Nationa
+ l Weather Service water level forecast for Boston before you go: https:/
+ /water.noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise app 
+ for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-DUXB-20271003@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271003T131800
+DTEND;TZID=America/New_York:20271003T151800
+SUMMARY:King tide near Duxbury Harbor (67% chance of flooding)
+DESCRIPTION:Predicted high tide 11.49 ft MLLW at 2:18 PM at NOAA tide sta
+ tion Duxbury Harbor (8446166). Predicted only: no water level sensor her
+ e\, so the chance comes from the NOAA gauge at Boston. Check the Nationa
+ l Weather Service water level forecast for Boston before you go: https:/
+ /water.noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise app 
+ for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-DUXB-20271018@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271018T125200
+DTEND;TZID=America/New_York:20271018T145200
+SUMMARY:Amplified tide near Duxbury Harbor (29% chance of flooding)
+DESCRIPTION:Predicted high tide 11.13 ft MLLW at 1:52 PM at NOAA tide sta
+ tion Duxbury Harbor (8446166). Predicted only: no water level sensor her
+ e\, so the chance comes from the NOAA gauge at Boston. Check the Nationa
+ l Weather Service water level forecast for Boston before you go: https:/
+ /water.noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise app 
+ for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-DUXB-20271019@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271019T133900
+DTEND;TZID=America/New_York:20271019T153900
+SUMMARY:Amplified tide near Duxbury Harbor (35% chance of flooding)
+DESCRIPTION:Predicted high tide 11.19 ft MLLW at 2:39 PM at NOAA tide sta
+ tion Duxbury Harbor (8446166). Predicted only: no water level sensor her
+ e\, so the chance comes from the NOAA gauge at Boston. Check the Nationa
+ l Weather Service water level forecast for Boston before you go: https:/
+ /water.noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise app 
+ for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-DUXB-20271020@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271020T143000
+DTEND;TZID=America/New_York:20271020T163000
+SUMMARY:Amplified tide near Duxbury Harbor (30% chance of flooding)
+DESCRIPTION:Predicted high tide 11.13 ft MLLW at 3:30 PM at NOAA tide sta
+ tion Duxbury Harbor (8446166). Predicted only: no water level sensor her
+ e\, so the chance comes from the NOAA gauge at Boston. Check the Nationa
+ l Weather Service water level forecast for Boston before you go: https:/
+ /water.noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise app 
+ for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-DUXB-20271028@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271028T095200
+DTEND;TZID=America/New_York:20271028T115200
+SUMMARY:King tide near Duxbury Harbor (53% chance of flooding)
+DESCRIPTION:Predicted high tide 11.36 ft MLLW at 10:52 AM at NOAA tide st
+ ation Duxbury Harbor (8446166). Predicted only: no water level sensor he
+ re\, so the chance comes from the NOAA gauge at Boston. Check the Nation
+ al Weather Service water level forecast for Boston before you go: https:
+ //water.noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise app
+  for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-DUXB-20271029@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271029T104000
+DTEND;TZID=America/New_York:20271029T124000
+SUMMARY:King tide near Duxbury Harbor (72% chance of flooding)
+DESCRIPTION:Predicted high tide 11.56 ft MLLW at 11:40 AM at NOAA tide st
+ ation Duxbury Harbor (8446166). Predicted only: no water level sensor he
+ re\, so the chance comes from the NOAA gauge at Boston. Check the Nation
+ al Weather Service water level forecast for Boston before you go: https:
+ //water.noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise app
+  for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-DUXB-20271030@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271030T112500
+DTEND;TZID=America/New_York:20271030T132500
+SUMMARY:King tide near Duxbury Harbor (75% chance of flooding)
+DESCRIPTION:Predicted high tide 11.58 ft MLLW at 12:25 PM at NOAA tide st
+ ation Duxbury Harbor (8446166). Predicted only: no water level sensor he
+ re\, so the chance comes from the NOAA gauge at Boston. Check the Nation
+ al Weather Service water level forecast for Boston before you go: https:
+ //water.noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise app
+  for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-DUXB-20271031@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271031T120800
+DTEND;TZID=America/New_York:20271031T140800
+SUMMARY:King tide near Duxbury Harbor (61% chance of flooding)
+DESCRIPTION:Predicted high tide 11.43 ft MLLW at 1:08 PM at NOAA tide sta
+ tion Duxbury Harbor (8446166). Predicted only: no water level sensor her
+ e\, so the chance comes from the NOAA gauge at Boston. Check the Nationa
+ l Weather Service water level forecast for Boston before you go: https:/
+ /water.noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise app 
+ for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-DUXB-20271101@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271101T125100
+DTEND;TZID=America/New_York:20271101T145100
+SUMMARY:Amplified tide near Duxbury Harbor (32% chance of flooding)
+DESCRIPTION:Predicted high tide 11.15 ft MLLW at 1:51 PM at NOAA tide sta
+ tion Duxbury Harbor (8446166). Predicted only: no water level sensor her
+ e\, so the chance comes from the NOAA gauge at Boston. Check the Nationa
+ l Weather Service water level forecast for Boston before you go: https:/
+ /water.noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise app 
+ for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-DUXB-20271115@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271115T104500
+DTEND;TZID=America/New_York:20271115T124500
+SUMMARY:Amplified tide near Duxbury Harbor (52% chance of flooding)
+DESCRIPTION:Predicted high tide 11.35 ft MLLW at 11:45 AM at NOAA tide st
+ ation Duxbury Harbor (8446166). Predicted only: no water level sensor he
+ re\, so the chance comes from the NOAA gauge at Boston. Check the Nation
+ al Weather Service water level forecast for Boston before you go: https:
+ //water.noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise app
+  for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-DUXB-20271116@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271116T113000
+DTEND;TZID=America/New_York:20271116T133000
+SUMMARY:King tide near Duxbury Harbor (71% chance of flooding)
+DESCRIPTION:Predicted high tide 11.55 ft MLLW at 12:30 PM at NOAA tide st
+ ation Duxbury Harbor (8446166). Predicted only: no water level sensor he
+ re\, so the chance comes from the NOAA gauge at Boston. Check the Nation
+ al Weather Service water level forecast for Boston before you go: https:
+ //water.noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise app
+  for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-DUXB-20271117@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271117T121900
+DTEND;TZID=America/New_York:20271117T141900
+SUMMARY:King tide near Duxbury Harbor (76% chance of flooding)
+DESCRIPTION:Predicted high tide 11.60 ft MLLW at 1:19 PM at NOAA tide sta
+ tion Duxbury Harbor (8446166). Predicted only: no water level sensor her
+ e\, so the chance comes from the NOAA gauge at Boston. Check the Nationa
+ l Weather Service water level forecast for Boston before you go: https:/
+ /water.noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise app 
+ for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-DUXB-20271118@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271118T131200
+DTEND;TZID=America/New_York:20271118T151200
+SUMMARY:King tide near Duxbury Harbor (67% chance of flooding)
+DESCRIPTION:Predicted high tide 11.49 ft MLLW at 2:12 PM at NOAA tide sta
+ tion Duxbury Harbor (8446166). Predicted only: no water level sensor her
+ e\, so the chance comes from the NOAA gauge at Boston. Check the Nationa
+ l Weather Service water level forecast for Boston before you go: https:/
+ /water.noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise app 
+ for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-DUXB-20271119@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271119T140800
+DTEND;TZID=America/New_York:20271119T160800
+SUMMARY:Amplified tide near Duxbury Harbor (42% chance of flooding)
+DESCRIPTION:Predicted high tide 11.25 ft MLLW at 3:08 PM at NOAA tide sta
+ tion Duxbury Harbor (8446166). Predicted only: no water level sensor her
+ e\, so the chance comes from the NOAA gauge at Boston. Check the Nationa
+ l Weather Service water level forecast for Boston before you go: https:/
+ /water.noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise app 
+ for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-DUXB-20271126@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271126T083000
+DTEND;TZID=America/New_York:20271126T103000
+SUMMARY:Amplified tide near Duxbury Harbor (32% chance of flooding)
+DESCRIPTION:Predicted high tide 11.15 ft MLLW at 9:30 AM at NOAA tide sta
+ tion Duxbury Harbor (8446166). Predicted only: no water level sensor her
+ e\, so the chance comes from the NOAA gauge at Boston. Check the Nationa
+ l Weather Service water level forecast for Boston before you go: https:/
+ /water.noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise app 
+ for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-DUXB-20271127@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271127T091800
+DTEND;TZID=America/New_York:20271127T111800
+SUMMARY:Amplified tide near Duxbury Harbor (32% chance of flooding)
+DESCRIPTION:Predicted high tide 11.15 ft MLLW at 10:18 AM at NOAA tide st
+ ation Duxbury Harbor (8446166). Predicted only: no water level sensor he
+ re\, so the chance comes from the NOAA gauge at Boston. Check the Nation
+ al Weather Service water level forecast for Boston before you go: https:
+ //water.noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise app
+  for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-DUXB-20271213@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271213T093500
+DTEND;TZID=America/New_York:20271213T113500
+SUMMARY:Amplified tide near Duxbury Harbor (41% chance of flooding)
+DESCRIPTION:Predicted high tide 11.25 ft MLLW at 10:35 AM at NOAA tide st
+ ation Duxbury Harbor (8446166). Predicted only: no water level sensor he
+ re\, so the chance comes from the NOAA gauge at Boston. Check the Nation
+ al Weather Service water level forecast for Boston before you go: https:
+ //water.noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise app
+  for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-DUXB-20271214@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271214T102300
+DTEND;TZID=America/New_York:20271214T122300
+SUMMARY:King tide near Duxbury Harbor (77% chance of flooding)
+DESCRIPTION:Predicted high tide 11.62 ft MLLW at 11:23 AM at NOAA tide st
+ ation Duxbury Harbor (8446166). Predicted only: no water level sensor he
+ re\, so the chance comes from the NOAA gauge at Boston. Check the Nation
+ al Weather Service water level forecast for Boston before you go: https:
+ //water.noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise app
+  for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-DUXB-20271215@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271215T111200
+DTEND;TZID=America/New_York:20271215T131200
+SUMMARY:King tide near Duxbury Harbor (91% chance of flooding)
+DESCRIPTION:Predicted high tide 11.86 ft MLLW at 12:12 PM at NOAA tide st
+ ation Duxbury Harbor (8446166). Predicted only: no water level sensor he
+ re\, so the chance comes from the NOAA gauge at Boston. Check the Nation
+ al Weather Service water level forecast for Boston before you go: https:
+ //water.noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise app
+  for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-DUXB-20271216@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271216T120300
+DTEND;TZID=America/New_York:20271216T140300
+SUMMARY:King tide near Duxbury Harbor (93% chance of flooding)
+DESCRIPTION:Predicted high tide 11.90 ft MLLW at 1:03 PM at NOAA tide sta
+ tion Duxbury Harbor (8446166). Predicted only: no water level sensor her
+ e\, so the chance comes from the NOAA gauge at Boston. Check the Nationa
+ l Weather Service water level forecast for Boston before you go: https:/
+ /water.noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise app 
+ for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-DUXB-20271217@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271217T125600
+DTEND;TZID=America/New_York:20271217T145600
+SUMMARY:King tide near Duxbury Harbor (86% chance of flooding)
+DESCRIPTION:Predicted high tide 11.74 ft MLLW at 1:56 PM at NOAA tide sta
+ tion Duxbury Harbor (8446166). Predicted only: no water level sensor her
+ e\, so the chance comes from the NOAA gauge at Boston. Check the Nationa
+ l Weather Service water level forecast for Boston before you go: https:/
+ /water.noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise app 
+ for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-DUXB-20271218@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271218T135200
+DTEND;TZID=America/New_York:20271218T155200
+SUMMARY:King tide near Duxbury Harbor (58% chance of flooding)
+DESCRIPTION:Predicted high tide 11.40 ft MLLW at 2:52 PM at NOAA tide sta
+ tion Duxbury Harbor (8446166). Predicted only: no water level sensor her
+ e\, so the chance comes from the NOAA gauge at Boston. Check the Nationa
+ l Weather Service water level forecast for Boston before you go: https:/
+ /water.noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise app 
+ for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,1401 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//VIMS CCRM//Massachusetts Tidal Flooding Calendar 2027//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:2027 high tides (MA) - Marshfield (Brant Rock)
+X-WR-TIMEZONE:America/New_York
+REFRESH-INTERVAL;VALUE=DURATION:P7D
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:ctk2027-ma-BRNT-20270120@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270120T074700
+DTEND;TZID=America/New_York:20270120T094700
+SUMMARY:Amplified tide near Marshfield (Brant Rock) (37% chance of floodi
+ ng)
+DESCRIPTION:Predicted high tide 10.38 ft MLLW at 8:47 AM at NOAA tide sta
+ tion Marshfield (Brant Rock) (8446009). Predicted only: no water level s
+ ensor here\, so the chance comes from the NOAA gauge at Boston. Check th
+ e National Weather Service water level forecast for Boston before you go
+ : https://water.noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level 
+ Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-BRNT-20270121@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270121T084400
+DTEND;TZID=America/New_York:20270121T104400
+SUMMARY:King tide near Marshfield (Brant Rock) (82% chance of flooding)
+DESCRIPTION:Predicted high tide 10.83 ft MLLW at 9:44 AM at NOAA tide sta
+ tion Marshfield (Brant Rock) (8446009). Predicted only: no water level s
+ ensor here\, so the chance comes from the NOAA gauge at Boston. Check th
+ e National Weather Service water level forecast for Boston before you go
+ : https://water.noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level 
+ Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-BRNT-20270122@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270122T094000
+DTEND;TZID=America/New_York:20270122T114000
+SUMMARY:King tide near Marshfield (Brant Rock) (95% chance of flooding)
+DESCRIPTION:Predicted high tide 11.17 ft MLLW at 10:40 AM at NOAA tide st
+ ation Marshfield (Brant Rock) (8446009). Predicted only: no water level 
+ sensor here\, so the chance comes from the NOAA gauge at Boston. Check t
+ he National Weather Service water level forecast for Boston before you g
+ o: https://water.noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level
+  Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-BRNT-20270123@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270123T103300
+DTEND;TZID=America/New_York:20270123T123300
+SUMMARY:King tide near Marshfield (Brant Rock) (97% chance of flooding)
+DESCRIPTION:Predicted high tide 11.34 ft MLLW at 11:33 AM at NOAA tide st
+ ation Marshfield (Brant Rock) (8446009). Predicted only: no water level 
+ sensor here\, so the chance comes from the NOAA gauge at Boston. Check t
+ he National Weather Service water level forecast for Boston before you g
+ o: https://water.noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level
+  Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-BRNT-20270124@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270124T112500
+DTEND;TZID=America/New_York:20270124T132500
+SUMMARY:King tide near Marshfield (Brant Rock) (97% chance of flooding)
+DESCRIPTION:Predicted high tide 11.27 ft MLLW at 12:25 PM at NOAA tide st
+ ation Marshfield (Brant Rock) (8446009). Predicted only: no water level 
+ sensor here\, so the chance comes from the NOAA gauge at Boston. Check t
+ he National Weather Service water level forecast for Boston before you g
+ o: https://water.noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level
+  Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-BRNT-20270125@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270125T121700
+DTEND;TZID=America/New_York:20270125T141700
+SUMMARY:King tide near Marshfield (Brant Rock) (88% chance of flooding)
+DESCRIPTION:Predicted high tide 10.96 ft MLLW at 1:17 PM at NOAA tide sta
+ tion Marshfield (Brant Rock) (8446009). Predicted only: no water level s
+ ensor here\, so the chance comes from the NOAA gauge at Boston. Check th
+ e National Weather Service water level forecast for Boston before you go
+ : https://water.noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level 
+ Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-BRNT-20270126@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270126T130900
+DTEND;TZID=America/New_York:20270126T150900
+SUMMARY:Amplified tide near Marshfield (Brant Rock) (44% chance of floodi
+ ng)
+DESCRIPTION:Predicted high tide 10.44 ft MLLW at 2:09 PM at NOAA tide sta
+ tion Marshfield (Brant Rock) (8446009). Predicted only: no water level s
+ ensor here\, so the chance comes from the NOAA gauge at Boston. Check th
+ e National Weather Service water level forecast for Boston before you go
+ : https://water.noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level 
+ Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-BRNT-20270127@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270127T013900
+DTEND;TZID=America/New_York:20270127T033900
+SUMMARY:Amplified tide near Marshfield (Brant Rock) (26% chance of floodi
+ ng)
+DESCRIPTION:Predicted high tide 10.27 ft MLLW at 2:39 AM at NOAA tide sta
+ tion Marshfield (Brant Rock) (8446009). Predicted only: no water level s
+ ensor here\, so the chance comes from the NOAA gauge at Boston. Check th
+ e National Weather Service water level forecast for Boston before you go
+ : https://water.noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level 
+ Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-BRNT-20270218@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270218T073300
+DTEND;TZID=America/New_York:20270218T093300
+SUMMARY:Amplified tide near Marshfield (Brant Rock) (26% chance of floodi
+ ng)
+DESCRIPTION:Predicted high tide 10.26 ft MLLW at 8:33 AM at NOAA tide sta
+ tion Marshfield (Brant Rock) (8446009). Predicted only: no water level s
+ ensor here\, so the chance comes from the NOAA gauge at Boston. Check th
+ e National Weather Service water level forecast for Boston before you go
+ : https://water.noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level 
+ Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-BRNT-20270219@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270219T083200
+DTEND;TZID=America/New_York:20270219T103200
+SUMMARY:King tide near Marshfield (Brant Rock) (65% chance of flooding)
+DESCRIPTION:Predicted high tide 10.63 ft MLLW at 9:32 AM at NOAA tide sta
+ tion Marshfield (Brant Rock) (8446009). Predicted only: no water level s
+ ensor here\, so the chance comes from the NOAA gauge at Boston. Check th
+ e National Weather Service water level forecast for Boston before you go
+ : https://water.noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level 
+ Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-BRNT-20270220@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270220T092700
+DTEND;TZID=America/New_York:20270220T112700
+SUMMARY:King tide near Marshfield (Brant Rock) (86% chance of flooding)
+DESCRIPTION:Predicted high tide 10.91 ft MLLW at 10:27 AM at NOAA tide st
+ ation Marshfield (Brant Rock) (8446009). Predicted only: no water level 
+ sensor here\, so the chance comes from the NOAA gauge at Boston. Check t
+ he National Weather Service water level forecast for Boston before you g
+ o: https://water.noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level
+  Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-BRNT-20270221@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270221T101900
+DTEND;TZID=America/New_York:20270221T121900
+SUMMARY:King tide near Marshfield (Brant Rock) (91% chance of flooding)
+DESCRIPTION:Predicted high tide 11.00 ft MLLW at 11:19 AM at NOAA tide st
+ ation Marshfield (Brant Rock) (8446009). Predicted only: no water level 
+ sensor here\, so the chance comes from the NOAA gauge at Boston. Check t
+ he National Weather Service water level forecast for Boston before you g
+ o: https://water.noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level
+  Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-BRNT-20270222@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270222T110900
+DTEND;TZID=America/New_York:20270222T130900
+SUMMARY:King tide near Marshfield (Brant Rock) (84% chance of flooding)
+DESCRIPTION:Predicted high tide 10.88 ft MLLW at 12:09 PM at NOAA tide st
+ ation Marshfield (Brant Rock) (8446009). Predicted only: no water level 
+ sensor here\, so the chance comes from the NOAA gauge at Boston. Check t
+ he National Weather Service water level forecast for Boston before you g
+ o: https://water.noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level
+  Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-BRNT-20270223@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270223T115800
+DTEND;TZID=America/New_York:20270223T135800
+SUMMARY:King tide near Marshfield (Brant Rock) (53% chance of flooding)
+DESCRIPTION:Predicted high tide 10.54 ft MLLW at 12:58 PM at NOAA tide st
+ ation Marshfield (Brant Rock) (8446009). Predicted only: no water level 
+ sensor here\, so the chance comes from the NOAA gauge at Boston. Check t
+ he National Weather Service water level forecast for Boston before you g
+ o: https://water.noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level
+  Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-BRNT-20270224@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270224T002100
+DTEND;TZID=America/New_York:20270224T022100
+SUMMARY:King tide near Marshfield (Brant Rock) (53% chance of flooding)
+DESCRIPTION:Predicted high tide 10.54 ft MLLW at 1:21 AM at NOAA tide sta
+ tion Marshfield (Brant Rock) (8446009). Predicted only: no water level s
+ ensor here\, so the chance comes from the NOAA gauge at Boston. Check th
+ e National Weather Service water level forecast for Boston before you go
+ : https://water.noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level 
+ Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-BRNT-20270225@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270225T010800
+DTEND;TZID=America/New_York:20270225T030800
+SUMMARY:Amplified tide near Marshfield (Brant Rock) (33% chance of floodi
+ ng)
+DESCRIPTION:Predicted high tide 10.34 ft MLLW at 2:08 AM at NOAA tide sta
+ tion Marshfield (Brant Rock) (8446009). Predicted only: no water level s
+ ensor here\, so the chance comes from the NOAA gauge at Boston. Check th
+ e National Weather Service water level forecast for Boston before you go
+ : https://water.noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level 
+ Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-BRNT-20270320@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270320T091900
+DTEND;TZID=America/New_York:20270320T111900
+SUMMARY:Amplified tide near Marshfield (Brant Rock) (32% chance of floodi
+ ng)
+DESCRIPTION:Predicted high tide 10.34 ft MLLW at 10:19 AM at NOAA tide st
+ ation Marshfield (Brant Rock) (8446009). Predicted only: no water level 
+ sensor here\, so the chance comes from the NOAA gauge at Boston. Check t
+ he National Weather Service water level forecast for Boston before you g
+ o: https://water.noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level
+  Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-BRNT-20270321@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270321T101300
+DTEND;TZID=America/New_York:20270321T121300
+SUMMARY:Amplified tide near Marshfield (Brant Rock) (47% chance of floodi
+ ng)
+DESCRIPTION:Predicted high tide 10.48 ft MLLW at 11:13 AM at NOAA tide st
+ ation Marshfield (Brant Rock) (8446009). Predicted only: no water level 
+ sensor here\, so the chance comes from the NOAA gauge at Boston. Check t
+ he National Weather Service water level forecast for Boston before you g
+ o: https://water.noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level
+  Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-BRNT-20270322@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270322T110400
+DTEND;TZID=America/New_York:20270322T130400
+SUMMARY:Amplified tide near Marshfield (Brant Rock) (46% chance of floodi
+ ng)
+DESCRIPTION:Predicted high tide 10.47 ft MLLW at 12:04 PM at NOAA tide st
+ ation Marshfield (Brant Rock) (8446009). Predicted only: no water level 
+ sensor here\, so the chance comes from the NOAA gauge at Boston. Check t
+ he National Weather Service water level forecast for Boston before you g
+ o: https://water.noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level
+  Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-BRNT-20270323@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270322T232600
+DTEND;TZID=America/New_York:20270323T012600
+SUMMARY:King tide near Marshfield (Brant Rock) (59% chance of flooding)
+DESCRIPTION:Predicted high tide 10.58 ft MLLW at 12:26 AM at NOAA tide st
+ ation Marshfield (Brant Rock) (8446009). Predicted only: no water level 
+ sensor here\, so the chance comes from the NOAA gauge at Boston. Check t
+ he National Weather Service water level forecast for Boston before you g
+ o: https://water.noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level
+  Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-BRNT-20270324@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270324T001000
+DTEND;TZID=America/New_York:20270324T021000
+SUMMARY:King tide near Marshfield (Brant Rock) (67% chance of flooding)
+DESCRIPTION:Predicted high tide 10.65 ft MLLW at 1:10 AM at NOAA tide sta
+ tion Marshfield (Brant Rock) (8446009). Predicted only: no water level s
+ ensor here\, so the chance comes from the NOAA gauge at Boston. Check th
+ e National Weather Service water level forecast for Boston before you go
+ : https://water.noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level 
+ Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-BRNT-20270325@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270325T005300
+DTEND;TZID=America/New_York:20270325T025300
+SUMMARY:King tide near Marshfield (Brant Rock) (51% chance of flooding)
+DESCRIPTION:Predicted high tide 10.52 ft MLLW at 1:53 AM at NOAA tide sta
+ tion Marshfield (Brant Rock) (8446009). Predicted only: no water level s
+ ensor here\, so the chance comes from the NOAA gauge at Boston. Check th
+ e National Weather Service water level forecast for Boston before you go
+ : https://water.noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level 
+ Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-BRNT-20270410@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270410T010400
+DTEND;TZID=America/New_York:20270410T030400
+SUMMARY:Amplified tide near Marshfield (Brant Rock) (29% chance of floodi
+ ng)
+DESCRIPTION:Predicted high tide 10.30 ft MLLW at 2:04 AM at NOAA tide sta
+ tion Marshfield (Brant Rock) (8446009). Predicted only: no water level s
+ ensor here\, so the chance comes from the NOAA gauge at Boston. Check th
+ e National Weather Service water level forecast for Boston before you go
+ : https://water.noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level 
+ Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-BRNT-20270411@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270411T015100
+DTEND;TZID=America/New_York:20270411T035100
+SUMMARY:Amplified tide near Marshfield (Brant Rock) (32% chance of floodi
+ ng)
+DESCRIPTION:Predicted high tide 10.33 ft MLLW at 2:51 AM at NOAA tide sta
+ tion Marshfield (Brant Rock) (8446009). Predicted only: no water level s
+ ensor here\, so the chance comes from the NOAA gauge at Boston. Check th
+ e National Weather Service water level forecast for Boston before you go
+ : https://water.noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level 
+ Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-BRNT-20270419@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270419T221800
+DTEND;TZID=America/New_York:20270420T001800
+SUMMARY:Amplified tide near Marshfield (Brant Rock) (49% chance of floodi
+ ng)
+DESCRIPTION:Predicted high tide 10.50 ft MLLW at 11:18 PM at NOAA tide st
+ ation Marshfield (Brant Rock) (8446009). Predicted only: no water level 
+ sensor here\, so the chance comes from the NOAA gauge at Boston. Check t
+ he National Weather Service water level forecast for Boston before you g
+ o: https://water.noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level
+  Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-BRNT-20270421@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270420T230200
+DTEND;TZID=America/New_York:20270421T010200
+SUMMARY:King tide near Marshfield (Brant Rock) (60% chance of flooding)
+DESCRIPTION:Predicted high tide 10.59 ft MLLW at 12:02 AM at NOAA tide st
+ ation Marshfield (Brant Rock) (8446009). Predicted only: no water level 
+ sensor here\, so the chance comes from the NOAA gauge at Boston. Check t
+ he National Weather Service water level forecast for Boston before you g
+ o: https://water.noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level
+  Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-BRNT-20270422@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270421T234500
+DTEND;TZID=America/New_York:20270422T014500
+SUMMARY:King tide near Marshfield (Brant Rock) (49% chance of flooding)
+DESCRIPTION:Predicted high tide 10.50 ft MLLW at 12:45 AM at NOAA tide st
+ ation Marshfield (Brant Rock) (8446009). Predicted only: no water level 
+ sensor here\, so the chance comes from the NOAA gauge at Boston. Check t
+ he National Weather Service water level forecast for Boston before you g
+ o: https://water.noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level
+  Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-BRNT-20270423@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270423T002600
+DTEND;TZID=America/New_York:20270423T022600
+SUMMARY:Amplified tide near Marshfield (Brant Rock) (27% chance of floodi
+ ng)
+DESCRIPTION:Predicted high tide 10.28 ft MLLW at 1:26 AM at NOAA tide sta
+ tion Marshfield (Brant Rock) (8446009). Predicted only: no water level s
+ ensor here\, so the chance comes from the NOAA gauge at Boston. Check th
+ e National Weather Service water level forecast for Boston before you go
+ : https://water.noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level 
+ Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-BRNT-20270507@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270506T231200
+DTEND;TZID=America/New_York:20270507T011200
+SUMMARY:Amplified tide near Marshfield (Brant Rock) (41% chance of floodi
+ ng)
+DESCRIPTION:Predicted high tide 10.41 ft MLLW at 12:12 AM at NOAA tide st
+ ation Marshfield (Brant Rock) (8446009). Predicted only: no water level 
+ sensor here\, so the chance comes from the NOAA gauge at Boston. Check t
+ he National Weather Service water level forecast for Boston before you g
+ o: https://water.noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level
+  Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-BRNT-20270508@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270507T235600
+DTEND;TZID=America/New_York:20270508T015600
+SUMMARY:King tide near Marshfield (Brant Rock) (70% chance of flooding)
+DESCRIPTION:Predicted high tide 10.70 ft MLLW at 12:56 AM at NOAA tide st
+ ation Marshfield (Brant Rock) (8446009). Predicted only: no water level 
+ sensor here\, so the chance comes from the NOAA gauge at Boston. Check t
+ he National Weather Service water level forecast for Boston before you g
+ o: https://water.noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level
+  Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-BRNT-20270509@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270509T004300
+DTEND;TZID=America/New_York:20270509T024300
+SUMMARY:King tide near Marshfield (Brant Rock) (82% chance of flooding)
+DESCRIPTION:Predicted high tide 10.84 ft MLLW at 1:43 AM at NOAA tide sta
+ tion Marshfield (Brant Rock) (8446009). Predicted only: no water level s
+ ensor here\, so the chance comes from the NOAA gauge at Boston. Check th
+ e National Weather Service water level forecast for Boston before you go
+ : https://water.noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level 
+ Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-BRNT-20270510@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270510T013500
+DTEND;TZID=America/New_York:20270510T033500
+SUMMARY:King tide near Marshfield (Brant Rock) (82% chance of flooding)
+DESCRIPTION:Predicted high tide 10.83 ft MLLW at 2:35 AM at NOAA tide sta
+ tion Marshfield (Brant Rock) (8446009). Predicted only: no water level s
+ ensor here\, so the chance comes from the NOAA gauge at Boston. Check th
+ e National Weather Service water level forecast for Boston before you go
+ : https://water.noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level 
+ Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-BRNT-20270511@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270511T023100
+DTEND;TZID=America/New_York:20270511T043100
+SUMMARY:King tide near Marshfield (Brant Rock) (67% chance of flooding)
+DESCRIPTION:Predicted high tide 10.67 ft MLLW at 3:31 AM at NOAA tide sta
+ tion Marshfield (Brant Rock) (8446009). Predicted only: no water level s
+ ensor here\, so the chance comes from the NOAA gauge at Boston. Check th
+ e National Weather Service water level forecast for Boston before you go
+ : https://water.noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level 
+ Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-BRNT-20270512@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270512T033000
+DTEND;TZID=America/New_York:20270512T053000
+SUMMARY:Amplified tide near Marshfield (Brant Rock) (39% chance of floodi
+ ng)
+DESCRIPTION:Predicted high tide 10.40 ft MLLW at 4:30 AM at NOAA tide sta
+ tion Marshfield (Brant Rock) (8446009). Predicted only: no water level s
+ ensor here\, so the chance comes from the NOAA gauge at Boston. Check th
+ e National Weather Service water level forecast for Boston before you go
+ : https://water.noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level 
+ Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-BRNT-20270517@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270517T210700
+DTEND;TZID=America/New_York:20270517T230700
+SUMMARY:Amplified tide near Marshfield (Brant Rock) (36% chance of floodi
+ ng)
+DESCRIPTION:Predicted high tide 10.36 ft MLLW at 10:07 PM at NOAA tide st
+ ation Marshfield (Brant Rock) (8446009). Predicted only: no water level 
+ sensor here\, so the chance comes from the NOAA gauge at Boston. Check t
+ he National Weather Service water level forecast for Boston before you g
+ o: https://water.noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level
+  Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-BRNT-20270518@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270518T215500
+DTEND;TZID=America/New_York:20270518T235500
+SUMMARY:Amplified tide near Marshfield (Brant Rock) (39% chance of floodi
+ ng)
+DESCRIPTION:Predicted high tide 10.40 ft MLLW at 10:55 PM at NOAA tide st
+ ation Marshfield (Brant Rock) (8446009). Predicted only: no water level 
+ sensor here\, so the chance comes from the NOAA gauge at Boston. Check t
+ he National Weather Service water level forecast for Boston before you g
+ o: https://water.noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level
+  Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-BRNT-20270519@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270519T224000
+DTEND;TZID=America/New_York:20270520T004000
+SUMMARY:Amplified tide near Marshfield (Brant Rock) (31% chance of floodi
+ ng)
+DESCRIPTION:Predicted high tide 10.32 ft MLLW at 11:40 PM at NOAA tide st
+ ation Marshfield (Brant Rock) (8446009). Predicted only: no water level 
+ sensor here\, so the chance comes from the NOAA gauge at Boston. Check t
+ he National Weather Service water level forecast for Boston before you g
+ o: https://water.noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level
+  Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-BRNT-20270603@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270603T215900
+DTEND;TZID=America/New_York:20270603T235900
+SUMMARY:Amplified tide near Marshfield (Brant Rock) (39% chance of floodi
+ ng)
+DESCRIPTION:Predicted high tide 10.40 ft MLLW at 10:59 PM at NOAA tide st
+ ation Marshfield (Brant Rock) (8446009). Predicted only: no water level 
+ sensor here\, so the chance comes from the NOAA gauge at Boston. Check t
+ he National Weather Service water level forecast for Boston before you g
+ o: https://water.noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level
+  Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-BRNT-20270604@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270604T224700
+DTEND;TZID=America/New_York:20270605T004700
+SUMMARY:King tide near Marshfield (Brant Rock) (81% chance of flooding)
+DESCRIPTION:Predicted high tide 10.81 ft MLLW at 11:47 PM at NOAA tide st
+ ation Marshfield (Brant Rock) (8446009). Predicted only: no water level 
+ sensor here\, so the chance comes from the NOAA gauge at Boston. Check t
+ he National Weather Service water level forecast for Boston before you g
+ o: https://water.noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level
+  Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-BRNT-20270606@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270605T233600
+DTEND;TZID=America/New_York:20270606T013600
+SUMMARY:King tide near Marshfield (Brant Rock) (94% chance of flooding)
+DESCRIPTION:Predicted high tide 11.11 ft MLLW at 12:36 AM at NOAA tide st
+ ation Marshfield (Brant Rock) (8446009). Predicted only: no water level 
+ sensor here\, so the chance comes from the NOAA gauge at Boston. Check t
+ he National Weather Service water level forecast for Boston before you g
+ o: https://water.noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level
+  Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-BRNT-20270607@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270607T002700
+DTEND;TZID=America/New_York:20270607T022700
+SUMMARY:King tide near Marshfield (Brant Rock) (97% chance of flooding)
+DESCRIPTION:Predicted high tide 11.25 ft MLLW at 1:27 AM at NOAA tide sta
+ tion Marshfield (Brant Rock) (8446009). Predicted only: no water level s
+ ensor here\, so the chance comes from the NOAA gauge at Boston. Check th
+ e National Weather Service water level forecast for Boston before you go
+ : https://water.noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level 
+ Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-BRNT-20270608@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270608T012100
+DTEND;TZID=America/New_York:20270608T032100
+SUMMARY:King tide near Marshfield (Brant Rock) (96% chance of flooding)
+DESCRIPTION:Predicted high tide 11.20 ft MLLW at 2:21 AM at NOAA tide sta
+ tion Marshfield (Brant Rock) (8446009). Predicted only: no water level s
+ ensor here\, so the chance comes from the NOAA gauge at Boston. Check th
+ e National Weather Service water level forecast for Boston before you go
+ : https://water.noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level 
+ Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-BRNT-20270609@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270609T021700
+DTEND;TZID=America/New_York:20270609T041700
+SUMMARY:King tide near Marshfield (Brant Rock) (89% chance of flooding)
+DESCRIPTION:Predicted high tide 10.97 ft MLLW at 3:17 AM at NOAA tide sta
+ tion Marshfield (Brant Rock) (8446009). Predicted only: no water level s
+ ensor here\, so the chance comes from the NOAA gauge at Boston. Check th
+ e National Weather Service water level forecast for Boston before you go
+ : https://water.noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level 
+ Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-BRNT-20270610@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270610T031600
+DTEND;TZID=America/New_York:20270610T051600
+SUMMARY:King tide near Marshfield (Brant Rock) (61% chance of flooding)
+DESCRIPTION:Predicted high tide 10.60 ft MLLW at 4:16 AM at NOAA tide sta
+ tion Marshfield (Brant Rock) (8446009). Predicted only: no water level s
+ ensor here\, so the chance comes from the NOAA gauge at Boston. Check th
+ e National Weather Service water level forecast for Boston before you go
+ : https://water.noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level 
+ Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-BRNT-20270702@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270702T213500
+DTEND;TZID=America/New_York:20270702T233500
+SUMMARY:King tide near Marshfield (Brant Rock) (62% chance of flooding)
+DESCRIPTION:Predicted high tide 10.61 ft MLLW at 10:35 PM at NOAA tide st
+ ation Marshfield (Brant Rock) (8446009). Predicted only: no water level 
+ sensor here\, so the chance comes from the NOAA gauge at Boston. Check t
+ he National Weather Service water level forecast for Boston before you g
+ o: https://water.noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level
+  Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-BRNT-20270703@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270703T222700
+DTEND;TZID=America/New_York:20270704T002700
+SUMMARY:King tide near Marshfield (Brant Rock) (92% chance of flooding)
+DESCRIPTION:Predicted high tide 11.03 ft MLLW at 11:27 PM at NOAA tide st
+ ation Marshfield (Brant Rock) (8446009). Predicted only: no water level 
+ sensor here\, so the chance comes from the NOAA gauge at Boston. Check t
+ he National Weather Service water level forecast for Boston before you g
+ o: https://water.noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level
+  Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-BRNT-20270705@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270704T232000
+DTEND;TZID=America/New_York:20270705T012000
+SUMMARY:King tide near Marshfield (Brant Rock) (97% chance of flooding)
+DESCRIPTION:Predicted high tide 11.34 ft MLLW at 12:20 AM at NOAA tide st
+ ation Marshfield (Brant Rock) (8446009). Predicted only: no water level 
+ sensor here\, so the chance comes from the NOAA gauge at Boston. Check t
+ he National Weather Service water level forecast for Boston before you g
+ o: https://water.noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level
+  Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-BRNT-20270706@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270706T001200
+DTEND;TZID=America/New_York:20270706T021200
+SUMMARY:King tide near Marshfield (Brant Rock) (98% chance of flooding)
+DESCRIPTION:Predicted high tide 11.47 ft MLLW at 1:12 AM at NOAA tide sta
+ tion Marshfield (Brant Rock) (8446009). Predicted only: no water level s
+ ensor here\, so the chance comes from the NOAA gauge at Boston. Check th
+ e National Weather Service water level forecast for Boston before you go
+ : https://water.noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level 
+ Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-BRNT-20270707@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270707T010600
+DTEND;TZID=America/New_York:20270707T030600
+SUMMARY:King tide near Marshfield (Brant Rock) (97% chance of flooding)
+DESCRIPTION:Predicted high tide 11.37 ft MLLW at 2:06 AM at NOAA tide sta
+ tion Marshfield (Brant Rock) (8446009). Predicted only: no water level s
+ ensor here\, so the chance comes from the NOAA gauge at Boston. Check th
+ e National Weather Service water level forecast for Boston before you go
+ : https://water.noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level 
+ Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-BRNT-20270708@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270708T020100
+DTEND;TZID=America/New_York:20270708T040100
+SUMMARY:King tide near Marshfield (Brant Rock) (92% chance of flooding)
+DESCRIPTION:Predicted high tide 11.05 ft MLLW at 3:01 AM at NOAA tide sta
+ tion Marshfield (Brant Rock) (8446009). Predicted only: no water level s
+ ensor here\, so the chance comes from the NOAA gauge at Boston. Check th
+ e National Weather Service water level forecast for Boston before you go
+ : https://water.noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level 
+ Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-BRNT-20270709@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270709T025800
+DTEND;TZID=America/New_York:20270709T045800
+SUMMARY:King tide near Marshfield (Brant Rock) (55% chance of flooding)
+DESCRIPTION:Predicted high tide 10.56 ft MLLW at 3:58 AM at NOAA tide sta
+ tion Marshfield (Brant Rock) (8446009). Predicted only: no water level s
+ ensor here\, so the chance comes from the NOAA gauge at Boston. Check th
+ e National Weather Service water level forecast for Boston before you go
+ : https://water.noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level 
+ Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-BRNT-20270710@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270710T162800
+DTEND;TZID=America/New_York:20270710T182800
+SUMMARY:Amplified tide near Marshfield (Brant Rock) (30% chance of floodi
+ ng)
+DESCRIPTION:Predicted high tide 10.31 ft MLLW at 5:28 PM at NOAA tide sta
+ tion Marshfield (Brant Rock) (8446009). Predicted only: no water level s
+ ensor here\, so the chance comes from the NOAA gauge at Boston. Check th
+ e National Weather Service water level forecast for Boston before you go
+ : https://water.noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level 
+ Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-BRNT-20270731@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270731T211600
+DTEND;TZID=America/New_York:20270731T231600
+SUMMARY:King tide near Marshfield (Brant Rock) (68% chance of flooding)
+DESCRIPTION:Predicted high tide 10.67 ft MLLW at 10:16 PM at NOAA tide st
+ ation Marshfield (Brant Rock) (8446009). Predicted only: no water level 
+ sensor here\, so the chance comes from the NOAA gauge at Boston. Check t
+ he National Weather Service water level forecast for Boston before you g
+ o: https://water.noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level
+  Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-BRNT-20270801@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270801T221100
+DTEND;TZID=America/New_York:20270802T001100
+SUMMARY:King tide near Marshfield (Brant Rock) (93% chance of flooding)
+DESCRIPTION:Predicted high tide 11.09 ft MLLW at 11:11 PM at NOAA tide st
+ ation Marshfield (Brant Rock) (8446009). Predicted only: no water level 
+ sensor here\, so the chance comes from the NOAA gauge at Boston. Check t
+ he National Weather Service water level forecast for Boston before you g
+ o: https://water.noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level
+  Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-BRNT-20270803@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270802T230500
+DTEND;TZID=America/New_York:20270803T010500
+SUMMARY:King tide near Marshfield (Brant Rock) (97% chance of flooding)
+DESCRIPTION:Predicted high tide 11.37 ft MLLW at 12:05 AM at NOAA tide st
+ ation Marshfield (Brant Rock) (8446009). Predicted only: no water level 
+ sensor here\, so the chance comes from the NOAA gauge at Boston. Check t
+ he National Weather Service water level forecast for Boston before you g
+ o: https://water.noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level
+  Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-BRNT-20270804@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270803T235700
+DTEND;TZID=America/New_York:20270804T015700
+SUMMARY:King tide near Marshfield (Brant Rock) (98% chance of flooding)
+DESCRIPTION:Predicted high tide 11.44 ft MLLW at 12:57 AM at NOAA tide st
+ ation Marshfield (Brant Rock) (8446009). Predicted only: no water level 
+ sensor here\, so the chance comes from the NOAA gauge at Boston. Check t
+ he National Weather Service water level forecast for Boston before you g
+ o: https://water.noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level
+  Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-BRNT-20270805@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270805T004900
+DTEND;TZID=America/New_York:20270805T024900
+SUMMARY:King tide near Marshfield (Brant Rock) (97% chance of flooding)
+DESCRIPTION:Predicted high tide 11.26 ft MLLW at 1:49 AM at NOAA tide sta
+ tion Marshfield (Brant Rock) (8446009). Predicted only: no water level s
+ ensor here\, so the chance comes from the NOAA gauge at Boston. Check th
+ e National Weather Service water level forecast for Boston before you go
+ : https://water.noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level 
+ Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-BRNT-20270806@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270806T141000
+DTEND;TZID=America/New_York:20270806T161000
+SUMMARY:King tide near Marshfield (Brant Rock) (83% chance of flooding)
+DESCRIPTION:Predicted high tide 10.75 ft MLLW at 3:10 PM at NOAA tide sta
+ tion Marshfield (Brant Rock) (8446009). Predicted only: no water level s
+ ensor here\, so the chance comes from the NOAA gauge at Boston. Check th
+ e National Weather Service water level forecast for Boston before you go
+ : https://water.noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level 
+ Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-BRNT-20270807@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270807T150300
+DTEND;TZID=America/New_York:20270807T170300
+SUMMARY:King tide near Marshfield (Brant Rock) (62% chance of flooding)
+DESCRIPTION:Predicted high tide 10.61 ft MLLW at 4:03 PM at NOAA tide sta
+ tion Marshfield (Brant Rock) (8446009). Predicted only: no water level s
+ ensor here\, so the chance comes from the NOAA gauge at Boston. Check th
+ e National Weather Service water level forecast for Boston before you go
+ : https://water.noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level 
+ Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-BRNT-20270808@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270808T155700
+DTEND;TZID=America/New_York:20270808T175700
+SUMMARY:Amplified tide near Marshfield (Brant Rock) (31% chance of floodi
+ ng)
+DESCRIPTION:Predicted high tide 10.32 ft MLLW at 4:57 PM at NOAA tide sta
+ tion Marshfield (Brant Rock) (8446009). Predicted only: no water level s
+ ensor here\, so the chance comes from the NOAA gauge at Boston. Check th
+ e National Weather Service water level forecast for Boston before you go
+ : https://water.noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level 
+ Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-BRNT-20270829@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270829T210100
+DTEND;TZID=America/New_York:20270829T230100
+SUMMARY:King tide near Marshfield (Brant Rock) (62% chance of flooding)
+DESCRIPTION:Predicted high tide 10.60 ft MLLW at 10:01 PM at NOAA tide st
+ ation Marshfield (Brant Rock) (8446009). Predicted only: no water level 
+ sensor here\, so the chance comes from the NOAA gauge at Boston. Check t
+ he National Weather Service water level forecast for Boston before you g
+ o: https://water.noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level
+  Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-BRNT-20270830@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270830T215700
+DTEND;TZID=America/New_York:20270830T235700
+SUMMARY:King tide near Marshfield (Brant Rock) (88% chance of flooding)
+DESCRIPTION:Predicted high tide 10.95 ft MLLW at 10:57 PM at NOAA tide st
+ ation Marshfield (Brant Rock) (8446009). Predicted only: no water level 
+ sensor here\, so the chance comes from the NOAA gauge at Boston. Check t
+ he National Weather Service water level forecast for Boston before you g
+ o: https://water.noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level
+  Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-BRNT-20270831@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270831T225000
+DTEND;TZID=America/New_York:20270901T005000
+SUMMARY:King tide near Marshfield (Brant Rock) (94% chance of flooding)
+DESCRIPTION:Predicted high tide 11.14 ft MLLW at 11:50 PM at NOAA tide st
+ ation Marshfield (Brant Rock) (8446009). Predicted only: no water level 
+ sensor here\, so the chance comes from the NOAA gauge at Boston. Check t
+ he National Weather Service water level forecast for Boston before you g
+ o: https://water.noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level
+  Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-BRNT-20270901@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270901T111800
+DTEND;TZID=America/New_York:20270901T131800
+SUMMARY:King tide near Marshfield (Brant Rock) (61% chance of flooding)
+DESCRIPTION:Predicted high tide 10.59 ft MLLW at 12:18 PM at NOAA tide st
+ ation Marshfield (Brant Rock) (8446009). Predicted only: no water level 
+ sensor here\, so the chance comes from the NOAA gauge at Boston. Check t
+ he National Weather Service water level forecast for Boston before you g
+ o: https://water.noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level
+  Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-BRNT-20270902@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270901T234100
+DTEND;TZID=America/New_York:20270902T014100
+SUMMARY:King tide near Marshfield (Brant Rock) (94% chance of flooding)
+DESCRIPTION:Predicted high tide 11.12 ft MLLW at 12:41 AM at NOAA tide st
+ ation Marshfield (Brant Rock) (8446009). Predicted only: no water level 
+ sensor here\, so the chance comes from the NOAA gauge at Boston. Check t
+ he National Weather Service water level forecast for Boston before you g
+ o: https://water.noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level
+  Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-BRNT-20270903@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270903T125400
+DTEND;TZID=America/New_York:20270903T145400
+SUMMARY:King tide near Marshfield (Brant Rock) (91% chance of flooding)
+DESCRIPTION:Predicted high tide 11.02 ft MLLW at 1:54 PM at NOAA tide sta
+ tion Marshfield (Brant Rock) (8446009). Predicted only: no water level s
+ ensor here\, so the chance comes from the NOAA gauge at Boston. Check th
+ e National Weather Service water level forecast for Boston before you go
+ : https://water.noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level 
+ Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-BRNT-20270904@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270904T134200
+DTEND;TZID=America/New_York:20270904T154200
+SUMMARY:King tide near Marshfield (Brant Rock) (85% chance of flooding)
+DESCRIPTION:Predicted high tide 10.88 ft MLLW at 2:42 PM at NOAA tide sta
+ tion Marshfield (Brant Rock) (8446009). Predicted only: no water level s
+ ensor here\, so the chance comes from the NOAA gauge at Boston. Check th
+ e National Weather Service water level forecast for Boston before you go
+ : https://water.noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level 
+ Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-BRNT-20270905@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270905T143200
+DTEND;TZID=America/New_York:20270905T163200
+SUMMARY:King tide near Marshfield (Brant Rock) (53% chance of flooding)
+DESCRIPTION:Predicted high tide 10.54 ft MLLW at 3:32 PM at NOAA tide sta
+ tion Marshfield (Brant Rock) (8446009). Predicted only: no water level s
+ ensor here\, so the chance comes from the NOAA gauge at Boston. Check th
+ e National Weather Service water level forecast for Boston before you go
+ : https://water.noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level 
+ Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-BRNT-20270927@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270927T204600
+DTEND;TZID=America/New_York:20270927T224600
+SUMMARY:Amplified tide near Marshfield (Brant Rock) (35% chance of floodi
+ ng)
+DESCRIPTION:Predicted high tide 10.36 ft MLLW at 9:46 PM at NOAA tide sta
+ tion Marshfield (Brant Rock) (8446009). Predicted only: no water level s
+ ensor here\, so the chance comes from the NOAA gauge at Boston. Check th
+ e National Weather Service water level forecast for Boston before you go
+ : https://water.noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level 
+ Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-BRNT-20270928@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270928T214200
+DTEND;TZID=America/New_York:20270928T234200
+SUMMARY:King tide near Marshfield (Brant Rock) (57% chance of flooding)
+DESCRIPTION:Predicted high tide 10.57 ft MLLW at 10:42 PM at NOAA tide st
+ ation Marshfield (Brant Rock) (8446009). Predicted only: no water level 
+ sensor here\, so the chance comes from the NOAA gauge at Boston. Check t
+ he National Weather Service water level forecast for Boston before you g
+ o: https://water.noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level
+  Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-BRNT-20270929@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270929T100800
+DTEND;TZID=America/New_York:20270929T120800
+SUMMARY:King tide near Marshfield (Brant Rock) (65% chance of flooding)
+DESCRIPTION:Predicted high tide 10.54 ft MLLW at 11:08 AM at NOAA tide st
+ ation Marshfield (Brant Rock) (8446009). Predicted only: no water level 
+ sensor here\, so the chance comes from the NOAA gauge at Boston. Check t
+ he National Weather Service water level forecast for Boston before you g
+ o: https://water.noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level
+  Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-BRNT-20270930@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270930T105600
+DTEND;TZID=America/New_York:20270930T125600
+SUMMARY:King tide near Marshfield (Brant Rock) (87% chance of flooding)
+DESCRIPTION:Predicted high tide 10.93 ft MLLW at 11:56 AM at NOAA tide st
+ ation Marshfield (Brant Rock) (8446009). Predicted only: no water level 
+ sensor here\, so the chance comes from the NOAA gauge at Boston. Check t
+ he National Weather Service water level forecast for Boston before you g
+ o: https://water.noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level
+  Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-BRNT-20271001@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271001T114200
+DTEND;TZID=America/New_York:20271001T134200
+SUMMARY:King tide near Marshfield (Brant Rock) (93% chance of flooding)
+DESCRIPTION:Predicted high tide 11.09 ft MLLW at 12:42 PM at NOAA tide st
+ ation Marshfield (Brant Rock) (8446009). Predicted only: no water level 
+ sensor here\, so the chance comes from the NOAA gauge at Boston. Check t
+ he National Weather Service water level forecast for Boston before you g
+ o: https://water.noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level
+  Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-BRNT-20271002@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271002T122800
+DTEND;TZID=America/New_York:20271002T142800
+SUMMARY:King tide near Marshfield (Brant Rock) (91% chance of flooding)
+DESCRIPTION:Predicted high tide 11.01 ft MLLW at 1:28 PM at NOAA tide sta
+ tion Marshfield (Brant Rock) (8446009). Predicted only: no water level s
+ ensor here\, so the chance comes from the NOAA gauge at Boston. Check th
+ e National Weather Service water level forecast for Boston before you go
+ : https://water.noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level 
+ Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-BRNT-20271003@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271003T131400
+DTEND;TZID=America/New_York:20271003T151400
+SUMMARY:King tide near Marshfield (Brant Rock) (72% chance of flooding)
+DESCRIPTION:Predicted high tide 10.72 ft MLLW at 2:14 PM at NOAA tide sta
+ tion Marshfield (Brant Rock) (8446009). Predicted only: no water level s
+ ensor here\, so the chance comes from the NOAA gauge at Boston. Check th
+ e National Weather Service water level forecast for Boston before you go
+ : https://water.noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level 
+ Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-BRNT-20271004@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271004T140200
+DTEND;TZID=America/New_York:20271004T160200
+SUMMARY:Amplified tide near Marshfield (Brant Rock) (27% chance of floodi
+ ng)
+DESCRIPTION:Predicted high tide 10.28 ft MLLW at 3:02 PM at NOAA tide sta
+ tion Marshfield (Brant Rock) (8446009). Predicted only: no water level s
+ ensor here\, so the chance comes from the NOAA gauge at Boston. Check th
+ e National Weather Service water level forecast for Boston before you go
+ : https://water.noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level 
+ Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-BRNT-20271027@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271027T085700
+DTEND;TZID=America/New_York:20271027T105700
+SUMMARY:Amplified tide near Marshfield (Brant Rock) (37% chance of floodi
+ ng)
+DESCRIPTION:Predicted high tide 10.38 ft MLLW at 9:57 AM at NOAA tide sta
+ tion Marshfield (Brant Rock) (8446009). Predicted only: no water level s
+ ensor here\, so the chance comes from the NOAA gauge at Boston. Check th
+ e National Weather Service water level forecast for Boston before you go
+ : https://water.noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level 
+ Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-BRNT-20271028@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271028T094700
+DTEND;TZID=America/New_York:20271028T114700
+SUMMARY:King tide near Marshfield (Brant Rock) (75% chance of flooding)
+DESCRIPTION:Predicted high tide 10.75 ft MLLW at 10:47 AM at NOAA tide st
+ ation Marshfield (Brant Rock) (8446009). Predicted only: no water level 
+ sensor here\, so the chance comes from the NOAA gauge at Boston. Check t
+ he National Weather Service water level forecast for Boston before you g
+ o: https://water.noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level
+  Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-BRNT-20271029@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271029T103500
+DTEND;TZID=America/New_York:20271029T123500
+SUMMARY:King tide near Marshfield (Brant Rock) (87% chance of flooding)
+DESCRIPTION:Predicted high tide 10.92 ft MLLW at 11:35 AM at NOAA tide st
+ ation Marshfield (Brant Rock) (8446009). Predicted only: no water level 
+ sensor here\, so the chance comes from the NOAA gauge at Boston. Check t
+ he National Weather Service water level forecast for Boston before you g
+ o: https://water.noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level
+  Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-BRNT-20271030@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271030T112000
+DTEND;TZID=America/New_York:20271030T132000
+SUMMARY:King tide near Marshfield (Brant Rock) (86% chance of flooding)
+DESCRIPTION:Predicted high tide 10.90 ft MLLW at 12:20 PM at NOAA tide st
+ ation Marshfield (Brant Rock) (8446009). Predicted only: no water level 
+ sensor here\, so the chance comes from the NOAA gauge at Boston. Check t
+ he National Weather Service water level forecast for Boston before you g
+ o: https://water.noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level
+  Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-BRNT-20271031@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271031T120400
+DTEND;TZID=America/New_York:20271031T140400
+SUMMARY:King tide near Marshfield (Brant Rock) (70% chance of flooding)
+DESCRIPTION:Predicted high tide 10.70 ft MLLW at 1:04 PM at NOAA tide sta
+ tion Marshfield (Brant Rock) (8446009). Predicted only: no water level s
+ ensor here\, so the chance comes from the NOAA gauge at Boston. Check th
+ e National Weather Service water level forecast for Boston before you go
+ : https://water.noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level 
+ Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-BRNT-20271101@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271101T124800
+DTEND;TZID=America/New_York:20271101T144800
+SUMMARY:Amplified tide near Marshfield (Brant Rock) (36% chance of floodi
+ ng)
+DESCRIPTION:Predicted high tide 10.36 ft MLLW at 1:48 PM at NOAA tide sta
+ tion Marshfield (Brant Rock) (8446009). Predicted only: no water level s
+ ensor here\, so the chance comes from the NOAA gauge at Boston. Check th
+ e National Weather Service water level forecast for Boston before you go
+ : https://water.noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level 
+ Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-BRNT-20271115@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271115T103400
+DTEND;TZID=America/New_York:20271115T123400
+SUMMARY:Amplified tide near Marshfield (Brant Rock) (32% chance of floodi
+ ng)
+DESCRIPTION:Predicted high tide 10.33 ft MLLW at 11:34 AM at NOAA tide st
+ ation Marshfield (Brant Rock) (8446009). Predicted only: no water level 
+ sensor here\, so the chance comes from the NOAA gauge at Boston. Check t
+ he National Weather Service water level forecast for Boston before you g
+ o: https://water.noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level
+  Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-BRNT-20271116@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271116T111900
+DTEND;TZID=America/New_York:20271116T131900
+SUMMARY:Amplified tide near Marshfield (Brant Rock) (48% chance of floodi
+ ng)
+DESCRIPTION:Predicted high tide 10.49 ft MLLW at 12:19 PM at NOAA tide st
+ ation Marshfield (Brant Rock) (8446009). Predicted only: no water level 
+ sensor here\, so the chance comes from the NOAA gauge at Boston. Check t
+ he National Weather Service water level forecast for Boston before you g
+ o: https://water.noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level
+  Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-BRNT-20271117@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271117T120700
+DTEND;TZID=America/New_York:20271117T140700
+SUMMARY:King tide near Marshfield (Brant Rock) (52% chance of flooding)
+DESCRIPTION:Predicted high tide 10.53 ft MLLW at 1:07 PM at NOAA tide sta
+ tion Marshfield (Brant Rock) (8446009). Predicted only: no water level s
+ ensor here\, so the chance comes from the NOAA gauge at Boston. Check th
+ e National Weather Service water level forecast for Boston before you go
+ : https://water.noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level 
+ Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-BRNT-20271118@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271118T130000
+DTEND;TZID=America/New_York:20271118T150000
+SUMMARY:Amplified tide near Marshfield (Brant Rock) (42% chance of floodi
+ ng)
+DESCRIPTION:Predicted high tide 10.44 ft MLLW at 2:00 PM at NOAA tide sta
+ tion Marshfield (Brant Rock) (8446009). Predicted only: no water level s
+ ensor here\, so the chance comes from the NOAA gauge at Boston. Check th
+ e National Weather Service water level forecast for Boston before you go
+ : https://water.noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level 
+ Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-BRNT-20271125@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271125T073700
+DTEND;TZID=America/New_York:20271125T093700
+SUMMARY:Amplified tide near Marshfield (Brant Rock) (42% chance of floodi
+ ng)
+DESCRIPTION:Predicted high tide 10.43 ft MLLW at 8:37 AM at NOAA tide sta
+ tion Marshfield (Brant Rock) (8446009). Predicted only: no water level s
+ ensor here\, so the chance comes from the NOAA gauge at Boston. Check th
+ e National Weather Service water level forecast for Boston before you go
+ : https://water.noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level 
+ Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-BRNT-20271126@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271126T082800
+DTEND;TZID=America/New_York:20271126T102800
+SUMMARY:King tide near Marshfield (Brant Rock) (56% chance of flooding)
+DESCRIPTION:Predicted high tide 10.56 ft MLLW at 9:28 AM at NOAA tide sta
+ tion Marshfield (Brant Rock) (8446009). Predicted only: no water level s
+ ensor here\, so the chance comes from the NOAA gauge at Boston. Check th
+ e National Weather Service water level forecast for Boston before you go
+ : https://water.noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level 
+ Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-BRNT-20271127@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271127T091600
+DTEND;TZID=America/New_York:20271127T111600
+SUMMARY:King tide near Marshfield (Brant Rock) (55% chance of flooding)
+DESCRIPTION:Predicted high tide 10.56 ft MLLW at 10:16 AM at NOAA tide st
+ ation Marshfield (Brant Rock) (8446009). Predicted only: no water level 
+ sensor here\, so the chance comes from the NOAA gauge at Boston. Check t
+ he National Weather Service water level forecast for Boston before you g
+ o: https://water.noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level
+  Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-BRNT-20271128@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271128T100100
+DTEND;TZID=America/New_York:20271128T120100
+SUMMARY:Amplified tide near Marshfield (Brant Rock) (42% chance of floodi
+ ng)
+DESCRIPTION:Predicted high tide 10.43 ft MLLW at 11:01 AM at NOAA tide st
+ ation Marshfield (Brant Rock) (8446009). Predicted only: no water level 
+ sensor here\, so the chance comes from the NOAA gauge at Boston. Check t
+ he National Weather Service water level forecast for Boston before you g
+ o: https://water.noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level
+  Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-BRNT-20271213@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271213T092700
+DTEND;TZID=America/New_York:20271213T112700
+SUMMARY:Amplified tide near Marshfield (Brant Rock) (28% chance of floodi
+ ng)
+DESCRIPTION:Predicted high tide 10.29 ft MLLW at 10:27 AM at NOAA tide st
+ ation Marshfield (Brant Rock) (8446009). Predicted only: no water level 
+ sensor here\, so the chance comes from the NOAA gauge at Boston. Check t
+ he National Weather Service water level forecast for Boston before you g
+ o: https://water.noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level
+  Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-BRNT-20271214@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271214T101400
+DTEND;TZID=America/New_York:20271214T121400
+SUMMARY:King tide near Marshfield (Brant Rock) (65% chance of flooding)
+DESCRIPTION:Predicted high tide 10.63 ft MLLW at 11:14 AM at NOAA tide st
+ ation Marshfield (Brant Rock) (8446009). Predicted only: no water level 
+ sensor here\, so the chance comes from the NOAA gauge at Boston. Check t
+ he National Weather Service water level forecast for Boston before you g
+ o: https://water.noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level
+  Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-BRNT-20271215@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271215T110200
+DTEND;TZID=America/New_York:20271215T130200
+SUMMARY:King tide near Marshfield (Brant Rock) (83% chance of flooding)
+DESCRIPTION:Predicted high tide 10.85 ft MLLW at 12:02 PM at NOAA tide st
+ ation Marshfield (Brant Rock) (8446009). Predicted only: no water level 
+ sensor here\, so the chance comes from the NOAA gauge at Boston. Check t
+ he National Weather Service water level forecast for Boston before you g
+ o: https://water.noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level
+  Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-BRNT-20271216@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271216T115300
+DTEND;TZID=America/New_York:20271216T135300
+SUMMARY:King tide near Marshfield (Brant Rock) (86% chance of flooding)
+DESCRIPTION:Predicted high tide 10.91 ft MLLW at 12:53 PM at NOAA tide st
+ ation Marshfield (Brant Rock) (8446009). Predicted only: no water level 
+ sensor here\, so the chance comes from the NOAA gauge at Boston. Check t
+ he National Weather Service water level forecast for Boston before you g
+ o: https://water.noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level
+  Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-BRNT-20271217@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271217T124600
+DTEND;TZID=America/New_York:20271217T144600
+SUMMARY:King tide near Marshfield (Brant Rock) (77% chance of flooding)
+DESCRIPTION:Predicted high tide 10.77 ft MLLW at 1:46 PM at NOAA tide sta
+ tion Marshfield (Brant Rock) (8446009). Predicted only: no water level s
+ ensor here\, so the chance comes from the NOAA gauge at Boston. Check th
+ e National Weather Service water level forecast for Boston before you go
+ : https://water.noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level 
+ Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-BRNT-20271218@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271218T134300
+DTEND;TZID=America/New_York:20271218T154300
+SUMMARY:Amplified tide near Marshfield (Brant Rock) (45% chance of floodi
+ ng)
+DESCRIPTION:Predicted high tide 10.46 ft MLLW at 2:43 PM at NOAA tide sta
+ tion Marshfield (Brant Rock) (8446009). Predicted only: no water level s
+ ensor here\, so the chance comes from the NOAA gauge at Boston. Check th
+ e National Weather Service water level forecast for Boston before you go
+ : https://water.noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level 
+ Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

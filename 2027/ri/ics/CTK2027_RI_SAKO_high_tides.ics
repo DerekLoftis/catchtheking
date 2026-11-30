@@ -1,0 +1,639 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//VIMS CCRM//Rhode Island Tidal Flooding Calendar 2027//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:2027 high tides (RI) - Sakonnet (Little Compton)
+X-WR-TIMEZONE:America/New_York
+REFRESH-INTERVAL;VALUE=DURATION:P7D
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:ctk2027-ri-SAKO-20270121@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270121T051400
+DTEND;TZID=America/New_York:20270121T071400
+SUMMARY:Highest tides of the month near Sakonnet (Little Compton) (12% ch
+ ance of flooding)
+DESCRIPTION:Predicted high tide 4.13 ft MLLW at 6:14 AM at NOAA tide stat
+ ion Sakonnet (Little Compton) (8450768). Predicted only: no water level 
+ sensor here\, so the chance comes from the NOAA gauge at Newport. Check 
+ the National Weather Service water level forecast for Newport before you
+  go: https://water.noaa.gov/gauges/nwpr1 . Map flooding with the Sea Lev
+ el Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ri-SAKO-20270122@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270122T060400
+DTEND;TZID=America/New_York:20270122T080400
+SUMMARY:Highest tides of the month near Sakonnet (Little Compton) (20% ch
+ ance of flooding)
+DESCRIPTION:Predicted high tide 4.27 ft MLLW at 7:04 AM at NOAA tide stat
+ ion Sakonnet (Little Compton) (8450768). Predicted only: no water level 
+ sensor here\, so the chance comes from the NOAA gauge at Newport. Check 
+ the National Weather Service water level forecast for Newport before you
+  go: https://water.noaa.gov/gauges/nwpr1 . Map flooding with the Sea Lev
+ el Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ri-SAKO-20270123@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270123T065400
+DTEND;TZID=America/New_York:20270123T085400
+SUMMARY:Highest tides of the month near Sakonnet (Little Compton) (18% ch
+ ance of flooding)
+DESCRIPTION:Predicted high tide 4.25 ft MLLW at 7:54 AM at NOAA tide stat
+ ion Sakonnet (Little Compton) (8450768). Predicted only: no water level 
+ sensor here\, so the chance comes from the NOAA gauge at Newport. Check 
+ the National Weather Service water level forecast for Newport before you
+  go: https://water.noaa.gov/gauges/nwpr1 . Map flooding with the Sea Lev
+ el Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ri-SAKO-20270219@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270219T050100
+DTEND;TZID=America/New_York:20270219T070100
+SUMMARY:Highest tides of the month near Sakonnet (Little Compton) (8% cha
+ nce of flooding)
+DESCRIPTION:Predicted high tide 4.03 ft MLLW at 6:01 AM at NOAA tide stat
+ ion Sakonnet (Little Compton) (8450768). Predicted only: no water level 
+ sensor here\, so the chance comes from the NOAA gauge at Newport. Check 
+ the National Weather Service water level forecast for Newport before you
+  go: https://water.noaa.gov/gauges/nwpr1 . Map flooding with the Sea Lev
+ el Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ri-SAKO-20270220@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270220T054800
+DTEND;TZID=America/New_York:20270220T074800
+SUMMARY:Highest tides of the month near Sakonnet (Little Compton) (13% ch
+ ance of flooding)
+DESCRIPTION:Predicted high tide 4.15 ft MLLW at 6:48 AM at NOAA tide stat
+ ion Sakonnet (Little Compton) (8450768). Predicted only: no water level 
+ sensor here\, so the chance comes from the NOAA gauge at Newport. Check 
+ the National Weather Service water level forecast for Newport before you
+  go: https://water.noaa.gov/gauges/nwpr1 . Map flooding with the Sea Lev
+ el Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ri-SAKO-20270221@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270221T063500
+DTEND;TZID=America/New_York:20270221T083500
+SUMMARY:Highest tides of the month near Sakonnet (Little Compton) (11% ch
+ ance of flooding)
+DESCRIPTION:Predicted high tide 4.11 ft MLLW at 7:35 AM at NOAA tide stat
+ ion Sakonnet (Little Compton) (8450768). Predicted only: no water level 
+ sensor here\, so the chance comes from the NOAA gauge at Newport. Check 
+ the National Weather Service water level forecast for Newport before you
+  go: https://water.noaa.gov/gauges/nwpr1 . Map flooding with the Sea Lev
+ el Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ri-SAKO-20270321@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270321T184700
+DTEND;TZID=America/New_York:20270321T204700
+SUMMARY:Highest tides of the month near Sakonnet (Little Compton) (11% ch
+ ance of flooding)
+DESCRIPTION:Predicted high tide 4.11 ft MLLW at 7:47 PM at NOAA tide stat
+ ion Sakonnet (Little Compton) (8450768). Predicted only: no water level 
+ sensor here\, so the chance comes from the NOAA gauge at Newport. Check 
+ the National Weather Service water level forecast for Newport before you
+  go: https://water.noaa.gov/gauges/nwpr1 . Map flooding with the Sea Lev
+ el Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ri-SAKO-20270322@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270322T193300
+DTEND;TZID=America/New_York:20270322T213300
+SUMMARY:Highest tides of the month near Sakonnet (Little Compton) (12% ch
+ ance of flooding)
+DESCRIPTION:Predicted high tide 4.13 ft MLLW at 8:33 PM at NOAA tide stat
+ ion Sakonnet (Little Compton) (8450768). Predicted only: no water level 
+ sensor here\, so the chance comes from the NOAA gauge at Newport. Check 
+ the National Weather Service water level forecast for Newport before you
+  go: https://water.noaa.gov/gauges/nwpr1 . Map flooding with the Sea Lev
+ el Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ri-SAKO-20270323@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270323T201900
+DTEND;TZID=America/New_York:20270323T221900
+SUMMARY:Highest tides of the month near Sakonnet (Little Compton) (8% cha
+ nce of flooding)
+DESCRIPTION:Predicted high tide 4.01 ft MLLW at 9:19 PM at NOAA tide stat
+ ion Sakonnet (Little Compton) (8450768). Predicted only: no water level 
+ sensor here\, so the chance comes from the NOAA gauge at Newport. Check 
+ the National Weather Service water level forecast for Newport before you
+  go: https://water.noaa.gov/gauges/nwpr1 . Map flooding with the Sea Lev
+ el Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ri-SAKO-20270418@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270418T174200
+DTEND;TZID=America/New_York:20270418T194200
+SUMMARY:Highest tides of the month near Sakonnet (Little Compton) (10% ch
+ ance of flooding)
+DESCRIPTION:Predicted high tide 4.07 ft MLLW at 6:42 PM at NOAA tide stat
+ ion Sakonnet (Little Compton) (8450768). Predicted only: no water level 
+ sensor here\, so the chance comes from the NOAA gauge at Newport. Check 
+ the National Weather Service water level forecast for Newport before you
+  go: https://water.noaa.gov/gauges/nwpr1 . Map flooding with the Sea Lev
+ el Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ri-SAKO-20270419@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270419T182800
+DTEND;TZID=America/New_York:20270419T202800
+SUMMARY:Highest tides of the month near Sakonnet (Little Compton) (14% ch
+ ance of flooding)
+DESCRIPTION:Predicted high tide 4.18 ft MLLW at 7:28 PM at NOAA tide stat
+ ion Sakonnet (Little Compton) (8450768). Predicted only: no water level 
+ sensor here\, so the chance comes from the NOAA gauge at Newport. Check 
+ the National Weather Service water level forecast for Newport before you
+  go: https://water.noaa.gov/gauges/nwpr1 . Map flooding with the Sea Lev
+ el Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ri-SAKO-20270420@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270420T191200
+DTEND;TZID=America/New_York:20270420T211200
+SUMMARY:Highest tides of the month near Sakonnet (Little Compton) (12% ch
+ ance of flooding)
+DESCRIPTION:Predicted high tide 4.15 ft MLLW at 8:12 PM at NOAA tide stat
+ ion Sakonnet (Little Compton) (8450768). Predicted only: no water level 
+ sensor here\, so the chance comes from the NOAA gauge at Newport. Check 
+ the National Weather Service water level forecast for Newport before you
+  go: https://water.noaa.gov/gauges/nwpr1 . Map flooding with the Sea Lev
+ el Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ri-SAKO-20270517@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270517T172300
+DTEND;TZID=America/New_York:20270517T192300
+SUMMARY:Highest tides of the month near Sakonnet (Little Compton) (8% cha
+ nce of flooding)
+DESCRIPTION:Predicted high tide 4.04 ft MLLW at 6:23 PM at NOAA tide stat
+ ion Sakonnet (Little Compton) (8450768). Predicted only: no water level 
+ sensor here\, so the chance comes from the NOAA gauge at Newport. Check 
+ the National Weather Service water level forecast for Newport before you
+  go: https://water.noaa.gov/gauges/nwpr1 . Map flooding with the Sea Lev
+ el Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ri-SAKO-20270518@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270518T180900
+DTEND;TZID=America/New_York:20270518T200900
+SUMMARY:Highest tides of the month near Sakonnet (Little Compton) (9% cha
+ nce of flooding)
+DESCRIPTION:Predicted high tide 4.07 ft MLLW at 7:09 PM at NOAA tide stat
+ ion Sakonnet (Little Compton) (8450768). Predicted only: no water level 
+ sensor here\, so the chance comes from the NOAA gauge at Newport. Check 
+ the National Weather Service water level forecast for Newport before you
+  go: https://water.noaa.gov/gauges/nwpr1 . Map flooding with the Sea Lev
+ el Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ri-SAKO-20270519@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270519T185200
+DTEND;TZID=America/New_York:20270519T205200
+SUMMARY:Highest tides of the month near Sakonnet (Little Compton) (8% cha
+ nce of flooding)
+DESCRIPTION:Predicted high tide 4.00 ft MLLW at 7:52 PM at NOAA tide stat
+ ion Sakonnet (Little Compton) (8450768). Predicted only: no water level 
+ sensor here\, so the chance comes from the NOAA gauge at Newport. Check 
+ the National Weather Service water level forecast for Newport before you
+  go: https://water.noaa.gov/gauges/nwpr1 . Map flooding with the Sea Lev
+ el Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ri-SAKO-20270604@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270604T190300
+DTEND;TZID=America/New_York:20270604T210300
+SUMMARY:Highest tides of the month near Sakonnet (Little Compton) (13% ch
+ ance of flooding)
+DESCRIPTION:Predicted high tide 4.16 ft MLLW at 8:03 PM at NOAA tide stat
+ ion Sakonnet (Little Compton) (8450768). Predicted only: no water level 
+ sensor here\, so the chance comes from the NOAA gauge at Newport. Check 
+ the National Weather Service water level forecast for Newport before you
+  go: https://water.noaa.gov/gauges/nwpr1 . Map flooding with the Sea Lev
+ el Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ri-SAKO-20270605@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270605T195600
+DTEND;TZID=America/New_York:20270605T215600
+SUMMARY:Highest tides of the month near Sakonnet (Little Compton) (15% ch
+ ance of flooding)
+DESCRIPTION:Predicted high tide 4.19 ft MLLW at 8:56 PM at NOAA tide stat
+ ion Sakonnet (Little Compton) (8450768). Predicted only: no water level 
+ sensor here\, so the chance comes from the NOAA gauge at Newport. Check 
+ the National Weather Service water level forecast for Newport before you
+  go: https://water.noaa.gov/gauges/nwpr1 . Map flooding with the Sea Lev
+ el Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ri-SAKO-20270606@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270606T205000
+DTEND;TZID=America/New_York:20270606T225000
+SUMMARY:Highest tides of the month near Sakonnet (Little Compton) (12% ch
+ ance of flooding)
+DESCRIPTION:Predicted high tide 4.15 ft MLLW at 9:50 PM at NOAA tide stat
+ ion Sakonnet (Little Compton) (8450768). Predicted only: no water level 
+ sensor here\, so the chance comes from the NOAA gauge at Newport. Check 
+ the National Weather Service water level forecast for Newport before you
+  go: https://water.noaa.gov/gauges/nwpr1 . Map flooding with the Sea Lev
+ el Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ri-SAKO-20270703@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270703T185100
+DTEND;TZID=America/New_York:20270703T205100
+SUMMARY:Highest tides of the month near Sakonnet (Little Compton) (22% ch
+ ance of flooding)
+DESCRIPTION:Predicted high tide 4.29 ft MLLW at 7:51 PM at NOAA tide stat
+ ion Sakonnet (Little Compton) (8450768). Predicted only: no water level 
+ sensor here\, so the chance comes from the NOAA gauge at Newport. Check 
+ the National Weather Service water level forecast for Newport before you
+  go: https://water.noaa.gov/gauges/nwpr1 . Map flooding with the Sea Lev
+ el Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ri-SAKO-20270704@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270704T194400
+DTEND;TZID=America/New_York:20270704T214400
+SUMMARY:Amplified tide near Sakonnet (Little Compton) (29% chance of floo
+ ding)
+DESCRIPTION:Predicted high tide 4.38 ft MLLW at 8:44 PM at NOAA tide stat
+ ion Sakonnet (Little Compton) (8450768). Predicted only: no water level 
+ sensor here\, so the chance comes from the NOAA gauge at Newport. Check 
+ the National Weather Service water level forecast for Newport before you
+  go: https://water.noaa.gov/gauges/nwpr1 . Map flooding with the Sea Lev
+ el Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ri-SAKO-20270705@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270705T203800
+DTEND;TZID=America/New_York:20270705T223800
+SUMMARY:Amplified tide near Sakonnet (Little Compton) (26% chance of floo
+ ding)
+DESCRIPTION:Predicted high tide 4.36 ft MLLW at 9:38 PM at NOAA tide stat
+ ion Sakonnet (Little Compton) (8450768). Predicted only: no water level 
+ sensor here\, so the chance comes from the NOAA gauge at Newport. Check 
+ the National Weather Service water level forecast for Newport before you
+  go: https://water.noaa.gov/gauges/nwpr1 . Map flooding with the Sea Lev
+ el Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ri-SAKO-20270801@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270801T183700
+DTEND;TZID=America/New_York:20270801T203700
+SUMMARY:Amplified tide near Sakonnet (Little Compton) (28% chance of floo
+ ding)
+DESCRIPTION:Predicted high tide 4.37 ft MLLW at 7:37 PM at NOAA tide stat
+ ion Sakonnet (Little Compton) (8450768). Predicted only: no water level 
+ sensor here\, so the chance comes from the NOAA gauge at Newport. Check 
+ the National Weather Service water level forecast for Newport before you
+  go: https://water.noaa.gov/gauges/nwpr1 . Map flooding with the Sea Lev
+ el Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ri-SAKO-20270802@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270802T192900
+DTEND;TZID=America/New_York:20270802T212900
+SUMMARY:Amplified tide near Sakonnet (Little Compton) (40% chance of floo
+ ding)
+DESCRIPTION:Predicted high tide 4.47 ft MLLW at 8:29 PM at NOAA tide stat
+ ion Sakonnet (Little Compton) (8450768). Predicted only: no water level 
+ sensor here\, so the chance comes from the NOAA gauge at Newport. Check 
+ the National Weather Service water level forecast for Newport before you
+  go: https://water.noaa.gov/gauges/nwpr1 . Map flooding with the Sea Lev
+ el Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ri-SAKO-20270803@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270803T201900
+DTEND;TZID=America/New_York:20270803T221900
+SUMMARY:Amplified tide near Sakonnet (Little Compton) (34% chance of floo
+ ding)
+DESCRIPTION:Predicted high tide 4.42 ft MLLW at 9:19 PM at NOAA tide stat
+ ion Sakonnet (Little Compton) (8450768). Predicted only: no water level 
+ sensor here\, so the chance comes from the NOAA gauge at Newport. Check 
+ the National Weather Service water level forecast for Newport before you
+  go: https://water.noaa.gov/gauges/nwpr1 . Map flooding with the Sea Lev
+ el Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ri-SAKO-20270831@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270831T064300
+DTEND;TZID=America/New_York:20270831T084300
+SUMMARY:Amplified tide near Sakonnet (Little Compton) (30% chance of floo
+ ding)
+DESCRIPTION:Predicted high tide 4.24 ft MLLW at 7:43 AM at NOAA tide stat
+ ion Sakonnet (Little Compton) (8450768). Predicted only: no water level 
+ sensor here\, so the chance comes from the NOAA gauge at Newport. Check 
+ the National Weather Service water level forecast for Newport before you
+  go: https://water.noaa.gov/gauges/nwpr1 . Map flooding with the Sea Lev
+ el Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ri-SAKO-20270901@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270901T073300
+DTEND;TZID=America/New_York:20270901T093300
+SUMMARY:Amplified tide near Sakonnet (Little Compton) (36% chance of floo
+ ding)
+DESCRIPTION:Predicted high tide 4.45 ft MLLW at 8:33 AM at NOAA tide stat
+ ion Sakonnet (Little Compton) (8450768). Predicted only: no water level 
+ sensor here\, so the chance comes from the NOAA gauge at Newport. Check 
+ the National Weather Service water level forecast for Newport before you
+  go: https://water.noaa.gov/gauges/nwpr1 . Map flooding with the Sea Lev
+ el Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ri-SAKO-20270902@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270902T082300
+DTEND;TZID=America/New_York:20270902T102300
+SUMMARY:Amplified tide near Sakonnet (Little Compton) (46% chance of floo
+ ding)
+DESCRIPTION:Predicted high tide 4.52 ft MLLW at 9:23 AM at NOAA tide stat
+ ion Sakonnet (Little Compton) (8450768). Predicted only: no water level 
+ sensor here\, so the chance comes from the NOAA gauge at Newport. Check 
+ the National Weather Service water level forecast for Newport before you
+  go: https://water.noaa.gov/gauges/nwpr1 . Map flooding with the Sea Lev
+ el Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ri-SAKO-20270903@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270903T091300
+DTEND;TZID=America/New_York:20270903T111300
+SUMMARY:Amplified tide near Sakonnet (Little Compton) (36% chance of floo
+ ding)
+DESCRIPTION:Predicted high tide 4.45 ft MLLW at 10:13 AM at NOAA tide sta
+ tion Sakonnet (Little Compton) (8450768). Predicted only: no water level
+  sensor here\, so the chance comes from the NOAA gauge at Newport. Check
+  the National Weather Service water level forecast for Newport before yo
+ u go: https://water.noaa.gov/gauges/nwpr1 . Map flooding with the Sea Le
+ vel Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ri-SAKO-20270929@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270929T062400
+DTEND;TZID=America/New_York:20270929T082400
+SUMMARY:Amplified tide near Sakonnet (Little Compton) (35% chance of floo
+ ding)
+DESCRIPTION:Predicted high tide 4.43 ft MLLW at 7:24 AM at NOAA tide stat
+ ion Sakonnet (Little Compton) (8450768). Predicted only: no water level 
+ sensor here\, so the chance comes from the NOAA gauge at Newport. Check 
+ the National Weather Service water level forecast for Newport before you
+  go: https://water.noaa.gov/gauges/nwpr1 . Map flooding with the Sea Lev
+ el Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ri-SAKO-20270930@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270930T071200
+DTEND;TZID=America/New_York:20270930T091200
+SUMMARY:King tide near Sakonnet (Little Compton) (52% chance of flooding)
+DESCRIPTION:Predicted high tide 4.58 ft MLLW at 8:12 AM at NOAA tide stat
+ ion Sakonnet (Little Compton) (8450768). Predicted only: no water level 
+ sensor here\, so the chance comes from the NOAA gauge at Newport. Check 
+ the National Weather Service water level forecast for Newport before you
+  go: https://water.noaa.gov/gauges/nwpr1 . Map flooding with the Sea Lev
+ el Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ri-SAKO-20271001@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271001T080000
+DTEND;TZID=America/New_York:20271001T100000
+SUMMARY:King tide near Sakonnet (Little Compton) (50% chance of flooding)
+DESCRIPTION:Predicted high tide 4.57 ft MLLW at 9:00 AM at NOAA tide stat
+ ion Sakonnet (Little Compton) (8450768). Predicted only: no water level 
+ sensor here\, so the chance comes from the NOAA gauge at Newport. Check 
+ the National Weather Service water level forecast for Newport before you
+  go: https://water.noaa.gov/gauges/nwpr1 . Map flooding with the Sea Lev
+ el Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ri-SAKO-20271002@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271002T084700
+DTEND;TZID=America/New_York:20271002T104700
+SUMMARY:Amplified tide near Sakonnet (Little Compton) (31% chance of floo
+ ding)
+DESCRIPTION:Predicted high tide 4.41 ft MLLW at 9:47 AM at NOAA tide stat
+ ion Sakonnet (Little Compton) (8450768). Predicted only: no water level 
+ sensor here\, so the chance comes from the NOAA gauge at Newport. Check 
+ the National Weather Service water level forecast for Newport before you
+  go: https://water.noaa.gov/gauges/nwpr1 . Map flooding with the Sea Lev
+ el Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ri-SAKO-20271028@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271028T060600
+DTEND;TZID=America/New_York:20271028T080600
+SUMMARY:Amplified tide near Sakonnet (Little Compton) (34% chance of floo
+ ding)
+DESCRIPTION:Predicted high tide 4.42 ft MLLW at 7:06 AM at NOAA tide stat
+ ion Sakonnet (Little Compton) (8450768). Predicted only: no water level 
+ sensor here\, so the chance comes from the NOAA gauge at Newport. Check 
+ the National Weather Service water level forecast for Newport before you
+  go: https://water.noaa.gov/gauges/nwpr1 . Map flooding with the Sea Lev
+ el Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ri-SAKO-20271029@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271029T065200
+DTEND;TZID=America/New_York:20271029T085200
+SUMMARY:Amplified tide near Sakonnet (Little Compton) (42% chance of floo
+ ding)
+DESCRIPTION:Predicted high tide 4.49 ft MLLW at 7:52 AM at NOAA tide stat
+ ion Sakonnet (Little Compton) (8450768). Predicted only: no water level 
+ sensor here\, so the chance comes from the NOAA gauge at Newport. Check 
+ the National Weather Service water level forecast for Newport before you
+  go: https://water.noaa.gov/gauges/nwpr1 . Map flooding with the Sea Lev
+ el Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ri-SAKO-20271030@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271030T073800
+DTEND;TZID=America/New_York:20271030T093800
+SUMMARY:Amplified tide near Sakonnet (Little Compton) (30% chance of floo
+ ding)
+DESCRIPTION:Predicted high tide 4.40 ft MLLW at 8:38 AM at NOAA tide stat
+ ion Sakonnet (Little Compton) (8450768). Predicted only: no water level 
+ sensor here\, so the chance comes from the NOAA gauge at Newport. Check 
+ the National Weather Service water level forecast for Newport before you
+  go: https://water.noaa.gov/gauges/nwpr1 . Map flooding with the Sea Lev
+ el Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ri-SAKO-20271126@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271126T045000
+DTEND;TZID=America/New_York:20271126T065000
+SUMMARY:Highest tides of the month near Sakonnet (Little Compton) (13% ch
+ ance of flooding)
+DESCRIPTION:Predicted high tide 4.16 ft MLLW at 5:50 AM at NOAA tide stat
+ ion Sakonnet (Little Compton) (8450768). Predicted only: no water level 
+ sensor here\, so the chance comes from the NOAA gauge at Newport. Check 
+ the National Weather Service water level forecast for Newport before you
+  go: https://water.noaa.gov/gauges/nwpr1 . Map flooding with the Sea Lev
+ el Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ri-SAKO-20271127@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271127T053500
+DTEND;TZID=America/New_York:20271127T073500
+SUMMARY:Highest tides of the month near Sakonnet (Little Compton) (13% ch
+ ance of flooding)
+DESCRIPTION:Predicted high tide 4.16 ft MLLW at 6:35 AM at NOAA tide stat
+ ion Sakonnet (Little Compton) (8450768). Predicted only: no water level 
+ sensor here\, so the chance comes from the NOAA gauge at Newport. Check 
+ the National Weather Service water level forecast for Newport before you
+  go: https://water.noaa.gov/gauges/nwpr1 . Map flooding with the Sea Lev
+ el Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ri-SAKO-20271128@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271128T061900
+DTEND;TZID=America/New_York:20271128T081900
+SUMMARY:Highest tides of the month near Sakonnet (Little Compton) (9% cha
+ nce of flooding)
+DESCRIPTION:Predicted high tide 4.06 ft MLLW at 7:19 AM at NOAA tide stat
+ ion Sakonnet (Little Compton) (8450768). Predicted only: no water level 
+ sensor here\, so the chance comes from the NOAA gauge at Newport. Check 
+ the National Weather Service water level forecast for Newport before you
+  go: https://water.noaa.gov/gauges/nwpr1 . Map flooding with the Sea Lev
+ el Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ri-SAKO-20271214@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271214T063000
+DTEND;TZID=America/New_York:20271214T083000
+SUMMARY:Highest tides of the month near Sakonnet (Little Compton) (8% cha
+ nce of flooding)
+DESCRIPTION:Predicted high tide 4.00 ft MLLW at 7:30 AM at NOAA tide stat
+ ion Sakonnet (Little Compton) (8450768). Predicted only: no water level 
+ sensor here\, so the chance comes from the NOAA gauge at Newport. Check 
+ the National Weather Service water level forecast for Newport before you
+  go: https://water.noaa.gov/gauges/nwpr1 . Map flooding with the Sea Lev
+ el Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ri-SAKO-20271215@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271215T072000
+DTEND;TZID=America/New_York:20271215T092000
+SUMMARY:Highest tides of the month near Sakonnet (Little Compton) (8% cha
+ nce of flooding)
+DESCRIPTION:Predicted high tide 4.00 ft MLLW at 8:20 AM at NOAA tide stat
+ ion Sakonnet (Little Compton) (8450768). Predicted only: no water level 
+ sensor here\, so the chance comes from the NOAA gauge at Newport. Check 
+ the National Weather Service water level forecast for Newport before you
+  go: https://water.noaa.gov/gauges/nwpr1 . Map flooding with the Sea Lev
+ el Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ri-SAKO-20271216@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271216T081200
+DTEND;TZID=America/New_York:20271216T101200
+SUMMARY:Highest tides of the month near Sakonnet (Little Compton) (6% cha
+ nce of flooding)
+DESCRIPTION:Predicted high tide 3.92 ft MLLW at 9:12 AM at NOAA tide stat
+ ion Sakonnet (Little Compton) (8450768). Predicted only: no water level 
+ sensor here\, so the chance comes from the NOAA gauge at Newport. Check 
+ the National Weather Service water level forecast for Newport before you
+  go: https://water.noaa.gov/gauges/nwpr1 . Map flooding with the Sea Lev
+ el Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

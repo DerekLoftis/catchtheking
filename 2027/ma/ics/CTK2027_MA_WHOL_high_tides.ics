@@ -1,0 +1,838 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//VIMS CCRM//Massachusetts Tidal Flooding Calendar 2027//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:2027 high tides (MA) - Woods Hole
+X-WR-TIMEZONE:America/New_York
+REFRESH-INTERVAL;VALUE=DURATION:P7D
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:ctk2027-ma-WHOL-20270121@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270121T055100
+DTEND;TZID=America/New_York:20270121T075100
+SUMMARY:Amplified tide near Woods Hole (25% chance of flooding)
+DESCRIPTION:Predicted high tide 2.64 ft MLLW at 6:51 AM at NOAA gauge Woo
+ ds Hole (8447930). Water there has been running about 0.62 ft above pred
+ ictions. Flood level used 3.5 ft MLLW. Check the National Weather Servic
+ e water level forecast for Woods Hole before you go: https://water.noaa.
+ gov/gauges/bzbm3 . Map flooding with the Sea Level Rise app for Catch th
+ e King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-WHOL-20270122@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270122T064200
+DTEND;TZID=America/New_York:20270122T084200
+SUMMARY:Amplified tide near Woods Hole (29% chance of flooding)
+DESCRIPTION:Predicted high tide 2.68 ft MLLW at 7:42 AM at NOAA gauge Woo
+ ds Hole (8447930). Water there has been running about 0.62 ft above pred
+ ictions. Flood level used 3.5 ft MLLW. Check the National Weather Servic
+ e water level forecast for Woods Hole before you go: https://water.noaa.
+ gov/gauges/bzbm3 . Map flooding with the Sea Level Rise app for Catch th
+ e King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-WHOL-20270123@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270123T073100
+DTEND;TZID=America/New_York:20270123T093100
+SUMMARY:Amplified tide near Woods Hole (24% chance of flooding)
+DESCRIPTION:Predicted high tide 2.62 ft MLLW at 8:31 AM at NOAA gauge Woo
+ ds Hole (8447930). Water there has been running about 0.62 ft above pred
+ ictions. Flood level used 3.5 ft MLLW. Check the National Weather Servic
+ e water level forecast for Woods Hole before you go: https://water.noaa.
+ gov/gauges/bzbm3 . Map flooding with the Sea Level Rise app for Catch th
+ e King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-WHOL-20270219@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270219T053200
+DTEND;TZID=America/New_York:20270219T073200
+SUMMARY:Highest tides of the month near Woods Hole (13% chance of flooding)
+DESCRIPTION:Predicted high tide 2.41 ft MLLW at 6:32 AM at NOAA gauge Woo
+ ds Hole (8447930). Water there has been running about 0.62 ft above pred
+ ictions. Flood level used 3.5 ft MLLW. Check the National Weather Servic
+ e water level forecast for Woods Hole before you go: https://water.noaa.
+ gov/gauges/bzbm3 . Map flooding with the Sea Level Rise app for Catch th
+ e King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-WHOL-20270220@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270220T062100
+DTEND;TZID=America/New_York:20270220T082100
+SUMMARY:Highest tides of the month near Woods Hole (13% chance of flooding)
+DESCRIPTION:Predicted high tide 2.41 ft MLLW at 7:21 AM at NOAA gauge Woo
+ ds Hole (8447930). Water there has been running about 0.62 ft above pred
+ ictions. Flood level used 3.5 ft MLLW. Check the National Weather Servic
+ e water level forecast for Woods Hole before you go: https://water.noaa.
+ gov/gauges/bzbm3 . Map flooding with the Sea Level Rise app for Catch th
+ e King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-WHOL-20270221@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270221T070800
+DTEND;TZID=America/New_York:20270221T090800
+SUMMARY:Highest tides of the month near Woods Hole (10% chance of flooding)
+DESCRIPTION:Predicted high tide 2.33 ft MLLW at 8:08 AM at NOAA gauge Woo
+ ds Hole (8447930). Water there has been running about 0.62 ft above pred
+ ictions. Flood level used 3.5 ft MLLW. Check the National Weather Servic
+ e water level forecast for Woods Hole before you go: https://water.noaa.
+ gov/gauges/bzbm3 . Map flooding with the Sea Level Rise app for Catch th
+ e King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-WHOL-20270321@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270321T191400
+DTEND;TZID=America/New_York:20270321T211400
+SUMMARY:Highest tides of the month near Woods Hole (9% chance of flooding)
+DESCRIPTION:Predicted high tide 2.29 ft MLLW at 8:14 PM at NOAA gauge Woo
+ ds Hole (8447930). Water there has been running about 0.62 ft above pred
+ ictions. Flood level used 3.5 ft MLLW. Check the National Weather Servic
+ e water level forecast for Woods Hole before you go: https://water.noaa.
+ gov/gauges/bzbm3 . Map flooding with the Sea Level Rise app for Catch th
+ e King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-WHOL-20270322@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270322T200200
+DTEND;TZID=America/New_York:20270322T220200
+SUMMARY:Highest tides of the month near Woods Hole (11% chance of flooding)
+DESCRIPTION:Predicted high tide 2.38 ft MLLW at 9:02 PM at NOAA gauge Woo
+ ds Hole (8447930). Water there has been running about 0.62 ft above pred
+ ictions. Flood level used 3.5 ft MLLW. Check the National Weather Servic
+ e water level forecast for Woods Hole before you go: https://water.noaa.
+ gov/gauges/bzbm3 . Map flooding with the Sea Level Rise app for Catch th
+ e King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-WHOL-20270323@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270323T204900
+DTEND;TZID=America/New_York:20270323T224900
+SUMMARY:Highest tides of the month near Woods Hole (11% chance of flooding)
+DESCRIPTION:Predicted high tide 2.38 ft MLLW at 9:49 PM at NOAA gauge Woo
+ ds Hole (8447930). Water there has been running about 0.62 ft above pred
+ ictions. Flood level used 3.5 ft MLLW. Check the National Weather Servic
+ e water level forecast for Woods Hole before you go: https://water.noaa.
+ gov/gauges/bzbm3 . Map flooding with the Sea Level Rise app for Catch th
+ e King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-WHOL-20270419@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270419T185200
+DTEND;TZID=America/New_York:20270419T205200
+SUMMARY:Highest tides of the month near Woods Hole (14% chance of flooding)
+DESCRIPTION:Predicted high tide 2.45 ft MLLW at 7:52 PM at NOAA gauge Woo
+ ds Hole (8447930). Water there has been running about 0.62 ft above pred
+ ictions. Flood level used 3.5 ft MLLW. Check the National Weather Servic
+ e water level forecast for Woods Hole before you go: https://water.noaa.
+ gov/gauges/bzbm3 . Map flooding with the Sea Level Rise app for Catch th
+ e King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-WHOL-20270420@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270420T193900
+DTEND;TZID=America/New_York:20270420T213900
+SUMMARY:Highest tides of the month near Woods Hole (17% chance of flooding)
+DESCRIPTION:Predicted high tide 2.50 ft MLLW at 8:39 PM at NOAA gauge Woo
+ ds Hole (8447930). Water there has been running about 0.62 ft above pred
+ ictions. Flood level used 3.5 ft MLLW. Check the National Weather Servic
+ e water level forecast for Woods Hole before you go: https://water.noaa.
+ gov/gauges/bzbm3 . Map flooding with the Sea Level Rise app for Catch th
+ e King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-WHOL-20270421@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270421T202500
+DTEND;TZID=America/New_York:20270421T222500
+SUMMARY:Highest tides of the month near Woods Hole (15% chance of flooding)
+DESCRIPTION:Predicted high tide 2.47 ft MLLW at 9:25 PM at NOAA gauge Woo
+ ds Hole (8447930). Water there has been running about 0.62 ft above pred
+ ictions. Flood level used 3.5 ft MLLW. Check the National Weather Servic
+ e water level forecast for Woods Hole before you go: https://water.noaa.
+ gov/gauges/bzbm3 . Map flooding with the Sea Level Rise app for Catch th
+ e King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-WHOL-20270506@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270506T200800
+DTEND;TZID=America/New_York:20270506T220800
+SUMMARY:Amplified tide near Woods Hole (25% chance of flooding)
+DESCRIPTION:Predicted high tide 2.64 ft MLLW at 9:08 PM at NOAA gauge Woo
+ ds Hole (8447930). Water there has been running about 0.62 ft above pred
+ ictions. Flood level used 3.5 ft MLLW. Check the National Weather Servic
+ e water level forecast for Woods Hole before you go: https://water.noaa.
+ gov/gauges/bzbm3 . Map flooding with the Sea Level Rise app for Catch th
+ e King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-WHOL-20270507@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270507T205700
+DTEND;TZID=America/New_York:20270507T225700
+SUMMARY:Amplified tide near Woods Hole (29% chance of flooding)
+DESCRIPTION:Predicted high tide 2.68 ft MLLW at 9:57 PM at NOAA gauge Woo
+ ds Hole (8447930). Water there has been running about 0.62 ft above pred
+ ictions. Flood level used 3.5 ft MLLW. Check the National Weather Servic
+ e water level forecast for Woods Hole before you go: https://water.noaa.
+ gov/gauges/bzbm3 . Map flooding with the Sea Level Rise app for Catch th
+ e King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-WHOL-20270508@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270508T214800
+DTEND;TZID=America/New_York:20270508T234800
+SUMMARY:Amplified tide near Woods Hole (25% chance of flooding)
+DESCRIPTION:Predicted high tide 2.64 ft MLLW at 10:48 PM at NOAA gauge Wo
+ ods Hole (8447930). Water there has been running about 0.62 ft above pre
+ dictions. Flood level used 3.5 ft MLLW. Check the National Weather Servi
+ ce water level forecast for Woods Hole before you go: https://water.noaa
+ .gov/gauges/bzbm3 . Map flooding with the Sea Level Rise app for Catch t
+ he King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-WHOL-20270603@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270603T190000
+DTEND;TZID=America/New_York:20270603T210000
+SUMMARY:Amplified tide near Woods Hole (38% chance of flooding)
+DESCRIPTION:Predicted high tide 2.76 ft MLLW at 8:00 PM at NOAA gauge Woo
+ ds Hole (8447930). Water there has been running about 0.62 ft above pred
+ ictions. Flood level used 3.5 ft MLLW. Check the National Weather Servic
+ e water level forecast for Woods Hole before you go: https://water.noaa.
+ gov/gauges/bzbm3 . Map flooding with the Sea Level Rise app for Catch th
+ e King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-WHOL-20270604@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270604T195000
+DTEND;TZID=America/New_York:20270604T215000
+SUMMARY:King tide near Woods Hole (51% chance of flooding)
+DESCRIPTION:Predicted high tide 2.88 ft MLLW at 8:50 PM at NOAA gauge Woo
+ ds Hole (8447930). Water there has been running about 0.62 ft above pred
+ ictions. Flood level used 3.5 ft MLLW. Check the National Weather Servic
+ e water level forecast for Woods Hole before you go: https://water.noaa.
+ gov/gauges/bzbm3 . Map flooding with the Sea Level Rise app for Catch th
+ e King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-WHOL-20270605@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270605T204100
+DTEND;TZID=America/New_York:20270605T224100
+SUMMARY:King tide near Woods Hole (55% chance of flooding)
+DESCRIPTION:Predicted high tide 2.92 ft MLLW at 9:41 PM at NOAA gauge Woo
+ ds Hole (8447930). Water there has been running about 0.62 ft above pred
+ ictions. Flood level used 3.5 ft MLLW. Check the National Weather Servic
+ e water level forecast for Woods Hole before you go: https://water.noaa.
+ gov/gauges/bzbm3 . Map flooding with the Sea Level Rise app for Catch th
+ e King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-WHOL-20270606@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270606T213300
+DTEND;TZID=America/New_York:20270606T233300
+SUMMARY:King tide near Woods Hole (48% chance of flooding)
+DESCRIPTION:Predicted high tide 2.86 ft MLLW at 10:33 PM at NOAA gauge Wo
+ ods Hole (8447930). Water there has been running about 0.62 ft above pre
+ dictions. Flood level used 3.5 ft MLLW. Check the National Weather Servi
+ ce water level forecast for Woods Hole before you go: https://water.noaa
+ .gov/gauges/bzbm3 . Map flooding with the Sea Level Rise app for Catch t
+ he King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-WHOL-20270607@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270607T222500
+DTEND;TZID=America/New_York:20270608T002500
+SUMMARY:Amplified tide near Woods Hole (33% chance of flooding)
+DESCRIPTION:Predicted high tide 2.72 ft MLLW at 11:25 PM at NOAA gauge Wo
+ ods Hole (8447930). Water there has been running about 0.62 ft above pre
+ dictions. Flood level used 3.5 ft MLLW. Check the National Weather Servi
+ ce water level forecast for Woods Hole before you go: https://water.noaa
+ .gov/gauges/bzbm3 . Map flooding with the Sea Level Rise app for Catch t
+ he King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-WHOL-20270701@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270701T175000
+DTEND;TZID=America/New_York:20270701T195000
+SUMMARY:Amplified tide near Woods Hole (31% chance of flooding)
+DESCRIPTION:Predicted high tide 2.70 ft MLLW at 6:50 PM at NOAA gauge Woo
+ ds Hole (8447930). Water there has been running about 0.62 ft above pred
+ ictions. Flood level used 3.5 ft MLLW. Check the National Weather Servic
+ e water level forecast for Woods Hole before you go: https://water.noaa.
+ gov/gauges/bzbm3 . Map flooding with the Sea Level Rise app for Catch th
+ e King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-WHOL-20270702@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270702T184200
+DTEND;TZID=America/New_York:20270702T204200
+SUMMARY:King tide near Woods Hole (51% chance of flooding)
+DESCRIPTION:Predicted high tide 2.89 ft MLLW at 7:42 PM at NOAA gauge Woo
+ ds Hole (8447930). Water there has been running about 0.62 ft above pred
+ ictions. Flood level used 3.5 ft MLLW. Check the National Weather Servic
+ e water level forecast for Woods Hole before you go: https://water.noaa.
+ gov/gauges/bzbm3 . Map flooding with the Sea Level Rise app for Catch th
+ e King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-WHOL-20270703@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270703T193300
+DTEND;TZID=America/New_York:20270703T213300
+SUMMARY:King tide near Woods Hole (66% chance of flooding)
+DESCRIPTION:Predicted high tide 3.00 ft MLLW at 8:33 PM at NOAA gauge Woo
+ ds Hole (8447930). Water there has been running about 0.62 ft above pred
+ ictions. Flood level used 3.5 ft MLLW. Check the National Weather Servic
+ e water level forecast for Woods Hole before you go: https://water.noaa.
+ gov/gauges/bzbm3 . Map flooding with the Sea Level Rise app for Catch th
+ e King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-WHOL-20270704@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270704T202400
+DTEND;TZID=America/New_York:20270704T222400
+SUMMARY:King tide near Woods Hole (69% chance of flooding)
+DESCRIPTION:Predicted high tide 3.03 ft MLLW at 9:24 PM at NOAA gauge Woo
+ ds Hole (8447930). Water there has been running about 0.62 ft above pred
+ ictions. Flood level used 3.5 ft MLLW. Check the National Weather Servic
+ e water level forecast for Woods Hole before you go: https://water.noaa.
+ gov/gauges/bzbm3 . Map flooding with the Sea Level Rise app for Catch th
+ e King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-WHOL-20270705@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270705T211400
+DTEND;TZID=America/New_York:20270705T231400
+SUMMARY:King tide near Woods Hole (58% chance of flooding)
+DESCRIPTION:Predicted high tide 2.94 ft MLLW at 10:14 PM at NOAA gauge Wo
+ ods Hole (8447930). Water there has been running about 0.62 ft above pre
+ dictions. Flood level used 3.5 ft MLLW. Check the National Weather Servi
+ ce water level forecast for Woods Hole before you go: https://water.noaa
+ .gov/gauges/bzbm3 . Map flooding with the Sea Level Rise app for Catch t
+ he King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-WHOL-20270706@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270706T220500
+DTEND;TZID=America/New_York:20270707T000500
+SUMMARY:Amplified tide near Woods Hole (37% chance of flooding)
+DESCRIPTION:Predicted high tide 2.75 ft MLLW at 11:05 PM at NOAA gauge Wo
+ ods Hole (8447930). Water there has been running about 0.62 ft above pre
+ dictions. Flood level used 3.5 ft MLLW. Check the National Weather Servi
+ ce water level forecast for Woods Hole before you go: https://water.noaa
+ .gov/gauges/bzbm3 . Map flooding with the Sea Level Rise app for Catch t
+ he King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-WHOL-20270730@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270730T173200
+DTEND;TZID=America/New_York:20270730T193200
+SUMMARY:Amplified tide near Woods Hole (35% chance of flooding)
+DESCRIPTION:Predicted high tide 2.73 ft MLLW at 6:32 PM at NOAA gauge Woo
+ ds Hole (8447930). Water there has been running about 0.62 ft above pred
+ ictions. Flood level used 3.5 ft MLLW. Check the National Weather Servic
+ e water level forecast for Woods Hole before you go: https://water.noaa.
+ gov/gauges/bzbm3 . Map flooding with the Sea Level Rise app for Catch th
+ e King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-WHOL-20270731@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270731T182400
+DTEND;TZID=America/New_York:20270731T202400
+SUMMARY:King tide near Woods Hole (54% chance of flooding)
+DESCRIPTION:Predicted high tide 2.91 ft MLLW at 7:24 PM at NOAA gauge Woo
+ ds Hole (8447930). Water there has been running about 0.62 ft above pred
+ ictions. Flood level used 3.5 ft MLLW. Check the National Weather Servic
+ e water level forecast for Woods Hole before you go: https://water.noaa.
+ gov/gauges/bzbm3 . Map flooding with the Sea Level Rise app for Catch th
+ e King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-WHOL-20270801@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270801T191400
+DTEND;TZID=America/New_York:20270801T211400
+SUMMARY:King tide near Woods Hole (65% chance of flooding)
+DESCRIPTION:Predicted high tide 3.00 ft MLLW at 8:14 PM at NOAA gauge Woo
+ ds Hole (8447930). Water there has been running about 0.62 ft above pred
+ ictions. Flood level used 3.5 ft MLLW. Check the National Weather Servic
+ e water level forecast for Woods Hole before you go: https://water.noaa.
+ gov/gauges/bzbm3 . Map flooding with the Sea Level Rise app for Catch th
+ e King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-WHOL-20270802@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270802T200400
+DTEND;TZID=America/New_York:20270802T220400
+SUMMARY:King tide near Woods Hole (63% chance of flooding)
+DESCRIPTION:Predicted high tide 2.98 ft MLLW at 9:04 PM at NOAA gauge Woo
+ ds Hole (8447930). Water there has been running about 0.62 ft above pred
+ ictions. Flood level used 3.5 ft MLLW. Check the National Weather Servic
+ e water level forecast for Woods Hole before you go: https://water.noaa.
+ gov/gauges/bzbm3 . Map flooding with the Sea Level Rise app for Catch th
+ e King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-WHOL-20270803@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270803T205300
+DTEND;TZID=America/New_York:20270803T225300
+SUMMARY:King tide near Woods Hole (48% chance of flooding)
+DESCRIPTION:Predicted high tide 2.86 ft MLLW at 9:53 PM at NOAA gauge Woo
+ ds Hole (8447930). Water there has been running about 0.62 ft above pred
+ ictions. Flood level used 3.5 ft MLLW. Check the National Weather Servic
+ e water level forecast for Woods Hole before you go: https://water.noaa.
+ gov/gauges/bzbm3 . Map flooding with the Sea Level Rise app for Catch th
+ e King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-WHOL-20270804@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270804T091400
+DTEND;TZID=America/New_York:20270804T111400
+SUMMARY:Amplified tide near Woods Hole (25% chance of flooding)
+DESCRIPTION:Predicted high tide 2.51 ft MLLW at 10:14 AM at NOAA gauge Wo
+ ods Hole (8447930). Water there has been running about 0.62 ft above pre
+ dictions. Flood level used 3.5 ft MLLW. Check the National Weather Servi
+ ce water level forecast for Woods Hole before you go: https://water.noaa
+ .gov/gauges/bzbm3 . Map flooding with the Sea Level Rise app for Catch t
+ he King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-WHOL-20270828@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270828T171300
+DTEND;TZID=America/New_York:20270828T191300
+SUMMARY:Amplified tide near Woods Hole (29% chance of flooding)
+DESCRIPTION:Predicted high tide 2.68 ft MLLW at 6:13 PM at NOAA gauge Woo
+ ds Hole (8447930). Water there has been running about 0.62 ft above pred
+ ictions. Flood level used 3.5 ft MLLW. Check the National Weather Servic
+ e water level forecast for Woods Hole before you go: https://water.noaa.
+ gov/gauges/bzbm3 . Map flooding with the Sea Level Rise app for Catch th
+ e King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-WHOL-20270829@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270829T180300
+DTEND;TZID=America/New_York:20270829T200300
+SUMMARY:Amplified tide near Woods Hole (42% chance of flooding)
+DESCRIPTION:Predicted high tide 2.80 ft MLLW at 7:03 PM at NOAA gauge Woo
+ ds Hole (8447930). Water there has been running about 0.62 ft above pred
+ ictions. Flood level used 3.5 ft MLLW. Check the National Weather Servic
+ e water level forecast for Woods Hole before you go: https://water.noaa.
+ gov/gauges/bzbm3 . Map flooding with the Sea Level Rise app for Catch th
+ e King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-WHOL-20270830@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270830T185200
+DTEND;TZID=America/New_York:20270830T205200
+SUMMARY:Amplified tide near Woods Hole (45% chance of flooding)
+DESCRIPTION:Predicted high tide 2.83 ft MLLW at 7:52 PM at NOAA gauge Woo
+ ds Hole (8447930). Water there has been running about 0.62 ft above pred
+ ictions. Flood level used 3.5 ft MLLW. Check the National Weather Servic
+ e water level forecast for Woods Hole before you go: https://water.noaa.
+ gov/gauges/bzbm3 . Map flooding with the Sea Level Rise app for Catch th
+ e King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-WHOL-20270831@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270831T194100
+DTEND;TZID=America/New_York:20270831T214100
+SUMMARY:Amplified tide near Woods Hole (39% chance of flooding)
+DESCRIPTION:Predicted high tide 2.77 ft MLLW at 8:41 PM at NOAA gauge Woo
+ ds Hole (8447930). Water there has been running about 0.62 ft above pred
+ ictions. Flood level used 3.5 ft MLLW. Check the National Weather Servic
+ e water level forecast for Woods Hole before you go: https://water.noaa.
+ gov/gauges/bzbm3 . Map flooding with the Sea Level Rise app for Catch th
+ e King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-WHOL-20270901@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270901T080100
+DTEND;TZID=America/New_York:20270901T100100
+SUMMARY:Amplified tide near Woods Hole (32% chance of flooding)
+DESCRIPTION:Predicted high tide 2.70 ft MLLW at 9:01 AM at NOAA gauge Woo
+ ds Hole (8447930). Water there has been running about 0.62 ft above pred
+ ictions. Flood level used 3.5 ft MLLW. Check the National Weather Servic
+ e water level forecast for Woods Hole before you go: https://water.noaa.
+ gov/gauges/bzbm3 . Map flooding with the Sea Level Rise app for Catch th
+ e King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-WHOL-20270902@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270902T085100
+DTEND;TZID=America/New_York:20270902T105100
+SUMMARY:Amplified tide near Woods Hole (40% chance of flooding)
+DESCRIPTION:Predicted high tide 2.78 ft MLLW at 9:51 AM at NOAA gauge Woo
+ ds Hole (8447930). Water there has been running about 0.62 ft above pred
+ ictions. Flood level used 3.5 ft MLLW. Check the National Weather Servic
+ e water level forecast for Woods Hole before you go: https://water.noaa.
+ gov/gauges/bzbm3 . Map flooding with the Sea Level Rise app for Catch th
+ e King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-WHOL-20270903@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270903T094100
+DTEND;TZID=America/New_York:20270903T114100
+SUMMARY:Amplified tide near Woods Hole (37% chance of flooding)
+DESCRIPTION:Predicted high tide 2.75 ft MLLW at 10:41 AM at NOAA gauge Wo
+ ods Hole (8447930). Water there has been running about 0.62 ft above pre
+ dictions. Flood level used 3.5 ft MLLW. Check the National Weather Servi
+ ce water level forecast for Woods Hole before you go: https://water.noaa
+ .gov/gauges/bzbm3 . Map flooding with the Sea Level Rise app for Catch t
+ he King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-WHOL-20270904@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270904T103200
+DTEND;TZID=America/New_York:20270904T123200
+SUMMARY:Amplified tide near Woods Hole (25% chance of flooding)
+DESCRIPTION:Predicted high tide 2.63 ft MLLW at 11:32 AM at NOAA gauge Wo
+ ods Hole (8447930). Water there has been running about 0.62 ft above pre
+ dictions. Flood level used 3.5 ft MLLW. Check the National Weather Servi
+ ce water level forecast for Woods Hole before you go: https://water.noaa
+ .gov/gauges/bzbm3 . Map flooding with the Sea Level Rise app for Catch t
+ he King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-WHOL-20270929@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270929T065000
+DTEND;TZID=America/New_York:20270929T085000
+SUMMARY:Amplified tide near Woods Hole (37% chance of flooding)
+DESCRIPTION:Predicted high tide 2.75 ft MLLW at 7:50 AM at NOAA gauge Woo
+ ds Hole (8447930). Water there has been running about 0.62 ft above pred
+ ictions. Flood level used 3.5 ft MLLW. Check the National Weather Servic
+ e water level forecast for Woods Hole before you go: https://water.noaa.
+ gov/gauges/bzbm3 . Map flooding with the Sea Level Rise app for Catch th
+ e King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-WHOL-20270930@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270930T073900
+DTEND;TZID=America/New_York:20270930T093900
+SUMMARY:King tide near Woods Hole (51% chance of flooding)
+DESCRIPTION:Predicted high tide 2.88 ft MLLW at 8:39 AM at NOAA gauge Woo
+ ds Hole (8447930). Water there has been running about 0.62 ft above pred
+ ictions. Flood level used 3.5 ft MLLW. Check the National Weather Servic
+ e water level forecast for Woods Hole before you go: https://water.noaa.
+ gov/gauges/bzbm3 . Map flooding with the Sea Level Rise app for Catch th
+ e King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-WHOL-20271001@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271001T082700
+DTEND;TZID=America/New_York:20271001T102700
+SUMMARY:King tide near Woods Hole (54% chance of flooding)
+DESCRIPTION:Predicted high tide 2.91 ft MLLW at 9:27 AM at NOAA gauge Woo
+ ds Hole (8447930). Water there has been running about 0.62 ft above pred
+ ictions. Flood level used 3.5 ft MLLW. Check the National Weather Servic
+ e water level forecast for Woods Hole before you go: https://water.noaa.
+ gov/gauges/bzbm3 . Map flooding with the Sea Level Rise app for Catch th
+ e King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-WHOL-20271002@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271002T091500
+DTEND;TZID=America/New_York:20271002T111500
+SUMMARY:Amplified tide near Woods Hole (44% chance of flooding)
+DESCRIPTION:Predicted high tide 2.82 ft MLLW at 10:15 AM at NOAA gauge Wo
+ ods Hole (8447930). Water there has been running about 0.62 ft above pre
+ dictions. Flood level used 3.5 ft MLLW. Check the National Weather Servi
+ ce water level forecast for Woods Hole before you go: https://water.noaa
+ .gov/gauges/bzbm3 . Map flooding with the Sea Level Rise app for Catch t
+ he King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-WHOL-20271003@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271003T100400
+DTEND;TZID=America/New_York:20271003T120400
+SUMMARY:Amplified tide near Woods Hole (26% chance of flooding)
+DESCRIPTION:Predicted high tide 2.65 ft MLLW at 11:04 AM at NOAA gauge Wo
+ ods Hole (8447930). Water there has been running about 0.62 ft above pre
+ dictions. Flood level used 3.5 ft MLLW. Check the National Weather Servi
+ ce water level forecast for Woods Hole before you go: https://water.noaa
+ .gov/gauges/bzbm3 . Map flooding with the Sea Level Rise app for Catch t
+ he King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-WHOL-20271027@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271027T054100
+DTEND;TZID=America/New_York:20271027T074100
+SUMMARY:Amplified tide near Woods Hole (23% chance of flooding)
+DESCRIPTION:Predicted high tide 2.61 ft MLLW at 6:41 AM at NOAA gauge Woo
+ ds Hole (8447930). Water there has been running about 0.62 ft above pred
+ ictions. Flood level used 3.5 ft MLLW. Check the National Weather Servic
+ e water level forecast for Woods Hole before you go: https://water.noaa.
+ gov/gauges/bzbm3 . Map flooding with the Sea Level Rise app for Catch th
+ e King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-WHOL-20271028@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271028T062900
+DTEND;TZID=America/New_York:20271028T082900
+SUMMARY:Amplified tide near Woods Hole (39% chance of flooding)
+DESCRIPTION:Predicted high tide 2.77 ft MLLW at 7:29 AM at NOAA gauge Woo
+ ds Hole (8447930). Water there has been running about 0.62 ft above pred
+ ictions. Flood level used 3.5 ft MLLW. Check the National Weather Servic
+ e water level forecast for Woods Hole before you go: https://water.noaa.
+ gov/gauges/bzbm3 . Map flooding with the Sea Level Rise app for Catch th
+ e King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-WHOL-20271029@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271029T071700
+DTEND;TZID=America/New_York:20271029T091700
+SUMMARY:Amplified tide near Woods Hole (47% chance of flooding)
+DESCRIPTION:Predicted high tide 2.85 ft MLLW at 8:17 AM at NOAA gauge Woo
+ ds Hole (8447930). Water there has been running about 0.62 ft above pred
+ ictions. Flood level used 3.5 ft MLLW. Check the National Weather Servic
+ e water level forecast for Woods Hole before you go: https://water.noaa.
+ gov/gauges/bzbm3 . Map flooding with the Sea Level Rise app for Catch th
+ e King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-WHOL-20271030@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271030T080500
+DTEND;TZID=America/New_York:20271030T100500
+SUMMARY:Amplified tide near Woods Hole (44% chance of flooding)
+DESCRIPTION:Predicted high tide 2.83 ft MLLW at 9:05 AM at NOAA gauge Woo
+ ds Hole (8447930). Water there has been running about 0.62 ft above pred
+ ictions. Flood level used 3.5 ft MLLW. Check the National Weather Servic
+ e water level forecast for Woods Hole before you go: https://water.noaa.
+ gov/gauges/bzbm3 . Map flooding with the Sea Level Rise app for Catch th
+ e King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-WHOL-20271031@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271031T085200
+DTEND;TZID=America/New_York:20271031T105200
+SUMMARY:Amplified tide near Woods Hole (33% chance of flooding)
+DESCRIPTION:Predicted high tide 2.72 ft MLLW at 9:52 AM at NOAA gauge Woo
+ ds Hole (8447930). Water there has been running about 0.62 ft above pred
+ ictions. Flood level used 3.5 ft MLLW. Check the National Weather Servic
+ e water level forecast for Woods Hole before you go: https://water.noaa.
+ gov/gauges/bzbm3 . Map flooding with the Sea Level Rise app for Catch th
+ e King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-WHOL-20271114@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271114T064800
+DTEND;TZID=America/New_York:20271114T084800
+SUMMARY:Amplified tide near Woods Hole (24% chance of flooding)
+DESCRIPTION:Predicted high tide 2.62 ft MLLW at 7:48 AM at NOAA gauge Woo
+ ds Hole (8447930). Water there has been running about 0.62 ft above pred
+ ictions. Flood level used 3.5 ft MLLW. Check the National Weather Servic
+ e water level forecast for Woods Hole before you go: https://water.noaa.
+ gov/gauges/bzbm3 . Map flooding with the Sea Level Rise app for Catch th
+ e King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-WHOL-20271115@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271115T073400
+DTEND;TZID=America/New_York:20271115T093400
+SUMMARY:Amplified tide near Woods Hole (30% chance of flooding)
+DESCRIPTION:Predicted high tide 2.69 ft MLLW at 8:34 AM at NOAA gauge Woo
+ ds Hole (8447930). Water there has been running about 0.62 ft above pred
+ ictions. Flood level used 3.5 ft MLLW. Check the National Weather Servic
+ e water level forecast for Woods Hole before you go: https://water.noaa.
+ gov/gauges/bzbm3 . Map flooding with the Sea Level Rise app for Catch th
+ e King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-WHOL-20271116@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271116T082200
+DTEND;TZID=America/New_York:20271116T102200
+SUMMARY:Amplified tide near Woods Hole (30% chance of flooding)
+DESCRIPTION:Predicted high tide 2.69 ft MLLW at 9:22 AM at NOAA gauge Woo
+ ds Hole (8447930). Water there has been running about 0.62 ft above pred
+ ictions. Flood level used 3.5 ft MLLW. Check the National Weather Servic
+ e water level forecast for Woods Hole before you go: https://water.noaa.
+ gov/gauges/bzbm3 . Map flooding with the Sea Level Rise app for Catch th
+ e King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-WHOL-20271117@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271117T091400
+DTEND;TZID=America/New_York:20271117T111400
+SUMMARY:Amplified tide near Woods Hole (23% chance of flooding)
+DESCRIPTION:Predicted high tide 2.62 ft MLLW at 10:14 AM at NOAA gauge Wo
+ ods Hole (8447930). Water there has been running about 0.62 ft above pre
+ dictions. Flood level used 3.5 ft MLLW. Check the National Weather Servi
+ ce water level forecast for Woods Hole before you go: https://water.noaa
+ .gov/gauges/bzbm3 . Map flooding with the Sea Level Rise app for Catch t
+ he King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-WHOL-20271213@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271213T062900
+DTEND;TZID=America/New_York:20271213T082900
+SUMMARY:Amplified tide near Woods Hole (25% chance of flooding)
+DESCRIPTION:Predicted high tide 2.63 ft MLLW at 7:29 AM at NOAA gauge Woo
+ ds Hole (8447930). Water there has been running about 0.62 ft above pred
+ ictions. Flood level used 3.5 ft MLLW. Check the National Weather Servic
+ e water level forecast for Woods Hole before you go: https://water.noaa.
+ gov/gauges/bzbm3 . Map flooding with the Sea Level Rise app for Catch th
+ e King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-WHOL-20271214@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271214T071800
+DTEND;TZID=America/New_York:20271214T091800
+SUMMARY:Amplified tide near Woods Hole (33% chance of flooding)
+DESCRIPTION:Predicted high tide 2.72 ft MLLW at 8:18 AM at NOAA gauge Woo
+ ds Hole (8447930). Water there has been running about 0.62 ft above pred
+ ictions. Flood level used 3.5 ft MLLW. Check the National Weather Servic
+ e water level forecast for Woods Hole before you go: https://water.noaa.
+ gov/gauges/bzbm3 . Map flooding with the Sea Level Rise app for Catch th
+ e King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-WHOL-20271215@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271215T080700
+DTEND;TZID=America/New_York:20271215T100700
+SUMMARY:Amplified tide near Woods Hole (33% chance of flooding)
+DESCRIPTION:Predicted high tide 2.72 ft MLLW at 9:07 AM at NOAA gauge Woo
+ ds Hole (8447930). Water there has been running about 0.62 ft above pred
+ ictions. Flood level used 3.5 ft MLLW. Check the National Weather Servic
+ e water level forecast for Woods Hole before you go: https://water.noaa.
+ gov/gauges/bzbm3 . Map flooding with the Sea Level Rise app for Catch th
+ e King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-WHOL-20271216@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271216T085700
+DTEND;TZID=America/New_York:20271216T105700
+SUMMARY:Amplified tide near Woods Hole (24% chance of flooding)
+DESCRIPTION:Predicted high tide 2.62 ft MLLW at 9:57 AM at NOAA gauge Woo
+ ds Hole (8447930). Water there has been running about 0.62 ft above pred
+ ictions. Flood level used 3.5 ft MLLW. Check the National Weather Servic
+ e water level forecast for Woods Hole before you go: https://water.noaa.
+ gov/gauges/bzbm3 . Map flooding with the Sea Level Rise app for Catch th
+ e King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

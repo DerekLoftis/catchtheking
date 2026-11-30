@@ -1,0 +1,945 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//VIMS CCRM//Massachusetts Tidal Flooding Calendar 2027//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:2027 high tides (MA) - Vineyard Haven
+X-WR-TIMEZONE:America/New_York
+REFRESH-INTERVAL;VALUE=DURATION:P7D
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:ctk2027-ma-VHVN-20270120@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270120T060300
+DTEND;TZID=America/New_York:20270120T080300
+SUMMARY:Highest tides of the month near Vineyard Haven (21% chance of flo
+ oding)
+DESCRIPTION:Predicted high tide 2.28 ft MLLW at 7:03 AM at NOAA tide stat
+ ion Vineyard Haven (8448157). Predicted only: no water level sensor here
+ \, so the chance comes from the NOAA gauge at Woods Hole. Check the Nati
+ onal Weather Service water level forecast for Woods Hole before you go: 
+ https://water.noaa.gov/gauges/bzbm3 . Map flooding with the Sea Level Ri
+ se app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-VHVN-20270121@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270121T070200
+DTEND;TZID=America/New_York:20270121T090200
+SUMMARY:Highest tides of the month near Vineyard Haven (22% chance of flo
+ oding)
+DESCRIPTION:Predicted high tide 2.29 ft MLLW at 8:02 AM at NOAA tide stat
+ ion Vineyard Haven (8448157). Predicted only: no water level sensor here
+ \, so the chance comes from the NOAA gauge at Woods Hole. Check the Nati
+ onal Weather Service water level forecast for Woods Hole before you go: 
+ https://water.noaa.gov/gauges/bzbm3 . Map flooding with the Sea Level Ri
+ se app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-VHVN-20270122@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270122T092800
+DTEND;TZID=America/New_York:20270122T112800
+SUMMARY:Highest tides of the month near Vineyard Haven (19% chance of flo
+ oding)
+DESCRIPTION:Predicted high tide 2.26 ft MLLW at 10:28 AM at NOAA tide sta
+ tion Vineyard Haven (8448157). Predicted only: no water level sensor her
+ e\, so the chance comes from the NOAA gauge at Woods Hole. Check the Nat
+ ional Weather Service water level forecast for Woods Hole before you go:
+  https://water.noaa.gov/gauges/bzbm3 . Map flooding with the Sea Level R
+ ise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-VHVN-20270217@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270217T062900
+DTEND;TZID=America/New_York:20270217T082900
+SUMMARY:Highest tides of the month near Vineyard Haven (10% chance of flo
+ oding)
+DESCRIPTION:Predicted high tide 2.13 ft MLLW at 7:29 AM at NOAA tide stat
+ ion Vineyard Haven (8448157). Predicted only: no water level sensor here
+ \, so the chance comes from the NOAA gauge at Woods Hole. Check the Nati
+ onal Weather Service water level forecast for Woods Hole before you go: 
+ https://water.noaa.gov/gauges/bzbm3 . Map flooding with the Sea Level Ri
+ se app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-VHVN-20270218@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270218T071900
+DTEND;TZID=America/New_York:20270218T091900
+SUMMARY:Highest tides of the month near Vineyard Haven (13% chance of flo
+ oding)
+DESCRIPTION:Predicted high tide 2.19 ft MLLW at 8:19 AM at NOAA tide stat
+ ion Vineyard Haven (8448157). Predicted only: no water level sensor here
+ \, so the chance comes from the NOAA gauge at Woods Hole. Check the Nati
+ onal Weather Service water level forecast for Woods Hole before you go: 
+ https://water.noaa.gov/gauges/bzbm3 . Map flooding with the Sea Level Ri
+ se app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-VHVN-20270219@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270219T081700
+DTEND;TZID=America/New_York:20270219T101700
+SUMMARY:Highest tides of the month near Vineyard Haven (11% chance of flo
+ oding)
+DESCRIPTION:Predicted high tide 2.16 ft MLLW at 9:17 AM at NOAA tide stat
+ ion Vineyard Haven (8448157). Predicted only: no water level sensor here
+ \, so the chance comes from the NOAA gauge at Woods Hole. Check the Nati
+ onal Weather Service water level forecast for Woods Hole before you go: 
+ https://water.noaa.gov/gauges/bzbm3 . Map flooding with the Sea Level Ri
+ se app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-VHVN-20270317@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270317T063100
+DTEND;TZID=America/New_York:20270317T083100
+SUMMARY:Highest tides of the month near Vineyard Haven (6% chance of floo
+ ding)
+DESCRIPTION:Predicted high tide 2.00 ft MLLW at 7:31 AM at NOAA tide stat
+ ion Vineyard Haven (8448157). Predicted only: no water level sensor here
+ \, so the chance comes from the NOAA gauge at Woods Hole. Check the Nati
+ onal Weather Service water level forecast for Woods Hole before you go: 
+ https://water.noaa.gov/gauges/bzbm3 . Map flooding with the Sea Level Ri
+ se app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-VHVN-20270318@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270318T072100
+DTEND;TZID=America/New_York:20270318T092100
+SUMMARY:Highest tides of the month near Vineyard Haven (7% chance of floo
+ ding)
+DESCRIPTION:Predicted high tide 2.06 ft MLLW at 8:21 AM at NOAA tide stat
+ ion Vineyard Haven (8448157). Predicted only: no water level sensor here
+ \, so the chance comes from the NOAA gauge at Woods Hole. Check the Nati
+ onal Weather Service water level forecast for Woods Hole before you go: 
+ https://water.noaa.gov/gauges/bzbm3 . Map flooding with the Sea Level Ri
+ se app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-VHVN-20270319@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270319T081100
+DTEND;TZID=America/New_York:20270319T101100
+SUMMARY:Highest tides of the month near Vineyard Haven (7% chance of floo
+ ding)
+DESCRIPTION:Predicted high tide 2.05 ft MLLW at 9:11 AM at NOAA tide stat
+ ion Vineyard Haven (8448157). Predicted only: no water level sensor here
+ \, so the chance comes from the NOAA gauge at Woods Hole. Check the Nati
+ onal Weather Service water level forecast for Woods Hole before you go: 
+ https://water.noaa.gov/gauges/bzbm3 . Map flooding with the Sea Level Ri
+ se app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-VHVN-20270421@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270420T230000
+DTEND;TZID=America/New_York:20270421T010000
+SUMMARY:Highest tides of the month near Vineyard Haven (8% chance of floo
+ ding)
+DESCRIPTION:Predicted high tide 2.09 ft MLLW at 12:00 AM at NOAA tide sta
+ tion Vineyard Haven (8448157). Predicted only: no water level sensor her
+ e\, so the chance comes from the NOAA gauge at Woods Hole. Check the Nat
+ ional Weather Service water level forecast for Woods Hole before you go:
+  https://water.noaa.gov/gauges/bzbm3 . Map flooding with the Sea Level R
+ ise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-VHVN-20270422@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270421T234800
+DTEND;TZID=America/New_York:20270422T014800
+SUMMARY:Highest tides of the month near Vineyard Haven (7% chance of floo
+ ding)
+DESCRIPTION:Predicted high tide 2.04 ft MLLW at 12:48 AM at NOAA tide sta
+ tion Vineyard Haven (8448157). Predicted only: no water level sensor her
+ e\, so the chance comes from the NOAA gauge at Woods Hole. Check the Nat
+ ional Weather Service water level forecast for Woods Hole before you go:
+  https://water.noaa.gov/gauges/bzbm3 . Map flooding with the Sea Level R
+ ise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-VHVN-20270423@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270423T003600
+DTEND;TZID=America/New_York:20270423T023600
+SUMMARY:Highest tides of the month near Vineyard Haven (5% chance of floo
+ ding)
+DESCRIPTION:Predicted high tide 1.96 ft MLLW at 1:36 AM at NOAA tide stat
+ ion Vineyard Haven (8448157). Predicted only: no water level sensor here
+ \, so the chance comes from the NOAA gauge at Woods Hole. Check the Nati
+ onal Weather Service water level forecast for Woods Hole before you go: 
+ https://water.noaa.gov/gauges/bzbm3 . Map flooding with the Sea Level Ri
+ se app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-VHVN-20270516@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270516T200600
+DTEND;TZID=America/New_York:20270516T220600
+SUMMARY:Highest tides of the month near Vineyard Haven (16% chance of flo
+ oding)
+DESCRIPTION:Predicted high tide 2.24 ft MLLW at 9:06 PM at NOAA tide stat
+ ion Vineyard Haven (8448157). Predicted only: no water level sensor here
+ \, so the chance comes from the NOAA gauge at Woods Hole. Check the Nati
+ onal Weather Service water level forecast for Woods Hole before you go: 
+ https://water.noaa.gov/gauges/bzbm3 . Map flooding with the Sea Level Ri
+ se app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-VHVN-20270517@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270517T205400
+DTEND;TZID=America/New_York:20270517T225400
+SUMMARY:Highest tides of the month near Vineyard Haven (20% chance of flo
+ oding)
+DESCRIPTION:Predicted high tide 2.27 ft MLLW at 9:54 PM at NOAA tide stat
+ ion Vineyard Haven (8448157). Predicted only: no water level sensor here
+ \, so the chance comes from the NOAA gauge at Woods Hole. Check the Nati
+ onal Weather Service water level forecast for Woods Hole before you go: 
+ https://water.noaa.gov/gauges/bzbm3 . Map flooding with the Sea Level Ri
+ se app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-VHVN-20270518@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270518T214800
+DTEND;TZID=America/New_York:20270518T234800
+SUMMARY:Highest tides of the month near Vineyard Haven (18% chance of flo
+ oding)
+DESCRIPTION:Predicted high tide 2.25 ft MLLW at 10:48 PM at NOAA tide sta
+ tion Vineyard Haven (8448157). Predicted only: no water level sensor her
+ e\, so the chance comes from the NOAA gauge at Woods Hole. Check the Nat
+ ional Weather Service water level forecast for Woods Hole before you go:
+  https://water.noaa.gov/gauges/bzbm3 . Map flooding with the Sea Level R
+ ise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-VHVN-20270602@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270602T185400
+DTEND;TZID=America/New_York:20270602T205400
+SUMMARY:Amplified tide near Vineyard Haven (24% chance of flooding)
+DESCRIPTION:Predicted high tide 2.30 ft MLLW at 7:54 PM at NOAA tide stat
+ ion Vineyard Haven (8448157). Predicted only: no water level sensor here
+ \, so the chance comes from the NOAA gauge at Woods Hole. Check the Nati
+ onal Weather Service water level forecast for Woods Hole before you go: 
+ https://water.noaa.gov/gauges/bzbm3 . Map flooding with the Sea Level Ri
+ se app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-VHVN-20270603@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270603T194200
+DTEND;TZID=America/New_York:20270603T214200
+SUMMARY:Amplified tide near Vineyard Haven (44% chance of flooding)
+DESCRIPTION:Predicted high tide 2.41 ft MLLW at 8:42 PM at NOAA tide stat
+ ion Vineyard Haven (8448157). Predicted only: no water level sensor here
+ \, so the chance comes from the NOAA gauge at Woods Hole. Check the Nati
+ onal Weather Service water level forecast for Woods Hole before you go: 
+ https://water.noaa.gov/gauges/bzbm3 . Map flooding with the Sea Level Ri
+ se app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-VHVN-20270604@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270604T203000
+DTEND;TZID=America/New_York:20270604T223000
+SUMMARY:King tide near Vineyard Haven (50% chance of flooding)
+DESCRIPTION:Predicted high tide 2.45 ft MLLW at 9:30 PM at NOAA tide stat
+ ion Vineyard Haven (8448157). Predicted only: no water level sensor here
+ \, so the chance comes from the NOAA gauge at Woods Hole. Check the Nati
+ onal Weather Service water level forecast for Woods Hole before you go: 
+ https://water.noaa.gov/gauges/bzbm3 . Map flooding with the Sea Level Ri
+ se app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-VHVN-20270605@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270605T213000
+DTEND;TZID=America/New_York:20270605T233000
+SUMMARY:Amplified tide near Vineyard Haven (47% chance of flooding)
+DESCRIPTION:Predicted high tide 2.43 ft MLLW at 10:30 PM at NOAA tide sta
+ tion Vineyard Haven (8448157). Predicted only: no water level sensor her
+ e\, so the chance comes from the NOAA gauge at Woods Hole. Check the Nat
+ ional Weather Service water level forecast for Woods Hole before you go:
+  https://water.noaa.gov/gauges/bzbm3 . Map flooding with the Sea Level R
+ ise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-VHVN-20270606@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270606T223600
+DTEND;TZID=America/New_York:20270607T003600
+SUMMARY:Amplified tide near Vineyard Haven (37% chance of flooding)
+DESCRIPTION:Predicted high tide 2.37 ft MLLW at 11:36 PM at NOAA tide sta
+ tion Vineyard Haven (8448157). Predicted only: no water level sensor her
+ e\, so the chance comes from the NOAA gauge at Woods Hole. Check the Nat
+ ional Weather Service water level forecast for Woods Hole before you go:
+  https://water.noaa.gov/gauges/bzbm3 . Map flooding with the Sea Level R
+ ise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-VHVN-20270613@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270613T190000
+DTEND;TZID=America/New_York:20270613T210000
+SUMMARY:Amplified tide near Vineyard Haven (35% chance of flooding)
+DESCRIPTION:Predicted high tide 2.36 ft MLLW at 8:00 PM at NOAA tide stat
+ ion Vineyard Haven (8448157). Predicted only: no water level sensor here
+ \, so the chance comes from the NOAA gauge at Woods Hole. Check the Nati
+ onal Weather Service water level forecast for Woods Hole before you go: 
+ https://water.noaa.gov/gauges/bzbm3 . Map flooding with the Sea Level Ri
+ se app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-VHVN-20270614@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270614T194200
+DTEND;TZID=America/New_York:20270614T214200
+SUMMARY:Amplified tide near Vineyard Haven (44% chance of flooding)
+DESCRIPTION:Predicted high tide 2.41 ft MLLW at 8:42 PM at NOAA tide stat
+ ion Vineyard Haven (8448157). Predicted only: no water level sensor here
+ \, so the chance comes from the NOAA gauge at Woods Hole. Check the Nati
+ onal Weather Service water level forecast for Woods Hole before you go: 
+ https://water.noaa.gov/gauges/bzbm3 . Map flooding with the Sea Level Ri
+ se app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-VHVN-20270615@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270615T203600
+DTEND;TZID=America/New_York:20270615T223600
+SUMMARY:Amplified tide near Vineyard Haven (42% chance of flooding)
+DESCRIPTION:Predicted high tide 2.40 ft MLLW at 9:36 PM at NOAA tide stat
+ ion Vineyard Haven (8448157). Predicted only: no water level sensor here
+ \, so the chance comes from the NOAA gauge at Woods Hole. Check the Nati
+ onal Weather Service water level forecast for Woods Hole before you go: 
+ https://water.noaa.gov/gauges/bzbm3 . Map flooding with the Sea Level Ri
+ se app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-VHVN-20270616@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270616T212400
+DTEND;TZID=America/New_York:20270616T232400
+SUMMARY:Amplified tide near Vineyard Haven (33% chance of flooding)
+DESCRIPTION:Predicted high tide 2.35 ft MLLW at 10:24 PM at NOAA tide sta
+ tion Vineyard Haven (8448157). Predicted only: no water level sensor her
+ e\, so the chance comes from the NOAA gauge at Woods Hole. Check the Nat
+ ional Weather Service water level forecast for Woods Hole before you go:
+  https://water.noaa.gov/gauges/bzbm3 . Map flooding with the Sea Level R
+ ise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-VHVN-20270630@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270630T173600
+DTEND;TZID=America/New_York:20270630T193600
+SUMMARY:Amplified tide near Vineyard Haven (31% chance of flooding)
+DESCRIPTION:Predicted high tide 2.34 ft MLLW at 6:36 PM at NOAA tide stat
+ ion Vineyard Haven (8448157). Predicted only: no water level sensor here
+ \, so the chance comes from the NOAA gauge at Woods Hole. Check the Nati
+ onal Weather Service water level forecast for Woods Hole before you go: 
+ https://water.noaa.gov/gauges/bzbm3 . Map flooding with the Sea Level Ri
+ se app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-VHVN-20270701@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270701T183500
+DTEND;TZID=America/New_York:20270701T203500
+SUMMARY:King tide near Vineyard Haven (54% chance of flooding)
+DESCRIPTION:Predicted high tide 2.48 ft MLLW at 7:35 PM at NOAA tide stat
+ ion Vineyard Haven (8448157). Predicted only: no water level sensor here
+ \, so the chance comes from the NOAA gauge at Woods Hole. Check the Nati
+ onal Weather Service water level forecast for Woods Hole before you go: 
+ https://water.noaa.gov/gauges/bzbm3 . Map flooding with the Sea Level Ri
+ se app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-VHVN-20270702@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270702T192800
+DTEND;TZID=America/New_York:20270702T212800
+SUMMARY:King tide near Vineyard Haven (68% chance of flooding)
+DESCRIPTION:Predicted high tide 2.56 ft MLLW at 8:28 PM at NOAA tide stat
+ ion Vineyard Haven (8448157). Predicted only: no water level sensor here
+ \, so the chance comes from the NOAA gauge at Woods Hole. Check the Nati
+ onal Weather Service water level forecast for Woods Hole before you go: 
+ https://water.noaa.gov/gauges/bzbm3 . Map flooding with the Sea Level Ri
+ se app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-VHVN-20270703@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270703T202200
+DTEND;TZID=America/New_York:20270703T222200
+SUMMARY:King tide near Vineyard Haven (68% chance of flooding)
+DESCRIPTION:Predicted high tide 2.56 ft MLLW at 9:22 PM at NOAA tide stat
+ ion Vineyard Haven (8448157). Predicted only: no water level sensor here
+ \, so the chance comes from the NOAA gauge at Woods Hole. Check the Nati
+ onal Weather Service water level forecast for Woods Hole before you go: 
+ https://water.noaa.gov/gauges/bzbm3 . Map flooding with the Sea Level Ri
+ se app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-VHVN-20270704@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270704T212500
+DTEND;TZID=America/New_York:20270704T232500
+SUMMARY:King tide near Vineyard Haven (56% chance of flooding)
+DESCRIPTION:Predicted high tide 2.49 ft MLLW at 10:25 PM at NOAA tide sta
+ tion Vineyard Haven (8448157). Predicted only: no water level sensor her
+ e\, so the chance comes from the NOAA gauge at Woods Hole. Check the Nat
+ ional Weather Service water level forecast for Woods Hole before you go:
+  https://water.noaa.gov/gauges/bzbm3 . Map flooding with the Sea Level R
+ ise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-VHVN-20270706@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270705T235700
+DTEND;TZID=America/New_York:20270706T015700
+SUMMARY:Amplified tide near Vineyard Haven (41% chance of flooding)
+DESCRIPTION:Predicted high tide 2.40 ft MLLW at 12:57 AM at NOAA tide sta
+ tion Vineyard Haven (8448157). Predicted only: no water level sensor her
+ e\, so the chance comes from the NOAA gauge at Woods Hole. Check the Nat
+ ional Weather Service water level forecast for Woods Hole before you go:
+  https://water.noaa.gov/gauges/bzbm3 . Map flooding with the Sea Level R
+ ise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-VHVN-20270711@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270711T174400
+DTEND;TZID=America/New_York:20270711T194400
+SUMMARY:Amplified tide near Vineyard Haven (37% chance of flooding)
+DESCRIPTION:Predicted high tide 2.37 ft MLLW at 6:44 PM at NOAA tide stat
+ ion Vineyard Haven (8448157). Predicted only: no water level sensor here
+ \, so the chance comes from the NOAA gauge at Woods Hole. Check the Nati
+ onal Weather Service water level forecast for Woods Hole before you go: 
+ https://water.noaa.gov/gauges/bzbm3 . Map flooding with the Sea Level Ri
+ se app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-VHVN-20270712@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270712T183700
+DTEND;TZID=America/New_York:20270712T203700
+SUMMARY:Amplified tide near Vineyard Haven (48% chance of flooding)
+DESCRIPTION:Predicted high tide 2.44 ft MLLW at 7:37 PM at NOAA tide stat
+ ion Vineyard Haven (8448157). Predicted only: no water level sensor here
+ \, so the chance comes from the NOAA gauge at Woods Hole. Check the Nati
+ onal Weather Service water level forecast for Woods Hole before you go: 
+ https://water.noaa.gov/gauges/bzbm3 . Map flooding with the Sea Level Ri
+ se app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-VHVN-20270713@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270713T192600
+DTEND;TZID=America/New_York:20270713T212600
+SUMMARY:King tide near Vineyard Haven (52% chance of flooding)
+DESCRIPTION:Predicted high tide 2.47 ft MLLW at 8:26 PM at NOAA tide stat
+ ion Vineyard Haven (8448157). Predicted only: no water level sensor here
+ \, so the chance comes from the NOAA gauge at Woods Hole. Check the Nati
+ onal Weather Service water level forecast for Woods Hole before you go: 
+ https://water.noaa.gov/gauges/bzbm3 . Map flooding with the Sea Level Ri
+ se app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-VHVN-20270714@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270714T201400
+DTEND;TZID=America/New_York:20270714T221400
+SUMMARY:Amplified tide near Vineyard Haven (48% chance of flooding)
+DESCRIPTION:Predicted high tide 2.44 ft MLLW at 9:14 PM at NOAA tide stat
+ ion Vineyard Haven (8448157). Predicted only: no water level sensor here
+ \, so the chance comes from the NOAA gauge at Woods Hole. Check the Nati
+ onal Weather Service water level forecast for Woods Hole before you go: 
+ https://water.noaa.gov/gauges/bzbm3 . Map flooding with the Sea Level Ri
+ se app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-VHVN-20270715@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270715T210300
+DTEND;TZID=America/New_York:20270715T230300
+SUMMARY:Amplified tide near Vineyard Haven (39% chance of flooding)
+DESCRIPTION:Predicted high tide 2.38 ft MLLW at 10:03 PM at NOAA tide sta
+ tion Vineyard Haven (8448157). Predicted only: no water level sensor her
+ e\, so the chance comes from the NOAA gauge at Woods Hole. Check the Nat
+ ional Weather Service water level forecast for Woods Hole before you go:
+  https://water.noaa.gov/gauges/bzbm3 . Map flooding with the Sea Level R
+ ise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-VHVN-20270716@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270716T215400
+DTEND;TZID=America/New_York:20270716T235400
+SUMMARY:Amplified tide near Vineyard Haven (28% chance of flooding)
+DESCRIPTION:Predicted high tide 2.32 ft MLLW at 10:54 PM at NOAA tide sta
+ tion Vineyard Haven (8448157). Predicted only: no water level sensor her
+ e\, so the chance comes from the NOAA gauge at Woods Hole. Check the Nat
+ ional Weather Service water level forecast for Woods Hole before you go:
+  https://water.noaa.gov/gauges/bzbm3 . Map flooding with the Sea Level R
+ ise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-VHVN-20270729@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270729T171700
+DTEND;TZID=America/New_York:20270729T191700
+SUMMARY:Amplified tide near Vineyard Haven (45% chance of flooding)
+DESCRIPTION:Predicted high tide 2.42 ft MLLW at 6:17 PM at NOAA tide stat
+ ion Vineyard Haven (8448157). Predicted only: no water level sensor here
+ \, so the chance comes from the NOAA gauge at Woods Hole. Check the Nati
+ onal Weather Service water level forecast for Woods Hole before you go: 
+ https://water.noaa.gov/gauges/bzbm3 . Map flooding with the Sea Level Ri
+ se app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-VHVN-20270730@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270730T182500
+DTEND;TZID=America/New_York:20270730T202500
+SUMMARY:King tide near Vineyard Haven (60% chance of flooding)
+DESCRIPTION:Predicted high tide 2.52 ft MLLW at 7:25 PM at NOAA tide stat
+ ion Vineyard Haven (8448157). Predicted only: no water level sensor here
+ \, so the chance comes from the NOAA gauge at Woods Hole. Check the Nati
+ onal Weather Service water level forecast for Woods Hole before you go: 
+ https://water.noaa.gov/gauges/bzbm3 . Map flooding with the Sea Level Ri
+ se app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-VHVN-20270731@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270731T192200
+DTEND;TZID=America/New_York:20270731T212200
+SUMMARY:King tide near Vineyard Haven (68% chance of flooding)
+DESCRIPTION:Predicted high tide 2.56 ft MLLW at 8:22 PM at NOAA tide stat
+ ion Vineyard Haven (8448157). Predicted only: no water level sensor here
+ \, so the chance comes from the NOAA gauge at Woods Hole. Check the Nati
+ onal Weather Service water level forecast for Woods Hole before you go: 
+ https://water.noaa.gov/gauges/bzbm3 . Map flooding with the Sea Level Ri
+ se app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-VHVN-20270801@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270801T201800
+DTEND;TZID=America/New_York:20270801T221800
+SUMMARY:King tide near Vineyard Haven (59% chance of flooding)
+DESCRIPTION:Predicted high tide 2.52 ft MLLW at 9:18 PM at NOAA tide stat
+ ion Vineyard Haven (8448157). Predicted only: no water level sensor here
+ \, so the chance comes from the NOAA gauge at Woods Hole. Check the Nati
+ onal Weather Service water level forecast for Woods Hole before you go: 
+ https://water.noaa.gov/gauges/bzbm3 . Map flooding with the Sea Level Ri
+ se app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-VHVN-20270802@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270802T225500
+DTEND;TZID=America/New_York:20270803T005500
+SUMMARY:Amplified tide near Vineyard Haven (48% chance of flooding)
+DESCRIPTION:Predicted high tide 2.44 ft MLLW at 11:55 PM at NOAA tide sta
+ tion Vineyard Haven (8448157). Predicted only: no water level sensor her
+ e\, so the chance comes from the NOAA gauge at Woods Hole. Check the Nat
+ ional Weather Service water level forecast for Woods Hole before you go:
+  https://water.noaa.gov/gauges/bzbm3 . Map flooding with the Sea Level R
+ ise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-VHVN-20270804@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270803T235200
+DTEND;TZID=America/New_York:20270804T015200
+SUMMARY:Amplified tide near Vineyard Haven (28% chance of flooding)
+DESCRIPTION:Predicted high tide 2.32 ft MLLW at 12:52 AM at NOAA tide sta
+ tion Vineyard Haven (8448157). Predicted only: no water level sensor her
+ e\, so the chance comes from the NOAA gauge at Woods Hole. Check the Nat
+ ional Weather Service water level forecast for Woods Hole before you go:
+  https://water.noaa.gov/gauges/bzbm3 . Map flooding with the Sea Level R
+ ise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-VHVN-20270808@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270808T162200
+DTEND;TZID=America/New_York:20270808T182200
+SUMMARY:Amplified tide near Vineyard Haven (26% chance of flooding)
+DESCRIPTION:Predicted high tide 2.32 ft MLLW at 5:22 PM at NOAA tide stat
+ ion Vineyard Haven (8448157). Predicted only: no water level sensor here
+ \, so the chance comes from the NOAA gauge at Woods Hole. Check the Nati
+ onal Weather Service water level forecast for Woods Hole before you go: 
+ https://water.noaa.gov/gauges/bzbm3 . Map flooding with the Sea Level Ri
+ se app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-VHVN-20270809@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270809T172000
+DTEND;TZID=America/New_York:20270809T192000
+SUMMARY:Amplified tide near Vineyard Haven (35% chance of flooding)
+DESCRIPTION:Predicted high tide 2.36 ft MLLW at 6:20 PM at NOAA tide stat
+ ion Vineyard Haven (8448157). Predicted only: no water level sensor here
+ \, so the chance comes from the NOAA gauge at Woods Hole. Check the Nati
+ onal Weather Service water level forecast for Woods Hole before you go: 
+ https://water.noaa.gov/gauges/bzbm3 . Map flooding with the Sea Level Ri
+ se app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-VHVN-20270810@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270810T181500
+DTEND;TZID=America/New_York:20270810T201500
+SUMMARY:Amplified tide near Vineyard Haven (42% chance of flooding)
+DESCRIPTION:Predicted high tide 2.40 ft MLLW at 7:15 PM at NOAA tide stat
+ ion Vineyard Haven (8448157). Predicted only: no water level sensor here
+ \, so the chance comes from the NOAA gauge at Woods Hole. Check the Nati
+ onal Weather Service water level forecast for Woods Hole before you go: 
+ https://water.noaa.gov/gauges/bzbm3 . Map flooding with the Sea Level Ri
+ se app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-VHVN-20270811@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270811T190500
+DTEND;TZID=America/New_York:20270811T210500
+SUMMARY:Amplified tide near Vineyard Haven (45% chance of flooding)
+DESCRIPTION:Predicted high tide 2.42 ft MLLW at 8:05 PM at NOAA tide stat
+ ion Vineyard Haven (8448157). Predicted only: no water level sensor here
+ \, so the chance comes from the NOAA gauge at Woods Hole. Check the Nati
+ onal Weather Service water level forecast for Woods Hole before you go: 
+ https://water.noaa.gov/gauges/bzbm3 . Map flooding with the Sea Level Ri
+ se app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-VHVN-20270812@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270812T195100
+DTEND;TZID=America/New_York:20270812T215100
+SUMMARY:Amplified tide near Vineyard Haven (41% chance of flooding)
+DESCRIPTION:Predicted high tide 2.40 ft MLLW at 8:51 PM at NOAA tide stat
+ ion Vineyard Haven (8448157). Predicted only: no water level sensor here
+ \, so the chance comes from the NOAA gauge at Woods Hole. Check the Nati
+ onal Weather Service water level forecast for Woods Hole before you go: 
+ https://water.noaa.gov/gauges/bzbm3 . Map flooding with the Sea Level Ri
+ se app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-VHVN-20270813@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270813T203800
+DTEND;TZID=America/New_York:20270813T223800
+SUMMARY:Amplified tide near Vineyard Haven (31% chance of flooding)
+DESCRIPTION:Predicted high tide 2.34 ft MLLW at 9:38 PM at NOAA tide stat
+ ion Vineyard Haven (8448157). Predicted only: no water level sensor here
+ \, so the chance comes from the NOAA gauge at Woods Hole. Check the Nati
+ onal Weather Service water level forecast for Woods Hole before you go: 
+ https://water.noaa.gov/gauges/bzbm3 . Map flooding with the Sea Level Ri
+ se app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-VHVN-20270827@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270827T190200
+DTEND;TZID=America/New_York:20270827T210200
+SUMMARY:Amplified tide near Vineyard Haven (32% chance of flooding)
+DESCRIPTION:Predicted high tide 2.34 ft MLLW at 8:02 PM at NOAA tide stat
+ ion Vineyard Haven (8448157). Predicted only: no water level sensor here
+ \, so the chance comes from the NOAA gauge at Woods Hole. Check the Nati
+ onal Weather Service water level forecast for Woods Hole before you go: 
+ https://water.noaa.gov/gauges/bzbm3 . Map flooding with the Sea Level Ri
+ se app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-VHVN-20270828@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270828T194500
+DTEND;TZID=America/New_York:20270828T214500
+SUMMARY:Amplified tide near Vineyard Haven (45% chance of flooding)
+DESCRIPTION:Predicted high tide 2.42 ft MLLW at 8:45 PM at NOAA tide stat
+ ion Vineyard Haven (8448157). Predicted only: no water level sensor here
+ \, so the chance comes from the NOAA gauge at Woods Hole. Check the Nati
+ onal Weather Service water level forecast for Woods Hole before you go: 
+ https://water.noaa.gov/gauges/bzbm3 . Map flooding with the Sea Level Ri
+ se app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-VHVN-20270829@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270829T203800
+DTEND;TZID=America/New_York:20270829T223800
+SUMMARY:Amplified tide near Vineyard Haven (44% chance of flooding)
+DESCRIPTION:Predicted high tide 2.41 ft MLLW at 9:38 PM at NOAA tide stat
+ ion Vineyard Haven (8448157). Predicted only: no water level sensor here
+ \, so the chance comes from the NOAA gauge at Woods Hole. Check the Nati
+ onal Weather Service water level forecast for Woods Hole before you go: 
+ https://water.noaa.gov/gauges/bzbm3 . Map flooding with the Sea Level Ri
+ se app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-VHVN-20270830@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270830T214300
+DTEND;TZID=America/New_York:20270830T234300
+SUMMARY:Amplified tide near Vineyard Haven (32% chance of flooding)
+DESCRIPTION:Predicted high tide 2.34 ft MLLW at 10:43 PM at NOAA tide sta
+ tion Vineyard Haven (8448157). Predicted only: no water level sensor her
+ e\, so the chance comes from the NOAA gauge at Woods Hole. Check the Nat
+ ional Weather Service water level forecast for Woods Hole before you go:
+  https://water.noaa.gov/gauges/bzbm3 . Map flooding with the Sea Level R
+ ise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-VHVN-20270908@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270908T175000
+DTEND;TZID=America/New_York:20270908T195000
+SUMMARY:Highest tides of the month near Vineyard Haven (19% chance of flo
+ oding)
+DESCRIPTION:Predicted high tide 2.26 ft MLLW at 6:50 PM at NOAA tide stat
+ ion Vineyard Haven (8448157). Predicted only: no water level sensor here
+ \, so the chance comes from the NOAA gauge at Woods Hole. Check the Nati
+ onal Weather Service water level forecast for Woods Hole before you go: 
+ https://water.noaa.gov/gauges/bzbm3 . Map flooding with the Sea Level Ri
+ se app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-VHVN-20270909@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270909T184000
+DTEND;TZID=America/New_York:20270909T204000
+SUMMARY:Highest tides of the month near Vineyard Haven (20% chance of flo
+ oding)
+DESCRIPTION:Predicted high tide 2.27 ft MLLW at 7:40 PM at NOAA tide stat
+ ion Vineyard Haven (8448157). Predicted only: no water level sensor here
+ \, so the chance comes from the NOAA gauge at Woods Hole. Check the Nati
+ onal Weather Service water level forecast for Woods Hole before you go: 
+ https://water.noaa.gov/gauges/bzbm3 . Map flooding with the Sea Level Ri
+ se app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-VHVN-20270910@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270910T192600
+DTEND;TZID=America/New_York:20270910T212600
+SUMMARY:Highest tides of the month near Vineyard Haven (18% chance of flo
+ oding)
+DESCRIPTION:Predicted high tide 2.25 ft MLLW at 8:26 PM at NOAA tide stat
+ ion Vineyard Haven (8448157). Predicted only: no water level sensor here
+ \, so the chance comes from the NOAA gauge at Woods Hole. Check the Nati
+ onal Weather Service water level forecast for Woods Hole before you go: 
+ https://water.noaa.gov/gauges/bzbm3 . Map flooding with the Sea Level Ri
+ se app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-VHVN-20271028@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271028T093300
+DTEND;TZID=America/New_York:20271028T113300
+SUMMARY:Highest tides of the month near Vineyard Haven (23% chance of flo
+ oding)
+DESCRIPTION:Predicted high tide 2.29 ft MLLW at 10:33 AM at NOAA tide sta
+ tion Vineyard Haven (8448157). Predicted only: no water level sensor her
+ e\, so the chance comes from the NOAA gauge at Woods Hole. Check the Nat
+ ional Weather Service water level forecast for Woods Hole before you go:
+  https://water.noaa.gov/gauges/bzbm3 . Map flooding with the Sea Level R
+ ise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-VHVN-20271029@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271029T102700
+DTEND;TZID=America/New_York:20271029T122700
+SUMMARY:Amplified tide near Vineyard Haven (26% chance of flooding)
+DESCRIPTION:Predicted high tide 2.31 ft MLLW at 11:27 AM at NOAA tide sta
+ tion Vineyard Haven (8448157). Predicted only: no water level sensor her
+ e\, so the chance comes from the NOAA gauge at Woods Hole. Check the Nat
+ ional Weather Service water level forecast for Woods Hole before you go:
+  https://water.noaa.gov/gauges/bzbm3 . Map flooding with the Sea Level R
+ ise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-VHVN-20271030@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271030T112000
+DTEND;TZID=America/New_York:20271030T132000
+SUMMARY:Highest tides of the month near Vineyard Haven (22% chance of flo
+ oding)
+DESCRIPTION:Predicted high tide 2.28 ft MLLW at 12:20 PM at NOAA tide sta
+ tion Vineyard Haven (8448157). Predicted only: no water level sensor her
+ e\, so the chance comes from the NOAA gauge at Woods Hole. Check the Nat
+ ional Weather Service water level forecast for Woods Hole before you go:
+  https://water.noaa.gov/gauges/bzbm3 . Map flooding with the Sea Level R
+ ise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-VHVN-20271125@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271125T072300
+DTEND;TZID=America/New_York:20271125T092300
+SUMMARY:Amplified tide near Vineyard Haven (26% chance of flooding)
+DESCRIPTION:Predicted high tide 2.32 ft MLLW at 8:23 AM at NOAA tide stat
+ ion Vineyard Haven (8448157). Predicted only: no water level sensor here
+ \, so the chance comes from the NOAA gauge at Woods Hole. Check the Nati
+ onal Weather Service water level forecast for Woods Hole before you go: 
+ https://water.noaa.gov/gauges/bzbm3 . Map flooding with the Sea Level Ri
+ se app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-VHVN-20271126@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271126T081500
+DTEND;TZID=America/New_York:20271126T101500
+SUMMARY:Amplified tide near Vineyard Haven (28% chance of flooding)
+DESCRIPTION:Predicted high tide 2.32 ft MLLW at 9:15 AM at NOAA tide stat
+ ion Vineyard Haven (8448157). Predicted only: no water level sensor here
+ \, so the chance comes from the NOAA gauge at Woods Hole. Check the Nati
+ onal Weather Service water level forecast for Woods Hole before you go: 
+ https://water.noaa.gov/gauges/bzbm3 . Map flooding with the Sea Level Ri
+ se app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-VHVN-20271127@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271127T091000
+DTEND;TZID=America/New_York:20271127T111000
+SUMMARY:Highest tides of the month near Vineyard Haven (21% chance of flo
+ oding)
+DESCRIPTION:Predicted high tide 2.28 ft MLLW at 10:10 AM at NOAA tide sta
+ tion Vineyard Haven (8448157). Predicted only: no water level sensor her
+ e\, so the chance comes from the NOAA gauge at Woods Hole. Check the Nat
+ ional Weather Service water level forecast for Woods Hole before you go:
+  https://water.noaa.gov/gauges/bzbm3 . Map flooding with the Sea Level R
+ ise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-VHVN-20271223@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271223T061900
+DTEND;TZID=America/New_York:20271223T081900
+SUMMARY:Highest tides of the month near Vineyard Haven (21% chance of flo
+ oding)
+DESCRIPTION:Predicted high tide 2.28 ft MLLW at 7:19 AM at NOAA tide stat
+ ion Vineyard Haven (8448157). Predicted only: no water level sensor here
+ \, so the chance comes from the NOAA gauge at Woods Hole. Check the Nati
+ onal Weather Service water level forecast for Woods Hole before you go: 
+ https://water.noaa.gov/gauges/bzbm3 . Map flooding with the Sea Level Ri
+ se app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-VHVN-20271224@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271224T070800
+DTEND;TZID=America/New_York:20271224T090800
+SUMMARY:Amplified tide near Vineyard Haven (24% chance of flooding)
+DESCRIPTION:Predicted high tide 2.30 ft MLLW at 8:08 AM at NOAA tide stat
+ ion Vineyard Haven (8448157). Predicted only: no water level sensor here
+ \, so the chance comes from the NOAA gauge at Woods Hole. Check the Nati
+ onal Weather Service water level forecast for Woods Hole before you go: 
+ https://water.noaa.gov/gauges/bzbm3 . Map flooding with the Sea Level Ri
+ se app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-VHVN-20271225@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271225T075900
+DTEND;TZID=America/New_York:20271225T095900
+SUMMARY:Highest tides of the month near Vineyard Haven (20% chance of flo
+ oding)
+DESCRIPTION:Predicted high tide 2.27 ft MLLW at 8:59 AM at NOAA tide stat
+ ion Vineyard Haven (8448157). Predicted only: no water level sensor here
+ \, so the chance comes from the NOAA gauge at Woods Hole. Check the Nati
+ onal Weather Service water level forecast for Woods Hole before you go: 
+ https://water.noaa.gov/gauges/bzbm3 . Map flooding with the Sea Level Ri
+ se app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

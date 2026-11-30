@@ -1,0 +1,1046 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//VIMS CCRM//New Hampshire Tidal Flooding Calendar 2027//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:2027 high tides (NH) - Dover (Cocheco River)
+X-WR-TIMEZONE:America/New_York
+REFRESH-INTERVAL;VALUE=DURATION:P7D
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:ctk2027-nh-DOVR-20270120@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270120T091400
+DTEND;TZID=America/New_York:20270120T111400
+SUMMARY:King tide near Dover (Cocheco River) (55% chance of flooding)
+DESCRIPTION:Predicted high tide 8.18 ft MLLW at 10:14 AM at NOAA tide sta
+ tion Dover (Cocheco River) (8420411). Predicted only: no water level sen
+ sor here\, so the chance comes from the NOAA gauge at Seavey Island (Por
+ tsmouth Harbor). Check the National Weather Service water level forecast
+  for Seavey Island (Portsmouth Harbor) before you go: https://water.noaa
+ .gov/gauges/seim1 . Map flooding with the Sea Level Rise app for Catch t
+ he King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nh-DOVR-20270121@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270121T101100
+DTEND;TZID=America/New_York:20270121T121100
+SUMMARY:King tide near Dover (Cocheco River) (87% chance of flooding)
+DESCRIPTION:Predicted high tide 8.46 ft MLLW at 11:11 AM at NOAA tide sta
+ tion Dover (Cocheco River) (8420411). Predicted only: no water level sen
+ sor here\, so the chance comes from the NOAA gauge at Seavey Island (Por
+ tsmouth Harbor). Check the National Weather Service water level forecast
+  for Seavey Island (Portsmouth Harbor) before you go: https://water.noaa
+ .gov/gauges/seim1 . Map flooding with the Sea Level Rise app for Catch t
+ he King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nh-DOVR-20270122@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270122T110500
+DTEND;TZID=America/New_York:20270122T130500
+SUMMARY:King tide near Dover (Cocheco River) (95% chance of flooding)
+DESCRIPTION:Predicted high tide 8.64 ft MLLW at 12:05 PM at NOAA tide sta
+ tion Dover (Cocheco River) (8420411). Predicted only: no water level sen
+ sor here\, so the chance comes from the NOAA gauge at Seavey Island (Por
+ tsmouth Harbor). Check the National Weather Service water level forecast
+  for Seavey Island (Portsmouth Harbor) before you go: https://water.noaa
+ .gov/gauges/seim1 . Map flooding with the Sea Level Rise app for Catch t
+ he King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nh-DOVR-20270123@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270123T115700
+DTEND;TZID=America/New_York:20270123T135700
+SUMMARY:King tide near Dover (Cocheco River) (96% chance of flooding)
+DESCRIPTION:Predicted high tide 8.69 ft MLLW at 12:57 PM at NOAA tide sta
+ tion Dover (Cocheco River) (8420411). Predicted only: no water level sen
+ sor here\, so the chance comes from the NOAA gauge at Seavey Island (Por
+ tsmouth Harbor). Check the National Weather Service water level forecast
+  for Seavey Island (Portsmouth Harbor) before you go: https://water.noaa
+ .gov/gauges/seim1 . Map flooding with the Sea Level Rise app for Catch t
+ he King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nh-DOVR-20270124@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270124T124800
+DTEND;TZID=America/New_York:20270124T144800
+SUMMARY:King tide near Dover (Cocheco River) (94% chance of flooding)
+DESCRIPTION:Predicted high tide 8.58 ft MLLW at 1:48 PM at NOAA tide stat
+ ion Dover (Cocheco River) (8420411). Predicted only: no water level sens
+ or here\, so the chance comes from the NOAA gauge at Seavey Island (Port
+ smouth Harbor). Check the National Weather Service water level forecast 
+ for Seavey Island (Portsmouth Harbor) before you go: https://water.noaa.
+ gov/gauges/seim1 . Map flooding with the Sea Level Rise app for Catch th
+ e King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nh-DOVR-20270125@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270125T133900
+DTEND;TZID=America/New_York:20270125T153900
+SUMMARY:King tide near Dover (Cocheco River) (76% chance of flooding)
+DESCRIPTION:Predicted high tide 8.32 ft MLLW at 2:39 PM at NOAA tide stat
+ ion Dover (Cocheco River) (8420411). Predicted only: no water level sens
+ or here\, so the chance comes from the NOAA gauge at Seavey Island (Port
+ smouth Harbor). Check the National Weather Service water level forecast 
+ for Seavey Island (Portsmouth Harbor) before you go: https://water.noaa.
+ gov/gauges/seim1 . Map flooding with the Sea Level Rise app for Catch th
+ e King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nh-DOVR-20270219@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270219T095800
+DTEND;TZID=America/New_York:20270219T115800
+SUMMARY:King tide near Dover (Cocheco River) (66% chance of flooding)
+DESCRIPTION:Predicted high tide 8.26 ft MLLW at 10:58 AM at NOAA tide sta
+ tion Dover (Cocheco River) (8420411). Predicted only: no water level sen
+ sor here\, so the chance comes from the NOAA gauge at Seavey Island (Por
+ tsmouth Harbor). Check the National Weather Service water level forecast
+  for Seavey Island (Portsmouth Harbor) before you go: https://water.noaa
+ .gov/gauges/seim1 . Map flooding with the Sea Level Rise app for Catch t
+ he King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nh-DOVR-20270220@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270220T105200
+DTEND;TZID=America/New_York:20270220T125200
+SUMMARY:King tide near Dover (Cocheco River) (81% chance of flooding)
+DESCRIPTION:Predicted high tide 8.38 ft MLLW at 11:52 AM at NOAA tide sta
+ tion Dover (Cocheco River) (8420411). Predicted only: no water level sen
+ sor here\, so the chance comes from the NOAA gauge at Seavey Island (Por
+ tsmouth Harbor). Check the National Weather Service water level forecast
+  for Seavey Island (Portsmouth Harbor) before you go: https://water.noaa
+ .gov/gauges/seim1 . Map flooding with the Sea Level Rise app for Catch t
+ he King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nh-DOVR-20270221@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270221T114300
+DTEND;TZID=America/New_York:20270221T134300
+SUMMARY:King tide near Dover (Cocheco River) (81% chance of flooding)
+DESCRIPTION:Predicted high tide 8.39 ft MLLW at 12:43 PM at NOAA tide sta
+ tion Dover (Cocheco River) (8420411). Predicted only: no water level sen
+ sor here\, so the chance comes from the NOAA gauge at Seavey Island (Por
+ tsmouth Harbor). Check the National Weather Service water level forecast
+  for Seavey Island (Portsmouth Harbor) before you go: https://water.noaa
+ .gov/gauges/seim1 . Map flooding with the Sea Level Rise app for Catch t
+ he King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nh-DOVR-20270222@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270222T123200
+DTEND;TZID=America/New_York:20270222T143200
+SUMMARY:King tide near Dover (Cocheco River) (64% chance of flooding)
+DESCRIPTION:Predicted high tide 8.25 ft MLLW at 1:32 PM at NOAA tide stat
+ ion Dover (Cocheco River) (8420411). Predicted only: no water level sens
+ or here\, so the chance comes from the NOAA gauge at Seavey Island (Port
+ smouth Harbor). Check the National Weather Service water level forecast 
+ for Seavey Island (Portsmouth Harbor) before you go: https://water.noaa.
+ gov/gauges/seim1 . Map flooding with the Sea Level Rise app for Catch th
+ e King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nh-DOVR-20270223@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270223T132000
+DTEND;TZID=America/New_York:20270223T152000
+SUMMARY:Amplified tide near Dover (Cocheco River) (43% chance of flooding)
+DESCRIPTION:Predicted high tide 7.98 ft MLLW at 2:20 PM at NOAA tide stat
+ ion Dover (Cocheco River) (8420411). Predicted only: no water level sens
+ or here\, so the chance comes from the NOAA gauge at Seavey Island (Port
+ smouth Harbor). Check the National Weather Service water level forecast 
+ for Seavey Island (Portsmouth Harbor) before you go: https://water.noaa.
+ gov/gauges/seim1 . Map flooding with the Sea Level Rise app for Catch th
+ e King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nh-DOVR-20270224@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270224T014400
+DTEND;TZID=America/New_York:20270224T034400
+SUMMARY:Amplified tide near Dover (Cocheco River) (48% chance of flooding)
+DESCRIPTION:Predicted high tide 8.14 ft MLLW at 2:44 AM at NOAA tide stat
+ ion Dover (Cocheco River) (8420411). Predicted only: no water level sens
+ or here\, so the chance comes from the NOAA gauge at Seavey Island (Port
+ smouth Harbor). Check the National Weather Service water level forecast 
+ for Seavey Island (Portsmouth Harbor) before you go: https://water.noaa.
+ gov/gauges/seim1 . Map flooding with the Sea Level Rise app for Catch th
+ e King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nh-DOVR-20270323@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270323T004800
+DTEND;TZID=America/New_York:20270323T024800
+SUMMARY:Amplified tide near Dover (Cocheco River) (47% chance of flooding)
+DESCRIPTION:Predicted high tide 8.14 ft MLLW at 1:48 AM at NOAA tide stat
+ ion Dover (Cocheco River) (8420411). Predicted only: no water level sens
+ or here\, so the chance comes from the NOAA gauge at Seavey Island (Port
+ smouth Harbor). Check the National Weather Service water level forecast 
+ for Seavey Island (Portsmouth Harbor) before you go: https://water.noaa.
+ gov/gauges/seim1 . Map flooding with the Sea Level Rise app for Catch th
+ e King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nh-DOVR-20270324@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270324T013100
+DTEND;TZID=America/New_York:20270324T033100
+SUMMARY:King tide near Dover (Cocheco River) (59% chance of flooding)
+DESCRIPTION:Predicted high tide 8.21 ft MLLW at 2:31 AM at NOAA tide stat
+ ion Dover (Cocheco River) (8420411). Predicted only: no water level sens
+ or here\, so the chance comes from the NOAA gauge at Seavey Island (Port
+ smouth Harbor). Check the National Weather Service water level forecast 
+ for Seavey Island (Portsmouth Harbor) before you go: https://water.noaa.
+ gov/gauges/seim1 . Map flooding with the Sea Level Rise app for Catch th
+ e King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nh-DOVR-20270325@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270325T021500
+DTEND;TZID=America/New_York:20270325T041500
+SUMMARY:Amplified tide near Dover (Cocheco River) (46% chance of flooding)
+DESCRIPTION:Predicted high tide 8.13 ft MLLW at 3:15 AM at NOAA tide stat
+ ion Dover (Cocheco River) (8420411). Predicted only: no water level sens
+ or here\, so the chance comes from the NOAA gauge at Seavey Island (Port
+ smouth Harbor). Check the National Weather Service water level forecast 
+ for Seavey Island (Portsmouth Harbor) before you go: https://water.noaa.
+ gov/gauges/seim1 . Map flooding with the Sea Level Rise app for Catch th
+ e King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nh-DOVR-20270420@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270419T233900
+DTEND;TZID=America/New_York:20270420T013900
+SUMMARY:Amplified tide near Dover (Cocheco River) (38% chance of flooding)
+DESCRIPTION:Predicted high tide 8.08 ft MLLW at 12:39 AM at NOAA tide sta
+ tion Dover (Cocheco River) (8420411). Predicted only: no water level sen
+ sor here\, so the chance comes from the NOAA gauge at Seavey Island (Por
+ tsmouth Harbor). Check the National Weather Service water level forecast
+  for Seavey Island (Portsmouth Harbor) before you go: https://water.noaa
+ .gov/gauges/seim1 . Map flooding with the Sea Level Rise app for Catch t
+ he King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nh-DOVR-20270421@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270421T002300
+DTEND;TZID=America/New_York:20270421T022300
+SUMMARY:King tide near Dover (Cocheco River) (49% chance of flooding)
+DESCRIPTION:Predicted high tide 8.15 ft MLLW at 1:23 AM at NOAA tide stat
+ ion Dover (Cocheco River) (8420411). Predicted only: no water level sens
+ or here\, so the chance comes from the NOAA gauge at Seavey Island (Port
+ smouth Harbor). Check the National Weather Service water level forecast 
+ for Seavey Island (Portsmouth Harbor) before you go: https://water.noaa.
+ gov/gauges/seim1 . Map flooding with the Sea Level Rise app for Catch th
+ e King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nh-DOVR-20270422@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270422T010600
+DTEND;TZID=America/New_York:20270422T030600
+SUMMARY:Amplified tide near Dover (Cocheco River) (42% chance of flooding)
+DESCRIPTION:Predicted high tide 8.11 ft MLLW at 2:06 AM at NOAA tide stat
+ ion Dover (Cocheco River) (8420411). Predicted only: no water level sens
+ or here\, so the chance comes from the NOAA gauge at Seavey Island (Port
+ smouth Harbor). Check the National Weather Service water level forecast 
+ for Seavey Island (Portsmouth Harbor) before you go: https://water.noaa.
+ gov/gauges/seim1 . Map flooding with the Sea Level Rise app for Catch th
+ e King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nh-DOVR-20270507@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270507T003400
+DTEND;TZID=America/New_York:20270507T023400
+SUMMARY:Amplified tide near Dover (Cocheco River) (35% chance of flooding)
+DESCRIPTION:Predicted high tide 8.06 ft MLLW at 1:34 AM at NOAA tide stat
+ ion Dover (Cocheco River) (8420411). Predicted only: no water level sens
+ or here\, so the chance comes from the NOAA gauge at Seavey Island (Port
+ smouth Harbor). Check the National Weather Service water level forecast 
+ for Seavey Island (Portsmouth Harbor) before you go: https://water.noaa.
+ gov/gauges/seim1 . Map flooding with the Sea Level Rise app for Catch th
+ e King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nh-DOVR-20270508@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270508T011800
+DTEND;TZID=America/New_York:20270508T031800
+SUMMARY:King tide near Dover (Cocheco River) (63% chance of flooding)
+DESCRIPTION:Predicted high tide 8.24 ft MLLW at 2:18 AM at NOAA tide stat
+ ion Dover (Cocheco River) (8420411). Predicted only: no water level sens
+ or here\, so the chance comes from the NOAA gauge at Seavey Island (Port
+ smouth Harbor). Check the National Weather Service water level forecast 
+ for Seavey Island (Portsmouth Harbor) before you go: https://water.noaa.
+ gov/gauges/seim1 . Map flooding with the Sea Level Rise app for Catch th
+ e King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nh-DOVR-20270509@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270509T020500
+DTEND;TZID=America/New_York:20270509T040500
+SUMMARY:King tide near Dover (Cocheco River) (75% chance of flooding)
+DESCRIPTION:Predicted high tide 8.31 ft MLLW at 3:05 AM at NOAA tide stat
+ ion Dover (Cocheco River) (8420411). Predicted only: no water level sens
+ or here\, so the chance comes from the NOAA gauge at Seavey Island (Port
+ smouth Harbor). Check the National Weather Service water level forecast 
+ for Seavey Island (Portsmouth Harbor) before you go: https://water.noaa.
+ gov/gauges/seim1 . Map flooding with the Sea Level Rise app for Catch th
+ e King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nh-DOVR-20270510@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270510T025700
+DTEND;TZID=America/New_York:20270510T045700
+SUMMARY:King tide near Dover (Cocheco River) (68% chance of flooding)
+DESCRIPTION:Predicted high tide 8.27 ft MLLW at 3:57 AM at NOAA tide stat
+ ion Dover (Cocheco River) (8420411). Predicted only: no water level sens
+ or here\, so the chance comes from the NOAA gauge at Seavey Island (Port
+ smouth Harbor). Check the National Weather Service water level forecast 
+ for Seavey Island (Portsmouth Harbor) before you go: https://water.noaa.
+ gov/gauges/seim1 . Map flooding with the Sea Level Rise app for Catch th
+ e King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nh-DOVR-20270511@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270511T035400
+DTEND;TZID=America/New_York:20270511T055400
+SUMMARY:Amplified tide near Dover (Cocheco River) (44% chance of flooding)
+DESCRIPTION:Predicted high tide 8.12 ft MLLW at 4:54 AM at NOAA tide stat
+ ion Dover (Cocheco River) (8420411). Predicted only: no water level sens
+ or here\, so the chance comes from the NOAA gauge at Seavey Island (Port
+ smouth Harbor). Check the National Weather Service water level forecast 
+ for Seavey Island (Portsmouth Harbor) before you go: https://water.noaa.
+ gov/gauges/seim1 . Map flooding with the Sea Level Rise app for Catch th
+ e King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nh-DOVR-20270604@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270603T232300
+DTEND;TZID=America/New_York:20270604T012300
+SUMMARY:Amplified tide near Dover (Cocheco River) (35% chance of flooding)
+DESCRIPTION:Predicted high tide 8.06 ft MLLW at 12:23 AM at NOAA tide sta
+ tion Dover (Cocheco River) (8420411). Predicted only: no water level sen
+ sor here\, so the chance comes from the NOAA gauge at Seavey Island (Por
+ tsmouth Harbor). Check the National Weather Service water level forecast
+  for Seavey Island (Portsmouth Harbor) before you go: https://water.noaa
+ .gov/gauges/seim1 . Map flooding with the Sea Level Rise app for Catch t
+ he King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nh-DOVR-20270605@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270605T001100
+DTEND;TZID=America/New_York:20270605T021100
+SUMMARY:King tide near Dover (Cocheco River) (75% chance of flooding)
+DESCRIPTION:Predicted high tide 8.31 ft MLLW at 1:11 AM at NOAA tide stat
+ ion Dover (Cocheco River) (8420411). Predicted only: no water level sens
+ or here\, so the chance comes from the NOAA gauge at Seavey Island (Port
+ smouth Harbor). Check the National Weather Service water level forecast 
+ for Seavey Island (Portsmouth Harbor) before you go: https://water.noaa.
+ gov/gauges/seim1 . Map flooding with the Sea Level Rise app for Catch th
+ e King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nh-DOVR-20270606@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270606T005900
+DTEND;TZID=America/New_York:20270606T025900
+SUMMARY:King tide near Dover (Cocheco River) (89% chance of flooding)
+DESCRIPTION:Predicted high tide 8.48 ft MLLW at 1:59 AM at NOAA tide stat
+ ion Dover (Cocheco River) (8420411). Predicted only: no water level sens
+ or here\, so the chance comes from the NOAA gauge at Seavey Island (Port
+ smouth Harbor). Check the National Weather Service water level forecast 
+ for Seavey Island (Portsmouth Harbor) before you go: https://water.noaa.
+ gov/gauges/seim1 . Map flooding with the Sea Level Rise app for Catch th
+ e King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nh-DOVR-20270607@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270607T015000
+DTEND;TZID=America/New_York:20270607T035000
+SUMMARY:King tide near Dover (Cocheco River) (92% chance of flooding)
+DESCRIPTION:Predicted high tide 8.53 ft MLLW at 2:50 AM at NOAA tide stat
+ ion Dover (Cocheco River) (8420411). Predicted only: no water level sens
+ or here\, so the chance comes from the NOAA gauge at Seavey Island (Port
+ smouth Harbor). Check the National Weather Service water level forecast 
+ for Seavey Island (Portsmouth Harbor) before you go: https://water.noaa.
+ gov/gauges/seim1 . Map flooding with the Sea Level Rise app for Catch th
+ e King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nh-DOVR-20270608@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270608T024400
+DTEND;TZID=America/New_York:20270608T044400
+SUMMARY:King tide near Dover (Cocheco River) (87% chance of flooding)
+DESCRIPTION:Predicted high tide 8.45 ft MLLW at 3:44 AM at NOAA tide stat
+ ion Dover (Cocheco River) (8420411). Predicted only: no water level sens
+ or here\, so the chance comes from the NOAA gauge at Seavey Island (Port
+ smouth Harbor). Check the National Weather Service water level forecast 
+ for Seavey Island (Portsmouth Harbor) before you go: https://water.noaa.
+ gov/gauges/seim1 . Map flooding with the Sea Level Rise app for Catch th
+ e King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nh-DOVR-20270609@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270609T034100
+DTEND;TZID=America/New_York:20270609T054100
+SUMMARY:King tide near Dover (Cocheco River) (63% chance of flooding)
+DESCRIPTION:Predicted high tide 8.24 ft MLLW at 4:41 AM at NOAA tide stat
+ ion Dover (Cocheco River) (8420411). Predicted only: no water level sens
+ or here\, so the chance comes from the NOAA gauge at Seavey Island (Port
+ smouth Harbor). Check the National Weather Service water level forecast 
+ for Seavey Island (Portsmouth Harbor) before you go: https://water.noaa.
+ gov/gauges/seim1 . Map flooding with the Sea Level Rise app for Catch th
+ e King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nh-DOVR-20270703@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270702T230000
+DTEND;TZID=America/New_York:20270703T010000
+SUMMARY:King tide near Dover (Cocheco River) (57% chance of flooding)
+DESCRIPTION:Predicted high tide 8.20 ft MLLW at 12:00 AM at NOAA tide sta
+ tion Dover (Cocheco River) (8420411). Predicted only: no water level sen
+ sor here\, so the chance comes from the NOAA gauge at Seavey Island (Por
+ tsmouth Harbor). Check the National Weather Service water level forecast
+  for Seavey Island (Portsmouth Harbor) before you go: https://water.noaa
+ .gov/gauges/seim1 . Map flooding with the Sea Level Rise app for Catch t
+ he King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nh-DOVR-20270704@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270703T235200
+DTEND;TZID=America/New_York:20270704T015200
+SUMMARY:King tide near Dover (Cocheco River) (87% chance of flooding)
+DESCRIPTION:Predicted high tide 8.45 ft MLLW at 12:52 AM at NOAA tide sta
+ tion Dover (Cocheco River) (8420411). Predicted only: no water level sen
+ sor here\, so the chance comes from the NOAA gauge at Seavey Island (Por
+ tsmouth Harbor). Check the National Weather Service water level forecast
+  for Seavey Island (Portsmouth Harbor) before you go: https://water.noaa
+ .gov/gauges/seim1 . Map flooding with the Sea Level Rise app for Catch t
+ he King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nh-DOVR-20270705@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270705T004400
+DTEND;TZID=America/New_York:20270705T024400
+SUMMARY:King tide near Dover (Cocheco River) (95% chance of flooding)
+DESCRIPTION:Predicted high tide 8.61 ft MLLW at 1:44 AM at NOAA tide stat
+ ion Dover (Cocheco River) (8420411). Predicted only: no water level sens
+ or here\, so the chance comes from the NOAA gauge at Seavey Island (Port
+ smouth Harbor). Check the National Weather Service water level forecast 
+ for Seavey Island (Portsmouth Harbor) before you go: https://water.noaa.
+ gov/gauges/seim1 . Map flooding with the Sea Level Rise app for Catch th
+ e King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nh-DOVR-20270706@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270706T013600
+DTEND;TZID=America/New_York:20270706T033600
+SUMMARY:King tide near Dover (Cocheco River) (95% chance of flooding)
+DESCRIPTION:Predicted high tide 8.63 ft MLLW at 2:36 AM at NOAA tide stat
+ ion Dover (Cocheco River) (8420411). Predicted only: no water level sens
+ or here\, so the chance comes from the NOAA gauge at Seavey Island (Port
+ smouth Harbor). Check the National Weather Service water level forecast 
+ for Seavey Island (Portsmouth Harbor) before you go: https://water.noaa.
+ gov/gauges/seim1 . Map flooding with the Sea Level Rise app for Catch th
+ e King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nh-DOVR-20270707@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270707T023000
+DTEND;TZID=America/New_York:20270707T043000
+SUMMARY:King tide near Dover (Cocheco River) (90% chance of flooding)
+DESCRIPTION:Predicted high tide 8.50 ft MLLW at 3:30 AM at NOAA tide stat
+ ion Dover (Cocheco River) (8420411). Predicted only: no water level sens
+ or here\, so the chance comes from the NOAA gauge at Seavey Island (Port
+ smouth Harbor). Check the National Weather Service water level forecast 
+ for Seavey Island (Portsmouth Harbor) before you go: https://water.noaa.
+ gov/gauges/seim1 . Map flooding with the Sea Level Rise app for Catch th
+ e King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nh-DOVR-20270708@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270708T032500
+DTEND;TZID=America/New_York:20270708T052500
+SUMMARY:King tide near Dover (Cocheco River) (62% chance of flooding)
+DESCRIPTION:Predicted high tide 8.23 ft MLLW at 4:25 AM at NOAA tide stat
+ ion Dover (Cocheco River) (8420411). Predicted only: no water level sens
+ or here\, so the chance comes from the NOAA gauge at Seavey Island (Port
+ smouth Harbor). Check the National Weather Service water level forecast 
+ for Seavey Island (Portsmouth Harbor) before you go: https://water.noaa.
+ gov/gauges/seim1 . Map flooding with the Sea Level Rise app for Catch th
+ e King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nh-DOVR-20270731@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270731T224200
+DTEND;TZID=America/New_York:20270801T004200
+SUMMARY:King tide near Dover (Cocheco River) (60% chance of flooding)
+DESCRIPTION:Predicted high tide 8.22 ft MLLW at 11:42 PM at NOAA tide sta
+ tion Dover (Cocheco River) (8420411). Predicted only: no water level sen
+ sor here\, so the chance comes from the NOAA gauge at Seavey Island (Por
+ tsmouth Harbor). Check the National Weather Service water level forecast
+  for Seavey Island (Portsmouth Harbor) before you go: https://water.noaa
+ .gov/gauges/seim1 . Map flooding with the Sea Level Rise app for Catch t
+ he King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nh-DOVR-20270802@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270801T233700
+DTEND;TZID=America/New_York:20270802T013700
+SUMMARY:King tide near Dover (Cocheco River) (87% chance of flooding)
+DESCRIPTION:Predicted high tide 8.45 ft MLLW at 12:37 AM at NOAA tide sta
+ tion Dover (Cocheco River) (8420411). Predicted only: no water level sen
+ sor here\, so the chance comes from the NOAA gauge at Seavey Island (Por
+ tsmouth Harbor). Check the National Weather Service water level forecast
+  for Seavey Island (Portsmouth Harbor) before you go: https://water.noaa
+ .gov/gauges/seim1 . Map flooding with the Sea Level Rise app for Catch t
+ he King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nh-DOVR-20270803@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270803T003000
+DTEND;TZID=America/New_York:20270803T023000
+SUMMARY:King tide near Dover (Cocheco River) (93% chance of flooding)
+DESCRIPTION:Predicted high tide 8.57 ft MLLW at 1:30 AM at NOAA tide stat
+ ion Dover (Cocheco River) (8420411). Predicted only: no water level sens
+ or here\, so the chance comes from the NOAA gauge at Seavey Island (Port
+ smouth Harbor). Check the National Weather Service water level forecast 
+ for Seavey Island (Portsmouth Harbor) before you go: https://water.noaa.
+ gov/gauges/seim1 . Map flooding with the Sea Level Rise app for Catch th
+ e King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nh-DOVR-20270804@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270804T012100
+DTEND;TZID=America/New_York:20270804T032100
+SUMMARY:King tide near Dover (Cocheco River) (93% chance of flooding)
+DESCRIPTION:Predicted high tide 8.55 ft MLLW at 2:21 AM at NOAA tide stat
+ ion Dover (Cocheco River) (8420411). Predicted only: no water level sens
+ or here\, so the chance comes from the NOAA gauge at Seavey Island (Port
+ smouth Harbor). Check the National Weather Service water level forecast 
+ for Seavey Island (Portsmouth Harbor) before you go: https://water.noaa.
+ gov/gauges/seim1 . Map flooding with the Sea Level Rise app for Catch th
+ e King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nh-DOVR-20270805@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270805T021300
+DTEND;TZID=America/New_York:20270805T041300
+SUMMARY:King tide near Dover (Cocheco River) (79% chance of flooding)
+DESCRIPTION:Predicted high tide 8.37 ft MLLW at 3:13 AM at NOAA tide stat
+ ion Dover (Cocheco River) (8420411). Predicted only: no water level sens
+ or here\, so the chance comes from the NOAA gauge at Seavey Island (Port
+ smouth Harbor). Check the National Weather Service water level forecast 
+ for Seavey Island (Portsmouth Harbor) before you go: https://water.noaa.
+ gov/gauges/seim1 . Map flooding with the Sea Level Rise app for Catch th
+ e King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nh-DOVR-20270806@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270806T153400
+DTEND;TZID=America/New_York:20270806T173400
+SUMMARY:Amplified tide near Dover (Cocheco River) (47% chance of flooding)
+DESCRIPTION:Predicted high tide 8.14 ft MLLW at 4:34 PM at NOAA tide stat
+ ion Dover (Cocheco River) (8420411). Predicted only: no water level sens
+ or here\, so the chance comes from the NOAA gauge at Seavey Island (Port
+ smouth Harbor). Check the National Weather Service water level forecast 
+ for Seavey Island (Portsmouth Harbor) before you go: https://water.noaa.
+ gov/gauges/seim1 . Map flooding with the Sea Level Rise app for Catch th
+ e King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nh-DOVR-20270807@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270807T162700
+DTEND;TZID=America/New_York:20270807T182700
+SUMMARY:Amplified tide near Dover (Cocheco River) (39% chance of flooding)
+DESCRIPTION:Predicted high tide 8.09 ft MLLW at 5:27 PM at NOAA tide stat
+ ion Dover (Cocheco River) (8420411). Predicted only: no water level sens
+ or here\, so the chance comes from the NOAA gauge at Seavey Island (Port
+ smouth Harbor). Check the National Weather Service water level forecast 
+ for Seavey Island (Portsmouth Harbor) before you go: https://water.noaa.
+ gov/gauges/seim1 . Map flooding with the Sea Level Rise app for Catch th
+ e King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nh-DOVR-20270829@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270829T222700
+DTEND;TZID=America/New_York:20270830T002700
+SUMMARY:Amplified tide near Dover (Cocheco River) (40% chance of flooding)
+DESCRIPTION:Predicted high tide 8.10 ft MLLW at 11:27 PM at NOAA tide sta
+ tion Dover (Cocheco River) (8420411). Predicted only: no water level sen
+ sor here\, so the chance comes from the NOAA gauge at Seavey Island (Por
+ tsmouth Harbor). Check the National Weather Service water level forecast
+  for Seavey Island (Portsmouth Harbor) before you go: https://water.noaa
+ .gov/gauges/seim1 . Map flooding with the Sea Level Rise app for Catch t
+ he King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nh-DOVR-20270831@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270830T232200
+DTEND;TZID=America/New_York:20270831T012200
+SUMMARY:King tide near Dover (Cocheco River) (69% chance of flooding)
+DESCRIPTION:Predicted high tide 8.27 ft MLLW at 12:22 AM at NOAA tide sta
+ tion Dover (Cocheco River) (8420411). Predicted only: no water level sen
+ sor here\, so the chance comes from the NOAA gauge at Seavey Island (Por
+ tsmouth Harbor). Check the National Weather Service water level forecast
+  for Seavey Island (Portsmouth Harbor) before you go: https://water.noaa
+ .gov/gauges/seim1 . Map flooding with the Sea Level Rise app for Catch t
+ he King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nh-DOVR-20270901@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270901T001500
+DTEND;TZID=America/New_York:20270901T021500
+SUMMARY:King tide near Dover (Cocheco River) (76% chance of flooding)
+DESCRIPTION:Predicted high tide 8.33 ft MLLW at 1:15 AM at NOAA tide stat
+ ion Dover (Cocheco River) (8420411). Predicted only: no water level sens
+ or here\, so the chance comes from the NOAA gauge at Seavey Island (Port
+ smouth Harbor). Check the National Weather Service water level forecast 
+ for Seavey Island (Portsmouth Harbor) before you go: https://water.noaa.
+ gov/gauges/seim1 . Map flooding with the Sea Level Rise app for Catch th
+ e King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nh-DOVR-20270902@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270902T132900
+DTEND;TZID=America/New_York:20270902T152900
+SUMMARY:King tide near Dover (Cocheco River) (66% chance of flooding)
+DESCRIPTION:Predicted high tide 8.24 ft MLLW at 2:29 PM at NOAA tide stat
+ ion Dover (Cocheco River) (8420411). Predicted only: no water level sens
+ or here\, so the chance comes from the NOAA gauge at Seavey Island (Port
+ smouth Harbor). Check the National Weather Service water level forecast 
+ for Seavey Island (Portsmouth Harbor) before you go: https://water.noaa.
+ gov/gauges/seim1 . Map flooding with the Sea Level Rise app for Catch th
+ e King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nh-DOVR-20270903@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270903T141700
+DTEND;TZID=America/New_York:20270903T161700
+SUMMARY:King tide near Dover (Cocheco River) (76% chance of flooding)
+DESCRIPTION:Predicted high tide 8.33 ft MLLW at 3:17 PM at NOAA tide stat
+ ion Dover (Cocheco River) (8420411). Predicted only: no water level sens
+ or here\, so the chance comes from the NOAA gauge at Seavey Island (Port
+ smouth Harbor). Check the National Weather Service water level forecast 
+ for Seavey Island (Portsmouth Harbor) before you go: https://water.noaa.
+ gov/gauges/seim1 . Map flooding with the Sea Level Rise app for Catch th
+ e King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nh-DOVR-20270904@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270904T150500
+DTEND;TZID=America/New_York:20270904T170500
+SUMMARY:King tide near Dover (Cocheco River) (68% chance of flooding)
+DESCRIPTION:Predicted high tide 8.26 ft MLLW at 4:05 PM at NOAA tide stat
+ ion Dover (Cocheco River) (8420411). Predicted only: no water level sens
+ or here\, so the chance comes from the NOAA gauge at Seavey Island (Port
+ smouth Harbor). Check the National Weather Service water level forecast 
+ for Seavey Island (Portsmouth Harbor) before you go: https://water.noaa.
+ gov/gauges/seim1 . Map flooding with the Sea Level Rise app for Catch th
+ e King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nh-DOVR-20270905@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270905T155500
+DTEND;TZID=America/New_York:20270905T175500
+SUMMARY:Amplified tide near Dover (Cocheco River) (35% chance of flooding)
+DESCRIPTION:Predicted high tide 8.06 ft MLLW at 4:55 PM at NOAA tide stat
+ ion Dover (Cocheco River) (8420411). Predicted only: no water level sens
+ or here\, so the chance comes from the NOAA gauge at Seavey Island (Port
+ smouth Harbor). Check the National Weather Service water level forecast 
+ for Seavey Island (Portsmouth Harbor) before you go: https://water.noaa.
+ gov/gauges/seim1 . Map flooding with the Sea Level Rise app for Catch th
+ e King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nh-DOVR-20270930@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270930T121900
+DTEND;TZID=America/New_York:20270930T141900
+SUMMARY:King tide near Dover (Cocheco River) (73% chance of flooding)
+DESCRIPTION:Predicted high tide 8.30 ft MLLW at 1:19 PM at NOAA tide stat
+ ion Dover (Cocheco River) (8420411). Predicted only: no water level sens
+ or here\, so the chance comes from the NOAA gauge at Seavey Island (Port
+ smouth Harbor). Check the National Weather Service water level forecast 
+ for Seavey Island (Portsmouth Harbor) before you go: https://water.noaa.
+ gov/gauges/seim1 . Map flooding with the Sea Level Rise app for Catch th
+ e King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nh-DOVR-20271001@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271001T130500
+DTEND;TZID=America/New_York:20271001T150500
+SUMMARY:King tide near Dover (Cocheco River) (86% chance of flooding)
+DESCRIPTION:Predicted high tide 8.42 ft MLLW at 2:05 PM at NOAA tide stat
+ ion Dover (Cocheco River) (8420411). Predicted only: no water level sens
+ or here\, so the chance comes from the NOAA gauge at Seavey Island (Port
+ smouth Harbor). Check the National Weather Service water level forecast 
+ for Seavey Island (Portsmouth Harbor) before you go: https://water.noaa.
+ gov/gauges/seim1 . Map flooding with the Sea Level Rise app for Catch th
+ e King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nh-DOVR-20271002@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271002T135000
+DTEND;TZID=America/New_York:20271002T155000
+SUMMARY:King tide near Dover (Cocheco River) (81% chance of flooding)
+DESCRIPTION:Predicted high tide 8.38 ft MLLW at 2:50 PM at NOAA tide stat
+ ion Dover (Cocheco River) (8420411). Predicted only: no water level sens
+ or here\, so the chance comes from the NOAA gauge at Seavey Island (Port
+ smouth Harbor). Check the National Weather Service water level forecast 
+ for Seavey Island (Portsmouth Harbor) before you go: https://water.noaa.
+ gov/gauges/seim1 . Map flooding with the Sea Level Rise app for Catch th
+ e King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nh-DOVR-20271003@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271003T143600
+DTEND;TZID=America/New_York:20271003T163600
+SUMMARY:King tide near Dover (Cocheco River) (56% chance of flooding)
+DESCRIPTION:Predicted high tide 8.19 ft MLLW at 3:36 PM at NOAA tide stat
+ ion Dover (Cocheco River) (8420411). Predicted only: no water level sens
+ or here\, so the chance comes from the NOAA gauge at Seavey Island (Port
+ smouth Harbor). Check the National Weather Service water level forecast 
+ for Seavey Island (Portsmouth Harbor) before you go: https://water.noaa.
+ gov/gauges/seim1 . Map flooding with the Sea Level Rise app for Catch th
+ e King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nh-DOVR-20271028@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271028T111000
+DTEND;TZID=America/New_York:20271028T131000
+SUMMARY:King tide near Dover (Cocheco River) (63% chance of flooding)
+DESCRIPTION:Predicted high tide 8.24 ft MLLW at 12:10 PM at NOAA tide sta
+ tion Dover (Cocheco River) (8420411). Predicted only: no water level sen
+ sor here\, so the chance comes from the NOAA gauge at Seavey Island (Por
+ tsmouth Harbor). Check the National Weather Service water level forecast
+  for Seavey Island (Portsmouth Harbor) before you go: https://water.noaa
+ .gov/gauges/seim1 . Map flooding with the Sea Level Rise app for Catch t
+ he King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nh-DOVR-20271029@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271029T115700
+DTEND;TZID=America/New_York:20271029T135700
+SUMMARY:King tide near Dover (Cocheco River) (80% chance of flooding)
+DESCRIPTION:Predicted high tide 8.37 ft MLLW at 12:57 PM at NOAA tide sta
+ tion Dover (Cocheco River) (8420411). Predicted only: no water level sen
+ sor here\, so the chance comes from the NOAA gauge at Seavey Island (Por
+ tsmouth Harbor). Check the National Weather Service water level forecast
+  for Seavey Island (Portsmouth Harbor) before you go: https://water.noaa
+ .gov/gauges/seim1 . Map flooding with the Sea Level Rise app for Catch t
+ he King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nh-DOVR-20271030@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271030T124200
+DTEND;TZID=America/New_York:20271030T144200
+SUMMARY:King tide near Dover (Cocheco River) (79% chance of flooding)
+DESCRIPTION:Predicted high tide 8.36 ft MLLW at 1:42 PM at NOAA tide stat
+ ion Dover (Cocheco River) (8420411). Predicted only: no water level sens
+ or here\, so the chance comes from the NOAA gauge at Seavey Island (Port
+ smouth Harbor). Check the National Weather Service water level forecast 
+ for Seavey Island (Portsmouth Harbor) before you go: https://water.noaa.
+ gov/gauges/seim1 . Map flooding with the Sea Level Rise app for Catch th
+ e King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nh-DOVR-20271031@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271031T132600
+DTEND;TZID=America/New_York:20271031T152600
+SUMMARY:King tide near Dover (Cocheco River) (62% chance of flooding)
+DESCRIPTION:Predicted high tide 8.23 ft MLLW at 2:26 PM at NOAA tide stat
+ ion Dover (Cocheco River) (8420411). Predicted only: no water level sens
+ or here\, so the chance comes from the NOAA gauge at Seavey Island (Port
+ smouth Harbor). Check the National Weather Service water level forecast 
+ for Seavey Island (Portsmouth Harbor) before you go: https://water.noaa.
+ gov/gauges/seim1 . Map flooding with the Sea Level Rise app for Catch th
+ e King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nh-DOVR-20271116@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271116T124100
+DTEND;TZID=America/New_York:20271116T144100
+SUMMARY:Amplified tide near Dover (Cocheco River) (47% chance of flooding)
+DESCRIPTION:Predicted high tide 8.14 ft MLLW at 1:41 PM at NOAA tide stat
+ ion Dover (Cocheco River) (8420411). Predicted only: no water level sens
+ or here\, so the chance comes from the NOAA gauge at Seavey Island (Port
+ smouth Harbor). Check the National Weather Service water level forecast 
+ for Seavey Island (Portsmouth Harbor) before you go: https://water.noaa.
+ gov/gauges/seim1 . Map flooding with the Sea Level Rise app for Catch th
+ e King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nh-DOVR-20271117@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271117T132900
+DTEND;TZID=America/New_York:20271117T152900
+SUMMARY:Amplified tide near Dover (Cocheco River) (46% chance of flooding)
+DESCRIPTION:Predicted high tide 8.13 ft MLLW at 2:29 PM at NOAA tide stat
+ ion Dover (Cocheco River) (8420411). Predicted only: no water level sens
+ or here\, so the chance comes from the NOAA gauge at Seavey Island (Port
+ smouth Harbor). Check the National Weather Service water level forecast 
+ for Seavey Island (Portsmouth Harbor) before you go: https://water.noaa.
+ gov/gauges/seim1 . Map flooding with the Sea Level Rise app for Catch th
+ e King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nh-DOVR-20271125@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271125T085900
+DTEND;TZID=America/New_York:20271125T105900
+SUMMARY:Amplified tide near Dover (Cocheco River) (43% chance of flooding)
+DESCRIPTION:Predicted high tide 8.11 ft MLLW at 9:59 AM at NOAA tide stat
+ ion Dover (Cocheco River) (8420411). Predicted only: no water level sens
+ or here\, so the chance comes from the NOAA gauge at Seavey Island (Port
+ smouth Harbor). Check the National Weather Service water level forecast 
+ for Seavey Island (Portsmouth Harbor) before you go: https://water.noaa.
+ gov/gauges/seim1 . Map flooding with the Sea Level Rise app for Catch th
+ e King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nh-DOVR-20271126@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271126T094900
+DTEND;TZID=America/New_York:20271126T114900
+SUMMARY:King tide near Dover (Cocheco River) (59% chance of flooding)
+DESCRIPTION:Predicted high tide 8.21 ft MLLW at 10:49 AM at NOAA tide sta
+ tion Dover (Cocheco River) (8420411). Predicted only: no water level sen
+ sor here\, so the chance comes from the NOAA gauge at Seavey Island (Por
+ tsmouth Harbor). Check the National Weather Service water level forecast
+  for Seavey Island (Portsmouth Harbor) before you go: https://water.noaa
+ .gov/gauges/seim1 . Map flooding with the Sea Level Rise app for Catch t
+ he King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nh-DOVR-20271127@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271127T103700
+DTEND;TZID=America/New_York:20271127T123700
+SUMMARY:King tide near Dover (Cocheco River) (60% chance of flooding)
+DESCRIPTION:Predicted high tide 8.22 ft MLLW at 11:37 AM at NOAA tide sta
+ tion Dover (Cocheco River) (8420411). Predicted only: no water level sen
+ sor here\, so the chance comes from the NOAA gauge at Seavey Island (Por
+ tsmouth Harbor). Check the National Weather Service water level forecast
+  for Seavey Island (Portsmouth Harbor) before you go: https://water.noaa
+ .gov/gauges/seim1 . Map flooding with the Sea Level Rise app for Catch t
+ he King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nh-DOVR-20271128@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271128T112200
+DTEND;TZID=America/New_York:20271128T132200
+SUMMARY:Amplified tide near Dover (Cocheco River) (47% chance of flooding)
+DESCRIPTION:Predicted high tide 8.14 ft MLLW at 12:22 PM at NOAA tide sta
+ tion Dover (Cocheco River) (8420411). Predicted only: no water level sen
+ sor here\, so the chance comes from the NOAA gauge at Seavey Island (Por
+ tsmouth Harbor). Check the National Weather Service water level forecast
+  for Seavey Island (Portsmouth Harbor) before you go: https://water.noaa
+ .gov/gauges/seim1 . Map flooding with the Sea Level Rise app for Catch t
+ he King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nh-DOVR-20271213@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271213T105100
+DTEND;TZID=America/New_York:20271213T125100
+SUMMARY:Amplified tide near Dover (Cocheco River) (40% chance of flooding)
+DESCRIPTION:Predicted high tide 8.09 ft MLLW at 11:51 AM at NOAA tide sta
+ tion Dover (Cocheco River) (8420411). Predicted only: no water level sen
+ sor here\, so the chance comes from the NOAA gauge at Seavey Island (Por
+ tsmouth Harbor). Check the National Weather Service water level forecast
+  for Seavey Island (Portsmouth Harbor) before you go: https://water.noaa
+ .gov/gauges/seim1 . Map flooding with the Sea Level Rise app for Catch t
+ he King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nh-DOVR-20271214@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271214T113700
+DTEND;TZID=America/New_York:20271214T133700
+SUMMARY:King tide near Dover (Cocheco River) (72% chance of flooding)
+DESCRIPTION:Predicted high tide 8.29 ft MLLW at 12:37 PM at NOAA tide sta
+ tion Dover (Cocheco River) (8420411). Predicted only: no water level sen
+ sor here\, so the chance comes from the NOAA gauge at Seavey Island (Por
+ tsmouth Harbor). Check the National Weather Service water level forecast
+  for Seavey Island (Portsmouth Harbor) before you go: https://water.noaa
+ .gov/gauges/seim1 . Map flooding with the Sea Level Rise app for Catch t
+ he King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nh-DOVR-20271215@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271215T122500
+DTEND;TZID=America/New_York:20271215T142500
+SUMMARY:King tide near Dover (Cocheco River) (84% chance of flooding)
+DESCRIPTION:Predicted high tide 8.40 ft MLLW at 1:25 PM at NOAA tide stat
+ ion Dover (Cocheco River) (8420411). Predicted only: no water level sens
+ or here\, so the chance comes from the NOAA gauge at Seavey Island (Port
+ smouth Harbor). Check the National Weather Service water level forecast 
+ for Seavey Island (Portsmouth Harbor) before you go: https://water.noaa.
+ gov/gauges/seim1 . Map flooding with the Sea Level Rise app for Catch th
+ e King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nh-DOVR-20271216@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271216T131600
+DTEND;TZID=America/New_York:20271216T151600
+SUMMARY:King tide near Dover (Cocheco River) (81% chance of flooding)
+DESCRIPTION:Predicted high tide 8.38 ft MLLW at 2:16 PM at NOAA tide stat
+ ion Dover (Cocheco River) (8420411). Predicted only: no water level sens
+ or here\, so the chance comes from the NOAA gauge at Seavey Island (Port
+ smouth Harbor). Check the National Weather Service water level forecast 
+ for Seavey Island (Portsmouth Harbor) before you go: https://water.noaa.
+ gov/gauges/seim1 . Map flooding with the Sea Level Rise app for Catch th
+ e King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nh-DOVR-20271217@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271217T140900
+DTEND;TZID=America/New_York:20271217T160900
+SUMMARY:King tide near Dover (Cocheco River) (62% chance of flooding)
+DESCRIPTION:Predicted high tide 8.23 ft MLLW at 3:09 PM at NOAA tide stat
+ ion Dover (Cocheco River) (8420411). Predicted only: no water level sens
+ or here\, so the chance comes from the NOAA gauge at Seavey Island (Port
+ smouth Harbor). Check the National Weather Service water level forecast 
+ for Seavey Island (Portsmouth Harbor) before you go: https://water.noaa.
+ gov/gauges/seim1 . Map flooding with the Sea Level Rise app for Catch th
+ e King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

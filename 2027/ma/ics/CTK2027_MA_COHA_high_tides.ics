@@ -1,0 +1,1357 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//VIMS CCRM//Massachusetts Tidal Flooding Calendar 2027//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:2027 high tides (MA) - Cohasset Harbor
+X-WR-TIMEZONE:America/New_York
+REFRESH-INTERVAL;VALUE=DURATION:P7D
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:ctk2027-ma-COHA-20270120@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270120T073900
+DTEND;TZID=America/New_York:20270120T093900
+SUMMARY:Amplified tide near Cohasset Harbor (42% chance of flooding)
+DESCRIPTION:Predicted high tide 9.95 ft MLLW at 8:39 AM at NOAA tide stat
+ ion Cohasset Harbor (8444762). Predicted only: no water level sensor her
+ e\, so the chance comes from the NOAA gauge at Boston. Check the Nationa
+ l Weather Service water level forecast for Boston before you go: https:/
+ /water.noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise app 
+ for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-COHA-20270121@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270121T083700
+DTEND;TZID=America/New_York:20270121T103700
+SUMMARY:King tide near Cohasset Harbor (83% chance of flooding)
+DESCRIPTION:Predicted high tide 10.36 ft MLLW at 9:37 AM at NOAA tide sta
+ tion Cohasset Harbor (8444762). Predicted only: no water level sensor he
+ re\, so the chance comes from the NOAA gauge at Boston. Check the Nation
+ al Weather Service water level forecast for Boston before you go: https:
+ //water.noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise app
+  for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-COHA-20270122@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270122T093300
+DTEND;TZID=America/New_York:20270122T113300
+SUMMARY:King tide near Cohasset Harbor (95% chance of flooding)
+DESCRIPTION:Predicted high tide 10.66 ft MLLW at 10:33 AM at NOAA tide st
+ ation Cohasset Harbor (8444762). Predicted only: no water level sensor h
+ ere\, so the chance comes from the NOAA gauge at Boston. Check the Natio
+ nal Weather Service water level forecast for Boston before you go: https
+ ://water.noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise ap
+ p for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-COHA-20270123@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270123T102800
+DTEND;TZID=America/New_York:20270123T122800
+SUMMARY:King tide near Cohasset Harbor (97% chance of flooding)
+DESCRIPTION:Predicted high tide 10.76 ft MLLW at 11:28 AM at NOAA tide st
+ ation Cohasset Harbor (8444762). Predicted only: no water level sensor h
+ ere\, so the chance comes from the NOAA gauge at Boston. Check the Natio
+ nal Weather Service water level forecast for Boston before you go: https
+ ://water.noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise ap
+ p for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-COHA-20270124@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270124T112200
+DTEND;TZID=America/New_York:20270124T132200
+SUMMARY:King tide near Cohasset Harbor (95% chance of flooding)
+DESCRIPTION:Predicted high tide 10.64 ft MLLW at 12:22 PM at NOAA tide st
+ ation Cohasset Harbor (8444762). Predicted only: no water level sensor h
+ ere\, so the chance comes from the NOAA gauge at Boston. Check the Natio
+ nal Weather Service water level forecast for Boston before you go: https
+ ://water.noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise ap
+ p for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-COHA-20270125@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270125T121500
+DTEND;TZID=America/New_York:20270125T141500
+SUMMARY:King tide near Cohasset Harbor (80% chance of flooding)
+DESCRIPTION:Predicted high tide 10.32 ft MLLW at 1:15 PM at NOAA tide sta
+ tion Cohasset Harbor (8444762). Predicted only: no water level sensor he
+ re\, so the chance comes from the NOAA gauge at Boston. Check the Nation
+ al Weather Service water level forecast for Boston before you go: https:
+ //water.noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise app
+  for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-COHA-20270126@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270126T130700
+DTEND;TZID=America/New_York:20270126T150700
+SUMMARY:Amplified tide near Cohasset Harbor (27% chance of flooding)
+DESCRIPTION:Predicted high tide 9.80 ft MLLW at 2:07 PM at NOAA tide stat
+ ion Cohasset Harbor (8444762). Predicted only: no water level sensor her
+ e\, so the chance comes from the NOAA gauge at Boston. Check the Nationa
+ l Weather Service water level forecast for Boston before you go: https:/
+ /water.noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise app 
+ for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-COHA-20270219@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270219T082600
+DTEND;TZID=America/New_York:20270219T102600
+SUMMARY:King tide near Cohasset Harbor (57% chance of flooding)
+DESCRIPTION:Predicted high tide 10.08 ft MLLW at 9:26 AM at NOAA tide sta
+ tion Cohasset Harbor (8444762). Predicted only: no water level sensor he
+ re\, so the chance comes from the NOAA gauge at Boston. Check the Nation
+ al Weather Service water level forecast for Boston before you go: https:
+ //water.noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise app
+  for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-COHA-20270220@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270220T092100
+DTEND;TZID=America/New_York:20270220T112100
+SUMMARY:King tide near Cohasset Harbor (83% chance of flooding)
+DESCRIPTION:Predicted high tide 10.36 ft MLLW at 10:21 AM at NOAA tide st
+ ation Cohasset Harbor (8444762). Predicted only: no water level sensor h
+ ere\, so the chance comes from the NOAA gauge at Boston. Check the Natio
+ nal Weather Service water level forecast for Boston before you go: https
+ ://water.noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise ap
+ p for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-COHA-20270221@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270221T101400
+DTEND;TZID=America/New_York:20270221T121400
+SUMMARY:King tide near Cohasset Harbor (89% chance of flooding)
+DESCRIPTION:Predicted high tide 10.46 ft MLLW at 11:14 AM at NOAA tide st
+ ation Cohasset Harbor (8444762). Predicted only: no water level sensor h
+ ere\, so the chance comes from the NOAA gauge at Boston. Check the Natio
+ nal Weather Service water level forecast for Boston before you go: https
+ ://water.noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise ap
+ p for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-COHA-20270222@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270222T110600
+DTEND;TZID=America/New_York:20270222T130600
+SUMMARY:King tide near Cohasset Harbor (81% chance of flooding)
+DESCRIPTION:Predicted high tide 10.33 ft MLLW at 12:06 PM at NOAA tide st
+ ation Cohasset Harbor (8444762). Predicted only: no water level sensor h
+ ere\, so the chance comes from the NOAA gauge at Boston. Check the Natio
+ nal Weather Service water level forecast for Boston before you go: https
+ ://water.noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise ap
+ p for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-COHA-20270223@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270223T115600
+DTEND;TZID=America/New_York:20270223T135600
+SUMMARY:King tide near Cohasset Harbor (49% chance of flooding)
+DESCRIPTION:Predicted high tide 10.01 ft MLLW at 12:56 PM at NOAA tide st
+ ation Cohasset Harbor (8444762). Predicted only: no water level sensor h
+ ere\, so the chance comes from the NOAA gauge at Boston. Check the Natio
+ nal Weather Service water level forecast for Boston before you go: https
+ ://water.noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise ap
+ p for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-COHA-20270224@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270224T001900
+DTEND;TZID=America/New_York:20270224T021900
+SUMMARY:Amplified tide near Cohasset Harbor (39% chance of flooding)
+DESCRIPTION:Predicted high tide 9.92 ft MLLW at 1:19 AM at NOAA tide stat
+ ion Cohasset Harbor (8444762). Predicted only: no water level sensor her
+ e\, so the chance comes from the NOAA gauge at Boston. Check the Nationa
+ l Weather Service water level forecast for Boston before you go: https:/
+ /water.noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise app 
+ for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-COHA-20270321@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270321T100900
+DTEND;TZID=America/New_York:20270321T120900
+SUMMARY:Amplified tide near Cohasset Harbor (43% chance of flooding)
+DESCRIPTION:Predicted high tide 9.95 ft MLLW at 11:09 AM at NOAA tide sta
+ tion Cohasset Harbor (8444762). Predicted only: no water level sensor he
+ re\, so the chance comes from the NOAA gauge at Boston. Check the Nation
+ al Weather Service water level forecast for Boston before you go: https:
+ //water.noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise app
+  for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-COHA-20270322@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270322T105900
+DTEND;TZID=America/New_York:20270322T125900
+SUMMARY:Amplified tide near Cohasset Harbor (47% chance of flooding)
+DESCRIPTION:Predicted high tide 9.99 ft MLLW at 11:59 AM at NOAA tide sta
+ tion Cohasset Harbor (8444762). Predicted only: no water level sensor he
+ re\, so the chance comes from the NOAA gauge at Boston. Check the Nation
+ al Weather Service water level forecast for Boston before you go: https:
+ //water.noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise app
+  for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-COHA-20270323@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270322T232100
+DTEND;TZID=America/New_York:20270323T012100
+SUMMARY:King tide near Cohasset Harbor (56% chance of flooding)
+DESCRIPTION:Predicted high tide 10.06 ft MLLW at 12:21 AM at NOAA tide st
+ ation Cohasset Harbor (8444762). Predicted only: no water level sensor h
+ ere\, so the chance comes from the NOAA gauge at Boston. Check the Natio
+ nal Weather Service water level forecast for Boston before you go: https
+ ://water.noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise ap
+ p for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-COHA-20270324@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270324T000500
+DTEND;TZID=America/New_York:20270324T020500
+SUMMARY:King tide near Cohasset Harbor (61% chance of flooding)
+DESCRIPTION:Predicted high tide 10.11 ft MLLW at 1:05 AM at NOAA tide sta
+ tion Cohasset Harbor (8444762). Predicted only: no water level sensor he
+ re\, so the chance comes from the NOAA gauge at Boston. Check the Nation
+ al Weather Service water level forecast for Boston before you go: https:
+ //water.noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise app
+  for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-COHA-20270325@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270325T004900
+DTEND;TZID=America/New_York:20270325T024900
+SUMMARY:Amplified tide near Cohasset Harbor (44% chance of flooding)
+DESCRIPTION:Predicted high tide 9.97 ft MLLW at 1:49 AM at NOAA tide stat
+ ion Cohasset Harbor (8444762). Predicted only: no water level sensor her
+ e\, so the chance comes from the NOAA gauge at Boston. Check the Nationa
+ l Weather Service water level forecast for Boston before you go: https:/
+ /water.noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise app 
+ for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-COHA-20270409@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270409T001600
+DTEND;TZID=America/New_York:20270409T021600
+SUMMARY:Amplified tide near Cohasset Harbor (33% chance of flooding)
+DESCRIPTION:Predicted high tide 9.86 ft MLLW at 1:16 AM at NOAA tide stat
+ ion Cohasset Harbor (8444762). Predicted only: no water level sensor her
+ e\, so the chance comes from the NOAA gauge at Boston. Check the Nationa
+ l Weather Service water level forecast for Boston before you go: https:/
+ /water.noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise app 
+ for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-COHA-20270410@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270410T005900
+DTEND;TZID=America/New_York:20270410T025900
+SUMMARY:Amplified tide near Cohasset Harbor (40% chance of flooding)
+DESCRIPTION:Predicted high tide 9.93 ft MLLW at 1:59 AM at NOAA tide stat
+ ion Cohasset Harbor (8444762). Predicted only: no water level sensor her
+ e\, so the chance comes from the NOAA gauge at Boston. Check the Nationa
+ l Weather Service water level forecast for Boston before you go: https:/
+ /water.noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise app 
+ for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-COHA-20270411@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270411T014500
+DTEND;TZID=America/New_York:20270411T034500
+SUMMARY:Amplified tide near Cohasset Harbor (34% chance of flooding)
+DESCRIPTION:Predicted high tide 9.87 ft MLLW at 2:45 AM at NOAA tide stat
+ ion Cohasset Harbor (8444762). Predicted only: no water level sensor her
+ e\, so the chance comes from the NOAA gauge at Boston. Check the Nationa
+ l Weather Service water level forecast for Boston before you go: https:/
+ /water.noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise app 
+ for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-COHA-20270418@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270418T212600
+DTEND;TZID=America/New_York:20270418T232600
+SUMMARY:Highest tides of the month near Cohasset Harbor (18% chance of fl
+ ooding)
+DESCRIPTION:Predicted high tide 9.68 ft MLLW at 10:26 PM at NOAA tide sta
+ tion Cohasset Harbor (8444762). Predicted only: no water level sensor he
+ re\, so the chance comes from the NOAA gauge at Boston. Check the Nation
+ al Weather Service water level forecast for Boston before you go: https:
+ //water.noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise app
+  for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-COHA-20270419@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270419T221200
+DTEND;TZID=America/New_York:20270420T001200
+SUMMARY:Amplified tide near Cohasset Harbor (44% chance of flooding)
+DESCRIPTION:Predicted high tide 9.96 ft MLLW at 11:12 PM at NOAA tide sta
+ tion Cohasset Harbor (8444762). Predicted only: no water level sensor he
+ re\, so the chance comes from the NOAA gauge at Boston. Check the Nation
+ al Weather Service water level forecast for Boston before you go: https:
+ //water.noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise app
+  for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-COHA-20270420@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270420T225600
+DTEND;TZID=America/New_York:20270421T005600
+SUMMARY:King tide near Cohasset Harbor (57% chance of flooding)
+DESCRIPTION:Predicted high tide 10.08 ft MLLW at 11:56 PM at NOAA tide st
+ ation Cohasset Harbor (8444762). Predicted only: no water level sensor h
+ ere\, so the chance comes from the NOAA gauge at Boston. Check the Natio
+ nal Weather Service water level forecast for Boston before you go: https
+ ://water.noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise ap
+ p for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-COHA-20270422@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270421T233800
+DTEND;TZID=America/New_York:20270422T013800
+SUMMARY:King tide near Cohasset Harbor (51% chance of flooding)
+DESCRIPTION:Predicted high tide 10.03 ft MLLW at 12:38 AM at NOAA tide st
+ ation Cohasset Harbor (8444762). Predicted only: no water level sensor h
+ ere\, so the chance comes from the NOAA gauge at Boston. Check the Natio
+ nal Weather Service water level forecast for Boston before you go: https
+ ://water.noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise ap
+ p for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-COHA-20270423@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270423T002000
+DTEND;TZID=America/New_York:20270423T022000
+SUMMARY:Amplified tide near Cohasset Harbor (32% chance of flooding)
+DESCRIPTION:Predicted high tide 9.85 ft MLLW at 1:20 AM at NOAA tide stat
+ ion Cohasset Harbor (8444762). Predicted only: no water level sensor her
+ e\, so the chance comes from the NOAA gauge at Boston. Check the Nationa
+ l Weather Service water level forecast for Boston before you go: https:/
+ /water.noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise app 
+ for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-COHA-20270505@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270505T222200
+DTEND;TZID=America/New_York:20270506T002200
+SUMMARY:Amplified tide near Cohasset Harbor (34% chance of flooding)
+DESCRIPTION:Predicted high tide 9.87 ft MLLW at 11:22 PM at NOAA tide sta
+ tion Cohasset Harbor (8444762). Predicted only: no water level sensor he
+ re\, so the chance comes from the NOAA gauge at Boston. Check the Nation
+ al Weather Service water level forecast for Boston before you go: https:
+ //water.noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise app
+  for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-COHA-20270507@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270506T230500
+DTEND;TZID=America/New_York:20270507T010500
+SUMMARY:King tide near Cohasset Harbor (68% chance of flooding)
+DESCRIPTION:Predicted high tide 10.18 ft MLLW at 12:05 AM at NOAA tide st
+ ation Cohasset Harbor (8444762). Predicted only: no water level sensor h
+ ere\, so the chance comes from the NOAA gauge at Boston. Check the Natio
+ nal Weather Service water level forecast for Boston before you go: https
+ ://water.noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise ap
+ p for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-COHA-20270508@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270507T235000
+DTEND;TZID=America/New_York:20270508T015000
+SUMMARY:King tide near Cohasset Harbor (83% chance of flooding)
+DESCRIPTION:Predicted high tide 10.35 ft MLLW at 12:50 AM at NOAA tide st
+ ation Cohasset Harbor (8444762). Predicted only: no water level sensor h
+ ere\, so the chance comes from the NOAA gauge at Boston. Check the Natio
+ nal Weather Service water level forecast for Boston before you go: https
+ ://water.noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise ap
+ p for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-COHA-20270509@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270509T003900
+DTEND;TZID=America/New_York:20270509T023900
+SUMMARY:King tide near Cohasset Harbor (85% chance of flooding)
+DESCRIPTION:Predicted high tide 10.39 ft MLLW at 1:39 AM at NOAA tide sta
+ tion Cohasset Harbor (8444762). Predicted only: no water level sensor he
+ re\, so the chance comes from the NOAA gauge at Boston. Check the Nation
+ al Weather Service water level forecast for Boston before you go: https:
+ //water.noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise app
+  for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-COHA-20270510@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270510T013000
+DTEND;TZID=America/New_York:20270510T033000
+SUMMARY:King tide near Cohasset Harbor (77% chance of flooding)
+DESCRIPTION:Predicted high tide 10.28 ft MLLW at 2:30 AM at NOAA tide sta
+ tion Cohasset Harbor (8444762). Predicted only: no water level sensor he
+ re\, so the chance comes from the NOAA gauge at Boston. Check the Nation
+ al Weather Service water level forecast for Boston before you go: https:
+ //water.noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise app
+  for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-COHA-20270511@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270511T022500
+DTEND;TZID=America/New_York:20270511T042500
+SUMMARY:King tide near Cohasset Harbor (52% chance of flooding)
+DESCRIPTION:Predicted high tide 10.04 ft MLLW at 3:25 AM at NOAA tide sta
+ tion Cohasset Harbor (8444762). Predicted only: no water level sensor he
+ re\, so the chance comes from the NOAA gauge at Boston. Check the Nation
+ al Weather Service water level forecast for Boston before you go: https:
+ //water.noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise app
+  for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-COHA-20270518@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270518T214800
+DTEND;TZID=America/New_York:20270518T234800
+SUMMARY:Amplified tide near Cohasset Harbor (33% chance of flooding)
+DESCRIPTION:Predicted high tide 9.86 ft MLLW at 10:48 PM at NOAA tide sta
+ tion Cohasset Harbor (8444762). Predicted only: no water level sensor he
+ re\, so the chance comes from the NOAA gauge at Boston. Check the Nation
+ al Weather Service water level forecast for Boston before you go: https:
+ //water.noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise app
+  for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-COHA-20270519@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270519T223200
+DTEND;TZID=America/New_York:20270520T003200
+SUMMARY:Amplified tide near Cohasset Harbor (33% chance of flooding)
+DESCRIPTION:Predicted high tide 9.86 ft MLLW at 11:32 PM at NOAA tide sta
+ tion Cohasset Harbor (8444762). Predicted only: no water level sensor he
+ re\, so the chance comes from the NOAA gauge at Boston. Check the Nation
+ al Weather Service water level forecast for Boston before you go: https:
+ //water.noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise app
+  for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-COHA-20270603@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270603T215000
+DTEND;TZID=America/New_York:20270603T235000
+SUMMARY:King tide near Cohasset Harbor (71% chance of flooding)
+DESCRIPTION:Predicted high tide 10.20 ft MLLW at 10:50 PM at NOAA tide st
+ ation Cohasset Harbor (8444762). Predicted only: no water level sensor h
+ ere\, so the chance comes from the NOAA gauge at Boston. Check the Natio
+ nal Weather Service water level forecast for Boston before you go: https
+ ://water.noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise ap
+ p for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-COHA-20270604@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270604T223900
+DTEND;TZID=America/New_York:20270605T003900
+SUMMARY:King tide near Cohasset Harbor (92% chance of flooding)
+DESCRIPTION:Predicted high tide 10.52 ft MLLW at 11:39 PM at NOAA tide st
+ ation Cohasset Harbor (8444762). Predicted only: no water level sensor h
+ ere\, so the chance comes from the NOAA gauge at Boston. Check the Natio
+ nal Weather Service water level forecast for Boston before you go: https
+ ://water.noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise ap
+ p for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-COHA-20270606@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270605T233000
+DTEND;TZID=America/New_York:20270606T013000
+SUMMARY:King tide near Cohasset Harbor (96% chance of flooding)
+DESCRIPTION:Predicted high tide 10.70 ft MLLW at 12:30 AM at NOAA tide st
+ ation Cohasset Harbor (8444762). Predicted only: no water level sensor h
+ ere\, so the chance comes from the NOAA gauge at Boston. Check the Natio
+ nal Weather Service water level forecast for Boston before you go: https
+ ://water.noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise ap
+ p for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-COHA-20270607@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270607T002300
+DTEND;TZID=America/New_York:20270607T022300
+SUMMARY:King tide near Cohasset Harbor (96% chance of flooding)
+DESCRIPTION:Predicted high tide 10.72 ft MLLW at 1:23 AM at NOAA tide sta
+ tion Cohasset Harbor (8444762). Predicted only: no water level sensor he
+ re\, so the chance comes from the NOAA gauge at Boston. Check the Nation
+ al Weather Service water level forecast for Boston before you go: https:
+ //water.noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise app
+  for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-COHA-20270608@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270608T011800
+DTEND;TZID=America/New_York:20270608T031800
+SUMMARY:King tide near Cohasset Harbor (94% chance of flooding)
+DESCRIPTION:Predicted high tide 10.59 ft MLLW at 2:18 AM at NOAA tide sta
+ tion Cohasset Harbor (8444762). Predicted only: no water level sensor he
+ re\, so the chance comes from the NOAA gauge at Boston. Check the Nation
+ al Weather Service water level forecast for Boston before you go: https:
+ //water.noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise app
+  for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-COHA-20270609@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270609T021400
+DTEND;TZID=America/New_York:20270609T041400
+SUMMARY:King tide near Cohasset Harbor (79% chance of flooding)
+DESCRIPTION:Predicted high tide 10.30 ft MLLW at 3:14 AM at NOAA tide sta
+ tion Cohasset Harbor (8444762). Predicted only: no water level sensor he
+ re\, so the chance comes from the NOAA gauge at Boston. Check the Nation
+ al Weather Service water level forecast for Boston before you go: https:
+ //water.noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise app
+  for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-COHA-20270610@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270610T031300
+DTEND;TZID=America/New_York:20270610T051300
+SUMMARY:Amplified tide near Cohasset Harbor (36% chance of flooding)
+DESCRIPTION:Predicted high tide 9.89 ft MLLW at 4:13 AM at NOAA tide stat
+ ion Cohasset Harbor (8444762). Predicted only: no water level sensor her
+ e\, so the chance comes from the NOAA gauge at Boston. Check the Nationa
+ l Weather Service water level forecast for Boston before you go: https:/
+ /water.noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise app 
+ for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-COHA-20270701@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270701T203100
+DTEND;TZID=America/New_York:20270701T223100
+SUMMARY:Amplified tide near Cohasset Harbor (40% chance of flooding)
+DESCRIPTION:Predicted high tide 9.93 ft MLLW at 9:31 PM at NOAA tide stat
+ ion Cohasset Harbor (8444762). Predicted only: no water level sensor her
+ e\, so the chance comes from the NOAA gauge at Boston. Check the Nationa
+ l Weather Service water level forecast for Boston before you go: https:/
+ /water.noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise app 
+ for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-COHA-20270702@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270702T212500
+DTEND;TZID=America/New_York:20270702T232500
+SUMMARY:King tide near Cohasset Harbor (82% chance of flooding)
+DESCRIPTION:Predicted high tide 10.35 ft MLLW at 10:25 PM at NOAA tide st
+ ation Cohasset Harbor (8444762). Predicted only: no water level sensor h
+ ere\, so the chance comes from the NOAA gauge at Boston. Check the Natio
+ nal Weather Service water level forecast for Boston before you go: https
+ ://water.noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise ap
+ p for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-COHA-20270703@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270703T221800
+DTEND;TZID=America/New_York:20270704T001800
+SUMMARY:King tide near Cohasset Harbor (96% chance of flooding)
+DESCRIPTION:Predicted high tide 10.68 ft MLLW at 11:18 PM at NOAA tide st
+ ation Cohasset Harbor (8444762). Predicted only: no water level sensor h
+ ere\, so the chance comes from the NOAA gauge at Boston. Check the Natio
+ nal Weather Service water level forecast for Boston before you go: https
+ ://water.noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise ap
+ p for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-COHA-20270705@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270704T231300
+DTEND;TZID=America/New_York:20270705T011300
+SUMMARY:King tide near Cohasset Harbor (98% chance of flooding)
+DESCRIPTION:Predicted high tide 10.87 ft MLLW at 12:13 AM at NOAA tide st
+ ation Cohasset Harbor (8444762). Predicted only: no water level sensor h
+ ere\, so the chance comes from the NOAA gauge at Boston. Check the Natio
+ nal Weather Service water level forecast for Boston before you go: https
+ ://water.noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise ap
+ p for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-COHA-20270706@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270706T000900
+DTEND;TZID=America/New_York:20270706T020900
+SUMMARY:King tide near Cohasset Harbor (98% chance of flooding)
+DESCRIPTION:Predicted high tide 10.89 ft MLLW at 1:09 AM at NOAA tide sta
+ tion Cohasset Harbor (8444762). Predicted only: no water level sensor he
+ re\, so the chance comes from the NOAA gauge at Boston. Check the Nation
+ al Weather Service water level forecast for Boston before you go: https:
+ //water.noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise app
+  for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-COHA-20270707@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270707T010400
+DTEND;TZID=America/New_York:20270707T030400
+SUMMARY:King tide near Cohasset Harbor (97% chance of flooding)
+DESCRIPTION:Predicted high tide 10.73 ft MLLW at 2:04 AM at NOAA tide sta
+ tion Cohasset Harbor (8444762). Predicted only: no water level sensor he
+ re\, so the chance comes from the NOAA gauge at Boston. Check the Nation
+ al Weather Service water level forecast for Boston before you go: https:
+ //water.noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise app
+  for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-COHA-20270708@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270708T020000
+DTEND;TZID=America/New_York:20270708T040000
+SUMMARY:King tide near Cohasset Harbor (85% chance of flooding)
+DESCRIPTION:Predicted high tide 10.39 ft MLLW at 3:00 AM at NOAA tide sta
+ tion Cohasset Harbor (8444762). Predicted only: no water level sensor he
+ re\, so the chance comes from the NOAA gauge at Boston. Check the Nation
+ al Weather Service water level forecast for Boston before you go: https:
+ //water.noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise app
+  for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-COHA-20270709@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270709T153200
+DTEND;TZID=America/New_York:20270709T173200
+SUMMARY:Amplified tide near Cohasset Harbor (37% chance of flooding)
+DESCRIPTION:Predicted high tide 9.76 ft MLLW at 4:32 PM at NOAA tide stat
+ ion Cohasset Harbor (8444762). Predicted only: no water level sensor her
+ e\, so the chance comes from the NOAA gauge at Boston. Check the Nationa
+ l Weather Service water level forecast for Boston before you go: https:/
+ /water.noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise app 
+ for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-COHA-20270730@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270730T200700
+DTEND;TZID=America/New_York:20270730T220700
+SUMMARY:Amplified tide near Cohasset Harbor (39% chance of flooding)
+DESCRIPTION:Predicted high tide 9.92 ft MLLW at 9:07 PM at NOAA tide stat
+ ion Cohasset Harbor (8444762). Predicted only: no water level sensor her
+ e\, so the chance comes from the NOAA gauge at Boston. Check the Nationa
+ l Weather Service water level forecast for Boston before you go: https:/
+ /water.noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise app 
+ for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-COHA-20270731@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270731T210600
+DTEND;TZID=America/New_York:20270731T230600
+SUMMARY:King tide near Cohasset Harbor (81% chance of flooding)
+DESCRIPTION:Predicted high tide 10.33 ft MLLW at 10:06 PM at NOAA tide st
+ ation Cohasset Harbor (8444762). Predicted only: no water level sensor h
+ ere\, so the chance comes from the NOAA gauge at Boston. Check the Natio
+ nal Weather Service water level forecast for Boston before you go: https
+ ://water.noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise ap
+ p for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-COHA-20270801@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270801T220300
+DTEND;TZID=America/New_York:20270802T000300
+SUMMARY:King tide near Cohasset Harbor (96% chance of flooding)
+DESCRIPTION:Predicted high tide 10.67 ft MLLW at 11:03 PM at NOAA tide st
+ ation Cohasset Harbor (8444762). Predicted only: no water level sensor h
+ ere\, so the chance comes from the NOAA gauge at Boston. Check the Natio
+ nal Weather Service water level forecast for Boston before you go: https
+ ://water.noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise ap
+ p for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-COHA-20270802@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270802T225800
+DTEND;TZID=America/New_York:20270803T005800
+SUMMARY:King tide near Cohasset Harbor (98% chance of flooding)
+DESCRIPTION:Predicted high tide 10.86 ft MLLW at 11:58 PM at NOAA tide st
+ ation Cohasset Harbor (8444762). Predicted only: no water level sensor h
+ ere\, so the chance comes from the NOAA gauge at Boston. Check the Natio
+ nal Weather Service water level forecast for Boston before you go: https
+ ://water.noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise ap
+ p for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-COHA-20270804@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270803T235300
+DTEND;TZID=America/New_York:20270804T015300
+SUMMARY:King tide near Cohasset Harbor (98% chance of flooding)
+DESCRIPTION:Predicted high tide 10.86 ft MLLW at 12:53 AM at NOAA tide st
+ ation Cohasset Harbor (8444762). Predicted only: no water level sensor h
+ ere\, so the chance comes from the NOAA gauge at Boston. Check the Natio
+ nal Weather Service water level forecast for Boston before you go: https
+ ://water.noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise ap
+ p for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-COHA-20270805@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270805T004800
+DTEND;TZID=America/New_York:20270805T024800
+SUMMARY:King tide near Cohasset Harbor (95% chance of flooding)
+DESCRIPTION:Predicted high tide 10.65 ft MLLW at 1:48 AM at NOAA tide sta
+ tion Cohasset Harbor (8444762). Predicted only: no water level sensor he
+ re\, so the chance comes from the NOAA gauge at Boston. Check the Nation
+ al Weather Service water level forecast for Boston before you go: https:
+ //water.noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise app
+  for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-COHA-20270806@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270806T141100
+DTEND;TZID=America/New_York:20270806T161100
+SUMMARY:King tide near Cohasset Harbor (76% chance of flooding)
+DESCRIPTION:Predicted high tide 10.14 ft MLLW at 3:11 PM at NOAA tide sta
+ tion Cohasset Harbor (8444762). Predicted only: no water level sensor he
+ re\, so the chance comes from the NOAA gauge at Boston. Check the Nation
+ al Weather Service water level forecast for Boston before you go: https:
+ //water.noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise app
+  for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-COHA-20270807@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270807T150300
+DTEND;TZID=America/New_York:20270807T170300
+SUMMARY:Amplified tide near Cohasset Harbor (42% chance of flooding)
+DESCRIPTION:Predicted high tide 9.94 ft MLLW at 4:03 PM at NOAA tide stat
+ ion Cohasset Harbor (8444762). Predicted only: no water level sensor her
+ e\, so the chance comes from the NOAA gauge at Boston. Check the Nationa
+ l Weather Service water level forecast for Boston before you go: https:/
+ /water.noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise app 
+ for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-COHA-20270828@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270828T194900
+DTEND;TZID=America/New_York:20270828T214900
+SUMMARY:Amplified tide near Cohasset Harbor (27% chance of flooding)
+DESCRIPTION:Predicted high tide 9.81 ft MLLW at 8:49 PM at NOAA tide stat
+ ion Cohasset Harbor (8444762). Predicted only: no water level sensor her
+ e\, so the chance comes from the NOAA gauge at Boston. Check the Nationa
+ l Weather Service water level forecast for Boston before you go: https:/
+ /water.noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise app 
+ for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-COHA-20270829@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270829T205100
+DTEND;TZID=America/New_York:20270829T225100
+SUMMARY:King tide near Cohasset Harbor (69% chance of flooding)
+DESCRIPTION:Predicted high tide 10.18 ft MLLW at 9:51 PM at NOAA tide sta
+ tion Cohasset Harbor (8444762). Predicted only: no water level sensor he
+ re\, so the chance comes from the NOAA gauge at Boston. Check the Nation
+ al Weather Service water level forecast for Boston before you go: https:
+ //water.noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise app
+  for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-COHA-20270830@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270830T214900
+DTEND;TZID=America/New_York:20270830T234900
+SUMMARY:King tide near Cohasset Harbor (91% chance of flooding)
+DESCRIPTION:Predicted high tide 10.49 ft MLLW at 10:49 PM at NOAA tide st
+ ation Cohasset Harbor (8444762). Predicted only: no water level sensor h
+ ere\, so the chance comes from the NOAA gauge at Boston. Check the Natio
+ nal Weather Service water level forecast for Boston before you go: https
+ ://water.noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise ap
+ p for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-COHA-20270831@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270831T224300
+DTEND;TZID=America/New_York:20270901T004300
+SUMMARY:King tide near Cohasset Harbor (95% chance of flooding)
+DESCRIPTION:Predicted high tide 10.64 ft MLLW at 11:43 PM at NOAA tide st
+ ation Cohasset Harbor (8444762). Predicted only: no water level sensor h
+ ere\, so the chance comes from the NOAA gauge at Boston. Check the Natio
+ nal Weather Service water level forecast for Boston before you go: https
+ ://water.noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise ap
+ p for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-COHA-20270901@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270901T111400
+DTEND;TZID=America/New_York:20270901T131400
+SUMMARY:King tide near Cohasset Harbor (66% chance of flooding)
+DESCRIPTION:Predicted high tide 10.15 ft MLLW at 12:14 PM at NOAA tide st
+ ation Cohasset Harbor (8444762). Predicted only: no water level sensor h
+ ere\, so the chance comes from the NOAA gauge at Boston. Check the Natio
+ nal Weather Service water level forecast for Boston before you go: https
+ ://water.noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise ap
+ p for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-COHA-20270902@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270901T233700
+DTEND;TZID=America/New_York:20270902T013700
+SUMMARY:King tide near Cohasset Harbor (94% chance of flooding)
+DESCRIPTION:Predicted high tide 10.59 ft MLLW at 12:37 AM at NOAA tide st
+ ation Cohasset Harbor (8444762). Predicted only: no water level sensor h
+ ere\, so the chance comes from the NOAA gauge at Boston. Check the Natio
+ nal Weather Service water level forecast for Boston before you go: https
+ ://water.noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise ap
+ p for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-COHA-20270903@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270903T125300
+DTEND;TZID=America/New_York:20270903T145300
+SUMMARY:King tide near Cohasset Harbor (87% chance of flooding)
+DESCRIPTION:Predicted high tide 10.42 ft MLLW at 1:53 PM at NOAA tide sta
+ tion Cohasset Harbor (8444762). Predicted only: no water level sensor he
+ re\, so the chance comes from the NOAA gauge at Boston. Check the Nation
+ al Weather Service water level forecast for Boston before you go: https:
+ //water.noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise app
+  for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-COHA-20270904@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270904T134100
+DTEND;TZID=America/New_York:20270904T154100
+SUMMARY:King tide near Cohasset Harbor (74% chance of flooding)
+DESCRIPTION:Predicted high tide 10.25 ft MLLW at 2:41 PM at NOAA tide sta
+ tion Cohasset Harbor (8444762). Predicted only: no water level sensor he
+ re\, so the chance comes from the NOAA gauge at Boston. Check the Nation
+ al Weather Service water level forecast for Boston before you go: https:
+ //water.noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise app
+  for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-COHA-20270905@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270905T143000
+DTEND;TZID=America/New_York:20270905T163000
+SUMMARY:Amplified tide near Cohasset Harbor (37% chance of flooding)
+DESCRIPTION:Predicted high tide 9.90 ft MLLW at 3:30 PM at NOAA tide stat
+ ion Cohasset Harbor (8444762). Predicted only: no water level sensor her
+ e\, so the chance comes from the NOAA gauge at Boston. Check the Nationa
+ l Weather Service water level forecast for Boston before you go: https:/
+ /water.noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise app 
+ for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-COHA-20270927@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270927T203800
+DTEND;TZID=America/New_York:20270927T223800
+SUMMARY:Amplified tide near Cohasset Harbor (35% chance of flooding)
+DESCRIPTION:Predicted high tide 9.88 ft MLLW at 9:38 PM at NOAA tide stat
+ ion Cohasset Harbor (8444762). Predicted only: no water level sensor her
+ e\, so the chance comes from the NOAA gauge at Boston. Check the Nationa
+ l Weather Service water level forecast for Boston before you go: https:/
+ /water.noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise app 
+ for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-COHA-20270928@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270928T213500
+DTEND;TZID=America/New_York:20270928T233500
+SUMMARY:King tide near Cohasset Harbor (61% chance of flooding)
+DESCRIPTION:Predicted high tide 10.11 ft MLLW at 10:35 PM at NOAA tide st
+ ation Cohasset Harbor (8444762). Predicted only: no water level sensor h
+ ere\, so the chance comes from the NOAA gauge at Boston. Check the Natio
+ nal Weather Service water level forecast for Boston before you go: https
+ ://water.noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise ap
+ p for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-COHA-20270929@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270929T100200
+DTEND;TZID=America/New_York:20270929T120200
+SUMMARY:King tide near Cohasset Harbor (70% chance of flooding)
+DESCRIPTION:Predicted high tide 10.11 ft MLLW at 11:02 AM at NOAA tide st
+ ation Cohasset Harbor (8444762). Predicted only: no water level sensor h
+ ere\, so the chance comes from the NOAA gauge at Boston. Check the Natio
+ nal Weather Service water level forecast for Boston before you go: https
+ ://water.noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise ap
+ p for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-COHA-20270930@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270930T105000
+DTEND;TZID=America/New_York:20270930T125000
+SUMMARY:King tide near Cohasset Harbor (88% chance of flooding)
+DESCRIPTION:Predicted high tide 10.44 ft MLLW at 11:50 AM at NOAA tide st
+ ation Cohasset Harbor (8444762). Predicted only: no water level sensor h
+ ere\, so the chance comes from the NOAA gauge at Boston. Check the Natio
+ nal Weather Service water level forecast for Boston before you go: https
+ ://water.noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise ap
+ p for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-COHA-20271001@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271001T113700
+DTEND;TZID=America/New_York:20271001T133700
+SUMMARY:King tide near Cohasset Harbor (93% chance of flooding)
+DESCRIPTION:Predicted high tide 10.54 ft MLLW at 12:37 PM at NOAA tide st
+ ation Cohasset Harbor (8444762). Predicted only: no water level sensor h
+ ere\, so the chance comes from the NOAA gauge at Boston. Check the Natio
+ nal Weather Service water level forecast for Boston before you go: https
+ ://water.noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise ap
+ p for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-COHA-20271002@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271002T122400
+DTEND;TZID=America/New_York:20271002T142400
+SUMMARY:King tide near Cohasset Harbor (88% chance of flooding)
+DESCRIPTION:Predicted high tide 10.43 ft MLLW at 1:24 PM at NOAA tide sta
+ tion Cohasset Harbor (8444762). Predicted only: no water level sensor he
+ re\, so the chance comes from the NOAA gauge at Boston. Check the Nation
+ al Weather Service water level forecast for Boston before you go: https:
+ //water.noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise app
+  for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-COHA-20271003@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271003T131100
+DTEND;TZID=America/New_York:20271003T151100
+SUMMARY:King tide near Cohasset Harbor (65% chance of flooding)
+DESCRIPTION:Predicted high tide 10.14 ft MLLW at 2:11 PM at NOAA tide sta
+ tion Cohasset Harbor (8444762). Predicted only: no water level sensor he
+ re\, so the chance comes from the NOAA gauge at Boston. Check the Nation
+ al Weather Service water level forecast for Boston before you go: https:
+ //water.noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise app
+  for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-COHA-20271018@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271018T123600
+DTEND;TZID=America/New_York:20271018T143600
+SUMMARY:Amplified tide near Cohasset Harbor (27% chance of flooding)
+DESCRIPTION:Predicted high tide 9.80 ft MLLW at 1:36 PM at NOAA tide stat
+ ion Cohasset Harbor (8444762). Predicted only: no water level sensor her
+ e\, so the chance comes from the NOAA gauge at Boston. Check the Nationa
+ l Weather Service water level forecast for Boston before you go: https:/
+ /water.noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise app 
+ for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-COHA-20271027@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271027T085200
+DTEND;TZID=America/New_York:20271027T105200
+SUMMARY:Amplified tide near Cohasset Harbor (34% chance of flooding)
+DESCRIPTION:Predicted high tide 9.87 ft MLLW at 9:52 AM at NOAA tide stat
+ ion Cohasset Harbor (8444762). Predicted only: no water level sensor her
+ e\, so the chance comes from the NOAA gauge at Boston. Check the Nationa
+ l Weather Service water level forecast for Boston before you go: https:/
+ /water.noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise app 
+ for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-COHA-20271028@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271028T094100
+DTEND;TZID=America/New_York:20271028T114100
+SUMMARY:King tide near Cohasset Harbor (73% chance of flooding)
+DESCRIPTION:Predicted high tide 10.22 ft MLLW at 10:41 AM at NOAA tide st
+ ation Cohasset Harbor (8444762). Predicted only: no water level sensor h
+ ere\, so the chance comes from the NOAA gauge at Boston. Check the Natio
+ nal Weather Service water level forecast for Boston before you go: https
+ ://water.noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise ap
+ p for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-COHA-20271029@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271029T102800
+DTEND;TZID=America/New_York:20271029T122800
+SUMMARY:King tide near Cohasset Harbor (86% chance of flooding)
+DESCRIPTION:Predicted high tide 10.40 ft MLLW at 11:28 AM at NOAA tide st
+ ation Cohasset Harbor (8444762). Predicted only: no water level sensor h
+ ere\, so the chance comes from the NOAA gauge at Boston. Check the Natio
+ nal Weather Service water level forecast for Boston before you go: https
+ ://water.noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise ap
+ p for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-COHA-20271030@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271030T111300
+DTEND;TZID=America/New_York:20271030T131300
+SUMMARY:King tide near Cohasset Harbor (84% chance of flooding)
+DESCRIPTION:Predicted high tide 10.38 ft MLLW at 12:13 PM at NOAA tide st
+ ation Cohasset Harbor (8444762). Predicted only: no water level sensor h
+ ere\, so the chance comes from the NOAA gauge at Boston. Check the Natio
+ nal Weather Service water level forecast for Boston before you go: https
+ ://water.noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise ap
+ p for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-COHA-20271031@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271031T115800
+DTEND;TZID=America/New_York:20271031T135800
+SUMMARY:King tide near Cohasset Harbor (70% chance of flooding)
+DESCRIPTION:Predicted high tide 10.20 ft MLLW at 12:58 PM at NOAA tide st
+ ation Cohasset Harbor (8444762). Predicted only: no water level sensor h
+ ere\, so the chance comes from the NOAA gauge at Boston. Check the Natio
+ nal Weather Service water level forecast for Boston before you go: https
+ ://water.noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise ap
+ p for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-COHA-20271101@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271101T124300
+DTEND;TZID=America/New_York:20271101T144300
+SUMMARY:Amplified tide near Cohasset Harbor (37% chance of flooding)
+DESCRIPTION:Predicted high tide 9.90 ft MLLW at 1:43 PM at NOAA tide stat
+ ion Cohasset Harbor (8444762). Predicted only: no water level sensor her
+ e\, so the chance comes from the NOAA gauge at Boston. Check the Nationa
+ l Weather Service water level forecast for Boston before you go: https:/
+ /water.noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise app 
+ for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-COHA-20271114@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271114T094500
+DTEND;TZID=America/New_York:20271114T114500
+SUMMARY:Amplified tide near Cohasset Harbor (40% chance of flooding)
+DESCRIPTION:Predicted high tide 9.93 ft MLLW at 10:45 AM at NOAA tide sta
+ tion Cohasset Harbor (8444762). Predicted only: no water level sensor he
+ re\, so the chance comes from the NOAA gauge at Boston. Check the Nation
+ al Weather Service water level forecast for Boston before you go: https:
+ //water.noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise app
+  for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-COHA-20271115@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271115T102800
+DTEND;TZID=America/New_York:20271115T122800
+SUMMARY:King tide near Cohasset Harbor (60% chance of flooding)
+DESCRIPTION:Predicted high tide 10.10 ft MLLW at 11:28 AM at NOAA tide st
+ ation Cohasset Harbor (8444762). Predicted only: no water level sensor h
+ ere\, so the chance comes from the NOAA gauge at Boston. Check the Natio
+ nal Weather Service water level forecast for Boston before you go: https
+ ://water.noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise ap
+ p for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-COHA-20271116@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271116T111400
+DTEND;TZID=America/New_York:20271116T131400
+SUMMARY:King tide near Cohasset Harbor (68% chance of flooding)
+DESCRIPTION:Predicted high tide 10.17 ft MLLW at 12:14 PM at NOAA tide st
+ ation Cohasset Harbor (8444762). Predicted only: no water level sensor h
+ ere\, so the chance comes from the NOAA gauge at Boston. Check the Natio
+ nal Weather Service water level forecast for Boston before you go: https
+ ://water.noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise ap
+ p for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-COHA-20271117@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271117T120300
+DTEND;TZID=America/New_York:20271117T140300
+SUMMARY:King tide near Cohasset Harbor (62% chance of flooding)
+DESCRIPTION:Predicted high tide 10.12 ft MLLW at 1:03 PM at NOAA tide sta
+ tion Cohasset Harbor (8444762). Predicted only: no water level sensor he
+ re\, so the chance comes from the NOAA gauge at Boston. Check the Nation
+ al Weather Service water level forecast for Boston before you go: https:
+ //water.noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise app
+  for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-COHA-20271118@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271118T125500
+DTEND;TZID=America/New_York:20271118T145500
+SUMMARY:Amplified tide near Cohasset Harbor (43% chance of flooding)
+DESCRIPTION:Predicted high tide 9.95 ft MLLW at 1:55 PM at NOAA tide stat
+ ion Cohasset Harbor (8444762). Predicted only: no water level sensor her
+ e\, so the chance comes from the NOAA gauge at Boston. Check the Nationa
+ l Weather Service water level forecast for Boston before you go: https:/
+ /water.noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise app 
+ for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-COHA-20271126@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271126T082200
+DTEND;TZID=America/New_York:20271126T102200
+SUMMARY:Amplified tide near Cohasset Harbor (45% chance of flooding)
+DESCRIPTION:Predicted high tide 9.97 ft MLLW at 9:22 AM at NOAA tide stat
+ ion Cohasset Harbor (8444762). Predicted only: no water level sensor her
+ e\, so the chance comes from the NOAA gauge at Boston. Check the Nationa
+ l Weather Service water level forecast for Boston before you go: https:/
+ /water.noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise app 
+ for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-COHA-20271127@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271127T090800
+DTEND;TZID=America/New_York:20271127T110800
+SUMMARY:King tide near Cohasset Harbor (52% chance of flooding)
+DESCRIPTION:Predicted high tide 10.03 ft MLLW at 10:08 AM at NOAA tide st
+ ation Cohasset Harbor (8444762). Predicted only: no water level sensor h
+ ere\, so the chance comes from the NOAA gauge at Boston. Check the Natio
+ nal Weather Service water level forecast for Boston before you go: https
+ ://water.noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise ap
+ p for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-COHA-20271128@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271128T095300
+DTEND;TZID=America/New_York:20271128T115300
+SUMMARY:Amplified tide near Cohasset Harbor (45% chance of flooding)
+DESCRIPTION:Predicted high tide 9.98 ft MLLW at 10:53 AM at NOAA tide sta
+ tion Cohasset Harbor (8444762). Predicted only: no water level sensor he
+ re\, so the chance comes from the NOAA gauge at Boston. Check the Nation
+ al Weather Service water level forecast for Boston before you go: https:
+ //water.noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise app
+  for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-COHA-20271129@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271129T103700
+DTEND;TZID=America/New_York:20271129T123700
+SUMMARY:Amplified tide near Cohasset Harbor (29% chance of flooding)
+DESCRIPTION:Predicted high tide 9.82 ft MLLW at 11:37 AM at NOAA tide sta
+ tion Cohasset Harbor (8444762). Predicted only: no water level sensor he
+ re\, so the chance comes from the NOAA gauge at Boston. Check the Nation
+ al Weather Service water level forecast for Boston before you go: https:
+ //water.noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise app
+  for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-COHA-20271213@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271213T091900
+DTEND;TZID=America/New_York:20271213T111900
+SUMMARY:King tide near Cohasset Harbor (59% chance of flooding)
+DESCRIPTION:Predicted high tide 10.09 ft MLLW at 10:19 AM at NOAA tide st
+ ation Cohasset Harbor (8444762). Predicted only: no water level sensor h
+ ere\, so the chance comes from the NOAA gauge at Boston. Check the Natio
+ nal Weather Service water level forecast for Boston before you go: https
+ ://water.noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise ap
+ p for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-COHA-20271214@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271214T100600
+DTEND;TZID=America/New_York:20271214T120600
+SUMMARY:King tide near Cohasset Harbor (82% chance of flooding)
+DESCRIPTION:Predicted high tide 10.34 ft MLLW at 11:06 AM at NOAA tide st
+ ation Cohasset Harbor (8444762). Predicted only: no water level sensor h
+ ere\, so the chance comes from the NOAA gauge at Boston. Check the Natio
+ nal Weather Service water level forecast for Boston before you go: https
+ ://water.noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise ap
+ p for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-COHA-20271215@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271215T105700
+DTEND;TZID=America/New_York:20271215T125700
+SUMMARY:King tide near Cohasset Harbor (89% chance of flooding)
+DESCRIPTION:Predicted high tide 10.45 ft MLLW at 11:57 AM at NOAA tide st
+ ation Cohasset Harbor (8444762). Predicted only: no water level sensor h
+ ere\, so the chance comes from the NOAA gauge at Boston. Check the Natio
+ nal Weather Service water level forecast for Boston before you go: https
+ ://water.noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise ap
+ p for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-COHA-20271216@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271216T114900
+DTEND;TZID=America/New_York:20271216T134900
+SUMMARY:King tide near Cohasset Harbor (86% chance of flooding)
+DESCRIPTION:Predicted high tide 10.41 ft MLLW at 12:49 PM at NOAA tide st
+ ation Cohasset Harbor (8444762). Predicted only: no water level sensor h
+ ere\, so the chance comes from the NOAA gauge at Boston. Check the Natio
+ nal Weather Service water level forecast for Boston before you go: https
+ ://water.noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise ap
+ p for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-COHA-20271217@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271217T124200
+DTEND;TZID=America/New_York:20271217T144200
+SUMMARY:King tide near Cohasset Harbor (69% chance of flooding)
+DESCRIPTION:Predicted high tide 10.19 ft MLLW at 1:42 PM at NOAA tide sta
+ tion Cohasset Harbor (8444762). Predicted only: no water level sensor he
+ re\, so the chance comes from the NOAA gauge at Boston. Check the Nation
+ al Weather Service water level forecast for Boston before you go: https:
+ //water.noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise app
+  for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-COHA-20271218@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271218T133800
+DTEND;TZID=America/New_York:20271218T153800
+SUMMARY:Amplified tide near Cohasset Harbor (29% chance of flooding)
+DESCRIPTION:Predicted high tide 9.82 ft MLLW at 2:38 PM at NOAA tide stat
+ ion Cohasset Harbor (8444762). Predicted only: no water level sensor her
+ e\, so the chance comes from the NOAA gauge at Boston. Check the Nationa
+ l Weather Service water level forecast for Boston before you go: https:/
+ /water.noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise app 
+ for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

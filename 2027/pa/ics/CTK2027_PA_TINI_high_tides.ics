@@ -1,0 +1,1050 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//VIMS CCRM//Pennsylvania Tidal Flooding Calendar 2027//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:2027 high tides (PA) - Tinicum (Heinz Wildlife Refuge)
+X-WR-TIMEZONE:America/New_York
+REFRESH-INTERVAL;VALUE=DURATION:P7D
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:ctk2027-pa-TINI-20270122@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270122T114500
+DTEND;TZID=America/New_York:20270122T134500
+SUMMARY:Highest tides of the month near Tinicum (Heinz Wildlife Refuge) (
+ 8% chance of flooding)
+DESCRIPTION:Predicted high tide 6.03 ft MLLW at 12:45 PM at NOAA tide sta
+ tion Tinicum (Heinz Wildlife Refuge) (8542885). Predicted only: no water
+  level sensor here\, so the chance comes from the NOAA gauge at Philadel
+ phia (Penn's Landing). Check the National Weather Service water level fo
+ recast for Philadelphia (Penn's Landing) before you go: https://water.no
+ aa.gov/gauges/phbp1 . Map flooding with the Sea Level Rise app for Catch
+  the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-pa-TINI-20270123@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270123T123800
+DTEND;TZID=America/New_York:20270123T143800
+SUMMARY:Highest tides of the month near Tinicum (Heinz Wildlife Refuge) (
+ 8% chance of flooding)
+DESCRIPTION:Predicted high tide 6.03 ft MLLW at 1:38 PM at NOAA tide stat
+ ion Tinicum (Heinz Wildlife Refuge) (8542885). Predicted only: no water 
+ level sensor here\, so the chance comes from the NOAA gauge at Philadelp
+ hia (Penn's Landing). Check the National Weather Service water level for
+ ecast for Philadelphia (Penn's Landing) before you go: https://water.noa
+ a.gov/gauges/phbp1 . Map flooding with the Sea Level Rise app for Catch 
+ the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-pa-TINI-20270124@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270124T133000
+DTEND;TZID=America/New_York:20270124T153000
+SUMMARY:Highest tides of the month near Tinicum (Heinz Wildlife Refuge) (
+ 7% chance of flooding)
+DESCRIPTION:Predicted high tide 5.95 ft MLLW at 2:30 PM at NOAA tide stat
+ ion Tinicum (Heinz Wildlife Refuge) (8542885). Predicted only: no water 
+ level sensor here\, so the chance comes from the NOAA gauge at Philadelp
+ hia (Penn's Landing). Check the National Weather Service water level for
+ ecast for Philadelphia (Penn's Landing) before you go: https://water.noa
+ a.gov/gauges/phbp1 . Map flooding with the Sea Level Rise app for Catch 
+ the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-pa-TINI-20270219@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270219T103500
+DTEND;TZID=America/New_York:20270219T123500
+SUMMARY:Highest tides of the month near Tinicum (Heinz Wildlife Refuge) (
+ 6% chance of flooding)
+DESCRIPTION:Predicted high tide 5.93 ft MLLW at 11:35 AM at NOAA tide sta
+ tion Tinicum (Heinz Wildlife Refuge) (8542885). Predicted only: no water
+  level sensor here\, so the chance comes from the NOAA gauge at Philadel
+ phia (Penn's Landing). Check the National Weather Service water level fo
+ recast for Philadelphia (Penn's Landing) before you go: https://water.no
+ aa.gov/gauges/phbp1 . Map flooding with the Sea Level Rise app for Catch
+  the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-pa-TINI-20270220@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270220T112800
+DTEND;TZID=America/New_York:20270220T132800
+SUMMARY:Highest tides of the month near Tinicum (Heinz Wildlife Refuge) (
+ 8% chance of flooding)
+DESCRIPTION:Predicted high tide 6.02 ft MLLW at 12:28 PM at NOAA tide sta
+ tion Tinicum (Heinz Wildlife Refuge) (8542885). Predicted only: no water
+  level sensor here\, so the chance comes from the NOAA gauge at Philadel
+ phia (Penn's Landing). Check the National Weather Service water level fo
+ recast for Philadelphia (Penn's Landing) before you go: https://water.no
+ aa.gov/gauges/phbp1 . Map flooding with the Sea Level Rise app for Catch
+  the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-pa-TINI-20270221@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270221T121900
+DTEND;TZID=America/New_York:20270221T141900
+SUMMARY:Highest tides of the month near Tinicum (Heinz Wildlife Refuge) (
+ 8% chance of flooding)
+DESCRIPTION:Predicted high tide 6.01 ft MLLW at 1:19 PM at NOAA tide stat
+ ion Tinicum (Heinz Wildlife Refuge) (8542885). Predicted only: no water 
+ level sensor here\, so the chance comes from the NOAA gauge at Philadelp
+ hia (Penn's Landing). Check the National Weather Service water level for
+ ecast for Philadelphia (Penn's Landing) before you go: https://water.noa
+ a.gov/gauges/phbp1 . Map flooding with the Sea Level Rise app for Catch 
+ the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-pa-TINI-20270323@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270323T012200
+DTEND;TZID=America/New_York:20270323T032200
+SUMMARY:Highest tides of the month near Tinicum (Heinz Wildlife Refuge) (
+ 14% chance of flooding)
+DESCRIPTION:Predicted high tide 6.22 ft MLLW at 2:22 AM at NOAA tide stat
+ ion Tinicum (Heinz Wildlife Refuge) (8542885). Predicted only: no water 
+ level sensor here\, so the chance comes from the NOAA gauge at Philadelp
+ hia (Penn's Landing). Check the National Weather Service water level for
+ ecast for Philadelphia (Penn's Landing) before you go: https://water.noa
+ a.gov/gauges/phbp1 . Map flooding with the Sea Level Rise app for Catch 
+ the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-pa-TINI-20270324@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270324T020700
+DTEND;TZID=America/New_York:20270324T040700
+SUMMARY:Highest tides of the month near Tinicum (Heinz Wildlife Refuge) (
+ 17% chance of flooding)
+DESCRIPTION:Predicted high tide 6.27 ft MLLW at 3:07 AM at NOAA tide stat
+ ion Tinicum (Heinz Wildlife Refuge) (8542885). Predicted only: no water 
+ level sensor here\, so the chance comes from the NOAA gauge at Philadelp
+ hia (Penn's Landing). Check the National Weather Service water level for
+ ecast for Philadelphia (Penn's Landing) before you go: https://water.noa
+ a.gov/gauges/phbp1 . Map flooding with the Sea Level Rise app for Catch 
+ the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-pa-TINI-20270325@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270325T025100
+DTEND;TZID=America/New_York:20270325T045100
+SUMMARY:Highest tides of the month near Tinicum (Heinz Wildlife Refuge) (
+ 16% chance of flooding)
+DESCRIPTION:Predicted high tide 6.25 ft MLLW at 3:51 AM at NOAA tide stat
+ ion Tinicum (Heinz Wildlife Refuge) (8542885). Predicted only: no water 
+ level sensor here\, so the chance comes from the NOAA gauge at Philadelp
+ hia (Penn's Landing). Check the National Weather Service water level for
+ ecast for Philadelphia (Penn's Landing) before you go: https://water.noa
+ a.gov/gauges/phbp1 . Map flooding with the Sea Level Rise app for Catch 
+ the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-pa-TINI-20270420@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270420T001100
+DTEND;TZID=America/New_York:20270420T021100
+SUMMARY:Amplified tide near Tinicum (Heinz Wildlife Refuge) (32% chance o
+ f flooding)
+DESCRIPTION:Predicted high tide 6.51 ft MLLW at 1:11 AM at NOAA tide stat
+ ion Tinicum (Heinz Wildlife Refuge) (8542885). Predicted only: no water 
+ level sensor here\, so the chance comes from the NOAA gauge at Philadelp
+ hia (Penn's Landing). Check the National Weather Service water level for
+ ecast for Philadelphia (Penn's Landing) before you go: https://water.noa
+ a.gov/gauges/phbp1 . Map flooding with the Sea Level Rise app for Catch 
+ the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-pa-TINI-20270421@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270421T005600
+DTEND;TZID=America/New_York:20270421T025600
+SUMMARY:Amplified tide near Tinicum (Heinz Wildlife Refuge) (39% chance o
+ f flooding)
+DESCRIPTION:Predicted high tide 6.58 ft MLLW at 1:56 AM at NOAA tide stat
+ ion Tinicum (Heinz Wildlife Refuge) (8542885). Predicted only: no water 
+ level sensor here\, so the chance comes from the NOAA gauge at Philadelp
+ hia (Penn's Landing). Check the National Weather Service water level for
+ ecast for Philadelphia (Penn's Landing) before you go: https://water.noa
+ a.gov/gauges/phbp1 . Map flooding with the Sea Level Rise app for Catch 
+ the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-pa-TINI-20270422@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270422T013900
+DTEND;TZID=America/New_York:20270422T033900
+SUMMARY:Amplified tide near Tinicum (Heinz Wildlife Refuge) (37% chance o
+ f flooding)
+DESCRIPTION:Predicted high tide 6.56 ft MLLW at 2:39 AM at NOAA tide stat
+ ion Tinicum (Heinz Wildlife Refuge) (8542885). Predicted only: no water 
+ level sensor here\, so the chance comes from the NOAA gauge at Philadelp
+ hia (Penn's Landing). Check the National Weather Service water level for
+ ecast for Philadelphia (Penn's Landing) before you go: https://water.noa
+ a.gov/gauges/phbp1 . Map flooding with the Sea Level Rise app for Catch 
+ the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-pa-TINI-20270423@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270423T022100
+DTEND;TZID=America/New_York:20270423T042100
+SUMMARY:Amplified tide near Tinicum (Heinz Wildlife Refuge) (30% chance o
+ f flooding)
+DESCRIPTION:Predicted high tide 6.47 ft MLLW at 3:21 AM at NOAA tide stat
+ ion Tinicum (Heinz Wildlife Refuge) (8542885). Predicted only: no water 
+ level sensor here\, so the chance comes from the NOAA gauge at Philadelp
+ hia (Penn's Landing). Check the National Weather Service water level for
+ ecast for Philadelphia (Penn's Landing) before you go: https://water.noa
+ a.gov/gauges/phbp1 . Map flooding with the Sea Level Rise app for Catch 
+ the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-pa-TINI-20270507@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270507T011100
+DTEND;TZID=America/New_York:20270507T031100
+SUMMARY:Amplified tide near Tinicum (Heinz Wildlife Refuge) (31% chance o
+ f flooding)
+DESCRIPTION:Predicted high tide 6.49 ft MLLW at 2:11 AM at NOAA tide stat
+ ion Tinicum (Heinz Wildlife Refuge) (8542885). Predicted only: no water 
+ level sensor here\, so the chance comes from the NOAA gauge at Philadelp
+ hia (Penn's Landing). Check the National Weather Service water level for
+ ecast for Philadelphia (Penn's Landing) before you go: https://water.noa
+ a.gov/gauges/phbp1 . Map flooding with the Sea Level Rise app for Catch 
+ the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-pa-TINI-20270508@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270508T015500
+DTEND;TZID=America/New_York:20270508T035500
+SUMMARY:Amplified tide near Tinicum (Heinz Wildlife Refuge) (33% chance o
+ f flooding)
+DESCRIPTION:Predicted high tide 6.51 ft MLLW at 2:55 AM at NOAA tide stat
+ ion Tinicum (Heinz Wildlife Refuge) (8542885). Predicted only: no water 
+ level sensor here\, so the chance comes from the NOAA gauge at Philadelp
+ hia (Penn's Landing). Check the National Weather Service water level for
+ ecast for Philadelphia (Penn's Landing) before you go: https://water.noa
+ a.gov/gauges/phbp1 . Map flooding with the Sea Level Rise app for Catch 
+ the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-pa-TINI-20270509@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270509T024400
+DTEND;TZID=America/New_York:20270509T044400
+SUMMARY:Amplified tide near Tinicum (Heinz Wildlife Refuge) (30% chance o
+ f flooding)
+DESCRIPTION:Predicted high tide 6.47 ft MLLW at 3:44 AM at NOAA tide stat
+ ion Tinicum (Heinz Wildlife Refuge) (8542885). Predicted only: no water 
+ level sensor here\, so the chance comes from the NOAA gauge at Philadelp
+ hia (Penn's Landing). Check the National Weather Service water level for
+ ecast for Philadelphia (Penn's Landing) before you go: https://water.noa
+ a.gov/gauges/phbp1 . Map flooding with the Sea Level Rise app for Catch 
+ the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-pa-TINI-20270518@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270517T230100
+DTEND;TZID=America/New_York:20270518T010100
+SUMMARY:Amplified tide near Tinicum (Heinz Wildlife Refuge) (39% chance o
+ f flooding)
+DESCRIPTION:Predicted high tide 6.58 ft MLLW at 12:01 AM at NOAA tide sta
+ tion Tinicum (Heinz Wildlife Refuge) (8542885). Predicted only: no water
+  level sensor here\, so the chance comes from the NOAA gauge at Philadel
+ phia (Penn's Landing). Check the National Weather Service water level fo
+ recast for Philadelphia (Penn's Landing) before you go: https://water.no
+ aa.gov/gauges/phbp1 . Map flooding with the Sea Level Rise app for Catch
+  the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-pa-TINI-20270519@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270518T234700
+DTEND;TZID=America/New_York:20270519T014700
+SUMMARY:Amplified tide near Tinicum (Heinz Wildlife Refuge) (47% chance o
+ f flooding)
+DESCRIPTION:Predicted high tide 6.67 ft MLLW at 12:47 AM at NOAA tide sta
+ tion Tinicum (Heinz Wildlife Refuge) (8542885). Predicted only: no water
+  level sensor here\, so the chance comes from the NOAA gauge at Philadel
+ phia (Penn's Landing). Check the National Weather Service water level fo
+ recast for Philadelphia (Penn's Landing) before you go: https://water.no
+ aa.gov/gauges/phbp1 . Map flooding with the Sea Level Rise app for Catch
+  the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-pa-TINI-20270520@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270520T003000
+DTEND;TZID=America/New_York:20270520T023000
+SUMMARY:Amplified tide near Tinicum (Heinz Wildlife Refuge) (47% chance o
+ f flooding)
+DESCRIPTION:Predicted high tide 6.67 ft MLLW at 1:30 AM at NOAA tide stat
+ ion Tinicum (Heinz Wildlife Refuge) (8542885). Predicted only: no water 
+ level sensor here\, so the chance comes from the NOAA gauge at Philadelp
+ hia (Penn's Landing). Check the National Weather Service water level for
+ ecast for Philadelphia (Penn's Landing) before you go: https://water.noa
+ a.gov/gauges/phbp1 . Map flooding with the Sea Level Rise app for Catch 
+ the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-pa-TINI-20270521@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270521T011300
+DTEND;TZID=America/New_York:20270521T031300
+SUMMARY:Amplified tide near Tinicum (Heinz Wildlife Refuge) (39% chance o
+ f flooding)
+DESCRIPTION:Predicted high tide 6.59 ft MLLW at 2:13 AM at NOAA tide stat
+ ion Tinicum (Heinz Wildlife Refuge) (8542885). Predicted only: no water 
+ level sensor here\, so the chance comes from the NOAA gauge at Philadelp
+ hia (Penn's Landing). Check the National Weather Service water level for
+ ecast for Philadelphia (Penn's Landing) before you go: https://water.noa
+ a.gov/gauges/phbp1 . Map flooding with the Sea Level Rise app for Catch 
+ the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-pa-TINI-20270522@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270522T015400
+DTEND;TZID=America/New_York:20270522T035400
+SUMMARY:Amplified tide near Tinicum (Heinz Wildlife Refuge) (30% chance o
+ f flooding)
+DESCRIPTION:Predicted high tide 6.47 ft MLLW at 2:54 AM at NOAA tide stat
+ ion Tinicum (Heinz Wildlife Refuge) (8542885). Predicted only: no water 
+ level sensor here\, so the chance comes from the NOAA gauge at Philadelp
+ hia (Penn's Landing). Check the National Weather Service water level for
+ ecast for Philadelphia (Penn's Landing) before you go: https://water.noa
+ a.gov/gauges/phbp1 . Map flooding with the Sea Level Rise app for Catch 
+ the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-pa-TINI-20270604@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270604T000200
+DTEND;TZID=America/New_York:20270604T020200
+SUMMARY:Amplified tide near Tinicum (Heinz Wildlife Refuge) (38% chance o
+ f flooding)
+DESCRIPTION:Predicted high tide 6.58 ft MLLW at 1:02 AM at NOAA tide stat
+ ion Tinicum (Heinz Wildlife Refuge) (8542885). Predicted only: no water 
+ level sensor here\, so the chance comes from the NOAA gauge at Philadelp
+ hia (Penn's Landing). Check the National Weather Service water level for
+ ecast for Philadelphia (Penn's Landing) before you go: https://water.noa
+ a.gov/gauges/phbp1 . Map flooding with the Sea Level Rise app for Catch 
+ the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-pa-TINI-20270605@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270605T004900
+DTEND;TZID=America/New_York:20270605T024900
+SUMMARY:Amplified tide near Tinicum (Heinz Wildlife Refuge) (44% chance o
+ f flooding)
+DESCRIPTION:Predicted high tide 6.64 ft MLLW at 1:49 AM at NOAA tide stat
+ ion Tinicum (Heinz Wildlife Refuge) (8542885). Predicted only: no water 
+ level sensor here\, so the chance comes from the NOAA gauge at Philadelp
+ hia (Penn's Landing). Check the National Weather Service water level for
+ ecast for Philadelphia (Penn's Landing) before you go: https://water.noa
+ a.gov/gauges/phbp1 . Map flooding with the Sea Level Rise app for Catch 
+ the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-pa-TINI-20270606@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270606T013900
+DTEND;TZID=America/New_York:20270606T033900
+SUMMARY:Amplified tide near Tinicum (Heinz Wildlife Refuge) (44% chance o
+ f flooding)
+DESCRIPTION:Predicted high tide 6.64 ft MLLW at 2:39 AM at NOAA tide stat
+ ion Tinicum (Heinz Wildlife Refuge) (8542885). Predicted only: no water 
+ level sensor here\, so the chance comes from the NOAA gauge at Philadelp
+ hia (Penn's Landing). Check the National Weather Service water level for
+ ecast for Philadelphia (Penn's Landing) before you go: https://water.noa
+ a.gov/gauges/phbp1 . Map flooding with the Sea Level Rise app for Catch 
+ the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-pa-TINI-20270607@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270607T023200
+DTEND;TZID=America/New_York:20270607T043200
+SUMMARY:Amplified tide near Tinicum (Heinz Wildlife Refuge) (39% chance o
+ f flooding)
+DESCRIPTION:Predicted high tide 6.58 ft MLLW at 3:32 AM at NOAA tide stat
+ ion Tinicum (Heinz Wildlife Refuge) (8542885). Predicted only: no water 
+ level sensor here\, so the chance comes from the NOAA gauge at Philadelp
+ hia (Penn's Landing). Check the National Weather Service water level for
+ ecast for Philadelphia (Penn's Landing) before you go: https://water.noa
+ a.gov/gauges/phbp1 . Map flooding with the Sea Level Rise app for Catch 
+ the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-pa-TINI-20270608@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270608T032800
+DTEND;TZID=America/New_York:20270608T052800
+SUMMARY:Amplified tide near Tinicum (Heinz Wildlife Refuge) (30% chance o
+ f flooding)
+DESCRIPTION:Predicted high tide 6.47 ft MLLW at 4:28 AM at NOAA tide stat
+ ion Tinicum (Heinz Wildlife Refuge) (8542885). Predicted only: no water 
+ level sensor here\, so the chance comes from the NOAA gauge at Philadelp
+ hia (Penn's Landing). Check the National Weather Service water level for
+ ecast for Philadelphia (Penn's Landing) before you go: https://water.noa
+ a.gov/gauges/phbp1 . Map flooding with the Sea Level Rise app for Catch 
+ the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-pa-TINI-20270614@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270614T214800
+DTEND;TZID=America/New_York:20270614T234800
+SUMMARY:Amplified tide near Tinicum (Heinz Wildlife Refuge) (30% chance o
+ f flooding)
+DESCRIPTION:Predicted high tide 6.47 ft MLLW at 10:48 PM at NOAA tide sta
+ tion Tinicum (Heinz Wildlife Refuge) (8542885). Predicted only: no water
+  level sensor here\, so the chance comes from the NOAA gauge at Philadel
+ phia (Penn's Landing). Check the National Weather Service water level fo
+ recast for Philadelphia (Penn's Landing) before you go: https://water.no
+ aa.gov/gauges/phbp1 . Map flooding with the Sea Level Rise app for Catch
+  the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-pa-TINI-20270615@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270615T223600
+DTEND;TZID=America/New_York:20270616T003600
+SUMMARY:Amplified tide near Tinicum (Heinz Wildlife Refuge) (37% chance o
+ f flooding)
+DESCRIPTION:Predicted high tide 6.57 ft MLLW at 11:36 PM at NOAA tide sta
+ tion Tinicum (Heinz Wildlife Refuge) (8542885). Predicted only: no water
+  level sensor here\, so the chance comes from the NOAA gauge at Philadel
+ phia (Penn's Landing). Check the National Weather Service water level fo
+ recast for Philadelphia (Penn's Landing) before you go: https://water.no
+ aa.gov/gauges/phbp1 . Map flooding with the Sea Level Rise app for Catch
+  the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-pa-TINI-20270617@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270616T232200
+DTEND;TZID=America/New_York:20270617T012200
+SUMMARY:Amplified tide near Tinicum (Heinz Wildlife Refuge) (39% chance o
+ f flooding)
+DESCRIPTION:Predicted high tide 6.59 ft MLLW at 12:22 AM at NOAA tide sta
+ tion Tinicum (Heinz Wildlife Refuge) (8542885). Predicted only: no water
+  level sensor here\, so the chance comes from the NOAA gauge at Philadel
+ phia (Penn's Landing). Check the National Weather Service water level fo
+ recast for Philadelphia (Penn's Landing) before you go: https://water.no
+ aa.gov/gauges/phbp1 . Map flooding with the Sea Level Rise app for Catch
+  the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-pa-TINI-20270618@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270618T000600
+DTEND;TZID=America/New_York:20270618T020600
+SUMMARY:Amplified tide near Tinicum (Heinz Wildlife Refuge) (36% chance o
+ f flooding)
+DESCRIPTION:Predicted high tide 6.55 ft MLLW at 1:06 AM at NOAA tide stat
+ ion Tinicum (Heinz Wildlife Refuge) (8542885). Predicted only: no water 
+ level sensor here\, so the chance comes from the NOAA gauge at Philadelp
+ hia (Penn's Landing). Check the National Weather Service water level for
+ ecast for Philadelphia (Penn's Landing) before you go: https://water.noa
+ a.gov/gauges/phbp1 . Map flooding with the Sea Level Rise app for Catch 
+ the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-pa-TINI-20270619@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270619T004900
+DTEND;TZID=America/New_York:20270619T024900
+SUMMARY:Amplified tide near Tinicum (Heinz Wildlife Refuge) (29% chance o
+ f flooding)
+DESCRIPTION:Predicted high tide 6.46 ft MLLW at 1:49 AM at NOAA tide stat
+ ion Tinicum (Heinz Wildlife Refuge) (8542885). Predicted only: no water 
+ level sensor here\, so the chance comes from the NOAA gauge at Philadelp
+ hia (Penn's Landing). Check the National Weather Service water level for
+ ecast for Philadelphia (Penn's Landing) before you go: https://water.noa
+ a.gov/gauges/phbp1 . Map flooding with the Sea Level Rise app for Catch 
+ the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-pa-TINI-20270701@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270701T224600
+DTEND;TZID=America/New_York:20270702T004600
+SUMMARY:Amplified tide near Tinicum (Heinz Wildlife Refuge) (30% chance o
+ f flooding)
+DESCRIPTION:Predicted high tide 6.48 ft MLLW at 11:46 PM at NOAA tide sta
+ tion Tinicum (Heinz Wildlife Refuge) (8542885). Predicted only: no water
+  level sensor here\, so the chance comes from the NOAA gauge at Philadel
+ phia (Penn's Landing). Check the National Weather Service water level fo
+ recast for Philadelphia (Penn's Landing) before you go: https://water.no
+ aa.gov/gauges/phbp1 . Map flooding with the Sea Level Rise app for Catch
+  the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-pa-TINI-20270703@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270702T233900
+DTEND;TZID=America/New_York:20270703T013900
+SUMMARY:Amplified tide near Tinicum (Heinz Wildlife Refuge) (41% chance o
+ f flooding)
+DESCRIPTION:Predicted high tide 6.61 ft MLLW at 12:39 AM at NOAA tide sta
+ tion Tinicum (Heinz Wildlife Refuge) (8542885). Predicted only: no water
+  level sensor here\, so the chance comes from the NOAA gauge at Philadel
+ phia (Penn's Landing). Check the National Weather Service water level fo
+ recast for Philadelphia (Penn's Landing) before you go: https://water.no
+ aa.gov/gauges/phbp1 . Map flooding with the Sea Level Rise app for Catch
+  the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-pa-TINI-20270704@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270704T003200
+DTEND;TZID=America/New_York:20270704T023200
+SUMMARY:Amplified tide near Tinicum (Heinz Wildlife Refuge) (48% chance o
+ f flooding)
+DESCRIPTION:Predicted high tide 6.68 ft MLLW at 1:32 AM at NOAA tide stat
+ ion Tinicum (Heinz Wildlife Refuge) (8542885). Predicted only: no water 
+ level sensor here\, so the chance comes from the NOAA gauge at Philadelp
+ hia (Penn's Landing). Check the National Weather Service water level for
+ ecast for Philadelphia (Penn's Landing) before you go: https://water.noa
+ a.gov/gauges/phbp1 . Map flooding with the Sea Level Rise app for Catch 
+ the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-pa-TINI-20270705@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270705T012500
+DTEND;TZID=America/New_York:20270705T032500
+SUMMARY:Amplified tide near Tinicum (Heinz Wildlife Refuge) (49% chance o
+ f flooding)
+DESCRIPTION:Predicted high tide 6.70 ft MLLW at 2:25 AM at NOAA tide stat
+ ion Tinicum (Heinz Wildlife Refuge) (8542885). Predicted only: no water 
+ level sensor here\, so the chance comes from the NOAA gauge at Philadelp
+ hia (Penn's Landing). Check the National Weather Service water level for
+ ecast for Philadelphia (Penn's Landing) before you go: https://water.noa
+ a.gov/gauges/phbp1 . Map flooding with the Sea Level Rise app for Catch 
+ the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-pa-TINI-20270706@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270706T021900
+DTEND;TZID=America/New_York:20270706T041900
+SUMMARY:Amplified tide near Tinicum (Heinz Wildlife Refuge) (44% chance o
+ f flooding)
+DESCRIPTION:Predicted high tide 6.64 ft MLLW at 3:19 AM at NOAA tide stat
+ ion Tinicum (Heinz Wildlife Refuge) (8542885). Predicted only: no water 
+ level sensor here\, so the chance comes from the NOAA gauge at Philadelp
+ hia (Penn's Landing). Check the National Weather Service water level for
+ ecast for Philadelphia (Penn's Landing) before you go: https://water.noa
+ a.gov/gauges/phbp1 . Map flooding with the Sea Level Rise app for Catch 
+ the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-pa-TINI-20270707@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270707T031300
+DTEND;TZID=America/New_York:20270707T051300
+SUMMARY:Amplified tide near Tinicum (Heinz Wildlife Refuge) (33% chance o
+ f flooding)
+DESCRIPTION:Predicted high tide 6.52 ft MLLW at 4:13 AM at NOAA tide stat
+ ion Tinicum (Heinz Wildlife Refuge) (8542885). Predicted only: no water 
+ level sensor here\, so the chance comes from the NOAA gauge at Philadelp
+ hia (Penn's Landing). Check the National Weather Service water level for
+ ecast for Philadelphia (Penn's Landing) before you go: https://water.noa
+ a.gov/gauges/phbp1 . Map flooding with the Sea Level Rise app for Catch 
+ the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-pa-TINI-20270730@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270730T222400
+DTEND;TZID=America/New_York:20270731T002400
+SUMMARY:Amplified tide near Tinicum (Heinz Wildlife Refuge) (29% chance o
+ f flooding)
+DESCRIPTION:Predicted high tide 6.46 ft MLLW at 11:24 PM at NOAA tide sta
+ tion Tinicum (Heinz Wildlife Refuge) (8542885). Predicted only: no water
+  level sensor here\, so the chance comes from the NOAA gauge at Philadel
+ phia (Penn's Landing). Check the National Weather Service water level fo
+ recast for Philadelphia (Penn's Landing) before you go: https://water.no
+ aa.gov/gauges/phbp1 . Map flooding with the Sea Level Rise app for Catch
+  the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-pa-TINI-20270801@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270731T232100
+DTEND;TZID=America/New_York:20270801T012100
+SUMMARY:Amplified tide near Tinicum (Heinz Wildlife Refuge) (41% chance o
+ f flooding)
+DESCRIPTION:Predicted high tide 6.61 ft MLLW at 12:21 AM at NOAA tide sta
+ tion Tinicum (Heinz Wildlife Refuge) (8542885). Predicted only: no water
+  level sensor here\, so the chance comes from the NOAA gauge at Philadel
+ phia (Penn's Landing). Check the National Weather Service water level fo
+ recast for Philadelphia (Penn's Landing) before you go: https://water.no
+ aa.gov/gauges/phbp1 . Map flooding with the Sea Level Rise app for Catch
+  the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-pa-TINI-20270802@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270802T001500
+DTEND;TZID=America/New_York:20270802T021500
+SUMMARY:King tide near Tinicum (Heinz Wildlife Refuge) (50% chance of flo
+ oding)
+DESCRIPTION:Predicted high tide 6.71 ft MLLW at 1:15 AM at NOAA tide stat
+ ion Tinicum (Heinz Wildlife Refuge) (8542885). Predicted only: no water 
+ level sensor here\, so the chance comes from the NOAA gauge at Philadelp
+ hia (Penn's Landing). Check the National Weather Service water level for
+ ecast for Philadelphia (Penn's Landing) before you go: https://water.noa
+ a.gov/gauges/phbp1 . Map flooding with the Sea Level Rise app for Catch 
+ the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-pa-TINI-20270803@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270803T010900
+DTEND;TZID=America/New_York:20270803T030900
+SUMMARY:King tide near Tinicum (Heinz Wildlife Refuge) (51% chance of flo
+ oding)
+DESCRIPTION:Predicted high tide 6.73 ft MLLW at 2:09 AM at NOAA tide stat
+ ion Tinicum (Heinz Wildlife Refuge) (8542885). Predicted only: no water 
+ level sensor here\, so the chance comes from the NOAA gauge at Philadelp
+ hia (Penn's Landing). Check the National Weather Service water level for
+ ecast for Philadelphia (Penn's Landing) before you go: https://water.noa
+ a.gov/gauges/phbp1 . Map flooding with the Sea Level Rise app for Catch 
+ the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-pa-TINI-20270804@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270804T020100
+DTEND;TZID=America/New_York:20270804T040100
+SUMMARY:Amplified tide near Tinicum (Heinz Wildlife Refuge) (46% chance o
+ f flooding)
+DESCRIPTION:Predicted high tide 6.66 ft MLLW at 3:01 AM at NOAA tide stat
+ ion Tinicum (Heinz Wildlife Refuge) (8542885). Predicted only: no water 
+ level sensor here\, so the chance comes from the NOAA gauge at Philadelp
+ hia (Penn's Landing). Check the National Weather Service water level for
+ ecast for Philadelphia (Penn's Landing) before you go: https://water.noa
+ a.gov/gauges/phbp1 . Map flooding with the Sea Level Rise app for Catch 
+ the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-pa-TINI-20270805@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270805T025400
+DTEND;TZID=America/New_York:20270805T045400
+SUMMARY:Amplified tide near Tinicum (Heinz Wildlife Refuge) (32% chance o
+ f flooding)
+DESCRIPTION:Predicted high tide 6.50 ft MLLW at 3:54 AM at NOAA tide stat
+ ion Tinicum (Heinz Wildlife Refuge) (8542885). Predicted only: no water 
+ level sensor here\, so the chance comes from the NOAA gauge at Philadelp
+ hia (Penn's Landing). Check the National Weather Service water level for
+ ecast for Philadelphia (Penn's Landing) before you go: https://water.noa
+ a.gov/gauges/phbp1 . Map flooding with the Sea Level Rise app for Catch 
+ the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-pa-TINI-20270830@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270829T230400
+DTEND;TZID=America/New_York:20270830T010400
+SUMMARY:Amplified tide near Tinicum (Heinz Wildlife Refuge) (40% chance o
+ f flooding)
+DESCRIPTION:Predicted high tide 6.59 ft MLLW at 12:04 AM at NOAA tide sta
+ tion Tinicum (Heinz Wildlife Refuge) (8542885). Predicted only: no water
+  level sensor here\, so the chance comes from the NOAA gauge at Philadel
+ phia (Penn's Landing). Check the National Weather Service water level fo
+ recast for Philadelphia (Penn's Landing) before you go: https://water.no
+ aa.gov/gauges/phbp1 . Map flooding with the Sea Level Rise app for Catch
+  the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-pa-TINI-20270831@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270830T235800
+DTEND;TZID=America/New_York:20270831T015800
+SUMMARY:Amplified tide near Tinicum (Heinz Wildlife Refuge) (48% chance o
+ f flooding)
+DESCRIPTION:Predicted high tide 6.69 ft MLLW at 12:58 AM at NOAA tide sta
+ tion Tinicum (Heinz Wildlife Refuge) (8542885). Predicted only: no water
+  level sensor here\, so the chance comes from the NOAA gauge at Philadel
+ phia (Penn's Landing). Check the National Weather Service water level fo
+ recast for Philadelphia (Penn's Landing) before you go: https://water.no
+ aa.gov/gauges/phbp1 . Map flooding with the Sea Level Rise app for Catch
+  the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-pa-TINI-20270901@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270901T005000
+DTEND;TZID=America/New_York:20270901T025000
+SUMMARY:Amplified tide near Tinicum (Heinz Wildlife Refuge) (48% chance o
+ f flooding)
+DESCRIPTION:Predicted high tide 6.68 ft MLLW at 1:50 AM at NOAA tide stat
+ ion Tinicum (Heinz Wildlife Refuge) (8542885). Predicted only: no water 
+ level sensor here\, so the chance comes from the NOAA gauge at Philadelp
+ hia (Penn's Landing). Check the National Weather Service water level for
+ ecast for Philadelphia (Penn's Landing) before you go: https://water.noa
+ a.gov/gauges/phbp1 . Map flooding with the Sea Level Rise app for Catch 
+ the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-pa-TINI-20270902@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270902T014000
+DTEND;TZID=America/New_York:20270902T034000
+SUMMARY:Amplified tide near Tinicum (Heinz Wildlife Refuge) (38% chance o
+ f flooding)
+DESCRIPTION:Predicted high tide 6.58 ft MLLW at 2:40 AM at NOAA tide stat
+ ion Tinicum (Heinz Wildlife Refuge) (8542885). Predicted only: no water 
+ level sensor here\, so the chance comes from the NOAA gauge at Philadelp
+ hia (Penn's Landing). Check the National Weather Service water level for
+ ecast for Philadelphia (Penn's Landing) before you go: https://water.noa
+ a.gov/gauges/phbp1 . Map flooding with the Sea Level Rise app for Catch 
+ the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-pa-TINI-20270903@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270903T145900
+DTEND;TZID=America/New_York:20270903T165900
+SUMMARY:Amplified tide near Tinicum (Heinz Wildlife Refuge) (31% chance o
+ f flooding)
+DESCRIPTION:Predicted high tide 6.49 ft MLLW at 3:59 PM at NOAA tide stat
+ ion Tinicum (Heinz Wildlife Refuge) (8542885). Predicted only: no water 
+ level sensor here\, so the chance comes from the NOAA gauge at Philadelp
+ hia (Penn's Landing). Check the National Weather Service water level for
+ ecast for Philadelphia (Penn's Landing) before you go: https://water.noa
+ a.gov/gauges/phbp1 . Map flooding with the Sea Level Rise app for Catch 
+ the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-pa-TINI-20270904@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270904T154800
+DTEND;TZID=America/New_York:20270904T174800
+SUMMARY:Amplified tide near Tinicum (Heinz Wildlife Refuge) (31% chance o
+ f flooding)
+DESCRIPTION:Predicted high tide 6.49 ft MLLW at 4:48 PM at NOAA tide stat
+ ion Tinicum (Heinz Wildlife Refuge) (8542885). Predicted only: no water 
+ level sensor here\, so the chance comes from the NOAA gauge at Philadelp
+ hia (Penn's Landing). Check the National Weather Service water level for
+ ecast for Philadelphia (Penn's Landing) before you go: https://water.noa
+ a.gov/gauges/phbp1 . Map flooding with the Sea Level Rise app for Catch 
+ the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-pa-TINI-20270929@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270929T120800
+DTEND;TZID=America/New_York:20270929T140800
+SUMMARY:Amplified tide near Tinicum (Heinz Wildlife Refuge) (31% chance o
+ f flooding)
+DESCRIPTION:Predicted high tide 6.43 ft MLLW at 1:08 PM at NOAA tide stat
+ ion Tinicum (Heinz Wildlife Refuge) (8542885). Predicted only: no water 
+ level sensor here\, so the chance comes from the NOAA gauge at Philadelp
+ hia (Penn's Landing). Check the National Weather Service water level for
+ ecast for Philadelphia (Penn's Landing) before you go: https://water.noa
+ a.gov/gauges/phbp1 . Map flooding with the Sea Level Rise app for Catch 
+ the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-pa-TINI-20270930@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270930T125600
+DTEND;TZID=America/New_York:20270930T145600
+SUMMARY:Amplified tide near Tinicum (Heinz Wildlife Refuge) (41% chance o
+ f flooding)
+DESCRIPTION:Predicted high tide 6.61 ft MLLW at 1:56 PM at NOAA tide stat
+ ion Tinicum (Heinz Wildlife Refuge) (8542885). Predicted only: no water 
+ level sensor here\, so the chance comes from the NOAA gauge at Philadelp
+ hia (Penn's Landing). Check the National Weather Service water level for
+ ecast for Philadelphia (Penn's Landing) before you go: https://water.noa
+ a.gov/gauges/phbp1 . Map flooding with the Sea Level Rise app for Catch 
+ the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-pa-TINI-20271001@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271001T134300
+DTEND;TZID=America/New_York:20271001T154300
+SUMMARY:Amplified tide near Tinicum (Heinz Wildlife Refuge) (48% chance o
+ f flooding)
+DESCRIPTION:Predicted high tide 6.68 ft MLLW at 2:43 PM at NOAA tide stat
+ ion Tinicum (Heinz Wildlife Refuge) (8542885). Predicted only: no water 
+ level sensor here\, so the chance comes from the NOAA gauge at Philadelp
+ hia (Penn's Landing). Check the National Weather Service water level for
+ ecast for Philadelphia (Penn's Landing) before you go: https://water.noa
+ a.gov/gauges/phbp1 . Map flooding with the Sea Level Rise app for Catch 
+ the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-pa-TINI-20271002@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271002T142900
+DTEND;TZID=America/New_York:20271002T162900
+SUMMARY:Amplified tide near Tinicum (Heinz Wildlife Refuge) (46% chance o
+ f flooding)
+DESCRIPTION:Predicted high tide 6.66 ft MLLW at 3:29 PM at NOAA tide stat
+ ion Tinicum (Heinz Wildlife Refuge) (8542885). Predicted only: no water 
+ level sensor here\, so the chance comes from the NOAA gauge at Philadelp
+ hia (Penn's Landing). Check the National Weather Service water level for
+ ecast for Philadelphia (Penn's Landing) before you go: https://water.noa
+ a.gov/gauges/phbp1 . Map flooding with the Sea Level Rise app for Catch 
+ the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-pa-TINI-20271003@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271003T151600
+DTEND;TZID=America/New_York:20271003T171600
+SUMMARY:Amplified tide near Tinicum (Heinz Wildlife Refuge) (37% chance o
+ f flooding)
+DESCRIPTION:Predicted high tide 6.56 ft MLLW at 4:16 PM at NOAA tide stat
+ ion Tinicum (Heinz Wildlife Refuge) (8542885). Predicted only: no water 
+ level sensor here\, so the chance comes from the NOAA gauge at Philadelp
+ hia (Penn's Landing). Check the National Weather Service water level for
+ ecast for Philadelphia (Penn's Landing) before you go: https://water.noa
+ a.gov/gauges/phbp1 . Map flooding with the Sea Level Rise app for Catch 
+ the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-pa-TINI-20271028@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271028T114600
+DTEND;TZID=America/New_York:20271028T134600
+SUMMARY:Amplified tide near Tinicum (Heinz Wildlife Refuge) (35% chance o
+ f flooding)
+DESCRIPTION:Predicted high tide 6.54 ft MLLW at 12:46 PM at NOAA tide sta
+ tion Tinicum (Heinz Wildlife Refuge) (8542885). Predicted only: no water
+  level sensor here\, so the chance comes from the NOAA gauge at Philadel
+ phia (Penn's Landing). Check the National Weather Service water level fo
+ recast for Philadelphia (Penn's Landing) before you go: https://water.no
+ aa.gov/gauges/phbp1 . Map flooding with the Sea Level Rise app for Catch
+  the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-pa-TINI-20271029@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271029T123200
+DTEND;TZID=America/New_York:20271029T143200
+SUMMARY:Amplified tide near Tinicum (Heinz Wildlife Refuge) (43% chance o
+ f flooding)
+DESCRIPTION:Predicted high tide 6.64 ft MLLW at 1:32 PM at NOAA tide stat
+ ion Tinicum (Heinz Wildlife Refuge) (8542885). Predicted only: no water 
+ level sensor here\, so the chance comes from the NOAA gauge at Philadelp
+ hia (Penn's Landing). Check the National Weather Service water level for
+ ecast for Philadelphia (Penn's Landing) before you go: https://water.noa
+ a.gov/gauges/phbp1 . Map flooding with the Sea Level Rise app for Catch 
+ the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-pa-TINI-20271030@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271030T131700
+DTEND;TZID=America/New_York:20271030T151700
+SUMMARY:Amplified tide near Tinicum (Heinz Wildlife Refuge) (42% chance o
+ f flooding)
+DESCRIPTION:Predicted high tide 6.63 ft MLLW at 2:17 PM at NOAA tide stat
+ ion Tinicum (Heinz Wildlife Refuge) (8542885). Predicted only: no water 
+ level sensor here\, so the chance comes from the NOAA gauge at Philadelp
+ hia (Penn's Landing). Check the National Weather Service water level for
+ ecast for Philadelphia (Penn's Landing) before you go: https://water.noa
+ a.gov/gauges/phbp1 . Map flooding with the Sea Level Rise app for Catch 
+ the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-pa-TINI-20271031@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271031T140100
+DTEND;TZID=America/New_York:20271031T160100
+SUMMARY:Amplified tide near Tinicum (Heinz Wildlife Refuge) (34% chance o
+ f flooding)
+DESCRIPTION:Predicted high tide 6.53 ft MLLW at 3:01 PM at NOAA tide stat
+ ion Tinicum (Heinz Wildlife Refuge) (8542885). Predicted only: no water 
+ level sensor here\, so the chance comes from the NOAA gauge at Philadelp
+ hia (Penn's Landing). Check the National Weather Service water level for
+ ecast for Philadelphia (Penn's Landing) before you go: https://water.noa
+ a.gov/gauges/phbp1 . Map flooding with the Sea Level Rise app for Catch 
+ the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-pa-TINI-20271126@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271126T102400
+DTEND;TZID=America/New_York:20271126T122400
+SUMMARY:Highest tides of the month near Tinicum (Heinz Wildlife Refuge) (
+ 20% chance of flooding)
+DESCRIPTION:Predicted high tide 6.32 ft MLLW at 11:24 AM at NOAA tide sta
+ tion Tinicum (Heinz Wildlife Refuge) (8542885). Predicted only: no water
+  level sensor here\, so the chance comes from the NOAA gauge at Philadel
+ phia (Penn's Landing). Check the National Weather Service water level fo
+ recast for Philadelphia (Penn's Landing) before you go: https://water.no
+ aa.gov/gauges/phbp1 . Map flooding with the Sea Level Rise app for Catch
+  the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-pa-TINI-20271127@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271127T111000
+DTEND;TZID=America/New_York:20271127T131000
+SUMMARY:Highest tides of the month near Tinicum (Heinz Wildlife Refuge) (
+ 21% chance of flooding)
+DESCRIPTION:Predicted high tide 6.35 ft MLLW at 12:10 PM at NOAA tide sta
+ tion Tinicum (Heinz Wildlife Refuge) (8542885). Predicted only: no water
+  level sensor here\, so the chance comes from the NOAA gauge at Philadel
+ phia (Penn's Landing). Check the National Weather Service water level fo
+ recast for Philadelphia (Penn's Landing) before you go: https://water.no
+ aa.gov/gauges/phbp1 . Map flooding with the Sea Level Rise app for Catch
+  the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-pa-TINI-20271128@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271128T115400
+DTEND;TZID=America/New_York:20271128T135400
+SUMMARY:Highest tides of the month near Tinicum (Heinz Wildlife Refuge) (
+ 18% chance of flooding)
+DESCRIPTION:Predicted high tide 6.29 ft MLLW at 12:54 PM at NOAA tide sta
+ tion Tinicum (Heinz Wildlife Refuge) (8542885). Predicted only: no water
+  level sensor here\, so the chance comes from the NOAA gauge at Philadel
+ phia (Penn's Landing). Check the National Weather Service water level fo
+ recast for Philadelphia (Penn's Landing) before you go: https://water.no
+ aa.gov/gauges/phbp1 . Map flooding with the Sea Level Rise app for Catch
+  the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-pa-TINI-20271213@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271213T112900
+DTEND;TZID=America/New_York:20271213T132900
+SUMMARY:Highest tides of the month near Tinicum (Heinz Wildlife Refuge) (
+ 7% chance of flooding)
+DESCRIPTION:Predicted high tide 5.99 ft MLLW at 12:29 PM at NOAA tide sta
+ tion Tinicum (Heinz Wildlife Refuge) (8542885). Predicted only: no water
+  level sensor here\, so the chance comes from the NOAA gauge at Philadel
+ phia (Penn's Landing). Check the National Weather Service water level fo
+ recast for Philadelphia (Penn's Landing) before you go: https://water.no
+ aa.gov/gauges/phbp1 . Map flooding with the Sea Level Rise app for Catch
+  the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-pa-TINI-20271214@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271214T121600
+DTEND;TZID=America/New_York:20271214T141600
+SUMMARY:Highest tides of the month near Tinicum (Heinz Wildlife Refuge) (
+ 8% chance of flooding)
+DESCRIPTION:Predicted high tide 6.02 ft MLLW at 1:16 PM at NOAA tide stat
+ ion Tinicum (Heinz Wildlife Refuge) (8542885). Predicted only: no water 
+ level sensor here\, so the chance comes from the NOAA gauge at Philadelp
+ hia (Penn's Landing). Check the National Weather Service water level for
+ ecast for Philadelphia (Penn's Landing) before you go: https://water.noa
+ a.gov/gauges/phbp1 . Map flooding with the Sea Level Rise app for Catch 
+ the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-pa-TINI-20271215@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271215T130600
+DTEND;TZID=America/New_York:20271215T150600
+SUMMARY:Highest tides of the month near Tinicum (Heinz Wildlife Refuge) (
+ 7% chance of flooding)
+DESCRIPTION:Predicted high tide 6.00 ft MLLW at 2:06 PM at NOAA tide stat
+ ion Tinicum (Heinz Wildlife Refuge) (8542885). Predicted only: no water 
+ level sensor here\, so the chance comes from the NOAA gauge at Philadelp
+ hia (Penn's Landing). Check the National Weather Service water level for
+ ecast for Philadelphia (Penn's Landing) before you go: https://water.noa
+ a.gov/gauges/phbp1 . Map flooding with the Sea Level Rise app for Catch 
+ the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

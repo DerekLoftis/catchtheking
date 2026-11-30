@@ -1,0 +1,1398 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//VIMS CCRM//Massachusetts Tidal Flooding Calendar 2027//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:2027 high tides (MA) - Essex
+X-WR-TIMEZONE:America/New_York
+REFRESH-INTERVAL;VALUE=DURATION:P7D
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:ctk2027-ma-ESSX-20270120@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270120T075300
+DTEND;TZID=America/New_York:20270120T095300
+SUMMARY:Amplified tide near Essex (28% chance of flooding)
+DESCRIPTION:Predicted high tide 10.38 ft MLLW at 8:53 AM at NOAA tide sta
+ tion Essex (8441771). Predicted only: no water level sensor here\, so th
+ e chance comes from the NOAA gauge at Boston. Check the National Weather
+  Service water level forecast for Boston before you go: https://water.no
+ aa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise app for Catch
+  the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-ESSX-20270121@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270121T085600
+DTEND;TZID=America/New_York:20270121T105600
+SUMMARY:King tide near Essex (78% chance of flooding)
+DESCRIPTION:Predicted high tide 10.88 ft MLLW at 9:56 AM at NOAA tide sta
+ tion Essex (8441771). Predicted only: no water level sensor here\, so th
+ e chance comes from the NOAA gauge at Boston. Check the National Weather
+  Service water level forecast for Boston before you go: https://water.no
+ aa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise app for Catch
+  the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-ESSX-20270122@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270122T095400
+DTEND;TZID=America/New_York:20270122T115400
+SUMMARY:King tide near Essex (96% chance of flooding)
+DESCRIPTION:Predicted high tide 11.31 ft MLLW at 10:54 AM at NOAA tide st
+ ation Essex (8441771). Predicted only: no water level sensor here\, so t
+ he chance comes from the NOAA gauge at Boston. Check the National Weathe
+ r Service water level forecast for Boston before you go: https://water.n
+ oaa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise app for Catc
+ h the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-ESSX-20270123@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270123T104700
+DTEND;TZID=America/New_York:20270123T124700
+SUMMARY:King tide near Essex (98% chance of flooding)
+DESCRIPTION:Predicted high tide 11.54 ft MLLW at 11:47 AM at NOAA tide st
+ ation Essex (8441771). Predicted only: no water level sensor here\, so t
+ he chance comes from the NOAA gauge at Boston. Check the National Weathe
+ r Service water level forecast for Boston before you go: https://water.n
+ oaa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise app for Catc
+ h the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-ESSX-20270124@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270124T113800
+DTEND;TZID=America/New_York:20270124T133800
+SUMMARY:King tide near Essex (98% chance of flooding)
+DESCRIPTION:Predicted high tide 11.53 ft MLLW at 12:38 PM at NOAA tide st
+ ation Essex (8441771). Predicted only: no water level sensor here\, so t
+ he chance comes from the NOAA gauge at Boston. Check the National Weathe
+ r Service water level forecast for Boston before you go: https://water.n
+ oaa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise app for Catc
+ h the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-ESSX-20270125@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270125T122800
+DTEND;TZID=America/New_York:20270125T142800
+SUMMARY:King tide near Essex (95% chance of flooding)
+DESCRIPTION:Predicted high tide 11.24 ft MLLW at 1:28 PM at NOAA tide sta
+ tion Essex (8441771). Predicted only: no water level sensor here\, so th
+ e chance comes from the NOAA gauge at Boston. Check the National Weather
+  Service water level forecast for Boston before you go: https://water.no
+ aa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise app for Catch
+  the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-ESSX-20270126@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270126T131800
+DTEND;TZID=America/New_York:20270126T151800
+SUMMARY:King tide near Essex (65% chance of flooding)
+DESCRIPTION:Predicted high tide 10.72 ft MLLW at 2:18 PM at NOAA tide sta
+ tion Essex (8441771). Predicted only: no water level sensor here\, so th
+ e chance comes from the NOAA gauge at Boston. Check the National Weather
+  Service water level forecast for Boston before you go: https://water.no
+ aa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise app for Catch
+  the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-ESSX-20270219@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270219T084300
+DTEND;TZID=America/New_York:20270219T104300
+SUMMARY:King tide near Essex (59% chance of flooding)
+DESCRIPTION:Predicted high tide 10.67 ft MLLW at 9:43 AM at NOAA tide sta
+ tion Essex (8441771). Predicted only: no water level sensor here\, so th
+ e chance comes from the NOAA gauge at Boston. Check the National Weather
+  Service water level forecast for Boston before you go: https://water.no
+ aa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise app for Catch
+  the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-ESSX-20270220@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270220T094100
+DTEND;TZID=America/New_York:20270220T114100
+SUMMARY:King tide near Essex (89% chance of flooding)
+DESCRIPTION:Predicted high tide 11.05 ft MLLW at 10:41 AM at NOAA tide st
+ ation Essex (8441771). Predicted only: no water level sensor here\, so t
+ he chance comes from the NOAA gauge at Boston. Check the National Weathe
+ r Service water level forecast for Boston before you go: https://water.n
+ oaa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise app for Catc
+ h the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-ESSX-20270221@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270221T103300
+DTEND;TZID=America/New_York:20270221T123300
+SUMMARY:King tide near Essex (95% chance of flooding)
+DESCRIPTION:Predicted high tide 11.23 ft MLLW at 11:33 AM at NOAA tide st
+ ation Essex (8441771). Predicted only: no water level sensor here\, so t
+ he chance comes from the NOAA gauge at Boston. Check the National Weathe
+ r Service water level forecast for Boston before you go: https://water.n
+ oaa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise app for Catc
+ h the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-ESSX-20270222@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270222T112200
+DTEND;TZID=America/New_York:20270222T132200
+SUMMARY:King tide near Essex (93% chance of flooding)
+DESCRIPTION:Predicted high tide 11.15 ft MLLW at 12:22 PM at NOAA tide st
+ ation Essex (8441771). Predicted only: no water level sensor here\, so t
+ he chance comes from the NOAA gauge at Boston. Check the National Weathe
+ r Service water level forecast for Boston before you go: https://water.n
+ oaa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise app for Catc
+ h the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-ESSX-20270223@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270223T120800
+DTEND;TZID=America/New_York:20270223T140800
+SUMMARY:King tide near Essex (74% chance of flooding)
+DESCRIPTION:Predicted high tide 10.82 ft MLLW at 1:08 PM at NOAA tide sta
+ tion Essex (8441771). Predicted only: no water level sensor here\, so th
+ e chance comes from the NOAA gauge at Boston. Check the National Weather
+  Service water level forecast for Boston before you go: https://water.no
+ aa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise app for Catch
+  the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-ESSX-20270224@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270224T003300
+DTEND;TZID=America/New_York:20270224T023300
+SUMMARY:Amplified tide near Essex (44% chance of flooding)
+DESCRIPTION:Predicted high tide 10.55 ft MLLW at 1:33 AM at NOAA tide sta
+ tion Essex (8441771). Predicted only: no water level sensor here\, so th
+ e chance comes from the NOAA gauge at Boston. Check the National Weather
+  Service water level forecast for Boston before you go: https://water.no
+ aa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise app for Catch
+  the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-ESSX-20270320@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270320T092800
+DTEND;TZID=America/New_York:20270320T112800
+SUMMARY:Amplified tide near Essex (28% chance of flooding)
+DESCRIPTION:Predicted high tide 10.39 ft MLLW at 10:28 AM at NOAA tide st
+ ation Essex (8441771). Predicted only: no water level sensor here\, so t
+ he chance comes from the NOAA gauge at Boston. Check the National Weathe
+ r Service water level forecast for Boston before you go: https://water.n
+ oaa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise app for Catc
+ h the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-ESSX-20270321@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270321T102400
+DTEND;TZID=America/New_York:20270321T122400
+SUMMARY:King tide near Essex (51% chance of flooding)
+DESCRIPTION:Predicted high tide 10.62 ft MLLW at 11:24 AM at NOAA tide st
+ ation Essex (8441771). Predicted only: no water level sensor here\, so t
+ he chance comes from the NOAA gauge at Boston. Check the National Weathe
+ r Service water level forecast for Boston before you go: https://water.n
+ oaa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise app for Catc
+ h the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-ESSX-20270322@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270322T111500
+DTEND;TZID=America/New_York:20270322T131500
+SUMMARY:King tide near Essex (59% chance of flooding)
+DESCRIPTION:Predicted high tide 10.67 ft MLLW at 12:15 PM at NOAA tide st
+ ation Essex (8441771). Predicted only: no water level sensor here\, so t
+ he chance comes from the NOAA gauge at Boston. Check the National Weathe
+ r Service water level forecast for Boston before you go: https://water.n
+ oaa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise app for Catc
+ h the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-ESSX-20270323@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270323T120200
+DTEND;TZID=America/New_York:20270323T140200
+SUMMARY:Amplified tide near Essex (46% chance of flooding)
+DESCRIPTION:Predicted high tide 10.52 ft MLLW at 1:02 PM at NOAA tide sta
+ tion Essex (8441771). Predicted only: no water level sensor here\, so th
+ e chance comes from the NOAA gauge at Boston. Check the National Weather
+  Service water level forecast for Boston before you go: https://water.no
+ aa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise app for Catch
+  the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-ESSX-20270324@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270324T002000
+DTEND;TZID=America/New_York:20270324T022000
+SUMMARY:King tide near Essex (59% chance of flooding)
+DESCRIPTION:Predicted high tide 10.67 ft MLLW at 1:20 AM at NOAA tide sta
+ tion Essex (8441771). Predicted only: no water level sensor here\, so th
+ e chance comes from the NOAA gauge at Boston. Check the National Weather
+  Service water level forecast for Boston before you go: https://water.no
+ aa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise app for Catch
+  the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-ESSX-20270325@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270325T010200
+DTEND;TZID=America/New_York:20270325T030200
+SUMMARY:Amplified tide near Essex (44% chance of flooding)
+DESCRIPTION:Predicted high tide 10.55 ft MLLW at 2:02 AM at NOAA tide sta
+ tion Essex (8441771). Predicted only: no water level sensor here\, so th
+ e chance comes from the NOAA gauge at Boston. Check the National Weather
+  Service water level forecast for Boston before you go: https://water.no
+ aa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise app for Catch
+  the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-ESSX-20270410@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270410T010600
+DTEND;TZID=America/New_York:20270410T030600
+SUMMARY:Amplified tide near Essex (37% chance of flooding)
+DESCRIPTION:Predicted high tide 10.48 ft MLLW at 2:06 AM at NOAA tide sta
+ tion Essex (8441771). Predicted only: no water level sensor here\, so th
+ e chance comes from the NOAA gauge at Boston. Check the National Weather
+  Service water level forecast for Boston before you go: https://water.no
+ aa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise app for Catch
+  the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-ESSX-20270411@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270411T015200
+DTEND;TZID=America/New_York:20270411T035200
+SUMMARY:Amplified tide near Essex (39% chance of flooding)
+DESCRIPTION:Predicted high tide 10.51 ft MLLW at 2:52 AM at NOAA tide sta
+ tion Essex (8441771). Predicted only: no water level sensor here\, so th
+ e chance comes from the NOAA gauge at Boston. Check the National Weather
+  Service water level forecast for Boston before you go: https://water.no
+ aa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise app for Catch
+  the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-ESSX-20270412@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270412T024400
+DTEND;TZID=America/New_York:20270412T044400
+SUMMARY:Amplified tide near Essex (29% chance of flooding)
+DESCRIPTION:Predicted high tide 10.40 ft MLLW at 3:44 AM at NOAA tide sta
+ tion Essex (8441771). Predicted only: no water level sensor here\, so th
+ e chance comes from the NOAA gauge at Boston. Check the National Weather
+  Service water level forecast for Boston before you go: https://water.no
+ aa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise app for Catch
+  the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-ESSX-20270419@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270419T222400
+DTEND;TZID=America/New_York:20270420T002400
+SUMMARY:Amplified tide near Essex (33% chance of flooding)
+DESCRIPTION:Predicted high tide 10.44 ft MLLW at 11:24 PM at NOAA tide st
+ ation Essex (8441771). Predicted only: no water level sensor here\, so t
+ he chance comes from the NOAA gauge at Boston. Check the National Weathe
+ r Service water level forecast for Boston before you go: https://water.n
+ oaa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise app for Catc
+ h the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-ESSX-20270421@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270420T230900
+DTEND;TZID=America/New_York:20270421T010900
+SUMMARY:Amplified tide near Essex (47% chance of flooding)
+DESCRIPTION:Predicted high tide 10.59 ft MLLW at 12:09 AM at NOAA tide st
+ ation Essex (8441771). Predicted only: no water level sensor here\, so t
+ he chance comes from the NOAA gauge at Boston. Check the National Weathe
+ r Service water level forecast for Boston before you go: https://water.n
+ oaa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise app for Catc
+ h the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-ESSX-20270422@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270421T235100
+DTEND;TZID=America/New_York:20270422T015100
+SUMMARY:Amplified tide near Essex (45% chance of flooding)
+DESCRIPTION:Predicted high tide 10.57 ft MLLW at 12:51 AM at NOAA tide st
+ ation Essex (8441771). Predicted only: no water level sensor here\, so t
+ he chance comes from the NOAA gauge at Boston. Check the National Weathe
+ r Service water level forecast for Boston before you go: https://water.n
+ oaa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise app for Catc
+ h the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-ESSX-20270423@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270423T003200
+DTEND;TZID=America/New_York:20270423T023200
+SUMMARY:Amplified tide near Essex (28% chance of flooding)
+DESCRIPTION:Predicted high tide 10.39 ft MLLW at 1:32 AM at NOAA tide sta
+ tion Essex (8441771). Predicted only: no water level sensor here\, so th
+ e chance comes from the NOAA gauge at Boston. Check the National Weather
+  Service water level forecast for Boston before you go: https://water.no
+ aa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise app for Catch
+  the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-ESSX-20270507@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270506T231500
+DTEND;TZID=America/New_York:20270507T011500
+SUMMARY:Amplified tide near Essex (41% chance of flooding)
+DESCRIPTION:Predicted high tide 10.53 ft MLLW at 12:15 AM at NOAA tide st
+ ation Essex (8441771). Predicted only: no water level sensor here\, so t
+ he chance comes from the NOAA gauge at Boston. Check the National Weathe
+ r Service water level forecast for Boston before you go: https://water.n
+ oaa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise app for Catc
+ h the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-ESSX-20270508@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270508T000000
+DTEND;TZID=America/New_York:20270508T020000
+SUMMARY:King tide near Essex (69% chance of flooding)
+DESCRIPTION:Predicted high tide 10.78 ft MLLW at 1:00 AM at NOAA tide sta
+ tion Essex (8441771). Predicted only: no water level sensor here\, so th
+ e chance comes from the NOAA gauge at Boston. Check the National Weather
+  Service water level forecast for Boston before you go: https://water.no
+ aa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise app for Catch
+  the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-ESSX-20270509@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270509T004800
+DTEND;TZID=America/New_York:20270509T024800
+SUMMARY:King tide near Essex (79% chance of flooding)
+DESCRIPTION:Predicted high tide 10.89 ft MLLW at 1:48 AM at NOAA tide sta
+ tion Essex (8441771). Predicted only: no water level sensor here\, so th
+ e chance comes from the NOAA gauge at Boston. Check the National Weather
+  Service water level forecast for Boston before you go: https://water.no
+ aa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise app for Catch
+  the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-ESSX-20270510@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270510T013900
+DTEND;TZID=America/New_York:20270510T033900
+SUMMARY:King tide near Essex (77% chance of flooding)
+DESCRIPTION:Predicted high tide 10.85 ft MLLW at 2:39 AM at NOAA tide sta
+ tion Essex (8441771). Predicted only: no water level sensor here\, so th
+ e chance comes from the NOAA gauge at Boston. Check the National Weather
+  Service water level forecast for Boston before you go: https://water.no
+ aa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise app for Catch
+  the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-ESSX-20270511@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270511T023400
+DTEND;TZID=America/New_York:20270511T043400
+SUMMARY:King tide near Essex (62% chance of flooding)
+DESCRIPTION:Predicted high tide 10.69 ft MLLW at 3:34 AM at NOAA tide sta
+ tion Essex (8441771). Predicted only: no water level sensor here\, so th
+ e chance comes from the NOAA gauge at Boston. Check the National Weather
+  Service water level forecast for Boston before you go: https://water.no
+ aa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise app for Catch
+  the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-ESSX-20270512@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270512T033300
+DTEND;TZID=America/New_York:20270512T053300
+SUMMARY:Amplified tide near Essex (33% chance of flooding)
+DESCRIPTION:Predicted high tide 10.45 ft MLLW at 4:33 AM at NOAA tide sta
+ tion Essex (8441771). Predicted only: no water level sensor here\, so th
+ e chance comes from the NOAA gauge at Boston. Check the National Weather
+  Service water level forecast for Boston before you go: https://water.no
+ aa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise app for Catch
+  the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-ESSX-20270518@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270518T215800
+DTEND;TZID=America/New_York:20270518T235800
+SUMMARY:Amplified tide near Essex (27% chance of flooding)
+DESCRIPTION:Predicted high tide 10.38 ft MLLW at 10:58 PM at NOAA tide st
+ ation Essex (8441771). Predicted only: no water level sensor here\, so t
+ he chance comes from the NOAA gauge at Boston. Check the National Weathe
+ r Service water level forecast for Boston before you go: https://water.n
+ oaa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise app for Catc
+ h the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-ESSX-20270519@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270519T224300
+DTEND;TZID=America/New_York:20270520T004300
+SUMMARY:Amplified tide near Essex (28% chance of flooding)
+DESCRIPTION:Predicted high tide 10.39 ft MLLW at 11:43 PM at NOAA tide st
+ ation Essex (8441771). Predicted only: no water level sensor here\, so t
+ he chance comes from the NOAA gauge at Boston. Check the National Weathe
+ r Service water level forecast for Boston before you go: https://water.n
+ oaa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise app for Catc
+ h the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-ESSX-20270603@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270603T220100
+DTEND;TZID=America/New_York:20270604T000100
+SUMMARY:Amplified tide near Essex (39% chance of flooding)
+DESCRIPTION:Predicted high tide 10.51 ft MLLW at 11:01 PM at NOAA tide st
+ ation Essex (8441771). Predicted only: no water level sensor here\, so t
+ he chance comes from the NOAA gauge at Boston. Check the National Weathe
+ r Service water level forecast for Boston before you go: https://water.n
+ oaa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise app for Catc
+ h the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-ESSX-20270604@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270604T225100
+DTEND;TZID=America/New_York:20270605T005100
+SUMMARY:King tide near Essex (77% chance of flooding)
+DESCRIPTION:Predicted high tide 10.86 ft MLLW at 11:51 PM at NOAA tide st
+ ation Essex (8441771). Predicted only: no water level sensor here\, so t
+ he chance comes from the NOAA gauge at Boston. Check the National Weathe
+ r Service water level forecast for Boston before you go: https://water.n
+ oaa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise app for Catc
+ h the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-ESSX-20270606@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270605T234200
+DTEND;TZID=America/New_York:20270606T014200
+SUMMARY:King tide near Essex (91% chance of flooding)
+DESCRIPTION:Predicted high tide 11.11 ft MLLW at 12:42 AM at NOAA tide st
+ ation Essex (8441771). Predicted only: no water level sensor here\, so t
+ he chance comes from the NOAA gauge at Boston. Check the National Weathe
+ r Service water level forecast for Boston before you go: https://water.n
+ oaa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise app for Catc
+ h the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-ESSX-20270607@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270607T003400
+DTEND;TZID=America/New_York:20270607T023400
+SUMMARY:King tide near Essex (94% chance of flooding)
+DESCRIPTION:Predicted high tide 11.21 ft MLLW at 1:34 AM at NOAA tide sta
+ tion Essex (8441771). Predicted only: no water level sensor here\, so th
+ e chance comes from the NOAA gauge at Boston. Check the National Weather
+  Service water level forecast for Boston before you go: https://water.no
+ aa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise app for Catch
+  the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-ESSX-20270608@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270608T012900
+DTEND;TZID=America/New_York:20270608T032900
+SUMMARY:King tide near Essex (93% chance of flooding)
+DESCRIPTION:Predicted high tide 11.15 ft MLLW at 2:29 AM at NOAA tide sta
+ tion Essex (8441771). Predicted only: no water level sensor here\, so th
+ e chance comes from the NOAA gauge at Boston. Check the National Weather
+  Service water level forecast for Boston before you go: https://water.no
+ aa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise app for Catch
+  the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-ESSX-20270609@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270609T022500
+DTEND;TZID=America/New_York:20270609T042500
+SUMMARY:King tide near Essex (84% chance of flooding)
+DESCRIPTION:Predicted high tide 10.95 ft MLLW at 3:25 AM at NOAA tide sta
+ tion Essex (8441771). Predicted only: no water level sensor here\, so th
+ e chance comes from the NOAA gauge at Boston. Check the National Weather
+  Service water level forecast for Boston before you go: https://water.no
+ aa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise app for Catch
+  the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-ESSX-20270610@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270610T032300
+DTEND;TZID=America/New_York:20270610T052300
+SUMMARY:King tide near Essex (52% chance of flooding)
+DESCRIPTION:Predicted high tide 10.62 ft MLLW at 4:23 AM at NOAA tide sta
+ tion Essex (8441771). Predicted only: no water level sensor here\, so th
+ e chance comes from the NOAA gauge at Boston. Check the National Weather
+  Service water level forecast for Boston before you go: https://water.no
+ aa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise app for Catch
+  the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-ESSX-20270702@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270702T213700
+DTEND;TZID=America/New_York:20270702T233700
+SUMMARY:King tide near Essex (60% chance of flooding)
+DESCRIPTION:Predicted high tide 10.67 ft MLLW at 10:37 PM at NOAA tide st
+ ation Essex (8441771). Predicted only: no water level sensor here\, so t
+ he chance comes from the NOAA gauge at Boston. Check the National Weathe
+ r Service water level forecast for Boston before you go: https://water.n
+ oaa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise app for Catc
+ h the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-ESSX-20270703@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270703T223300
+DTEND;TZID=America/New_York:20270704T003300
+SUMMARY:King tide near Essex (89% chance of flooding)
+DESCRIPTION:Predicted high tide 11.05 ft MLLW at 11:33 PM at NOAA tide st
+ ation Essex (8441771). Predicted only: no water level sensor here\, so t
+ he chance comes from the NOAA gauge at Boston. Check the National Weathe
+ r Service water level forecast for Boston before you go: https://water.n
+ oaa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise app for Catc
+ h the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-ESSX-20270705@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270704T232800
+DTEND;TZID=America/New_York:20270705T012800
+SUMMARY:King tide near Essex (97% chance of flooding)
+DESCRIPTION:Predicted high tide 11.33 ft MLLW at 12:28 AM at NOAA tide st
+ ation Essex (8441771). Predicted only: no water level sensor here\, so t
+ he chance comes from the NOAA gauge at Boston. Check the National Weathe
+ r Service water level forecast for Boston before you go: https://water.n
+ oaa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise app for Catc
+ h the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-ESSX-20270706@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270706T002200
+DTEND;TZID=America/New_York:20270706T022200
+SUMMARY:King tide near Essex (98% chance of flooding)
+DESCRIPTION:Predicted high tide 11.44 ft MLLW at 1:22 AM at NOAA tide sta
+ tion Essex (8441771). Predicted only: no water level sensor here\, so th
+ e chance comes from the NOAA gauge at Boston. Check the National Weather
+  Service water level forecast for Boston before you go: https://water.no
+ aa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise app for Catch
+  the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-ESSX-20270707@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270707T011700
+DTEND;TZID=America/New_York:20270707T031700
+SUMMARY:King tide near Essex (97% chance of flooding)
+DESCRIPTION:Predicted high tide 11.35 ft MLLW at 2:17 AM at NOAA tide sta
+ tion Essex (8441771). Predicted only: no water level sensor here\, so th
+ e chance comes from the NOAA gauge at Boston. Check the National Weather
+  Service water level forecast for Boston before you go: https://water.no
+ aa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise app for Catch
+  the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-ESSX-20270708@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270708T021200
+DTEND;TZID=America/New_York:20270708T041200
+SUMMARY:King tide near Essex (89% chance of flooding)
+DESCRIPTION:Predicted high tide 11.05 ft MLLW at 3:12 AM at NOAA tide sta
+ tion Essex (8441771). Predicted only: no water level sensor here\, so th
+ e chance comes from the NOAA gauge at Boston. Check the National Weather
+  Service water level forecast for Boston before you go: https://water.no
+ aa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise app for Catch
+  the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-ESSX-20270709@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270709T030700
+DTEND;TZID=America/New_York:20270709T050700
+SUMMARY:Amplified tide near Essex (47% chance of flooding)
+DESCRIPTION:Predicted high tide 10.59 ft MLLW at 4:07 AM at NOAA tide sta
+ tion Essex (8441771). Predicted only: no water level sensor here\, so th
+ e chance comes from the NOAA gauge at Boston. Check the National Weather
+  Service water level forecast for Boston before you go: https://water.no
+ aa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise app for Catch
+  the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-ESSX-20270731@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270731T212000
+DTEND;TZID=America/New_York:20270731T232000
+SUMMARY:King tide near Essex (62% chance of flooding)
+DESCRIPTION:Predicted high tide 10.70 ft MLLW at 10:20 PM at NOAA tide st
+ ation Essex (8441771). Predicted only: no water level sensor here\, so t
+ he chance comes from the NOAA gauge at Boston. Check the National Weathe
+ r Service water level forecast for Boston before you go: https://water.n
+ oaa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise app for Catc
+ h the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-ESSX-20270801@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270801T222000
+DTEND;TZID=America/New_York:20270802T002000
+SUMMARY:King tide near Essex (92% chance of flooding)
+DESCRIPTION:Predicted high tide 11.13 ft MLLW at 11:20 PM at NOAA tide st
+ ation Essex (8441771). Predicted only: no water level sensor here\, so t
+ he chance comes from the NOAA gauge at Boston. Check the National Weathe
+ r Service water level forecast for Boston before you go: https://water.n
+ oaa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise app for Catc
+ h the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-ESSX-20270803@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270802T231600
+DTEND;TZID=America/New_York:20270803T011600
+SUMMARY:King tide near Essex (97% chance of flooding)
+DESCRIPTION:Predicted high tide 11.42 ft MLLW at 12:16 AM at NOAA tide st
+ ation Essex (8441771). Predicted only: no water level sensor here\, so t
+ he chance comes from the NOAA gauge at Boston. Check the National Weathe
+ r Service water level forecast for Boston before you go: https://water.n
+ oaa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise app for Catc
+ h the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-ESSX-20270804@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270804T000800
+DTEND;TZID=America/New_York:20270804T020800
+SUMMARY:King tide near Essex (98% chance of flooding)
+DESCRIPTION:Predicted high tide 11.50 ft MLLW at 1:08 AM at NOAA tide sta
+ tion Essex (8441771). Predicted only: no water level sensor here\, so th
+ e chance comes from the NOAA gauge at Boston. Check the National Weather
+  Service water level forecast for Boston before you go: https://water.no
+ aa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise app for Catch
+  the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-ESSX-20270805@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270805T010000
+DTEND;TZID=America/New_York:20270805T030000
+SUMMARY:King tide near Essex (96% chance of flooding)
+DESCRIPTION:Predicted high tide 11.31 ft MLLW at 2:00 AM at NOAA tide sta
+ tion Essex (8441771). Predicted only: no water level sensor here\, so th
+ e chance comes from the NOAA gauge at Boston. Check the National Weather
+  Service water level forecast for Boston before you go: https://water.no
+ aa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise app for Catch
+  the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-ESSX-20270806@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270806T015200
+DTEND;TZID=America/New_York:20270806T035200
+SUMMARY:King tide near Essex (79% chance of flooding)
+DESCRIPTION:Predicted high tide 10.89 ft MLLW at 2:52 AM at NOAA tide sta
+ tion Essex (8441771). Predicted only: no water level sensor here\, so th
+ e chance comes from the NOAA gauge at Boston. Check the National Weather
+  Service water level forecast for Boston before you go: https://water.no
+ aa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise app for Catch
+  the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-ESSX-20270807@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270807T151300
+DTEND;TZID=America/New_York:20270807T171300
+SUMMARY:Amplified tide near Essex (42% chance of flooding)
+DESCRIPTION:Predicted high tide 10.53 ft MLLW at 4:13 PM at NOAA tide sta
+ tion Essex (8441771). Predicted only: no water level sensor here\, so th
+ e chance comes from the NOAA gauge at Boston. Check the National Weather
+  Service water level forecast for Boston before you go: https://water.no
+ aa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise app for Catch
+  the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-ESSX-20270829@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270829T210800
+DTEND;TZID=America/New_York:20270829T230800
+SUMMARY:King tide near Essex (53% chance of flooding)
+DESCRIPTION:Predicted high tide 10.63 ft MLLW at 10:08 PM at NOAA tide st
+ ation Essex (8441771). Predicted only: no water level sensor here\, so t
+ he chance comes from the NOAA gauge at Boston. Check the National Weathe
+ r Service water level forecast for Boston before you go: https://water.n
+ oaa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise app for Catc
+ h the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-ESSX-20270830@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270830T220700
+DTEND;TZID=America/New_York:20270831T000700
+SUMMARY:King tide near Essex (88% chance of flooding)
+DESCRIPTION:Predicted high tide 11.03 ft MLLW at 11:07 PM at NOAA tide st
+ ation Essex (8441771). Predicted only: no water level sensor here\, so t
+ he chance comes from the NOAA gauge at Boston. Check the National Weathe
+ r Service water level forecast for Boston before you go: https://water.n
+ oaa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise app for Catc
+ h the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-ESSX-20270901@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270831T230100
+DTEND;TZID=America/New_York:20270901T010100
+SUMMARY:King tide near Essex (96% chance of flooding)
+DESCRIPTION:Predicted high tide 11.27 ft MLLW at 12:01 AM at NOAA tide st
+ ation Essex (8441771). Predicted only: no water level sensor here\, so t
+ he chance comes from the NOAA gauge at Boston. Check the National Weathe
+ r Service water level forecast for Boston before you go: https://water.n
+ oaa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise app for Catc
+ h the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-ESSX-20270902@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270901T235200
+DTEND;TZID=America/New_York:20270902T015200
+SUMMARY:King tide near Essex (95% chance of flooding)
+DESCRIPTION:Predicted high tide 11.25 ft MLLW at 12:52 AM at NOAA tide st
+ ation Essex (8441771). Predicted only: no water level sensor here\, so t
+ he chance comes from the NOAA gauge at Boston. Check the National Weathe
+ r Service water level forecast for Boston before you go: https://water.n
+ oaa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise app for Catc
+ h the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-ESSX-20270903@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270903T130400
+DTEND;TZID=America/New_York:20270903T150400
+SUMMARY:King tide near Essex (91% chance of flooding)
+DESCRIPTION:Predicted high tide 11.09 ft MLLW at 2:04 PM at NOAA tide sta
+ tion Essex (8441771). Predicted only: no water level sensor here\, so th
+ e chance comes from the NOAA gauge at Boston. Check the National Weather
+  Service water level forecast for Boston before you go: https://water.no
+ aa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise app for Catch
+  the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-ESSX-20270904@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270904T135100
+DTEND;TZID=America/New_York:20270904T155100
+SUMMARY:King tide near Essex (81% chance of flooding)
+DESCRIPTION:Predicted high tide 10.90 ft MLLW at 2:51 PM at NOAA tide sta
+ tion Essex (8441771). Predicted only: no water level sensor here\, so th
+ e chance comes from the NOAA gauge at Boston. Check the National Weather
+  Service water level forecast for Boston before you go: https://water.no
+ aa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise app for Catch
+  the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-ESSX-20270905@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270905T143900
+DTEND;TZID=America/New_York:20270905T163900
+SUMMARY:Amplified tide near Essex (42% chance of flooding)
+DESCRIPTION:Predicted high tide 10.53 ft MLLW at 3:39 PM at NOAA tide sta
+ tion Essex (8441771). Predicted only: no water level sensor here\, so th
+ e chance comes from the NOAA gauge at Boston. Check the National Weather
+  Service water level forecast for Boston before you go: https://water.no
+ aa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise app for Catch
+  the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-ESSX-20270927@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270927T205400
+DTEND;TZID=America/New_York:20270927T225400
+SUMMARY:Amplified tide near Essex (28% chance of flooding)
+DESCRIPTION:Predicted high tide 10.38 ft MLLW at 9:54 PM at NOAA tide sta
+ tion Essex (8441771). Predicted only: no water level sensor here\, so th
+ e chance comes from the NOAA gauge at Boston. Check the National Weather
+  Service water level forecast for Boston before you go: https://water.no
+ aa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise app for Catch
+  the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-ESSX-20270928@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270928T215200
+DTEND;TZID=America/New_York:20270928T235200
+SUMMARY:King tide near Essex (58% chance of flooding)
+DESCRIPTION:Predicted high tide 10.66 ft MLLW at 10:52 PM at NOAA tide st
+ ation Essex (8441771). Predicted only: no water level sensor here\, so t
+ he chance comes from the NOAA gauge at Boston. Check the National Weathe
+ r Service water level forecast for Boston before you go: https://water.n
+ oaa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise app for Catc
+ h the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-ESSX-20270929@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270929T102000
+DTEND;TZID=America/New_York:20270929T122000
+SUMMARY:King tide near Essex (69% chance of flooding)
+DESCRIPTION:Predicted high tide 10.71 ft MLLW at 11:20 AM at NOAA tide st
+ ation Essex (8441771). Predicted only: no water level sensor here\, so t
+ he chance comes from the NOAA gauge at Boston. Check the National Weathe
+ r Service water level forecast for Boston before you go: https://water.n
+ oaa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise app for Catc
+ h the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-ESSX-20270930@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270930T110700
+DTEND;TZID=America/New_York:20270930T130700
+SUMMARY:King tide near Essex (92% chance of flooding)
+DESCRIPTION:Predicted high tide 11.12 ft MLLW at 12:07 PM at NOAA tide st
+ ation Essex (8441771). Predicted only: no water level sensor here\, so t
+ he chance comes from the NOAA gauge at Boston. Check the National Weathe
+ r Service water level forecast for Boston before you go: https://water.n
+ oaa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise app for Catc
+ h the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-ESSX-20271001@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271001T115200
+DTEND;TZID=America/New_York:20271001T135200
+SUMMARY:King tide near Essex (96% chance of flooding)
+DESCRIPTION:Predicted high tide 11.28 ft MLLW at 12:52 PM at NOAA tide st
+ ation Essex (8441771). Predicted only: no water level sensor here\, so t
+ he chance comes from the NOAA gauge at Boston. Check the National Weathe
+ r Service water level forecast for Boston before you go: https://water.n
+ oaa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise app for Catc
+ h the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-ESSX-20271002@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271002T123600
+DTEND;TZID=America/New_York:20271002T143600
+SUMMARY:King tide near Essex (94% chance of flooding)
+DESCRIPTION:Predicted high tide 11.19 ft MLLW at 1:36 PM at NOAA tide sta
+ tion Essex (8441771). Predicted only: no water level sensor here\, so th
+ e chance comes from the NOAA gauge at Boston. Check the National Weather
+  Service water level forecast for Boston before you go: https://water.no
+ aa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise app for Catch
+  the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-ESSX-20271003@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271003T132000
+DTEND;TZID=America/New_York:20271003T152000
+SUMMARY:King tide near Essex (78% chance of flooding)
+DESCRIPTION:Predicted high tide 10.88 ft MLLW at 2:20 PM at NOAA tide sta
+ tion Essex (8441771). Predicted only: no water level sensor here\, so th
+ e chance comes from the NOAA gauge at Boston. Check the National Weather
+  Service water level forecast for Boston before you go: https://water.no
+ aa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise app for Catch
+  the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-ESSX-20271004@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271004T140500
+DTEND;TZID=America/New_York:20271004T160500
+SUMMARY:Amplified tide near Essex (31% chance of flooding)
+DESCRIPTION:Predicted high tide 10.41 ft MLLW at 3:05 PM at NOAA tide sta
+ tion Essex (8441771). Predicted only: no water level sensor here\, so th
+ e chance comes from the NOAA gauge at Boston. Check the National Weather
+  Service water level forecast for Boston before you go: https://water.no
+ aa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise app for Catch
+  the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-ESSX-20271017@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271017T120000
+DTEND;TZID=America/New_York:20271017T140000
+SUMMARY:Amplified tide near Essex (28% chance of flooding)
+DESCRIPTION:Predicted high tide 10.38 ft MLLW at 1:00 PM at NOAA tide sta
+ tion Essex (8441771). Predicted only: no water level sensor here\, so th
+ e chance comes from the NOAA gauge at Boston. Check the National Weather
+  Service water level forecast for Boston before you go: https://water.no
+ aa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise app for Catch
+  the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-ESSX-20271018@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271018T123900
+DTEND;TZID=America/New_York:20271018T143900
+SUMMARY:Amplified tide near Essex (39% chance of flooding)
+DESCRIPTION:Predicted high tide 10.50 ft MLLW at 1:39 PM at NOAA tide sta
+ tion Essex (8441771). Predicted only: no water level sensor here\, so th
+ e chance comes from the NOAA gauge at Boston. Check the National Weather
+  Service water level forecast for Boston before you go: https://water.no
+ aa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise app for Catch
+  the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-ESSX-20271019@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271019T132300
+DTEND;TZID=America/New_York:20271019T152300
+SUMMARY:Amplified tide near Essex (39% chance of flooding)
+DESCRIPTION:Predicted high tide 10.51 ft MLLW at 2:23 PM at NOAA tide sta
+ tion Essex (8441771). Predicted only: no water level sensor here\, so th
+ e chance comes from the NOAA gauge at Boston. Check the National Weather
+  Service water level forecast for Boston before you go: https://water.no
+ aa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise app for Catch
+  the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-ESSX-20271020@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271020T141100
+DTEND;TZID=America/New_York:20271020T161100
+SUMMARY:Amplified tide near Essex (28% chance of flooding)
+DESCRIPTION:Predicted high tide 10.38 ft MLLW at 3:11 PM at NOAA tide sta
+ tion Essex (8441771). Predicted only: no water level sensor here\, so th
+ e chance comes from the NOAA gauge at Boston. Check the National Weather
+  Service water level forecast for Boston before you go: https://water.no
+ aa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise app for Catch
+  the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-ESSX-20271027@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271027T090700
+DTEND;TZID=America/New_York:20271027T110700
+SUMMARY:Amplified tide near Essex (30% chance of flooding)
+DESCRIPTION:Predicted high tide 10.41 ft MLLW at 10:07 AM at NOAA tide st
+ ation Essex (8441771). Predicted only: no water level sensor here\, so t
+ he chance comes from the NOAA gauge at Boston. Check the National Weathe
+ r Service water level forecast for Boston before you go: https://water.n
+ oaa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise app for Catc
+ h the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-ESSX-20271028@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271028T095700
+DTEND;TZID=America/New_York:20271028T115700
+SUMMARY:King tide near Essex (77% chance of flooding)
+DESCRIPTION:Predicted high tide 10.85 ft MLLW at 10:57 AM at NOAA tide st
+ ation Essex (8441771). Predicted only: no water level sensor here\, so t
+ he chance comes from the NOAA gauge at Boston. Check the National Weathe
+ r Service water level forecast for Boston before you go: https://water.n
+ oaa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise app for Catc
+ h the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-ESSX-20271029@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271029T104400
+DTEND;TZID=America/New_York:20271029T124400
+SUMMARY:King tide near Essex (92% chance of flooding)
+DESCRIPTION:Predicted high tide 11.12 ft MLLW at 11:44 AM at NOAA tide st
+ ation Essex (8441771). Predicted only: no water level sensor here\, so t
+ he chance comes from the NOAA gauge at Boston. Check the National Weathe
+ r Service water level forecast for Boston before you go: https://water.n
+ oaa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise app for Catc
+ h the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-ESSX-20271030@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271030T112800
+DTEND;TZID=America/New_York:20271030T132800
+SUMMARY:King tide near Essex (93% chance of flooding)
+DESCRIPTION:Predicted high tide 11.17 ft MLLW at 12:28 PM at NOAA tide st
+ ation Essex (8441771). Predicted only: no water level sensor here\, so t
+ he chance comes from the NOAA gauge at Boston. Check the National Weathe
+ r Service water level forecast for Boston before you go: https://water.n
+ oaa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise app for Catc
+ h the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-ESSX-20271031@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271031T121100
+DTEND;TZID=America/New_York:20271031T141100
+SUMMARY:King tide near Essex (87% chance of flooding)
+DESCRIPTION:Predicted high tide 11.01 ft MLLW at 1:11 PM at NOAA tide sta
+ tion Essex (8441771). Predicted only: no water level sensor here\, so th
+ e chance comes from the NOAA gauge at Boston. Check the National Weather
+  Service water level forecast for Boston before you go: https://water.no
+ aa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise app for Catch
+  the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-ESSX-20271101@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271101T125200
+DTEND;TZID=America/New_York:20271101T145200
+SUMMARY:King tide near Essex (61% chance of flooding)
+DESCRIPTION:Predicted high tide 10.68 ft MLLW at 1:52 PM at NOAA tide sta
+ tion Essex (8441771). Predicted only: no water level sensor here\, so th
+ e chance comes from the NOAA gauge at Boston. Check the National Weather
+  Service water level forecast for Boston before you go: https://water.no
+ aa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise app for Catch
+  the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-ESSX-20271114@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271114T095600
+DTEND;TZID=America/New_York:20271114T115600
+SUMMARY:Amplified tide near Essex (32% chance of flooding)
+DESCRIPTION:Predicted high tide 10.43 ft MLLW at 10:56 AM at NOAA tide st
+ ation Essex (8441771). Predicted only: no water level sensor here\, so t
+ he chance comes from the NOAA gauge at Boston. Check the National Weathe
+ r Service water level forecast for Boston before you go: https://water.n
+ oaa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise app for Catc
+ h the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-ESSX-20271115@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271115T103800
+DTEND;TZID=America/New_York:20271115T123800
+SUMMARY:King tide near Essex (62% chance of flooding)
+DESCRIPTION:Predicted high tide 10.70 ft MLLW at 11:38 AM at NOAA tide st
+ ation Essex (8441771). Predicted only: no water level sensor here\, so t
+ he chance comes from the NOAA gauge at Boston. Check the National Weathe
+ r Service water level forecast for Boston before you go: https://water.n
+ oaa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise app for Catc
+ h the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-ESSX-20271116@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271116T112100
+DTEND;TZID=America/New_York:20271116T132100
+SUMMARY:King tide near Essex (76% chance of flooding)
+DESCRIPTION:Predicted high tide 10.85 ft MLLW at 12:21 PM at NOAA tide st
+ ation Essex (8441771). Predicted only: no water level sensor here\, so t
+ he chance comes from the NOAA gauge at Boston. Check the National Weathe
+ r Service water level forecast for Boston before you go: https://water.n
+ oaa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise app for Catc
+ h the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-ESSX-20271117@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271117T120900
+DTEND;TZID=America/New_York:20271117T140900
+SUMMARY:King tide near Essex (76% chance of flooding)
+DESCRIPTION:Predicted high tide 10.85 ft MLLW at 1:09 PM at NOAA tide sta
+ tion Essex (8441771). Predicted only: no water level sensor here\, so th
+ e chance comes from the NOAA gauge at Boston. Check the National Weather
+  Service water level forecast for Boston before you go: https://water.no
+ aa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise app for Catch
+  the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-ESSX-20271118@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271118T130000
+DTEND;TZID=America/New_York:20271118T150000
+SUMMARY:King tide near Essex (64% chance of flooding)
+DESCRIPTION:Predicted high tide 10.71 ft MLLW at 2:00 PM at NOAA tide sta
+ tion Essex (8441771). Predicted only: no water level sensor here\, so th
+ e chance comes from the NOAA gauge at Boston. Check the National Weather
+  Service water level forecast for Boston before you go: https://water.no
+ aa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise app for Catch
+  the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-ESSX-20271119@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271119T135500
+DTEND;TZID=America/New_York:20271119T155500
+SUMMARY:Amplified tide near Essex (34% chance of flooding)
+DESCRIPTION:Predicted high tide 10.45 ft MLLW at 2:55 PM at NOAA tide sta
+ tion Essex (8441771). Predicted only: no water level sensor here\, so th
+ e chance comes from the NOAA gauge at Boston. Check the National Weather
+  Service water level forecast for Boston before you go: https://water.no
+ aa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise app for Catch
+  the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-ESSX-20271125@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271125T074500
+DTEND;TZID=America/New_York:20271125T094500
+SUMMARY:Amplified tide near Essex (26% chance of flooding)
+DESCRIPTION:Predicted high tide 10.37 ft MLLW at 8:45 AM at NOAA tide sta
+ tion Essex (8441771). Predicted only: no water level sensor here\, so th
+ e chance comes from the NOAA gauge at Boston. Check the National Weather
+  Service water level forecast for Boston before you go: https://water.no
+ aa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise app for Catch
+  the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-ESSX-20271126@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271126T083600
+DTEND;TZID=America/New_York:20271126T103600
+SUMMARY:King tide near Essex (52% chance of flooding)
+DESCRIPTION:Predicted high tide 10.62 ft MLLW at 9:36 AM at NOAA tide sta
+ tion Essex (8441771). Predicted only: no water level sensor here\, so th
+ e chance comes from the NOAA gauge at Boston. Check the National Weather
+  Service water level forecast for Boston before you go: https://water.no
+ aa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise app for Catch
+  the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-ESSX-20271127@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271127T092400
+DTEND;TZID=America/New_York:20271127T112400
+SUMMARY:King tide near Essex (67% chance of flooding)
+DESCRIPTION:Predicted high tide 10.76 ft MLLW at 10:24 AM at NOAA tide st
+ ation Essex (8441771). Predicted only: no water level sensor here\, so t
+ he chance comes from the NOAA gauge at Boston. Check the National Weathe
+ r Service water level forecast for Boston before you go: https://water.n
+ oaa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise app for Catc
+ h the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-ESSX-20271128@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271128T100800
+DTEND;TZID=America/New_York:20271128T120800
+SUMMARY:King tide near Essex (66% chance of flooding)
+DESCRIPTION:Predicted high tide 10.74 ft MLLW at 11:08 AM at NOAA tide st
+ ation Essex (8441771). Predicted only: no water level sensor here\, so t
+ he chance comes from the NOAA gauge at Boston. Check the National Weathe
+ r Service water level forecast for Boston before you go: https://water.n
+ oaa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise app for Catc
+ h the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-ESSX-20271129@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271129T105000
+DTEND;TZID=America/New_York:20271129T125000
+SUMMARY:King tide near Essex (49% chance of flooding)
+DESCRIPTION:Predicted high tide 10.60 ft MLLW at 11:50 AM at NOAA tide st
+ ation Essex (8441771). Predicted only: no water level sensor here\, so t
+ he chance comes from the NOAA gauge at Boston. Check the National Weathe
+ r Service water level forecast for Boston before you go: https://water.n
+ oaa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise app for Catc
+ h the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-ESSX-20271130@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271130T113000
+DTEND;TZID=America/New_York:20271130T133000
+SUMMARY:Amplified tide near Essex (26% chance of flooding)
+DESCRIPTION:Predicted high tide 10.37 ft MLLW at 12:30 PM at NOAA tide st
+ ation Essex (8441771). Predicted only: no water level sensor here\, so t
+ he chance comes from the NOAA gauge at Boston. Check the National Weathe
+ r Service water level forecast for Boston before you go: https://water.n
+ oaa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise app for Catc
+ h the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-ESSX-20271213@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271213T093300
+DTEND;TZID=America/New_York:20271213T113300
+SUMMARY:Amplified tide near Essex (41% chance of flooding)
+DESCRIPTION:Predicted high tide 10.53 ft MLLW at 10:33 AM at NOAA tide st
+ ation Essex (8441771). Predicted only: no water level sensor here\, so t
+ he chance comes from the NOAA gauge at Boston. Check the National Weathe
+ r Service water level forecast for Boston before you go: https://water.n
+ oaa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise app for Catc
+ h the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-ESSX-20271214@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271214T102100
+DTEND;TZID=America/New_York:20271214T122100
+SUMMARY:King tide near Essex (78% chance of flooding)
+DESCRIPTION:Predicted high tide 10.88 ft MLLW at 11:21 AM at NOAA tide st
+ ation Essex (8441771). Predicted only: no water level sensor here\, so t
+ he chance comes from the NOAA gauge at Boston. Check the National Weathe
+ r Service water level forecast for Boston before you go: https://water.n
+ oaa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise app for Catc
+ h the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-ESSX-20271215@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271215T110900
+DTEND;TZID=America/New_York:20271215T130900
+SUMMARY:King tide near Essex (92% chance of flooding)
+DESCRIPTION:Predicted high tide 11.11 ft MLLW at 12:09 PM at NOAA tide st
+ ation Essex (8441771). Predicted only: no water level sensor here\, so t
+ he chance comes from the NOAA gauge at Boston. Check the National Weathe
+ r Service water level forecast for Boston before you go: https://water.n
+ oaa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise app for Catc
+ h the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-ESSX-20271216@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271216T115900
+DTEND;TZID=America/New_York:20271216T135900
+SUMMARY:King tide near Essex (93% chance of flooding)
+DESCRIPTION:Predicted high tide 11.17 ft MLLW at 12:59 PM at NOAA tide st
+ ation Essex (8441771). Predicted only: no water level sensor here\, so t
+ he chance comes from the NOAA gauge at Boston. Check the National Weathe
+ r Service water level forecast for Boston before you go: https://water.n
+ oaa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise app for Catc
+ h the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-ESSX-20271217@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271217T125100
+DTEND;TZID=America/New_York:20271217T145100
+SUMMARY:King tide near Essex (88% chance of flooding)
+DESCRIPTION:Predicted high tide 11.03 ft MLLW at 1:51 PM at NOAA tide sta
+ tion Essex (8441771). Predicted only: no water level sensor here\, so th
+ e chance comes from the NOAA gauge at Boston. Check the National Weather
+  Service water level forecast for Boston before you go: https://water.no
+ aa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise app for Catch
+  the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-ESSX-20271218@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271218T134600
+DTEND;TZID=America/New_York:20271218T154600
+SUMMARY:King tide near Essex (64% chance of flooding)
+DESCRIPTION:Predicted high tide 10.71 ft MLLW at 2:46 PM at NOAA tide sta
+ tion Essex (8441771). Predicted only: no water level sensor here\, so th
+ e chance comes from the NOAA gauge at Boston. Check the National Weather
+  Service water level forecast for Boston before you go: https://water.no
+ aa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise app for Catch
+  the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

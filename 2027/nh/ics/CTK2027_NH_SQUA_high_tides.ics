@@ -1,0 +1,1130 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//VIMS CCRM//New Hampshire Tidal Flooding Calendar 2027//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:2027 high tides (NH) - Squamscott River (Newmarket and Exeter)
+X-WR-TIMEZONE:America/New_York
+REFRESH-INTERVAL;VALUE=DURATION:P7D
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:ctk2027-nh-SQUA-20270120@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270120T094400
+DTEND;TZID=America/New_York:20270120T114400
+SUMMARY:Amplified tide near Squamscott River (Newmarket and Exeter) (35% 
+ chance of flooding)
+DESCRIPTION:Predicted high tide 7.91 ft MLLW at 10:44 AM at NOAA tide sta
+ tion Squamscott River (Newmarket and Exeter) (8422687). Predicted only: 
+ no water level sensor here\, so the chance comes from the NOAA gauge at 
+ Seavey Island (Portsmouth Harbor). Check the National Weather Service wa
+ ter level forecast for Seavey Island (Portsmouth Harbor) before you go: 
+ https://water.noaa.gov/gauges/seim1 . Map flooding with the Sea Level Ri
+ se app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nh-SQUA-20270121@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270121T104200
+DTEND;TZID=America/New_York:20270121T124200
+SUMMARY:King tide near Squamscott River (Newmarket and Exeter) (77% chanc
+ e of flooding)
+DESCRIPTION:Predicted high tide 8.27 ft MLLW at 11:42 AM at NOAA tide sta
+ tion Squamscott River (Newmarket and Exeter) (8422687). Predicted only: 
+ no water level sensor here\, so the chance comes from the NOAA gauge at 
+ Seavey Island (Portsmouth Harbor). Check the National Weather Service wa
+ ter level forecast for Seavey Island (Portsmouth Harbor) before you go: 
+ https://water.noaa.gov/gauges/seim1 . Map flooding with the Sea Level Ri
+ se app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nh-SQUA-20270122@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270122T113900
+DTEND;TZID=America/New_York:20270122T133900
+SUMMARY:King tide near Squamscott River (Newmarket and Exeter) (94% chanc
+ e of flooding)
+DESCRIPTION:Predicted high tide 8.54 ft MLLW at 12:39 PM at NOAA tide sta
+ tion Squamscott River (Newmarket and Exeter) (8422687). Predicted only: 
+ no water level sensor here\, so the chance comes from the NOAA gauge at 
+ Seavey Island (Portsmouth Harbor). Check the National Weather Service wa
+ ter level forecast for Seavey Island (Portsmouth Harbor) before you go: 
+ https://water.noaa.gov/gauges/seim1 . Map flooding with the Sea Level Ri
+ se app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nh-SQUA-20270123@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270123T123300
+DTEND;TZID=America/New_York:20270123T143300
+SUMMARY:King tide near Squamscott River (Newmarket and Exeter) (96% chanc
+ e of flooding)
+DESCRIPTION:Predicted high tide 8.65 ft MLLW at 1:33 PM at NOAA tide stat
+ ion Squamscott River (Newmarket and Exeter) (8422687). Predicted only: n
+ o water level sensor here\, so the chance comes from the NOAA gauge at S
+ eavey Island (Portsmouth Harbor). Check the National Weather Service wat
+ er level forecast for Seavey Island (Portsmouth Harbor) before you go: h
+ ttps://water.noaa.gov/gauges/seim1 . Map flooding with the Sea Level Ris
+ e app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nh-SQUA-20270124@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270124T132600
+DTEND;TZID=America/New_York:20270124T152600
+SUMMARY:King tide near Squamscott River (Newmarket and Exeter) (94% chanc
+ e of flooding)
+DESCRIPTION:Predicted high tide 8.57 ft MLLW at 2:26 PM at NOAA tide stat
+ ion Squamscott River (Newmarket and Exeter) (8422687). Predicted only: n
+ o water level sensor here\, so the chance comes from the NOAA gauge at S
+ eavey Island (Portsmouth Harbor). Check the National Weather Service wat
+ er level forecast for Seavey Island (Portsmouth Harbor) before you go: h
+ ttps://water.noaa.gov/gauges/seim1 . Map flooding with the Sea Level Ris
+ e app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nh-SQUA-20270125@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270125T141800
+DTEND;TZID=America/New_York:20270125T161800
+SUMMARY:King tide near Squamscott River (Newmarket and Exeter) (78% chanc
+ e of flooding)
+DESCRIPTION:Predicted high tide 8.28 ft MLLW at 3:18 PM at NOAA tide stat
+ ion Squamscott River (Newmarket and Exeter) (8422687). Predicted only: n
+ o water level sensor here\, so the chance comes from the NOAA gauge at S
+ eavey Island (Portsmouth Harbor). Check the National Weather Service wat
+ er level forecast for Seavey Island (Portsmouth Harbor) before you go: h
+ ttps://water.noaa.gov/gauges/seim1 . Map flooding with the Sea Level Ris
+ e app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nh-SQUA-20270219@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270219T103200
+DTEND;TZID=America/New_York:20270219T123200
+SUMMARY:King tide near Squamscott River (Newmarket and Exeter) (56% chanc
+ e of flooding)
+DESCRIPTION:Predicted high tide 8.08 ft MLLW at 11:32 AM at NOAA tide sta
+ tion Squamscott River (Newmarket and Exeter) (8422687). Predicted only: 
+ no water level sensor here\, so the chance comes from the NOAA gauge at 
+ Seavey Island (Portsmouth Harbor). Check the National Weather Service wa
+ ter level forecast for Seavey Island (Portsmouth Harbor) before you go: 
+ https://water.noaa.gov/gauges/seim1 . Map flooding with the Sea Level Ri
+ se app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nh-SQUA-20270220@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270220T112800
+DTEND;TZID=America/New_York:20270220T132800
+SUMMARY:King tide near Squamscott River (Newmarket and Exeter) (81% chanc
+ e of flooding)
+DESCRIPTION:Predicted high tide 8.32 ft MLLW at 12:28 PM at NOAA tide sta
+ tion Squamscott River (Newmarket and Exeter) (8422687). Predicted only: 
+ no water level sensor here\, so the chance comes from the NOAA gauge at 
+ Seavey Island (Portsmouth Harbor). Check the National Weather Service wa
+ ter level forecast for Seavey Island (Portsmouth Harbor) before you go: 
+ https://water.noaa.gov/gauges/seim1 . Map flooding with the Sea Level Ri
+ se app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nh-SQUA-20270221@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270221T122000
+DTEND;TZID=America/New_York:20270221T142000
+SUMMARY:King tide near Squamscott River (Newmarket and Exeter) (88% chanc
+ e of flooding)
+DESCRIPTION:Predicted high tide 8.41 ft MLLW at 1:20 PM at NOAA tide stat
+ ion Squamscott River (Newmarket and Exeter) (8422687). Predicted only: n
+ o water level sensor here\, so the chance comes from the NOAA gauge at S
+ eavey Island (Portsmouth Harbor). Check the National Weather Service wat
+ er level forecast for Seavey Island (Portsmouth Harbor) before you go: h
+ ttps://water.noaa.gov/gauges/seim1 . Map flooding with the Sea Level Ris
+ e app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nh-SQUA-20270222@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270222T131100
+DTEND;TZID=America/New_York:20270222T151100
+SUMMARY:King tide near Squamscott River (Newmarket and Exeter) (80% chanc
+ e of flooding)
+DESCRIPTION:Predicted high tide 8.30 ft MLLW at 2:11 PM at NOAA tide stat
+ ion Squamscott River (Newmarket and Exeter) (8422687). Predicted only: n
+ o water level sensor here\, so the chance comes from the NOAA gauge at S
+ eavey Island (Portsmouth Harbor). Check the National Weather Service wat
+ er level forecast for Seavey Island (Portsmouth Harbor) before you go: h
+ ttps://water.noaa.gov/gauges/seim1 . Map flooding with the Sea Level Ris
+ e app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nh-SQUA-20270223@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270223T140000
+DTEND;TZID=America/New_York:20270223T160000
+SUMMARY:King tide near Squamscott River (Newmarket and Exeter) (47% chanc
+ e of flooding)
+DESCRIPTION:Predicted high tide 8.01 ft MLLW at 3:00 PM at NOAA tide stat
+ ion Squamscott River (Newmarket and Exeter) (8422687). Predicted only: n
+ o water level sensor here\, so the chance comes from the NOAA gauge at S
+ eavey Island (Portsmouth Harbor). Check the National Weather Service wat
+ er level forecast for Seavey Island (Portsmouth Harbor) before you go: h
+ ttps://water.noaa.gov/gauges/seim1 . Map flooding with the Sea Level Ris
+ e app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nh-SQUA-20270224@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270224T022200
+DTEND;TZID=America/New_York:20270224T042200
+SUMMARY:Amplified tide near Squamscott River (Newmarket and Exeter) (40% 
+ chance of flooding)
+DESCRIPTION:Predicted high tide 7.96 ft MLLW at 3:22 AM at NOAA tide stat
+ ion Squamscott River (Newmarket and Exeter) (8422687). Predicted only: n
+ o water level sensor here\, so the chance comes from the NOAA gauge at S
+ eavey Island (Portsmouth Harbor). Check the National Weather Service wat
+ er level forecast for Seavey Island (Portsmouth Harbor) before you go: h
+ ttps://water.noaa.gov/gauges/seim1 . Map flooding with the Sea Level Ris
+ e app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nh-SQUA-20270321@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270321T121500
+DTEND;TZID=America/New_York:20270321T141500
+SUMMARY:Amplified tide near Squamscott River (Newmarket and Exeter) (41% 
+ chance of flooding)
+DESCRIPTION:Predicted high tide 7.96 ft MLLW at 1:15 PM at NOAA tide stat
+ ion Squamscott River (Newmarket and Exeter) (8422687). Predicted only: n
+ o water level sensor here\, so the chance comes from the NOAA gauge at S
+ eavey Island (Portsmouth Harbor). Check the National Weather Service wat
+ er level forecast for Seavey Island (Portsmouth Harbor) before you go: h
+ ttps://water.noaa.gov/gauges/seim1 . Map flooding with the Sea Level Ris
+ e app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nh-SQUA-20270322@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270322T130600
+DTEND;TZID=America/New_York:20270322T150600
+SUMMARY:Amplified tide near Squamscott River (Newmarket and Exeter) (45% 
+ chance of flooding)
+DESCRIPTION:Predicted high tide 7.99 ft MLLW at 2:06 PM at NOAA tide stat
+ ion Squamscott River (Newmarket and Exeter) (8422687). Predicted only: n
+ o water level sensor here\, so the chance comes from the NOAA gauge at S
+ eavey Island (Portsmouth Harbor). Check the National Weather Service wat
+ er level forecast for Seavey Island (Portsmouth Harbor) before you go: h
+ ttps://water.noaa.gov/gauges/seim1 . Map flooding with the Sea Level Ris
+ e app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nh-SQUA-20270323@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270323T012700
+DTEND;TZID=America/New_York:20270323T032700
+SUMMARY:King tide near Squamscott River (Newmarket and Exeter) (54% chanc
+ e of flooding)
+DESCRIPTION:Predicted high tide 8.07 ft MLLW at 2:27 AM at NOAA tide stat
+ ion Squamscott River (Newmarket and Exeter) (8422687). Predicted only: n
+ o water level sensor here\, so the chance comes from the NOAA gauge at S
+ eavey Island (Portsmouth Harbor). Check the National Weather Service wat
+ er level forecast for Seavey Island (Portsmouth Harbor) before you go: h
+ ttps://water.noaa.gov/gauges/seim1 . Map flooding with the Sea Level Ris
+ e app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nh-SQUA-20270324@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270324T021100
+DTEND;TZID=America/New_York:20270324T041100
+SUMMARY:King tide near Squamscott River (Newmarket and Exeter) (60% chanc
+ e of flooding)
+DESCRIPTION:Predicted high tide 8.10 ft MLLW at 3:11 AM at NOAA tide stat
+ ion Squamscott River (Newmarket and Exeter) (8422687). Predicted only: n
+ o water level sensor here\, so the chance comes from the NOAA gauge at S
+ eavey Island (Portsmouth Harbor). Check the National Weather Service wat
+ er level forecast for Seavey Island (Portsmouth Harbor) before you go: h
+ ttps://water.noaa.gov/gauges/seim1 . Map flooding with the Sea Level Ris
+ e app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nh-SQUA-20270325@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270325T025300
+DTEND;TZID=America/New_York:20270325T045300
+SUMMARY:Amplified tide near Squamscott River (Newmarket and Exeter) (42% 
+ chance of flooding)
+DESCRIPTION:Predicted high tide 7.97 ft MLLW at 3:53 AM at NOAA tide stat
+ ion Squamscott River (Newmarket and Exeter) (8422687). Predicted only: n
+ o water level sensor here\, so the chance comes from the NOAA gauge at S
+ eavey Island (Portsmouth Harbor). Check the National Weather Service wat
+ er level forecast for Seavey Island (Portsmouth Harbor) before you go: h
+ ttps://water.noaa.gov/gauges/seim1 . Map flooding with the Sea Level Ris
+ e app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nh-SQUA-20270420@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270420T001900
+DTEND;TZID=America/New_York:20270420T021900
+SUMMARY:Amplified tide near Squamscott River (Newmarket and Exeter) (40% 
+ chance of flooding)
+DESCRIPTION:Predicted high tide 7.95 ft MLLW at 1:19 AM at NOAA tide stat
+ ion Squamscott River (Newmarket and Exeter) (8422687). Predicted only: n
+ o water level sensor here\, so the chance comes from the NOAA gauge at S
+ eavey Island (Portsmouth Harbor). Check the National Weather Service wat
+ er level forecast for Seavey Island (Portsmouth Harbor) before you go: h
+ ttps://water.noaa.gov/gauges/seim1 . Map flooding with the Sea Level Ris
+ e app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nh-SQUA-20270421@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270421T010300
+DTEND;TZID=America/New_York:20270421T030300
+SUMMARY:King tide near Squamscott River (Newmarket and Exeter) (51% chanc
+ e of flooding)
+DESCRIPTION:Predicted high tide 8.04 ft MLLW at 2:03 AM at NOAA tide stat
+ ion Squamscott River (Newmarket and Exeter) (8422687). Predicted only: n
+ o water level sensor here\, so the chance comes from the NOAA gauge at S
+ eavey Island (Portsmouth Harbor). Check the National Weather Service wat
+ er level forecast for Seavey Island (Portsmouth Harbor) before you go: h
+ ttps://water.noaa.gov/gauges/seim1 . Map flooding with the Sea Level Ris
+ e app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nh-SQUA-20270422@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270422T014500
+DTEND;TZID=America/New_York:20270422T034500
+SUMMARY:Amplified tide near Squamscott River (Newmarket and Exeter) (46% 
+ chance of flooding)
+DESCRIPTION:Predicted high tide 8.00 ft MLLW at 2:45 AM at NOAA tide stat
+ ion Squamscott River (Newmarket and Exeter) (8422687). Predicted only: n
+ o water level sensor here\, so the chance comes from the NOAA gauge at S
+ eavey Island (Portsmouth Harbor). Check the National Weather Service wat
+ er level forecast for Seavey Island (Portsmouth Harbor) before you go: h
+ ttps://water.noaa.gov/gauges/seim1 . Map flooding with the Sea Level Ris
+ e app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nh-SQUA-20270507@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270507T010800
+DTEND;TZID=America/New_York:20270507T030800
+SUMMARY:King tide near Squamscott River (Newmarket and Exeter) (52% chanc
+ e of flooding)
+DESCRIPTION:Predicted high tide 8.05 ft MLLW at 2:08 AM at NOAA tide stat
+ ion Squamscott River (Newmarket and Exeter) (8422687). Predicted only: n
+ o water level sensor here\, so the chance comes from the NOAA gauge at S
+ eavey Island (Portsmouth Harbor). Check the National Weather Service wat
+ er level forecast for Seavey Island (Portsmouth Harbor) before you go: h
+ ttps://water.noaa.gov/gauges/seim1 . Map flooding with the Sea Level Ris
+ e app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nh-SQUA-20270508@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270508T015200
+DTEND;TZID=America/New_York:20270508T035200
+SUMMARY:King tide near Squamscott River (Newmarket and Exeter) (71% chanc
+ e of flooding)
+DESCRIPTION:Predicted high tide 8.20 ft MLLW at 2:52 AM at NOAA tide stat
+ ion Squamscott River (Newmarket and Exeter) (8422687). Predicted only: n
+ o water level sensor here\, so the chance comes from the NOAA gauge at S
+ eavey Island (Portsmouth Harbor). Check the National Weather Service wat
+ er level forecast for Seavey Island (Portsmouth Harbor) before you go: h
+ ttps://water.noaa.gov/gauges/seim1 . Map flooding with the Sea Level Ris
+ e app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nh-SQUA-20270509@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270509T024000
+DTEND;TZID=America/New_York:20270509T044000
+SUMMARY:King tide near Squamscott River (Newmarket and Exeter) (73% chanc
+ e of flooding)
+DESCRIPTION:Predicted high tide 8.23 ft MLLW at 3:40 AM at NOAA tide stat
+ ion Squamscott River (Newmarket and Exeter) (8422687). Predicted only: n
+ o water level sensor here\, so the chance comes from the NOAA gauge at S
+ eavey Island (Portsmouth Harbor). Check the National Weather Service wat
+ er level forecast for Seavey Island (Portsmouth Harbor) before you go: h
+ ttps://water.noaa.gov/gauges/seim1 . Map flooding with the Sea Level Ris
+ e app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nh-SQUA-20270510@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270510T033000
+DTEND;TZID=America/New_York:20270510T053000
+SUMMARY:King tide near Squamscott River (Newmarket and Exeter) (62% chanc
+ e of flooding)
+DESCRIPTION:Predicted high tide 8.14 ft MLLW at 4:30 AM at NOAA tide stat
+ ion Squamscott River (Newmarket and Exeter) (8422687). Predicted only: n
+ o water level sensor here\, so the chance comes from the NOAA gauge at S
+ eavey Island (Portsmouth Harbor). Check the National Weather Service wat
+ er level forecast for Seavey Island (Portsmouth Harbor) before you go: h
+ ttps://water.noaa.gov/gauges/seim1 . Map flooding with the Sea Level Ris
+ e app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nh-SQUA-20270511@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270511T042600
+DTEND;TZID=America/New_York:20270511T062600
+SUMMARY:Amplified tide near Squamscott River (Newmarket and Exeter) (38% 
+ chance of flooding)
+DESCRIPTION:Predicted high tide 7.94 ft MLLW at 5:26 AM at NOAA tide stat
+ ion Squamscott River (Newmarket and Exeter) (8422687). Predicted only: n
+ o water level sensor here\, so the chance comes from the NOAA gauge at S
+ eavey Island (Portsmouth Harbor). Check the National Weather Service wat
+ er level forecast for Seavey Island (Portsmouth Harbor) before you go: h
+ ttps://water.noaa.gov/gauges/seim1 . Map flooding with the Sea Level Ris
+ e app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nh-SQUA-20270604@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270603T235300
+DTEND;TZID=America/New_York:20270604T015300
+SUMMARY:King tide near Squamscott River (Newmarket and Exeter) (53% chanc
+ e of flooding)
+DESCRIPTION:Predicted high tide 8.05 ft MLLW at 12:53 AM at NOAA tide sta
+ tion Squamscott River (Newmarket and Exeter) (8422687). Predicted only: 
+ no water level sensor here\, so the chance comes from the NOAA gauge at 
+ Seavey Island (Portsmouth Harbor). Check the National Weather Service wa
+ ter level forecast for Seavey Island (Portsmouth Harbor) before you go: 
+ https://water.noaa.gov/gauges/seim1 . Map flooding with the Sea Level Ri
+ se app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nh-SQUA-20270605@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270605T004200
+DTEND;TZID=America/New_York:20270605T024200
+SUMMARY:King tide near Squamscott River (Newmarket and Exeter) (81% chanc
+ e of flooding)
+DESCRIPTION:Predicted high tide 8.31 ft MLLW at 1:42 AM at NOAA tide stat
+ ion Squamscott River (Newmarket and Exeter) (8422687). Predicted only: n
+ o water level sensor here\, so the chance comes from the NOAA gauge at S
+ eavey Island (Portsmouth Harbor). Check the National Weather Service wat
+ er level forecast for Seavey Island (Portsmouth Harbor) before you go: h
+ ttps://water.noaa.gov/gauges/seim1 . Map flooding with the Sea Level Ris
+ e app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nh-SQUA-20270606@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270606T013300
+DTEND;TZID=America/New_York:20270606T033300
+SUMMARY:King tide near Squamscott River (Newmarket and Exeter) (91% chanc
+ e of flooding)
+DESCRIPTION:Predicted high tide 8.47 ft MLLW at 2:33 AM at NOAA tide stat
+ ion Squamscott River (Newmarket and Exeter) (8422687). Predicted only: n
+ o water level sensor here\, so the chance comes from the NOAA gauge at S
+ eavey Island (Portsmouth Harbor). Check the National Weather Service wat
+ er level forecast for Seavey Island (Portsmouth Harbor) before you go: h
+ ttps://water.noaa.gov/gauges/seim1 . Map flooding with the Sea Level Ris
+ e app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nh-SQUA-20270607@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270607T022600
+DTEND;TZID=America/New_York:20270607T042600
+SUMMARY:King tide near Squamscott River (Newmarket and Exeter) (93% chanc
+ e of flooding)
+DESCRIPTION:Predicted high tide 8.52 ft MLLW at 3:26 AM at NOAA tide stat
+ ion Squamscott River (Newmarket and Exeter) (8422687). Predicted only: n
+ o water level sensor here\, so the chance comes from the NOAA gauge at S
+ eavey Island (Portsmouth Harbor). Check the National Weather Service wat
+ er level forecast for Seavey Island (Portsmouth Harbor) before you go: h
+ ttps://water.noaa.gov/gauges/seim1 . Map flooding with the Sea Level Ris
+ e app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nh-SQUA-20270608@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270608T032000
+DTEND;TZID=America/New_York:20270608T052000
+SUMMARY:King tide near Squamscott River (Newmarket and Exeter) (88% chanc
+ e of flooding)
+DESCRIPTION:Predicted high tide 8.42 ft MLLW at 4:20 AM at NOAA tide stat
+ ion Squamscott River (Newmarket and Exeter) (8422687). Predicted only: n
+ o water level sensor here\, so the chance comes from the NOAA gauge at S
+ eavey Island (Portsmouth Harbor). Check the National Weather Service wat
+ er level forecast for Seavey Island (Portsmouth Harbor) before you go: h
+ ttps://water.noaa.gov/gauges/seim1 . Map flooding with the Sea Level Ris
+ e app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nh-SQUA-20270609@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270609T041700
+DTEND;TZID=America/New_York:20270609T061700
+SUMMARY:King tide near Squamscott River (Newmarket and Exeter) (69% chanc
+ e of flooding)
+DESCRIPTION:Predicted high tide 8.18 ft MLLW at 5:17 AM at NOAA tide stat
+ ion Squamscott River (Newmarket and Exeter) (8422687). Predicted only: n
+ o water level sensor here\, so the chance comes from the NOAA gauge at S
+ eavey Island (Portsmouth Harbor). Check the National Weather Service wat
+ er level forecast for Seavey Island (Portsmouth Harbor) before you go: h
+ ttps://water.noaa.gov/gauges/seim1 . Map flooding with the Sea Level Ris
+ e app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nh-SQUA-20270703@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270702T232800
+DTEND;TZID=America/New_York:20270703T012800
+SUMMARY:King tide near Squamscott River (Newmarket and Exeter) (67% chanc
+ e of flooding)
+DESCRIPTION:Predicted high tide 8.18 ft MLLW at 12:28 AM at NOAA tide sta
+ tion Squamscott River (Newmarket and Exeter) (8422687). Predicted only: 
+ no water level sensor here\, so the chance comes from the NOAA gauge at 
+ Seavey Island (Portsmouth Harbor). Check the National Weather Service wa
+ ter level forecast for Seavey Island (Portsmouth Harbor) before you go: 
+ https://water.noaa.gov/gauges/seim1 . Map flooding with the Sea Level Ri
+ se app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nh-SQUA-20270704@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270704T002300
+DTEND;TZID=America/New_York:20270704T022300
+SUMMARY:King tide near Squamscott River (Newmarket and Exeter) (90% chanc
+ e of flooding)
+DESCRIPTION:Predicted high tide 8.46 ft MLLW at 1:23 AM at NOAA tide stat
+ ion Squamscott River (Newmarket and Exeter) (8422687). Predicted only: n
+ o water level sensor here\, so the chance comes from the NOAA gauge at S
+ eavey Island (Portsmouth Harbor). Check the National Weather Service wat
+ er level forecast for Seavey Island (Portsmouth Harbor) before you go: h
+ ttps://water.noaa.gov/gauges/seim1 . Map flooding with the Sea Level Ris
+ e app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nh-SQUA-20270705@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270705T011800
+DTEND;TZID=America/New_York:20270705T031800
+SUMMARY:King tide near Squamscott River (Newmarket and Exeter) (96% chanc
+ e of flooding)
+DESCRIPTION:Predicted high tide 8.64 ft MLLW at 2:18 AM at NOAA tide stat
+ ion Squamscott River (Newmarket and Exeter) (8422687). Predicted only: n
+ o water level sensor here\, so the chance comes from the NOAA gauge at S
+ eavey Island (Portsmouth Harbor). Check the National Weather Service wat
+ er level forecast for Seavey Island (Portsmouth Harbor) before you go: h
+ ttps://water.noaa.gov/gauges/seim1 . Map flooding with the Sea Level Ris
+ e app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nh-SQUA-20270706@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270706T021300
+DTEND;TZID=America/New_York:20270706T041300
+SUMMARY:King tide near Squamscott River (Newmarket and Exeter) (97% chanc
+ e of flooding)
+DESCRIPTION:Predicted high tide 8.69 ft MLLW at 3:13 AM at NOAA tide stat
+ ion Squamscott River (Newmarket and Exeter) (8422687). Predicted only: n
+ o water level sensor here\, so the chance comes from the NOAA gauge at S
+ eavey Island (Portsmouth Harbor). Check the National Weather Service wat
+ er level forecast for Seavey Island (Portsmouth Harbor) before you go: h
+ ttps://water.noaa.gov/gauges/seim1 . Map flooding with the Sea Level Ris
+ e app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nh-SQUA-20270707@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270707T030800
+DTEND;TZID=America/New_York:20270707T050800
+SUMMARY:King tide near Squamscott River (Newmarket and Exeter) (95% chanc
+ e of flooding)
+DESCRIPTION:Predicted high tide 8.57 ft MLLW at 4:08 AM at NOAA tide stat
+ ion Squamscott River (Newmarket and Exeter) (8422687). Predicted only: n
+ o water level sensor here\, so the chance comes from the NOAA gauge at S
+ eavey Island (Portsmouth Harbor). Check the National Weather Service wat
+ er level forecast for Seavey Island (Portsmouth Harbor) before you go: h
+ ttps://water.noaa.gov/gauges/seim1 . Map flooding with the Sea Level Ris
+ e app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nh-SQUA-20270708@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270708T040300
+DTEND;TZID=America/New_York:20270708T060300
+SUMMARY:King tide near Squamscott River (Newmarket and Exeter) (78% chanc
+ e of flooding)
+DESCRIPTION:Predicted high tide 8.28 ft MLLW at 5:03 AM at NOAA tide stat
+ ion Squamscott River (Newmarket and Exeter) (8422687). Predicted only: n
+ o water level sensor here\, so the chance comes from the NOAA gauge at S
+ eavey Island (Portsmouth Harbor). Check the National Weather Service wat
+ er level forecast for Seavey Island (Portsmouth Harbor) before you go: h
+ ttps://water.noaa.gov/gauges/seim1 . Map flooding with the Sea Level Ris
+ e app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nh-SQUA-20270801@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270731T231000
+DTEND;TZID=America/New_York:20270801T011000
+SUMMARY:King tide near Squamscott River (Newmarket and Exeter) (69% chanc
+ e of flooding)
+DESCRIPTION:Predicted high tide 8.19 ft MLLW at 12:10 AM at NOAA tide sta
+ tion Squamscott River (Newmarket and Exeter) (8422687). Predicted only: 
+ no water level sensor here\, so the chance comes from the NOAA gauge at 
+ Seavey Island (Portsmouth Harbor). Check the National Weather Service wa
+ ter level forecast for Seavey Island (Portsmouth Harbor) before you go: 
+ https://water.noaa.gov/gauges/seim1 . Map flooding with the Sea Level Ri
+ se app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nh-SQUA-20270802@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270802T000800
+DTEND;TZID=America/New_York:20270802T020800
+SUMMARY:King tide near Squamscott River (Newmarket and Exeter) (92% chanc
+ e of flooding)
+DESCRIPTION:Predicted high tide 8.49 ft MLLW at 1:08 AM at NOAA tide stat
+ ion Squamscott River (Newmarket and Exeter) (8422687). Predicted only: n
+ o water level sensor here\, so the chance comes from the NOAA gauge at S
+ eavey Island (Portsmouth Harbor). Check the National Weather Service wat
+ er level forecast for Seavey Island (Portsmouth Harbor) before you go: h
+ ttps://water.noaa.gov/gauges/seim1 . Map flooding with the Sea Level Ris
+ e app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nh-SQUA-20270803@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270803T010400
+DTEND;TZID=America/New_York:20270803T030400
+SUMMARY:King tide near Squamscott River (Newmarket and Exeter) (97% chanc
+ e of flooding)
+DESCRIPTION:Predicted high tide 8.67 ft MLLW at 2:04 AM at NOAA tide stat
+ ion Squamscott River (Newmarket and Exeter) (8422687). Predicted only: n
+ o water level sensor here\, so the chance comes from the NOAA gauge at S
+ eavey Island (Portsmouth Harbor). Check the National Weather Service wat
+ er level forecast for Seavey Island (Portsmouth Harbor) before you go: h
+ ttps://water.noaa.gov/gauges/seim1 . Map flooding with the Sea Level Ris
+ e app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nh-SQUA-20270804@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270804T015900
+DTEND;TZID=America/New_York:20270804T035900
+SUMMARY:King tide near Squamscott River (Newmarket and Exeter) (97% chanc
+ e of flooding)
+DESCRIPTION:Predicted high tide 8.69 ft MLLW at 2:59 AM at NOAA tide stat
+ ion Squamscott River (Newmarket and Exeter) (8422687). Predicted only: n
+ o water level sensor here\, so the chance comes from the NOAA gauge at S
+ eavey Island (Portsmouth Harbor). Check the National Weather Service wat
+ er level forecast for Seavey Island (Portsmouth Harbor) before you go: h
+ ttps://water.noaa.gov/gauges/seim1 . Map flooding with the Sea Level Ris
+ e app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nh-SQUA-20270805@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270805T025200
+DTEND;TZID=America/New_York:20270805T045200
+SUMMARY:King tide near Squamscott River (Newmarket and Exeter) (93% chanc
+ e of flooding)
+DESCRIPTION:Predicted high tide 8.52 ft MLLW at 3:52 AM at NOAA tide stat
+ ion Squamscott River (Newmarket and Exeter) (8422687). Predicted only: n
+ o water level sensor here\, so the chance comes from the NOAA gauge at S
+ eavey Island (Portsmouth Harbor). Check the National Weather Service wat
+ er level forecast for Seavey Island (Portsmouth Harbor) before you go: h
+ ttps://water.noaa.gov/gauges/seim1 . Map flooding with the Sea Level Ris
+ e app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nh-SQUA-20270806@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270806T034500
+DTEND;TZID=America/New_York:20270806T054500
+SUMMARY:King tide near Squamscott River (Newmarket and Exeter) (67% chanc
+ e of flooding)
+DESCRIPTION:Predicted high tide 8.17 ft MLLW at 4:45 AM at NOAA tide stat
+ ion Squamscott River (Newmarket and Exeter) (8422687). Predicted only: n
+ o water level sensor here\, so the chance comes from the NOAA gauge at S
+ eavey Island (Portsmouth Harbor). Check the National Weather Service wat
+ er level forecast for Seavey Island (Portsmouth Harbor) before you go: h
+ ttps://water.noaa.gov/gauges/seim1 . Map flooding with the Sea Level Ris
+ e app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nh-SQUA-20270829@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270829T225700
+DTEND;TZID=America/New_York:20270830T005700
+SUMMARY:King tide near Squamscott River (Newmarket and Exeter) (58% chanc
+ e of flooding)
+DESCRIPTION:Predicted high tide 8.10 ft MLLW at 11:57 PM at NOAA tide sta
+ tion Squamscott River (Newmarket and Exeter) (8422687). Predicted only: 
+ no water level sensor here\, so the chance comes from the NOAA gauge at 
+ Seavey Island (Portsmouth Harbor). Check the National Weather Service wa
+ ter level forecast for Seavey Island (Portsmouth Harbor) before you go: 
+ https://water.noaa.gov/gauges/seim1 . Map flooding with the Sea Level Ri
+ se app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nh-SQUA-20270831@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270830T235400
+DTEND;TZID=America/New_York:20270831T015400
+SUMMARY:King tide near Squamscott River (Newmarket and Exeter) (86% chanc
+ e of flooding)
+DESCRIPTION:Predicted high tide 8.37 ft MLLW at 12:54 AM at NOAA tide sta
+ tion Squamscott River (Newmarket and Exeter) (8422687). Predicted only: 
+ no water level sensor here\, so the chance comes from the NOAA gauge at 
+ Seavey Island (Portsmouth Harbor). Check the National Weather Service wa
+ ter level forecast for Seavey Island (Portsmouth Harbor) before you go: 
+ https://water.noaa.gov/gauges/seim1 . Map flooding with the Sea Level Ri
+ se app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nh-SQUA-20270901@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270901T004900
+DTEND;TZID=America/New_York:20270901T024900
+SUMMARY:King tide near Squamscott River (Newmarket and Exeter) (92% chanc
+ e of flooding)
+DESCRIPTION:Predicted high tide 8.50 ft MLLW at 1:49 AM at NOAA tide stat
+ ion Squamscott River (Newmarket and Exeter) (8422687). Predicted only: n
+ o water level sensor here\, so the chance comes from the NOAA gauge at S
+ eavey Island (Portsmouth Harbor). Check the National Weather Service wat
+ er level forecast for Seavey Island (Portsmouth Harbor) before you go: h
+ ttps://water.noaa.gov/gauges/seim1 . Map flooding with the Sea Level Ris
+ e app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nh-SQUA-20270902@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270902T014200
+DTEND;TZID=America/New_York:20270902T034200
+SUMMARY:King tide near Squamscott River (Newmarket and Exeter) (90% chanc
+ e of flooding)
+DESCRIPTION:Predicted high tide 8.46 ft MLLW at 2:42 AM at NOAA tide stat
+ ion Squamscott River (Newmarket and Exeter) (8422687). Predicted only: n
+ o water level sensor here\, so the chance comes from the NOAA gauge at S
+ eavey Island (Portsmouth Harbor). Check the National Weather Service wat
+ er level forecast for Seavey Island (Portsmouth Harbor) before you go: h
+ ttps://water.noaa.gov/gauges/seim1 . Map flooding with the Sea Level Ris
+ e app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nh-SQUA-20270903@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270903T145700
+DTEND;TZID=America/New_York:20270903T165700
+SUMMARY:King tide near Squamscott River (Newmarket and Exeter) (76% chanc
+ e of flooding)
+DESCRIPTION:Predicted high tide 8.24 ft MLLW at 3:57 PM at NOAA tide stat
+ ion Squamscott River (Newmarket and Exeter) (8422687). Predicted only: n
+ o water level sensor here\, so the chance comes from the NOAA gauge at S
+ eavey Island (Portsmouth Harbor). Check the National Weather Service wat
+ er level forecast for Seavey Island (Portsmouth Harbor) before you go: h
+ ttps://water.noaa.gov/gauges/seim1 . Map flooding with the Sea Level Ris
+ e app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nh-SQUA-20270904@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270904T154500
+DTEND;TZID=America/New_York:20270904T174500
+SUMMARY:King tide near Squamscott River (Newmarket and Exeter) (57% chanc
+ e of flooding)
+DESCRIPTION:Predicted high tide 8.09 ft MLLW at 4:45 PM at NOAA tide stat
+ ion Squamscott River (Newmarket and Exeter) (8422687). Predicted only: n
+ o water level sensor here\, so the chance comes from the NOAA gauge at S
+ eavey Island (Portsmouth Harbor). Check the National Weather Service wat
+ er level forecast for Seavey Island (Portsmouth Harbor) before you go: h
+ ttps://water.noaa.gov/gauges/seim1 . Map flooding with the Sea Level Ris
+ e app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nh-SQUA-20270929@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270929T120900
+DTEND;TZID=America/New_York:20270929T140900
+SUMMARY:King tide near Squamscott River (Newmarket and Exeter) (53% chanc
+ e of flooding)
+DESCRIPTION:Predicted high tide 7.98 ft MLLW at 1:09 PM at NOAA tide stat
+ ion Squamscott River (Newmarket and Exeter) (8422687). Predicted only: n
+ o water level sensor here\, so the chance comes from the NOAA gauge at S
+ eavey Island (Portsmouth Harbor). Check the National Weather Service wat
+ er level forecast for Seavey Island (Portsmouth Harbor) before you go: h
+ ttps://water.noaa.gov/gauges/seim1 . Map flooding with the Sea Level Ris
+ e app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nh-SQUA-20270930@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270930T125600
+DTEND;TZID=America/New_York:20270930T145600
+SUMMARY:King tide near Squamscott River (Newmarket and Exeter) (75% chanc
+ e of flooding)
+DESCRIPTION:Predicted high tide 8.24 ft MLLW at 1:56 PM at NOAA tide stat
+ ion Squamscott River (Newmarket and Exeter) (8422687). Predicted only: n
+ o water level sensor here\, so the chance comes from the NOAA gauge at S
+ eavey Island (Portsmouth Harbor). Check the National Weather Service wat
+ er level forecast for Seavey Island (Portsmouth Harbor) before you go: h
+ ttps://water.noaa.gov/gauges/seim1 . Map flooding with the Sea Level Ris
+ e app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nh-SQUA-20271001@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271001T134300
+DTEND;TZID=America/New_York:20271001T154300
+SUMMARY:King tide near Squamscott River (Newmarket and Exeter) (83% chanc
+ e of flooding)
+DESCRIPTION:Predicted high tide 8.34 ft MLLW at 2:43 PM at NOAA tide stat
+ ion Squamscott River (Newmarket and Exeter) (8422687). Predicted only: n
+ o water level sensor here\, so the chance comes from the NOAA gauge at S
+ eavey Island (Portsmouth Harbor). Check the National Weather Service wat
+ er level forecast for Seavey Island (Portsmouth Harbor) before you go: h
+ ttps://water.noaa.gov/gauges/seim1 . Map flooding with the Sea Level Ris
+ e app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nh-SQUA-20271002@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271002T142900
+DTEND;TZID=America/New_York:20271002T162900
+SUMMARY:King tide near Squamscott River (Newmarket and Exeter) (75% chanc
+ e of flooding)
+DESCRIPTION:Predicted high tide 8.24 ft MLLW at 3:29 PM at NOAA tide stat
+ ion Squamscott River (Newmarket and Exeter) (8422687). Predicted only: n
+ o water level sensor here\, so the chance comes from the NOAA gauge at S
+ eavey Island (Portsmouth Harbor). Check the National Weather Service wat
+ er level forecast for Seavey Island (Portsmouth Harbor) before you go: h
+ ttps://water.noaa.gov/gauges/seim1 . Map flooding with the Sea Level Ris
+ e app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nh-SQUA-20271003@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271003T151400
+DTEND;TZID=America/New_York:20271003T171400
+SUMMARY:Amplified tide near Squamscott River (Newmarket and Exeter) (45% 
+ chance of flooding)
+DESCRIPTION:Predicted high tide 8.00 ft MLLW at 4:14 PM at NOAA tide stat
+ ion Squamscott River (Newmarket and Exeter) (8422687). Predicted only: n
+ o water level sensor here\, so the chance comes from the NOAA gauge at S
+ eavey Island (Portsmouth Harbor). Check the National Weather Service wat
+ er level forecast for Seavey Island (Portsmouth Harbor) before you go: h
+ ttps://water.noaa.gov/gauges/seim1 . Map flooding with the Sea Level Ris
+ e app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nh-SQUA-20271028@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271028T114700
+DTEND;TZID=America/New_York:20271028T134700
+SUMMARY:King tide near Squamscott River (Newmarket and Exeter) (58% chanc
+ e of flooding)
+DESCRIPTION:Predicted high tide 8.10 ft MLLW at 12:47 PM at NOAA tide sta
+ tion Squamscott River (Newmarket and Exeter) (8422687). Predicted only: 
+ no water level sensor here\, so the chance comes from the NOAA gauge at 
+ Seavey Island (Portsmouth Harbor). Check the National Weather Service wa
+ ter level forecast for Seavey Island (Portsmouth Harbor) before you go: 
+ https://water.noaa.gov/gauges/seim1 . Map flooding with the Sea Level Ri
+ se app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nh-SQUA-20271029@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271029T123400
+DTEND;TZID=America/New_York:20271029T143400
+SUMMARY:King tide near Squamscott River (Newmarket and Exeter) (73% chanc
+ e of flooding)
+DESCRIPTION:Predicted high tide 8.23 ft MLLW at 1:34 PM at NOAA tide stat
+ ion Squamscott River (Newmarket and Exeter) (8422687). Predicted only: n
+ o water level sensor here\, so the chance comes from the NOAA gauge at S
+ eavey Island (Portsmouth Harbor). Check the National Weather Service wat
+ er level forecast for Seavey Island (Portsmouth Harbor) before you go: h
+ ttps://water.noaa.gov/gauges/seim1 . Map flooding with the Sea Level Ris
+ e app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nh-SQUA-20271030@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271030T131900
+DTEND;TZID=America/New_York:20271030T151900
+SUMMARY:King tide near Squamscott River (Newmarket and Exeter) (72% chanc
+ e of flooding)
+DESCRIPTION:Predicted high tide 8.22 ft MLLW at 2:19 PM at NOAA tide stat
+ ion Squamscott River (Newmarket and Exeter) (8422687). Predicted only: n
+ o water level sensor here\, so the chance comes from the NOAA gauge at S
+ eavey Island (Portsmouth Harbor). Check the National Weather Service wat
+ er level forecast for Seavey Island (Portsmouth Harbor) before you go: h
+ ttps://water.noaa.gov/gauges/seim1 . Map flooding with the Sea Level Ris
+ e app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nh-SQUA-20271031@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271031T140300
+DTEND;TZID=America/New_York:20271031T160300
+SUMMARY:King tide near Squamscott River (Newmarket and Exeter) (54% chanc
+ e of flooding)
+DESCRIPTION:Predicted high tide 8.06 ft MLLW at 3:03 PM at NOAA tide stat
+ ion Squamscott River (Newmarket and Exeter) (8422687). Predicted only: n
+ o water level sensor here\, so the chance comes from the NOAA gauge at S
+ eavey Island (Portsmouth Harbor). Check the National Weather Service wat
+ er level forecast for Seavey Island (Portsmouth Harbor) before you go: h
+ ttps://water.noaa.gov/gauges/seim1 . Map flooding with the Sea Level Ris
+ e app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nh-SQUA-20271115@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271115T123000
+DTEND;TZID=America/New_York:20271115T143000
+SUMMARY:Amplified tide near Squamscott River (Newmarket and Exeter) (41% 
+ chance of flooding)
+DESCRIPTION:Predicted high tide 7.96 ft MLLW at 1:30 PM at NOAA tide stat
+ ion Squamscott River (Newmarket and Exeter) (8422687). Predicted only: n
+ o water level sensor here\, so the chance comes from the NOAA gauge at S
+ eavey Island (Portsmouth Harbor). Check the National Weather Service wat
+ er level forecast for Seavey Island (Portsmouth Harbor) before you go: h
+ ttps://water.noaa.gov/gauges/seim1 . Map flooding with the Sea Level Ris
+ e app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nh-SQUA-20271116@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271116T131500
+DTEND;TZID=America/New_York:20271116T151500
+SUMMARY:King tide near Squamscott River (Newmarket and Exeter) (48% chanc
+ e of flooding)
+DESCRIPTION:Predicted high tide 8.02 ft MLLW at 2:15 PM at NOAA tide stat
+ ion Squamscott River (Newmarket and Exeter) (8422687). Predicted only: n
+ o water level sensor here\, so the chance comes from the NOAA gauge at S
+ eavey Island (Portsmouth Harbor). Check the National Weather Service wat
+ er level forecast for Seavey Island (Portsmouth Harbor) before you go: h
+ ttps://water.noaa.gov/gauges/seim1 . Map flooding with the Sea Level Ris
+ e app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nh-SQUA-20271117@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271117T140300
+DTEND;TZID=America/New_York:20271117T160300
+SUMMARY:Amplified tide near Squamscott River (Newmarket and Exeter) (45% 
+ chance of flooding)
+DESCRIPTION:Predicted high tide 7.99 ft MLLW at 3:03 PM at NOAA tide stat
+ ion Squamscott River (Newmarket and Exeter) (8422687). Predicted only: n
+ o water level sensor here\, so the chance comes from the NOAA gauge at S
+ eavey Island (Portsmouth Harbor). Check the National Weather Service wat
+ er level forecast for Seavey Island (Portsmouth Harbor) before you go: h
+ ttps://water.noaa.gov/gauges/seim1 . Map flooding with the Sea Level Ris
+ e app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nh-SQUA-20271126@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271126T102800
+DTEND;TZID=America/New_York:20271126T122800
+SUMMARY:Amplified tide near Squamscott River (Newmarket and Exeter) (38% 
+ chance of flooding)
+DESCRIPTION:Predicted high tide 7.93 ft MLLW at 11:28 AM at NOAA tide sta
+ tion Squamscott River (Newmarket and Exeter) (8422687). Predicted only: 
+ no water level sensor here\, so the chance comes from the NOAA gauge at 
+ Seavey Island (Portsmouth Harbor). Check the National Weather Service wa
+ ter level forecast for Seavey Island (Portsmouth Harbor) before you go: 
+ https://water.noaa.gov/gauges/seim1 . Map flooding with the Sea Level Ri
+ se app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nh-SQUA-20271127@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271127T111500
+DTEND;TZID=America/New_York:20271127T131500
+SUMMARY:Amplified tide near Squamscott River (Newmarket and Exeter) (43% 
+ chance of flooding)
+DESCRIPTION:Predicted high tide 7.98 ft MLLW at 12:15 PM at NOAA tide sta
+ tion Squamscott River (Newmarket and Exeter) (8422687). Predicted only: 
+ no water level sensor here\, so the chance comes from the NOAA gauge at 
+ Seavey Island (Portsmouth Harbor). Check the National Weather Service wa
+ ter level forecast for Seavey Island (Portsmouth Harbor) before you go: 
+ https://water.noaa.gov/gauges/seim1 . Map flooding with the Sea Level Ri
+ se app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nh-SQUA-20271128@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271128T120000
+DTEND;TZID=America/New_York:20271128T140000
+SUMMARY:Amplified tide near Squamscott River (Newmarket and Exeter) (36% 
+ chance of flooding)
+DESCRIPTION:Predicted high tide 7.92 ft MLLW at 1:00 PM at NOAA tide stat
+ ion Squamscott River (Newmarket and Exeter) (8422687). Predicted only: n
+ o water level sensor here\, so the chance comes from the NOAA gauge at S
+ eavey Island (Portsmouth Harbor). Check the National Weather Service wat
+ er level forecast for Seavey Island (Portsmouth Harbor) before you go: h
+ ttps://water.noaa.gov/gauges/seim1 . Map flooding with the Sea Level Ris
+ e app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nh-SQUA-20271213@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271213T112200
+DTEND;TZID=America/New_York:20271213T132200
+SUMMARY:Amplified tide near Squamscott River (Newmarket and Exeter) (44% 
+ chance of flooding)
+DESCRIPTION:Predicted high tide 7.99 ft MLLW at 12:22 PM at NOAA tide sta
+ tion Squamscott River (Newmarket and Exeter) (8422687). Predicted only: 
+ no water level sensor here\, so the chance comes from the NOAA gauge at 
+ Seavey Island (Portsmouth Harbor). Check the National Weather Service wa
+ ter level forecast for Seavey Island (Portsmouth Harbor) before you go: 
+ https://water.noaa.gov/gauges/seim1 . Map flooding with the Sea Level Ri
+ se app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nh-SQUA-20271214@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271214T121000
+DTEND;TZID=America/New_York:20271214T141000
+SUMMARY:King tide near Squamscott River (Newmarket and Exeter) (71% chanc
+ e of flooding)
+DESCRIPTION:Predicted high tide 8.20 ft MLLW at 1:10 PM at NOAA tide stat
+ ion Squamscott River (Newmarket and Exeter) (8422687). Predicted only: n
+ o water level sensor here\, so the chance comes from the NOAA gauge at S
+ eavey Island (Portsmouth Harbor). Check the National Weather Service wat
+ er level forecast for Seavey Island (Portsmouth Harbor) before you go: h
+ ttps://water.noaa.gov/gauges/seim1 . Map flooding with the Sea Level Ris
+ e app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nh-SQUA-20271215@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271215T130000
+DTEND;TZID=America/New_York:20271215T150000
+SUMMARY:King tide near Squamscott River (Newmarket and Exeter) (81% chanc
+ e of flooding)
+DESCRIPTION:Predicted high tide 8.31 ft MLLW at 2:00 PM at NOAA tide stat
+ ion Squamscott River (Newmarket and Exeter) (8422687). Predicted only: n
+ o water level sensor here\, so the chance comes from the NOAA gauge at S
+ eavey Island (Portsmouth Harbor). Check the National Weather Service wat
+ er level forecast for Seavey Island (Portsmouth Harbor) before you go: h
+ ttps://water.noaa.gov/gauges/seim1 . Map flooding with the Sea Level Ris
+ e app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nh-SQUA-20271216@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271216T135100
+DTEND;TZID=America/New_York:20271216T155100
+SUMMARY:King tide near Squamscott River (Newmarket and Exeter) (79% chanc
+ e of flooding)
+DESCRIPTION:Predicted high tide 8.29 ft MLLW at 2:51 PM at NOAA tide stat
+ ion Squamscott River (Newmarket and Exeter) (8422687). Predicted only: n
+ o water level sensor here\, so the chance comes from the NOAA gauge at S
+ eavey Island (Portsmouth Harbor). Check the National Weather Service wat
+ er level forecast for Seavey Island (Portsmouth Harbor) before you go: h
+ ttps://water.noaa.gov/gauges/seim1 . Map flooding with the Sea Level Ris
+ e app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nh-SQUA-20271217@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271217T144400
+DTEND;TZID=America/New_York:20271217T164400
+SUMMARY:King tide near Squamscott River (Newmarket and Exeter) (60% chanc
+ e of flooding)
+DESCRIPTION:Predicted high tide 8.11 ft MLLW at 3:44 PM at NOAA tide stat
+ ion Squamscott River (Newmarket and Exeter) (8422687). Predicted only: n
+ o water level sensor here\, so the chance comes from the NOAA gauge at S
+ eavey Island (Portsmouth Harbor). Check the National Weather Service wat
+ er level forecast for Seavey Island (Portsmouth Harbor) before you go: h
+ ttps://water.noaa.gov/gauges/seim1 . Map flooding with the Sea Level Ris
+ e app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

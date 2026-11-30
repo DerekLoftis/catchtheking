@@ -1,0 +1,1178 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//VIMS CCRM//New Hampshire Tidal Flooding Calendar 2027//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:2027 high tides (NH) - Isles of Shoals (Gosport Harbor)
+X-WR-TIMEZONE:America/New_York
+REFRESH-INTERVAL;VALUE=DURATION:P7D
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:ctk2027-nh-SHOA-20270120@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270120T072700
+DTEND;TZID=America/New_York:20270120T092700
+SUMMARY:Amplified tide near Isles of Shoals (Gosport Harbor) (33% chance 
+ of flooding)
+DESCRIPTION:Predicted high tide 9.81 ft MLLW at 8:27 AM at NOAA tide stat
+ ion Isles of Shoals (Gosport Harbor) (8427031). Predicted only: no water
+  level sensor here\, so the chance comes from the NOAA gauge at Seavey I
+ sland (Portsmouth Harbor). Check the National Weather Service water leve
+ l forecast for Seavey Island (Portsmouth Harbor) before you go: https://
+ water.noaa.gov/gauges/seim1 . Map flooding with the Sea Level Rise app f
+ or Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nh-SHOA-20270121@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270121T082500
+DTEND;TZID=America/New_York:20270121T102500
+SUMMARY:King tide near Isles of Shoals (Gosport Harbor) (77% chance of fl
+ ooding)
+DESCRIPTION:Predicted high tide 10.26 ft MLLW at 9:25 AM at NOAA tide sta
+ tion Isles of Shoals (Gosport Harbor) (8427031). Predicted only: no wate
+ r level sensor here\, so the chance comes from the NOAA gauge at Seavey 
+ Island (Portsmouth Harbor). Check the National Weather Service water lev
+ el forecast for Seavey Island (Portsmouth Harbor) before you go: https:/
+ /water.noaa.gov/gauges/seim1 . Map flooding with the Sea Level Rise app 
+ for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nh-SHOA-20270122@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270122T092200
+DTEND;TZID=America/New_York:20270122T112200
+SUMMARY:King tide near Isles of Shoals (Gosport Harbor) (94% chance of fl
+ ooding)
+DESCRIPTION:Predicted high tide 10.59 ft MLLW at 10:22 AM at NOAA tide st
+ ation Isles of Shoals (Gosport Harbor) (8427031). Predicted only: no wat
+ er level sensor here\, so the chance comes from the NOAA gauge at Seavey
+  Island (Portsmouth Harbor). Check the National Weather Service water le
+ vel forecast for Seavey Island (Portsmouth Harbor) before you go: https:
+ //water.noaa.gov/gauges/seim1 . Map flooding with the Sea Level Rise app
+  for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nh-SHOA-20270123@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270123T101600
+DTEND;TZID=America/New_York:20270123T121600
+SUMMARY:King tide near Isles of Shoals (Gosport Harbor) (96% chance of fl
+ ooding)
+DESCRIPTION:Predicted high tide 10.72 ft MLLW at 11:16 AM at NOAA tide st
+ ation Isles of Shoals (Gosport Harbor) (8427031). Predicted only: no wat
+ er level sensor here\, so the chance comes from the NOAA gauge at Seavey
+  Island (Portsmouth Harbor). Check the National Weather Service water le
+ vel forecast for Seavey Island (Portsmouth Harbor) before you go: https:
+ //water.noaa.gov/gauges/seim1 . Map flooding with the Sea Level Rise app
+  for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nh-SHOA-20270124@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270124T110900
+DTEND;TZID=America/New_York:20270124T130900
+SUMMARY:King tide near Isles of Shoals (Gosport Harbor) (94% chance of fl
+ ooding)
+DESCRIPTION:Predicted high tide 10.62 ft MLLW at 12:09 PM at NOAA tide st
+ ation Isles of Shoals (Gosport Harbor) (8427031). Predicted only: no wat
+ er level sensor here\, so the chance comes from the NOAA gauge at Seavey
+  Island (Portsmouth Harbor). Check the National Weather Service water le
+ vel forecast for Seavey Island (Portsmouth Harbor) before you go: https:
+ //water.noaa.gov/gauges/seim1 . Map flooding with the Sea Level Rise app
+  for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nh-SHOA-20270125@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270125T120100
+DTEND;TZID=America/New_York:20270125T140100
+SUMMARY:King tide near Isles of Shoals (Gosport Harbor) (78% chance of fl
+ ooding)
+DESCRIPTION:Predicted high tide 10.27 ft MLLW at 1:01 PM at NOAA tide sta
+ tion Isles of Shoals (Gosport Harbor) (8427031). Predicted only: no wate
+ r level sensor here\, so the chance comes from the NOAA gauge at Seavey 
+ Island (Portsmouth Harbor). Check the National Weather Service water lev
+ el forecast for Seavey Island (Portsmouth Harbor) before you go: https:/
+ /water.noaa.gov/gauges/seim1 . Map flooding with the Sea Level Rise app 
+ for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nh-SHOA-20270219@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270219T081500
+DTEND;TZID=America/New_York:20270219T101500
+SUMMARY:King tide near Isles of Shoals (Gosport Harbor) (55% chance of fl
+ ooding)
+DESCRIPTION:Predicted high tide 10.01 ft MLLW at 9:15 AM at NOAA tide sta
+ tion Isles of Shoals (Gosport Harbor) (8427031). Predicted only: no wate
+ r level sensor here\, so the chance comes from the NOAA gauge at Seavey 
+ Island (Portsmouth Harbor). Check the National Weather Service water lev
+ el forecast for Seavey Island (Portsmouth Harbor) before you go: https:/
+ /water.noaa.gov/gauges/seim1 . Map flooding with the Sea Level Rise app 
+ for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nh-SHOA-20270220@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270220T091100
+DTEND;TZID=America/New_York:20270220T111100
+SUMMARY:King tide near Isles of Shoals (Gosport Harbor) (81% chance of fl
+ ooding)
+DESCRIPTION:Predicted high tide 10.32 ft MLLW at 10:11 AM at NOAA tide st
+ ation Isles of Shoals (Gosport Harbor) (8427031). Predicted only: no wat
+ er level sensor here\, so the chance comes from the NOAA gauge at Seavey
+  Island (Portsmouth Harbor). Check the National Weather Service water le
+ vel forecast for Seavey Island (Portsmouth Harbor) before you go: https:
+ //water.noaa.gov/gauges/seim1 . Map flooding with the Sea Level Rise app
+  for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nh-SHOA-20270221@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270221T100300
+DTEND;TZID=America/New_York:20270221T120300
+SUMMARY:King tide near Isles of Shoals (Gosport Harbor) (88% chance of fl
+ ooding)
+DESCRIPTION:Predicted high tide 10.43 ft MLLW at 11:03 AM at NOAA tide st
+ ation Isles of Shoals (Gosport Harbor) (8427031). Predicted only: no wat
+ er level sensor here\, so the chance comes from the NOAA gauge at Seavey
+  Island (Portsmouth Harbor). Check the National Weather Service water le
+ vel forecast for Seavey Island (Portsmouth Harbor) before you go: https:
+ //water.noaa.gov/gauges/seim1 . Map flooding with the Sea Level Rise app
+  for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nh-SHOA-20270222@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270222T105400
+DTEND;TZID=America/New_York:20270222T125400
+SUMMARY:King tide near Isles of Shoals (Gosport Harbor) (80% chance of fl
+ ooding)
+DESCRIPTION:Predicted high tide 10.30 ft MLLW at 11:54 AM at NOAA tide st
+ ation Isles of Shoals (Gosport Harbor) (8427031). Predicted only: no wat
+ er level sensor here\, so the chance comes from the NOAA gauge at Seavey
+  Island (Portsmouth Harbor). Check the National Weather Service water le
+ vel forecast for Seavey Island (Portsmouth Harbor) before you go: https:
+ //water.noaa.gov/gauges/seim1 . Map flooding with the Sea Level Rise app
+  for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nh-SHOA-20270223@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270223T114300
+DTEND;TZID=America/New_York:20270223T134300
+SUMMARY:Amplified tide near Isles of Shoals (Gosport Harbor) (47% chance 
+ of flooding)
+DESCRIPTION:Predicted high tide 9.94 ft MLLW at 12:43 PM at NOAA tide sta
+ tion Isles of Shoals (Gosport Harbor) (8427031). Predicted only: no wate
+ r level sensor here\, so the chance comes from the NOAA gauge at Seavey 
+ Island (Portsmouth Harbor). Check the National Weather Service water lev
+ el forecast for Seavey Island (Portsmouth Harbor) before you go: https:/
+ /water.noaa.gov/gauges/seim1 . Map flooding with the Sea Level Rise app 
+ for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nh-SHOA-20270224@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270224T000500
+DTEND;TZID=America/New_York:20270224T020500
+SUMMARY:Amplified tide near Isles of Shoals (Gosport Harbor) (39% chance 
+ of flooding)
+DESCRIPTION:Predicted high tide 9.87 ft MLLW at 1:05 AM at NOAA tide stat
+ ion Isles of Shoals (Gosport Harbor) (8427031). Predicted only: no water
+  level sensor here\, so the chance comes from the NOAA gauge at Seavey I
+ sland (Portsmouth Harbor). Check the National Weather Service water leve
+ l forecast for Seavey Island (Portsmouth Harbor) before you go: https://
+ water.noaa.gov/gauges/seim1 . Map flooding with the Sea Level Rise app f
+ or Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nh-SHOA-20270321@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270321T095800
+DTEND;TZID=America/New_York:20270321T115800
+SUMMARY:Amplified tide near Isles of Shoals (Gosport Harbor) (40% chance 
+ of flooding)
+DESCRIPTION:Predicted high tide 9.87 ft MLLW at 10:58 AM at NOAA tide sta
+ tion Isles of Shoals (Gosport Harbor) (8427031). Predicted only: no wate
+ r level sensor here\, so the chance comes from the NOAA gauge at Seavey 
+ Island (Portsmouth Harbor). Check the National Weather Service water lev
+ el forecast for Seavey Island (Portsmouth Harbor) before you go: https:/
+ /water.noaa.gov/gauges/seim1 . Map flooding with the Sea Level Rise app 
+ for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nh-SHOA-20270322@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270322T104900
+DTEND;TZID=America/New_York:20270322T124900
+SUMMARY:Amplified tide near Isles of Shoals (Gosport Harbor) (43% chance 
+ of flooding)
+DESCRIPTION:Predicted high tide 9.91 ft MLLW at 11:49 AM at NOAA tide sta
+ tion Isles of Shoals (Gosport Harbor) (8427031). Predicted only: no wate
+ r level sensor here\, so the chance comes from the NOAA gauge at Seavey 
+ Island (Portsmouth Harbor). Check the National Weather Service water lev
+ el forecast for Seavey Island (Portsmouth Harbor) before you go: https:/
+ /water.noaa.gov/gauges/seim1 . Map flooding with the Sea Level Rise app 
+ for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nh-SHOA-20270323@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270322T231000
+DTEND;TZID=America/New_York:20270323T011000
+SUMMARY:King tide near Isles of Shoals (Gosport Harbor) (54% chance of fl
+ ooding)
+DESCRIPTION:Predicted high tide 10.00 ft MLLW at 12:10 AM at NOAA tide st
+ ation Isles of Shoals (Gosport Harbor) (8427031). Predicted only: no wat
+ er level sensor here\, so the chance comes from the NOAA gauge at Seavey
+  Island (Portsmouth Harbor). Check the National Weather Service water le
+ vel forecast for Seavey Island (Portsmouth Harbor) before you go: https:
+ //water.noaa.gov/gauges/seim1 . Map flooding with the Sea Level Rise app
+  for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nh-SHOA-20270324@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270323T235400
+DTEND;TZID=America/New_York:20270324T015400
+SUMMARY:King tide near Isles of Shoals (Gosport Harbor) (59% chance of fl
+ ooding)
+DESCRIPTION:Predicted high tide 10.05 ft MLLW at 12:54 AM at NOAA tide st
+ ation Isles of Shoals (Gosport Harbor) (8427031). Predicted only: no wat
+ er level sensor here\, so the chance comes from the NOAA gauge at Seavey
+  Island (Portsmouth Harbor). Check the National Weather Service water le
+ vel forecast for Seavey Island (Portsmouth Harbor) before you go: https:
+ //water.noaa.gov/gauges/seim1 . Map flooding with the Sea Level Rise app
+  for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nh-SHOA-20270325@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270325T003600
+DTEND;TZID=America/New_York:20270325T023600
+SUMMARY:Amplified tide near Isles of Shoals (Gosport Harbor) (41% chance 
+ of flooding)
+DESCRIPTION:Predicted high tide 9.89 ft MLLW at 1:36 AM at NOAA tide stat
+ ion Isles of Shoals (Gosport Harbor) (8427031). Predicted only: no water
+  level sensor here\, so the chance comes from the NOAA gauge at Seavey I
+ sland (Portsmouth Harbor). Check the National Weather Service water leve
+ l forecast for Seavey Island (Portsmouth Harbor) before you go: https://
+ water.noaa.gov/gauges/seim1 . Map flooding with the Sea Level Rise app f
+ or Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nh-SHOA-20270418@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270418T211600
+DTEND;TZID=America/New_York:20270418T231600
+SUMMARY:Highest tides of the month near Isles of Shoals (Gosport Harbor) 
+ (17% chance of flooding)
+DESCRIPTION:Predicted high tide 9.57 ft MLLW at 10:16 PM at NOAA tide sta
+ tion Isles of Shoals (Gosport Harbor) (8427031). Predicted only: no wate
+ r level sensor here\, so the chance comes from the NOAA gauge at Seavey 
+ Island (Portsmouth Harbor). Check the National Weather Service water lev
+ el forecast for Seavey Island (Portsmouth Harbor) before you go: https:/
+ /water.noaa.gov/gauges/seim1 . Map flooding with the Sea Level Rise app 
+ for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nh-SHOA-20270419@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270419T220200
+DTEND;TZID=America/New_York:20270420T000200
+SUMMARY:Amplified tide near Isles of Shoals (Gosport Harbor) (39% chance 
+ of flooding)
+DESCRIPTION:Predicted high tide 9.86 ft MLLW at 11:02 PM at NOAA tide sta
+ tion Isles of Shoals (Gosport Harbor) (8427031). Predicted only: no wate
+ r level sensor here\, so the chance comes from the NOAA gauge at Seavey 
+ Island (Portsmouth Harbor). Check the National Weather Service water lev
+ el forecast for Seavey Island (Portsmouth Harbor) before you go: https:/
+ /water.noaa.gov/gauges/seim1 . Map flooding with the Sea Level Rise app 
+ for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nh-SHOA-20270420@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270420T224600
+DTEND;TZID=America/New_York:20270421T004600
+SUMMARY:King tide near Isles of Shoals (Gosport Harbor) (49% chance of fl
+ ooding)
+DESCRIPTION:Predicted high tide 9.98 ft MLLW at 11:46 PM at NOAA tide sta
+ tion Isles of Shoals (Gosport Harbor) (8427031). Predicted only: no wate
+ r level sensor here\, so the chance comes from the NOAA gauge at Seavey 
+ Island (Portsmouth Harbor). Check the National Weather Service water lev
+ el forecast for Seavey Island (Portsmouth Harbor) before you go: https:/
+ /water.noaa.gov/gauges/seim1 . Map flooding with the Sea Level Rise app 
+ for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nh-SHOA-20270422@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270421T232800
+DTEND;TZID=America/New_York:20270422T012800
+SUMMARY:Amplified tide near Isles of Shoals (Gosport Harbor) (45% chance 
+ of flooding)
+DESCRIPTION:Predicted high tide 9.92 ft MLLW at 12:28 AM at NOAA tide sta
+ tion Isles of Shoals (Gosport Harbor) (8427031). Predicted only: no wate
+ r level sensor here\, so the chance comes from the NOAA gauge at Seavey 
+ Island (Portsmouth Harbor). Check the National Weather Service water lev
+ el forecast for Seavey Island (Portsmouth Harbor) before you go: https:/
+ /water.noaa.gov/gauges/seim1 . Map flooding with the Sea Level Rise app 
+ for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nh-SHOA-20270506@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270506T225100
+DTEND;TZID=America/New_York:20270507T005100
+SUMMARY:King tide near Isles of Shoals (Gosport Harbor) (51% chance of fl
+ ooding)
+DESCRIPTION:Predicted high tide 9.99 ft MLLW at 11:51 PM at NOAA tide sta
+ tion Isles of Shoals (Gosport Harbor) (8427031). Predicted only: no wate
+ r level sensor here\, so the chance comes from the NOAA gauge at Seavey 
+ Island (Portsmouth Harbor). Check the National Weather Service water lev
+ el forecast for Seavey Island (Portsmouth Harbor) before you go: https:/
+ /water.noaa.gov/gauges/seim1 . Map flooding with the Sea Level Rise app 
+ for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nh-SHOA-20270508@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270507T233500
+DTEND;TZID=America/New_York:20270508T013500
+SUMMARY:King tide near Isles of Shoals (Gosport Harbor) (71% chance of fl
+ ooding)
+DESCRIPTION:Predicted high tide 10.17 ft MLLW at 12:35 AM at NOAA tide st
+ ation Isles of Shoals (Gosport Harbor) (8427031). Predicted only: no wat
+ er level sensor here\, so the chance comes from the NOAA gauge at Seavey
+  Island (Portsmouth Harbor). Check the National Weather Service water le
+ vel forecast for Seavey Island (Portsmouth Harbor) before you go: https:
+ //water.noaa.gov/gauges/seim1 . Map flooding with the Sea Level Rise app
+  for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nh-SHOA-20270509@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270509T002300
+DTEND;TZID=America/New_York:20270509T022300
+SUMMARY:King tide near Isles of Shoals (Gosport Harbor) (73% chance of fl
+ ooding)
+DESCRIPTION:Predicted high tide 10.21 ft MLLW at 1:23 AM at NOAA tide sta
+ tion Isles of Shoals (Gosport Harbor) (8427031). Predicted only: no wate
+ r level sensor here\, so the chance comes from the NOAA gauge at Seavey 
+ Island (Portsmouth Harbor). Check the National Weather Service water lev
+ el forecast for Seavey Island (Portsmouth Harbor) before you go: https:/
+ /water.noaa.gov/gauges/seim1 . Map flooding with the Sea Level Rise app 
+ for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nh-SHOA-20270510@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270510T011300
+DTEND;TZID=America/New_York:20270510T031300
+SUMMARY:King tide near Isles of Shoals (Gosport Harbor) (62% chance of fl
+ ooding)
+DESCRIPTION:Predicted high tide 10.09 ft MLLW at 2:13 AM at NOAA tide sta
+ tion Isles of Shoals (Gosport Harbor) (8427031). Predicted only: no wate
+ r level sensor here\, so the chance comes from the NOAA gauge at Seavey 
+ Island (Portsmouth Harbor). Check the National Weather Service water lev
+ el forecast for Seavey Island (Portsmouth Harbor) before you go: https:/
+ /water.noaa.gov/gauges/seim1 . Map flooding with the Sea Level Rise app 
+ for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nh-SHOA-20270511@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270511T020900
+DTEND;TZID=America/New_York:20270511T040900
+SUMMARY:Amplified tide near Isles of Shoals (Gosport Harbor) (36% chance 
+ of flooding)
+DESCRIPTION:Predicted high tide 9.84 ft MLLW at 3:09 AM at NOAA tide stat
+ ion Isles of Shoals (Gosport Harbor) (8427031). Predicted only: no water
+  level sensor here\, so the chance comes from the NOAA gauge at Seavey I
+ sland (Portsmouth Harbor). Check the National Weather Service water leve
+ l forecast for Seavey Island (Portsmouth Harbor) before you go: https://
+ water.noaa.gov/gauges/seim1 . Map flooding with the Sea Level Rise app f
+ or Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nh-SHOA-20270603@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270603T213600
+DTEND;TZID=America/New_York:20270603T233600
+SUMMARY:King tide near Isles of Shoals (Gosport Harbor) (51% chance of fl
+ ooding)
+DESCRIPTION:Predicted high tide 9.99 ft MLLW at 10:36 PM at NOAA tide sta
+ tion Isles of Shoals (Gosport Harbor) (8427031). Predicted only: no wate
+ r level sensor here\, so the chance comes from the NOAA gauge at Seavey 
+ Island (Portsmouth Harbor). Check the National Weather Service water lev
+ el forecast for Seavey Island (Portsmouth Harbor) before you go: https:/
+ /water.noaa.gov/gauges/seim1 . Map flooding with the Sea Level Rise app 
+ for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nh-SHOA-20270604@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270604T222500
+DTEND;TZID=America/New_York:20270605T002500
+SUMMARY:King tide near Isles of Shoals (Gosport Harbor) (81% chance of fl
+ ooding)
+DESCRIPTION:Predicted high tide 10.31 ft MLLW at 11:25 PM at NOAA tide st
+ ation Isles of Shoals (Gosport Harbor) (8427031). Predicted only: no wat
+ er level sensor here\, so the chance comes from the NOAA gauge at Seavey
+  Island (Portsmouth Harbor). Check the National Weather Service water le
+ vel forecast for Seavey Island (Portsmouth Harbor) before you go: https:
+ //water.noaa.gov/gauges/seim1 . Map flooding with the Sea Level Rise app
+  for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nh-SHOA-20270606@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270605T231600
+DTEND;TZID=America/New_York:20270606T011600
+SUMMARY:King tide near Isles of Shoals (Gosport Harbor) (91% chance of fl
+ ooding)
+DESCRIPTION:Predicted high tide 10.51 ft MLLW at 12:16 AM at NOAA tide st
+ ation Isles of Shoals (Gosport Harbor) (8427031). Predicted only: no wat
+ er level sensor here\, so the chance comes from the NOAA gauge at Seavey
+  Island (Portsmouth Harbor). Check the National Weather Service water le
+ vel forecast for Seavey Island (Portsmouth Harbor) before you go: https:
+ //water.noaa.gov/gauges/seim1 . Map flooding with the Sea Level Rise app
+  for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nh-SHOA-20270607@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270607T000900
+DTEND;TZID=America/New_York:20270607T020900
+SUMMARY:King tide near Isles of Shoals (Gosport Harbor) (93% chance of fl
+ ooding)
+DESCRIPTION:Predicted high tide 10.56 ft MLLW at 1:09 AM at NOAA tide sta
+ tion Isles of Shoals (Gosport Harbor) (8427031). Predicted only: no wate
+ r level sensor here\, so the chance comes from the NOAA gauge at Seavey 
+ Island (Portsmouth Harbor). Check the National Weather Service water lev
+ el forecast for Seavey Island (Portsmouth Harbor) before you go: https:/
+ /water.noaa.gov/gauges/seim1 . Map flooding with the Sea Level Rise app 
+ for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nh-SHOA-20270608@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270608T010300
+DTEND;TZID=America/New_York:20270608T030300
+SUMMARY:King tide near Isles of Shoals (Gosport Harbor) (88% chance of fl
+ ooding)
+DESCRIPTION:Predicted high tide 10.44 ft MLLW at 2:03 AM at NOAA tide sta
+ tion Isles of Shoals (Gosport Harbor) (8427031). Predicted only: no wate
+ r level sensor here\, so the chance comes from the NOAA gauge at Seavey 
+ Island (Portsmouth Harbor). Check the National Weather Service water lev
+ el forecast for Seavey Island (Portsmouth Harbor) before you go: https:/
+ /water.noaa.gov/gauges/seim1 . Map flooding with the Sea Level Rise app 
+ for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nh-SHOA-20270609@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270609T020000
+DTEND;TZID=America/New_York:20270609T040000
+SUMMARY:King tide near Isles of Shoals (Gosport Harbor) (69% chance of fl
+ ooding)
+DESCRIPTION:Predicted high tide 10.15 ft MLLW at 3:00 AM at NOAA tide sta
+ tion Isles of Shoals (Gosport Harbor) (8427031). Predicted only: no wate
+ r level sensor here\, so the chance comes from the NOAA gauge at Seavey 
+ Island (Portsmouth Harbor). Check the National Weather Service water lev
+ el forecast for Seavey Island (Portsmouth Harbor) before you go: https:/
+ /water.noaa.gov/gauges/seim1 . Map flooding with the Sea Level Rise app 
+ for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nh-SHOA-20270702@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270702T211100
+DTEND;TZID=America/New_York:20270702T231100
+SUMMARY:King tide near Isles of Shoals (Gosport Harbor) (67% chance of fl
+ ooding)
+DESCRIPTION:Predicted high tide 10.14 ft MLLW at 10:11 PM at NOAA tide st
+ ation Isles of Shoals (Gosport Harbor) (8427031). Predicted only: no wat
+ er level sensor here\, so the chance comes from the NOAA gauge at Seavey
+  Island (Portsmouth Harbor). Check the National Weather Service water le
+ vel forecast for Seavey Island (Portsmouth Harbor) before you go: https:
+ //water.noaa.gov/gauges/seim1 . Map flooding with the Sea Level Rise app
+  for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nh-SHOA-20270703@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270703T220600
+DTEND;TZID=America/New_York:20270704T000600
+SUMMARY:King tide near Isles of Shoals (Gosport Harbor) (90% chance of fl
+ ooding)
+DESCRIPTION:Predicted high tide 10.49 ft MLLW at 11:06 PM at NOAA tide st
+ ation Isles of Shoals (Gosport Harbor) (8427031). Predicted only: no wat
+ er level sensor here\, so the chance comes from the NOAA gauge at Seavey
+  Island (Portsmouth Harbor). Check the National Weather Service water le
+ vel forecast for Seavey Island (Portsmouth Harbor) before you go: https:
+ //water.noaa.gov/gauges/seim1 . Map flooding with the Sea Level Rise app
+  for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nh-SHOA-20270705@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270704T230100
+DTEND;TZID=America/New_York:20270705T010100
+SUMMARY:King tide near Isles of Shoals (Gosport Harbor) (96% chance of fl
+ ooding)
+DESCRIPTION:Predicted high tide 10.72 ft MLLW at 12:01 AM at NOAA tide st
+ ation Isles of Shoals (Gosport Harbor) (8427031). Predicted only: no wat
+ er level sensor here\, so the chance comes from the NOAA gauge at Seavey
+  Island (Portsmouth Harbor). Check the National Weather Service water le
+ vel forecast for Seavey Island (Portsmouth Harbor) before you go: https:
+ //water.noaa.gov/gauges/seim1 . Map flooding with the Sea Level Rise app
+  for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nh-SHOA-20270706@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270705T235600
+DTEND;TZID=America/New_York:20270706T015600
+SUMMARY:King tide near Isles of Shoals (Gosport Harbor) (97% chance of fl
+ ooding)
+DESCRIPTION:Predicted high tide 10.78 ft MLLW at 12:56 AM at NOAA tide st
+ ation Isles of Shoals (Gosport Harbor) (8427031). Predicted only: no wat
+ er level sensor here\, so the chance comes from the NOAA gauge at Seavey
+  Island (Portsmouth Harbor). Check the National Weather Service water le
+ vel forecast for Seavey Island (Portsmouth Harbor) before you go: https:
+ //water.noaa.gov/gauges/seim1 . Map flooding with the Sea Level Rise app
+  for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nh-SHOA-20270707@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270707T005100
+DTEND;TZID=America/New_York:20270707T025100
+SUMMARY:King tide near Isles of Shoals (Gosport Harbor) (95% chance of fl
+ ooding)
+DESCRIPTION:Predicted high tide 10.63 ft MLLW at 1:51 AM at NOAA tide sta
+ tion Isles of Shoals (Gosport Harbor) (8427031). Predicted only: no wate
+ r level sensor here\, so the chance comes from the NOAA gauge at Seavey 
+ Island (Portsmouth Harbor). Check the National Weather Service water lev
+ el forecast for Seavey Island (Portsmouth Harbor) before you go: https:/
+ /water.noaa.gov/gauges/seim1 . Map flooding with the Sea Level Rise app 
+ for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nh-SHOA-20270708@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270708T014600
+DTEND;TZID=America/New_York:20270708T034600
+SUMMARY:King tide near Isles of Shoals (Gosport Harbor) (78% chance of fl
+ ooding)
+DESCRIPTION:Predicted high tide 10.27 ft MLLW at 2:46 AM at NOAA tide sta
+ tion Isles of Shoals (Gosport Harbor) (8427031). Predicted only: no wate
+ r level sensor here\, so the chance comes from the NOAA gauge at Seavey 
+ Island (Portsmouth Harbor). Check the National Weather Service water lev
+ el forecast for Seavey Island (Portsmouth Harbor) before you go: https:/
+ /water.noaa.gov/gauges/seim1 . Map flooding with the Sea Level Rise app 
+ for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nh-SHOA-20270731@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270731T205300
+DTEND;TZID=America/New_York:20270731T225300
+SUMMARY:King tide near Isles of Shoals (Gosport Harbor) (69% chance of fl
+ ooding)
+DESCRIPTION:Predicted high tide 10.15 ft MLLW at 9:53 PM at NOAA tide sta
+ tion Isles of Shoals (Gosport Harbor) (8427031). Predicted only: no wate
+ r level sensor here\, so the chance comes from the NOAA gauge at Seavey 
+ Island (Portsmouth Harbor). Check the National Weather Service water lev
+ el forecast for Seavey Island (Portsmouth Harbor) before you go: https:/
+ /water.noaa.gov/gauges/seim1 . Map flooding with the Sea Level Rise app 
+ for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nh-SHOA-20270801@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270801T215100
+DTEND;TZID=America/New_York:20270801T235100
+SUMMARY:King tide near Isles of Shoals (Gosport Harbor) (92% chance of fl
+ ooding)
+DESCRIPTION:Predicted high tide 10.53 ft MLLW at 10:51 PM at NOAA tide st
+ ation Isles of Shoals (Gosport Harbor) (8427031). Predicted only: no wat
+ er level sensor here\, so the chance comes from the NOAA gauge at Seavey
+  Island (Portsmouth Harbor). Check the National Weather Service water le
+ vel forecast for Seavey Island (Portsmouth Harbor) before you go: https:
+ //water.noaa.gov/gauges/seim1 . Map flooding with the Sea Level Rise app
+  for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nh-SHOA-20270802@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270802T224700
+DTEND;TZID=America/New_York:20270803T004700
+SUMMARY:King tide near Isles of Shoals (Gosport Harbor) (97% chance of fl
+ ooding)
+DESCRIPTION:Predicted high tide 10.75 ft MLLW at 11:47 PM at NOAA tide st
+ ation Isles of Shoals (Gosport Harbor) (8427031). Predicted only: no wat
+ er level sensor here\, so the chance comes from the NOAA gauge at Seavey
+  Island (Portsmouth Harbor). Check the National Weather Service water le
+ vel forecast for Seavey Island (Portsmouth Harbor) before you go: https:
+ //water.noaa.gov/gauges/seim1 . Map flooding with the Sea Level Rise app
+  for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nh-SHOA-20270804@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270803T234200
+DTEND;TZID=America/New_York:20270804T014200
+SUMMARY:King tide near Isles of Shoals (Gosport Harbor) (97% chance of fl
+ ooding)
+DESCRIPTION:Predicted high tide 10.77 ft MLLW at 12:42 AM at NOAA tide st
+ ation Isles of Shoals (Gosport Harbor) (8427031). Predicted only: no wat
+ er level sensor here\, so the chance comes from the NOAA gauge at Seavey
+  Island (Portsmouth Harbor). Check the National Weather Service water le
+ vel forecast for Seavey Island (Portsmouth Harbor) before you go: https:
+ //water.noaa.gov/gauges/seim1 . Map flooding with the Sea Level Rise app
+  for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nh-SHOA-20270805@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270805T003500
+DTEND;TZID=America/New_York:20270805T023500
+SUMMARY:King tide near Isles of Shoals (Gosport Harbor) (93% chance of fl
+ ooding)
+DESCRIPTION:Predicted high tide 10.56 ft MLLW at 1:35 AM at NOAA tide sta
+ tion Isles of Shoals (Gosport Harbor) (8427031). Predicted only: no wate
+ r level sensor here\, so the chance comes from the NOAA gauge at Seavey 
+ Island (Portsmouth Harbor). Check the National Weather Service water lev
+ el forecast for Seavey Island (Portsmouth Harbor) before you go: https:/
+ /water.noaa.gov/gauges/seim1 . Map flooding with the Sea Level Rise app 
+ for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nh-SHOA-20270806@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270806T012800
+DTEND;TZID=America/New_York:20270806T032800
+SUMMARY:King tide near Isles of Shoals (Gosport Harbor) (67% chance of fl
+ ooding)
+DESCRIPTION:Predicted high tide 10.13 ft MLLW at 2:28 AM at NOAA tide sta
+ tion Isles of Shoals (Gosport Harbor) (8427031). Predicted only: no wate
+ r level sensor here\, so the chance comes from the NOAA gauge at Seavey 
+ Island (Portsmouth Harbor). Check the National Weather Service water lev
+ el forecast for Seavey Island (Portsmouth Harbor) before you go: https:/
+ /water.noaa.gov/gauges/seim1 . Map flooding with the Sea Level Rise app 
+ for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nh-SHOA-20270829@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270829T204000
+DTEND;TZID=America/New_York:20270829T224000
+SUMMARY:King tide near Isles of Shoals (Gosport Harbor) (57% chance of fl
+ ooding)
+DESCRIPTION:Predicted high tide 10.04 ft MLLW at 9:40 PM at NOAA tide sta
+ tion Isles of Shoals (Gosport Harbor) (8427031). Predicted only: no wate
+ r level sensor here\, so the chance comes from the NOAA gauge at Seavey 
+ Island (Portsmouth Harbor). Check the National Weather Service water lev
+ el forecast for Seavey Island (Portsmouth Harbor) before you go: https:/
+ /water.noaa.gov/gauges/seim1 . Map flooding with the Sea Level Rise app 
+ for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nh-SHOA-20270830@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270830T213700
+DTEND;TZID=America/New_York:20270830T233700
+SUMMARY:King tide near Isles of Shoals (Gosport Harbor) (86% chance of fl
+ ooding)
+DESCRIPTION:Predicted high tide 10.37 ft MLLW at 10:37 PM at NOAA tide st
+ ation Isles of Shoals (Gosport Harbor) (8427031). Predicted only: no wat
+ er level sensor here\, so the chance comes from the NOAA gauge at Seavey
+  Island (Portsmouth Harbor). Check the National Weather Service water le
+ vel forecast for Seavey Island (Portsmouth Harbor) before you go: https:
+ //water.noaa.gov/gauges/seim1 . Map flooding with the Sea Level Rise app
+  for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nh-SHOA-20270831@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270831T223200
+DTEND;TZID=America/New_York:20270901T003200
+SUMMARY:King tide near Isles of Shoals (Gosport Harbor) (92% chance of fl
+ ooding)
+DESCRIPTION:Predicted high tide 10.54 ft MLLW at 11:32 PM at NOAA tide st
+ ation Isles of Shoals (Gosport Harbor) (8427031). Predicted only: no wat
+ er level sensor here\, so the chance comes from the NOAA gauge at Seavey
+  Island (Portsmouth Harbor). Check the National Weather Service water le
+ vel forecast for Seavey Island (Portsmouth Harbor) before you go: https:
+ //water.noaa.gov/gauges/seim1 . Map flooding with the Sea Level Rise app
+  for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nh-SHOA-20270901@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270901T110400
+DTEND;TZID=America/New_York:20270901T130400
+SUMMARY:Amplified tide near Isles of Shoals (Gosport Harbor) (45% chance 
+ of flooding)
+DESCRIPTION:Predicted high tide 9.93 ft MLLW at 12:04 PM at NOAA tide sta
+ tion Isles of Shoals (Gosport Harbor) (8427031). Predicted only: no wate
+ r level sensor here\, so the chance comes from the NOAA gauge at Seavey 
+ Island (Portsmouth Harbor). Check the National Weather Service water lev
+ el forecast for Seavey Island (Portsmouth Harbor) before you go: https:/
+ /water.noaa.gov/gauges/seim1 . Map flooding with the Sea Level Rise app 
+ for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nh-SHOA-20270902@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270901T232500
+DTEND;TZID=America/New_York:20270902T012500
+SUMMARY:King tide near Isles of Shoals (Gosport Harbor) (90% chance of fl
+ ooding)
+DESCRIPTION:Predicted high tide 10.49 ft MLLW at 12:25 AM at NOAA tide st
+ ation Isles of Shoals (Gosport Harbor) (8427031). Predicted only: no wat
+ er level sensor here\, so the chance comes from the NOAA gauge at Seavey
+  Island (Portsmouth Harbor). Check the National Weather Service water le
+ vel forecast for Seavey Island (Portsmouth Harbor) before you go: https:
+ //water.noaa.gov/gauges/seim1 . Map flooding with the Sea Level Rise app
+  for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nh-SHOA-20270903@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270903T124000
+DTEND;TZID=America/New_York:20270903T144000
+SUMMARY:King tide near Isles of Shoals (Gosport Harbor) (75% chance of fl
+ ooding)
+DESCRIPTION:Predicted high tide 10.22 ft MLLW at 1:40 PM at NOAA tide sta
+ tion Isles of Shoals (Gosport Harbor) (8427031). Predicted only: no wate
+ r level sensor here\, so the chance comes from the NOAA gauge at Seavey 
+ Island (Portsmouth Harbor). Check the National Weather Service water lev
+ el forecast for Seavey Island (Portsmouth Harbor) before you go: https:/
+ /water.noaa.gov/gauges/seim1 . Map flooding with the Sea Level Rise app 
+ for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nh-SHOA-20270904@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270904T132800
+DTEND;TZID=America/New_York:20270904T152800
+SUMMARY:King tide near Isles of Shoals (Gosport Harbor) (56% chance of fl
+ ooding)
+DESCRIPTION:Predicted high tide 10.03 ft MLLW at 2:28 PM at NOAA tide sta
+ tion Isles of Shoals (Gosport Harbor) (8427031). Predicted only: no wate
+ r level sensor here\, so the chance comes from the NOAA gauge at Seavey 
+ Island (Portsmouth Harbor). Check the National Weather Service water lev
+ el forecast for Seavey Island (Portsmouth Harbor) before you go: https:/
+ /water.noaa.gov/gauges/seim1 . Map flooding with the Sea Level Rise app 
+ for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nh-SHOA-20270928@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270928T212400
+DTEND;TZID=America/New_York:20270928T232400
+SUMMARY:King tide near Isles of Shoals (Gosport Harbor) (52% chance of fl
+ ooding)
+DESCRIPTION:Predicted high tide 9.99 ft MLLW at 10:24 PM at NOAA tide sta
+ tion Isles of Shoals (Gosport Harbor) (8427031). Predicted only: no wate
+ r level sensor here\, so the chance comes from the NOAA gauge at Seavey 
+ Island (Portsmouth Harbor). Check the National Weather Service water lev
+ el forecast for Seavey Island (Portsmouth Harbor) before you go: https:/
+ /water.noaa.gov/gauges/seim1 . Map flooding with the Sea Level Rise app 
+ for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nh-SHOA-20270929@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270929T221700
+DTEND;TZID=America/New_York:20270930T001700
+SUMMARY:King tide near Isles of Shoals (Gosport Harbor) (60% chance of fl
+ ooding)
+DESCRIPTION:Predicted high tide 10.07 ft MLLW at 11:17 PM at NOAA tide st
+ ation Isles of Shoals (Gosport Harbor) (8427031). Predicted only: no wat
+ er level sensor here\, so the chance comes from the NOAA gauge at Seavey
+  Island (Portsmouth Harbor). Check the National Weather Service water le
+ vel forecast for Seavey Island (Portsmouth Harbor) before you go: https:
+ //water.noaa.gov/gauges/seim1 . Map flooding with the Sea Level Rise app
+  for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nh-SHOA-20270930@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270930T103900
+DTEND;TZID=America/New_York:20270930T123900
+SUMMARY:King tide near Isles of Shoals (Gosport Harbor) (75% chance of fl
+ ooding)
+DESCRIPTION:Predicted high tide 10.22 ft MLLW at 11:39 AM at NOAA tide st
+ ation Isles of Shoals (Gosport Harbor) (8427031). Predicted only: no wat
+ er level sensor here\, so the chance comes from the NOAA gauge at Seavey
+  Island (Portsmouth Harbor). Check the National Weather Service water le
+ vel forecast for Seavey Island (Portsmouth Harbor) before you go: https:
+ //water.noaa.gov/gauges/seim1 . Map flooding with the Sea Level Rise app
+  for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nh-SHOA-20271001@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271001T112600
+DTEND;TZID=America/New_York:20271001T132600
+SUMMARY:King tide near Isles of Shoals (Gosport Harbor) (82% chance of fl
+ ooding)
+DESCRIPTION:Predicted high tide 10.34 ft MLLW at 12:26 PM at NOAA tide st
+ ation Isles of Shoals (Gosport Harbor) (8427031). Predicted only: no wat
+ er level sensor here\, so the chance comes from the NOAA gauge at Seavey
+  Island (Portsmouth Harbor). Check the National Weather Service water le
+ vel forecast for Seavey Island (Portsmouth Harbor) before you go: https:
+ //water.noaa.gov/gauges/seim1 . Map flooding with the Sea Level Rise app
+  for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nh-SHOA-20271002@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271002T121200
+DTEND;TZID=America/New_York:20271002T141200
+SUMMARY:King tide near Isles of Shoals (Gosport Harbor) (75% chance of fl
+ ooding)
+DESCRIPTION:Predicted high tide 10.22 ft MLLW at 1:12 PM at NOAA tide sta
+ tion Isles of Shoals (Gosport Harbor) (8427031). Predicted only: no wate
+ r level sensor here\, so the chance comes from the NOAA gauge at Seavey 
+ Island (Portsmouth Harbor). Check the National Weather Service water lev
+ el forecast for Seavey Island (Portsmouth Harbor) before you go: https:/
+ /water.noaa.gov/gauges/seim1 . Map flooding with the Sea Level Rise app 
+ for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nh-SHOA-20271003@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271003T125700
+DTEND;TZID=America/New_York:20271003T145700
+SUMMARY:Amplified tide near Isles of Shoals (Gosport Harbor) (44% chance 
+ of flooding)
+DESCRIPTION:Predicted high tide 9.92 ft MLLW at 1:57 PM at NOAA tide stat
+ ion Isles of Shoals (Gosport Harbor) (8427031). Predicted only: no water
+  level sensor here\, so the chance comes from the NOAA gauge at Seavey I
+ sland (Portsmouth Harbor). Check the National Weather Service water leve
+ l forecast for Seavey Island (Portsmouth Harbor) before you go: https://
+ water.noaa.gov/gauges/seim1 . Map flooding with the Sea Level Rise app f
+ or Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nh-SHOA-20271028@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271028T093000
+DTEND;TZID=America/New_York:20271028T113000
+SUMMARY:King tide near Isles of Shoals (Gosport Harbor) (57% chance of fl
+ ooding)
+DESCRIPTION:Predicted high tide 10.04 ft MLLW at 10:30 AM at NOAA tide st
+ ation Isles of Shoals (Gosport Harbor) (8427031). Predicted only: no wat
+ er level sensor here\, so the chance comes from the NOAA gauge at Seavey
+  Island (Portsmouth Harbor). Check the National Weather Service water le
+ vel forecast for Seavey Island (Portsmouth Harbor) before you go: https:
+ //water.noaa.gov/gauges/seim1 . Map flooding with the Sea Level Rise app
+  for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nh-SHOA-20271029@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271029T101700
+DTEND;TZID=America/New_York:20271029T121700
+SUMMARY:King tide near Isles of Shoals (Gosport Harbor) (73% chance of fl
+ ooding)
+DESCRIPTION:Predicted high tide 10.21 ft MLLW at 11:17 AM at NOAA tide st
+ ation Isles of Shoals (Gosport Harbor) (8427031). Predicted only: no wat
+ er level sensor here\, so the chance comes from the NOAA gauge at Seavey
+  Island (Portsmouth Harbor). Check the National Weather Service water le
+ vel forecast for Seavey Island (Portsmouth Harbor) before you go: https:
+ //water.noaa.gov/gauges/seim1 . Map flooding with the Sea Level Rise app
+  for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nh-SHOA-20271030@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271030T110200
+DTEND;TZID=America/New_York:20271030T130200
+SUMMARY:King tide near Isles of Shoals (Gosport Harbor) (72% chance of fl
+ ooding)
+DESCRIPTION:Predicted high tide 10.19 ft MLLW at 12:02 PM at NOAA tide st
+ ation Isles of Shoals (Gosport Harbor) (8427031). Predicted only: no wat
+ er level sensor here\, so the chance comes from the NOAA gauge at Seavey
+  Island (Portsmouth Harbor). Check the National Weather Service water le
+ vel forecast for Seavey Island (Portsmouth Harbor) before you go: https:
+ //water.noaa.gov/gauges/seim1 . Map flooding with the Sea Level Rise app
+  for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nh-SHOA-20271031@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271031T114600
+DTEND;TZID=America/New_York:20271031T134600
+SUMMARY:King tide near Isles of Shoals (Gosport Harbor) (54% chance of fl
+ ooding)
+DESCRIPTION:Predicted high tide 10.00 ft MLLW at 12:46 PM at NOAA tide st
+ ation Isles of Shoals (Gosport Harbor) (8427031). Predicted only: no wat
+ er level sensor here\, so the chance comes from the NOAA gauge at Seavey
+  Island (Portsmouth Harbor). Check the National Weather Service water le
+ vel forecast for Seavey Island (Portsmouth Harbor) before you go: https:
+ //water.noaa.gov/gauges/seim1 . Map flooding with the Sea Level Rise app
+  for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nh-SHOA-20271115@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271115T101300
+DTEND;TZID=America/New_York:20271115T121300
+SUMMARY:Amplified tide near Isles of Shoals (Gosport Harbor) (40% chance 
+ of flooding)
+DESCRIPTION:Predicted high tide 9.87 ft MLLW at 11:13 AM at NOAA tide sta
+ tion Isles of Shoals (Gosport Harbor) (8427031). Predicted only: no wate
+ r level sensor here\, so the chance comes from the NOAA gauge at Seavey 
+ Island (Portsmouth Harbor). Check the National Weather Service water lev
+ el forecast for Seavey Island (Portsmouth Harbor) before you go: https:/
+ /water.noaa.gov/gauges/seim1 . Map flooding with the Sea Level Rise app 
+ for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nh-SHOA-20271116@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271116T105800
+DTEND;TZID=America/New_York:20271116T125800
+SUMMARY:King tide near Isles of Shoals (Gosport Harbor) (47% chance of fl
+ ooding)
+DESCRIPTION:Predicted high tide 9.95 ft MLLW at 11:58 AM at NOAA tide sta
+ tion Isles of Shoals (Gosport Harbor) (8427031). Predicted only: no wate
+ r level sensor here\, so the chance comes from the NOAA gauge at Seavey 
+ Island (Portsmouth Harbor). Check the National Weather Service water lev
+ el forecast for Seavey Island (Portsmouth Harbor) before you go: https:/
+ /water.noaa.gov/gauges/seim1 . Map flooding with the Sea Level Rise app 
+ for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nh-SHOA-20271117@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271117T114600
+DTEND;TZID=America/New_York:20271117T134600
+SUMMARY:Amplified tide near Isles of Shoals (Gosport Harbor) (43% chance 
+ of flooding)
+DESCRIPTION:Predicted high tide 9.90 ft MLLW at 12:46 PM at NOAA tide sta
+ tion Isles of Shoals (Gosport Harbor) (8427031). Predicted only: no wate
+ r level sensor here\, so the chance comes from the NOAA gauge at Seavey 
+ Island (Portsmouth Harbor). Check the National Weather Service water lev
+ el forecast for Seavey Island (Portsmouth Harbor) before you go: https:/
+ /water.noaa.gov/gauges/seim1 . Map flooding with the Sea Level Rise app 
+ for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nh-SHOA-20271126@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271126T081100
+DTEND;TZID=America/New_York:20271126T101100
+SUMMARY:Amplified tide near Isles of Shoals (Gosport Harbor) (35% chance 
+ of flooding)
+DESCRIPTION:Predicted high tide 9.84 ft MLLW at 9:11 AM at NOAA tide stat
+ ion Isles of Shoals (Gosport Harbor) (8427031). Predicted only: no water
+  level sensor here\, so the chance comes from the NOAA gauge at Seavey I
+ sland (Portsmouth Harbor). Check the National Weather Service water leve
+ l forecast for Seavey Island (Portsmouth Harbor) before you go: https://
+ water.noaa.gov/gauges/seim1 . Map flooding with the Sea Level Rise app f
+ or Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nh-SHOA-20271127@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271127T085800
+DTEND;TZID=America/New_York:20271127T105800
+SUMMARY:Amplified tide near Isles of Shoals (Gosport Harbor) (41% chance 
+ of flooding)
+DESCRIPTION:Predicted high tide 9.89 ft MLLW at 9:58 AM at NOAA tide stat
+ ion Isles of Shoals (Gosport Harbor) (8427031). Predicted only: no water
+  level sensor here\, so the chance comes from the NOAA gauge at Seavey I
+ sland (Portsmouth Harbor). Check the National Weather Service water leve
+ l forecast for Seavey Island (Portsmouth Harbor) before you go: https://
+ water.noaa.gov/gauges/seim1 . Map flooding with the Sea Level Rise app f
+ or Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nh-SHOA-20271128@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271128T094300
+DTEND;TZID=America/New_York:20271128T114300
+SUMMARY:Amplified tide near Isles of Shoals (Gosport Harbor) (35% chance 
+ of flooding)
+DESCRIPTION:Predicted high tide 9.82 ft MLLW at 10:43 AM at NOAA tide sta
+ tion Isles of Shoals (Gosport Harbor) (8427031). Predicted only: no wate
+ r level sensor here\, so the chance comes from the NOAA gauge at Seavey 
+ Island (Portsmouth Harbor). Check the National Weather Service water lev
+ el forecast for Seavey Island (Portsmouth Harbor) before you go: https:/
+ /water.noaa.gov/gauges/seim1 . Map flooding with the Sea Level Rise app 
+ for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nh-SHOA-20271213@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271213T090500
+DTEND;TZID=America/New_York:20271213T110500
+SUMMARY:Amplified tide near Isles of Shoals (Gosport Harbor) (43% chance 
+ of flooding)
+DESCRIPTION:Predicted high tide 9.90 ft MLLW at 10:05 AM at NOAA tide sta
+ tion Isles of Shoals (Gosport Harbor) (8427031). Predicted only: no wate
+ r level sensor here\, so the chance comes from the NOAA gauge at Seavey 
+ Island (Portsmouth Harbor). Check the National Weather Service water lev
+ el forecast for Seavey Island (Portsmouth Harbor) before you go: https:/
+ /water.noaa.gov/gauges/seim1 . Map flooding with the Sea Level Rise app 
+ for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nh-SHOA-20271214@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271214T095300
+DTEND;TZID=America/New_York:20271214T115300
+SUMMARY:King tide near Isles of Shoals (Gosport Harbor) (71% chance of fl
+ ooding)
+DESCRIPTION:Predicted high tide 10.17 ft MLLW at 10:53 AM at NOAA tide st
+ ation Isles of Shoals (Gosport Harbor) (8427031). Predicted only: no wat
+ er level sensor here\, so the chance comes from the NOAA gauge at Seavey
+  Island (Portsmouth Harbor). Check the National Weather Service water le
+ vel forecast for Seavey Island (Portsmouth Harbor) before you go: https:
+ //water.noaa.gov/gauges/seim1 . Map flooding with the Sea Level Rise app
+  for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nh-SHOA-20271215@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271215T104300
+DTEND;TZID=America/New_York:20271215T124300
+SUMMARY:King tide near Isles of Shoals (Gosport Harbor) (81% chance of fl
+ ooding)
+DESCRIPTION:Predicted high tide 10.31 ft MLLW at 11:43 AM at NOAA tide st
+ ation Isles of Shoals (Gosport Harbor) (8427031). Predicted only: no wat
+ er level sensor here\, so the chance comes from the NOAA gauge at Seavey
+  Island (Portsmouth Harbor). Check the National Weather Service water le
+ vel forecast for Seavey Island (Portsmouth Harbor) before you go: https:
+ //water.noaa.gov/gauges/seim1 . Map flooding with the Sea Level Rise app
+  for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nh-SHOA-20271216@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271216T113400
+DTEND;TZID=America/New_York:20271216T133400
+SUMMARY:King tide near Isles of Shoals (Gosport Harbor) (78% chance of fl
+ ooding)
+DESCRIPTION:Predicted high tide 10.28 ft MLLW at 12:34 PM at NOAA tide st
+ ation Isles of Shoals (Gosport Harbor) (8427031). Predicted only: no wat
+ er level sensor here\, so the chance comes from the NOAA gauge at Seavey
+  Island (Portsmouth Harbor). Check the National Weather Service water le
+ vel forecast for Seavey Island (Portsmouth Harbor) before you go: https:
+ //water.noaa.gov/gauges/seim1 . Map flooding with the Sea Level Rise app
+  for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nh-SHOA-20271217@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271217T122700
+DTEND;TZID=America/New_York:20271217T142700
+SUMMARY:King tide near Isles of Shoals (Gosport Harbor) (59% chance of fl
+ ooding)
+DESCRIPTION:Predicted high tide 10.06 ft MLLW at 1:27 PM at NOAA tide sta
+ tion Isles of Shoals (Gosport Harbor) (8427031). Predicted only: no wate
+ r level sensor here\, so the chance comes from the NOAA gauge at Seavey 
+ Island (Portsmouth Harbor). Check the National Weather Service water lev
+ el forecast for Seavey Island (Portsmouth Harbor) before you go: https:/
+ /water.noaa.gov/gauges/seim1 . Map flooding with the Sea Level Rise app 
+ for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

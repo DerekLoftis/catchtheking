@@ -1,0 +1,581 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//VIMS CCRM//Rhode Island Tidal Flooding Calendar 2027//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:2027 high tides (RI) - Point Judith (Harbor of Refuge)
+X-WR-TIMEZONE:America/New_York
+REFRESH-INTERVAL;VALUE=DURATION:P7D
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:ctk2027-ri-PTJU-20270121@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270121T052300
+DTEND;TZID=America/New_York:20270121T072300
+SUMMARY:Highest tides of the month near Point Judith (Harbor of Refuge) (
+ 6% chance of flooding)
+DESCRIPTION:Predicted high tide 3.73 ft MLLW at 6:23 AM at NOAA tide stat
+ ion Point Judith (Harbor of Refuge) (8455083). Predicted only: no water 
+ level sensor here\, so the chance comes from the NOAA gauge at Newport. 
+ Check the National Weather Service water level forecast for Newport befo
+ re you go: https://water.noaa.gov/gauges/nwpr1 . Map flooding with the S
+ ea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ri-PTJU-20270122@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270122T061500
+DTEND;TZID=America/New_York:20270122T081500
+SUMMARY:Highest tides of the month near Point Judith (Harbor of Refuge) (
+ 9% chance of flooding)
+DESCRIPTION:Predicted high tide 3.85 ft MLLW at 7:15 AM at NOAA tide stat
+ ion Point Judith (Harbor of Refuge) (8455083). Predicted only: no water 
+ level sensor here\, so the chance comes from the NOAA gauge at Newport. 
+ Check the National Weather Service water level forecast for Newport befo
+ re you go: https://water.noaa.gov/gauges/nwpr1 . Map flooding with the S
+ ea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ri-PTJU-20270123@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270123T070600
+DTEND;TZID=America/New_York:20270123T090600
+SUMMARY:Highest tides of the month near Point Judith (Harbor of Refuge) (
+ 9% chance of flooding)
+DESCRIPTION:Predicted high tide 3.85 ft MLLW at 8:06 AM at NOAA tide stat
+ ion Point Judith (Harbor of Refuge) (8455083). Predicted only: no water 
+ level sensor here\, so the chance comes from the NOAA gauge at Newport. 
+ Check the National Weather Service water level forecast for Newport befo
+ re you go: https://water.noaa.gov/gauges/nwpr1 . Map flooding with the S
+ ea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ri-PTJU-20270220@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270220T060300
+DTEND;TZID=America/New_York:20270220T080300
+SUMMARY:Highest tides of the month near Point Judith (Harbor of Refuge) (
+ 6% chance of flooding)
+DESCRIPTION:Predicted high tide 3.63 ft MLLW at 7:03 AM at NOAA tide stat
+ ion Point Judith (Harbor of Refuge) (8455083). Predicted only: no water 
+ level sensor here\, so the chance comes from the NOAA gauge at Newport. 
+ Check the National Weather Service water level forecast for Newport befo
+ re you go: https://water.noaa.gov/gauges/nwpr1 . Map flooding with the S
+ ea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ri-PTJU-20270221@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270221T191400
+DTEND;TZID=America/New_York:20270221T211400
+SUMMARY:Highest tides of the month near Point Judith (Harbor of Refuge) (
+ 8% chance of flooding)
+DESCRIPTION:Predicted high tide 3.83 ft MLLW at 8:14 PM at NOAA tide stat
+ ion Point Judith (Harbor of Refuge) (8455083). Predicted only: no water 
+ level sensor here\, so the chance comes from the NOAA gauge at Newport. 
+ Check the National Weather Service water level forecast for Newport befo
+ re you go: https://water.noaa.gov/gauges/nwpr1 . Map flooding with the S
+ ea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ri-PTJU-20270222@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270222T200000
+DTEND;TZID=America/New_York:20270222T220000
+SUMMARY:Highest tides of the month near Point Judith (Harbor of Refuge) (
+ 7% chance of flooding)
+DESCRIPTION:Predicted high tide 3.79 ft MLLW at 9:00 PM at NOAA tide stat
+ ion Point Judith (Harbor of Refuge) (8455083). Predicted only: no water 
+ level sensor here\, so the chance comes from the NOAA gauge at Newport. 
+ Check the National Weather Service water level forecast for Newport befo
+ re you go: https://water.noaa.gov/gauges/nwpr1 . Map flooding with the S
+ ea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ri-PTJU-20270321@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270321T191000
+DTEND;TZID=America/New_York:20270321T211000
+SUMMARY:Highest tides of the month near Point Judith (Harbor of Refuge) (
+ 10% chance of flooding)
+DESCRIPTION:Predicted high tide 3.89 ft MLLW at 8:10 PM at NOAA tide stat
+ ion Point Judith (Harbor of Refuge) (8455083). Predicted only: no water 
+ level sensor here\, so the chance comes from the NOAA gauge at Newport. 
+ Check the National Weather Service water level forecast for Newport befo
+ re you go: https://water.noaa.gov/gauges/nwpr1 . Map flooding with the S
+ ea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ri-PTJU-20270322@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270322T195500
+DTEND;TZID=America/New_York:20270322T215500
+SUMMARY:Highest tides of the month near Point Judith (Harbor of Refuge) (
+ 13% chance of flooding)
+DESCRIPTION:Predicted high tide 3.96 ft MLLW at 8:55 PM at NOAA tide stat
+ ion Point Judith (Harbor of Refuge) (8455083). Predicted only: no water 
+ level sensor here\, so the chance comes from the NOAA gauge at Newport. 
+ Check the National Weather Service water level forecast for Newport befo
+ re you go: https://water.noaa.gov/gauges/nwpr1 . Map flooding with the S
+ ea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ri-PTJU-20270323@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270323T203900
+DTEND;TZID=America/New_York:20270323T223900
+SUMMARY:Highest tides of the month near Point Judith (Harbor of Refuge) (
+ 10% chance of flooding)
+DESCRIPTION:Predicted high tide 3.89 ft MLLW at 9:39 PM at NOAA tide stat
+ ion Point Judith (Harbor of Refuge) (8455083). Predicted only: no water 
+ level sensor here\, so the chance comes from the NOAA gauge at Newport. 
+ Check the National Weather Service water level forecast for Newport befo
+ re you go: https://water.noaa.gov/gauges/nwpr1 . Map flooding with the S
+ ea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ri-PTJU-20270419@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270419T185200
+DTEND;TZID=America/New_York:20270419T205200
+SUMMARY:Highest tides of the month near Point Judith (Harbor of Refuge) (
+ 13% chance of flooding)
+DESCRIPTION:Predicted high tide 3.94 ft MLLW at 7:52 PM at NOAA tide stat
+ ion Point Judith (Harbor of Refuge) (8455083). Predicted only: no water 
+ level sensor here\, so the chance comes from the NOAA gauge at Newport. 
+ Check the National Weather Service water level forecast for Newport befo
+ re you go: https://water.noaa.gov/gauges/nwpr1 . Map flooding with the S
+ ea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ri-PTJU-20270420@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270420T193500
+DTEND;TZID=America/New_York:20270420T213500
+SUMMARY:Highest tides of the month near Point Judith (Harbor of Refuge) (
+ 13% chance of flooding)
+DESCRIPTION:Predicted high tide 3.96 ft MLLW at 8:35 PM at NOAA tide stat
+ ion Point Judith (Harbor of Refuge) (8455083). Predicted only: no water 
+ level sensor here\, so the chance comes from the NOAA gauge at Newport. 
+ Check the National Weather Service water level forecast for Newport befo
+ re you go: https://water.noaa.gov/gauges/nwpr1 . Map flooding with the S
+ ea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ri-PTJU-20270421@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270421T201700
+DTEND;TZID=America/New_York:20270421T221700
+SUMMARY:Highest tides of the month near Point Judith (Harbor of Refuge) (
+ 10% chance of flooding)
+DESCRIPTION:Predicted high tide 3.87 ft MLLW at 9:17 PM at NOAA tide stat
+ ion Point Judith (Harbor of Refuge) (8455083). Predicted only: no water 
+ level sensor here\, so the chance comes from the NOAA gauge at Newport. 
+ Check the National Weather Service water level forecast for Newport befo
+ re you go: https://water.noaa.gov/gauges/nwpr1 . Map flooding with the S
+ ea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ri-PTJU-20270506@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270506T193300
+DTEND;TZID=America/New_York:20270506T213300
+SUMMARY:Highest tides of the month near Point Judith (Harbor of Refuge) (
+ 19% chance of flooding)
+DESCRIPTION:Predicted high tide 4.07 ft MLLW at 8:33 PM at NOAA tide stat
+ ion Point Judith (Harbor of Refuge) (8455083). Predicted only: no water 
+ level sensor here\, so the chance comes from the NOAA gauge at Newport. 
+ Check the National Weather Service water level forecast for Newport befo
+ re you go: https://water.noaa.gov/gauges/nwpr1 . Map flooding with the S
+ ea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ri-PTJU-20270507@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270507T201900
+DTEND;TZID=America/New_York:20270507T221900
+SUMMARY:Highest tides of the month near Point Judith (Harbor of Refuge) (
+ 21% chance of flooding)
+DESCRIPTION:Predicted high tide 4.10 ft MLLW at 9:19 PM at NOAA tide stat
+ ion Point Judith (Harbor of Refuge) (8455083). Predicted only: no water 
+ level sensor here\, so the chance comes from the NOAA gauge at Newport. 
+ Check the National Weather Service water level forecast for Newport befo
+ re you go: https://water.noaa.gov/gauges/nwpr1 . Map flooding with the S
+ ea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ri-PTJU-20270508@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270508T210900
+DTEND;TZID=America/New_York:20270508T230900
+SUMMARY:Highest tides of the month near Point Judith (Harbor of Refuge) (
+ 16% chance of flooding)
+DESCRIPTION:Predicted high tide 4.01 ft MLLW at 10:09 PM at NOAA tide sta
+ tion Point Judith (Harbor of Refuge) (8455083). Predicted only: no water
+  level sensor here\, so the chance comes from the NOAA gauge at Newport.
+  Check the National Weather Service water level forecast for Newport bef
+ ore you go: https://water.noaa.gov/gauges/nwpr1 . Map flooding with the 
+ Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ri-PTJU-20270604@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270604T191300
+DTEND;TZID=America/New_York:20270604T211300
+SUMMARY:Amplified tide near Point Judith (Harbor of Refuge) (31% chance o
+ f flooding)
+DESCRIPTION:Predicted high tide 4.21 ft MLLW at 8:13 PM at NOAA tide stat
+ ion Point Judith (Harbor of Refuge) (8455083). Predicted only: no water 
+ level sensor here\, so the chance comes from the NOAA gauge at Newport. 
+ Check the National Weather Service water level forecast for Newport befo
+ re you go: https://water.noaa.gov/gauges/nwpr1 . Map flooding with the S
+ ea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ri-PTJU-20270605@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270605T200400
+DTEND;TZID=America/New_York:20270605T220400
+SUMMARY:Amplified tide near Point Judith (Harbor of Refuge) (35% chance o
+ f flooding)
+DESCRIPTION:Predicted high tide 4.25 ft MLLW at 9:04 PM at NOAA tide stat
+ ion Point Judith (Harbor of Refuge) (8455083). Predicted only: no water 
+ level sensor here\, so the chance comes from the NOAA gauge at Newport. 
+ Check the National Weather Service water level forecast for Newport befo
+ re you go: https://water.noaa.gov/gauges/nwpr1 . Map flooding with the S
+ ea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ri-PTJU-20270606@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270606T205700
+DTEND;TZID=America/New_York:20270606T225700
+SUMMARY:Amplified tide near Point Judith (Harbor of Refuge) (25% chance o
+ f flooding)
+DESCRIPTION:Predicted high tide 4.16 ft MLLW at 9:57 PM at NOAA tide stat
+ ion Point Judith (Harbor of Refuge) (8455083). Predicted only: no water 
+ level sensor here\, so the chance comes from the NOAA gauge at Newport. 
+ Check the National Weather Service water level forecast for Newport befo
+ re you go: https://water.noaa.gov/gauges/nwpr1 . Map flooding with the S
+ ea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ri-PTJU-20270703@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270703T185700
+DTEND;TZID=America/New_York:20270703T205700
+SUMMARY:Amplified tide near Point Judith (Harbor of Refuge) (30% chance o
+ f flooding)
+DESCRIPTION:Predicted high tide 4.20 ft MLLW at 7:57 PM at NOAA tide stat
+ ion Point Judith (Harbor of Refuge) (8455083). Predicted only: no water 
+ level sensor here\, so the chance comes from the NOAA gauge at Newport. 
+ Check the National Weather Service water level forecast for Newport befo
+ re you go: https://water.noaa.gov/gauges/nwpr1 . Map flooding with the S
+ ea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ri-PTJU-20270704@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270704T195100
+DTEND;TZID=America/New_York:20270704T215100
+SUMMARY:Amplified tide near Point Judith (Harbor of Refuge) (36% chance o
+ f flooding)
+DESCRIPTION:Predicted high tide 4.26 ft MLLW at 8:51 PM at NOAA tide stat
+ ion Point Judith (Harbor of Refuge) (8455083). Predicted only: no water 
+ level sensor here\, so the chance comes from the NOAA gauge at Newport. 
+ Check the National Weather Service water level forecast for Newport befo
+ re you go: https://water.noaa.gov/gauges/nwpr1 . Map flooding with the S
+ ea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ri-PTJU-20270705@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270705T204500
+DTEND;TZID=America/New_York:20270705T224500
+SUMMARY:Amplified tide near Point Judith (Harbor of Refuge) (30% chance o
+ f flooding)
+DESCRIPTION:Predicted high tide 4.19 ft MLLW at 9:45 PM at NOAA tide stat
+ ion Point Judith (Harbor of Refuge) (8455083). Predicted only: no water 
+ level sensor here\, so the chance comes from the NOAA gauge at Newport. 
+ Check the National Weather Service water level forecast for Newport befo
+ re you go: https://water.noaa.gov/gauges/nwpr1 . Map flooding with the S
+ ea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ri-PTJU-20270801@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270801T184500
+DTEND;TZID=America/New_York:20270801T204500
+SUMMARY:Highest tides of the month near Point Judith (Harbor of Refuge) (
+ 22% chance of flooding)
+DESCRIPTION:Predicted high tide 4.12 ft MLLW at 7:45 PM at NOAA tide stat
+ ion Point Judith (Harbor of Refuge) (8455083). Predicted only: no water 
+ level sensor here\, so the chance comes from the NOAA gauge at Newport. 
+ Check the National Weather Service water level forecast for Newport befo
+ re you go: https://water.noaa.gov/gauges/nwpr1 . Map flooding with the S
+ ea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ri-PTJU-20270802@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270802T193800
+DTEND;TZID=America/New_York:20270802T213800
+SUMMARY:Amplified tide near Point Judith (Harbor of Refuge) (30% chance o
+ f flooding)
+DESCRIPTION:Predicted high tide 4.19 ft MLLW at 8:38 PM at NOAA tide stat
+ ion Point Judith (Harbor of Refuge) (8455083). Predicted only: no water 
+ level sensor here\, so the chance comes from the NOAA gauge at Newport. 
+ Check the National Weather Service water level forecast for Newport befo
+ re you go: https://water.noaa.gov/gauges/nwpr1 . Map flooding with the S
+ ea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ri-PTJU-20270803@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270803T202900
+DTEND;TZID=America/New_York:20270803T222900
+SUMMARY:Highest tides of the month near Point Judith (Harbor of Refuge) (
+ 23% chance of flooding)
+DESCRIPTION:Predicted high tide 4.14 ft MLLW at 9:29 PM at NOAA tide stat
+ ion Point Judith (Harbor of Refuge) (8455083). Predicted only: no water 
+ level sensor here\, so the chance comes from the NOAA gauge at Newport. 
+ Check the National Weather Service water level forecast for Newport befo
+ re you go: https://water.noaa.gov/gauges/nwpr1 . Map flooding with the S
+ ea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ri-PTJU-20270901@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270901T074900
+DTEND;TZID=America/New_York:20270901T094900
+SUMMARY:Amplified tide near Point Judith (Harbor of Refuge) (29% chance o
+ f flooding)
+DESCRIPTION:Predicted high tide 4.18 ft MLLW at 8:49 AM at NOAA tide stat
+ ion Point Judith (Harbor of Refuge) (8455083). Predicted only: no water 
+ level sensor here\, so the chance comes from the NOAA gauge at Newport. 
+ Check the National Weather Service water level forecast for Newport befo
+ re you go: https://water.noaa.gov/gauges/nwpr1 . Map flooding with the S
+ ea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ri-PTJU-20270902@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270902T083800
+DTEND;TZID=America/New_York:20270902T103800
+SUMMARY:Amplified tide near Point Judith (Harbor of Refuge) (36% chance o
+ f flooding)
+DESCRIPTION:Predicted high tide 4.26 ft MLLW at 9:38 AM at NOAA tide stat
+ ion Point Judith (Harbor of Refuge) (8455083). Predicted only: no water 
+ level sensor here\, so the chance comes from the NOAA gauge at Newport. 
+ Check the National Weather Service water level forecast for Newport befo
+ re you go: https://water.noaa.gov/gauges/nwpr1 . Map flooding with the S
+ ea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ri-PTJU-20270903@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270903T092700
+DTEND;TZID=America/New_York:20270903T112700
+SUMMARY:Amplified tide near Point Judith (Harbor of Refuge) (29% chance o
+ f flooding)
+DESCRIPTION:Predicted high tide 4.19 ft MLLW at 10:27 AM at NOAA tide sta
+ tion Point Judith (Harbor of Refuge) (8455083). Predicted only: no water
+  level sensor here\, so the chance comes from the NOAA gauge at Newport.
+  Check the National Weather Service water level forecast for Newport bef
+ ore you go: https://water.noaa.gov/gauges/nwpr1 . Map flooding with the 
+ Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ri-PTJU-20270930@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270930T073100
+DTEND;TZID=America/New_York:20270930T093100
+SUMMARY:Amplified tide near Point Judith (Harbor of Refuge) (41% chance o
+ f flooding)
+DESCRIPTION:Predicted high tide 4.28 ft MLLW at 8:31 AM at NOAA tide stat
+ ion Point Judith (Harbor of Refuge) (8455083). Predicted only: no water 
+ level sensor here\, so the chance comes from the NOAA gauge at Newport. 
+ Check the National Weather Service water level forecast for Newport befo
+ re you go: https://water.noaa.gov/gauges/nwpr1 . Map flooding with the S
+ ea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ri-PTJU-20271001@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271001T081800
+DTEND;TZID=America/New_York:20271001T101800
+SUMMARY:Amplified tide near Point Judith (Harbor of Refuge) (42% chance o
+ f flooding)
+DESCRIPTION:Predicted high tide 4.29 ft MLLW at 9:18 AM at NOAA tide stat
+ ion Point Judith (Harbor of Refuge) (8455083). Predicted only: no water 
+ level sensor here\, so the chance comes from the NOAA gauge at Newport. 
+ Check the National Weather Service water level forecast for Newport befo
+ re you go: https://water.noaa.gov/gauges/nwpr1 . Map flooding with the S
+ ea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ri-PTJU-20271002@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271002T090300
+DTEND;TZID=America/New_York:20271002T110300
+SUMMARY:Amplified tide near Point Judith (Harbor of Refuge) (27% chance o
+ f flooding)
+DESCRIPTION:Predicted high tide 4.17 ft MLLW at 10:03 AM at NOAA tide sta
+ tion Point Judith (Harbor of Refuge) (8455083). Predicted only: no water
+  level sensor here\, so the chance comes from the NOAA gauge at Newport.
+  Check the National Weather Service water level forecast for Newport bef
+ ore you go: https://water.noaa.gov/gauges/nwpr1 . Map flooding with the 
+ Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ri-PTJU-20271003@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271003T094800
+DTEND;TZID=America/New_York:20271003T114800
+SUMMARY:Highest tides of the month near Point Judith (Harbor of Refuge) (
+ 12% chance of flooding)
+DESCRIPTION:Predicted high tide 3.92 ft MLLW at 10:48 AM at NOAA tide sta
+ tion Point Judith (Harbor of Refuge) (8455083). Predicted only: no water
+  level sensor here\, so the chance comes from the NOAA gauge at Newport.
+  Check the National Weather Service water level forecast for Newport bef
+ ore you go: https://water.noaa.gov/gauges/nwpr1 . Map flooding with the 
+ Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ri-PTJU-20271114@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271114T061500
+DTEND;TZID=America/New_York:20271114T081500
+SUMMARY:Highest tides of the month near Point Judith (Harbor of Refuge) (
+ 9% chance of flooding)
+DESCRIPTION:Predicted high tide 3.87 ft MLLW at 7:15 AM at NOAA tide stat
+ ion Point Judith (Harbor of Refuge) (8455083). Predicted only: no water 
+ level sensor here\, so the chance comes from the NOAA gauge at Newport. 
+ Check the National Weather Service water level forecast for Newport befo
+ re you go: https://water.noaa.gov/gauges/nwpr1 . Map flooding with the S
+ ea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ri-PTJU-20271115@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271115T065800
+DTEND;TZID=America/New_York:20271115T085800
+SUMMARY:Highest tides of the month near Point Judith (Harbor of Refuge) (
+ 13% chance of flooding)
+DESCRIPTION:Predicted high tide 3.94 ft MLLW at 7:58 AM at NOAA tide stat
+ ion Point Judith (Harbor of Refuge) (8455083). Predicted only: no water 
+ level sensor here\, so the chance comes from the NOAA gauge at Newport. 
+ Check the National Weather Service water level forecast for Newport befo
+ re you go: https://water.noaa.gov/gauges/nwpr1 . Map flooding with the S
+ ea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ri-PTJU-20271116@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271116T074400
+DTEND;TZID=America/New_York:20271116T094400
+SUMMARY:Highest tides of the month near Point Judith (Harbor of Refuge) (
+ 11% chance of flooding)
+DESCRIPTION:Predicted high tide 3.91 ft MLLW at 8:44 AM at NOAA tide stat
+ ion Point Judith (Harbor of Refuge) (8455083). Predicted only: no water 
+ level sensor here\, so the chance comes from the NOAA gauge at Newport. 
+ Check the National Weather Service water level forecast for Newport befo
+ re you go: https://water.noaa.gov/gauges/nwpr1 . Map flooding with the S
+ ea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ri-PTJU-20271213@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271213T055200
+DTEND;TZID=America/New_York:20271213T075200
+SUMMARY:Highest tides of the month near Point Judith (Harbor of Refuge) (
+ 8% chance of flooding)
+DESCRIPTION:Predicted high tide 3.82 ft MLLW at 6:52 AM at NOAA tide stat
+ ion Point Judith (Harbor of Refuge) (8455083). Predicted only: no water 
+ level sensor here\, so the chance comes from the NOAA gauge at Newport. 
+ Check the National Weather Service water level forecast for Newport befo
+ re you go: https://water.noaa.gov/gauges/nwpr1 . Map flooding with the S
+ ea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ri-PTJU-20271214@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271214T064000
+DTEND;TZID=America/New_York:20271214T084000
+SUMMARY:Highest tides of the month near Point Judith (Harbor of Refuge) (
+ 12% chance of flooding)
+DESCRIPTION:Predicted high tide 3.92 ft MLLW at 7:40 AM at NOAA tide stat
+ ion Point Judith (Harbor of Refuge) (8455083). Predicted only: no water 
+ level sensor here\, so the chance comes from the NOAA gauge at Newport. 
+ Check the National Weather Service water level forecast for Newport befo
+ re you go: https://water.noaa.gov/gauges/nwpr1 . Map flooding with the S
+ ea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ri-PTJU-20271215@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271215T072900
+DTEND;TZID=America/New_York:20271215T092900
+SUMMARY:Highest tides of the month near Point Judith (Harbor of Refuge) (
+ 11% chance of flooding)
+DESCRIPTION:Predicted high tide 3.90 ft MLLW at 8:29 AM at NOAA tide stat
+ ion Point Judith (Harbor of Refuge) (8455083). Predicted only: no water 
+ level sensor here\, so the chance comes from the NOAA gauge at Newport. 
+ Check the National Weather Service water level forecast for Newport befo
+ re you go: https://water.noaa.gov/gauges/nwpr1 . Map flooding with the S
+ ea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

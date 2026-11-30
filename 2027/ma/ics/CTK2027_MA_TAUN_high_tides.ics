@@ -1,0 +1,1293 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//VIMS CCRM//Massachusetts Tidal Flooding Calendar 2027//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:2027 high tides (MA) - Taunton River (Steep Brook)
+X-WR-TIMEZONE:America/New_York
+REFRESH-INTERVAL;VALUE=DURATION:P7D
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:ctk2027-ma-TAUN-20270121@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270121T054900
+DTEND;TZID=America/New_York:20270121T074900
+SUMMARY:Amplified tide near Taunton River (Steep Brook) (37% chance of fl
+ ooding)
+DESCRIPTION:Predicted high tide 5.63 ft MLLW at 6:49 AM at NOAA tide stat
+ ion Taunton River (Steep Brook) (8447281). Predicted only: no water leve
+ l sensor here\, so the chance comes from the NOAA gauge at Fall River (M
+ ount Hope Bay). Check the National Weather Service water level forecast 
+ for Fall River (Mount Hope Bay) before you go: https://water.noaa.gov/ga
+ uges/frvm3 . Map flooding with the Sea Level Rise app for Catch the King
+ : https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-TAUN-20270122@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270122T064100
+DTEND;TZID=America/New_York:20270122T084100
+SUMMARY:King tide near Taunton River (Steep Brook) (59% chance of flooding)
+DESCRIPTION:Predicted high tide 5.86 ft MLLW at 7:41 AM at NOAA tide stat
+ ion Taunton River (Steep Brook) (8447281). Predicted only: no water leve
+ l sensor here\, so the chance comes from the NOAA gauge at Fall River (M
+ ount Hope Bay). Check the National Weather Service water level forecast 
+ for Fall River (Mount Hope Bay) before you go: https://water.noaa.gov/ga
+ uges/frvm3 . Map flooding with the Sea Level Rise app for Catch the King
+ : https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-TAUN-20270123@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270123T073200
+DTEND;TZID=America/New_York:20270123T093200
+SUMMARY:King tide near Taunton River (Steep Brook) (63% chance of flooding)
+DESCRIPTION:Predicted high tide 5.89 ft MLLW at 8:32 AM at NOAA tide stat
+ ion Taunton River (Steep Brook) (8447281). Predicted only: no water leve
+ l sensor here\, so the chance comes from the NOAA gauge at Fall River (M
+ ount Hope Bay). Check the National Weather Service water level forecast 
+ for Fall River (Mount Hope Bay) before you go: https://water.noaa.gov/ga
+ uges/frvm3 . Map flooding with the Sea Level Rise app for Catch the King
+ : https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-TAUN-20270124@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270124T082100
+DTEND;TZID=America/New_York:20270124T102100
+SUMMARY:Amplified tide near Taunton River (Steep Brook) (45% chance of fl
+ ooding)
+DESCRIPTION:Predicted high tide 5.71 ft MLLW at 9:21 AM at NOAA tide stat
+ ion Taunton River (Steep Brook) (8447281). Predicted only: no water leve
+ l sensor here\, so the chance comes from the NOAA gauge at Fall River (M
+ ount Hope Bay). Check the National Weather Service water level forecast 
+ for Fall River (Mount Hope Bay) before you go: https://water.noaa.gov/ga
+ uges/frvm3 . Map flooding with the Sea Level Rise app for Catch the King
+ : https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-TAUN-20270220@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270220T062500
+DTEND;TZID=America/New_York:20270220T082500
+SUMMARY:Amplified tide near Taunton River (Steep Brook) (37% chance of fl
+ ooding)
+DESCRIPTION:Predicted high tide 5.63 ft MLLW at 7:25 AM at NOAA tide stat
+ ion Taunton River (Steep Brook) (8447281). Predicted only: no water leve
+ l sensor here\, so the chance comes from the NOAA gauge at Fall River (M
+ ount Hope Bay). Check the National Weather Service water level forecast 
+ for Fall River (Mount Hope Bay) before you go: https://water.noaa.gov/ga
+ uges/frvm3 . Map flooding with the Sea Level Rise app for Catch the King
+ : https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-TAUN-20270221@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270221T071300
+DTEND;TZID=America/New_York:20270221T091300
+SUMMARY:King tide near Taunton River (Steep Brook) (51% chance of flooding)
+DESCRIPTION:Predicted high tide 5.65 ft MLLW at 8:13 AM at NOAA tide stat
+ ion Taunton River (Steep Brook) (8447281). Predicted only: no water leve
+ l sensor here\, so the chance comes from the NOAA gauge at Fall River (M
+ ount Hope Bay). Check the National Weather Service water level forecast 
+ for Fall River (Mount Hope Bay) before you go: https://water.noaa.gov/ga
+ uges/frvm3 . Map flooding with the Sea Level Rise app for Catch the King
+ : https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-TAUN-20270222@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270222T202400
+DTEND;TZID=America/New_York:20270222T222400
+SUMMARY:King tide near Taunton River (Steep Brook) (50% chance of flooding)
+DESCRIPTION:Predicted high tide 5.76 ft MLLW at 9:24 PM at NOAA tide stat
+ ion Taunton River (Steep Brook) (8447281). Predicted only: no water leve
+ l sensor here\, so the chance comes from the NOAA gauge at Fall River (M
+ ount Hope Bay). Check the National Weather Service water level forecast 
+ for Fall River (Mount Hope Bay) before you go: https://water.noaa.gov/ga
+ uges/frvm3 . Map flooding with the Sea Level Rise app for Catch the King
+ : https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-TAUN-20270223@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270223T211200
+DTEND;TZID=America/New_York:20270223T231200
+SUMMARY:Amplified tide near Taunton River (Steep Brook) (31% chance of fl
+ ooding)
+DESCRIPTION:Predicted high tide 5.54 ft MLLW at 10:12 PM at NOAA tide sta
+ tion Taunton River (Steep Brook) (8447281). Predicted only: no water lev
+ el sensor here\, so the chance comes from the NOAA gauge at Fall River (
+ Mount Hope Bay). Check the National Weather Service water level forecast
+  for Fall River (Mount Hope Bay) before you go: https://water.noaa.gov/g
+ auges/frvm3 . Map flooding with the Sea Level Rise app for Catch the Kin
+ g: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-TAUN-20270320@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270320T184000
+DTEND;TZID=America/New_York:20270320T204000
+SUMMARY:Amplified tide near Taunton River (Steep Brook) (29% chance of fl
+ ooding)
+DESCRIPTION:Predicted high tide 5.50 ft MLLW at 7:40 PM at NOAA tide stat
+ ion Taunton River (Steep Brook) (8447281). Predicted only: no water leve
+ l sensor here\, so the chance comes from the NOAA gauge at Fall River (M
+ ount Hope Bay). Check the National Weather Service water level forecast 
+ for Fall River (Mount Hope Bay) before you go: https://water.noaa.gov/ga
+ uges/frvm3 . Map flooding with the Sea Level Rise app for Catch the King
+ : https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-TAUN-20270321@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270321T192900
+DTEND;TZID=America/New_York:20270321T212900
+SUMMARY:King tide near Taunton River (Steep Brook) (56% chance of flooding)
+DESCRIPTION:Predicted high tide 5.83 ft MLLW at 8:29 PM at NOAA tide stat
+ ion Taunton River (Steep Brook) (8447281). Predicted only: no water leve
+ l sensor here\, so the chance comes from the NOAA gauge at Fall River (M
+ ount Hope Bay). Check the National Weather Service water level forecast 
+ for Fall River (Mount Hope Bay) before you go: https://water.noaa.gov/ga
+ uges/frvm3 . Map flooding with the Sea Level Rise app for Catch the King
+ : https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-TAUN-20270322@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270322T201500
+DTEND;TZID=America/New_York:20270322T221500
+SUMMARY:King tide near Taunton River (Steep Brook) (70% chance of flooding)
+DESCRIPTION:Predicted high tide 5.96 ft MLLW at 9:15 PM at NOAA tide stat
+ ion Taunton River (Steep Brook) (8447281). Predicted only: no water leve
+ l sensor here\, so the chance comes from the NOAA gauge at Fall River (M
+ ount Hope Bay). Check the National Weather Service water level forecast 
+ for Fall River (Mount Hope Bay) before you go: https://water.noaa.gov/ga
+ uges/frvm3 . Map flooding with the Sea Level Rise app for Catch the King
+ : https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-TAUN-20270323@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270323T210000
+DTEND;TZID=America/New_York:20270323T230000
+SUMMARY:King tide near Taunton River (Steep Brook) (58% chance of flooding)
+DESCRIPTION:Predicted high tide 5.85 ft MLLW at 10:00 PM at NOAA tide sta
+ tion Taunton River (Steep Brook) (8447281). Predicted only: no water lev
+ el sensor here\, so the chance comes from the NOAA gauge at Fall River (
+ Mount Hope Bay). Check the National Weather Service water level forecast
+  for Fall River (Mount Hope Bay) before you go: https://water.noaa.gov/g
+ auges/frvm3 . Map flooding with the Sea Level Rise app for Catch the Kin
+ g: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-TAUN-20270324@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270324T214500
+DTEND;TZID=America/New_York:20270324T234500
+SUMMARY:Amplified tide near Taunton River (Steep Brook) (32% chance of fl
+ ooding)
+DESCRIPTION:Predicted high tide 5.55 ft MLLW at 10:45 PM at NOAA tide sta
+ tion Taunton River (Steep Brook) (8447281). Predicted only: no water lev
+ el sensor here\, so the chance comes from the NOAA gauge at Fall River (
+ Mount Hope Bay). Check the National Weather Service water level forecast
+  for Fall River (Mount Hope Bay) before you go: https://water.noaa.gov/g
+ auges/frvm3 . Map flooding with the Sea Level Rise app for Catch the Kin
+ g: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-TAUN-20270418@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270418T182100
+DTEND;TZID=America/New_York:20270418T202100
+SUMMARY:Amplified tide near Taunton River (Steep Brook) (42% chance of fl
+ ooding)
+DESCRIPTION:Predicted high tide 5.69 ft MLLW at 7:21 PM at NOAA tide stat
+ ion Taunton River (Steep Brook) (8447281). Predicted only: no water leve
+ l sensor here\, so the chance comes from the NOAA gauge at Fall River (M
+ ount Hope Bay). Check the National Weather Service water level forecast 
+ for Fall River (Mount Hope Bay) before you go: https://water.noaa.gov/ga
+ uges/frvm3 . Map flooding with the Sea Level Rise app for Catch the King
+ : https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-TAUN-20270419@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270419T190800
+DTEND;TZID=America/New_York:20270419T210800
+SUMMARY:King tide near Taunton River (Steep Brook) (63% chance of flooding)
+DESCRIPTION:Predicted high tide 5.90 ft MLLW at 8:08 PM at NOAA tide stat
+ ion Taunton River (Steep Brook) (8447281). Predicted only: no water leve
+ l sensor here\, so the chance comes from the NOAA gauge at Fall River (M
+ ount Hope Bay). Check the National Weather Service water level forecast 
+ for Fall River (Mount Hope Bay) before you go: https://water.noaa.gov/ga
+ uges/frvm3 . Map flooding with the Sea Level Rise app for Catch the King
+ : https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-TAUN-20270420@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270420T195300
+DTEND;TZID=America/New_York:20270420T215300
+SUMMARY:King tide near Taunton River (Steep Brook) (65% chance of flooding)
+DESCRIPTION:Predicted high tide 5.91 ft MLLW at 8:53 PM at NOAA tide stat
+ ion Taunton River (Steep Brook) (8447281). Predicted only: no water leve
+ l sensor here\, so the chance comes from the NOAA gauge at Fall River (M
+ ount Hope Bay). Check the National Weather Service water level forecast 
+ for Fall River (Mount Hope Bay) before you go: https://water.noaa.gov/ga
+ uges/frvm3 . Map flooding with the Sea Level Rise app for Catch the King
+ : https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-TAUN-20270421@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270421T203600
+DTEND;TZID=America/New_York:20270421T223600
+SUMMARY:Amplified tide near Taunton River (Steep Brook) (48% chance of fl
+ ooding)
+DESCRIPTION:Predicted high tide 5.74 ft MLLW at 9:36 PM at NOAA tide stat
+ ion Taunton River (Steep Brook) (8447281). Predicted only: no water leve
+ l sensor here\, so the chance comes from the NOAA gauge at Fall River (M
+ ount Hope Bay). Check the National Weather Service water level forecast 
+ for Fall River (Mount Hope Bay) before you go: https://water.noaa.gov/ga
+ uges/frvm3 . Map flooding with the Sea Level Rise app for Catch the King
+ : https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-TAUN-20270505@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270505T191600
+DTEND;TZID=America/New_York:20270505T211600
+SUMMARY:Amplified tide near Taunton River (Steep Brook) (30% chance of fl
+ ooding)
+DESCRIPTION:Predicted high tide 5.52 ft MLLW at 8:16 PM at NOAA tide stat
+ ion Taunton River (Steep Brook) (8447281). Predicted only: no water leve
+ l sensor here\, so the chance comes from the NOAA gauge at Fall River (M
+ ount Hope Bay). Check the National Weather Service water level forecast 
+ for Fall River (Mount Hope Bay) before you go: https://water.noaa.gov/ga
+ uges/frvm3 . Map flooding with the Sea Level Rise app for Catch the King
+ : https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-TAUN-20270506@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270506T200100
+DTEND;TZID=America/New_York:20270506T220100
+SUMMARY:Amplified tide near Taunton River (Steep Brook) (44% chance of fl
+ ooding)
+DESCRIPTION:Predicted high tide 5.71 ft MLLW at 9:01 PM at NOAA tide stat
+ ion Taunton River (Steep Brook) (8447281). Predicted only: no water leve
+ l sensor here\, so the chance comes from the NOAA gauge at Fall River (M
+ ount Hope Bay). Check the National Weather Service water level forecast 
+ for Fall River (Mount Hope Bay) before you go: https://water.noaa.gov/ga
+ uges/frvm3 . Map flooding with the Sea Level Rise app for Catch the King
+ : https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-TAUN-20270507@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270507T204800
+DTEND;TZID=America/New_York:20270507T224800
+SUMMARY:King tide near Taunton River (Steep Brook) (49% chance of flooding)
+DESCRIPTION:Predicted high tide 5.76 ft MLLW at 9:48 PM at NOAA tide stat
+ ion Taunton River (Steep Brook) (8447281). Predicted only: no water leve
+ l sensor here\, so the chance comes from the NOAA gauge at Fall River (M
+ ount Hope Bay). Check the National Weather Service water level forecast 
+ for Fall River (Mount Hope Bay) before you go: https://water.noaa.gov/ga
+ uges/frvm3 . Map flooding with the Sea Level Rise app for Catch the King
+ : https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-TAUN-20270508@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270508T213900
+DTEND;TZID=America/New_York:20270508T233900
+SUMMARY:Amplified tide near Taunton River (Steep Brook) (40% chance of fl
+ ooding)
+DESCRIPTION:Predicted high tide 5.67 ft MLLW at 10:39 PM at NOAA tide sta
+ tion Taunton River (Steep Brook) (8447281). Predicted only: no water lev
+ el sensor here\, so the chance comes from the NOAA gauge at Fall River (
+ Mount Hope Bay). Check the National Weather Service water level forecast
+  for Fall River (Mount Hope Bay) before you go: https://water.noaa.gov/g
+ auges/frvm3 . Map flooding with the Sea Level Rise app for Catch the Kin
+ g: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-TAUN-20270509@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270509T223300
+DTEND;TZID=America/New_York:20270510T003300
+SUMMARY:Amplified tide near Taunton River (Steep Brook) (28% chance of fl
+ ooding)
+DESCRIPTION:Predicted high tide 5.50 ft MLLW at 11:33 PM at NOAA tide sta
+ tion Taunton River (Steep Brook) (8447281). Predicted only: no water lev
+ el sensor here\, so the chance comes from the NOAA gauge at Fall River (
+ Mount Hope Bay). Check the National Weather Service water level forecast
+  for Fall River (Mount Hope Bay) before you go: https://water.noaa.gov/g
+ auges/frvm3 . Map flooding with the Sea Level Rise app for Catch the Kin
+ g: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-TAUN-20270517@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270517T180000
+DTEND;TZID=America/New_York:20270517T200000
+SUMMARY:Amplified tide near Taunton River (Steep Brook) (36% chance of fl
+ ooding)
+DESCRIPTION:Predicted high tide 5.62 ft MLLW at 7:00 PM at NOAA tide stat
+ ion Taunton River (Steep Brook) (8447281). Predicted only: no water leve
+ l sensor here\, so the chance comes from the NOAA gauge at Fall River (M
+ ount Hope Bay). Check the National Weather Service water level forecast 
+ for Fall River (Mount Hope Bay) before you go: https://water.noaa.gov/ga
+ uges/frvm3 . Map flooding with the Sea Level Rise app for Catch the King
+ : https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-TAUN-20270518@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270518T184700
+DTEND;TZID=America/New_York:20270518T204700
+SUMMARY:Amplified tide near Taunton River (Steep Brook) (42% chance of fl
+ ooding)
+DESCRIPTION:Predicted high tide 5.69 ft MLLW at 7:47 PM at NOAA tide stat
+ ion Taunton River (Steep Brook) (8447281). Predicted only: no water leve
+ l sensor here\, so the chance comes from the NOAA gauge at Fall River (M
+ ount Hope Bay). Check the National Weather Service water level forecast 
+ for Fall River (Mount Hope Bay) before you go: https://water.noaa.gov/ga
+ uges/frvm3 . Map flooding with the Sea Level Rise app for Catch the King
+ : https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-TAUN-20270519@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270519T193200
+DTEND;TZID=America/New_York:20270519T213200
+SUMMARY:Amplified tide near Taunton River (Steep Brook) (37% chance of fl
+ ooding)
+DESCRIPTION:Predicted high tide 5.64 ft MLLW at 8:32 PM at NOAA tide stat
+ ion Taunton River (Steep Brook) (8447281). Predicted only: no water leve
+ l sensor here\, so the chance comes from the NOAA gauge at Fall River (M
+ ount Hope Bay). Check the National Weather Service water level forecast 
+ for Fall River (Mount Hope Bay) before you go: https://water.noaa.gov/ga
+ uges/frvm3 . Map flooding with the Sea Level Rise app for Catch the King
+ : https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-TAUN-20270520@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270520T201500
+DTEND;TZID=America/New_York:20270520T221500
+SUMMARY:Amplified tide near Taunton River (Steep Brook) (26% chance of fl
+ ooding)
+DESCRIPTION:Predicted high tide 5.48 ft MLLW at 9:15 PM at NOAA tide stat
+ ion Taunton River (Steep Brook) (8447281). Predicted only: no water leve
+ l sensor here\, so the chance comes from the NOAA gauge at Fall River (M
+ ount Hope Bay). Check the National Weather Service water level forecast 
+ for Fall River (Mount Hope Bay) before you go: https://water.noaa.gov/ga
+ uges/frvm3 . Map flooding with the Sea Level Rise app for Catch the King
+ : https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-TAUN-20270603@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270603T185200
+DTEND;TZID=America/New_York:20270603T205200
+SUMMARY:Amplified tide near Taunton River (Steep Brook) (46% chance of fl
+ ooding)
+DESCRIPTION:Predicted high tide 5.73 ft MLLW at 7:52 PM at NOAA tide stat
+ ion Taunton River (Steep Brook) (8447281). Predicted only: no water leve
+ l sensor here\, so the chance comes from the NOAA gauge at Fall River (M
+ ount Hope Bay). Check the National Weather Service water level forecast 
+ for Fall River (Mount Hope Bay) before you go: https://water.noaa.gov/ga
+ uges/frvm3 . Map flooding with the Sea Level Rise app for Catch the King
+ : https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-TAUN-20270604@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270604T194200
+DTEND;TZID=America/New_York:20270604T214200
+SUMMARY:King tide near Taunton River (Steep Brook) (70% chance of flooding)
+DESCRIPTION:Predicted high tide 5.96 ft MLLW at 8:42 PM at NOAA tide stat
+ ion Taunton River (Steep Brook) (8447281). Predicted only: no water leve
+ l sensor here\, so the chance comes from the NOAA gauge at Fall River (M
+ ount Hope Bay). Check the National Weather Service water level forecast 
+ for Fall River (Mount Hope Bay) before you go: https://water.noaa.gov/ga
+ uges/frvm3 . Map flooding with the Sea Level Rise app for Catch the King
+ : https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-TAUN-20270605@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270605T203400
+DTEND;TZID=America/New_York:20270605T223400
+SUMMARY:King tide near Taunton River (Steep Brook) (76% chance of flooding)
+DESCRIPTION:Predicted high tide 6.05 ft MLLW at 9:34 PM at NOAA tide stat
+ ion Taunton River (Steep Brook) (8447281). Predicted only: no water leve
+ l sensor here\, so the chance comes from the NOAA gauge at Fall River (M
+ ount Hope Bay). Check the National Weather Service water level forecast 
+ for Fall River (Mount Hope Bay) before you go: https://water.noaa.gov/ga
+ uges/frvm3 . Map flooding with the Sea Level Rise app for Catch the King
+ : https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-TAUN-20270606@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270606T212600
+DTEND;TZID=America/New_York:20270606T232600
+SUMMARY:King tide near Taunton River (Steep Brook) (73% chance of flooding)
+DESCRIPTION:Predicted high tide 6.00 ft MLLW at 10:26 PM at NOAA tide sta
+ tion Taunton River (Steep Brook) (8447281). Predicted only: no water lev
+ el sensor here\, so the chance comes from the NOAA gauge at Fall River (
+ Mount Hope Bay). Check the National Weather Service water level forecast
+  for Fall River (Mount Hope Bay) before you go: https://water.noaa.gov/g
+ auges/frvm3 . Map flooding with the Sea Level Rise app for Catch the Kin
+ g: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-TAUN-20270607@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270607T222100
+DTEND;TZID=America/New_York:20270608T002100
+SUMMARY:King tide near Taunton River (Steep Brook) (54% chance of flooding)
+DESCRIPTION:Predicted high tide 5.82 ft MLLW at 11:21 PM at NOAA tide sta
+ tion Taunton River (Steep Brook) (8447281). Predicted only: no water lev
+ el sensor here\, so the chance comes from the NOAA gauge at Fall River (
+ Mount Hope Bay). Check the National Weather Service water level forecast
+  for Fall River (Mount Hope Bay) before you go: https://water.noaa.gov/g
+ auges/frvm3 . Map flooding with the Sea Level Rise app for Catch the Kin
+ g: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-TAUN-20270609@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270608T231700
+DTEND;TZID=America/New_York:20270609T011700
+SUMMARY:Amplified tide near Taunton River (Steep Brook) (32% chance of fl
+ ooding)
+DESCRIPTION:Predicted high tide 5.55 ft MLLW at 12:17 AM at NOAA tide sta
+ tion Taunton River (Steep Brook) (8447281). Predicted only: no water lev
+ el sensor here\, so the chance comes from the NOAA gauge at Fall River (
+ Mount Hope Bay). Check the National Weather Service water level forecast
+  for Fall River (Mount Hope Bay) before you go: https://water.noaa.gov/g
+ auges/frvm3 . Map flooding with the Sea Level Rise app for Catch the Kin
+ g: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-TAUN-20270702@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270702T183400
+DTEND;TZID=America/New_York:20270702T203400
+SUMMARY:King tide near Taunton River (Steep Brook) (54% chance of flooding)
+DESCRIPTION:Predicted high tide 5.81 ft MLLW at 7:34 PM at NOAA tide stat
+ ion Taunton River (Steep Brook) (8447281). Predicted only: no water leve
+ l sensor here\, so the chance comes from the NOAA gauge at Fall River (M
+ ount Hope Bay). Check the National Weather Service water level forecast 
+ for Fall River (Mount Hope Bay) before you go: https://water.noaa.gov/ga
+ uges/frvm3 . Map flooding with the Sea Level Rise app for Catch the King
+ : https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-TAUN-20270703@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270703T192700
+DTEND;TZID=America/New_York:20270703T212700
+SUMMARY:King tide near Taunton River (Steep Brook) (81% chance of flooding)
+DESCRIPTION:Predicted high tide 6.10 ft MLLW at 8:27 PM at NOAA tide stat
+ ion Taunton River (Steep Brook) (8447281). Predicted only: no water leve
+ l sensor here\, so the chance comes from the NOAA gauge at Fall River (M
+ ount Hope Bay). Check the National Weather Service water level forecast 
+ for Fall River (Mount Hope Bay) before you go: https://water.noaa.gov/ga
+ uges/frvm3 . Map flooding with the Sea Level Rise app for Catch the King
+ : https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-TAUN-20270704@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270704T202000
+DTEND;TZID=America/New_York:20270704T222000
+SUMMARY:King tide near Taunton River (Steep Brook) (89% chance of flooding)
+DESCRIPTION:Predicted high tide 6.24 ft MLLW at 9:20 PM at NOAA tide stat
+ ion Taunton River (Steep Brook) (8447281). Predicted only: no water leve
+ l sensor here\, so the chance comes from the NOAA gauge at Fall River (M
+ ount Hope Bay). Check the National Weather Service water level forecast 
+ for Fall River (Mount Hope Bay) before you go: https://water.noaa.gov/ga
+ uges/frvm3 . Map flooding with the Sea Level Rise app for Catch the King
+ : https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-TAUN-20270705@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270705T211200
+DTEND;TZID=America/New_York:20270705T231200
+SUMMARY:King tide near Taunton River (Steep Brook) (86% chance of flooding)
+DESCRIPTION:Predicted high tide 6.20 ft MLLW at 10:12 PM at NOAA tide sta
+ tion Taunton River (Steep Brook) (8447281). Predicted only: no water lev
+ el sensor here\, so the chance comes from the NOAA gauge at Fall River (
+ Mount Hope Bay). Check the National Weather Service water level forecast
+  for Fall River (Mount Hope Bay) before you go: https://water.noaa.gov/g
+ auges/frvm3 . Map flooding with the Sea Level Rise app for Catch the Kin
+ g: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-TAUN-20270706@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270706T220400
+DTEND;TZID=America/New_York:20270707T000400
+SUMMARY:King tide near Taunton River (Steep Brook) (73% chance of flooding)
+DESCRIPTION:Predicted high tide 5.99 ft MLLW at 11:04 PM at NOAA tide sta
+ tion Taunton River (Steep Brook) (8447281). Predicted only: no water lev
+ el sensor here\, so the chance comes from the NOAA gauge at Fall River (
+ Mount Hope Bay). Check the National Weather Service water level forecast
+  for Fall River (Mount Hope Bay) before you go: https://water.noaa.gov/g
+ auges/frvm3 . Map flooding with the Sea Level Rise app for Catch the Kin
+ g: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-TAUN-20270707@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270707T103600
+DTEND;TZID=America/New_York:20270707T123600
+SUMMARY:Amplified tide near Taunton River (Steep Brook) (43% chance of fl
+ ooding)
+DESCRIPTION:Predicted high tide 5.70 ft MLLW at 11:36 AM at NOAA tide sta
+ tion Taunton River (Steep Brook) (8447281). Predicted only: no water lev
+ el sensor here\, so the chance comes from the NOAA gauge at Fall River (
+ Mount Hope Bay). Check the National Weather Service water level forecast
+  for Fall River (Mount Hope Bay) before you go: https://water.noaa.gov/g
+ auges/frvm3 . Map flooding with the Sea Level Rise app for Catch the Kin
+ g: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-TAUN-20270708@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270708T113100
+DTEND;TZID=America/New_York:20270708T133100
+SUMMARY:Amplified tide near Taunton River (Steep Brook) (41% chance of fl
+ ooding)
+DESCRIPTION:Predicted high tide 5.68 ft MLLW at 12:31 PM at NOAA tide sta
+ tion Taunton River (Steep Brook) (8447281). Predicted only: no water lev
+ el sensor here\, so the chance comes from the NOAA gauge at Fall River (
+ Mount Hope Bay). Check the National Weather Service water level forecast
+  for Fall River (Mount Hope Bay) before you go: https://water.noaa.gov/g
+ auges/frvm3 . Map flooding with the Sea Level Rise app for Catch the Kin
+ g: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-TAUN-20270709@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270709T122700
+DTEND;TZID=America/New_York:20270709T142700
+SUMMARY:Amplified tide near Taunton River (Steep Brook) (35% chance of fl
+ ooding)
+DESCRIPTION:Predicted high tide 5.59 ft MLLW at 1:27 PM at NOAA tide stat
+ ion Taunton River (Steep Brook) (8447281). Predicted only: no water leve
+ l sensor here\, so the chance comes from the NOAA gauge at Fall River (M
+ ount Hope Bay). Check the National Weather Service water level forecast 
+ for Fall River (Mount Hope Bay) before you go: https://water.noaa.gov/ga
+ uges/frvm3 . Map flooding with the Sea Level Rise app for Catch the King
+ : https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-TAUN-20270710@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270710T132300
+DTEND;TZID=America/New_York:20270710T152300
+SUMMARY:Amplified tide near Taunton River (Steep Brook) (25% chance of fl
+ ooding)
+DESCRIPTION:Predicted high tide 5.45 ft MLLW at 2:23 PM at NOAA tide stat
+ ion Taunton River (Steep Brook) (8447281). Predicted only: no water leve
+ l sensor here\, so the chance comes from the NOAA gauge at Fall River (M
+ ount Hope Bay). Check the National Weather Service water level forecast 
+ for Fall River (Mount Hope Bay) before you go: https://water.noaa.gov/ga
+ uges/frvm3 . Map flooding with the Sea Level Rise app for Catch the King
+ : https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-TAUN-20270731@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270731T181800
+DTEND;TZID=America/New_York:20270731T201800
+SUMMARY:King tide near Taunton River (Steep Brook) (56% chance of flooding)
+DESCRIPTION:Predicted high tide 5.83 ft MLLW at 7:18 PM at NOAA tide stat
+ ion Taunton River (Steep Brook) (8447281). Predicted only: no water leve
+ l sensor here\, so the chance comes from the NOAA gauge at Fall River (M
+ ount Hope Bay). Check the National Weather Service water level forecast 
+ for Fall River (Mount Hope Bay) before you go: https://water.noaa.gov/ga
+ uges/frvm3 . Map flooding with the Sea Level Rise app for Catch the King
+ : https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-TAUN-20270801@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270801T191200
+DTEND;TZID=America/New_York:20270801T211200
+SUMMARY:King tide near Taunton River (Steep Brook) (83% chance of flooding)
+DESCRIPTION:Predicted high tide 6.14 ft MLLW at 8:12 PM at NOAA tide stat
+ ion Taunton River (Steep Brook) (8447281). Predicted only: no water leve
+ l sensor here\, so the chance comes from the NOAA gauge at Fall River (M
+ ount Hope Bay). Check the National Weather Service water level forecast 
+ for Fall River (Mount Hope Bay) before you go: https://water.noaa.gov/ga
+ uges/frvm3 . Map flooding with the Sea Level Rise app for Catch the King
+ : https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-TAUN-20270802@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270802T200300
+DTEND;TZID=America/New_York:20270802T220300
+SUMMARY:King tide near Taunton River (Steep Brook) (91% chance of flooding)
+DESCRIPTION:Predicted high tide 6.29 ft MLLW at 9:03 PM at NOAA tide stat
+ ion Taunton River (Steep Brook) (8447281). Predicted only: no water leve
+ l sensor here\, so the chance comes from the NOAA gauge at Fall River (M
+ ount Hope Bay). Check the National Weather Service water level forecast 
+ for Fall River (Mount Hope Bay) before you go: https://water.noaa.gov/ga
+ uges/frvm3 . Map flooding with the Sea Level Rise app for Catch the King
+ : https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-TAUN-20270803@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270803T205300
+DTEND;TZID=America/New_York:20270803T225300
+SUMMARY:King tide near Taunton River (Steep Brook) (88% chance of flooding)
+DESCRIPTION:Predicted high tide 6.22 ft MLLW at 9:53 PM at NOAA tide stat
+ ion Taunton River (Steep Brook) (8447281). Predicted only: no water leve
+ l sensor here\, so the chance comes from the NOAA gauge at Fall River (M
+ ount Hope Bay). Check the National Weather Service water level forecast 
+ for Fall River (Mount Hope Bay) before you go: https://water.noaa.gov/ga
+ uges/frvm3 . Map flooding with the Sea Level Rise app for Catch the King
+ : https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-TAUN-20270804@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270804T092200
+DTEND;TZID=America/New_York:20270804T112200
+SUMMARY:King tide near Taunton River (Steep Brook) (82% chance of flooding)
+DESCRIPTION:Predicted high tide 6.11 ft MLLW at 10:22 AM at NOAA tide sta
+ tion Taunton River (Steep Brook) (8447281). Predicted only: no water lev
+ el sensor here\, so the chance comes from the NOAA gauge at Fall River (
+ Mount Hope Bay). Check the National Weather Service water level forecast
+  for Fall River (Mount Hope Bay) before you go: https://water.noaa.gov/g
+ auges/frvm3 . Map flooding with the Sea Level Rise app for Catch the Kin
+ g: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-TAUN-20270805@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270805T101300
+DTEND;TZID=America/New_York:20270805T121300
+SUMMARY:King tide near Taunton River (Steep Brook) (81% chance of flooding)
+DESCRIPTION:Predicted high tide 6.11 ft MLLW at 11:13 AM at NOAA tide sta
+ tion Taunton River (Steep Brook) (8447281). Predicted only: no water lev
+ el sensor here\, so the chance comes from the NOAA gauge at Fall River (
+ Mount Hope Bay). Check the National Weather Service water level forecast
+  for Fall River (Mount Hope Bay) before you go: https://water.noaa.gov/g
+ auges/frvm3 . Map flooding with the Sea Level Rise app for Catch the Kin
+ g: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-TAUN-20270806@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270806T110600
+DTEND;TZID=America/New_York:20270806T130600
+SUMMARY:King tide near Taunton River (Steep Brook) (70% chance of flooding)
+DESCRIPTION:Predicted high tide 5.95 ft MLLW at 12:06 PM at NOAA tide sta
+ tion Taunton River (Steep Brook) (8447281). Predicted only: no water lev
+ el sensor here\, so the chance comes from the NOAA gauge at Fall River (
+ Mount Hope Bay). Check the National Weather Service water level forecast
+  for Fall River (Mount Hope Bay) before you go: https://water.noaa.gov/g
+ auges/frvm3 . Map flooding with the Sea Level Rise app for Catch the Kin
+ g: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-TAUN-20270807@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270807T120100
+DTEND;TZID=America/New_York:20270807T140100
+SUMMARY:Amplified tide near Taunton River (Steep Brook) (41% chance of fl
+ ooding)
+DESCRIPTION:Predicted high tide 5.69 ft MLLW at 1:01 PM at NOAA tide stat
+ ion Taunton River (Steep Brook) (8447281). Predicted only: no water leve
+ l sensor here\, so the chance comes from the NOAA gauge at Fall River (M
+ ount Hope Bay). Check the National Weather Service water level forecast 
+ for Fall River (Mount Hope Bay) before you go: https://water.noaa.gov/ga
+ uges/frvm3 . Map flooding with the Sea Level Rise app for Catch the King
+ : https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-TAUN-20270829@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270829T180200
+DTEND;TZID=America/New_York:20270829T200200
+SUMMARY:King tide near Taunton River (Steep Brook) (51% chance of flooding)
+DESCRIPTION:Predicted high tide 5.77 ft MLLW at 7:02 PM at NOAA tide stat
+ ion Taunton River (Steep Brook) (8447281). Predicted only: no water leve
+ l sensor here\, so the chance comes from the NOAA gauge at Fall River (M
+ ount Hope Bay). Check the National Weather Service water level forecast 
+ for Fall River (Mount Hope Bay) before you go: https://water.noaa.gov/ga
+ uges/frvm3 . Map flooding with the Sea Level Rise app for Catch the King
+ : https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-TAUN-20270830@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270830T185400
+DTEND;TZID=America/New_York:20270830T205400
+SUMMARY:King tide near Taunton River (Steep Brook) (76% chance of flooding)
+DESCRIPTION:Predicted high tide 6.04 ft MLLW at 7:54 PM at NOAA tide stat
+ ion Taunton River (Steep Brook) (8447281). Predicted only: no water leve
+ l sensor here\, so the chance comes from the NOAA gauge at Fall River (M
+ ount Hope Bay). Check the National Weather Service water level forecast 
+ for Fall River (Mount Hope Bay) before you go: https://water.noaa.gov/ga
+ uges/frvm3 . Map flooding with the Sea Level Rise app for Catch the King
+ : https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-TAUN-20270831@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270831T072000
+DTEND;TZID=America/New_York:20270831T092000
+SUMMARY:King tide near Taunton River (Steep Brook) (82% chance of flooding)
+DESCRIPTION:Predicted high tide 6.03 ft MLLW at 8:20 AM at NOAA tide stat
+ ion Taunton River (Steep Brook) (8447281). Predicted only: no water leve
+ l sensor here\, so the chance comes from the NOAA gauge at Fall River (M
+ ount Hope Bay). Check the National Weather Service water level forecast 
+ for Fall River (Mount Hope Bay) before you go: https://water.noaa.gov/ga
+ uges/frvm3 . Map flooding with the Sea Level Rise app for Catch the King
+ : https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-TAUN-20270901@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270901T081000
+DTEND;TZID=America/New_York:20270901T101000
+SUMMARY:King tide near Taunton River (Steep Brook) (93% chance of flooding)
+DESCRIPTION:Predicted high tide 6.34 ft MLLW at 9:10 AM at NOAA tide stat
+ ion Taunton River (Steep Brook) (8447281). Predicted only: no water leve
+ l sensor here\, so the chance comes from the NOAA gauge at Fall River (M
+ ount Hope Bay). Check the National Weather Service water level forecast 
+ for Fall River (Mount Hope Bay) before you go: https://water.noaa.gov/ga
+ uges/frvm3 . Map flooding with the Sea Level Rise app for Catch the King
+ : https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-TAUN-20270902@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270902T085900
+DTEND;TZID=America/New_York:20270902T105900
+SUMMARY:King tide near Taunton River (Steep Brook) (95% chance of flooding)
+DESCRIPTION:Predicted high tide 6.43 ft MLLW at 9:59 AM at NOAA tide stat
+ ion Taunton River (Steep Brook) (8447281). Predicted only: no water leve
+ l sensor here\, so the chance comes from the NOAA gauge at Fall River (M
+ ount Hope Bay). Check the National Weather Service water level forecast 
+ for Fall River (Mount Hope Bay) before you go: https://water.noaa.gov/ga
+ uges/frvm3 . Map flooding with the Sea Level Rise app for Catch the King
+ : https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-TAUN-20270903@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270903T094800
+DTEND;TZID=America/New_York:20270903T114800
+SUMMARY:King tide near Taunton River (Steep Brook) (92% chance of flooding)
+DESCRIPTION:Predicted high tide 6.30 ft MLLW at 10:48 AM at NOAA tide sta
+ tion Taunton River (Steep Brook) (8447281). Predicted only: no water lev
+ el sensor here\, so the chance comes from the NOAA gauge at Fall River (
+ Mount Hope Bay). Check the National Weather Service water level forecast
+  for Fall River (Mount Hope Bay) before you go: https://water.noaa.gov/g
+ auges/frvm3 . Map flooding with the Sea Level Rise app for Catch the Kin
+ g: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-TAUN-20270904@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270904T103900
+DTEND;TZID=America/New_York:20270904T123900
+SUMMARY:King tide near Taunton River (Steep Brook) (73% chance of flooding)
+DESCRIPTION:Predicted high tide 5.99 ft MLLW at 11:39 AM at NOAA tide sta
+ tion Taunton River (Steep Brook) (8447281). Predicted only: no water lev
+ el sensor here\, so the chance comes from the NOAA gauge at Fall River (
+ Mount Hope Bay). Check the National Weather Service water level forecast
+  for Fall River (Mount Hope Bay) before you go: https://water.noaa.gov/g
+ auges/frvm3 . Map flooding with the Sea Level Rise app for Catch the Kin
+ g: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-TAUN-20270905@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270905T113100
+DTEND;TZID=America/New_York:20270905T133100
+SUMMARY:Amplified tide near Taunton River (Steep Brook) (33% chance of fl
+ ooding)
+DESCRIPTION:Predicted high tide 5.57 ft MLLW at 12:31 PM at NOAA tide sta
+ tion Taunton River (Steep Brook) (8447281). Predicted only: no water lev
+ el sensor here\, so the chance comes from the NOAA gauge at Fall River (
+ Mount Hope Bay). Check the National Weather Service water level forecast
+  for Fall River (Mount Hope Bay) before you go: https://water.noaa.gov/g
+ auges/frvm3 . Map flooding with the Sea Level Rise app for Catch the Kin
+ g: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-TAUN-20270927@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270927T174300
+DTEND;TZID=America/New_York:20270927T194300
+SUMMARY:Amplified tide near Taunton River (Steep Brook) (30% chance of fl
+ ooding)
+DESCRIPTION:Predicted high tide 5.53 ft MLLW at 6:43 PM at NOAA tide stat
+ ion Taunton River (Steep Brook) (8447281). Predicted only: no water leve
+ l sensor here\, so the chance comes from the NOAA gauge at Fall River (M
+ ount Hope Bay). Check the National Weather Service water level forecast 
+ for Fall River (Mount Hope Bay) before you go: https://water.noaa.gov/ga
+ uges/frvm3 . Map flooding with the Sea Level Rise app for Catch the King
+ : https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-TAUN-20270928@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270928T061000
+DTEND;TZID=America/New_York:20270928T081000
+SUMMARY:King tide near Taunton River (Steep Brook) (60% chance of flooding)
+DESCRIPTION:Predicted high tide 5.87 ft MLLW at 7:10 AM at NOAA tide stat
+ ion Taunton River (Steep Brook) (8447281). Predicted only: no water leve
+ l sensor here\, so the chance comes from the NOAA gauge at Fall River (M
+ ount Hope Bay). Check the National Weather Service water level forecast 
+ for Fall River (Mount Hope Bay) before you go: https://water.noaa.gov/ga
+ uges/frvm3 . Map flooding with the Sea Level Rise app for Catch the King
+ : https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-TAUN-20270929@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270929T070000
+DTEND;TZID=America/New_York:20270929T090000
+SUMMARY:King tide near Taunton River (Steep Brook) (90% chance of flooding)
+DESCRIPTION:Predicted high tide 6.28 ft MLLW at 8:00 AM at NOAA tide stat
+ ion Taunton River (Steep Brook) (8447281). Predicted only: no water leve
+ l sensor here\, so the chance comes from the NOAA gauge at Fall River (M
+ ount Hope Bay). Check the National Weather Service water level forecast 
+ for Fall River (Mount Hope Bay) before you go: https://water.noaa.gov/ga
+ uges/frvm3 . Map flooding with the Sea Level Rise app for Catch the King
+ : https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-TAUN-20270930@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270930T074800
+DTEND;TZID=America/New_York:20270930T094800
+SUMMARY:King tide near Taunton River (Steep Brook) (96% chance of flooding)
+DESCRIPTION:Predicted high tide 6.49 ft MLLW at 8:48 AM at NOAA tide stat
+ ion Taunton River (Steep Brook) (8447281). Predicted only: no water leve
+ l sensor here\, so the chance comes from the NOAA gauge at Fall River (M
+ ount Hope Bay). Check the National Weather Service water level forecast 
+ for Fall River (Mount Hope Bay) before you go: https://water.noaa.gov/ga
+ uges/frvm3 . Map flooding with the Sea Level Rise app for Catch the King
+ : https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-TAUN-20271001@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271001T083600
+DTEND;TZID=America/New_York:20271001T103600
+SUMMARY:King tide near Taunton River (Steep Brook) (95% chance of flooding)
+DESCRIPTION:Predicted high tide 6.47 ft MLLW at 9:36 AM at NOAA tide stat
+ ion Taunton River (Steep Brook) (8447281). Predicted only: no water leve
+ l sensor here\, so the chance comes from the NOAA gauge at Fall River (M
+ ount Hope Bay). Check the National Weather Service water level forecast 
+ for Fall River (Mount Hope Bay) before you go: https://water.noaa.gov/ga
+ uges/frvm3 . Map flooding with the Sea Level Rise app for Catch the King
+ : https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-TAUN-20271002@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271002T092300
+DTEND;TZID=America/New_York:20271002T112300
+SUMMARY:King tide near Taunton River (Steep Brook) (88% chance of flooding)
+DESCRIPTION:Predicted high tide 6.22 ft MLLW at 10:23 AM at NOAA tide sta
+ tion Taunton River (Steep Brook) (8447281). Predicted only: no water lev
+ el sensor here\, so the chance comes from the NOAA gauge at Fall River (
+ Mount Hope Bay). Check the National Weather Service water level forecast
+  for Fall River (Mount Hope Bay) before you go: https://water.noaa.gov/g
+ auges/frvm3 . Map flooding with the Sea Level Rise app for Catch the Kin
+ g: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-TAUN-20271003@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271003T101100
+DTEND;TZID=America/New_York:20271003T121100
+SUMMARY:King tide near Taunton River (Steep Brook) (53% chance of flooding)
+DESCRIPTION:Predicted high tide 5.80 ft MLLW at 11:11 AM at NOAA tide sta
+ tion Taunton River (Steep Brook) (8447281). Predicted only: no water lev
+ el sensor here\, so the chance comes from the NOAA gauge at Fall River (
+ Mount Hope Bay). Check the National Weather Service water level forecast
+  for Fall River (Mount Hope Bay) before you go: https://water.noaa.gov/g
+ auges/frvm3 . Map flooding with the Sea Level Rise app for Catch the Kin
+ g: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-TAUN-20271026@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271026T045700
+DTEND;TZID=America/New_York:20271026T065700
+SUMMARY:Amplified tide near Taunton River (Steep Brook) (29% chance of fl
+ ooding)
+DESCRIPTION:Predicted high tide 5.51 ft MLLW at 5:57 AM at NOAA tide stat
+ ion Taunton River (Steep Brook) (8447281). Predicted only: no water leve
+ l sensor here\, so the chance comes from the NOAA gauge at Fall River (M
+ ount Hope Bay). Check the National Weather Service water level forecast 
+ for Fall River (Mount Hope Bay) before you go: https://water.noaa.gov/ga
+ uges/frvm3 . Map flooding with the Sea Level Rise app for Catch the King
+ : https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-TAUN-20271027@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271027T055100
+DTEND;TZID=America/New_York:20271027T075100
+SUMMARY:King tide near Taunton River (Steep Brook) (66% chance of flooding)
+DESCRIPTION:Predicted high tide 5.92 ft MLLW at 6:51 AM at NOAA tide stat
+ ion Taunton River (Steep Brook) (8447281). Predicted only: no water leve
+ l sensor here\, so the chance comes from the NOAA gauge at Fall River (M
+ ount Hope Bay). Check the National Weather Service water level forecast 
+ for Fall River (Mount Hope Bay) before you go: https://water.noaa.gov/ga
+ uges/frvm3 . Map flooding with the Sea Level Rise app for Catch the King
+ : https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-TAUN-20271028@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271028T064100
+DTEND;TZID=America/New_York:20271028T084100
+SUMMARY:King tide near Taunton River (Steep Brook) (86% chance of flooding)
+DESCRIPTION:Predicted high tide 6.20 ft MLLW at 7:41 AM at NOAA tide stat
+ ion Taunton River (Steep Brook) (8447281). Predicted only: no water leve
+ l sensor here\, so the chance comes from the NOAA gauge at Fall River (M
+ ount Hope Bay). Check the National Weather Service water level forecast 
+ for Fall River (Mount Hope Bay) before you go: https://water.noaa.gov/ga
+ uges/frvm3 . Map flooding with the Sea Level Rise app for Catch the King
+ : https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-TAUN-20271029@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271029T072800
+DTEND;TZID=America/New_York:20271029T092800
+SUMMARY:King tide near Taunton River (Steep Brook) (90% chance of flooding)
+DESCRIPTION:Predicted high tide 6.28 ft MLLW at 8:28 AM at NOAA tide stat
+ ion Taunton River (Steep Brook) (8447281). Predicted only: no water leve
+ l sensor here\, so the chance comes from the NOAA gauge at Fall River (M
+ ount Hope Bay). Check the National Weather Service water level forecast 
+ for Fall River (Mount Hope Bay) before you go: https://water.noaa.gov/ga
+ uges/frvm3 . Map flooding with the Sea Level Rise app for Catch the King
+ : https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-TAUN-20271030@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271030T081400
+DTEND;TZID=America/New_York:20271030T101400
+SUMMARY:King tide near Taunton River (Steep Brook) (84% chance of flooding)
+DESCRIPTION:Predicted high tide 6.16 ft MLLW at 9:14 AM at NOAA tide stat
+ ion Taunton River (Steep Brook) (8447281). Predicted only: no water leve
+ l sensor here\, so the chance comes from the NOAA gauge at Fall River (M
+ ount Hope Bay). Check the National Weather Service water level forecast 
+ for Fall River (Mount Hope Bay) before you go: https://water.noaa.gov/ga
+ uges/frvm3 . Map flooding with the Sea Level Rise app for Catch the King
+ : https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-TAUN-20271031@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271031T090000
+DTEND;TZID=America/New_York:20271031T110000
+SUMMARY:King tide near Taunton River (Steep Brook) (60% chance of flooding)
+DESCRIPTION:Predicted high tide 5.87 ft MLLW at 10:00 AM at NOAA tide sta
+ tion Taunton River (Steep Brook) (8447281). Predicted only: no water lev
+ el sensor here\, so the chance comes from the NOAA gauge at Fall River (
+ Mount Hope Bay). Check the National Weather Service water level forecast
+  for Fall River (Mount Hope Bay) before you go: https://water.noaa.gov/g
+ auges/frvm3 . Map flooding with the Sea Level Rise app for Catch the Kin
+ g: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-TAUN-20271101@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271101T094600
+DTEND;TZID=America/New_York:20271101T114600
+SUMMARY:Amplified tide near Taunton River (Steep Brook) (25% chance of fl
+ ooding)
+DESCRIPTION:Predicted high tide 5.45 ft MLLW at 10:46 AM at NOAA tide sta
+ tion Taunton River (Steep Brook) (8447281). Predicted only: no water lev
+ el sensor here\, so the chance comes from the NOAA gauge at Fall River (
+ Mount Hope Bay). Check the National Weather Service water level forecast
+  for Fall River (Mount Hope Bay) before you go: https://water.noaa.gov/g
+ auges/frvm3 . Map flooding with the Sea Level Rise app for Catch the Kin
+ g: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-TAUN-20271114@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271114T063900
+DTEND;TZID=America/New_York:20271114T083900
+SUMMARY:Amplified tide near Taunton River (Steep Brook) (27% chance of fl
+ ooding)
+DESCRIPTION:Predicted high tide 5.49 ft MLLW at 7:39 AM at NOAA tide stat
+ ion Taunton River (Steep Brook) (8447281). Predicted only: no water leve
+ l sensor here\, so the chance comes from the NOAA gauge at Fall River (M
+ ount Hope Bay). Check the National Weather Service water level forecast 
+ for Fall River (Mount Hope Bay) before you go: https://water.noaa.gov/ga
+ uges/frvm3 . Map flooding with the Sea Level Rise app for Catch the King
+ : https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-TAUN-20271115@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271115T072400
+DTEND;TZID=America/New_York:20271115T092400
+SUMMARY:Amplified tide near Taunton River (Steep Brook) (34% chance of fl
+ ooding)
+DESCRIPTION:Predicted high tide 5.57 ft MLLW at 8:24 AM at NOAA tide stat
+ ion Taunton River (Steep Brook) (8447281). Predicted only: no water leve
+ l sensor here\, so the chance comes from the NOAA gauge at Fall River (M
+ ount Hope Bay). Check the National Weather Service water level forecast 
+ for Fall River (Mount Hope Bay) before you go: https://water.noaa.gov/ga
+ uges/frvm3 . Map flooding with the Sea Level Rise app for Catch the King
+ : https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-TAUN-20271116@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271116T081200
+DTEND;TZID=America/New_York:20271116T101200
+SUMMARY:Amplified tide near Taunton River (Steep Brook) (31% chance of fl
+ ooding)
+DESCRIPTION:Predicted high tide 5.54 ft MLLW at 9:12 AM at NOAA tide stat
+ ion Taunton River (Steep Brook) (8447281). Predicted only: no water leve
+ l sensor here\, so the chance comes from the NOAA gauge at Fall River (M
+ ount Hope Bay). Check the National Weather Service water level forecast 
+ for Fall River (Mount Hope Bay) before you go: https://water.noaa.gov/ga
+ uges/frvm3 . Map flooding with the Sea Level Rise app for Catch the King
+ : https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-TAUN-20271125@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271125T043200
+DTEND;TZID=America/New_York:20271125T063200
+SUMMARY:Amplified tide near Taunton River (Steep Brook) (35% chance of fl
+ ooding)
+DESCRIPTION:Predicted high tide 5.62 ft MLLW at 5:32 AM at NOAA tide stat
+ ion Taunton River (Steep Brook) (8447281). Predicted only: no water leve
+ l sensor here\, so the chance comes from the NOAA gauge at Fall River (M
+ ount Hope Bay). Check the National Weather Service water level forecast 
+ for Fall River (Mount Hope Bay) before you go: https://water.noaa.gov/ga
+ uges/frvm3 . Map flooding with the Sea Level Rise app for Catch the King
+ : https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-TAUN-20271126@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271126T052300
+DTEND;TZID=America/New_York:20271126T072300
+SUMMARY:Amplified tide near Taunton River (Steep Brook) (49% chance of fl
+ ooding)
+DESCRIPTION:Predicted high tide 5.75 ft MLLW at 6:23 AM at NOAA tide stat
+ ion Taunton River (Steep Brook) (8447281). Predicted only: no water leve
+ l sensor here\, so the chance comes from the NOAA gauge at Fall River (M
+ ount Hope Bay). Check the National Weather Service water level forecast 
+ for Fall River (Mount Hope Bay) before you go: https://water.noaa.gov/ga
+ uges/frvm3 . Map flooding with the Sea Level Rise app for Catch the King
+ : https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-TAUN-20271127@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271127T061100
+DTEND;TZID=America/New_York:20271127T081100
+SUMMARY:King tide near Taunton River (Steep Brook) (49% chance of flooding)
+DESCRIPTION:Predicted high tide 5.75 ft MLLW at 7:11 AM at NOAA tide stat
+ ion Taunton River (Steep Brook) (8447281). Predicted only: no water leve
+ l sensor here\, so the chance comes from the NOAA gauge at Fall River (M
+ ount Hope Bay). Check the National Weather Service water level forecast 
+ for Fall River (Mount Hope Bay) before you go: https://water.noaa.gov/ga
+ uges/frvm3 . Map flooding with the Sea Level Rise app for Catch the King
+ : https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-TAUN-20271128@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271128T065600
+DTEND;TZID=America/New_York:20271128T085600
+SUMMARY:Amplified tide near Taunton River (Steep Brook) (36% chance of fl
+ ooding)
+DESCRIPTION:Predicted high tide 5.62 ft MLLW at 7:56 AM at NOAA tide stat
+ ion Taunton River (Steep Brook) (8447281). Predicted only: no water leve
+ l sensor here\, so the chance comes from the NOAA gauge at Fall River (M
+ ount Hope Bay). Check the National Weather Service water level forecast 
+ for Fall River (Mount Hope Bay) before you go: https://water.noaa.gov/ga
+ uges/frvm3 . Map flooding with the Sea Level Rise app for Catch the King
+ : https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-TAUN-20271213@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271213T062000
+DTEND;TZID=America/New_York:20271213T082000
+SUMMARY:Amplified tide near Taunton River (Steep Brook) (25% chance of fl
+ ooding)
+DESCRIPTION:Predicted high tide 5.46 ft MLLW at 7:20 AM at NOAA tide stat
+ ion Taunton River (Steep Brook) (8447281). Predicted only: no water leve
+ l sensor here\, so the chance comes from the NOAA gauge at Fall River (M
+ ount Hope Bay). Check the National Weather Service water level forecast 
+ for Fall River (Mount Hope Bay) before you go: https://water.noaa.gov/ga
+ uges/frvm3 . Map flooding with the Sea Level Rise app for Catch the King
+ : https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-TAUN-20271214@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271214T070900
+DTEND;TZID=America/New_York:20271214T090900
+SUMMARY:Amplified tide near Taunton River (Steep Brook) (37% chance of fl
+ ooding)
+DESCRIPTION:Predicted high tide 5.63 ft MLLW at 8:09 AM at NOAA tide stat
+ ion Taunton River (Steep Brook) (8447281). Predicted only: no water leve
+ l sensor here\, so the chance comes from the NOAA gauge at Fall River (M
+ ount Hope Bay). Check the National Weather Service water level forecast 
+ for Fall River (Mount Hope Bay) before you go: https://water.noaa.gov/ga
+ uges/frvm3 . Map flooding with the Sea Level Rise app for Catch the King
+ : https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-TAUN-20271215@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271215T075900
+DTEND;TZID=America/New_York:20271215T095900
+SUMMARY:Amplified tide near Taunton River (Steep Brook) (40% chance of fl
+ ooding)
+DESCRIPTION:Predicted high tide 5.67 ft MLLW at 8:59 AM at NOAA tide stat
+ ion Taunton River (Steep Brook) (8447281). Predicted only: no water leve
+ l sensor here\, so the chance comes from the NOAA gauge at Fall River (M
+ ount Hope Bay). Check the National Weather Service water level forecast 
+ for Fall River (Mount Hope Bay) before you go: https://water.noaa.gov/ga
+ uges/frvm3 . Map flooding with the Sea Level Rise app for Catch the King
+ : https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-TAUN-20271216@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271216T085000
+DTEND;TZID=America/New_York:20271216T105000
+SUMMARY:Amplified tide near Taunton River (Steep Brook) (34% chance of fl
+ ooding)
+DESCRIPTION:Predicted high tide 5.57 ft MLLW at 9:50 AM at NOAA tide stat
+ ion Taunton River (Steep Brook) (8447281). Predicted only: no water leve
+ l sensor here\, so the chance comes from the NOAA gauge at Fall River (M
+ ount Hope Bay). Check the National Weather Service water level forecast 
+ for Fall River (Mount Hope Bay) before you go: https://water.noaa.gov/ga
+ uges/frvm3 . Map flooding with the Sea Level Rise app for Catch the King
+ : https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

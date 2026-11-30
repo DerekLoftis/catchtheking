@@ -1,0 +1,740 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//VIMS CCRM//Massachusetts Tidal Flooding Calendar 2027//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:2027 high tides (MA) - Harwich Port (Saquatucket Harbor)
+X-WR-TIMEZONE:America/New_York
+REFRESH-INTERVAL;VALUE=DURATION:P7D
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:ctk2027-ma-SAQU-20270121@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270121T091500
+DTEND;TZID=America/New_York:20270121T111500
+SUMMARY:Amplified tide near Harwich Port (Saquatucket Harbor) (31% chance
+  of flooding)
+DESCRIPTION:Predicted high tide 5.05 ft MLLW at 10:15 AM at NOAA tide sta
+ tion Harwich Port (Saquatucket Harbor) (8447495). Predicted only: no wat
+ er level sensor here\, so the chance comes from the NOAA gauge at Nantuc
+ ket. Check the National Weather Service water level forecast for Nantuck
+ et before you go: https://water.noaa.gov/gauges/ntkm3 . Map flooding wit
+ h the Sea Level Rise app for Catch the King: https://www.vims.edu/kingti
+ de/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-SAQU-20270122@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270122T101200
+DTEND;TZID=America/New_York:20270122T121200
+SUMMARY:Amplified tide near Harwich Port (Saquatucket Harbor) (42% chance
+  of flooding)
+DESCRIPTION:Predicted high tide 5.15 ft MLLW at 11:12 AM at NOAA tide sta
+ tion Harwich Port (Saquatucket Harbor) (8447495). Predicted only: no wat
+ er level sensor here\, so the chance comes from the NOAA gauge at Nantuc
+ ket. Check the National Weather Service water level forecast for Nantuck
+ et before you go: https://water.noaa.gov/gauges/ntkm3 . Map flooding wit
+ h the Sea Level Rise app for Catch the King: https://www.vims.edu/kingti
+ de/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-SAQU-20270123@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270123T110700
+DTEND;TZID=America/New_York:20270123T130700
+SUMMARY:Amplified tide near Harwich Port (Saquatucket Harbor) (42% chance
+  of flooding)
+DESCRIPTION:Predicted high tide 5.15 ft MLLW at 12:07 PM at NOAA tide sta
+ tion Harwich Port (Saquatucket Harbor) (8447495). Predicted only: no wat
+ er level sensor here\, so the chance comes from the NOAA gauge at Nantuc
+ ket. Check the National Weather Service water level forecast for Nantuck
+ et before you go: https://water.noaa.gov/gauges/ntkm3 . Map flooding wit
+ h the Sea Level Rise app for Catch the King: https://www.vims.edu/kingti
+ de/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-SAQU-20270124@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270124T120000
+DTEND;TZID=America/New_York:20270124T140000
+SUMMARY:Amplified tide near Harwich Port (Saquatucket Harbor) (30% chance
+  of flooding)
+DESCRIPTION:Predicted high tide 5.03 ft MLLW at 1:00 PM at NOAA tide stat
+ ion Harwich Port (Saquatucket Harbor) (8447495). Predicted only: no wate
+ r level sensor here\, so the chance comes from the NOAA gauge at Nantuck
+ et. Check the National Weather Service water level forecast for Nantucke
+ t before you go: https://water.noaa.gov/gauges/ntkm3 . Map flooding with
+  the Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-SAQU-20270219@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270219T090500
+DTEND;TZID=America/New_York:20270219T110500
+SUMMARY:Highest tides of the month near Harwich Port (Saquatucket Harbor)
+  (18% chance of flooding)
+DESCRIPTION:Predicted high tide 4.85 ft MLLW at 10:05 AM at NOAA tide sta
+ tion Harwich Port (Saquatucket Harbor) (8447495). Predicted only: no wat
+ er level sensor here\, so the chance comes from the NOAA gauge at Nantuc
+ ket. Check the National Weather Service water level forecast for Nantuck
+ et before you go: https://water.noaa.gov/gauges/ntkm3 . Map flooding wit
+ h the Sea Level Rise app for Catch the King: https://www.vims.edu/kingti
+ de/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-SAQU-20270220@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270220T100200
+DTEND;TZID=America/New_York:20270220T120200
+SUMMARY:Highest tides of the month near Harwich Port (Saquatucket Harbor)
+  (21% chance of flooding)
+DESCRIPTION:Predicted high tide 4.89 ft MLLW at 11:02 AM at NOAA tide sta
+ tion Harwich Port (Saquatucket Harbor) (8447495). Predicted only: no wat
+ er level sensor here\, so the chance comes from the NOAA gauge at Nantuc
+ ket. Check the National Weather Service water level forecast for Nantuck
+ et before you go: https://water.noaa.gov/gauges/ntkm3 . Map flooding wit
+ h the Sea Level Rise app for Catch the King: https://www.vims.edu/kingti
+ de/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-SAQU-20270221@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270221T105700
+DTEND;TZID=America/New_York:20270221T125700
+SUMMARY:Highest tides of the month near Harwich Port (Saquatucket Harbor)
+  (18% chance of flooding)
+DESCRIPTION:Predicted high tide 4.83 ft MLLW at 11:57 AM at NOAA tide sta
+ tion Harwich Port (Saquatucket Harbor) (8447495). Predicted only: no wat
+ er level sensor here\, so the chance comes from the NOAA gauge at Nantuc
+ ket. Check the National Weather Service water level forecast for Nantuck
+ et before you go: https://water.noaa.gov/gauges/ntkm3 . Map flooding wit
+ h the Sea Level Rise app for Catch the King: https://www.vims.edu/kingti
+ de/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-SAQU-20270323@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270323T000700
+DTEND;TZID=America/New_York:20270323T020700
+SUMMARY:Highest tides of the month near Harwich Port (Saquatucket Harbor)
+  (7% chance of flooding)
+DESCRIPTION:Predicted high tide 4.53 ft MLLW at 1:07 AM at NOAA tide stat
+ ion Harwich Port (Saquatucket Harbor) (8447495). Predicted only: no wate
+ r level sensor here\, so the chance comes from the NOAA gauge at Nantuck
+ et. Check the National Weather Service water level forecast for Nantucke
+ t before you go: https://water.noaa.gov/gauges/ntkm3 . Map flooding with
+  the Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-SAQU-20270324@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270324T005000
+DTEND;TZID=America/New_York:20270324T025000
+SUMMARY:Highest tides of the month near Harwich Port (Saquatucket Harbor)
+  (8% chance of flooding)
+DESCRIPTION:Predicted high tide 4.60 ft MLLW at 1:50 AM at NOAA tide stat
+ ion Harwich Port (Saquatucket Harbor) (8447495). Predicted only: no wate
+ r level sensor here\, so the chance comes from the NOAA gauge at Nantuck
+ et. Check the National Weather Service water level forecast for Nantucke
+ t before you go: https://water.noaa.gov/gauges/ntkm3 . Map flooding with
+  the Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-SAQU-20270325@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270325T013300
+DTEND;TZID=America/New_York:20270325T033300
+SUMMARY:Highest tides of the month near Harwich Port (Saquatucket Harbor)
+  (8% chance of flooding)
+DESCRIPTION:Predicted high tide 4.57 ft MLLW at 2:33 AM at NOAA tide stat
+ ion Harwich Port (Saquatucket Harbor) (8447495). Predicted only: no wate
+ r level sensor here\, so the chance comes from the NOAA gauge at Nantuck
+ et. Check the National Weather Service water level forecast for Nantucke
+ t before you go: https://water.noaa.gov/gauges/ntkm3 . Map flooding with
+  the Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-SAQU-20270420@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270419T230000
+DTEND;TZID=America/New_York:20270420T010000
+SUMMARY:Highest tides of the month near Harwich Port (Saquatucket Harbor)
+  (8% chance of flooding)
+DESCRIPTION:Predicted high tide 4.58 ft MLLW at 12:00 AM at NOAA tide sta
+ tion Harwich Port (Saquatucket Harbor) (8447495). Predicted only: no wat
+ er level sensor here\, so the chance comes from the NOAA gauge at Nantuc
+ ket. Check the National Weather Service water level forecast for Nantuck
+ et before you go: https://water.noaa.gov/gauges/ntkm3 . Map flooding wit
+ h the Sea Level Rise app for Catch the King: https://www.vims.edu/kingti
+ de/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-SAQU-20270421@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270420T234400
+DTEND;TZID=America/New_York:20270421T014400
+SUMMARY:Highest tides of the month near Harwich Port (Saquatucket Harbor)
+  (9% chance of flooding)
+DESCRIPTION:Predicted high tide 4.63 ft MLLW at 12:44 AM at NOAA tide sta
+ tion Harwich Port (Saquatucket Harbor) (8447495). Predicted only: no wat
+ er level sensor here\, so the chance comes from the NOAA gauge at Nantuc
+ ket. Check the National Weather Service water level forecast for Nantuck
+ et before you go: https://water.noaa.gov/gauges/ntkm3 . Map flooding wit
+ h the Sea Level Rise app for Catch the King: https://www.vims.edu/kingti
+ de/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-SAQU-20270422@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270422T002500
+DTEND;TZID=America/New_York:20270422T022500
+SUMMARY:Highest tides of the month near Harwich Port (Saquatucket Harbor)
+  (9% chance of flooding)
+DESCRIPTION:Predicted high tide 4.61 ft MLLW at 1:25 AM at NOAA tide stat
+ ion Harwich Port (Saquatucket Harbor) (8447495). Predicted only: no wate
+ r level sensor here\, so the chance comes from the NOAA gauge at Nantuck
+ et. Check the National Weather Service water level forecast for Nantucke
+ t before you go: https://water.noaa.gov/gauges/ntkm3 . Map flooding with
+  the Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-SAQU-20270509@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270509T011300
+DTEND;TZID=America/New_York:20270509T031300
+SUMMARY:Highest tides of the month near Harwich Port (Saquatucket Harbor)
+  (20% chance of flooding)
+DESCRIPTION:Predicted high tide 4.88 ft MLLW at 2:13 AM at NOAA tide stat
+ ion Harwich Port (Saquatucket Harbor) (8447495). Predicted only: no wate
+ r level sensor here\, so the chance comes from the NOAA gauge at Nantuck
+ et. Check the National Weather Service water level forecast for Nantucke
+ t before you go: https://water.noaa.gov/gauges/ntkm3 . Map flooding with
+  the Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-SAQU-20270510@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270510T020600
+DTEND;TZID=America/New_York:20270510T040600
+SUMMARY:Highest tides of the month near Harwich Port (Saquatucket Harbor)
+  (20% chance of flooding)
+DESCRIPTION:Predicted high tide 4.88 ft MLLW at 3:06 AM at NOAA tide stat
+ ion Harwich Port (Saquatucket Harbor) (8447495). Predicted only: no wate
+ r level sensor here\, so the chance comes from the NOAA gauge at Nantuck
+ et. Check the National Weather Service water level forecast for Nantucke
+ t before you go: https://water.noaa.gov/gauges/ntkm3 . Map flooding with
+  the Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-SAQU-20270511@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270511T030300
+DTEND;TZID=America/New_York:20270511T050300
+SUMMARY:Highest tides of the month near Harwich Port (Saquatucket Harbor)
+  (15% chance of flooding)
+DESCRIPTION:Predicted high tide 4.80 ft MLLW at 4:03 AM at NOAA tide stat
+ ion Harwich Port (Saquatucket Harbor) (8447495). Predicted only: no wate
+ r level sensor here\, so the chance comes from the NOAA gauge at Nantuck
+ et. Check the National Weather Service water level forecast for Nantucke
+ t before you go: https://water.noaa.gov/gauges/ntkm3 . Map flooding with
+  the Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-SAQU-20270605@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270604T231600
+DTEND;TZID=America/New_York:20270605T011600
+SUMMARY:Amplified tide near Harwich Port (Saquatucket Harbor) (24% chance
+  of flooding)
+DESCRIPTION:Predicted high tide 4.95 ft MLLW at 12:16 AM at NOAA tide sta
+ tion Harwich Port (Saquatucket Harbor) (8447495). Predicted only: no wat
+ er level sensor here\, so the chance comes from the NOAA gauge at Nantuc
+ ket. Check the National Weather Service water level forecast for Nantuck
+ et before you go: https://water.noaa.gov/gauges/ntkm3 . Map flooding wit
+ h the Sea Level Rise app for Catch the King: https://www.vims.edu/kingti
+ de/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-SAQU-20270606@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270606T000600
+DTEND;TZID=America/New_York:20270606T020600
+SUMMARY:Amplified tide near Harwich Port (Saquatucket Harbor) (36% chance
+  of flooding)
+DESCRIPTION:Predicted high tide 5.10 ft MLLW at 1:06 AM at NOAA tide stat
+ ion Harwich Port (Saquatucket Harbor) (8447495). Predicted only: no wate
+ r level sensor here\, so the chance comes from the NOAA gauge at Nantuck
+ et. Check the National Weather Service water level forecast for Nantucke
+ t before you go: https://water.noaa.gov/gauges/ntkm3 . Map flooding with
+  the Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-SAQU-20270607@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270607T005800
+DTEND;TZID=America/New_York:20270607T025800
+SUMMARY:Amplified tide near Harwich Port (Saquatucket Harbor) (42% chance
+  of flooding)
+DESCRIPTION:Predicted high tide 5.15 ft MLLW at 1:58 AM at NOAA tide stat
+ ion Harwich Port (Saquatucket Harbor) (8447495). Predicted only: no wate
+ r level sensor here\, so the chance comes from the NOAA gauge at Nantuck
+ et. Check the National Weather Service water level forecast for Nantucke
+ t before you go: https://water.noaa.gov/gauges/ntkm3 . Map flooding with
+  the Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-SAQU-20270608@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270608T015200
+DTEND;TZID=America/New_York:20270608T035200
+SUMMARY:Amplified tide near Harwich Port (Saquatucket Harbor) (35% chance
+  of flooding)
+DESCRIPTION:Predicted high tide 5.10 ft MLLW at 2:52 AM at NOAA tide stat
+ ion Harwich Port (Saquatucket Harbor) (8447495). Predicted only: no wate
+ r level sensor here\, so the chance comes from the NOAA gauge at Nantuck
+ et. Check the National Weather Service water level forecast for Nantucke
+ t before you go: https://water.noaa.gov/gauges/ntkm3 . Map flooding with
+  the Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-SAQU-20270702@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270702T220300
+DTEND;TZID=America/New_York:20270703T000300
+SUMMARY:Amplified tide near Harwich Port (Saquatucket Harbor) (26% chance
+  of flooding)
+DESCRIPTION:Predicted high tide 4.98 ft MLLW at 11:03 PM at NOAA tide sta
+ tion Harwich Port (Saquatucket Harbor) (8447495). Predicted only: no wat
+ er level sensor here\, so the chance comes from the NOAA gauge at Nantuc
+ ket. Check the National Weather Service water level forecast for Nantuck
+ et before you go: https://water.noaa.gov/gauges/ntkm3 . Map flooding wit
+ h the Sea Level Rise app for Catch the King: https://www.vims.edu/kingti
+ de/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-SAQU-20270703@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270703T225700
+DTEND;TZID=America/New_York:20270704T005700
+SUMMARY:Amplified tide near Harwich Port (Saquatucket Harbor) (42% chance
+  of flooding)
+DESCRIPTION:Predicted high tide 5.17 ft MLLW at 11:57 PM at NOAA tide sta
+ tion Harwich Port (Saquatucket Harbor) (8447495). Predicted only: no wat
+ er level sensor here\, so the chance comes from the NOAA gauge at Nantuc
+ ket. Check the National Weather Service water level forecast for Nantuck
+ et before you go: https://water.noaa.gov/gauges/ntkm3 . Map flooding wit
+ h the Sea Level Rise app for Catch the King: https://www.vims.edu/kingti
+ de/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-SAQU-20270705@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270704T235100
+DTEND;TZID=America/New_York:20270705T015100
+SUMMARY:King tide near Harwich Port (Saquatucket Harbor) (54% chance of f
+ looding)
+DESCRIPTION:Predicted high tide 5.28 ft MLLW at 12:51 AM at NOAA tide sta
+ tion Harwich Port (Saquatucket Harbor) (8447495). Predicted only: no wat
+ er level sensor here\, so the chance comes from the NOAA gauge at Nantuc
+ ket. Check the National Weather Service water level forecast for Nantuck
+ et before you go: https://water.noaa.gov/gauges/ntkm3 . Map flooding wit
+ h the Sea Level Rise app for Catch the King: https://www.vims.edu/kingti
+ de/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-SAQU-20270706@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270706T004400
+DTEND;TZID=America/New_York:20270706T024400
+SUMMARY:King tide near Harwich Port (Saquatucket Harbor) (55% chance of f
+ looding)
+DESCRIPTION:Predicted high tide 5.28 ft MLLW at 1:44 AM at NOAA tide stat
+ ion Harwich Port (Saquatucket Harbor) (8447495). Predicted only: no wate
+ r level sensor here\, so the chance comes from the NOAA gauge at Nantuck
+ et. Check the National Weather Service water level forecast for Nantucke
+ t before you go: https://water.noaa.gov/gauges/ntkm3 . Map flooding with
+  the Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-SAQU-20270707@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270707T013900
+DTEND;TZID=America/New_York:20270707T033900
+SUMMARY:Amplified tide near Harwich Port (Saquatucket Harbor) (42% chance
+  of flooding)
+DESCRIPTION:Predicted high tide 5.16 ft MLLW at 2:39 AM at NOAA tide stat
+ ion Harwich Port (Saquatucket Harbor) (8447495). Predicted only: no wate
+ r level sensor here\, so the chance comes from the NOAA gauge at Nantuck
+ et. Check the National Weather Service water level forecast for Nantucke
+ t before you go: https://water.noaa.gov/gauges/ntkm3 . Map flooding with
+  the Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-SAQU-20270731@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270731T214500
+DTEND;TZID=America/New_York:20270731T234500
+SUMMARY:Amplified tide near Harwich Port (Saquatucket Harbor) (33% chance
+  of flooding)
+DESCRIPTION:Predicted high tide 5.07 ft MLLW at 10:45 PM at NOAA tide sta
+ tion Harwich Port (Saquatucket Harbor) (8447495). Predicted only: no wat
+ er level sensor here\, so the chance comes from the NOAA gauge at Nantuc
+ ket. Check the National Weather Service water level forecast for Nantuck
+ et before you go: https://water.noaa.gov/gauges/ntkm3 . Map flooding wit
+ h the Sea Level Rise app for Catch the King: https://www.vims.edu/kingti
+ de/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-SAQU-20270801@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270801T224200
+DTEND;TZID=America/New_York:20270802T004200
+SUMMARY:Amplified tide near Harwich Port (Saquatucket Harbor) (46% chance
+  of flooding)
+DESCRIPTION:Predicted high tide 5.21 ft MLLW at 11:42 PM at NOAA tide sta
+ tion Harwich Port (Saquatucket Harbor) (8447495). Predicted only: no wat
+ er level sensor here\, so the chance comes from the NOAA gauge at Nantuc
+ ket. Check the National Weather Service water level forecast for Nantuck
+ et before you go: https://water.noaa.gov/gauges/ntkm3 . Map flooding wit
+ h the Sea Level Rise app for Catch the King: https://www.vims.edu/kingti
+ de/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-SAQU-20270803@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270802T233800
+DTEND;TZID=America/New_York:20270803T013800
+SUMMARY:King tide near Harwich Port (Saquatucket Harbor) (53% chance of f
+ looding)
+DESCRIPTION:Predicted high tide 5.26 ft MLLW at 12:38 AM at NOAA tide sta
+ tion Harwich Port (Saquatucket Harbor) (8447495). Predicted only: no wat
+ er level sensor here\, so the chance comes from the NOAA gauge at Nantuc
+ ket. Check the National Weather Service water level forecast for Nantuck
+ et before you go: https://water.noaa.gov/gauges/ntkm3 . Map flooding wit
+ h the Sea Level Rise app for Catch the King: https://www.vims.edu/kingti
+ de/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-SAQU-20270804@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270804T003200
+DTEND;TZID=America/New_York:20270804T023200
+SUMMARY:Amplified tide near Harwich Port (Saquatucket Harbor) (46% chance
+  of flooding)
+DESCRIPTION:Predicted high tide 5.21 ft MLLW at 1:32 AM at NOAA tide stat
+ ion Harwich Port (Saquatucket Harbor) (8447495). Predicted only: no wate
+ r level sensor here\, so the chance comes from the NOAA gauge at Nantuck
+ et. Check the National Weather Service water level forecast for Nantucke
+ t before you go: https://water.noaa.gov/gauges/ntkm3 . Map flooding with
+  the Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-SAQU-20270805@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270805T012600
+DTEND;TZID=America/New_York:20270805T032600
+SUMMARY:Amplified tide near Harwich Port (Saquatucket Harbor) (30% chance
+  of flooding)
+DESCRIPTION:Predicted high tide 5.04 ft MLLW at 2:26 AM at NOAA tide stat
+ ion Harwich Port (Saquatucket Harbor) (8447495). Predicted only: no wate
+ r level sensor here\, so the chance comes from the NOAA gauge at Nantuck
+ et. Check the National Weather Service water level forecast for Nantucke
+ t before you go: https://water.noaa.gov/gauges/ntkm3 . Map flooding with
+  the Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-SAQU-20270829@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270829T213200
+DTEND;TZID=America/New_York:20270829T233200
+SUMMARY:Amplified tide near Harwich Port (Saquatucket Harbor) (25% chance
+  of flooding)
+DESCRIPTION:Predicted high tide 4.98 ft MLLW at 10:32 PM at NOAA tide sta
+ tion Harwich Port (Saquatucket Harbor) (8447495). Predicted only: no wat
+ er level sensor here\, so the chance comes from the NOAA gauge at Nantuc
+ ket. Check the National Weather Service water level forecast for Nantuck
+ et before you go: https://water.noaa.gov/gauges/ntkm3 . Map flooding wit
+ h the Sea Level Rise app for Catch the King: https://www.vims.edu/kingti
+ de/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-SAQU-20270830@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270830T223000
+DTEND;TZID=America/New_York:20270831T003000
+SUMMARY:Amplified tide near Harwich Port (Saquatucket Harbor) (31% chance
+  of flooding)
+DESCRIPTION:Predicted high tide 5.04 ft MLLW at 11:30 PM at NOAA tide sta
+ tion Harwich Port (Saquatucket Harbor) (8447495). Predicted only: no wat
+ er level sensor here\, so the chance comes from the NOAA gauge at Nantuc
+ ket. Check the National Weather Service water level forecast for Nantuck
+ et before you go: https://water.noaa.gov/gauges/ntkm3 . Map flooding wit
+ h the Sea Level Rise app for Catch the King: https://www.vims.edu/kingti
+ de/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-SAQU-20270901@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270831T232600
+DTEND;TZID=America/New_York:20270901T012600
+SUMMARY:Amplified tide near Harwich Port (Saquatucket Harbor) (30% chance
+  of flooding)
+DESCRIPTION:Predicted high tide 5.03 ft MLLW at 12:26 AM at NOAA tide sta
+ tion Harwich Port (Saquatucket Harbor) (8447495). Predicted only: no wat
+ er level sensor here\, so the chance comes from the NOAA gauge at Nantuc
+ ket. Check the National Weather Service water level forecast for Nantuck
+ et before you go: https://water.noaa.gov/gauges/ntkm3 . Map flooding wit
+ h the Sea Level Rise app for Catch the King: https://www.vims.edu/kingti
+ de/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-SAQU-20270902@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270902T124500
+DTEND;TZID=America/New_York:20270902T144500
+SUMMARY:Highest tides of the month near Harwich Port (Saquatucket Harbor)
+  (23% chance of flooding)
+DESCRIPTION:Predicted high tide 4.82 ft MLLW at 1:45 PM at NOAA tide stat
+ ion Harwich Port (Saquatucket Harbor) (8447495). Predicted only: no wate
+ r level sensor here\, so the chance comes from the NOAA gauge at Nantuck
+ et. Check the National Weather Service water level forecast for Nantucke
+ t before you go: https://water.noaa.gov/gauges/ntkm3 . Map flooding with
+  the Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-SAQU-20270903@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270903T133300
+DTEND;TZID=America/New_York:20270903T153300
+SUMMARY:Highest tides of the month near Harwich Port (Saquatucket Harbor)
+  (23% chance of flooding)
+DESCRIPTION:Predicted high tide 4.92 ft MLLW at 2:33 PM at NOAA tide stat
+ ion Harwich Port (Saquatucket Harbor) (8447495). Predicted only: no wate
+ r level sensor here\, so the chance comes from the NOAA gauge at Nantuck
+ et. Check the National Weather Service water level forecast for Nantucke
+ t before you go: https://water.noaa.gov/gauges/ntkm3 . Map flooding with
+  the Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-SAQU-20271001@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271001T122000
+DTEND;TZID=America/New_York:20271001T142000
+SUMMARY:Amplified tide near Harwich Port (Saquatucket Harbor) (26% chance
+  of flooding)
+DESCRIPTION:Predicted high tide 4.99 ft MLLW at 1:20 PM at NOAA tide stat
+ ion Harwich Port (Saquatucket Harbor) (8447495). Predicted only: no wate
+ r level sensor here\, so the chance comes from the NOAA gauge at Nantuck
+ et. Check the National Weather Service water level forecast for Nantucke
+ t before you go: https://water.noaa.gov/gauges/ntkm3 . Map flooding with
+  the Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-SAQU-20271002@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271002T130600
+DTEND;TZID=America/New_York:20271002T150600
+SUMMARY:Amplified tide near Harwich Port (Saquatucket Harbor) (26% chance
+  of flooding)
+DESCRIPTION:Predicted high tide 4.99 ft MLLW at 2:06 PM at NOAA tide stat
+ ion Harwich Port (Saquatucket Harbor) (8447495). Predicted only: no wate
+ r level sensor here\, so the chance comes from the NOAA gauge at Nantuck
+ et. Check the National Weather Service water level forecast for Nantucke
+ t before you go: https://water.noaa.gov/gauges/ntkm3 . Map flooding with
+  the Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-SAQU-20271003@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271003T135300
+DTEND;TZID=America/New_York:20271003T155300
+SUMMARY:Highest tides of the month near Harwich Port (Saquatucket Harbor)
+  (21% chance of flooding)
+DESCRIPTION:Predicted high tide 4.89 ft MLLW at 2:53 PM at NOAA tide stat
+ ion Harwich Port (Saquatucket Harbor) (8447495). Predicted only: no wate
+ r level sensor here\, so the chance comes from the NOAA gauge at Nantuck
+ et. Check the National Weather Service water level forecast for Nantucke
+ t before you go: https://water.noaa.gov/gauges/ntkm3 . Map flooding with
+  the Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-SAQU-20271029@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271029T111300
+DTEND;TZID=America/New_York:20271029T131300
+SUMMARY:Amplified tide near Harwich Port (Saquatucket Harbor) (25% chance
+  of flooding)
+DESCRIPTION:Predicted high tide 4.97 ft MLLW at 12:13 PM at NOAA tide sta
+ tion Harwich Port (Saquatucket Harbor) (8447495). Predicted only: no wat
+ er level sensor here\, so the chance comes from the NOAA gauge at Nantuc
+ ket. Check the National Weather Service water level forecast for Nantuck
+ et before you go: https://water.noaa.gov/gauges/ntkm3 . Map flooding wit
+ h the Sea Level Rise app for Catch the King: https://www.vims.edu/kingti
+ de/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-SAQU-20271030@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271030T115800
+DTEND;TZID=America/New_York:20271030T135800
+SUMMARY:Amplified tide near Harwich Port (Saquatucket Harbor) (25% chance
+  of flooding)
+DESCRIPTION:Predicted high tide 4.97 ft MLLW at 12:58 PM at NOAA tide sta
+ tion Harwich Port (Saquatucket Harbor) (8447495). Predicted only: no wat
+ er level sensor here\, so the chance comes from the NOAA gauge at Nantuc
+ ket. Check the National Weather Service water level forecast for Nantuck
+ et before you go: https://water.noaa.gov/gauges/ntkm3 . Map flooding wit
+ h the Sea Level Rise app for Catch the King: https://www.vims.edu/kingti
+ de/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-SAQU-20271125@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271125T081700
+DTEND;TZID=America/New_York:20271125T101700
+SUMMARY:Highest tides of the month near Harwich Port (Saquatucket Harbor)
+  (16% chance of flooding)
+DESCRIPTION:Predicted high tide 4.81 ft MLLW at 9:17 AM at NOAA tide stat
+ ion Harwich Port (Saquatucket Harbor) (8447495). Predicted only: no wate
+ r level sensor here\, so the chance comes from the NOAA gauge at Nantuck
+ et. Check the National Weather Service water level forecast for Nantucke
+ t before you go: https://water.noaa.gov/gauges/ntkm3 . Map flooding with
+  the Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-SAQU-20271126@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271126T090800
+DTEND;TZID=America/New_York:20271126T110800
+SUMMARY:Highest tides of the month near Harwich Port (Saquatucket Harbor)
+  (20% chance of flooding)
+DESCRIPTION:Predicted high tide 4.88 ft MLLW at 10:08 AM at NOAA tide sta
+ tion Harwich Port (Saquatucket Harbor) (8447495). Predicted only: no wat
+ er level sensor here\, so the chance comes from the NOAA gauge at Nantuc
+ ket. Check the National Weather Service water level forecast for Nantuck
+ et before you go: https://water.noaa.gov/gauges/ntkm3 . Map flooding wit
+ h the Sea Level Rise app for Catch the King: https://www.vims.edu/kingti
+ de/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-SAQU-20271127@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271127T095600
+DTEND;TZID=America/New_York:20271127T115600
+SUMMARY:Highest tides of the month near Harwich Port (Saquatucket Harbor)
+  (20% chance of flooding)
+DESCRIPTION:Predicted high tide 4.88 ft MLLW at 10:56 AM at NOAA tide sta
+ tion Harwich Port (Saquatucket Harbor) (8447495). Predicted only: no wat
+ er level sensor here\, so the chance comes from the NOAA gauge at Nantuc
+ ket. Check the National Weather Service water level forecast for Nantuck
+ et before you go: https://water.noaa.gov/gauges/ntkm3 . Map flooding wit
+ h the Sea Level Rise app for Catch the King: https://www.vims.edu/kingti
+ de/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-SAQU-20271214@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271214T104300
+DTEND;TZID=America/New_York:20271214T124300
+SUMMARY:Highest tides of the month near Harwich Port (Saquatucket Harbor)
+  (23% chance of flooding)
+DESCRIPTION:Predicted high tide 4.93 ft MLLW at 11:43 AM at NOAA tide sta
+ tion Harwich Port (Saquatucket Harbor) (8447495). Predicted only: no wat
+ er level sensor here\, so the chance comes from the NOAA gauge at Nantuc
+ ket. Check the National Weather Service water level forecast for Nantuck
+ et before you go: https://water.noaa.gov/gauges/ntkm3 . Map flooding wit
+ h the Sea Level Rise app for Catch the King: https://www.vims.edu/kingti
+ de/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-SAQU-20271215@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271215T113200
+DTEND;TZID=America/New_York:20271215T133200
+SUMMARY:Amplified tide near Harwich Port (Saquatucket Harbor) (28% chance
+  of flooding)
+DESCRIPTION:Predicted high tide 5.02 ft MLLW at 12:32 PM at NOAA tide sta
+ tion Harwich Port (Saquatucket Harbor) (8447495). Predicted only: no wat
+ er level sensor here\, so the chance comes from the NOAA gauge at Nantuc
+ ket. Check the National Weather Service water level forecast for Nantuck
+ et before you go: https://water.noaa.gov/gauges/ntkm3 . Map flooding wit
+ h the Sea Level Rise app for Catch the King: https://www.vims.edu/kingti
+ de/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-SAQU-20271216@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271216T122300
+DTEND;TZID=America/New_York:20271216T142300
+SUMMARY:Amplified tide near Harwich Port (Saquatucket Harbor) (28% chance
+  of flooding)
+DESCRIPTION:Predicted high tide 5.01 ft MLLW at 1:23 PM at NOAA tide stat
+ ion Harwich Port (Saquatucket Harbor) (8447495). Predicted only: no wate
+ r level sensor here\, so the chance comes from the NOAA gauge at Nantuck
+ et. Check the National Weather Service water level forecast for Nantucke
+ t before you go: https://water.noaa.gov/gauges/ntkm3 . Map flooding with
+  the Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,1141 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//VIMS CCRM//Massachusetts Tidal Flooding Calendar 2027//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:2027 high tides (MA) - Fall River (Mount Hope Bay)
+X-WR-TIMEZONE:America/New_York
+REFRESH-INTERVAL;VALUE=DURATION:P7D
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:ctk2027-ma-FRVR-20270121@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270121T054100
+DTEND;TZID=America/New_York:20270121T074100
+SUMMARY:Amplified tide near Fall River (Mount Hope Bay) (40% chance of fl
+ ooding)
+DESCRIPTION:Predicted high tide 5.32 ft MLLW at 6:41 AM at NOAA gauge Fal
+ l River (Mount Hope Bay) (8447386). Water there has been running about 0
+ .61 ft above predictions. Flood level used 6.0 ft MLLW. Check the Nation
+ al Weather Service water level forecast for Fall River (Mount Hope Bay) 
+ before you go: https://water.noaa.gov/gauges/frvm3 . Map flooding with t
+ he Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-FRVR-20270122@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270122T063300
+DTEND;TZID=America/New_York:20270122T083300
+SUMMARY:King tide near Fall River (Mount Hope Bay) (68% chance of flooding)
+DESCRIPTION:Predicted high tide 5.55 ft MLLW at 7:33 AM at NOAA gauge Fal
+ l River (Mount Hope Bay) (8447386). Water there has been running about 0
+ .61 ft above predictions. Flood level used 6.0 ft MLLW. Check the Nation
+ al Weather Service water level forecast for Fall River (Mount Hope Bay) 
+ before you go: https://water.noaa.gov/gauges/frvm3 . Map flooding with t
+ he Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-FRVR-20270123@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270123T072300
+DTEND;TZID=America/New_York:20270123T092300
+SUMMARY:King tide near Fall River (Mount Hope Bay) (74% chance of flooding)
+DESCRIPTION:Predicted high tide 5.60 ft MLLW at 8:23 AM at NOAA gauge Fal
+ l River (Mount Hope Bay) (8447386). Water there has been running about 0
+ .61 ft above predictions. Flood level used 6.0 ft MLLW. Check the Nation
+ al Weather Service water level forecast for Fall River (Mount Hope Bay) 
+ before you go: https://water.noaa.gov/gauges/frvm3 . Map flooding with t
+ he Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-FRVR-20270124@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270124T081400
+DTEND;TZID=America/New_York:20270124T101400
+SUMMARY:King tide near Fall River (Mount Hope Bay) (58% chance of flooding)
+DESCRIPTION:Predicted high tide 5.46 ft MLLW at 9:14 AM at NOAA gauge Fal
+ l River (Mount Hope Bay) (8447386). Water there has been running about 0
+ .61 ft above predictions. Flood level used 6.0 ft MLLW. Check the Nation
+ al Weather Service water level forecast for Fall River (Mount Hope Bay) 
+ before you go: https://water.noaa.gov/gauges/frvm3 . Map flooding with t
+ he Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-FRVR-20270125@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270125T090400
+DTEND;TZID=America/New_York:20270125T110400
+SUMMARY:Amplified tide near Fall River (Mount Hope Bay) (27% chance of fl
+ ooding)
+DESCRIPTION:Predicted high tide 5.16 ft MLLW at 10:04 AM at NOAA gauge Fa
+ ll River (Mount Hope Bay) (8447386). Water there has been running about 
+ 0.61 ft above predictions. Flood level used 6.0 ft MLLW. Check the Natio
+ nal Weather Service water level forecast for Fall River (Mount Hope Bay)
+  before you go: https://water.noaa.gov/gauges/frvm3 . Map flooding with 
+ the Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-FRVR-20270220@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270220T061600
+DTEND;TZID=America/New_York:20270220T081600
+SUMMARY:Amplified tide near Fall River (Mount Hope Bay) (44% chance of fl
+ ooding)
+DESCRIPTION:Predicted high tide 5.35 ft MLLW at 7:16 AM at NOAA gauge Fal
+ l River (Mount Hope Bay) (8447386). Water there has been running about 0
+ .61 ft above predictions. Flood level used 6.0 ft MLLW. Check the Nation
+ al Weather Service water level forecast for Fall River (Mount Hope Bay) 
+ before you go: https://water.noaa.gov/gauges/frvm3 . Map flooding with t
+ he Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-FRVR-20270221@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270221T070400
+DTEND;TZID=America/New_York:20270221T090400
+SUMMARY:King tide near Fall River (Mount Hope Bay) (51% chance of flooding)
+DESCRIPTION:Predicted high tide 5.39 ft MLLW at 8:04 AM at NOAA gauge Fal
+ l River (Mount Hope Bay) (8447386). Water there has been running about 0
+ .61 ft above predictions. Flood level used 6.0 ft MLLW. Check the Nation
+ al Weather Service water level forecast for Fall River (Mount Hope Bay) 
+ before you go: https://water.noaa.gov/gauges/frvm3 . Map flooding with t
+ he Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-FRVR-20270222@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270222T075200
+DTEND;TZID=America/New_York:20270222T095200
+SUMMARY:Amplified tide near Fall River (Mount Hope Bay) (45% chance of fl
+ ooding)
+DESCRIPTION:Predicted high tide 5.22 ft MLLW at 8:52 AM at NOAA gauge Fal
+ l River (Mount Hope Bay) (8447386). Water there has been running about 0
+ .61 ft above predictions. Flood level used 6.0 ft MLLW. Check the Nation
+ al Weather Service water level forecast for Fall River (Mount Hope Bay) 
+ before you go: https://water.noaa.gov/gauges/frvm3 . Map flooding with t
+ he Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-FRVR-20270223@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270223T210600
+DTEND;TZID=America/New_York:20270223T230600
+SUMMARY:Amplified tide near Fall River (Mount Hope Bay) (27% chance of fl
+ ooding)
+DESCRIPTION:Predicted high tide 5.15 ft MLLW at 10:06 PM at NOAA gauge Fa
+ ll River (Mount Hope Bay) (8447386). Water there has been running about 
+ 0.61 ft above predictions. Flood level used 6.0 ft MLLW. Check the Natio
+ nal Weather Service water level forecast for Fall River (Mount Hope Bay)
+  before you go: https://water.noaa.gov/gauges/frvm3 . Map flooding with 
+ the Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-FRVR-20270321@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270321T192000
+DTEND;TZID=America/New_York:20270321T212000
+SUMMARY:King tide near Fall River (Mount Hope Bay) (52% chance of flooding)
+DESCRIPTION:Predicted high tide 5.41 ft MLLW at 8:20 PM at NOAA gauge Fal
+ l River (Mount Hope Bay) (8447386). Water there has been running about 0
+ .61 ft above predictions. Flood level used 6.0 ft MLLW. Check the Nation
+ al Weather Service water level forecast for Fall River (Mount Hope Bay) 
+ before you go: https://water.noaa.gov/gauges/frvm3 . Map flooding with t
+ he Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-FRVR-20270322@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270322T200600
+DTEND;TZID=America/New_York:20270322T220600
+SUMMARY:King tide near Fall River (Mount Hope Bay) (62% chance of flooding)
+DESCRIPTION:Predicted high tide 5.50 ft MLLW at 9:06 PM at NOAA gauge Fal
+ l River (Mount Hope Bay) (8447386). Water there has been running about 0
+ .61 ft above predictions. Flood level used 6.0 ft MLLW. Check the Nation
+ al Weather Service water level forecast for Fall River (Mount Hope Bay) 
+ before you go: https://water.noaa.gov/gauges/frvm3 . Map flooding with t
+ he Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-FRVR-20270323@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270323T205200
+DTEND;TZID=America/New_York:20270323T225200
+SUMMARY:Amplified tide near Fall River (Mount Hope Bay) (49% chance of fl
+ ooding)
+DESCRIPTION:Predicted high tide 5.39 ft MLLW at 9:52 PM at NOAA gauge Fal
+ l River (Mount Hope Bay) (8447386). Water there has been running about 0
+ .61 ft above predictions. Flood level used 6.0 ft MLLW. Check the Nation
+ al Weather Service water level forecast for Fall River (Mount Hope Bay) 
+ before you go: https://water.noaa.gov/gauges/frvm3 . Map flooding with t
+ he Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-FRVR-20270418@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270418T181000
+DTEND;TZID=America/New_York:20270418T201000
+SUMMARY:Amplified tide near Fall River (Mount Hope Bay) (33% chance of fl
+ ooding)
+DESCRIPTION:Predicted high tide 5.23 ft MLLW at 7:10 PM at NOAA gauge Fal
+ l River (Mount Hope Bay) (8447386). Water there has been running about 0
+ .61 ft above predictions. Flood level used 6.0 ft MLLW. Check the Nation
+ al Weather Service water level forecast for Fall River (Mount Hope Bay) 
+ before you go: https://water.noaa.gov/gauges/frvm3 . Map flooding with t
+ he Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-FRVR-20270419@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270419T185900
+DTEND;TZID=America/New_York:20270419T205900
+SUMMARY:King tide near Fall River (Mount Hope Bay) (53% chance of flooding)
+DESCRIPTION:Predicted high tide 5.42 ft MLLW at 7:59 PM at NOAA gauge Fal
+ l River (Mount Hope Bay) (8447386). Water there has been running about 0
+ .61 ft above predictions. Flood level used 6.0 ft MLLW. Check the Nation
+ al Weather Service water level forecast for Fall River (Mount Hope Bay) 
+ before you go: https://water.noaa.gov/gauges/frvm3 . Map flooding with t
+ he Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-FRVR-20270420@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270420T194400
+DTEND;TZID=America/New_York:20270420T214400
+SUMMARY:King tide near Fall River (Mount Hope Bay) (54% chance of flooding)
+DESCRIPTION:Predicted high tide 5.43 ft MLLW at 8:44 PM at NOAA gauge Fal
+ l River (Mount Hope Bay) (8447386). Water there has been running about 0
+ .61 ft above predictions. Flood level used 6.0 ft MLLW. Check the Nation
+ al Weather Service water level forecast for Fall River (Mount Hope Bay) 
+ before you go: https://water.noaa.gov/gauges/frvm3 . Map flooding with t
+ he Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-FRVR-20270421@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270421T202800
+DTEND;TZID=America/New_York:20270421T222800
+SUMMARY:Amplified tide near Fall River (Mount Hope Bay) (36% chance of fl
+ ooding)
+DESCRIPTION:Predicted high tide 5.27 ft MLLW at 9:28 PM at NOAA gauge Fal
+ l River (Mount Hope Bay) (8447386). Water there has been running about 0
+ .61 ft above predictions. Flood level used 6.0 ft MLLW. Check the Nation
+ al Weather Service water level forecast for Fall River (Mount Hope Bay) 
+ before you go: https://water.noaa.gov/gauges/frvm3 . Map flooding with t
+ he Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-FRVR-20270505@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270505T190900
+DTEND;TZID=America/New_York:20270505T210900
+SUMMARY:Amplified tide near Fall River (Mount Hope Bay) (29% chance of fl
+ ooding)
+DESCRIPTION:Predicted high tide 5.19 ft MLLW at 8:09 PM at NOAA gauge Fal
+ l River (Mount Hope Bay) (8447386). Water there has been running about 0
+ .61 ft above predictions. Flood level used 6.0 ft MLLW. Check the Nation
+ al Weather Service water level forecast for Fall River (Mount Hope Bay) 
+ before you go: https://water.noaa.gov/gauges/frvm3 . Map flooding with t
+ he Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-FRVR-20270506@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270506T195400
+DTEND;TZID=America/New_York:20270506T215400
+SUMMARY:Amplified tide near Fall River (Mount Hope Bay) (42% chance of fl
+ ooding)
+DESCRIPTION:Predicted high tide 5.33 ft MLLW at 8:54 PM at NOAA gauge Fal
+ l River (Mount Hope Bay) (8447386). Water there has been running about 0
+ .61 ft above predictions. Flood level used 6.0 ft MLLW. Check the Nation
+ al Weather Service water level forecast for Fall River (Mount Hope Bay) 
+ before you go: https://water.noaa.gov/gauges/frvm3 . Map flooding with t
+ he Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-FRVR-20270507@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270507T204300
+DTEND;TZID=America/New_York:20270507T224300
+SUMMARY:Amplified tide near Fall River (Mount Hope Bay) (43% chance of fl
+ ooding)
+DESCRIPTION:Predicted high tide 5.34 ft MLLW at 9:43 PM at NOAA gauge Fal
+ l River (Mount Hope Bay) (8447386). Water there has been running about 0
+ .61 ft above predictions. Flood level used 6.0 ft MLLW. Check the Nation
+ al Weather Service water level forecast for Fall River (Mount Hope Bay) 
+ before you go: https://water.noaa.gov/gauges/frvm3 . Map flooding with t
+ he Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-FRVR-20270508@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270508T213500
+DTEND;TZID=America/New_York:20270508T233500
+SUMMARY:Amplified tide near Fall River (Mount Hope Bay) (34% chance of fl
+ ooding)
+DESCRIPTION:Predicted high tide 5.25 ft MLLW at 10:35 PM at NOAA gauge Fa
+ ll River (Mount Hope Bay) (8447386). Water there has been running about 
+ 0.61 ft above predictions. Flood level used 6.0 ft MLLW. Check the Natio
+ nal Weather Service water level forecast for Fall River (Mount Hope Bay)
+  before you go: https://water.noaa.gov/gauges/frvm3 . Map flooding with 
+ the Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-FRVR-20270517@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270517T174800
+DTEND;TZID=America/New_York:20270517T194800
+SUMMARY:Amplified tide near Fall River (Mount Hope Bay) (28% chance of fl
+ ooding)
+DESCRIPTION:Predicted high tide 5.17 ft MLLW at 6:48 PM at NOAA gauge Fal
+ l River (Mount Hope Bay) (8447386). Water there has been running about 0
+ .61 ft above predictions. Flood level used 6.0 ft MLLW. Check the Nation
+ al Weather Service water level forecast for Fall River (Mount Hope Bay) 
+ before you go: https://water.noaa.gov/gauges/frvm3 . Map flooding with t
+ he Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-FRVR-20270518@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270518T183700
+DTEND;TZID=America/New_York:20270518T203700
+SUMMARY:Amplified tide near Fall River (Mount Hope Bay) (35% chance of fl
+ ooding)
+DESCRIPTION:Predicted high tide 5.25 ft MLLW at 7:37 PM at NOAA gauge Fal
+ l River (Mount Hope Bay) (8447386). Water there has been running about 0
+ .61 ft above predictions. Flood level used 6.0 ft MLLW. Check the Nation
+ al Weather Service water level forecast for Fall River (Mount Hope Bay) 
+ before you go: https://water.noaa.gov/gauges/frvm3 . Map flooding with t
+ he Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-FRVR-20270519@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270519T192200
+DTEND;TZID=America/New_York:20270519T212200
+SUMMARY:Amplified tide near Fall River (Mount Hope Bay) (32% chance of fl
+ ooding)
+DESCRIPTION:Predicted high tide 5.22 ft MLLW at 8:22 PM at NOAA gauge Fal
+ l River (Mount Hope Bay) (8447386). Water there has been running about 0
+ .61 ft above predictions. Flood level used 6.0 ft MLLW. Check the Nation
+ al Weather Service water level forecast for Fall River (Mount Hope Bay) 
+ before you go: https://water.noaa.gov/gauges/frvm3 . Map flooding with t
+ he Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-FRVR-20270603@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270603T184500
+DTEND;TZID=America/New_York:20270603T204500
+SUMMARY:Amplified tide near Fall River (Mount Hope Bay) (50% chance of fl
+ ooding)
+DESCRIPTION:Predicted high tide 5.39 ft MLLW at 7:45 PM at NOAA gauge Fal
+ l River (Mount Hope Bay) (8447386). Water there has been running about 0
+ .61 ft above predictions. Flood level used 6.0 ft MLLW. Check the Nation
+ al Weather Service water level forecast for Fall River (Mount Hope Bay) 
+ before you go: https://water.noaa.gov/gauges/frvm3 . Map flooding with t
+ he Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-FRVR-20270604@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270604T193500
+DTEND;TZID=America/New_York:20270604T213500
+SUMMARY:King tide near Fall River (Mount Hope Bay) (71% chance of flooding)
+DESCRIPTION:Predicted high tide 5.58 ft MLLW at 8:35 PM at NOAA gauge Fal
+ l River (Mount Hope Bay) (8447386). Water there has been running about 0
+ .61 ft above predictions. Flood level used 6.0 ft MLLW. Check the Nation
+ al Weather Service water level forecast for Fall River (Mount Hope Bay) 
+ before you go: https://water.noaa.gov/gauges/frvm3 . Map flooding with t
+ he Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-FRVR-20270605@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270605T202700
+DTEND;TZID=America/New_York:20270605T222700
+SUMMARY:King tide near Fall River (Mount Hope Bay) (77% chance of flooding)
+DESCRIPTION:Predicted high tide 5.64 ft MLLW at 9:27 PM at NOAA gauge Fal
+ l River (Mount Hope Bay) (8447386). Water there has been running about 0
+ .61 ft above predictions. Flood level used 6.0 ft MLLW. Check the Nation
+ al Weather Service water level forecast for Fall River (Mount Hope Bay) 
+ before you go: https://water.noaa.gov/gauges/frvm3 . Map flooding with t
+ he Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-FRVR-20270606@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270606T212100
+DTEND;TZID=America/New_York:20270606T232100
+SUMMARY:King tide near Fall River (Mount Hope Bay) (71% chance of flooding)
+DESCRIPTION:Predicted high tide 5.58 ft MLLW at 10:21 PM at NOAA gauge Fa
+ ll River (Mount Hope Bay) (8447386). Water there has been running about 
+ 0.61 ft above predictions. Flood level used 6.0 ft MLLW. Check the Natio
+ nal Weather Service water level forecast for Fall River (Mount Hope Bay)
+  before you go: https://water.noaa.gov/gauges/frvm3 . Map flooding with 
+ the Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-FRVR-20270607@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270607T221600
+DTEND;TZID=America/New_York:20270608T001600
+SUMMARY:King tide near Fall River (Mount Hope Bay) (55% chance of flooding)
+DESCRIPTION:Predicted high tide 5.44 ft MLLW at 11:16 PM at NOAA gauge Fa
+ ll River (Mount Hope Bay) (8447386). Water there has been running about 
+ 0.61 ft above predictions. Flood level used 6.0 ft MLLW. Check the Natio
+ nal Weather Service water level forecast for Fall River (Mount Hope Bay)
+  before you go: https://water.noaa.gov/gauges/frvm3 . Map flooding with 
+ the Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-FRVR-20270609@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270608T231100
+DTEND;TZID=America/New_York:20270609T011100
+SUMMARY:Amplified tide near Fall River (Mount Hope Bay) (33% chance of fl
+ ooding)
+DESCRIPTION:Predicted high tide 5.24 ft MLLW at 12:11 AM at NOAA gauge Fa
+ ll River (Mount Hope Bay) (8447386). Water there has been running about 
+ 0.61 ft above predictions. Flood level used 6.0 ft MLLW. Check the Natio
+ nal Weather Service water level forecast for Fall River (Mount Hope Bay)
+  before you go: https://water.noaa.gov/gauges/frvm3 . Map flooding with 
+ the Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-FRVR-20270701@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270701T172800
+DTEND;TZID=America/New_York:20270701T192800
+SUMMARY:Amplified tide near Fall River (Mount Hope Bay) (29% chance of fl
+ ooding)
+DESCRIPTION:Predicted high tide 5.18 ft MLLW at 6:28 PM at NOAA gauge Fal
+ l River (Mount Hope Bay) (8447386). Water there has been running about 0
+ .61 ft above predictions. Flood level used 6.0 ft MLLW. Check the Nation
+ al Weather Service water level forecast for Fall River (Mount Hope Bay) 
+ before you go: https://water.noaa.gov/gauges/frvm3 . Map flooding with t
+ he Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-FRVR-20270702@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270702T182600
+DTEND;TZID=America/New_York:20270702T202600
+SUMMARY:King tide near Fall River (Mount Hope Bay) (63% chance of flooding)
+DESCRIPTION:Predicted high tide 5.51 ft MLLW at 7:26 PM at NOAA gauge Fal
+ l River (Mount Hope Bay) (8447386). Water there has been running about 0
+ .61 ft above predictions. Flood level used 6.0 ft MLLW. Check the Nation
+ al Weather Service water level forecast for Fall River (Mount Hope Bay) 
+ before you go: https://water.noaa.gov/gauges/frvm3 . Map flooding with t
+ he Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-FRVR-20270703@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270703T191900
+DTEND;TZID=America/New_York:20270703T211900
+SUMMARY:King tide near Fall River (Mount Hope Bay) (86% chance of flooding)
+DESCRIPTION:Predicted high tide 5.76 ft MLLW at 8:19 PM at NOAA gauge Fal
+ l River (Mount Hope Bay) (8447386). Water there has been running about 0
+ .61 ft above predictions. Flood level used 6.0 ft MLLW. Check the Nation
+ al Weather Service water level forecast for Fall River (Mount Hope Bay) 
+ before you go: https://water.noaa.gov/gauges/frvm3 . Map flooding with t
+ he Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-FRVR-20270704@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270704T201200
+DTEND;TZID=America/New_York:20270704T221200
+SUMMARY:King tide near Fall River (Mount Hope Bay) (93% chance of flooding)
+DESCRIPTION:Predicted high tide 5.88 ft MLLW at 9:12 PM at NOAA gauge Fal
+ l River (Mount Hope Bay) (8447386). Water there has been running about 0
+ .61 ft above predictions. Flood level used 6.0 ft MLLW. Check the Nation
+ al Weather Service water level forecast for Fall River (Mount Hope Bay) 
+ before you go: https://water.noaa.gov/gauges/frvm3 . Map flooding with t
+ he Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-FRVR-20270705@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270705T210500
+DTEND;TZID=America/New_York:20270705T230500
+SUMMARY:King tide near Fall River (Mount Hope Bay) (91% chance of flooding)
+DESCRIPTION:Predicted high tide 5.85 ft MLLW at 10:05 PM at NOAA gauge Fa
+ ll River (Mount Hope Bay) (8447386). Water there has been running about 
+ 0.61 ft above predictions. Flood level used 6.0 ft MLLW. Check the Natio
+ nal Weather Service water level forecast for Fall River (Mount Hope Bay)
+  before you go: https://water.noaa.gov/gauges/frvm3 . Map flooding with 
+ the Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-FRVR-20270706@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270706T215800
+DTEND;TZID=America/New_York:20270706T235800
+SUMMARY:King tide near Fall River (Mount Hope Bay) (81% chance of flooding)
+DESCRIPTION:Predicted high tide 5.69 ft MLLW at 10:58 PM at NOAA gauge Fa
+ ll River (Mount Hope Bay) (8447386). Water there has been running about 
+ 0.61 ft above predictions. Flood level used 6.0 ft MLLW. Check the Natio
+ nal Weather Service water level forecast for Fall River (Mount Hope Bay)
+  before you go: https://water.noaa.gov/gauges/frvm3 . Map flooding with 
+ the Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-FRVR-20270707@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270707T103100
+DTEND;TZID=America/New_York:20270707T123100
+SUMMARY:King tide near Fall River (Mount Hope Bay) (52% chance of flooding)
+DESCRIPTION:Predicted high tide 5.38 ft MLLW at 11:31 AM at NOAA gauge Fa
+ ll River (Mount Hope Bay) (8447386). Water there has been running about 
+ 0.61 ft above predictions. Flood level used 6.0 ft MLLW. Check the Natio
+ nal Weather Service water level forecast for Fall River (Mount Hope Bay)
+  before you go: https://water.noaa.gov/gauges/frvm3 . Map flooding with 
+ the Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-FRVR-20270708@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270708T112500
+DTEND;TZID=America/New_York:20270708T132500
+SUMMARY:Amplified tide near Fall River (Mount Hope Bay) (45% chance of fl
+ ooding)
+DESCRIPTION:Predicted high tide 5.36 ft MLLW at 12:25 PM at NOAA gauge Fa
+ ll River (Mount Hope Bay) (8447386). Water there has been running about 
+ 0.61 ft above predictions. Flood level used 6.0 ft MLLW. Check the Natio
+ nal Weather Service water level forecast for Fall River (Mount Hope Bay)
+  before you go: https://water.noaa.gov/gauges/frvm3 . Map flooding with 
+ the Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-FRVR-20270709@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270709T122000
+DTEND;TZID=America/New_York:20270709T142000
+SUMMARY:Amplified tide near Fall River (Mount Hope Bay) (37% chance of fl
+ ooding)
+DESCRIPTION:Predicted high tide 5.29 ft MLLW at 1:20 PM at NOAA gauge Fal
+ l River (Mount Hope Bay) (8447386). Water there has been running about 0
+ .61 ft above predictions. Flood level used 6.0 ft MLLW. Check the Nation
+ al Weather Service water level forecast for Fall River (Mount Hope Bay) 
+ before you go: https://water.noaa.gov/gauges/frvm3 . Map flooding with t
+ he Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-FRVR-20270710@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270710T131400
+DTEND;TZID=America/New_York:20270710T151400
+SUMMARY:Amplified tide near Fall River (Mount Hope Bay) (29% chance of fl
+ ooding)
+DESCRIPTION:Predicted high tide 5.17 ft MLLW at 2:14 PM at NOAA gauge Fal
+ l River (Mount Hope Bay) (8447386). Water there has been running about 0
+ .61 ft above predictions. Flood level used 6.0 ft MLLW. Check the Nation
+ al Weather Service water level forecast for Fall River (Mount Hope Bay) 
+ before you go: https://water.noaa.gov/gauges/frvm3 . Map flooding with t
+ he Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-FRVR-20270730@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270730T170700
+DTEND;TZID=America/New_York:20270730T190700
+SUMMARY:Amplified tide near Fall River (Mount Hope Bay) (29% chance of fl
+ ooding)
+DESCRIPTION:Predicted high tide 5.19 ft MLLW at 6:07 PM at NOAA gauge Fal
+ l River (Mount Hope Bay) (8447386). Water there has been running about 0
+ .61 ft above predictions. Flood level used 6.0 ft MLLW. Check the Nation
+ al Weather Service water level forecast for Fall River (Mount Hope Bay) 
+ before you go: https://water.noaa.gov/gauges/frvm3 . Map flooding with t
+ he Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-FRVR-20270731@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270731T180900
+DTEND;TZID=America/New_York:20270731T200900
+SUMMARY:King tide near Fall River (Mount Hope Bay) (67% chance of flooding)
+DESCRIPTION:Predicted high tide 5.55 ft MLLW at 7:09 PM at NOAA gauge Fal
+ l River (Mount Hope Bay) (8447386). Water there has been running about 0
+ .61 ft above predictions. Flood level used 6.0 ft MLLW. Check the Nation
+ al Weather Service water level forecast for Fall River (Mount Hope Bay) 
+ before you go: https://water.noaa.gov/gauges/frvm3 . Map flooding with t
+ he Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-FRVR-20270801@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270801T190300
+DTEND;TZID=America/New_York:20270801T210300
+SUMMARY:King tide near Fall River (Mount Hope Bay) (91% chance of flooding)
+DESCRIPTION:Predicted high tide 5.84 ft MLLW at 8:03 PM at NOAA gauge Fal
+ l River (Mount Hope Bay) (8447386). Water there has been running about 0
+ .61 ft above predictions. Flood level used 6.0 ft MLLW. Check the Nation
+ al Weather Service water level forecast for Fall River (Mount Hope Bay) 
+ before you go: https://water.noaa.gov/gauges/frvm3 . Map flooding with t
+ he Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-FRVR-20270802@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270802T195500
+DTEND;TZID=America/New_York:20270802T215500
+SUMMARY:King tide near Fall River (Mount Hope Bay) (96% chance of flooding)
+DESCRIPTION:Predicted high tide 5.98 ft MLLW at 8:55 PM at NOAA gauge Fal
+ l River (Mount Hope Bay) (8447386). Water there has been running about 0
+ .61 ft above predictions. Flood level used 6.0 ft MLLW. Check the Nation
+ al Weather Service water level forecast for Fall River (Mount Hope Bay) 
+ before you go: https://water.noaa.gov/gauges/frvm3 . Map flooding with t
+ he Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-FRVR-20270803@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270803T204600
+DTEND;TZID=America/New_York:20270803T224600
+SUMMARY:King tide near Fall River (Mount Hope Bay) (94% chance of flooding)
+DESCRIPTION:Predicted high tide 5.93 ft MLLW at 9:46 PM at NOAA gauge Fal
+ l River (Mount Hope Bay) (8447386). Water there has been running about 0
+ .61 ft above predictions. Flood level used 6.0 ft MLLW. Check the Nation
+ al Weather Service water level forecast for Fall River (Mount Hope Bay) 
+ before you go: https://water.noaa.gov/gauges/frvm3 . Map flooding with t
+ he Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-FRVR-20270804@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270804T091500
+DTEND;TZID=America/New_York:20270804T111500
+SUMMARY:King tide near Fall River (Mount Hope Bay) (84% chance of flooding)
+DESCRIPTION:Predicted high tide 5.73 ft MLLW at 10:15 AM at NOAA gauge Fa
+ ll River (Mount Hope Bay) (8447386). Water there has been running about 
+ 0.61 ft above predictions. Flood level used 6.0 ft MLLW. Check the Natio
+ nal Weather Service water level forecast for Fall River (Mount Hope Bay)
+  before you go: https://water.noaa.gov/gauges/frvm3 . Map flooding with 
+ the Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-FRVR-20270805@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270805T100800
+DTEND;TZID=America/New_York:20270805T120800
+SUMMARY:King tide near Fall River (Mount Hope Bay) (83% chance of flooding)
+DESCRIPTION:Predicted high tide 5.71 ft MLLW at 11:08 AM at NOAA gauge Fa
+ ll River (Mount Hope Bay) (8447386). Water there has been running about 
+ 0.61 ft above predictions. Flood level used 6.0 ft MLLW. Check the Natio
+ nal Weather Service water level forecast for Fall River (Mount Hope Bay)
+  before you go: https://water.noaa.gov/gauges/frvm3 . Map flooding with 
+ the Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-FRVR-20270806@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270806T110100
+DTEND;TZID=America/New_York:20270806T130100
+SUMMARY:King tide near Fall River (Mount Hope Bay) (72% chance of flooding)
+DESCRIPTION:Predicted high tide 5.59 ft MLLW at 12:01 PM at NOAA gauge Fa
+ ll River (Mount Hope Bay) (8447386). Water there has been running about 
+ 0.61 ft above predictions. Flood level used 6.0 ft MLLW. Check the Natio
+ nal Weather Service water level forecast for Fall River (Mount Hope Bay)
+  before you go: https://water.noaa.gov/gauges/frvm3 . Map flooding with 
+ the Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-FRVR-20270807@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270807T115400
+DTEND;TZID=America/New_York:20270807T135400
+SUMMARY:Amplified tide near Fall River (Mount Hope Bay) (47% chance of fl
+ ooding)
+DESCRIPTION:Predicted high tide 5.38 ft MLLW at 12:54 PM at NOAA gauge Fa
+ ll River (Mount Hope Bay) (8447386). Water there has been running about 
+ 0.61 ft above predictions. Flood level used 6.0 ft MLLW. Check the Natio
+ nal Weather Service water level forecast for Fall River (Mount Hope Bay)
+  before you go: https://water.noaa.gov/gauges/frvm3 . Map flooding with 
+ the Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-FRVR-20270829@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270829T175100
+DTEND;TZID=America/New_York:20270829T195100
+SUMMARY:King tide near Fall River (Mount Hope Bay) (59% chance of flooding)
+DESCRIPTION:Predicted high tide 5.47 ft MLLW at 6:51 PM at NOAA gauge Fal
+ l River (Mount Hope Bay) (8447386). Water there has been running about 0
+ .61 ft above predictions. Flood level used 6.0 ft MLLW. Check the Nation
+ al Weather Service water level forecast for Fall River (Mount Hope Bay) 
+ before you go: https://water.noaa.gov/gauges/frvm3 . Map flooding with t
+ he Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-FRVR-20270830@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270830T184500
+DTEND;TZID=America/New_York:20270830T204500
+SUMMARY:King tide near Fall River (Mount Hope Bay) (85% chance of flooding)
+DESCRIPTION:Predicted high tide 5.74 ft MLLW at 7:45 PM at NOAA gauge Fal
+ l River (Mount Hope Bay) (8447386). Water there has been running about 0
+ .61 ft above predictions. Flood level used 6.0 ft MLLW. Check the Nation
+ al Weather Service water level forecast for Fall River (Mount Hope Bay) 
+ before you go: https://water.noaa.gov/gauges/frvm3 . Map flooding with t
+ he Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-FRVR-20270831@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270831T193500
+DTEND;TZID=America/New_York:20270831T213500
+SUMMARY:King tide near Fall River (Mount Hope Bay) (91% chance of flooding)
+DESCRIPTION:Predicted high tide 5.84 ft MLLW at 8:35 PM at NOAA gauge Fal
+ l River (Mount Hope Bay) (8447386). Water there has been running about 0
+ .61 ft above predictions. Flood level used 6.0 ft MLLW. Check the Nation
+ al Weather Service water level forecast for Fall River (Mount Hope Bay) 
+ before you go: https://water.noaa.gov/gauges/frvm3 . Map flooding with t
+ he Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-FRVR-20270901@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270901T080200
+DTEND;TZID=America/New_York:20270901T100200
+SUMMARY:King tide near Fall River (Mount Hope Bay) (93% chance of flooding)
+DESCRIPTION:Predicted high tide 5.89 ft MLLW at 9:02 AM at NOAA gauge Fal
+ l River (Mount Hope Bay) (8447386). Water there has been running about 0
+ .61 ft above predictions. Flood level used 6.0 ft MLLW. Check the Nation
+ al Weather Service water level forecast for Fall River (Mount Hope Bay) 
+ before you go: https://water.noaa.gov/gauges/frvm3 . Map flooding with t
+ he Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-FRVR-20270902@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270902T085200
+DTEND;TZID=America/New_York:20270902T105200
+SUMMARY:King tide near Fall River (Mount Hope Bay) (95% chance of flooding)
+DESCRIPTION:Predicted high tide 5.95 ft MLLW at 9:52 AM at NOAA gauge Fal
+ l River (Mount Hope Bay) (8447386). Water there has been running about 0
+ .61 ft above predictions. Flood level used 6.0 ft MLLW. Check the Nation
+ al Weather Service water level forecast for Fall River (Mount Hope Bay) 
+ before you go: https://water.noaa.gov/gauges/frvm3 . Map flooding with t
+ he Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-FRVR-20270903@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270903T094300
+DTEND;TZID=America/New_York:20270903T114300
+SUMMARY:King tide near Fall River (Mount Hope Bay) (91% chance of flooding)
+DESCRIPTION:Predicted high tide 5.83 ft MLLW at 10:43 AM at NOAA gauge Fa
+ ll River (Mount Hope Bay) (8447386). Water there has been running about 
+ 0.61 ft above predictions. Flood level used 6.0 ft MLLW. Check the Natio
+ nal Weather Service water level forecast for Fall River (Mount Hope Bay)
+  before you go: https://water.noaa.gov/gauges/frvm3 . Map flooding with 
+ the Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-FRVR-20270904@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270904T103400
+DTEND;TZID=America/New_York:20270904T123400
+SUMMARY:King tide near Fall River (Mount Hope Bay) (71% chance of flooding)
+DESCRIPTION:Predicted high tide 5.58 ft MLLW at 11:34 AM at NOAA gauge Fa
+ ll River (Mount Hope Bay) (8447386). Water there has been running about 
+ 0.61 ft above predictions. Flood level used 6.0 ft MLLW. Check the Natio
+ nal Weather Service water level forecast for Fall River (Mount Hope Bay)
+  before you go: https://water.noaa.gov/gauges/frvm3 . Map flooding with 
+ the Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-FRVR-20270905@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270905T112500
+DTEND;TZID=America/New_York:20270905T132500
+SUMMARY:Amplified tide near Fall River (Mount Hope Bay) (32% chance of fl
+ ooding)
+DESCRIPTION:Predicted high tide 5.22 ft MLLW at 12:25 PM at NOAA gauge Fa
+ ll River (Mount Hope Bay) (8447386). Water there has been running about 
+ 0.61 ft above predictions. Flood level used 6.0 ft MLLW. Check the Natio
+ nal Weather Service water level forecast for Fall River (Mount Hope Bay)
+  before you go: https://water.noaa.gov/gauges/frvm3 . Map flooding with 
+ the Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-FRVR-20270927@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270927T173100
+DTEND;TZID=America/New_York:20270927T193100
+SUMMARY:Amplified tide near Fall River (Mount Hope Bay) (31% chance of fl
+ ooding)
+DESCRIPTION:Predicted high tide 5.21 ft MLLW at 6:31 PM at NOAA gauge Fal
+ l River (Mount Hope Bay) (8447386). Water there has been running about 0
+ .61 ft above predictions. Flood level used 6.0 ft MLLW. Check the Nation
+ al Weather Service water level forecast for Fall River (Mount Hope Bay) 
+ before you go: https://water.noaa.gov/gauges/frvm3 . Map flooding with t
+ he Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-FRVR-20270928@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270928T060100
+DTEND;TZID=America/New_York:20270928T080100
+SUMMARY:King tide near Fall River (Mount Hope Bay) (51% chance of flooding)
+DESCRIPTION:Predicted high tide 5.41 ft MLLW at 7:01 AM at NOAA gauge Fal
+ l River (Mount Hope Bay) (8447386). Water there has been running about 0
+ .61 ft above predictions. Flood level used 6.0 ft MLLW. Check the Nation
+ al Weather Service water level forecast for Fall River (Mount Hope Bay) 
+ before you go: https://water.noaa.gov/gauges/frvm3 . Map flooding with t
+ he Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-FRVR-20270929@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270929T065200
+DTEND;TZID=America/New_York:20270929T085200
+SUMMARY:King tide near Fall River (Mount Hope Bay) (87% chance of flooding)
+DESCRIPTION:Predicted high tide 5.77 ft MLLW at 7:52 AM at NOAA gauge Fal
+ l River (Mount Hope Bay) (8447386). Water there has been running about 0
+ .61 ft above predictions. Flood level used 6.0 ft MLLW. Check the Nation
+ al Weather Service water level forecast for Fall River (Mount Hope Bay) 
+ before you go: https://water.noaa.gov/gauges/frvm3 . Map flooding with t
+ he Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-FRVR-20270930@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270930T074100
+DTEND;TZID=America/New_York:20270930T094100
+SUMMARY:King tide near Fall River (Mount Hope Bay) (95% chance of flooding)
+DESCRIPTION:Predicted high tide 5.95 ft MLLW at 8:41 AM at NOAA gauge Fal
+ l River (Mount Hope Bay) (8447386). Water there has been running about 0
+ .61 ft above predictions. Flood level used 6.0 ft MLLW. Check the Nation
+ al Weather Service water level forecast for Fall River (Mount Hope Bay) 
+ before you go: https://water.noaa.gov/gauges/frvm3 . Map flooding with t
+ he Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-FRVR-20271001@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271001T082900
+DTEND;TZID=America/New_York:20271001T102900
+SUMMARY:King tide near Fall River (Mount Hope Bay) (94% chance of flooding)
+DESCRIPTION:Predicted high tide 5.93 ft MLLW at 9:29 AM at NOAA gauge Fal
+ l River (Mount Hope Bay) (8447386). Water there has been running about 0
+ .61 ft above predictions. Flood level used 6.0 ft MLLW. Check the Nation
+ al Weather Service water level forecast for Fall River (Mount Hope Bay) 
+ before you go: https://water.noaa.gov/gauges/frvm3 . Map flooding with t
+ he Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-FRVR-20271002@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271002T091700
+DTEND;TZID=America/New_York:20271002T111700
+SUMMARY:King tide near Fall River (Mount Hope Bay) (83% chance of flooding)
+DESCRIPTION:Predicted high tide 5.71 ft MLLW at 10:17 AM at NOAA gauge Fa
+ ll River (Mount Hope Bay) (8447386). Water there has been running about 
+ 0.61 ft above predictions. Flood level used 6.0 ft MLLW. Check the Natio
+ nal Weather Service water level forecast for Fall River (Mount Hope Bay)
+  before you go: https://water.noaa.gov/gauges/frvm3 . Map flooding with 
+ the Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-FRVR-20271003@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271003T100600
+DTEND;TZID=America/New_York:20271003T120600
+SUMMARY:Amplified tide near Fall River (Mount Hope Bay) (44% chance of fl
+ ooding)
+DESCRIPTION:Predicted high tide 5.35 ft MLLW at 11:06 AM at NOAA gauge Fa
+ ll River (Mount Hope Bay) (8447386). Water there has been running about 
+ 0.61 ft above predictions. Flood level used 6.0 ft MLLW. Check the Natio
+ nal Weather Service water level forecast for Fall River (Mount Hope Bay)
+  before you go: https://water.noaa.gov/gauges/frvm3 . Map flooding with 
+ the Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-FRVR-20271027@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271027T054100
+DTEND;TZID=America/New_York:20271027T074100
+SUMMARY:Amplified tide near Fall River (Mount Hope Bay) (48% chance of fl
+ ooding)
+DESCRIPTION:Predicted high tide 5.38 ft MLLW at 6:41 AM at NOAA gauge Fal
+ l River (Mount Hope Bay) (8447386). Water there has been running about 0
+ .61 ft above predictions. Flood level used 6.0 ft MLLW. Check the Nation
+ al Weather Service water level forecast for Fall River (Mount Hope Bay) 
+ before you go: https://water.noaa.gov/gauges/frvm3 . Map flooding with t
+ he Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-FRVR-20271028@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271028T063300
+DTEND;TZID=America/New_York:20271028T083300
+SUMMARY:King tide near Fall River (Mount Hope Bay) (78% chance of flooding)
+DESCRIPTION:Predicted high tide 5.64 ft MLLW at 7:33 AM at NOAA gauge Fal
+ l River (Mount Hope Bay) (8447386). Water there has been running about 0
+ .61 ft above predictions. Flood level used 6.0 ft MLLW. Check the Nation
+ al Weather Service water level forecast for Fall River (Mount Hope Bay) 
+ before you go: https://water.noaa.gov/gauges/frvm3 . Map flooding with t
+ he Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-FRVR-20271029@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271029T072000
+DTEND;TZID=America/New_York:20271029T092000
+SUMMARY:King tide near Fall River (Mount Hope Bay) (85% chance of flooding)
+DESCRIPTION:Predicted high tide 5.74 ft MLLW at 8:20 AM at NOAA gauge Fal
+ l River (Mount Hope Bay) (8447386). Water there has been running about 0
+ .61 ft above predictions. Flood level used 6.0 ft MLLW. Check the Nation
+ al Weather Service water level forecast for Fall River (Mount Hope Bay) 
+ before you go: https://water.noaa.gov/gauges/frvm3 . Map flooding with t
+ he Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-FRVR-20271030@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271030T080600
+DTEND;TZID=America/New_York:20271030T100600
+SUMMARY:King tide near Fall River (Mount Hope Bay) (78% chance of flooding)
+DESCRIPTION:Predicted high tide 5.64 ft MLLW at 9:06 AM at NOAA gauge Fal
+ l River (Mount Hope Bay) (8447386). Water there has been running about 0
+ .61 ft above predictions. Flood level used 6.0 ft MLLW. Check the Nation
+ al Weather Service water level forecast for Fall River (Mount Hope Bay) 
+ before you go: https://water.noaa.gov/gauges/frvm3 . Map flooding with t
+ he Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-FRVR-20271031@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271031T085300
+DTEND;TZID=America/New_York:20271031T105300
+SUMMARY:Amplified tide near Fall River (Mount Hope Bay) (48% chance of fl
+ ooding)
+DESCRIPTION:Predicted high tide 5.38 ft MLLW at 9:53 AM at NOAA gauge Fal
+ l River (Mount Hope Bay) (8447386). Water there has been running about 0
+ .61 ft above predictions. Flood level used 6.0 ft MLLW. Check the Nation
+ al Weather Service water level forecast for Fall River (Mount Hope Bay) 
+ before you go: https://water.noaa.gov/gauges/frvm3 . Map flooding with t
+ he Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-FRVR-20271115@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271115T071900
+DTEND;TZID=America/New_York:20271115T091900
+SUMMARY:Amplified tide near Fall River (Mount Hope Bay) (31% chance of fl
+ ooding)
+DESCRIPTION:Predicted high tide 5.21 ft MLLW at 8:19 AM at NOAA gauge Fal
+ l River (Mount Hope Bay) (8447386). Water there has been running about 0
+ .61 ft above predictions. Flood level used 6.0 ft MLLW. Check the Nation
+ al Weather Service water level forecast for Fall River (Mount Hope Bay) 
+ before you go: https://water.noaa.gov/gauges/frvm3 . Map flooding with t
+ he Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-FRVR-20271116@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271116T080900
+DTEND;TZID=America/New_York:20271116T100900
+SUMMARY:Amplified tide near Fall River (Mount Hope Bay) (27% chance of fl
+ ooding)
+DESCRIPTION:Predicted high tide 5.16 ft MLLW at 9:09 AM at NOAA gauge Fal
+ l River (Mount Hope Bay) (8447386). Water there has been running about 0
+ .61 ft above predictions. Flood level used 6.0 ft MLLW. Check the Nation
+ al Weather Service water level forecast for Fall River (Mount Hope Bay) 
+ before you go: https://water.noaa.gov/gauges/frvm3 . Map flooding with t
+ he Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-FRVR-20271126@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271126T051400
+DTEND;TZID=America/New_York:20271126T071400
+SUMMARY:Amplified tide near Fall River (Mount Hope Bay) (35% chance of fl
+ ooding)
+DESCRIPTION:Predicted high tide 5.26 ft MLLW at 6:14 AM at NOAA gauge Fal
+ l River (Mount Hope Bay) (8447386). Water there has been running about 0
+ .61 ft above predictions. Flood level used 6.0 ft MLLW. Check the Nation
+ al Weather Service water level forecast for Fall River (Mount Hope Bay) 
+ before you go: https://water.noaa.gov/gauges/frvm3 . Map flooding with t
+ he Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-FRVR-20271127@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271127T060200
+DTEND;TZID=America/New_York:20271127T080200
+SUMMARY:Amplified tide near Fall River (Mount Hope Bay) (38% chance of fl
+ ooding)
+DESCRIPTION:Predicted high tide 5.30 ft MLLW at 7:02 AM at NOAA gauge Fal
+ l River (Mount Hope Bay) (8447386). Water there has been running about 0
+ .61 ft above predictions. Flood level used 6.0 ft MLLW. Check the Nation
+ al Weather Service water level forecast for Fall River (Mount Hope Bay) 
+ before you go: https://water.noaa.gov/gauges/frvm3 . Map flooding with t
+ he Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-FRVR-20271128@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271128T064700
+DTEND;TZID=America/New_York:20271128T084700
+SUMMARY:Amplified tide near Fall River (Mount Hope Bay) (30% chance of fl
+ ooding)
+DESCRIPTION:Predicted high tide 5.20 ft MLLW at 7:47 AM at NOAA gauge Fal
+ l River (Mount Hope Bay) (8447386). Water there has been running about 0
+ .61 ft above predictions. Flood level used 6.0 ft MLLW. Check the Nation
+ al Weather Service water level forecast for Fall River (Mount Hope Bay) 
+ before you go: https://water.noaa.gov/gauges/frvm3 . Map flooding with t
+ he Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-FRVR-20271213@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271213T061400
+DTEND;TZID=America/New_York:20271213T081400
+SUMMARY:Amplified tide near Fall River (Mount Hope Bay) (27% chance of fl
+ ooding)
+DESCRIPTION:Predicted high tide 5.16 ft MLLW at 7:14 AM at NOAA gauge Fal
+ l River (Mount Hope Bay) (8447386). Water there has been running about 0
+ .61 ft above predictions. Flood level used 6.0 ft MLLW. Check the Nation
+ al Weather Service water level forecast for Fall River (Mount Hope Bay) 
+ before you go: https://water.noaa.gov/gauges/frvm3 . Map flooding with t
+ he Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-FRVR-20271214@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271214T070300
+DTEND;TZID=America/New_York:20271214T090300
+SUMMARY:Amplified tide near Fall River (Mount Hope Bay) (40% chance of fl
+ ooding)
+DESCRIPTION:Predicted high tide 5.31 ft MLLW at 8:03 AM at NOAA gauge Fal
+ l River (Mount Hope Bay) (8447386). Water there has been running about 0
+ .61 ft above predictions. Flood level used 6.0 ft MLLW. Check the Nation
+ al Weather Service water level forecast for Fall River (Mount Hope Bay) 
+ before you go: https://water.noaa.gov/gauges/frvm3 . Map flooding with t
+ he Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-FRVR-20271215@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271215T075400
+DTEND;TZID=America/New_York:20271215T095400
+SUMMARY:Amplified tide near Fall River (Mount Hope Bay) (43% chance of fl
+ ooding)
+DESCRIPTION:Predicted high tide 5.34 ft MLLW at 8:54 AM at NOAA gauge Fal
+ l River (Mount Hope Bay) (8447386). Water there has been running about 0
+ .61 ft above predictions. Flood level used 6.0 ft MLLW. Check the Nation
+ al Weather Service water level forecast for Fall River (Mount Hope Bay) 
+ before you go: https://water.noaa.gov/gauges/frvm3 . Map flooding with t
+ he Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-FRVR-20271216@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271216T084700
+DTEND;TZID=America/New_York:20271216T104700
+SUMMARY:Amplified tide near Fall River (Mount Hope Bay) (35% chance of fl
+ ooding)
+DESCRIPTION:Predicted high tide 5.27 ft MLLW at 9:47 AM at NOAA gauge Fal
+ l River (Mount Hope Bay) (8447386). Water there has been running about 0
+ .61 ft above predictions. Flood level used 6.0 ft MLLW. Check the Nation
+ al Weather Service water level forecast for Fall River (Mount Hope Bay) 
+ before you go: https://water.noaa.gov/gauges/frvm3 . Map flooding with t
+ he Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

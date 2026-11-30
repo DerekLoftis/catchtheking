@@ -1,0 +1,1107 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//VIMS CCRM//Rhode Island Tidal Flooding Calendar 2027//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:2027 high tides (RI) - Pawtucket (Seekonk River)
+X-WR-TIMEZONE:America/New_York
+REFRESH-INTERVAL;VALUE=DURATION:P7D
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:ctk2027-ri-PAWT-20270121@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270121T054100
+DTEND;TZID=America/New_York:20270121T074100
+SUMMARY:Amplified tide near Pawtucket (Seekonk River) (38% chance of floo
+ ding)
+DESCRIPTION:Predicted high tide 5.68 ft MLLW at 6:41 AM at NOAA tide stat
+ ion Pawtucket (Seekonk River) (8453611). Predicted only: no water level 
+ sensor here\, so the chance comes from the NOAA gauge at Providence. Che
+ ck the National Weather Service water level forecast for Providence befo
+ re you go: https://water.noaa.gov/gauges/foxr1 . Map flooding with the S
+ ea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ri-PAWT-20270122@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270122T063300
+DTEND;TZID=America/New_York:20270122T083300
+SUMMARY:King tide near Pawtucket (Seekonk River) (59% chance of flooding)
+DESCRIPTION:Predicted high tide 5.91 ft MLLW at 7:33 AM at NOAA tide stat
+ ion Pawtucket (Seekonk River) (8453611). Predicted only: no water level 
+ sensor here\, so the chance comes from the NOAA gauge at Providence. Che
+ ck the National Weather Service water level forecast for Providence befo
+ re you go: https://water.noaa.gov/gauges/foxr1 . Map flooding with the S
+ ea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ri-PAWT-20270123@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270123T072400
+DTEND;TZID=America/New_York:20270123T092400
+SUMMARY:King tide near Pawtucket (Seekonk River) (62% chance of flooding)
+DESCRIPTION:Predicted high tide 5.94 ft MLLW at 8:24 AM at NOAA tide stat
+ ion Pawtucket (Seekonk River) (8453611). Predicted only: no water level 
+ sensor here\, so the chance comes from the NOAA gauge at Providence. Che
+ ck the National Weather Service water level forecast for Providence befo
+ re you go: https://water.noaa.gov/gauges/foxr1 . Map flooding with the S
+ ea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ri-PAWT-20270124@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270124T081300
+DTEND;TZID=America/New_York:20270124T101300
+SUMMARY:Amplified tide near Pawtucket (Seekonk River) (45% chance of floo
+ ding)
+DESCRIPTION:Predicted high tide 5.76 ft MLLW at 9:13 AM at NOAA tide stat
+ ion Pawtucket (Seekonk River) (8453611). Predicted only: no water level 
+ sensor here\, so the chance comes from the NOAA gauge at Providence. Che
+ ck the National Weather Service water level forecast for Providence befo
+ re you go: https://water.noaa.gov/gauges/foxr1 . Map flooding with the S
+ ea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ri-PAWT-20270220@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270220T061700
+DTEND;TZID=America/New_York:20270220T081700
+SUMMARY:Amplified tide near Pawtucket (Seekonk River) (38% chance of floo
+ ding)
+DESCRIPTION:Predicted high tide 5.68 ft MLLW at 7:17 AM at NOAA tide stat
+ ion Pawtucket (Seekonk River) (8453611). Predicted only: no water level 
+ sensor here\, so the chance comes from the NOAA gauge at Providence. Che
+ ck the National Weather Service water level forecast for Providence befo
+ re you go: https://water.noaa.gov/gauges/foxr1 . Map flooding with the S
+ ea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ri-PAWT-20270221@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270221T070500
+DTEND;TZID=America/New_York:20270221T090500
+SUMMARY:King tide near Pawtucket (Seekonk River) (51% chance of flooding)
+DESCRIPTION:Predicted high tide 5.69 ft MLLW at 8:05 AM at NOAA tide stat
+ ion Pawtucket (Seekonk River) (8453611). Predicted only: no water level 
+ sensor here\, so the chance comes from the NOAA gauge at Providence. Che
+ ck the National Weather Service water level forecast for Providence befo
+ re you go: https://water.noaa.gov/gauges/foxr1 . Map flooding with the S
+ ea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ri-PAWT-20270222@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270222T201600
+DTEND;TZID=America/New_York:20270222T221600
+SUMMARY:King tide near Pawtucket (Seekonk River) (50% chance of flooding)
+DESCRIPTION:Predicted high tide 5.81 ft MLLW at 9:16 PM at NOAA tide stat
+ ion Pawtucket (Seekonk River) (8453611). Predicted only: no water level 
+ sensor here\, so the chance comes from the NOAA gauge at Providence. Che
+ ck the National Weather Service water level forecast for Providence befo
+ re you go: https://water.noaa.gov/gauges/foxr1 . Map flooding with the S
+ ea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ri-PAWT-20270223@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270223T210400
+DTEND;TZID=America/New_York:20270223T230400
+SUMMARY:Amplified tide near Pawtucket (Seekonk River) (31% chance of floo
+ ding)
+DESCRIPTION:Predicted high tide 5.58 ft MLLW at 10:04 PM at NOAA tide sta
+ tion Pawtucket (Seekonk River) (8453611). Predicted only: no water level
+  sensor here\, so the chance comes from the NOAA gauge at Providence. Ch
+ eck the National Weather Service water level forecast for Providence bef
+ ore you go: https://water.noaa.gov/gauges/foxr1 . Map flooding with the 
+ Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ri-PAWT-20270321@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270321T192100
+DTEND;TZID=America/New_York:20270321T212100
+SUMMARY:King tide near Pawtucket (Seekonk River) (56% chance of flooding)
+DESCRIPTION:Predicted high tide 5.88 ft MLLW at 8:21 PM at NOAA tide stat
+ ion Pawtucket (Seekonk River) (8453611). Predicted only: no water level 
+ sensor here\, so the chance comes from the NOAA gauge at Providence. Che
+ ck the National Weather Service water level forecast for Providence befo
+ re you go: https://water.noaa.gov/gauges/foxr1 . Map flooding with the S
+ ea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ri-PAWT-20270322@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270322T200700
+DTEND;TZID=America/New_York:20270322T220700
+SUMMARY:King tide near Pawtucket (Seekonk River) (69% chance of flooding)
+DESCRIPTION:Predicted high tide 6.00 ft MLLW at 9:07 PM at NOAA tide stat
+ ion Pawtucket (Seekonk River) (8453611). Predicted only: no water level 
+ sensor here\, so the chance comes from the NOAA gauge at Providence. Che
+ ck the National Weather Service water level forecast for Providence befo
+ re you go: https://water.noaa.gov/gauges/foxr1 . Map flooding with the S
+ ea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ri-PAWT-20270323@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270323T205200
+DTEND;TZID=America/New_York:20270323T225200
+SUMMARY:King tide near Pawtucket (Seekonk River) (58% chance of flooding)
+DESCRIPTION:Predicted high tide 5.90 ft MLLW at 9:52 PM at NOAA tide stat
+ ion Pawtucket (Seekonk River) (8453611). Predicted only: no water level 
+ sensor here\, so the chance comes from the NOAA gauge at Providence. Che
+ ck the National Weather Service water level forecast for Providence befo
+ re you go: https://water.noaa.gov/gauges/foxr1 . Map flooding with the S
+ ea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ri-PAWT-20270324@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270324T213700
+DTEND;TZID=America/New_York:20270324T233700
+SUMMARY:Amplified tide near Pawtucket (Seekonk River) (32% chance of floo
+ ding)
+DESCRIPTION:Predicted high tide 5.59 ft MLLW at 10:37 PM at NOAA tide sta
+ tion Pawtucket (Seekonk River) (8453611). Predicted only: no water level
+  sensor here\, so the chance comes from the NOAA gauge at Providence. Ch
+ eck the National Weather Service water level forecast for Providence bef
+ ore you go: https://water.noaa.gov/gauges/foxr1 . Map flooding with the 
+ Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ri-PAWT-20270418@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270418T181300
+DTEND;TZID=America/New_York:20270418T201300
+SUMMARY:Amplified tide near Pawtucket (Seekonk River) (42% chance of floo
+ ding)
+DESCRIPTION:Predicted high tide 5.74 ft MLLW at 7:13 PM at NOAA tide stat
+ ion Pawtucket (Seekonk River) (8453611). Predicted only: no water level 
+ sensor here\, so the chance comes from the NOAA gauge at Providence. Che
+ ck the National Weather Service water level forecast for Providence befo
+ re you go: https://water.noaa.gov/gauges/foxr1 . Map flooding with the S
+ ea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ri-PAWT-20270419@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270419T190000
+DTEND;TZID=America/New_York:20270419T210000
+SUMMARY:King tide near Pawtucket (Seekonk River) (63% chance of flooding)
+DESCRIPTION:Predicted high tide 5.94 ft MLLW at 8:00 PM at NOAA tide stat
+ ion Pawtucket (Seekonk River) (8453611). Predicted only: no water level 
+ sensor here\, so the chance comes from the NOAA gauge at Providence. Che
+ ck the National Weather Service water level forecast for Providence befo
+ re you go: https://water.noaa.gov/gauges/foxr1 . Map flooding with the S
+ ea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ri-PAWT-20270420@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270420T194500
+DTEND;TZID=America/New_York:20270420T214500
+SUMMARY:King tide near Pawtucket (Seekonk River) (64% chance of flooding)
+DESCRIPTION:Predicted high tide 5.96 ft MLLW at 8:45 PM at NOAA tide stat
+ ion Pawtucket (Seekonk River) (8453611). Predicted only: no water level 
+ sensor here\, so the chance comes from the NOAA gauge at Providence. Che
+ ck the National Weather Service water level forecast for Providence befo
+ re you go: https://water.noaa.gov/gauges/foxr1 . Map flooding with the S
+ ea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ri-PAWT-20270421@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270421T202800
+DTEND;TZID=America/New_York:20270421T222800
+SUMMARY:Amplified tide near Pawtucket (Seekonk River) (48% chance of floo
+ ding)
+DESCRIPTION:Predicted high tide 5.79 ft MLLW at 9:28 PM at NOAA tide stat
+ ion Pawtucket (Seekonk River) (8453611). Predicted only: no water level 
+ sensor here\, so the chance comes from the NOAA gauge at Providence. Che
+ ck the National Weather Service water level forecast for Providence befo
+ re you go: https://water.noaa.gov/gauges/foxr1 . Map flooding with the S
+ ea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ri-PAWT-20270505@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270505T190800
+DTEND;TZID=America/New_York:20270505T210800
+SUMMARY:Amplified tide near Pawtucket (Seekonk River) (30% chance of floo
+ ding)
+DESCRIPTION:Predicted high tide 5.56 ft MLLW at 8:08 PM at NOAA tide stat
+ ion Pawtucket (Seekonk River) (8453611). Predicted only: no water level 
+ sensor here\, so the chance comes from the NOAA gauge at Providence. Che
+ ck the National Weather Service water level forecast for Providence befo
+ re you go: https://water.noaa.gov/gauges/foxr1 . Map flooding with the S
+ ea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ri-PAWT-20270506@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270506T195300
+DTEND;TZID=America/New_York:20270506T215300
+SUMMARY:Amplified tide near Pawtucket (Seekonk River) (44% chance of floo
+ ding)
+DESCRIPTION:Predicted high tide 5.75 ft MLLW at 8:53 PM at NOAA tide stat
+ ion Pawtucket (Seekonk River) (8453611). Predicted only: no water level 
+ sensor here\, so the chance comes from the NOAA gauge at Providence. Che
+ ck the National Weather Service water level forecast for Providence befo
+ re you go: https://water.noaa.gov/gauges/foxr1 . Map flooding with the S
+ ea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ri-PAWT-20270507@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270507T204000
+DTEND;TZID=America/New_York:20270507T224000
+SUMMARY:King tide near Pawtucket (Seekonk River) (50% chance of flooding)
+DESCRIPTION:Predicted high tide 5.80 ft MLLW at 9:40 PM at NOAA tide stat
+ ion Pawtucket (Seekonk River) (8453611). Predicted only: no water level 
+ sensor here\, so the chance comes from the NOAA gauge at Providence. Che
+ ck the National Weather Service water level forecast for Providence befo
+ re you go: https://water.noaa.gov/gauges/foxr1 . Map flooding with the S
+ ea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ri-PAWT-20270508@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270508T213100
+DTEND;TZID=America/New_York:20270508T233100
+SUMMARY:Amplified tide near Pawtucket (Seekonk River) (41% chance of floo
+ ding)
+DESCRIPTION:Predicted high tide 5.72 ft MLLW at 10:31 PM at NOAA tide sta
+ tion Pawtucket (Seekonk River) (8453611). Predicted only: no water level
+  sensor here\, so the chance comes from the NOAA gauge at Providence. Ch
+ eck the National Weather Service water level forecast for Providence bef
+ ore you go: https://water.noaa.gov/gauges/foxr1 . Map flooding with the 
+ Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ri-PAWT-20270517@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270517T175200
+DTEND;TZID=America/New_York:20270517T195200
+SUMMARY:Amplified tide near Pawtucket (Seekonk River) (37% chance of floo
+ ding)
+DESCRIPTION:Predicted high tide 5.67 ft MLLW at 6:52 PM at NOAA tide stat
+ ion Pawtucket (Seekonk River) (8453611). Predicted only: no water level 
+ sensor here\, so the chance comes from the NOAA gauge at Providence. Che
+ ck the National Weather Service water level forecast for Providence befo
+ re you go: https://water.noaa.gov/gauges/foxr1 . Map flooding with the S
+ ea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ri-PAWT-20270518@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270518T183900
+DTEND;TZID=America/New_York:20270518T203900
+SUMMARY:Amplified tide near Pawtucket (Seekonk River) (43% chance of floo
+ ding)
+DESCRIPTION:Predicted high tide 5.74 ft MLLW at 7:39 PM at NOAA tide stat
+ ion Pawtucket (Seekonk River) (8453611). Predicted only: no water level 
+ sensor here\, so the chance comes from the NOAA gauge at Providence. Che
+ ck the National Weather Service water level forecast for Providence befo
+ re you go: https://water.noaa.gov/gauges/foxr1 . Map flooding with the S
+ ea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ri-PAWT-20270519@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270519T192400
+DTEND;TZID=America/New_York:20270519T212400
+SUMMARY:Amplified tide near Pawtucket (Seekonk River) (38% chance of floo
+ ding)
+DESCRIPTION:Predicted high tide 5.68 ft MLLW at 8:24 PM at NOAA tide stat
+ ion Pawtucket (Seekonk River) (8453611). Predicted only: no water level 
+ sensor here\, so the chance comes from the NOAA gauge at Providence. Che
+ ck the National Weather Service water level forecast for Providence befo
+ re you go: https://water.noaa.gov/gauges/foxr1 . Map flooding with the S
+ ea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ri-PAWT-20270603@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270603T184400
+DTEND;TZID=America/New_York:20270603T204400
+SUMMARY:Amplified tide near Pawtucket (Seekonk River) (46% chance of floo
+ ding)
+DESCRIPTION:Predicted high tide 5.77 ft MLLW at 7:44 PM at NOAA tide stat
+ ion Pawtucket (Seekonk River) (8453611). Predicted only: no water level 
+ sensor here\, so the chance comes from the NOAA gauge at Providence. Che
+ ck the National Weather Service water level forecast for Providence befo
+ re you go: https://water.noaa.gov/gauges/foxr1 . Map flooding with the S
+ ea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ri-PAWT-20270604@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270604T193400
+DTEND;TZID=America/New_York:20270604T213400
+SUMMARY:King tide near Pawtucket (Seekonk River) (69% chance of flooding)
+DESCRIPTION:Predicted high tide 6.00 ft MLLW at 8:34 PM at NOAA tide stat
+ ion Pawtucket (Seekonk River) (8453611). Predicted only: no water level 
+ sensor here\, so the chance comes from the NOAA gauge at Providence. Che
+ ck the National Weather Service water level forecast for Providence befo
+ re you go: https://water.noaa.gov/gauges/foxr1 . Map flooding with the S
+ ea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ri-PAWT-20270605@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270605T202600
+DTEND;TZID=America/New_York:20270605T222600
+SUMMARY:King tide near Pawtucket (Seekonk River) (77% chance of flooding)
+DESCRIPTION:Predicted high tide 6.09 ft MLLW at 9:26 PM at NOAA tide stat
+ ion Pawtucket (Seekonk River) (8453611). Predicted only: no water level 
+ sensor here\, so the chance comes from the NOAA gauge at Providence. Che
+ ck the National Weather Service water level forecast for Providence befo
+ re you go: https://water.noaa.gov/gauges/foxr1 . Map flooding with the S
+ ea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ri-PAWT-20270606@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270606T211800
+DTEND;TZID=America/New_York:20270606T231800
+SUMMARY:King tide near Pawtucket (Seekonk River) (72% chance of flooding)
+DESCRIPTION:Predicted high tide 6.04 ft MLLW at 10:18 PM at NOAA tide sta
+ tion Pawtucket (Seekonk River) (8453611). Predicted only: no water level
+  sensor here\, so the chance comes from the NOAA gauge at Providence. Ch
+ eck the National Weather Service water level forecast for Providence bef
+ ore you go: https://water.noaa.gov/gauges/foxr1 . Map flooding with the 
+ Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ri-PAWT-20270607@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270607T221300
+DTEND;TZID=America/New_York:20270608T001300
+SUMMARY:King tide near Pawtucket (Seekonk River) (54% chance of flooding)
+DESCRIPTION:Predicted high tide 5.86 ft MLLW at 11:13 PM at NOAA tide sta
+ tion Pawtucket (Seekonk River) (8453611). Predicted only: no water level
+  sensor here\, so the chance comes from the NOAA gauge at Providence. Ch
+ eck the National Weather Service water level forecast for Providence bef
+ ore you go: https://water.noaa.gov/gauges/foxr1 . Map flooding with the 
+ Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ri-PAWT-20270609@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270608T230900
+DTEND;TZID=America/New_York:20270609T010900
+SUMMARY:Amplified tide near Pawtucket (Seekonk River) (32% chance of floo
+ ding)
+DESCRIPTION:Predicted high tide 5.59 ft MLLW at 12:09 AM at NOAA tide sta
+ tion Pawtucket (Seekonk River) (8453611). Predicted only: no water level
+  sensor here\, so the chance comes from the NOAA gauge at Providence. Ch
+ eck the National Weather Service water level forecast for Providence bef
+ ore you go: https://water.noaa.gov/gauges/foxr1 . Map flooding with the 
+ Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ri-PAWT-20270702@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270702T182600
+DTEND;TZID=America/New_York:20270702T202600
+SUMMARY:King tide near Pawtucket (Seekonk River) (53% chance of flooding)
+DESCRIPTION:Predicted high tide 5.86 ft MLLW at 7:26 PM at NOAA tide stat
+ ion Pawtucket (Seekonk River) (8453611). Predicted only: no water level 
+ sensor here\, so the chance comes from the NOAA gauge at Providence. Che
+ ck the National Weather Service water level forecast for Providence befo
+ re you go: https://water.noaa.gov/gauges/foxr1 . Map flooding with the S
+ ea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ri-PAWT-20270703@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270703T191900
+DTEND;TZID=America/New_York:20270703T211900
+SUMMARY:King tide near Pawtucket (Seekonk River) (80% chance of flooding)
+DESCRIPTION:Predicted high tide 6.14 ft MLLW at 8:19 PM at NOAA tide stat
+ ion Pawtucket (Seekonk River) (8453611). Predicted only: no water level 
+ sensor here\, so the chance comes from the NOAA gauge at Providence. Che
+ ck the National Weather Service water level forecast for Providence befo
+ re you go: https://water.noaa.gov/gauges/foxr1 . Map flooding with the S
+ ea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ri-PAWT-20270704@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270704T201200
+DTEND;TZID=America/New_York:20270704T221200
+SUMMARY:King tide near Pawtucket (Seekonk River) (90% chance of flooding)
+DESCRIPTION:Predicted high tide 6.28 ft MLLW at 9:12 PM at NOAA tide stat
+ ion Pawtucket (Seekonk River) (8453611). Predicted only: no water level 
+ sensor here\, so the chance comes from the NOAA gauge at Providence. Che
+ ck the National Weather Service water level forecast for Providence befo
+ re you go: https://water.noaa.gov/gauges/foxr1 . Map flooding with the S
+ ea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ri-PAWT-20270705@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270705T210400
+DTEND;TZID=America/New_York:20270705T230400
+SUMMARY:King tide near Pawtucket (Seekonk River) (88% chance of flooding)
+DESCRIPTION:Predicted high tide 6.25 ft MLLW at 10:04 PM at NOAA tide sta
+ tion Pawtucket (Seekonk River) (8453611). Predicted only: no water level
+  sensor here\, so the chance comes from the NOAA gauge at Providence. Ch
+ eck the National Weather Service water level forecast for Providence bef
+ ore you go: https://water.noaa.gov/gauges/foxr1 . Map flooding with the 
+ Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ri-PAWT-20270706@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270706T215600
+DTEND;TZID=America/New_York:20270706T235600
+SUMMARY:King tide near Pawtucket (Seekonk River) (72% chance of flooding)
+DESCRIPTION:Predicted high tide 6.04 ft MLLW at 10:56 PM at NOAA tide sta
+ tion Pawtucket (Seekonk River) (8453611). Predicted only: no water level
+  sensor here\, so the chance comes from the NOAA gauge at Providence. Ch
+ eck the National Weather Service water level forecast for Providence bef
+ ore you go: https://water.noaa.gov/gauges/foxr1 . Map flooding with the 
+ Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ri-PAWT-20270707@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270707T102800
+DTEND;TZID=America/New_York:20270707T122800
+SUMMARY:Amplified tide near Pawtucket (Seekonk River) (43% chance of floo
+ ding)
+DESCRIPTION:Predicted high tide 5.74 ft MLLW at 11:28 AM at NOAA tide sta
+ tion Pawtucket (Seekonk River) (8453611). Predicted only: no water level
+  sensor here\, so the chance comes from the NOAA gauge at Providence. Ch
+ eck the National Weather Service water level forecast for Providence bef
+ ore you go: https://water.noaa.gov/gauges/foxr1 . Map flooding with the 
+ Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ri-PAWT-20270708@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270708T112300
+DTEND;TZID=America/New_York:20270708T132300
+SUMMARY:Amplified tide near Pawtucket (Seekonk River) (41% chance of floo
+ ding)
+DESCRIPTION:Predicted high tide 5.72 ft MLLW at 12:23 PM at NOAA tide sta
+ tion Pawtucket (Seekonk River) (8453611). Predicted only: no water level
+  sensor here\, so the chance comes from the NOAA gauge at Providence. Ch
+ eck the National Weather Service water level forecast for Providence bef
+ ore you go: https://water.noaa.gov/gauges/foxr1 . Map flooding with the 
+ Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ri-PAWT-20270709@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270709T121900
+DTEND;TZID=America/New_York:20270709T141900
+SUMMARY:Amplified tide near Pawtucket (Seekonk River) (36% chance of floo
+ ding)
+DESCRIPTION:Predicted high tide 5.64 ft MLLW at 1:19 PM at NOAA tide stat
+ ion Pawtucket (Seekonk River) (8453611). Predicted only: no water level 
+ sensor here\, so the chance comes from the NOAA gauge at Providence. Che
+ ck the National Weather Service water level forecast for Providence befo
+ re you go: https://water.noaa.gov/gauges/foxr1 . Map flooding with the S
+ ea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ri-PAWT-20270731@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270731T181000
+DTEND;TZID=America/New_York:20270731T201000
+SUMMARY:King tide near Pawtucket (Seekonk River) (56% chance of flooding)
+DESCRIPTION:Predicted high tide 5.88 ft MLLW at 7:10 PM at NOAA tide stat
+ ion Pawtucket (Seekonk River) (8453611). Predicted only: no water level 
+ sensor here\, so the chance comes from the NOAA gauge at Providence. Che
+ ck the National Weather Service water level forecast for Providence befo
+ re you go: https://water.noaa.gov/gauges/foxr1 . Map flooding with the S
+ ea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ri-PAWT-20270801@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270801T190400
+DTEND;TZID=America/New_York:20270801T210400
+SUMMARY:King tide near Pawtucket (Seekonk River) (84% chance of flooding)
+DESCRIPTION:Predicted high tide 6.19 ft MLLW at 8:04 PM at NOAA tide stat
+ ion Pawtucket (Seekonk River) (8453611). Predicted only: no water level 
+ sensor here\, so the chance comes from the NOAA gauge at Providence. Che
+ ck the National Weather Service water level forecast for Providence befo
+ re you go: https://water.noaa.gov/gauges/foxr1 . Map flooding with the S
+ ea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ri-PAWT-20270802@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270802T195500
+DTEND;TZID=America/New_York:20270802T215500
+SUMMARY:King tide near Pawtucket (Seekonk River) (91% chance of flooding)
+DESCRIPTION:Predicted high tide 6.33 ft MLLW at 8:55 PM at NOAA tide stat
+ ion Pawtucket (Seekonk River) (8453611). Predicted only: no water level 
+ sensor here\, so the chance comes from the NOAA gauge at Providence. Che
+ ck the National Weather Service water level forecast for Providence befo
+ re you go: https://water.noaa.gov/gauges/foxr1 . Map flooding with the S
+ ea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ri-PAWT-20270803@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270803T204500
+DTEND;TZID=America/New_York:20270803T224500
+SUMMARY:King tide near Pawtucket (Seekonk River) (89% chance of flooding)
+DESCRIPTION:Predicted high tide 6.27 ft MLLW at 9:45 PM at NOAA tide stat
+ ion Pawtucket (Seekonk River) (8453611). Predicted only: no water level 
+ sensor here\, so the chance comes from the NOAA gauge at Providence. Che
+ ck the National Weather Service water level forecast for Providence befo
+ re you go: https://water.noaa.gov/gauges/foxr1 . Map flooding with the S
+ ea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ri-PAWT-20270804@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270804T091400
+DTEND;TZID=America/New_York:20270804T111400
+SUMMARY:King tide near Pawtucket (Seekonk River) (82% chance of flooding)
+DESCRIPTION:Predicted high tide 6.16 ft MLLW at 10:14 AM at NOAA tide sta
+ tion Pawtucket (Seekonk River) (8453611). Predicted only: no water level
+  sensor here\, so the chance comes from the NOAA gauge at Providence. Ch
+ eck the National Weather Service water level forecast for Providence bef
+ ore you go: https://water.noaa.gov/gauges/foxr1 . Map flooding with the 
+ Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ri-PAWT-20270805@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270805T100500
+DTEND;TZID=America/New_York:20270805T120500
+SUMMARY:King tide near Pawtucket (Seekonk River) (81% chance of flooding)
+DESCRIPTION:Predicted high tide 6.16 ft MLLW at 11:05 AM at NOAA tide sta
+ tion Pawtucket (Seekonk River) (8453611). Predicted only: no water level
+  sensor here\, so the chance comes from the NOAA gauge at Providence. Ch
+ eck the National Weather Service water level forecast for Providence bef
+ ore you go: https://water.noaa.gov/gauges/foxr1 . Map flooding with the 
+ Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ri-PAWT-20270806@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270806T105800
+DTEND;TZID=America/New_York:20270806T125800
+SUMMARY:King tide near Pawtucket (Seekonk River) (69% chance of flooding)
+DESCRIPTION:Predicted high tide 6.00 ft MLLW at 11:58 AM at NOAA tide sta
+ tion Pawtucket (Seekonk River) (8453611). Predicted only: no water level
+  sensor here\, so the chance comes from the NOAA gauge at Providence. Ch
+ eck the National Weather Service water level forecast for Providence bef
+ ore you go: https://water.noaa.gov/gauges/foxr1 . Map flooding with the 
+ Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ri-PAWT-20270807@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270807T115300
+DTEND;TZID=America/New_York:20270807T135300
+SUMMARY:Amplified tide near Pawtucket (Seekonk River) (42% chance of floo
+ ding)
+DESCRIPTION:Predicted high tide 5.74 ft MLLW at 12:53 PM at NOAA tide sta
+ tion Pawtucket (Seekonk River) (8453611). Predicted only: no water level
+  sensor here\, so the chance comes from the NOAA gauge at Providence. Ch
+ eck the National Weather Service water level forecast for Providence bef
+ ore you go: https://water.noaa.gov/gauges/foxr1 . Map flooding with the 
+ Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ri-PAWT-20270829@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270829T175400
+DTEND;TZID=America/New_York:20270829T195400
+SUMMARY:King tide near Pawtucket (Seekonk River) (51% chance of flooding)
+DESCRIPTION:Predicted high tide 5.82 ft MLLW at 6:54 PM at NOAA tide stat
+ ion Pawtucket (Seekonk River) (8453611). Predicted only: no water level 
+ sensor here\, so the chance comes from the NOAA gauge at Providence. Che
+ ck the National Weather Service water level forecast for Providence befo
+ re you go: https://water.noaa.gov/gauges/foxr1 . Map flooding with the S
+ ea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ri-PAWT-20270830@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270830T184600
+DTEND;TZID=America/New_York:20270830T204600
+SUMMARY:King tide near Pawtucket (Seekonk River) (76% chance of flooding)
+DESCRIPTION:Predicted high tide 6.09 ft MLLW at 7:46 PM at NOAA tide stat
+ ion Pawtucket (Seekonk River) (8453611). Predicted only: no water level 
+ sensor here\, so the chance comes from the NOAA gauge at Providence. Che
+ ck the National Weather Service water level forecast for Providence befo
+ re you go: https://water.noaa.gov/gauges/foxr1 . Map flooding with the S
+ ea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ri-PAWT-20270831@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270831T071200
+DTEND;TZID=America/New_York:20270831T091200
+SUMMARY:King tide near Pawtucket (Seekonk River) (83% chance of flooding)
+DESCRIPTION:Predicted high tide 6.08 ft MLLW at 8:12 AM at NOAA tide stat
+ ion Pawtucket (Seekonk River) (8453611). Predicted only: no water level 
+ sensor here\, so the chance comes from the NOAA gauge at Providence. Che
+ ck the National Weather Service water level forecast for Providence befo
+ re you go: https://water.noaa.gov/gauges/foxr1 . Map flooding with the S
+ ea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ri-PAWT-20270901@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270901T080200
+DTEND;TZID=America/New_York:20270901T100200
+SUMMARY:King tide near Pawtucket (Seekonk River) (93% chance of flooding)
+DESCRIPTION:Predicted high tide 6.39 ft MLLW at 9:02 AM at NOAA tide stat
+ ion Pawtucket (Seekonk River) (8453611). Predicted only: no water level 
+ sensor here\, so the chance comes from the NOAA gauge at Providence. Che
+ ck the National Weather Service water level forecast for Providence befo
+ re you go: https://water.noaa.gov/gauges/foxr1 . Map flooding with the S
+ ea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ri-PAWT-20270902@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270902T085100
+DTEND;TZID=America/New_York:20270902T105100
+SUMMARY:King tide near Pawtucket (Seekonk River) (94% chance of flooding)
+DESCRIPTION:Predicted high tide 6.48 ft MLLW at 9:51 AM at NOAA tide stat
+ ion Pawtucket (Seekonk River) (8453611). Predicted only: no water level 
+ sensor here\, so the chance comes from the NOAA gauge at Providence. Che
+ ck the National Weather Service water level forecast for Providence befo
+ re you go: https://water.noaa.gov/gauges/foxr1 . Map flooding with the S
+ ea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ri-PAWT-20270903@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270903T094000
+DTEND;TZID=America/New_York:20270903T114000
+SUMMARY:King tide near Pawtucket (Seekonk River) (92% chance of flooding)
+DESCRIPTION:Predicted high tide 6.35 ft MLLW at 10:40 AM at NOAA tide sta
+ tion Pawtucket (Seekonk River) (8453611). Predicted only: no water level
+  sensor here\, so the chance comes from the NOAA gauge at Providence. Ch
+ eck the National Weather Service water level forecast for Providence bef
+ ore you go: https://water.noaa.gov/gauges/foxr1 . Map flooding with the 
+ Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ri-PAWT-20270904@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270904T103100
+DTEND;TZID=America/New_York:20270904T123100
+SUMMARY:King tide near Pawtucket (Seekonk River) (71% chance of flooding)
+DESCRIPTION:Predicted high tide 6.04 ft MLLW at 11:31 AM at NOAA tide sta
+ tion Pawtucket (Seekonk River) (8453611). Predicted only: no water level
+  sensor here\, so the chance comes from the NOAA gauge at Providence. Ch
+ eck the National Weather Service water level forecast for Providence bef
+ ore you go: https://water.noaa.gov/gauges/foxr1 . Map flooding with the 
+ Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ri-PAWT-20270905@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270905T112300
+DTEND;TZID=America/New_York:20270905T132300
+SUMMARY:Amplified tide near Pawtucket (Seekonk River) (33% chance of floo
+ ding)
+DESCRIPTION:Predicted high tide 5.61 ft MLLW at 12:23 PM at NOAA tide sta
+ tion Pawtucket (Seekonk River) (8453611). Predicted only: no water level
+  sensor here\, so the chance comes from the NOAA gauge at Providence. Ch
+ eck the National Weather Service water level forecast for Providence bef
+ ore you go: https://water.noaa.gov/gauges/foxr1 . Map flooding with the 
+ Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ri-PAWT-20270927@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270927T173500
+DTEND;TZID=America/New_York:20270927T193500
+SUMMARY:Amplified tide near Pawtucket (Seekonk River) (30% chance of floo
+ ding)
+DESCRIPTION:Predicted high tide 5.57 ft MLLW at 6:35 PM at NOAA tide stat
+ ion Pawtucket (Seekonk River) (8453611). Predicted only: no water level 
+ sensor here\, so the chance comes from the NOAA gauge at Providence. Che
+ ck the National Weather Service water level forecast for Providence befo
+ re you go: https://water.noaa.gov/gauges/foxr1 . Map flooding with the S
+ ea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ri-PAWT-20270928@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270928T060200
+DTEND;TZID=America/New_York:20270928T080200
+SUMMARY:King tide near Pawtucket (Seekonk River) (60% chance of flooding)
+DESCRIPTION:Predicted high tide 5.91 ft MLLW at 7:02 AM at NOAA tide stat
+ ion Pawtucket (Seekonk River) (8453611). Predicted only: no water level 
+ sensor here\, so the chance comes from the NOAA gauge at Providence. Che
+ ck the National Weather Service water level forecast for Providence befo
+ re you go: https://water.noaa.gov/gauges/foxr1 . Map flooding with the S
+ ea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ri-PAWT-20270929@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270929T065200
+DTEND;TZID=America/New_York:20270929T085200
+SUMMARY:King tide near Pawtucket (Seekonk River) (91% chance of flooding)
+DESCRIPTION:Predicted high tide 6.33 ft MLLW at 7:52 AM at NOAA tide stat
+ ion Pawtucket (Seekonk River) (8453611). Predicted only: no water level 
+ sensor here\, so the chance comes from the NOAA gauge at Providence. Che
+ ck the National Weather Service water level forecast for Providence befo
+ re you go: https://water.noaa.gov/gauges/foxr1 . Map flooding with the S
+ ea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ri-PAWT-20270930@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270930T074000
+DTEND;TZID=America/New_York:20270930T094000
+SUMMARY:King tide near Pawtucket (Seekonk River) (95% chance of flooding)
+DESCRIPTION:Predicted high tide 6.54 ft MLLW at 8:40 AM at NOAA tide stat
+ ion Pawtucket (Seekonk River) (8453611). Predicted only: no water level 
+ sensor here\, so the chance comes from the NOAA gauge at Providence. Che
+ ck the National Weather Service water level forecast for Providence befo
+ re you go: https://water.noaa.gov/gauges/foxr1 . Map flooding with the S
+ ea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ri-PAWT-20271001@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271001T082800
+DTEND;TZID=America/New_York:20271001T102800
+SUMMARY:King tide near Pawtucket (Seekonk River) (95% chance of flooding)
+DESCRIPTION:Predicted high tide 6.52 ft MLLW at 9:28 AM at NOAA tide stat
+ ion Pawtucket (Seekonk River) (8453611). Predicted only: no water level 
+ sensor here\, so the chance comes from the NOAA gauge at Providence. Che
+ ck the National Weather Service water level forecast for Providence befo
+ re you go: https://water.noaa.gov/gauges/foxr1 . Map flooding with the S
+ ea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ri-PAWT-20271002@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271002T091500
+DTEND;TZID=America/New_York:20271002T111500
+SUMMARY:King tide near Pawtucket (Seekonk River) (89% chance of flooding)
+DESCRIPTION:Predicted high tide 6.26 ft MLLW at 10:15 AM at NOAA tide sta
+ tion Pawtucket (Seekonk River) (8453611). Predicted only: no water level
+  sensor here\, so the chance comes from the NOAA gauge at Providence. Ch
+ eck the National Weather Service water level forecast for Providence bef
+ ore you go: https://water.noaa.gov/gauges/foxr1 . Map flooding with the 
+ Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ri-PAWT-20271003@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271003T100300
+DTEND;TZID=America/New_York:20271003T120300
+SUMMARY:King tide near Pawtucket (Seekonk River) (52% chance of flooding)
+DESCRIPTION:Predicted high tide 5.84 ft MLLW at 11:03 AM at NOAA tide sta
+ tion Pawtucket (Seekonk River) (8453611). Predicted only: no water level
+  sensor here\, so the chance comes from the NOAA gauge at Providence. Ch
+ eck the National Weather Service water level forecast for Providence bef
+ ore you go: https://water.noaa.gov/gauges/foxr1 . Map flooding with the 
+ Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ri-PAWT-20271026@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271026T044900
+DTEND;TZID=America/New_York:20271026T064900
+SUMMARY:Amplified tide near Pawtucket (Seekonk River) (28% chance of floo
+ ding)
+DESCRIPTION:Predicted high tide 5.55 ft MLLW at 5:49 AM at NOAA tide stat
+ ion Pawtucket (Seekonk River) (8453611). Predicted only: no water level 
+ sensor here\, so the chance comes from the NOAA gauge at Providence. Che
+ ck the National Weather Service water level forecast for Providence befo
+ re you go: https://water.noaa.gov/gauges/foxr1 . Map flooding with the S
+ ea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ri-PAWT-20271027@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271027T054300
+DTEND;TZID=America/New_York:20271027T074300
+SUMMARY:King tide near Pawtucket (Seekonk River) (66% chance of flooding)
+DESCRIPTION:Predicted high tide 5.97 ft MLLW at 6:43 AM at NOAA tide stat
+ ion Pawtucket (Seekonk River) (8453611). Predicted only: no water level 
+ sensor here\, so the chance comes from the NOAA gauge at Providence. Che
+ ck the National Weather Service water level forecast for Providence befo
+ re you go: https://water.noaa.gov/gauges/foxr1 . Map flooding with the S
+ ea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ri-PAWT-20271028@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271028T063300
+DTEND;TZID=America/New_York:20271028T083300
+SUMMARY:King tide near Pawtucket (Seekonk River) (88% chance of flooding)
+DESCRIPTION:Predicted high tide 6.25 ft MLLW at 7:33 AM at NOAA tide stat
+ ion Pawtucket (Seekonk River) (8453611). Predicted only: no water level 
+ sensor here\, so the chance comes from the NOAA gauge at Providence. Che
+ ck the National Weather Service water level forecast for Providence befo
+ re you go: https://water.noaa.gov/gauges/foxr1 . Map flooding with the S
+ ea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ri-PAWT-20271029@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271029T072000
+DTEND;TZID=America/New_York:20271029T092000
+SUMMARY:King tide near Pawtucket (Seekonk River) (91% chance of flooding)
+DESCRIPTION:Predicted high tide 6.33 ft MLLW at 8:20 AM at NOAA tide stat
+ ion Pawtucket (Seekonk River) (8453611). Predicted only: no water level 
+ sensor here\, so the chance comes from the NOAA gauge at Providence. Che
+ ck the National Weather Service water level forecast for Providence befo
+ re you go: https://water.noaa.gov/gauges/foxr1 . Map flooding with the S
+ ea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ri-PAWT-20271030@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271030T080600
+DTEND;TZID=America/New_York:20271030T100600
+SUMMARY:King tide near Pawtucket (Seekonk River) (85% chance of flooding)
+DESCRIPTION:Predicted high tide 6.21 ft MLLW at 9:06 AM at NOAA tide stat
+ ion Pawtucket (Seekonk River) (8453611). Predicted only: no water level 
+ sensor here\, so the chance comes from the NOAA gauge at Providence. Che
+ ck the National Weather Service water level forecast for Providence befo
+ re you go: https://water.noaa.gov/gauges/foxr1 . Map flooding with the S
+ ea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ri-PAWT-20271031@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271031T085200
+DTEND;TZID=America/New_York:20271031T105200
+SUMMARY:King tide near Pawtucket (Seekonk River) (60% chance of flooding)
+DESCRIPTION:Predicted high tide 5.91 ft MLLW at 9:52 AM at NOAA tide stat
+ ion Pawtucket (Seekonk River) (8453611). Predicted only: no water level 
+ sensor here\, so the chance comes from the NOAA gauge at Providence. Che
+ ck the National Weather Service water level forecast for Providence befo
+ re you go: https://water.noaa.gov/gauges/foxr1 . Map flooding with the S
+ ea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ri-PAWT-20271115@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271115T071600
+DTEND;TZID=America/New_York:20271115T091600
+SUMMARY:Amplified tide near Pawtucket (Seekonk River) (34% chance of floo
+ ding)
+DESCRIPTION:Predicted high tide 5.61 ft MLLW at 8:16 AM at NOAA tide stat
+ ion Pawtucket (Seekonk River) (8453611). Predicted only: no water level 
+ sensor here\, so the chance comes from the NOAA gauge at Providence. Che
+ ck the National Weather Service water level forecast for Providence befo
+ re you go: https://water.noaa.gov/gauges/foxr1 . Map flooding with the S
+ ea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ri-PAWT-20271116@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271116T080400
+DTEND;TZID=America/New_York:20271116T100400
+SUMMARY:Amplified tide near Pawtucket (Seekonk River) (31% chance of floo
+ ding)
+DESCRIPTION:Predicted high tide 5.58 ft MLLW at 9:04 AM at NOAA tide stat
+ ion Pawtucket (Seekonk River) (8453611). Predicted only: no water level 
+ sensor here\, so the chance comes from the NOAA gauge at Providence. Che
+ ck the National Weather Service water level forecast for Providence befo
+ re you go: https://water.noaa.gov/gauges/foxr1 . Map flooding with the S
+ ea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ri-PAWT-20271125@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271125T042400
+DTEND;TZID=America/New_York:20271125T062400
+SUMMARY:Amplified tide near Pawtucket (Seekonk River) (37% chance of floo
+ ding)
+DESCRIPTION:Predicted high tide 5.66 ft MLLW at 5:24 AM at NOAA tide stat
+ ion Pawtucket (Seekonk River) (8453611). Predicted only: no water level 
+ sensor here\, so the chance comes from the NOAA gauge at Providence. Che
+ ck the National Weather Service water level forecast for Providence befo
+ re you go: https://water.noaa.gov/gauges/foxr1 . Map flooding with the S
+ ea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ri-PAWT-20271126@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271126T051500
+DTEND;TZID=America/New_York:20271126T071500
+SUMMARY:Amplified tide near Pawtucket (Seekonk River) (49% chance of floo
+ ding)
+DESCRIPTION:Predicted high tide 5.79 ft MLLW at 6:15 AM at NOAA tide stat
+ ion Pawtucket (Seekonk River) (8453611). Predicted only: no water level 
+ sensor here\, so the chance comes from the NOAA gauge at Providence. Che
+ ck the National Weather Service water level forecast for Providence befo
+ re you go: https://water.noaa.gov/gauges/foxr1 . Map flooding with the S
+ ea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ri-PAWT-20271127@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271127T060300
+DTEND;TZID=America/New_York:20271127T080300
+SUMMARY:Amplified tide near Pawtucket (Seekonk River) (50% chance of floo
+ ding)
+DESCRIPTION:Predicted high tide 5.80 ft MLLW at 7:03 AM at NOAA tide stat
+ ion Pawtucket (Seekonk River) (8453611). Predicted only: no water level 
+ sensor here\, so the chance comes from the NOAA gauge at Providence. Che
+ ck the National Weather Service water level forecast for Providence befo
+ re you go: https://water.noaa.gov/gauges/foxr1 . Map flooding with the S
+ ea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ri-PAWT-20271128@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271128T064800
+DTEND;TZID=America/New_York:20271128T084800
+SUMMARY:Amplified tide near Pawtucket (Seekonk River) (37% chance of floo
+ ding)
+DESCRIPTION:Predicted high tide 5.67 ft MLLW at 7:48 AM at NOAA tide stat
+ ion Pawtucket (Seekonk River) (8453611). Predicted only: no water level 
+ sensor here\, so the chance comes from the NOAA gauge at Providence. Che
+ ck the National Weather Service water level forecast for Providence befo
+ re you go: https://water.noaa.gov/gauges/foxr1 . Map flooding with the S
+ ea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ri-PAWT-20271214@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271214T070100
+DTEND;TZID=America/New_York:20271214T090100
+SUMMARY:Amplified tide near Pawtucket (Seekonk River) (38% chance of floo
+ ding)
+DESCRIPTION:Predicted high tide 5.68 ft MLLW at 8:01 AM at NOAA tide stat
+ ion Pawtucket (Seekonk River) (8453611). Predicted only: no water level 
+ sensor here\, so the chance comes from the NOAA gauge at Providence. Che
+ ck the National Weather Service water level forecast for Providence befo
+ re you go: https://water.noaa.gov/gauges/foxr1 . Map flooding with the S
+ ea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ri-PAWT-20271215@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271215T075100
+DTEND;TZID=America/New_York:20271215T095100
+SUMMARY:Amplified tide near Pawtucket (Seekonk River) (41% chance of floo
+ ding)
+DESCRIPTION:Predicted high tide 5.72 ft MLLW at 8:51 AM at NOAA tide stat
+ ion Pawtucket (Seekonk River) (8453611). Predicted only: no water level 
+ sensor here\, so the chance comes from the NOAA gauge at Providence. Che
+ ck the National Weather Service water level forecast for Providence befo
+ re you go: https://water.noaa.gov/gauges/foxr1 . Map flooding with the S
+ ea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ri-PAWT-20271216@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271216T084200
+DTEND;TZID=America/New_York:20271216T104200
+SUMMARY:Amplified tide near Pawtucket (Seekonk River) (34% chance of floo
+ ding)
+DESCRIPTION:Predicted high tide 5.62 ft MLLW at 9:42 AM at NOAA tide stat
+ ion Pawtucket (Seekonk River) (8453611). Predicted only: no water level 
+ sensor here\, so the chance comes from the NOAA gauge at Providence. Che
+ ck the National Weather Service water level forecast for Providence befo
+ re you go: https://water.noaa.gov/gauges/foxr1 . Map flooding with the S
+ ea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

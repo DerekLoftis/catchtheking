@@ -1,0 +1,1230 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//VIMS CCRM//Massachusetts Tidal Flooding Calendar 2027//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:2027 high tides (MA) - Plum Island Sound
+X-WR-TIMEZONE:America/New_York
+REFRESH-INTERVAL;VALUE=DURATION:P7D
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:ctk2027-ma-PLUM-20270120@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270120T075800
+DTEND;TZID=America/New_York:20270120T095800
+SUMMARY:Amplified tide near Plum Island Sound (52% chance of flooding)
+DESCRIPTION:Predicted high tide 10.14 ft MLLW at 8:58 AM at NOAA tide sta
+ tion Plum Island Sound (8441241). Predicted only: no water level sensor 
+ here\, so the chance comes from the NOAA gauge at Boston. Check the Nati
+ onal Weather Service water level forecast for Boston before you go: http
+ s://water.noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise a
+ pp for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-PLUM-20270121@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270121T085500
+DTEND;TZID=America/New_York:20270121T105500
+SUMMARY:King tide near Plum Island Sound (85% chance of flooding)
+DESCRIPTION:Predicted high tide 10.47 ft MLLW at 9:55 AM at NOAA tide sta
+ tion Plum Island Sound (8441241). Predicted only: no water level sensor 
+ here\, so the chance comes from the NOAA gauge at Boston. Check the Nati
+ onal Weather Service water level forecast for Boston before you go: http
+ s://water.noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise a
+ pp for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-PLUM-20270122@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270122T095000
+DTEND;TZID=America/New_York:20270122T115000
+SUMMARY:King tide near Plum Island Sound (95% chance of flooding)
+DESCRIPTION:Predicted high tide 10.71 ft MLLW at 10:50 AM at NOAA tide st
+ ation Plum Island Sound (8441241). Predicted only: no water level sensor
+  here\, so the chance comes from the NOAA gauge at Boston. Check the Nat
+ ional Weather Service water level forecast for Boston before you go: htt
+ ps://water.noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise 
+ app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-PLUM-20270123@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270123T104400
+DTEND;TZID=America/New_York:20270123T124400
+SUMMARY:King tide near Plum Island Sound (96% chance of flooding)
+DESCRIPTION:Predicted high tide 10.78 ft MLLW at 11:44 AM at NOAA tide st
+ ation Plum Island Sound (8441241). Predicted only: no water level sensor
+  here\, so the chance comes from the NOAA gauge at Boston. Check the Nat
+ ional Weather Service water level forecast for Boston before you go: htt
+ ps://water.noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise 
+ app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-PLUM-20270124@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270124T113600
+DTEND;TZID=America/New_York:20270124T133600
+SUMMARY:King tide near Plum Island Sound (94% chance of flooding)
+DESCRIPTION:Predicted high tide 10.66 ft MLLW at 12:36 PM at NOAA tide st
+ ation Plum Island Sound (8441241). Predicted only: no water level sensor
+  here\, so the chance comes from the NOAA gauge at Boston. Check the Nat
+ ional Weather Service water level forecast for Boston before you go: htt
+ ps://water.noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise 
+ app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-PLUM-20270125@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270125T122700
+DTEND;TZID=America/New_York:20270125T142700
+SUMMARY:King tide near Plum Island Sound (75% chance of flooding)
+DESCRIPTION:Predicted high tide 10.34 ft MLLW at 1:27 PM at NOAA tide sta
+ tion Plum Island Sound (8441241). Predicted only: no water level sensor 
+ here\, so the chance comes from the NOAA gauge at Boston. Check the Nati
+ onal Weather Service water level forecast for Boston before you go: http
+ s://water.noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise a
+ pp for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-PLUM-20270218@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270218T074200
+DTEND;TZID=America/New_York:20270218T094200
+SUMMARY:Amplified tide near Plum Island Sound (31% chance of flooding)
+DESCRIPTION:Predicted high tide 9.97 ft MLLW at 8:42 AM at NOAA tide stat
+ ion Plum Island Sound (8441241). Predicted only: no water level sensor h
+ ere\, so the chance comes from the NOAA gauge at Boston. Check the Natio
+ nal Weather Service water level forecast for Boston before you go: https
+ ://water.noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise ap
+ p for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-PLUM-20270219@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270219T084100
+DTEND;TZID=America/New_York:20270219T104100
+SUMMARY:King tide near Plum Island Sound (62% chance of flooding)
+DESCRIPTION:Predicted high tide 10.22 ft MLLW at 9:41 AM at NOAA tide sta
+ tion Plum Island Sound (8441241). Predicted only: no water level sensor 
+ here\, so the chance comes from the NOAA gauge at Boston. Check the Nati
+ onal Weather Service water level forecast for Boston before you go: http
+ s://water.noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise a
+ pp for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-PLUM-20270220@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270220T093600
+DTEND;TZID=America/New_York:20270220T113600
+SUMMARY:King tide near Plum Island Sound (77% chance of flooding)
+DESCRIPTION:Predicted high tide 10.38 ft MLLW at 10:36 AM at NOAA tide st
+ ation Plum Island Sound (8441241). Predicted only: no water level sensor
+  here\, so the chance comes from the NOAA gauge at Boston. Check the Nat
+ ional Weather Service water level forecast for Boston before you go: htt
+ ps://water.noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise 
+ app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-PLUM-20270221@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270221T102800
+DTEND;TZID=America/New_York:20270221T122800
+SUMMARY:King tide near Plum Island Sound (78% chance of flooding)
+DESCRIPTION:Predicted high tide 10.38 ft MLLW at 11:28 AM at NOAA tide st
+ ation Plum Island Sound (8441241). Predicted only: no water level sensor
+  here\, so the chance comes from the NOAA gauge at Boston. Check the Nat
+ ional Weather Service water level forecast for Boston before you go: htt
+ ps://water.noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise 
+ app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-PLUM-20270222@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270222T111800
+DTEND;TZID=America/New_York:20270222T131800
+SUMMARY:King tide near Plum Island Sound (63% chance of flooding)
+DESCRIPTION:Predicted high tide 10.22 ft MLLW at 12:18 PM at NOAA tide st
+ ation Plum Island Sound (8441241). Predicted only: no water level sensor
+  here\, so the chance comes from the NOAA gauge at Boston. Check the Nat
+ ional Weather Service water level forecast for Boston before you go: htt
+ ps://water.noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise 
+ app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-PLUM-20270223@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270223T120700
+DTEND;TZID=America/New_York:20270223T140700
+SUMMARY:Amplified tide near Plum Island Sound (33% chance of flooding)
+DESCRIPTION:Predicted high tide 9.91 ft MLLW at 1:07 PM at NOAA tide stat
+ ion Plum Island Sound (8441241). Predicted only: no water level sensor h
+ ere\, so the chance comes from the NOAA gauge at Boston. Check the Natio
+ nal Weather Service water level forecast for Boston before you go: https
+ ://water.noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise ap
+ p for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-PLUM-20270224@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270224T003000
+DTEND;TZID=America/New_York:20270224T023000
+SUMMARY:Amplified tide near Plum Island Sound (37% chance of flooding)
+DESCRIPTION:Predicted high tide 10.04 ft MLLW at 1:30 AM at NOAA tide sta
+ tion Plum Island Sound (8441241). Predicted only: no water level sensor 
+ here\, so the chance comes from the NOAA gauge at Boston. Check the Nati
+ onal Weather Service water level forecast for Boston before you go: http
+ s://water.noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise a
+ pp for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-PLUM-20270323@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270322T233300
+DTEND;TZID=America/New_York:20270323T013300
+SUMMARY:Amplified tide near Plum Island Sound (38% chance of flooding)
+DESCRIPTION:Predicted high tide 10.05 ft MLLW at 12:33 AM at NOAA tide st
+ ation Plum Island Sound (8441241). Predicted only: no water level sensor
+  here\, so the chance comes from the NOAA gauge at Boston. Check the Nat
+ ional Weather Service water level forecast for Boston before you go: htt
+ ps://water.noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise 
+ app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-PLUM-20270324@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270324T001700
+DTEND;TZID=America/New_York:20270324T021700
+SUMMARY:Amplified tide near Plum Island Sound (51% chance of flooding)
+DESCRIPTION:Predicted high tide 10.14 ft MLLW at 1:17 AM at NOAA tide sta
+ tion Plum Island Sound (8441241). Predicted only: no water level sensor 
+ here\, so the chance comes from the NOAA gauge at Boston. Check the Nati
+ onal Weather Service water level forecast for Boston before you go: http
+ s://water.noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise a
+ pp for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-PLUM-20270325@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270325T010100
+DTEND;TZID=America/New_York:20270325T030100
+SUMMARY:Amplified tide near Plum Island Sound (39% chance of flooding)
+DESCRIPTION:Predicted high tide 10.06 ft MLLW at 2:01 AM at NOAA tide sta
+ tion Plum Island Sound (8441241). Predicted only: no water level sensor 
+ here\, so the chance comes from the NOAA gauge at Boston. Check the Nati
+ onal Weather Service water level forecast for Boston before you go: http
+ s://water.noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise a
+ pp for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-PLUM-20270410@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270410T011800
+DTEND;TZID=America/New_York:20270410T031800
+SUMMARY:Amplified tide near Plum Island Sound (43% chance of flooding)
+DESCRIPTION:Predicted high tide 10.09 ft MLLW at 2:18 AM at NOAA tide sta
+ tion Plum Island Sound (8441241). Predicted only: no water level sensor 
+ here\, so the chance comes from the NOAA gauge at Boston. Check the Nati
+ onal Weather Service water level forecast for Boston before you go: http
+ s://water.noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise a
+ pp for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-PLUM-20270411@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270411T020700
+DTEND;TZID=America/New_York:20270411T040700
+SUMMARY:Amplified tide near Plum Island Sound (51% chance of flooding)
+DESCRIPTION:Predicted high tide 10.14 ft MLLW at 3:07 AM at NOAA tide sta
+ tion Plum Island Sound (8441241). Predicted only: no water level sensor 
+ here\, so the chance comes from the NOAA gauge at Boston. Check the Nati
+ onal Weather Service water level forecast for Boston before you go: http
+ s://water.noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise a
+ pp for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-PLUM-20270412@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270412T030100
+DTEND;TZID=America/New_York:20270412T050100
+SUMMARY:Amplified tide near Plum Island Sound (41% chance of flooding)
+DESCRIPTION:Predicted high tide 10.07 ft MLLW at 4:01 AM at NOAA tide sta
+ tion Plum Island Sound (8441241). Predicted only: no water level sensor 
+ here\, so the chance comes from the NOAA gauge at Boston. Check the Nati
+ onal Weather Service water level forecast for Boston before you go: http
+ s://water.noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise a
+ pp for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-PLUM-20270419@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270419T222300
+DTEND;TZID=America/New_York:20270420T002300
+SUMMARY:Amplified tide near Plum Island Sound (33% chance of flooding)
+DESCRIPTION:Predicted high tide 10.00 ft MLLW at 11:23 PM at NOAA tide st
+ ation Plum Island Sound (8441241). Predicted only: no water level sensor
+  here\, so the chance comes from the NOAA gauge at Boston. Check the Nat
+ ional Weather Service water level forecast for Boston before you go: htt
+ ps://water.noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise 
+ app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-PLUM-20270421@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270420T230800
+DTEND;TZID=America/New_York:20270421T010800
+SUMMARY:Amplified tide near Plum Island Sound (44% chance of flooding)
+DESCRIPTION:Predicted high tide 10.09 ft MLLW at 12:08 AM at NOAA tide st
+ ation Plum Island Sound (8441241). Predicted only: no water level sensor
+  here\, so the chance comes from the NOAA gauge at Boston. Check the Nat
+ ional Weather Service water level forecast for Boston before you go: htt
+ ps://water.noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise 
+ app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-PLUM-20270422@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270421T235100
+DTEND;TZID=America/New_York:20270422T015100
+SUMMARY:Amplified tide near Plum Island Sound (38% chance of flooding)
+DESCRIPTION:Predicted high tide 10.05 ft MLLW at 12:51 AM at NOAA tide st
+ ation Plum Island Sound (8441241). Predicted only: no water level sensor
+  here\, so the chance comes from the NOAA gauge at Boston. Check the Nat
+ ional Weather Service water level forecast for Boston before you go: htt
+ ps://water.noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise 
+ app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-PLUM-20270507@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270506T232300
+DTEND;TZID=America/New_York:20270507T012300
+SUMMARY:King tide near Plum Island Sound (55% chance of flooding)
+DESCRIPTION:Predicted high tide 10.16 ft MLLW at 12:23 AM at NOAA tide st
+ ation Plum Island Sound (8441241). Predicted only: no water level sensor
+  here\, so the chance comes from the NOAA gauge at Boston. Check the Nat
+ ional Weather Service water level forecast for Boston before you go: htt
+ ps://water.noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise 
+ app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-PLUM-20270508@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270508T000900
+DTEND;TZID=America/New_York:20270508T020900
+SUMMARY:King tide near Plum Island Sound (83% chance of flooding)
+DESCRIPTION:Predicted high tide 10.43 ft MLLW at 1:09 AM at NOAA tide sta
+ tion Plum Island Sound (8441241). Predicted only: no water level sensor 
+ here\, so the chance comes from the NOAA gauge at Boston. Check the Nati
+ onal Weather Service water level forecast for Boston before you go: http
+ s://water.noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise a
+ pp for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-PLUM-20270509@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270509T005800
+DTEND;TZID=America/New_York:20270509T025800
+SUMMARY:King tide near Plum Island Sound (91% chance of flooding)
+DESCRIPTION:Predicted high tide 10.56 ft MLLW at 1:58 AM at NOAA tide sta
+ tion Plum Island Sound (8441241). Predicted only: no water level sensor 
+ here\, so the chance comes from the NOAA gauge at Boston. Check the Nati
+ onal Weather Service water level forecast for Boston before you go: http
+ s://water.noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise a
+ pp for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-PLUM-20270510@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270510T015000
+DTEND;TZID=America/New_York:20270510T035000
+SUMMARY:King tide near Plum Island Sound (90% chance of flooding)
+DESCRIPTION:Predicted high tide 10.55 ft MLLW at 2:50 AM at NOAA tide sta
+ tion Plum Island Sound (8441241). Predicted only: no water level sensor 
+ here\, so the chance comes from the NOAA gauge at Boston. Check the Nati
+ onal Weather Service water level forecast for Boston before you go: http
+ s://water.noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise a
+ pp for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-PLUM-20270511@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270511T024500
+DTEND;TZID=America/New_York:20270511T044500
+SUMMARY:King tide near Plum Island Sound (79% chance of flooding)
+DESCRIPTION:Predicted high tide 10.40 ft MLLW at 3:45 AM at NOAA tide sta
+ tion Plum Island Sound (8441241). Predicted only: no water level sensor 
+ here\, so the chance comes from the NOAA gauge at Boston. Check the Nati
+ onal Weather Service water level forecast for Boston before you go: http
+ s://water.noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise a
+ pp for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-PLUM-20270512@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270512T034300
+DTEND;TZID=America/New_York:20270512T054300
+SUMMARY:Amplified tide near Plum Island Sound (50% chance of flooding)
+DESCRIPTION:Predicted high tide 10.13 ft MLLW at 4:43 AM at NOAA tide sta
+ tion Plum Island Sound (8441241). Predicted only: no water level sensor 
+ here\, so the chance comes from the NOAA gauge at Boston. Check the Nati
+ onal Weather Service water level forecast for Boston before you go: http
+ s://water.noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise a
+ pp for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-PLUM-20270603@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270603T221000
+DTEND;TZID=America/New_York:20270604T001000
+SUMMARY:King tide near Plum Island Sound (57% chance of flooding)
+DESCRIPTION:Predicted high tide 10.18 ft MLLW at 11:10 PM at NOAA tide st
+ ation Plum Island Sound (8441241). Predicted only: no water level sensor
+  here\, so the chance comes from the NOAA gauge at Boston. Check the Nat
+ ional Weather Service water level forecast for Boston before you go: htt
+ ps://water.noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise 
+ app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-PLUM-20270604@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270604T225900
+DTEND;TZID=America/New_York:20270605T005900
+SUMMARY:King tide near Plum Island Sound (89% chance of flooding)
+DESCRIPTION:Predicted high tide 10.53 ft MLLW at 11:59 PM at NOAA tide st
+ ation Plum Island Sound (8441241). Predicted only: no water level sensor
+  here\, so the chance comes from the NOAA gauge at Boston. Check the Nat
+ ional Weather Service water level forecast for Boston before you go: htt
+ ps://water.noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise 
+ app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-PLUM-20270606@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270605T234900
+DTEND;TZID=America/New_York:20270606T014900
+SUMMARY:King tide near Plum Island Sound (96% chance of flooding)
+DESCRIPTION:Predicted high tide 10.78 ft MLLW at 12:49 AM at NOAA tide st
+ ation Plum Island Sound (8441241). Predicted only: no water level sensor
+  here\, so the chance comes from the NOAA gauge at Boston. Check the Nat
+ ional Weather Service water level forecast for Boston before you go: htt
+ ps://water.noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise 
+ app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-PLUM-20270607@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270607T004100
+DTEND;TZID=America/New_York:20270607T024100
+SUMMARY:King tide near Plum Island Sound (97% chance of flooding)
+DESCRIPTION:Predicted high tide 10.88 ft MLLW at 1:41 AM at NOAA tide sta
+ tion Plum Island Sound (8441241). Predicted only: no water level sensor 
+ here\, so the chance comes from the NOAA gauge at Boston. Check the Nati
+ onal Weather Service water level forecast for Boston before you go: http
+ s://water.noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise a
+ pp for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-PLUM-20270608@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270608T013400
+DTEND;TZID=America/New_York:20270608T033400
+SUMMARY:King tide near Plum Island Sound (96% chance of flooding)
+DESCRIPTION:Predicted high tide 10.81 ft MLLW at 2:34 AM at NOAA tide sta
+ tion Plum Island Sound (8441241). Predicted only: no water level sensor 
+ here\, so the chance comes from the NOAA gauge at Boston. Check the Nati
+ onal Weather Service water level forecast for Boston before you go: http
+ s://water.noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise a
+ pp for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-PLUM-20270609@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270609T023000
+DTEND;TZID=America/New_York:20270609T043000
+SUMMARY:King tide near Plum Island Sound (91% chance of flooding)
+DESCRIPTION:Predicted high tide 10.57 ft MLLW at 3:30 AM at NOAA tide sta
+ tion Plum Island Sound (8441241). Predicted only: no water level sensor 
+ here\, so the chance comes from the NOAA gauge at Boston. Check the Nati
+ onal Weather Service water level forecast for Boston before you go: http
+ s://water.noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise a
+ pp for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-PLUM-20270610@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270610T032700
+DTEND;TZID=America/New_York:20270610T052700
+SUMMARY:King tide near Plum Island Sound (59% chance of flooding)
+DESCRIPTION:Predicted high tide 10.19 ft MLLW at 4:27 AM at NOAA tide sta
+ tion Plum Island Sound (8441241). Predicted only: no water level sensor 
+ here\, so the chance comes from the NOAA gauge at Boston. Check the Nati
+ onal Weather Service water level forecast for Boston before you go: http
+ s://water.noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise a
+ pp for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-PLUM-20270701@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270701T205300
+DTEND;TZID=America/New_York:20270701T225300
+SUMMARY:Amplified tide near Plum Island Sound (32% chance of flooding)
+DESCRIPTION:Predicted high tide 9.97 ft MLLW at 9:53 PM at NOAA tide stat
+ ion Plum Island Sound (8441241). Predicted only: no water level sensor h
+ ere\, so the chance comes from the NOAA gauge at Boston. Check the Natio
+ nal Weather Service water level forecast for Boston before you go: https
+ ://water.noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise ap
+ p for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-PLUM-20270702@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270702T214600
+DTEND;TZID=America/New_York:20270702T234600
+SUMMARY:King tide near Plum Island Sound (77% chance of flooding)
+DESCRIPTION:Predicted high tide 10.37 ft MLLW at 10:46 PM at NOAA tide st
+ ation Plum Island Sound (8441241). Predicted only: no water level sensor
+  here\, so the chance comes from the NOAA gauge at Boston. Check the Nat
+ ional Weather Service water level forecast for Boston before you go: htt
+ ps://water.noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise 
+ app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-PLUM-20270703@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270703T223900
+DTEND;TZID=America/New_York:20270704T003900
+SUMMARY:King tide near Plum Island Sound (95% chance of flooding)
+DESCRIPTION:Predicted high tide 10.71 ft MLLW at 11:39 PM at NOAA tide st
+ ation Plum Island Sound (8441241). Predicted only: no water level sensor
+  here\, so the chance comes from the NOAA gauge at Boston. Check the Nat
+ ional Weather Service water level forecast for Boston before you go: htt
+ ps://water.noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise 
+ app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-PLUM-20270705@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270704T233200
+DTEND;TZID=America/New_York:20270705T013200
+SUMMARY:King tide near Plum Island Sound (98% chance of flooding)
+DESCRIPTION:Predicted high tide 10.94 ft MLLW at 12:32 AM at NOAA tide st
+ ation Plum Island Sound (8441241). Predicted only: no water level sensor
+  here\, so the chance comes from the NOAA gauge at Boston. Check the Nat
+ ional Weather Service water level forecast for Boston before you go: htt
+ ps://water.noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise 
+ app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-PLUM-20270706@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270706T002500
+DTEND;TZID=America/New_York:20270706T022500
+SUMMARY:King tide near Plum Island Sound (98% chance of flooding)
+DESCRIPTION:Predicted high tide 10.99 ft MLLW at 1:25 AM at NOAA tide sta
+ tion Plum Island Sound (8441241). Predicted only: no water level sensor 
+ here\, so the chance comes from the NOAA gauge at Boston. Check the Nati
+ onal Weather Service water level forecast for Boston before you go: http
+ s://water.noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise a
+ pp for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-PLUM-20270707@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270707T011800
+DTEND;TZID=America/New_York:20270707T031800
+SUMMARY:King tide near Plum Island Sound (97% chance of flooding)
+DESCRIPTION:Predicted high tide 10.85 ft MLLW at 2:18 AM at NOAA tide sta
+ tion Plum Island Sound (8441241). Predicted only: no water level sensor 
+ here\, so the chance comes from the NOAA gauge at Boston. Check the Nati
+ onal Weather Service water level forecast for Boston before you go: http
+ s://water.noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise a
+ pp for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-PLUM-20270708@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270708T021300
+DTEND;TZID=America/New_York:20270708T041300
+SUMMARY:King tide near Plum Island Sound (89% chance of flooding)
+DESCRIPTION:Predicted high tide 10.53 ft MLLW at 3:13 AM at NOAA tide sta
+ tion Plum Island Sound (8441241). Predicted only: no water level sensor 
+ here\, so the chance comes from the NOAA gauge at Boston. Check the Nati
+ onal Weather Service water level forecast for Boston before you go: http
+ s://water.noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise a
+ pp for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-PLUM-20270709@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270709T154100
+DTEND;TZID=America/New_York:20270709T174100
+SUMMARY:Amplified tide near Plum Island Sound (40% chance of flooding)
+DESCRIPTION:Predicted high tide 9.98 ft MLLW at 4:41 PM at NOAA tide stat
+ ion Plum Island Sound (8441241). Predicted only: no water level sensor h
+ ere\, so the chance comes from the NOAA gauge at Boston. Check the Natio
+ nal Weather Service water level forecast for Boston before you go: https
+ ://water.noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise ap
+ p for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-PLUM-20270730@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270730T203000
+DTEND;TZID=America/New_York:20270730T223000
+SUMMARY:Amplified tide near Plum Island Sound (36% chance of flooding)
+DESCRIPTION:Predicted high tide 10.03 ft MLLW at 9:30 PM at NOAA tide sta
+ tion Plum Island Sound (8441241). Predicted only: no water level sensor 
+ here\, so the chance comes from the NOAA gauge at Boston. Check the Nati
+ onal Weather Service water level forecast for Boston before you go: http
+ s://water.noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise a
+ pp for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-PLUM-20270731@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270731T212700
+DTEND;TZID=America/New_York:20270731T232700
+SUMMARY:King tide near Plum Island Sound (78% chance of flooding)
+DESCRIPTION:Predicted high tide 10.39 ft MLLW at 10:27 PM at NOAA tide st
+ ation Plum Island Sound (8441241). Predicted only: no water level sensor
+  here\, so the chance comes from the NOAA gauge at Boston. Check the Nat
+ ional Weather Service water level forecast for Boston before you go: htt
+ ps://water.noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise 
+ app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-PLUM-20270801@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270801T222200
+DTEND;TZID=America/New_York:20270802T002200
+SUMMARY:King tide near Plum Island Sound (94% chance of flooding)
+DESCRIPTION:Predicted high tide 10.69 ft MLLW at 11:22 PM at NOAA tide st
+ ation Plum Island Sound (8441241). Predicted only: no water level sensor
+  here\, so the chance comes from the NOAA gauge at Boston. Check the Nat
+ ional Weather Service water level forecast for Boston before you go: htt
+ ps://water.noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise 
+ app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-PLUM-20270803@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270802T231600
+DTEND;TZID=America/New_York:20270803T011600
+SUMMARY:King tide near Plum Island Sound (97% chance of flooding)
+DESCRIPTION:Predicted high tide 10.87 ft MLLW at 12:16 AM at NOAA tide st
+ ation Plum Island Sound (8441241). Predicted only: no water level sensor
+  here\, so the chance comes from the NOAA gauge at Boston. Check the Nat
+ ional Weather Service water level forecast for Boston before you go: htt
+ ps://water.noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise 
+ app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-PLUM-20270804@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270804T000900
+DTEND;TZID=America/New_York:20270804T020900
+SUMMARY:King tide near Plum Island Sound (97% chance of flooding)
+DESCRIPTION:Predicted high tide 10.86 ft MLLW at 1:09 AM at NOAA tide sta
+ tion Plum Island Sound (8441241). Predicted only: no water level sensor 
+ here\, so the chance comes from the NOAA gauge at Boston. Check the Nati
+ onal Weather Service water level forecast for Boston before you go: http
+ s://water.noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise a
+ pp for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-PLUM-20270805@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270805T010100
+DTEND;TZID=America/New_York:20270805T030100
+SUMMARY:King tide near Plum Island Sound (94% chance of flooding)
+DESCRIPTION:Predicted high tide 10.65 ft MLLW at 2:01 AM at NOAA tide sta
+ tion Plum Island Sound (8441241). Predicted only: no water level sensor 
+ here\, so the chance comes from the NOAA gauge at Boston. Check the Nati
+ onal Weather Service water level forecast for Boston before you go: http
+ s://water.noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise a
+ pp for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-PLUM-20270806@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270806T142100
+DTEND;TZID=America/New_York:20270806T162100
+SUMMARY:King tide near Plum Island Sound (67% chance of flooding)
+DESCRIPTION:Predicted high tide 10.28 ft MLLW at 3:21 PM at NOAA tide sta
+ tion Plum Island Sound (8441241). Predicted only: no water level sensor 
+ here\, so the chance comes from the NOAA gauge at Boston. Check the Nati
+ onal Weather Service water level forecast for Boston before you go: http
+ s://water.noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise a
+ pp for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-PLUM-20270807@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270807T151200
+DTEND;TZID=America/New_York:20270807T171200
+SUMMARY:King tide near Plum Island Sound (58% chance of flooding)
+DESCRIPTION:Predicted high tide 10.18 ft MLLW at 4:12 PM at NOAA tide sta
+ tion Plum Island Sound (8441241). Predicted only: no water level sensor 
+ here\, so the chance comes from the NOAA gauge at Boston. Check the Nati
+ onal Weather Service water level forecast for Boston before you go: http
+ s://water.noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise a
+ pp for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-PLUM-20270828@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270828T201100
+DTEND;TZID=America/New_York:20270828T221100
+SUMMARY:Amplified tide near Plum Island Sound (30% chance of flooding)
+DESCRIPTION:Predicted high tide 9.96 ft MLLW at 9:11 PM at NOAA tide stat
+ ion Plum Island Sound (8441241). Predicted only: no water level sensor h
+ ere\, so the chance comes from the NOAA gauge at Boston. Check the Natio
+ nal Weather Service water level forecast for Boston before you go: https
+ ://water.noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise ap
+ p for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-PLUM-20270829@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270829T211000
+DTEND;TZID=America/New_York:20270829T231000
+SUMMARY:King tide near Plum Island Sound (65% chance of flooding)
+DESCRIPTION:Predicted high tide 10.25 ft MLLW at 10:10 PM at NOAA tide st
+ ation Plum Island Sound (8441241). Predicted only: no water level sensor
+  here\, so the chance comes from the NOAA gauge at Boston. Check the Nat
+ ional Weather Service water level forecast for Boston before you go: htt
+ ps://water.noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise 
+ app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-PLUM-20270830@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270830T220700
+DTEND;TZID=America/New_York:20270831T000700
+SUMMARY:King tide near Plum Island Sound (85% chance of flooding)
+DESCRIPTION:Predicted high tide 10.47 ft MLLW at 11:07 PM at NOAA tide st
+ ation Plum Island Sound (8441241). Predicted only: no water level sensor
+  here\, so the chance comes from the NOAA gauge at Boston. Check the Nat
+ ional Weather Service water level forecast for Boston before you go: htt
+ ps://water.noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise 
+ app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-PLUM-20270901@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270831T230000
+DTEND;TZID=America/New_York:20270901T010000
+SUMMARY:King tide near Plum Island Sound (91% chance of flooding)
+DESCRIPTION:Predicted high tide 10.56 ft MLLW at 12:00 AM at NOAA tide st
+ ation Plum Island Sound (8441241). Predicted only: no water level sensor
+  here\, so the chance comes from the NOAA gauge at Boston. Check the Nat
+ ional Weather Service water level forecast for Boston before you go: htt
+ ps://water.noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise 
+ app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-PLUM-20270902@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270902T121600
+DTEND;TZID=America/New_York:20270902T141600
+SUMMARY:King tide near Plum Island Sound (86% chance of flooding)
+DESCRIPTION:Predicted high tide 10.39 ft MLLW at 1:16 PM at NOAA tide sta
+ tion Plum Island Sound (8441241). Predicted only: no water level sensor 
+ here\, so the chance comes from the NOAA gauge at Boston. Check the Nati
+ onal Weather Service water level forecast for Boston before you go: http
+ s://water.noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise a
+ pp for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-PLUM-20270903@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270903T130400
+DTEND;TZID=America/New_York:20270903T150400
+SUMMARY:King tide near Plum Island Sound (87% chance of flooding)
+DESCRIPTION:Predicted high tide 10.50 ft MLLW at 2:04 PM at NOAA tide sta
+ tion Plum Island Sound (8441241). Predicted only: no water level sensor 
+ here\, so the chance comes from the NOAA gauge at Boston. Check the Nati
+ onal Weather Service water level forecast for Boston before you go: http
+ s://water.noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise a
+ pp for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-PLUM-20270904@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270904T135200
+DTEND;TZID=America/New_York:20270904T155200
+SUMMARY:King tide near Plum Island Sound (81% chance of flooding)
+DESCRIPTION:Predicted high tide 10.41 ft MLLW at 2:52 PM at NOAA tide sta
+ tion Plum Island Sound (8441241). Predicted only: no water level sensor 
+ here\, so the chance comes from the NOAA gauge at Boston. Check the Nati
+ onal Weather Service water level forecast for Boston before you go: http
+ s://water.noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise a
+ pp for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-PLUM-20270905@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270905T144200
+DTEND;TZID=America/New_York:20270905T164200
+SUMMARY:Amplified tide near Plum Island Sound (52% chance of flooding)
+DESCRIPTION:Predicted high tide 10.14 ft MLLW at 3:42 PM at NOAA tide sta
+ tion Plum Island Sound (8441241). Predicted only: no water level sensor 
+ here\, so the chance comes from the NOAA gauge at Boston. Check the Nati
+ onal Weather Service water level forecast for Boston before you go: http
+ s://water.noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise a
+ pp for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-PLUM-20270928@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270928T215100
+DTEND;TZID=America/New_York:20270928T235100
+SUMMARY:Amplified tide near Plum Island Sound (36% chance of flooding)
+DESCRIPTION:Predicted high tide 10.03 ft MLLW at 10:51 PM at NOAA tide st
+ ation Plum Island Sound (8441241). Predicted only: no water level sensor
+  here\, so the chance comes from the NOAA gauge at Boston. Check the Nat
+ ional Weather Service water level forecast for Boston before you go: htt
+ ps://water.noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise 
+ app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-PLUM-20270929@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270929T101600
+DTEND;TZID=America/New_York:20270929T121600
+SUMMARY:Amplified tide near Plum Island Sound (41% chance of flooding)
+DESCRIPTION:Predicted high tide 10.07 ft MLLW at 11:16 AM at NOAA tide st
+ ation Plum Island Sound (8441241). Predicted only: no water level sensor
+  here\, so the chance comes from the NOAA gauge at Boston. Check the Nat
+ ional Weather Service water level forecast for Boston before you go: htt
+ ps://water.noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise 
+ app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-PLUM-20270930@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270930T110500
+DTEND;TZID=America/New_York:20270930T130500
+SUMMARY:King tide near Plum Island Sound (82% chance of flooding)
+DESCRIPTION:Predicted high tide 10.41 ft MLLW at 12:05 PM at NOAA tide st
+ ation Plum Island Sound (8441241). Predicted only: no water level sensor
+  here\, so the chance comes from the NOAA gauge at Boston. Check the Nat
+ ional Weather Service water level forecast for Boston before you go: htt
+ ps://water.noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise 
+ app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-PLUM-20271001@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271001T115100
+DTEND;TZID=America/New_York:20271001T135100
+SUMMARY:King tide near Plum Island Sound (91% chance of flooding)
+DESCRIPTION:Predicted high tide 10.56 ft MLLW at 12:51 PM at NOAA tide st
+ ation Plum Island Sound (8441241). Predicted only: no water level sensor
+  here\, so the chance comes from the NOAA gauge at Boston. Check the Nat
+ ional Weather Service water level forecast for Boston before you go: htt
+ ps://water.noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise 
+ app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-PLUM-20271002@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271002T123700
+DTEND;TZID=America/New_York:20271002T143700
+SUMMARY:King tide near Plum Island Sound (88% chance of flooding)
+DESCRIPTION:Predicted high tide 10.51 ft MLLW at 1:37 PM at NOAA tide sta
+ tion Plum Island Sound (8441241). Predicted only: no water level sensor 
+ here\, so the chance comes from the NOAA gauge at Boston. Check the Nati
+ onal Weather Service water level forecast for Boston before you go: http
+ s://water.noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise a
+ pp for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-PLUM-20271003@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271003T132300
+DTEND;TZID=America/New_York:20271003T152300
+SUMMARY:King tide near Plum Island Sound (68% chance of flooding)
+DESCRIPTION:Predicted high tide 10.29 ft MLLW at 2:23 PM at NOAA tide sta
+ tion Plum Island Sound (8441241). Predicted only: no water level sensor 
+ here\, so the chance comes from the NOAA gauge at Boston. Check the Nati
+ onal Weather Service water level forecast for Boston before you go: http
+ s://water.noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise a
+ pp for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-PLUM-20271027@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271027T090400
+DTEND;TZID=America/New_York:20271027T110400
+SUMMARY:Amplified tide near Plum Island Sound (29% chance of flooding)
+DESCRIPTION:Predicted high tide 9.95 ft MLLW at 10:04 AM at NOAA tide sta
+ tion Plum Island Sound (8441241). Predicted only: no water level sensor 
+ here\, so the chance comes from the NOAA gauge at Boston. Check the Nati
+ onal Weather Service water level forecast for Boston before you go: http
+ s://water.noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise a
+ pp for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-PLUM-20271028@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271028T095400
+DTEND;TZID=America/New_York:20271028T115400
+SUMMARY:King tide near Plum Island Sound (66% chance of flooding)
+DESCRIPTION:Predicted high tide 10.26 ft MLLW at 10:54 AM at NOAA tide st
+ ation Plum Island Sound (8441241). Predicted only: no water level sensor
+  here\, so the chance comes from the NOAA gauge at Boston. Check the Nat
+ ional Weather Service water level forecast for Boston before you go: htt
+ ps://water.noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise 
+ app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-PLUM-20271029@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271029T104200
+DTEND;TZID=America/New_York:20271029T124200
+SUMMARY:King tide near Plum Island Sound (82% chance of flooding)
+DESCRIPTION:Predicted high tide 10.42 ft MLLW at 11:42 AM at NOAA tide st
+ ation Plum Island Sound (8441241). Predicted only: no water level sensor
+  here\, so the chance comes from the NOAA gauge at Boston. Check the Nat
+ ional Weather Service water level forecast for Boston before you go: htt
+ ps://water.noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise 
+ app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-PLUM-20271030@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271030T112700
+DTEND;TZID=America/New_York:20271030T132700
+SUMMARY:King tide near Plum Island Sound (81% chance of flooding)
+DESCRIPTION:Predicted high tide 10.41 ft MLLW at 12:27 PM at NOAA tide st
+ ation Plum Island Sound (8441241). Predicted only: no water level sensor
+  here\, so the chance comes from the NOAA gauge at Boston. Check the Nat
+ ional Weather Service water level forecast for Boston before you go: htt
+ ps://water.noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise 
+ app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-PLUM-20271031@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271031T121200
+DTEND;TZID=America/New_York:20271031T141200
+SUMMARY:King tide near Plum Island Sound (65% chance of flooding)
+DESCRIPTION:Predicted high tide 10.25 ft MLLW at 1:12 PM at NOAA tide sta
+ tion Plum Island Sound (8441241). Predicted only: no water level sensor 
+ here\, so the chance comes from the NOAA gauge at Boston. Check the Nati
+ onal Weather Service water level forecast for Boston before you go: http
+ s://water.noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise a
+ pp for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-PLUM-20271101@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271101T125600
+DTEND;TZID=America/New_York:20271101T145600
+SUMMARY:Amplified tide near Plum Island Sound (33% chance of flooding)
+DESCRIPTION:Predicted high tide 9.98 ft MLLW at 1:56 PM at NOAA tide stat
+ ion Plum Island Sound (8441241). Predicted only: no water level sensor h
+ ere\, so the chance comes from the NOAA gauge at Boston. Check the Natio
+ nal Weather Service water level forecast for Boston before you go: https
+ ://water.noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise ap
+ p for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-PLUM-20271115@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271115T104700
+DTEND;TZID=America/New_York:20271115T124700
+SUMMARY:Amplified tide near Plum Island Sound (45% chance of flooding)
+DESCRIPTION:Predicted high tide 10.09 ft MLLW at 11:47 AM at NOAA tide st
+ ation Plum Island Sound (8441241). Predicted only: no water level sensor
+  here\, so the chance comes from the NOAA gauge at Boston. Check the Nat
+ ional Weather Service water level forecast for Boston before you go: htt
+ ps://water.noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise 
+ app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-PLUM-20271116@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271116T113300
+DTEND;TZID=America/New_York:20271116T133300
+SUMMARY:King tide near Plum Island Sound (65% chance of flooding)
+DESCRIPTION:Predicted high tide 10.26 ft MLLW at 12:33 PM at NOAA tide st
+ ation Plum Island Sound (8441241). Predicted only: no water level sensor
+  here\, so the chance comes from the NOAA gauge at Boston. Check the Nat
+ ional Weather Service water level forecast for Boston before you go: htt
+ ps://water.noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise 
+ app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-PLUM-20271117@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271117T122200
+DTEND;TZID=America/New_York:20271117T142200
+SUMMARY:King tide near Plum Island Sound (70% chance of flooding)
+DESCRIPTION:Predicted high tide 10.30 ft MLLW at 1:22 PM at NOAA tide sta
+ tion Plum Island Sound (8441241). Predicted only: no water level sensor 
+ here\, so the chance comes from the NOAA gauge at Boston. Check the Nati
+ onal Weather Service water level forecast for Boston before you go: http
+ s://water.noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise a
+ pp for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-PLUM-20271118@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271118T131500
+DTEND;TZID=America/New_York:20271118T151500
+SUMMARY:King tide near Plum Island Sound (62% chance of flooding)
+DESCRIPTION:Predicted high tide 10.21 ft MLLW at 2:15 PM at NOAA tide sta
+ tion Plum Island Sound (8441241). Predicted only: no water level sensor 
+ here\, so the chance comes from the NOAA gauge at Boston. Check the Nati
+ onal Weather Service water level forecast for Boston before you go: http
+ s://water.noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise a
+ pp for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-PLUM-20271119@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271119T141100
+DTEND;TZID=America/New_York:20271119T161100
+SUMMARY:Amplified tide near Plum Island Sound (33% chance of flooding)
+DESCRIPTION:Predicted high tide 10.00 ft MLLW at 3:11 PM at NOAA tide sta
+ tion Plum Island Sound (8441241). Predicted only: no water level sensor 
+ here\, so the chance comes from the NOAA gauge at Boston. Check the Nati
+ onal Weather Service water level forecast for Boston before you go: http
+ s://water.noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise a
+ pp for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-PLUM-20271125@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271125T074200
+DTEND;TZID=America/New_York:20271125T094200
+SUMMARY:Amplified tide near Plum Island Sound (33% chance of flooding)
+DESCRIPTION:Predicted high tide 10.00 ft MLLW at 8:42 AM at NOAA tide sta
+ tion Plum Island Sound (8441241). Predicted only: no water level sensor 
+ here\, so the chance comes from the NOAA gauge at Boston. Check the Nati
+ onal Weather Service water level forecast for Boston before you go: http
+ s://water.noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise a
+ pp for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-PLUM-20271126@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271126T083300
+DTEND;TZID=America/New_York:20271126T103300
+SUMMARY:Amplified tide near Plum Island Sound (45% chance of flooding)
+DESCRIPTION:Predicted high tide 10.10 ft MLLW at 9:33 AM at NOAA tide sta
+ tion Plum Island Sound (8441241). Predicted only: no water level sensor 
+ here\, so the chance comes from the NOAA gauge at Boston. Check the Nati
+ onal Weather Service water level forecast for Boston before you go: http
+ s://water.noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise a
+ pp for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-PLUM-20271127@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271127T092100
+DTEND;TZID=America/New_York:20271127T112100
+SUMMARY:Amplified tide near Plum Island Sound (44% chance of flooding)
+DESCRIPTION:Predicted high tide 10.09 ft MLLW at 10:21 AM at NOAA tide st
+ ation Plum Island Sound (8441241). Predicted only: no water level sensor
+  here\, so the chance comes from the NOAA gauge at Boston. Check the Nat
+ ional Weather Service water level forecast for Boston before you go: htt
+ ps://water.noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise 
+ app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-PLUM-20271128@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271128T100600
+DTEND;TZID=America/New_York:20271128T120600
+SUMMARY:Amplified tide near Plum Island Sound (33% chance of flooding)
+DESCRIPTION:Predicted high tide 9.99 ft MLLW at 11:06 AM at NOAA tide sta
+ tion Plum Island Sound (8441241). Predicted only: no water level sensor 
+ here\, so the chance comes from the NOAA gauge at Boston. Check the Nati
+ onal Weather Service water level forecast for Boston before you go: http
+ s://water.noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise a
+ pp for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-PLUM-20271213@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271213T093800
+DTEND;TZID=America/New_York:20271213T113800
+SUMMARY:Amplified tide near Plum Island Sound (39% chance of flooding)
+DESCRIPTION:Predicted high tide 10.05 ft MLLW at 10:38 AM at NOAA tide st
+ ation Plum Island Sound (8441241). Predicted only: no water level sensor
+  here\, so the chance comes from the NOAA gauge at Boston. Check the Nat
+ ional Weather Service water level forecast for Boston before you go: htt
+ ps://water.noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise 
+ app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-PLUM-20271214@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271214T102600
+DTEND;TZID=America/New_York:20271214T122600
+SUMMARY:King tide near Plum Island Sound (75% chance of flooding)
+DESCRIPTION:Predicted high tide 10.35 ft MLLW at 11:26 AM at NOAA tide st
+ ation Plum Island Sound (8441241). Predicted only: no water level sensor
+  here\, so the chance comes from the NOAA gauge at Boston. Check the Nat
+ ional Weather Service water level forecast for Boston before you go: htt
+ ps://water.noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise 
+ app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-PLUM-20271215@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271215T111500
+DTEND;TZID=America/New_York:20271215T131500
+SUMMARY:King tide near Plum Island Sound (89% chance of flooding)
+DESCRIPTION:Predicted high tide 10.53 ft MLLW at 12:15 PM at NOAA tide st
+ ation Plum Island Sound (8441241). Predicted only: no water level sensor
+  here\, so the chance comes from the NOAA gauge at Boston. Check the Nat
+ ional Weather Service water level forecast for Boston before you go: htt
+ ps://water.noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise 
+ app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-PLUM-20271216@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271216T120600
+DTEND;TZID=America/New_York:20271216T140600
+SUMMARY:King tide near Plum Island Sound (90% chance of flooding)
+DESCRIPTION:Predicted high tide 10.55 ft MLLW at 1:06 PM at NOAA tide sta
+ tion Plum Island Sound (8441241). Predicted only: no water level sensor 
+ here\, so the chance comes from the NOAA gauge at Boston. Check the Nati
+ onal Weather Service water level forecast for Boston before you go: http
+ s://water.noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise a
+ pp for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-PLUM-20271217@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271217T130000
+DTEND;TZID=America/New_York:20271217T150000
+SUMMARY:King tide near Plum Island Sound (79% chance of flooding)
+DESCRIPTION:Predicted high tide 10.40 ft MLLW at 2:00 PM at NOAA tide sta
+ tion Plum Island Sound (8441241). Predicted only: no water level sensor 
+ here\, so the chance comes from the NOAA gauge at Boston. Check the Nati
+ onal Weather Service water level forecast for Boston before you go: http
+ s://water.noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise a
+ pp for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-PLUM-20271218@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271218T135600
+DTEND;TZID=America/New_York:20271218T155600
+SUMMARY:Amplified tide near Plum Island Sound (44% chance of flooding)
+DESCRIPTION:Predicted high tide 10.09 ft MLLW at 2:56 PM at NOAA tide sta
+ tion Plum Island Sound (8441241). Predicted only: no water level sensor 
+ here\, so the chance comes from the NOAA gauge at Boston. Check the Nati
+ onal Weather Service water level forecast for Boston before you go: http
+ s://water.noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise a
+ pp for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

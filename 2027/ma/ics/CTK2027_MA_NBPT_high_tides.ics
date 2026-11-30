@@ -1,0 +1,1451 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//VIMS CCRM//Massachusetts Tidal Flooding Calendar 2027//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:2027 high tides (MA) - Newburyport (Merrimack River)
+X-WR-TIMEZONE:America/New_York
+REFRESH-INTERVAL;VALUE=DURATION:P7D
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:ctk2027-ma-NBPT-20270120@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270120T080700
+DTEND;TZID=America/New_York:20270120T100700
+SUMMARY:Amplified tide near Newburyport (Merrimack River) (44% chance of 
+ flooding)
+DESCRIPTION:Predicted high tide 9.26 ft MLLW at 9:07 AM at NOAA tide stat
+ ion Newburyport (Merrimack River) (8440466). Predicted only: no water le
+ vel sensor here\, so the chance comes from the NOAA gauge at Boston. Che
+ ck the National Weather Service water level forecast for Boston before y
+ ou go: https://water.noaa.gov/gauges/bhbm3 . Map flooding with the Sea L
+ evel Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-NBPT-20270121@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270121T090300
+DTEND;TZID=America/New_York:20270121T110300
+SUMMARY:King tide near Newburyport (Merrimack River) (82% chance of flood
+ ing)
+DESCRIPTION:Predicted high tide 9.58 ft MLLW at 10:03 AM at NOAA tide sta
+ tion Newburyport (Merrimack River) (8440466). Predicted only: no water l
+ evel sensor here\, so the chance comes from the NOAA gauge at Boston. Ch
+ eck the National Weather Service water level forecast for Boston before 
+ you go: https://water.noaa.gov/gauges/bhbm3 . Map flooding with the Sea 
+ Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-NBPT-20270122@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270122T095800
+DTEND;TZID=America/New_York:20270122T115800
+SUMMARY:King tide near Newburyport (Merrimack River) (94% chance of flood
+ ing)
+DESCRIPTION:Predicted high tide 9.80 ft MLLW at 10:58 AM at NOAA tide sta
+ tion Newburyport (Merrimack River) (8440466). Predicted only: no water l
+ evel sensor here\, so the chance comes from the NOAA gauge at Boston. Ch
+ eck the National Weather Service water level forecast for Boston before 
+ you go: https://water.noaa.gov/gauges/bhbm3 . Map flooding with the Sea 
+ Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-NBPT-20270123@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270123T105100
+DTEND;TZID=America/New_York:20270123T125100
+SUMMARY:King tide near Newburyport (Merrimack River) (95% chance of flood
+ ing)
+DESCRIPTION:Predicted high tide 9.87 ft MLLW at 11:51 AM at NOAA tide sta
+ tion Newburyport (Merrimack River) (8440466). Predicted only: no water l
+ evel sensor here\, so the chance comes from the NOAA gauge at Boston. Ch
+ eck the National Weather Service water level forecast for Boston before 
+ you go: https://water.noaa.gov/gauges/bhbm3 . Map flooding with the Sea 
+ Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-NBPT-20270124@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270124T114200
+DTEND;TZID=America/New_York:20270124T134200
+SUMMARY:King tide near Newburyport (Merrimack River) (93% chance of flood
+ ing)
+DESCRIPTION:Predicted high tide 9.76 ft MLLW at 12:42 PM at NOAA tide sta
+ tion Newburyport (Merrimack River) (8440466). Predicted only: no water l
+ evel sensor here\, so the chance comes from the NOAA gauge at Boston. Ch
+ eck the National Weather Service water level forecast for Boston before 
+ you go: https://water.noaa.gov/gauges/bhbm3 . Map flooding with the Sea 
+ Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-NBPT-20270125@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270125T123300
+DTEND;TZID=America/New_York:20270125T143300
+SUMMARY:King tide near Newburyport (Merrimack River) (71% chance of flood
+ ing)
+DESCRIPTION:Predicted high tide 9.47 ft MLLW at 1:33 PM at NOAA tide stat
+ ion Newburyport (Merrimack River) (8440466). Predicted only: no water le
+ vel sensor here\, so the chance comes from the NOAA gauge at Boston. Che
+ ck the National Weather Service water level forecast for Boston before y
+ ou go: https://water.noaa.gov/gauges/bhbm3 . Map flooding with the Sea L
+ evel Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-NBPT-20270219@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270219T084900
+DTEND;TZID=America/New_York:20270219T104900
+SUMMARY:King tide near Newburyport (Merrimack River) (51% chance of flood
+ ing)
+DESCRIPTION:Predicted high tide 9.31 ft MLLW at 9:49 AM at NOAA tide stat
+ ion Newburyport (Merrimack River) (8440466). Predicted only: no water le
+ vel sensor here\, so the chance comes from the NOAA gauge at Boston. Che
+ ck the National Weather Service water level forecast for Boston before y
+ ou go: https://water.noaa.gov/gauges/bhbm3 . Map flooding with the Sea L
+ evel Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-NBPT-20270220@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270220T094400
+DTEND;TZID=America/New_York:20270220T114400
+SUMMARY:King tide near Newburyport (Merrimack River) (71% chance of flood
+ ing)
+DESCRIPTION:Predicted high tide 9.47 ft MLLW at 10:44 AM at NOAA tide sta
+ tion Newburyport (Merrimack River) (8440466). Predicted only: no water l
+ evel sensor here\, so the chance comes from the NOAA gauge at Boston. Ch
+ eck the National Weather Service water level forecast for Boston before 
+ you go: https://water.noaa.gov/gauges/bhbm3 . Map flooding with the Sea 
+ Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-NBPT-20270221@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270221T103500
+DTEND;TZID=America/New_York:20270221T123500
+SUMMARY:King tide near Newburyport (Merrimack River) (73% chance of flood
+ ing)
+DESCRIPTION:Predicted high tide 9.49 ft MLLW at 11:35 AM at NOAA tide sta
+ tion Newburyport (Merrimack River) (8440466). Predicted only: no water l
+ evel sensor here\, so the chance comes from the NOAA gauge at Boston. Ch
+ eck the National Weather Service water level forecast for Boston before 
+ you go: https://water.noaa.gov/gauges/bhbm3 . Map flooding with the Sea 
+ Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-NBPT-20270222@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270222T112500
+DTEND;TZID=America/New_York:20270222T132500
+SUMMARY:King tide near Newburyport (Merrimack River) (58% chance of flood
+ ing)
+DESCRIPTION:Predicted high tide 9.35 ft MLLW at 12:25 PM at NOAA tide sta
+ tion Newburyport (Merrimack River) (8440466). Predicted only: no water l
+ evel sensor here\, so the chance comes from the NOAA gauge at Boston. Ch
+ eck the National Weather Service water level forecast for Boston before 
+ you go: https://water.noaa.gov/gauges/bhbm3 . Map flooding with the Sea 
+ Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-NBPT-20270223@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270223T121300
+DTEND;TZID=America/New_York:20270223T141300
+SUMMARY:Amplified tide near Newburyport (Merrimack River) (29% chance of 
+ flooding)
+DESCRIPTION:Predicted high tide 9.07 ft MLLW at 1:13 PM at NOAA tide stat
+ ion Newburyport (Merrimack River) (8440466). Predicted only: no water le
+ vel sensor here\, so the chance comes from the NOAA gauge at Boston. Che
+ ck the National Weather Service water level forecast for Boston before y
+ ou go: https://water.noaa.gov/gauges/bhbm3 . Map flooding with the Sea L
+ evel Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-NBPT-20270224@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270224T003600
+DTEND;TZID=America/New_York:20270224T023600
+SUMMARY:Amplified tide near Newburyport (Merrimack River) (37% chance of 
+ flooding)
+DESCRIPTION:Predicted high tide 9.21 ft MLLW at 1:36 AM at NOAA tide stat
+ ion Newburyport (Merrimack River) (8440466). Predicted only: no water le
+ vel sensor here\, so the chance comes from the NOAA gauge at Boston. Che
+ ck the National Weather Service water level forecast for Boston before y
+ ou go: https://water.noaa.gov/gauges/bhbm3 . Map flooding with the Sea L
+ evel Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-NBPT-20270225@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270225T012200
+DTEND;TZID=America/New_York:20270225T032200
+SUMMARY:Amplified tide near Newburyport (Merrimack River) (26% chance of 
+ flooding)
+DESCRIPTION:Predicted high tide 9.11 ft MLLW at 2:22 AM at NOAA tide stat
+ ion Newburyport (Merrimack River) (8440466). Predicted only: no water le
+ vel sensor here\, so the chance comes from the NOAA gauge at Boston. Che
+ ck the National Weather Service water level forecast for Boston before y
+ ou go: https://water.noaa.gov/gauges/bhbm3 . Map flooding with the Sea L
+ evel Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-NBPT-20270323@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270322T234000
+DTEND;TZID=America/New_York:20270323T014000
+SUMMARY:Amplified tide near Newburyport (Merrimack River) (36% chance of 
+ flooding)
+DESCRIPTION:Predicted high tide 9.21 ft MLLW at 12:40 AM at NOAA tide sta
+ tion Newburyport (Merrimack River) (8440466). Predicted only: no water l
+ evel sensor here\, so the chance comes from the NOAA gauge at Boston. Ch
+ eck the National Weather Service water level forecast for Boston before 
+ you go: https://water.noaa.gov/gauges/bhbm3 . Map flooding with the Sea 
+ Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-NBPT-20270324@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270324T002400
+DTEND;TZID=America/New_York:20270324T022400
+SUMMARY:King tide near Newburyport (Merrimack River) (52% chance of flood
+ ing)
+DESCRIPTION:Predicted high tide 9.32 ft MLLW at 1:24 AM at NOAA tide stat
+ ion Newburyport (Merrimack River) (8440466). Predicted only: no water le
+ vel sensor here\, so the chance comes from the NOAA gauge at Boston. Che
+ ck the National Weather Service water level forecast for Boston before y
+ ou go: https://water.noaa.gov/gauges/bhbm3 . Map flooding with the Sea L
+ evel Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-NBPT-20270325@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270325T010700
+DTEND;TZID=America/New_York:20270325T030700
+SUMMARY:Amplified tide near Newburyport (Merrimack River) (46% chance of 
+ flooding)
+DESCRIPTION:Predicted high tide 9.28 ft MLLW at 2:07 AM at NOAA tide stat
+ ion Newburyport (Merrimack River) (8440466). Predicted only: no water le
+ vel sensor here\, so the chance comes from the NOAA gauge at Boston. Che
+ ck the National Weather Service water level forecast for Boston before y
+ ou go: https://water.noaa.gov/gauges/bhbm3 . Map flooding with the Sea L
+ evel Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-NBPT-20270409@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270409T004200
+DTEND;TZID=America/New_York:20270409T024200
+SUMMARY:Amplified tide near Newburyport (Merrimack River) (33% chance of 
+ flooding)
+DESCRIPTION:Predicted high tide 9.18 ft MLLW at 1:42 AM at NOAA tide stat
+ ion Newburyport (Merrimack River) (8440466). Predicted only: no water le
+ vel sensor here\, so the chance comes from the NOAA gauge at Boston. Che
+ ck the National Weather Service water level forecast for Boston before y
+ ou go: https://water.noaa.gov/gauges/bhbm3 . Map flooding with the Sea L
+ evel Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-NBPT-20270410@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270410T012600
+DTEND;TZID=America/New_York:20270410T032600
+SUMMARY:King tide near Newburyport (Merrimack River) (53% chance of flood
+ ing)
+DESCRIPTION:Predicted high tide 9.34 ft MLLW at 2:26 AM at NOAA tide stat
+ ion Newburyport (Merrimack River) (8440466). Predicted only: no water le
+ vel sensor here\, so the chance comes from the NOAA gauge at Boston. Che
+ ck the National Weather Service water level forecast for Boston before y
+ ou go: https://water.noaa.gov/gauges/bhbm3 . Map flooding with the Sea L
+ evel Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-NBPT-20270411@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270411T021500
+DTEND;TZID=America/New_York:20270411T041500
+SUMMARY:King tide near Newburyport (Merrimack River) (61% chance of flood
+ ing)
+DESCRIPTION:Predicted high tide 9.37 ft MLLW at 3:15 AM at NOAA tide stat
+ ion Newburyport (Merrimack River) (8440466). Predicted only: no water le
+ vel sensor here\, so the chance comes from the NOAA gauge at Boston. Che
+ ck the National Weather Service water level forecast for Boston before y
+ ou go: https://water.noaa.gov/gauges/bhbm3 . Map flooding with the Sea L
+ evel Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-NBPT-20270412@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270412T030700
+DTEND;TZID=America/New_York:20270412T050700
+SUMMARY:Amplified tide near Newburyport (Merrimack River) (47% chance of 
+ flooding)
+DESCRIPTION:Predicted high tide 9.29 ft MLLW at 4:07 AM at NOAA tide stat
+ ion Newburyport (Merrimack River) (8440466). Predicted only: no water le
+ vel sensor here\, so the chance comes from the NOAA gauge at Boston. Che
+ ck the National Weather Service water level forecast for Boston before y
+ ou go: https://water.noaa.gov/gauges/bhbm3 . Map flooding with the Sea L
+ evel Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-NBPT-20270413@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270413T040400
+DTEND;TZID=America/New_York:20270413T060400
+SUMMARY:Amplified tide near Newburyport (Merrimack River) (26% chance of 
+ flooding)
+DESCRIPTION:Predicted high tide 9.12 ft MLLW at 5:04 AM at NOAA tide stat
+ ion Newburyport (Merrimack River) (8440466). Predicted only: no water le
+ vel sensor here\, so the chance comes from the NOAA gauge at Boston. Che
+ ck the National Weather Service water level forecast for Boston before y
+ ou go: https://water.noaa.gov/gauges/bhbm3 . Map flooding with the Sea L
+ evel Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-NBPT-20270419@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270419T223000
+DTEND;TZID=America/New_York:20270420T003000
+SUMMARY:Amplified tide near Newburyport (Merrimack River) (32% chance of 
+ flooding)
+DESCRIPTION:Predicted high tide 9.16 ft MLLW at 11:30 PM at NOAA tide sta
+ tion Newburyport (Merrimack River) (8440466). Predicted only: no water l
+ evel sensor here\, so the chance comes from the NOAA gauge at Boston. Ch
+ eck the National Weather Service water level forecast for Boston before 
+ you go: https://water.noaa.gov/gauges/bhbm3 . Map flooding with the Sea 
+ Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-NBPT-20270421@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270420T231400
+DTEND;TZID=America/New_York:20270421T011400
+SUMMARY:Amplified tide near Newburyport (Merrimack River) (48% chance of 
+ flooding)
+DESCRIPTION:Predicted high tide 9.29 ft MLLW at 12:14 AM at NOAA tide sta
+ tion Newburyport (Merrimack River) (8440466). Predicted only: no water l
+ evel sensor here\, so the chance comes from the NOAA gauge at Boston. Ch
+ eck the National Weather Service water level forecast for Boston before 
+ you go: https://water.noaa.gov/gauges/bhbm3 . Map flooding with the Sea 
+ Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-NBPT-20270422@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270421T235700
+DTEND;TZID=America/New_York:20270422T015700
+SUMMARY:Amplified tide near Newburyport (Merrimack River) (46% chance of 
+ flooding)
+DESCRIPTION:Predicted high tide 9.28 ft MLLW at 12:57 AM at NOAA tide sta
+ tion Newburyport (Merrimack River) (8440466). Predicted only: no water l
+ evel sensor here\, so the chance comes from the NOAA gauge at Boston. Ch
+ eck the National Weather Service water level forecast for Boston before 
+ you go: https://water.noaa.gov/gauges/bhbm3 . Map flooding with the Sea 
+ Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-NBPT-20270423@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270423T003900
+DTEND;TZID=America/New_York:20270423T023900
+SUMMARY:Amplified tide near Newburyport (Merrimack River) (32% chance of 
+ flooding)
+DESCRIPTION:Predicted high tide 9.16 ft MLLW at 1:39 AM at NOAA tide stat
+ ion Newburyport (Merrimack River) (8440466). Predicted only: no water le
+ vel sensor here\, so the chance comes from the NOAA gauge at Boston. Che
+ ck the National Weather Service water level forecast for Boston before y
+ ou go: https://water.noaa.gov/gauges/bhbm3 . Map flooding with the Sea L
+ evel Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-NBPT-20270507@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270506T233200
+DTEND;TZID=America/New_York:20270507T013200
+SUMMARY:King tide near Newburyport (Merrimack River) (65% chance of flood
+ ing)
+DESCRIPTION:Predicted high tide 9.40 ft MLLW at 12:32 AM at NOAA tide sta
+ tion Newburyport (Merrimack River) (8440466). Predicted only: no water l
+ evel sensor here\, so the chance comes from the NOAA gauge at Boston. Ch
+ eck the National Weather Service water level forecast for Boston before 
+ you go: https://water.noaa.gov/gauges/bhbm3 . Map flooding with the Sea 
+ Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-NBPT-20270508@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270508T001700
+DTEND;TZID=America/New_York:20270508T021700
+SUMMARY:King tide near Newburyport (Merrimack River) (87% chance of flood
+ ing)
+DESCRIPTION:Predicted high tide 9.64 ft MLLW at 1:17 AM at NOAA tide stat
+ ion Newburyport (Merrimack River) (8440466). Predicted only: no water le
+ vel sensor here\, so the chance comes from the NOAA gauge at Boston. Che
+ ck the National Weather Service water level forecast for Boston before y
+ ou go: https://water.noaa.gov/gauges/bhbm3 . Map flooding with the Sea L
+ evel Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-NBPT-20270509@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270509T010500
+DTEND;TZID=America/New_York:20270509T030500
+SUMMARY:King tide near Newburyport (Merrimack River) (93% chance of flood
+ ing)
+DESCRIPTION:Predicted high tide 9.76 ft MLLW at 2:05 AM at NOAA tide stat
+ ion Newburyport (Merrimack River) (8440466). Predicted only: no water le
+ vel sensor here\, so the chance comes from the NOAA gauge at Boston. Che
+ ck the National Weather Service water level forecast for Boston before y
+ ou go: https://water.noaa.gov/gauges/bhbm3 . Map flooding with the Sea L
+ evel Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-NBPT-20270510@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270510T015600
+DTEND;TZID=America/New_York:20270510T035600
+SUMMARY:King tide near Newburyport (Merrimack River) (92% chance of flood
+ ing)
+DESCRIPTION:Predicted high tide 9.73 ft MLLW at 2:56 AM at NOAA tide stat
+ ion Newburyport (Merrimack River) (8440466). Predicted only: no water le
+ vel sensor here\, so the chance comes from the NOAA gauge at Boston. Che
+ ck the National Weather Service water level forecast for Boston before y
+ ou go: https://water.noaa.gov/gauges/bhbm3 . Map flooding with the Sea L
+ evel Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-NBPT-20270511@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270511T025100
+DTEND;TZID=America/New_York:20270511T045100
+SUMMARY:King tide near Newburyport (Merrimack River) (82% chance of flood
+ ing)
+DESCRIPTION:Predicted high tide 9.57 ft MLLW at 3:51 AM at NOAA tide stat
+ ion Newburyport (Merrimack River) (8440466). Predicted only: no water le
+ vel sensor here\, so the chance comes from the NOAA gauge at Boston. Che
+ ck the National Weather Service water level forecast for Boston before y
+ ou go: https://water.noaa.gov/gauges/bhbm3 . Map flooding with the Sea L
+ evel Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-NBPT-20270512@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270512T034900
+DTEND;TZID=America/New_York:20270512T054900
+SUMMARY:King tide near Newburyport (Merrimack River) (51% chance of flood
+ ing)
+DESCRIPTION:Predicted high tide 9.30 ft MLLW at 4:49 AM at NOAA tide stat
+ ion Newburyport (Merrimack River) (8440466). Predicted only: no water le
+ vel sensor here\, so the chance comes from the NOAA gauge at Boston. Che
+ ck the National Weather Service water level forecast for Boston before y
+ ou go: https://water.noaa.gov/gauges/bhbm3 . Map flooding with the Sea L
+ evel Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-NBPT-20270518@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270518T220500
+DTEND;TZID=America/New_York:20270519T000500
+SUMMARY:Amplified tide near Newburyport (Merrimack River) (28% chance of 
+ flooding)
+DESCRIPTION:Predicted high tide 9.13 ft MLLW at 11:05 PM at NOAA tide sta
+ tion Newburyport (Merrimack River) (8440466). Predicted only: no water l
+ evel sensor here\, so the chance comes from the NOAA gauge at Boston. Ch
+ eck the National Weather Service water level forecast for Boston before 
+ you go: https://water.noaa.gov/gauges/bhbm3 . Map flooding with the Sea 
+ Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-NBPT-20270519@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270519T224900
+DTEND;TZID=America/New_York:20270520T004900
+SUMMARY:Amplified tide near Newburyport (Merrimack River) (27% chance of 
+ flooding)
+DESCRIPTION:Predicted high tide 9.12 ft MLLW at 11:49 PM at NOAA tide sta
+ tion Newburyport (Merrimack River) (8440466). Predicted only: no water l
+ evel sensor here\, so the chance comes from the NOAA gauge at Boston. Ch
+ eck the National Weather Service water level forecast for Boston before 
+ you go: https://water.noaa.gov/gauges/bhbm3 . Map flooding with the Sea 
+ Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-NBPT-20270603@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270603T221900
+DTEND;TZID=America/New_York:20270604T001900
+SUMMARY:King tide near Newburyport (Merrimack River) (63% chance of flood
+ ing)
+DESCRIPTION:Predicted high tide 9.39 ft MLLW at 11:19 PM at NOAA tide sta
+ tion Newburyport (Merrimack River) (8440466). Predicted only: no water l
+ evel sensor here\, so the chance comes from the NOAA gauge at Boston. Ch
+ eck the National Weather Service water level forecast for Boston before 
+ you go: https://water.noaa.gov/gauges/bhbm3 . Map flooding with the Sea 
+ Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-NBPT-20270605@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270604T230700
+DTEND;TZID=America/New_York:20270605T010700
+SUMMARY:King tide near Newburyport (Merrimack River) (91% chance of flood
+ ing)
+DESCRIPTION:Predicted high tide 9.72 ft MLLW at 12:07 AM at NOAA tide sta
+ tion Newburyport (Merrimack River) (8440466). Predicted only: no water l
+ evel sensor here\, so the chance comes from the NOAA gauge at Boston. Ch
+ eck the National Weather Service water level forecast for Boston before 
+ you go: https://water.noaa.gov/gauges/bhbm3 . Map flooding with the Sea 
+ Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-NBPT-20270606@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270605T235700
+DTEND;TZID=America/New_York:20270606T015700
+SUMMARY:King tide near Newburyport (Merrimack River) (97% chance of flood
+ ing)
+DESCRIPTION:Predicted high tide 9.94 ft MLLW at 12:57 AM at NOAA tide sta
+ tion Newburyport (Merrimack River) (8440466). Predicted only: no water l
+ evel sensor here\, so the chance comes from the NOAA gauge at Boston. Ch
+ eck the National Weather Service water level forecast for Boston before 
+ you go: https://water.noaa.gov/gauges/bhbm3 . Map flooding with the Sea 
+ Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-NBPT-20270607@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270607T004800
+DTEND;TZID=America/New_York:20270607T024800
+SUMMARY:King tide near Newburyport (Merrimack River) (98% chance of flood
+ ing)
+DESCRIPTION:Predicted high tide 10.03 ft MLLW at 1:48 AM at NOAA tide sta
+ tion Newburyport (Merrimack River) (8440466). Predicted only: no water l
+ evel sensor here\, so the chance comes from the NOAA gauge at Boston. Ch
+ eck the National Weather Service water level forecast for Boston before 
+ you go: https://water.noaa.gov/gauges/bhbm3 . Map flooding with the Sea 
+ Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-NBPT-20270608@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270608T014100
+DTEND;TZID=America/New_York:20270608T034100
+SUMMARY:King tide near Newburyport (Merrimack River) (97% chance of flood
+ ing)
+DESCRIPTION:Predicted high tide 9.95 ft MLLW at 2:41 AM at NOAA tide stat
+ ion Newburyport (Merrimack River) (8440466). Predicted only: no water le
+ vel sensor here\, so the chance comes from the NOAA gauge at Boston. Che
+ ck the National Weather Service water level forecast for Boston before y
+ ou go: https://water.noaa.gov/gauges/bhbm3 . Map flooding with the Sea L
+ evel Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-NBPT-20270609@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270609T023600
+DTEND;TZID=America/New_York:20270609T043600
+SUMMARY:King tide near Newburyport (Merrimack River) (91% chance of flood
+ ing)
+DESCRIPTION:Predicted high tide 9.71 ft MLLW at 3:36 AM at NOAA tide stat
+ ion Newburyport (Merrimack River) (8440466). Predicted only: no water le
+ vel sensor here\, so the chance comes from the NOAA gauge at Boston. Che
+ ck the National Weather Service water level forecast for Boston before y
+ ou go: https://water.noaa.gov/gauges/bhbm3 . Map flooding with the Sea L
+ evel Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-NBPT-20270610@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270610T033300
+DTEND;TZID=America/New_York:20270610T053300
+SUMMARY:King tide near Newburyport (Merrimack River) (56% chance of flood
+ ing)
+DESCRIPTION:Predicted high tide 9.35 ft MLLW at 4:33 AM at NOAA tide stat
+ ion Newburyport (Merrimack River) (8440466). Predicted only: no water le
+ vel sensor here\, so the chance comes from the NOAA gauge at Boston. Che
+ ck the National Weather Service water level forecast for Boston before y
+ ou go: https://water.noaa.gov/gauges/bhbm3 . Map flooding with the Sea L
+ evel Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-NBPT-20270701@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270701T210200
+DTEND;TZID=America/New_York:20270701T230200
+SUMMARY:Amplified tide near Newburyport (Merrimack River) (31% chance of 
+ flooding)
+DESCRIPTION:Predicted high tide 9.16 ft MLLW at 10:02 PM at NOAA tide sta
+ tion Newburyport (Merrimack River) (8440466). Predicted only: no water l
+ evel sensor here\, so the chance comes from the NOAA gauge at Boston. Ch
+ eck the National Weather Service water level forecast for Boston before 
+ you go: https://water.noaa.gov/gauges/bhbm3 . Map flooding with the Sea 
+ Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-NBPT-20270702@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270702T215500
+DTEND;TZID=America/New_York:20270702T235500
+SUMMARY:King tide near Newburyport (Merrimack River) (77% chance of flood
+ ing)
+DESCRIPTION:Predicted high tide 9.53 ft MLLW at 10:55 PM at NOAA tide sta
+ tion Newburyport (Merrimack River) (8440466). Predicted only: no water l
+ evel sensor here\, so the chance comes from the NOAA gauge at Boston. Ch
+ eck the National Weather Service water level forecast for Boston before 
+ you go: https://water.noaa.gov/gauges/bhbm3 . Map flooding with the Sea 
+ Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-NBPT-20270703@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270703T224700
+DTEND;TZID=America/New_York:20270704T004700
+SUMMARY:King tide near Newburyport (Merrimack River) (95% chance of flood
+ ing)
+DESCRIPTION:Predicted high tide 9.85 ft MLLW at 11:47 PM at NOAA tide sta
+ tion Newburyport (Merrimack River) (8440466). Predicted only: no water l
+ evel sensor here\, so the chance comes from the NOAA gauge at Boston. Ch
+ eck the National Weather Service water level forecast for Boston before 
+ you go: https://water.noaa.gov/gauges/bhbm3 . Map flooding with the Sea 
+ Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-NBPT-20270705@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270704T233900
+DTEND;TZID=America/New_York:20270705T013900
+SUMMARY:King tide near Newburyport (Merrimack River) (98% chance of flood
+ ing)
+DESCRIPTION:Predicted high tide 10.05 ft MLLW at 12:39 AM at NOAA tide st
+ ation Newburyport (Merrimack River) (8440466). Predicted only: no water 
+ level sensor here\, so the chance comes from the NOAA gauge at Boston. C
+ heck the National Weather Service water level forecast for Boston before
+  you go: https://water.noaa.gov/gauges/bhbm3 . Map flooding with the Sea
+  Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-NBPT-20270706@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270706T003200
+DTEND;TZID=America/New_York:20270706T023200
+SUMMARY:King tide near Newburyport (Merrimack River) (98% chance of flood
+ ing)
+DESCRIPTION:Predicted high tide 10.10 ft MLLW at 1:32 AM at NOAA tide sta
+ tion Newburyport (Merrimack River) (8440466). Predicted only: no water l
+ evel sensor here\, so the chance comes from the NOAA gauge at Boston. Ch
+ eck the National Weather Service water level forecast for Boston before 
+ you go: https://water.noaa.gov/gauges/bhbm3 . Map flooding with the Sea 
+ Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-NBPT-20270707@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270707T012500
+DTEND;TZID=America/New_York:20270707T032500
+SUMMARY:King tide near Newburyport (Merrimack River) (97% chance of flood
+ ing)
+DESCRIPTION:Predicted high tide 9.96 ft MLLW at 2:25 AM at NOAA tide stat
+ ion Newburyport (Merrimack River) (8440466). Predicted only: no water le
+ vel sensor here\, so the chance comes from the NOAA gauge at Boston. Che
+ ck the National Weather Service water level forecast for Boston before y
+ ou go: https://water.noaa.gov/gauges/bhbm3 . Map flooding with the Sea L
+ evel Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-NBPT-20270708@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270708T021900
+DTEND;TZID=America/New_York:20270708T041900
+SUMMARY:King tide near Newburyport (Merrimack River) (87% chance of flood
+ ing)
+DESCRIPTION:Predicted high tide 9.65 ft MLLW at 3:19 AM at NOAA tide stat
+ ion Newburyport (Merrimack River) (8440466). Predicted only: no water le
+ vel sensor here\, so the chance comes from the NOAA gauge at Boston. Che
+ ck the National Weather Service water level forecast for Boston before y
+ ou go: https://water.noaa.gov/gauges/bhbm3 . Map flooding with the Sea L
+ evel Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-NBPT-20270709@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270709T154600
+DTEND;TZID=America/New_York:20270709T174600
+SUMMARY:Amplified tide near Newburyport (Merrimack River) (37% chance of 
+ flooding)
+DESCRIPTION:Predicted high tide 9.12 ft MLLW at 4:46 PM at NOAA tide stat
+ ion Newburyport (Merrimack River) (8440466). Predicted only: no water le
+ vel sensor here\, so the chance comes from the NOAA gauge at Boston. Che
+ ck the National Weather Service water level forecast for Boston before y
+ ou go: https://water.noaa.gov/gauges/bhbm3 . Map flooding with the Sea L
+ evel Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-NBPT-20270730@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270730T203800
+DTEND;TZID=America/New_York:20270730T223800
+SUMMARY:Amplified tide near Newburyport (Merrimack River) (33% chance of 
+ flooding)
+DESCRIPTION:Predicted high tide 9.17 ft MLLW at 9:38 PM at NOAA tide stat
+ ion Newburyport (Merrimack River) (8440466). Predicted only: no water le
+ vel sensor here\, so the chance comes from the NOAA gauge at Boston. Che
+ ck the National Weather Service water level forecast for Boston before y
+ ou go: https://water.noaa.gov/gauges/bhbm3 . Map flooding with the Sea L
+ evel Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-NBPT-20270731@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270731T213500
+DTEND;TZID=America/New_York:20270731T233500
+SUMMARY:King tide near Newburyport (Merrimack River) (75% chance of flood
+ ing)
+DESCRIPTION:Predicted high tide 9.51 ft MLLW at 10:35 PM at NOAA tide sta
+ tion Newburyport (Merrimack River) (8440466). Predicted only: no water l
+ evel sensor here\, so the chance comes from the NOAA gauge at Boston. Ch
+ eck the National Weather Service water level forecast for Boston before 
+ you go: https://water.noaa.gov/gauges/bhbm3 . Map flooding with the Sea 
+ Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-NBPT-20270801@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270801T223000
+DTEND;TZID=America/New_York:20270802T003000
+SUMMARY:King tide near Newburyport (Merrimack River) (94% chance of flood
+ ing)
+DESCRIPTION:Predicted high tide 9.80 ft MLLW at 11:30 PM at NOAA tide sta
+ tion Newburyport (Merrimack River) (8440466). Predicted only: no water l
+ evel sensor here\, so the chance comes from the NOAA gauge at Boston. Ch
+ eck the National Weather Service water level forecast for Boston before 
+ you go: https://water.noaa.gov/gauges/bhbm3 . Map flooding with the Sea 
+ Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-NBPT-20270803@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270802T232400
+DTEND;TZID=America/New_York:20270803T012400
+SUMMARY:King tide near Newburyport (Merrimack River) (97% chance of flood
+ ing)
+DESCRIPTION:Predicted high tide 9.96 ft MLLW at 12:24 AM at NOAA tide sta
+ tion Newburyport (Merrimack River) (8440466). Predicted only: no water l
+ evel sensor here\, so the chance comes from the NOAA gauge at Boston. Ch
+ eck the National Weather Service water level forecast for Boston before 
+ you go: https://water.noaa.gov/gauges/bhbm3 . Map flooding with the Sea 
+ Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-NBPT-20270804@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270804T001600
+DTEND;TZID=America/New_York:20270804T021600
+SUMMARY:King tide near Newburyport (Merrimack River) (97% chance of flood
+ ing)
+DESCRIPTION:Predicted high tide 9.95 ft MLLW at 1:16 AM at NOAA tide stat
+ ion Newburyport (Merrimack River) (8440466). Predicted only: no water le
+ vel sensor here\, so the chance comes from the NOAA gauge at Boston. Che
+ ck the National Weather Service water level forecast for Boston before y
+ ou go: https://water.noaa.gov/gauges/bhbm3 . Map flooding with the Sea L
+ evel Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-NBPT-20270805@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270805T010700
+DTEND;TZID=America/New_York:20270805T030700
+SUMMARY:King tide near Newburyport (Merrimack River) (93% chance of flood
+ ing)
+DESCRIPTION:Predicted high tide 9.76 ft MLLW at 2:07 AM at NOAA tide stat
+ ion Newburyport (Merrimack River) (8440466). Predicted only: no water le
+ vel sensor here\, so the chance comes from the NOAA gauge at Boston. Che
+ ck the National Weather Service water level forecast for Boston before y
+ ou go: https://water.noaa.gov/gauges/bhbm3 . Map flooding with the Sea L
+ evel Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-NBPT-20270806@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270806T142700
+DTEND;TZID=America/New_York:20270806T162700
+SUMMARY:King tide near Newburyport (Merrimack River) (66% chance of flood
+ ing)
+DESCRIPTION:Predicted high tide 9.42 ft MLLW at 3:27 PM at NOAA tide stat
+ ion Newburyport (Merrimack River) (8440466). Predicted only: no water le
+ vel sensor here\, so the chance comes from the NOAA gauge at Boston. Che
+ ck the National Weather Service water level forecast for Boston before y
+ ou go: https://water.noaa.gov/gauges/bhbm3 . Map flooding with the Sea L
+ evel Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-NBPT-20270807@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270807T151800
+DTEND;TZID=America/New_York:20270807T171800
+SUMMARY:King tide near Newburyport (Merrimack River) (57% chance of flood
+ ing)
+DESCRIPTION:Predicted high tide 9.35 ft MLLW at 4:18 PM at NOAA tide stat
+ ion Newburyport (Merrimack River) (8440466). Predicted only: no water le
+ vel sensor here\, so the chance comes from the NOAA gauge at Boston. Che
+ ck the National Weather Service water level forecast for Boston before y
+ ou go: https://water.noaa.gov/gauges/bhbm3 . Map flooding with the Sea L
+ evel Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-NBPT-20270808@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270808T161000
+DTEND;TZID=America/New_York:20270808T181000
+SUMMARY:Amplified tide near Newburyport (Merrimack River) (29% chance of 
+ flooding)
+DESCRIPTION:Predicted high tide 9.14 ft MLLW at 5:10 PM at NOAA tide stat
+ ion Newburyport (Merrimack River) (8440466). Predicted only: no water le
+ vel sensor here\, so the chance comes from the NOAA gauge at Boston. Che
+ ck the National Weather Service water level forecast for Boston before y
+ ou go: https://water.noaa.gov/gauges/bhbm3 . Map flooding with the Sea L
+ evel Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-NBPT-20270829@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270829T211900
+DTEND;TZID=America/New_York:20270829T231900
+SUMMARY:King tide near Newburyport (Merrimack River) (57% chance of flood
+ ing)
+DESCRIPTION:Predicted high tide 9.35 ft MLLW at 10:19 PM at NOAA tide sta
+ tion Newburyport (Merrimack River) (8440466). Predicted only: no water l
+ evel sensor here\, so the chance comes from the NOAA gauge at Boston. Ch
+ eck the National Weather Service water level forecast for Boston before 
+ you go: https://water.noaa.gov/gauges/bhbm3 . Map flooding with the Sea 
+ Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-NBPT-20270830@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270830T221500
+DTEND;TZID=America/New_York:20270831T001500
+SUMMARY:King tide near Newburyport (Merrimack River) (81% chance of flood
+ ing)
+DESCRIPTION:Predicted high tide 9.56 ft MLLW at 11:15 PM at NOAA tide sta
+ tion Newburyport (Merrimack River) (8440466). Predicted only: no water l
+ evel sensor here\, so the chance comes from the NOAA gauge at Boston. Ch
+ eck the National Weather Service water level forecast for Boston before 
+ you go: https://water.noaa.gov/gauges/bhbm3 . Map flooding with the Sea 
+ Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-NBPT-20270901@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270831T230800
+DTEND;TZID=America/New_York:20270901T010800
+SUMMARY:King tide near Newburyport (Merrimack River) (88% chance of flood
+ ing)
+DESCRIPTION:Predicted high tide 9.66 ft MLLW at 12:08 AM at NOAA tide sta
+ tion Newburyport (Merrimack River) (8440466). Predicted only: no water l
+ evel sensor here\, so the chance comes from the NOAA gauge at Boston. Ch
+ eck the National Weather Service water level forecast for Boston before 
+ you go: https://water.noaa.gov/gauges/bhbm3 . Map flooding with the Sea 
+ Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-NBPT-20270902@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270902T122300
+DTEND;TZID=America/New_York:20270902T142300
+SUMMARY:King tide near Newburyport (Merrimack River) (83% chance of flood
+ ing)
+DESCRIPTION:Predicted high tide 9.52 ft MLLW at 1:23 PM at NOAA tide stat
+ ion Newburyport (Merrimack River) (8440466). Predicted only: no water le
+ vel sensor here\, so the chance comes from the NOAA gauge at Boston. Che
+ ck the National Weather Service water level forecast for Boston before y
+ ou go: https://water.noaa.gov/gauges/bhbm3 . Map flooding with the Sea L
+ evel Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-NBPT-20270903@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270903T131000
+DTEND;TZID=America/New_York:20270903T151000
+SUMMARY:King tide near Newburyport (Merrimack River) (87% chance of flood
+ ing)
+DESCRIPTION:Predicted high tide 9.64 ft MLLW at 2:10 PM at NOAA tide stat
+ ion Newburyport (Merrimack River) (8440466). Predicted only: no water le
+ vel sensor here\, so the chance comes from the NOAA gauge at Boston. Che
+ ck the National Weather Service water level forecast for Boston before y
+ ou go: https://water.noaa.gov/gauges/bhbm3 . Map flooding with the Sea L
+ evel Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-NBPT-20270904@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270904T135800
+DTEND;TZID=America/New_York:20270904T155800
+SUMMARY:King tide near Newburyport (Merrimack River) (82% chance of flood
+ ing)
+DESCRIPTION:Predicted high tide 9.58 ft MLLW at 2:58 PM at NOAA tide stat
+ ion Newburyport (Merrimack River) (8440466). Predicted only: no water le
+ vel sensor here\, so the chance comes from the NOAA gauge at Boston. Che
+ ck the National Weather Service water level forecast for Boston before y
+ ou go: https://water.noaa.gov/gauges/bhbm3 . Map flooding with the Sea L
+ evel Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-NBPT-20270905@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270905T144700
+DTEND;TZID=America/New_York:20270905T164700
+SUMMARY:King tide near Newburyport (Merrimack River) (57% chance of flood
+ ing)
+DESCRIPTION:Predicted high tide 9.35 ft MLLW at 3:47 PM at NOAA tide stat
+ ion Newburyport (Merrimack River) (8440466). Predicted only: no water le
+ vel sensor here\, so the chance comes from the NOAA gauge at Boston. Che
+ ck the National Weather Service water level forecast for Boston before y
+ ou go: https://water.noaa.gov/gauges/bhbm3 . Map flooding with the Sea L
+ evel Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-NBPT-20270928@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270928T215800
+DTEND;TZID=America/New_York:20270928T235800
+SUMMARY:Amplified tide near Newburyport (Merrimack River) (28% chance of 
+ flooding)
+DESCRIPTION:Predicted high tide 9.13 ft MLLW at 10:58 PM at NOAA tide sta
+ tion Newburyport (Merrimack River) (8440466). Predicted only: no water l
+ evel sensor here\, so the chance comes from the NOAA gauge at Boston. Ch
+ eck the National Weather Service water level forecast for Boston before 
+ you go: https://water.noaa.gov/gauges/bhbm3 . Map flooding with the Sea 
+ Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-NBPT-20270929@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270929T102400
+DTEND;TZID=America/New_York:20270929T122400
+SUMMARY:Amplified tide near Newburyport (Merrimack River) (34% chance of 
+ flooding)
+DESCRIPTION:Predicted high tide 9.19 ft MLLW at 11:24 AM at NOAA tide sta
+ tion Newburyport (Merrimack River) (8440466). Predicted only: no water l
+ evel sensor here\, so the chance comes from the NOAA gauge at Boston. Ch
+ eck the National Weather Service water level forecast for Boston before 
+ you go: https://water.noaa.gov/gauges/bhbm3 . Map flooding with the Sea 
+ Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-NBPT-20270930@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270930T111200
+DTEND;TZID=America/New_York:20270930T131200
+SUMMARY:King tide near Newburyport (Merrimack River) (79% chance of flood
+ ing)
+DESCRIPTION:Predicted high tide 9.55 ft MLLW at 12:12 PM at NOAA tide sta
+ tion Newburyport (Merrimack River) (8440466). Predicted only: no water l
+ evel sensor here\, so the chance comes from the NOAA gauge at Boston. Ch
+ eck the National Weather Service water level forecast for Boston before 
+ you go: https://water.noaa.gov/gauges/bhbm3 . Map flooding with the Sea 
+ Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-NBPT-20271001@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271001T115800
+DTEND;TZID=America/New_York:20271001T135800
+SUMMARY:King tide near Newburyport (Merrimack River) (92% chance of flood
+ ing)
+DESCRIPTION:Predicted high tide 9.72 ft MLLW at 12:58 PM at NOAA tide sta
+ tion Newburyport (Merrimack River) (8440466). Predicted only: no water l
+ evel sensor here\, so the chance comes from the NOAA gauge at Boston. Ch
+ eck the National Weather Service water level forecast for Boston before 
+ you go: https://water.noaa.gov/gauges/bhbm3 . Map flooding with the Sea 
+ Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-NBPT-20271002@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271002T124300
+DTEND;TZID=America/New_York:20271002T144300
+SUMMARY:King tide near Newburyport (Merrimack River) (91% chance of flood
+ ing)
+DESCRIPTION:Predicted high tide 9.70 ft MLLW at 1:43 PM at NOAA tide stat
+ ion Newburyport (Merrimack River) (8440466). Predicted only: no water le
+ vel sensor here\, so the chance comes from the NOAA gauge at Boston. Che
+ ck the National Weather Service water level forecast for Boston before y
+ ou go: https://water.noaa.gov/gauges/bhbm3 . Map flooding with the Sea L
+ evel Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-NBPT-20271003@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271003T132900
+DTEND;TZID=America/New_York:20271003T152900
+SUMMARY:King tide near Newburyport (Merrimack River) (75% chance of flood
+ ing)
+DESCRIPTION:Predicted high tide 9.51 ft MLLW at 2:29 PM at NOAA tide stat
+ ion Newburyport (Merrimack River) (8440466). Predicted only: no water le
+ vel sensor here\, so the chance comes from the NOAA gauge at Boston. Che
+ ck the National Weather Service water level forecast for Boston before y
+ ou go: https://water.noaa.gov/gauges/bhbm3 . Map flooding with the Sea L
+ evel Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-NBPT-20271004@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271004T141500
+DTEND;TZID=America/New_York:20271004T161500
+SUMMARY:Amplified tide near Newburyport (Merrimack River) (34% chance of 
+ flooding)
+DESCRIPTION:Predicted high tide 9.19 ft MLLW at 3:15 PM at NOAA tide stat
+ ion Newburyport (Merrimack River) (8440466). Predicted only: no water le
+ vel sensor here\, so the chance comes from the NOAA gauge at Boston. Che
+ ck the National Weather Service water level forecast for Boston before y
+ ou go: https://water.noaa.gov/gauges/bhbm3 . Map flooding with the Sea L
+ evel Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-NBPT-20271018@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271018T130300
+DTEND;TZID=America/New_York:20271018T150300
+SUMMARY:Amplified tide near Newburyport (Merrimack River) (32% chance of 
+ flooding)
+DESCRIPTION:Predicted high tide 9.17 ft MLLW at 2:03 PM at NOAA tide stat
+ ion Newburyport (Merrimack River) (8440466). Predicted only: no water le
+ vel sensor here\, so the chance comes from the NOAA gauge at Boston. Che
+ ck the National Weather Service water level forecast for Boston before y
+ ou go: https://water.noaa.gov/gauges/bhbm3 . Map flooding with the Sea L
+ evel Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-NBPT-20271019@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271019T134900
+DTEND;TZID=America/New_York:20271019T154900
+SUMMARY:Amplified tide near Newburyport (Merrimack River) (37% chance of 
+ flooding)
+DESCRIPTION:Predicted high tide 9.21 ft MLLW at 2:49 PM at NOAA tide stat
+ ion Newburyport (Merrimack River) (8440466). Predicted only: no water le
+ vel sensor here\, so the chance comes from the NOAA gauge at Boston. Che
+ ck the National Weather Service water level forecast for Boston before y
+ ou go: https://water.noaa.gov/gauges/bhbm3 . Map flooding with the Sea L
+ evel Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-NBPT-20271020@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271020T143900
+DTEND;TZID=America/New_York:20271020T163900
+SUMMARY:Amplified tide near Newburyport (Merrimack River) (31% chance of 
+ flooding)
+DESCRIPTION:Predicted high tide 9.16 ft MLLW at 3:39 PM at NOAA tide stat
+ ion Newburyport (Merrimack River) (8440466). Predicted only: no water le
+ vel sensor here\, so the chance comes from the NOAA gauge at Boston. Che
+ ck the National Weather Service water level forecast for Boston before y
+ ou go: https://water.noaa.gov/gauges/bhbm3 . Map flooding with the Sea L
+ evel Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-NBPT-20271028@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271028T100200
+DTEND;TZID=America/New_York:20271028T120200
+SUMMARY:King tide near Newburyport (Merrimack River) (65% chance of flood
+ ing)
+DESCRIPTION:Predicted high tide 9.40 ft MLLW at 11:02 AM at NOAA tide sta
+ tion Newburyport (Merrimack River) (8440466). Predicted only: no water l
+ evel sensor here\, so the chance comes from the NOAA gauge at Boston. Ch
+ eck the National Weather Service water level forecast for Boston before 
+ you go: https://water.noaa.gov/gauges/bhbm3 . Map flooding with the Sea 
+ Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-NBPT-20271029@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271029T104900
+DTEND;TZID=America/New_York:20271029T124900
+SUMMARY:King tide near Newburyport (Merrimack River) (83% chance of flood
+ ing)
+DESCRIPTION:Predicted high tide 9.59 ft MLLW at 11:49 AM at NOAA tide sta
+ tion Newburyport (Merrimack River) (8440466). Predicted only: no water l
+ evel sensor here\, so the chance comes from the NOAA gauge at Boston. Ch
+ eck the National Weather Service water level forecast for Boston before 
+ you go: https://water.noaa.gov/gauges/bhbm3 . Map flooding with the Sea 
+ Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-NBPT-20271030@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271030T113400
+DTEND;TZID=America/New_York:20271030T133400
+SUMMARY:King tide near Newburyport (Merrimack River) (85% chance of flood
+ ing)
+DESCRIPTION:Predicted high tide 9.61 ft MLLW at 12:34 PM at NOAA tide sta
+ tion Newburyport (Merrimack River) (8440466). Predicted only: no water l
+ evel sensor here\, so the chance comes from the NOAA gauge at Boston. Ch
+ eck the National Weather Service water level forecast for Boston before 
+ you go: https://water.noaa.gov/gauges/bhbm3 . Map flooding with the Sea 
+ Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-NBPT-20271031@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271031T121800
+DTEND;TZID=America/New_York:20271031T141800
+SUMMARY:King tide near Newburyport (Merrimack River) (72% chance of flood
+ ing)
+DESCRIPTION:Predicted high tide 9.48 ft MLLW at 1:18 PM at NOAA tide stat
+ ion Newburyport (Merrimack River) (8440466). Predicted only: no water le
+ vel sensor here\, so the chance comes from the NOAA gauge at Boston. Che
+ ck the National Weather Service water level forecast for Boston before y
+ ou go: https://water.noaa.gov/gauges/bhbm3 . Map flooding with the Sea L
+ evel Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-NBPT-20271101@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271101T130100
+DTEND;TZID=America/New_York:20271101T150100
+SUMMARY:Amplified tide near Newburyport (Merrimack River) (42% chance of 
+ flooding)
+DESCRIPTION:Predicted high tide 9.25 ft MLLW at 2:01 PM at NOAA tide stat
+ ion Newburyport (Merrimack River) (8440466). Predicted only: no water le
+ vel sensor here\, so the chance comes from the NOAA gauge at Boston. Che
+ ck the National Weather Service water level forecast for Boston before y
+ ou go: https://water.noaa.gov/gauges/bhbm3 . Map flooding with the Sea L
+ evel Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-NBPT-20271114@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271114T101200
+DTEND;TZID=America/New_York:20271114T121200
+SUMMARY:Amplified tide near Newburyport (Merrimack River) (27% chance of 
+ flooding)
+DESCRIPTION:Predicted high tide 9.12 ft MLLW at 11:12 AM at NOAA tide sta
+ tion Newburyport (Merrimack River) (8440466). Predicted only: no water l
+ evel sensor here\, so the chance comes from the NOAA gauge at Boston. Ch
+ eck the National Weather Service water level forecast for Boston before 
+ you go: https://water.noaa.gov/gauges/bhbm3 . Map flooding with the Sea 
+ Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-NBPT-20271115@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271115T105500
+DTEND;TZID=America/New_York:20271115T125500
+SUMMARY:King tide near Newburyport (Merrimack River) (57% chance of flood
+ ing)
+DESCRIPTION:Predicted high tide 9.35 ft MLLW at 11:55 AM at NOAA tide sta
+ tion Newburyport (Merrimack River) (8440466). Predicted only: no water l
+ evel sensor here\, so the chance comes from the NOAA gauge at Boston. Ch
+ eck the National Weather Service water level forecast for Boston before 
+ you go: https://water.noaa.gov/gauges/bhbm3 . Map flooding with the Sea 
+ Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-NBPT-20271116@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271116T114100
+DTEND;TZID=America/New_York:20271116T134100
+SUMMARY:King tide near Newburyport (Merrimack River) (73% chance of flood
+ ing)
+DESCRIPTION:Predicted high tide 9.49 ft MLLW at 12:41 PM at NOAA tide sta
+ tion Newburyport (Merrimack River) (8440466). Predicted only: no water l
+ evel sensor here\, so the chance comes from the NOAA gauge at Boston. Ch
+ eck the National Weather Service water level forecast for Boston before 
+ you go: https://water.noaa.gov/gauges/bhbm3 . Map flooding with the Sea 
+ Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-NBPT-20271117@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271117T122900
+DTEND;TZID=America/New_York:20271117T142900
+SUMMARY:King tide near Newburyport (Merrimack River) (76% chance of flood
+ ing)
+DESCRIPTION:Predicted high tide 9.52 ft MLLW at 1:29 PM at NOAA tide stat
+ ion Newburyport (Merrimack River) (8440466). Predicted only: no water le
+ vel sensor here\, so the chance comes from the NOAA gauge at Boston. Che
+ ck the National Weather Service water level forecast for Boston before y
+ ou go: https://water.noaa.gov/gauges/bhbm3 . Map flooding with the Sea L
+ evel Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-NBPT-20271118@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271118T132200
+DTEND;TZID=America/New_York:20271118T152200
+SUMMARY:King tide near Newburyport (Merrimack River) (66% chance of flood
+ ing)
+DESCRIPTION:Predicted high tide 9.41 ft MLLW at 2:22 PM at NOAA tide stat
+ ion Newburyport (Merrimack River) (8440466). Predicted only: no water le
+ vel sensor here\, so the chance comes from the NOAA gauge at Boston. Che
+ ck the National Weather Service water level forecast for Boston before y
+ ou go: https://water.noaa.gov/gauges/bhbm3 . Map flooding with the Sea L
+ evel Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-NBPT-20271119@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271119T141800
+DTEND;TZID=America/New_York:20271119T161800
+SUMMARY:Amplified tide near Newburyport (Merrimack River) (34% chance of 
+ flooding)
+DESCRIPTION:Predicted high tide 9.20 ft MLLW at 3:18 PM at NOAA tide stat
+ ion Newburyport (Merrimack River) (8440466). Predicted only: no water le
+ vel sensor here\, so the chance comes from the NOAA gauge at Boston. Che
+ ck the National Weather Service water level forecast for Boston before y
+ ou go: https://water.noaa.gov/gauges/bhbm3 . Map flooding with the Sea L
+ evel Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-NBPT-20271125@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271125T074800
+DTEND;TZID=America/New_York:20271125T094800
+SUMMARY:Amplified tide near Newburyport (Merrimack River) (27% chance of 
+ flooding)
+DESCRIPTION:Predicted high tide 9.12 ft MLLW at 8:48 AM at NOAA tide stat
+ ion Newburyport (Merrimack River) (8440466). Predicted only: no water le
+ vel sensor here\, so the chance comes from the NOAA gauge at Boston. Che
+ ck the National Weather Service water level forecast for Boston before y
+ ou go: https://water.noaa.gov/gauges/bhbm3 . Map flooding with the Sea L
+ evel Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-NBPT-20271126@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271126T084000
+DTEND;TZID=America/New_York:20271126T104000
+SUMMARY:Amplified tide near Newburyport (Merrimack River) (43% chance of 
+ flooding)
+DESCRIPTION:Predicted high tide 9.26 ft MLLW at 9:40 AM at NOAA tide stat
+ ion Newburyport (Merrimack River) (8440466). Predicted only: no water le
+ vel sensor here\, so the chance comes from the NOAA gauge at Boston. Che
+ ck the National Weather Service water level forecast for Boston before y
+ ou go: https://water.noaa.gov/gauges/bhbm3 . Map flooding with the Sea L
+ evel Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-NBPT-20271127@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271127T092700
+DTEND;TZID=America/New_York:20271127T112700
+SUMMARY:Amplified tide near Newburyport (Merrimack River) (47% chance of 
+ flooding)
+DESCRIPTION:Predicted high tide 9.29 ft MLLW at 10:27 AM at NOAA tide sta
+ tion Newburyport (Merrimack River) (8440466). Predicted only: no water l
+ evel sensor here\, so the chance comes from the NOAA gauge at Boston. Ch
+ eck the National Weather Service water level forecast for Boston before 
+ you go: https://water.noaa.gov/gauges/bhbm3 . Map flooding with the Sea 
+ Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-NBPT-20271128@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271128T101200
+DTEND;TZID=America/New_York:20271128T121200
+SUMMARY:Amplified tide near Newburyport (Merrimack River) (38% chance of 
+ flooding)
+DESCRIPTION:Predicted high tide 9.22 ft MLLW at 11:12 AM at NOAA tide sta
+ tion Newburyport (Merrimack River) (8440466). Predicted only: no water l
+ evel sensor here\, so the chance comes from the NOAA gauge at Boston. Ch
+ eck the National Weather Service water level forecast for Boston before 
+ you go: https://water.noaa.gov/gauges/bhbm3 . Map flooding with the Sea 
+ Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-NBPT-20271213@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271213T094600
+DTEND;TZID=America/New_York:20271213T114600
+SUMMARY:Amplified tide near Newburyport (Merrimack River) (45% chance of 
+ flooding)
+DESCRIPTION:Predicted high tide 9.27 ft MLLW at 10:46 AM at NOAA tide sta
+ tion Newburyport (Merrimack River) (8440466). Predicted only: no water l
+ evel sensor here\, so the chance comes from the NOAA gauge at Boston. Ch
+ eck the National Weather Service water level forecast for Boston before 
+ you go: https://water.noaa.gov/gauges/bhbm3 . Map flooding with the Sea 
+ Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-NBPT-20271214@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271214T103400
+DTEND;TZID=America/New_York:20271214T123400
+SUMMARY:King tide near Newburyport (Merrimack River) (78% chance of flood
+ ing)
+DESCRIPTION:Predicted high tide 9.54 ft MLLW at 11:34 AM at NOAA tide sta
+ tion Newburyport (Merrimack River) (8440466). Predicted only: no water l
+ evel sensor here\, so the chance comes from the NOAA gauge at Boston. Ch
+ eck the National Weather Service water level forecast for Boston before 
+ you go: https://water.noaa.gov/gauges/bhbm3 . Map flooding with the Sea 
+ Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-NBPT-20271215@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271215T112300
+DTEND;TZID=America/New_York:20271215T132300
+SUMMARY:King tide near Newburyport (Merrimack River) (91% chance of flood
+ ing)
+DESCRIPTION:Predicted high tide 9.70 ft MLLW at 12:23 PM at NOAA tide sta
+ tion Newburyport (Merrimack River) (8440466). Predicted only: no water l
+ evel sensor here\, so the chance comes from the NOAA gauge at Boston. Ch
+ eck the National Weather Service water level forecast for Boston before 
+ you go: https://water.noaa.gov/gauges/bhbm3 . Map flooding with the Sea 
+ Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-NBPT-20271216@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271216T121400
+DTEND;TZID=America/New_York:20271216T141400
+SUMMARY:King tide near Newburyport (Merrimack River) (91% chance of flood
+ ing)
+DESCRIPTION:Predicted high tide 9.71 ft MLLW at 1:14 PM at NOAA tide stat
+ ion Newburyport (Merrimack River) (8440466). Predicted only: no water le
+ vel sensor here\, so the chance comes from the NOAA gauge at Boston. Che
+ ck the National Weather Service water level forecast for Boston before y
+ ou go: https://water.noaa.gov/gauges/bhbm3 . Map flooding with the Sea L
+ evel Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-NBPT-20271217@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271217T130600
+DTEND;TZID=America/New_York:20271217T150600
+SUMMARY:King tide near Newburyport (Merrimack River) (80% chance of flood
+ ing)
+DESCRIPTION:Predicted high tide 9.56 ft MLLW at 2:06 PM at NOAA tide stat
+ ion Newburyport (Merrimack River) (8440466). Predicted only: no water le
+ vel sensor here\, so the chance comes from the NOAA gauge at Boston. Che
+ ck the National Weather Service water level forecast for Boston before y
+ ou go: https://water.noaa.gov/gauges/bhbm3 . Map flooding with the Sea L
+ evel Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-NBPT-20271218@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271218T140200
+DTEND;TZID=America/New_York:20271218T160200
+SUMMARY:Amplified tide near Newburyport (Merrimack River) (43% chance of 
+ flooding)
+DESCRIPTION:Predicted high tide 9.25 ft MLLW at 3:02 PM at NOAA tide stat
+ ion Newburyport (Merrimack River) (8440466). Predicted only: no water le
+ vel sensor here\, so the chance comes from the NOAA gauge at Boston. Che
+ ck the National Weather Service water level forecast for Boston before y
+ ou go: https://water.noaa.gov/gauges/bhbm3 . Map flooding with the Sea L
+ evel Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

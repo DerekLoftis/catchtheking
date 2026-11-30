@@ -1,0 +1,1106 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//VIMS CCRM//New Hampshire Tidal Flooding Calendar 2027//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:2027 high tides (NH) - Portsmouth
+X-WR-TIMEZONE:America/New_York
+REFRESH-INTERVAL;VALUE=DURATION:P7D
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:ctk2027-nh-PORT-20270120@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270120T074700
+DTEND;TZID=America/New_York:20270120T094700
+SUMMARY:Amplified tide near Portsmouth (33% chance of flooding)
+DESCRIPTION:Predicted high tide 9.07 ft MLLW at 8:47 AM at NOAA tide stat
+ ion Portsmouth (8423745). Predicted only: no water level sensor here\, s
+ o the chance comes from the NOAA gauge at Seavey Island (Portsmouth Harb
+ or). Check the National Weather Service water level forecast for Seavey 
+ Island (Portsmouth Harbor) before you go: https://water.noaa.gov/gauges/
+ seim1 . Map flooding with the Sea Level Rise app for Catch the King: htt
+ ps://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nh-PORT-20270121@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270121T084500
+DTEND;TZID=America/New_York:20270121T104500
+SUMMARY:King tide near Portsmouth (77% chance of flooding)
+DESCRIPTION:Predicted high tide 9.49 ft MLLW at 9:45 AM at NOAA tide stat
+ ion Portsmouth (8423745). Predicted only: no water level sensor here\, s
+ o the chance comes from the NOAA gauge at Seavey Island (Portsmouth Harb
+ or). Check the National Weather Service water level forecast for Seavey 
+ Island (Portsmouth Harbor) before you go: https://water.noaa.gov/gauges/
+ seim1 . Map flooding with the Sea Level Rise app for Catch the King: htt
+ ps://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nh-PORT-20270122@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270122T094200
+DTEND;TZID=America/New_York:20270122T114200
+SUMMARY:King tide near Portsmouth (94% chance of flooding)
+DESCRIPTION:Predicted high tide 9.79 ft MLLW at 10:42 AM at NOAA tide sta
+ tion Portsmouth (8423745). Predicted only: no water level sensor here\, 
+ so the chance comes from the NOAA gauge at Seavey Island (Portsmouth Har
+ bor). Check the National Weather Service water level forecast for Seavey
+  Island (Portsmouth Harbor) before you go: https://water.noaa.gov/gauges
+ /seim1 . Map flooding with the Sea Level Rise app for Catch the King: ht
+ tps://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nh-PORT-20270123@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270123T103600
+DTEND;TZID=America/New_York:20270123T123600
+SUMMARY:King tide near Portsmouth (96% chance of flooding)
+DESCRIPTION:Predicted high tide 9.92 ft MLLW at 11:36 AM at NOAA tide sta
+ tion Portsmouth (8423745). Predicted only: no water level sensor here\, 
+ so the chance comes from the NOAA gauge at Seavey Island (Portsmouth Har
+ bor). Check the National Weather Service water level forecast for Seavey
+  Island (Portsmouth Harbor) before you go: https://water.noaa.gov/gauges
+ /seim1 . Map flooding with the Sea Level Rise app for Catch the King: ht
+ tps://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nh-PORT-20270124@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270124T112900
+DTEND;TZID=America/New_York:20270124T132900
+SUMMARY:King tide near Portsmouth (94% chance of flooding)
+DESCRIPTION:Predicted high tide 9.82 ft MLLW at 12:29 PM at NOAA tide sta
+ tion Portsmouth (8423745). Predicted only: no water level sensor here\, 
+ so the chance comes from the NOAA gauge at Seavey Island (Portsmouth Har
+ bor). Check the National Weather Service water level forecast for Seavey
+  Island (Portsmouth Harbor) before you go: https://water.noaa.gov/gauges
+ /seim1 . Map flooding with the Sea Level Rise app for Catch the King: ht
+ tps://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nh-PORT-20270125@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270125T122100
+DTEND;TZID=America/New_York:20270125T142100
+SUMMARY:King tide near Portsmouth (78% chance of flooding)
+DESCRIPTION:Predicted high tide 9.50 ft MLLW at 1:21 PM at NOAA tide stat
+ ion Portsmouth (8423745). Predicted only: no water level sensor here\, s
+ o the chance comes from the NOAA gauge at Seavey Island (Portsmouth Harb
+ or). Check the National Weather Service water level forecast for Seavey 
+ Island (Portsmouth Harbor) before you go: https://water.noaa.gov/gauges/
+ seim1 . Map flooding with the Sea Level Rise app for Catch the King: htt
+ ps://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nh-PORT-20270219@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270219T083500
+DTEND;TZID=America/New_York:20270219T103500
+SUMMARY:King tide near Portsmouth (55% chance of flooding)
+DESCRIPTION:Predicted high tide 9.26 ft MLLW at 9:35 AM at NOAA tide stat
+ ion Portsmouth (8423745). Predicted only: no water level sensor here\, s
+ o the chance comes from the NOAA gauge at Seavey Island (Portsmouth Harb
+ or). Check the National Weather Service water level forecast for Seavey 
+ Island (Portsmouth Harbor) before you go: https://water.noaa.gov/gauges/
+ seim1 . Map flooding with the Sea Level Rise app for Catch the King: htt
+ ps://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nh-PORT-20270220@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270220T093100
+DTEND;TZID=America/New_York:20270220T113100
+SUMMARY:King tide near Portsmouth (81% chance of flooding)
+DESCRIPTION:Predicted high tide 9.54 ft MLLW at 10:31 AM at NOAA tide sta
+ tion Portsmouth (8423745). Predicted only: no water level sensor here\, 
+ so the chance comes from the NOAA gauge at Seavey Island (Portsmouth Har
+ bor). Check the National Weather Service water level forecast for Seavey
+  Island (Portsmouth Harbor) before you go: https://water.noaa.gov/gauges
+ /seim1 . Map flooding with the Sea Level Rise app for Catch the King: ht
+ tps://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nh-PORT-20270221@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270221T102300
+DTEND;TZID=America/New_York:20270221T122300
+SUMMARY:King tide near Portsmouth (88% chance of flooding)
+DESCRIPTION:Predicted high tide 9.64 ft MLLW at 11:23 AM at NOAA tide sta
+ tion Portsmouth (8423745). Predicted only: no water level sensor here\, 
+ so the chance comes from the NOAA gauge at Seavey Island (Portsmouth Har
+ bor). Check the National Weather Service water level forecast for Seavey
+  Island (Portsmouth Harbor) before you go: https://water.noaa.gov/gauges
+ /seim1 . Map flooding with the Sea Level Rise app for Catch the King: ht
+ tps://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nh-PORT-20270222@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270222T111400
+DTEND;TZID=America/New_York:20270222T131400
+SUMMARY:King tide near Portsmouth (80% chance of flooding)
+DESCRIPTION:Predicted high tide 9.52 ft MLLW at 12:14 PM at NOAA tide sta
+ tion Portsmouth (8423745). Predicted only: no water level sensor here\, 
+ so the chance comes from the NOAA gauge at Seavey Island (Portsmouth Har
+ bor). Check the National Weather Service water level forecast for Seavey
+  Island (Portsmouth Harbor) before you go: https://water.noaa.gov/gauges
+ /seim1 . Map flooding with the Sea Level Rise app for Catch the King: ht
+ tps://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nh-PORT-20270223@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270223T120300
+DTEND;TZID=America/New_York:20270223T140300
+SUMMARY:Amplified tide near Portsmouth (47% chance of flooding)
+DESCRIPTION:Predicted high tide 9.19 ft MLLW at 1:03 PM at NOAA tide stat
+ ion Portsmouth (8423745). Predicted only: no water level sensor here\, s
+ o the chance comes from the NOAA gauge at Seavey Island (Portsmouth Harb
+ or). Check the National Weather Service water level forecast for Seavey 
+ Island (Portsmouth Harbor) before you go: https://water.noaa.gov/gauges/
+ seim1 . Map flooding with the Sea Level Rise app for Catch the King: htt
+ ps://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nh-PORT-20270224@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270224T002500
+DTEND;TZID=America/New_York:20270224T022500
+SUMMARY:Amplified tide near Portsmouth (39% chance of flooding)
+DESCRIPTION:Predicted high tide 9.12 ft MLLW at 1:25 AM at NOAA tide stat
+ ion Portsmouth (8423745). Predicted only: no water level sensor here\, s
+ o the chance comes from the NOAA gauge at Seavey Island (Portsmouth Harb
+ or). Check the National Weather Service water level forecast for Seavey 
+ Island (Portsmouth Harbor) before you go: https://water.noaa.gov/gauges/
+ seim1 . Map flooding with the Sea Level Rise app for Catch the King: htt
+ ps://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nh-PORT-20270321@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270321T101800
+DTEND;TZID=America/New_York:20270321T121800
+SUMMARY:Amplified tide near Portsmouth (40% chance of flooding)
+DESCRIPTION:Predicted high tide 9.13 ft MLLW at 11:18 AM at NOAA tide sta
+ tion Portsmouth (8423745). Predicted only: no water level sensor here\, 
+ so the chance comes from the NOAA gauge at Seavey Island (Portsmouth Har
+ bor). Check the National Weather Service water level forecast for Seavey
+  Island (Portsmouth Harbor) before you go: https://water.noaa.gov/gauges
+ /seim1 . Map flooding with the Sea Level Rise app for Catch the King: ht
+ tps://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nh-PORT-20270322@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270322T110900
+DTEND;TZID=America/New_York:20270322T130900
+SUMMARY:Amplified tide near Portsmouth (43% chance of flooding)
+DESCRIPTION:Predicted high tide 9.16 ft MLLW at 12:09 PM at NOAA tide sta
+ tion Portsmouth (8423745). Predicted only: no water level sensor here\, 
+ so the chance comes from the NOAA gauge at Seavey Island (Portsmouth Har
+ bor). Check the National Weather Service water level forecast for Seavey
+  Island (Portsmouth Harbor) before you go: https://water.noaa.gov/gauges
+ /seim1 . Map flooding with the Sea Level Rise app for Catch the King: ht
+ tps://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nh-PORT-20270323@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270322T233000
+DTEND;TZID=America/New_York:20270323T013000
+SUMMARY:King tide near Portsmouth (54% chance of flooding)
+DESCRIPTION:Predicted high tide 9.25 ft MLLW at 12:30 AM at NOAA tide sta
+ tion Portsmouth (8423745). Predicted only: no water level sensor here\, 
+ so the chance comes from the NOAA gauge at Seavey Island (Portsmouth Har
+ bor). Check the National Weather Service water level forecast for Seavey
+  Island (Portsmouth Harbor) before you go: https://water.noaa.gov/gauges
+ /seim1 . Map flooding with the Sea Level Rise app for Catch the King: ht
+ tps://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nh-PORT-20270324@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270324T001400
+DTEND;TZID=America/New_York:20270324T021400
+SUMMARY:King tide near Portsmouth (59% chance of flooding)
+DESCRIPTION:Predicted high tide 9.29 ft MLLW at 1:14 AM at NOAA tide stat
+ ion Portsmouth (8423745). Predicted only: no water level sensor here\, s
+ o the chance comes from the NOAA gauge at Seavey Island (Portsmouth Harb
+ or). Check the National Weather Service water level forecast for Seavey 
+ Island (Portsmouth Harbor) before you go: https://water.noaa.gov/gauges/
+ seim1 . Map flooding with the Sea Level Rise app for Catch the King: htt
+ ps://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nh-PORT-20270325@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270325T005600
+DTEND;TZID=America/New_York:20270325T025600
+SUMMARY:Amplified tide near Portsmouth (41% chance of flooding)
+DESCRIPTION:Predicted high tide 9.14 ft MLLW at 1:56 AM at NOAA tide stat
+ ion Portsmouth (8423745). Predicted only: no water level sensor here\, s
+ o the chance comes from the NOAA gauge at Seavey Island (Portsmouth Harb
+ or). Check the National Weather Service water level forecast for Seavey 
+ Island (Portsmouth Harbor) before you go: https://water.noaa.gov/gauges/
+ seim1 . Map flooding with the Sea Level Rise app for Catch the King: htt
+ ps://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nh-PORT-20270419@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270419T222200
+DTEND;TZID=America/New_York:20270420T002200
+SUMMARY:Amplified tide near Portsmouth (39% chance of flooding)
+DESCRIPTION:Predicted high tide 9.12 ft MLLW at 11:22 PM at NOAA tide sta
+ tion Portsmouth (8423745). Predicted only: no water level sensor here\, 
+ so the chance comes from the NOAA gauge at Seavey Island (Portsmouth Har
+ bor). Check the National Weather Service water level forecast for Seavey
+  Island (Portsmouth Harbor) before you go: https://water.noaa.gov/gauges
+ /seim1 . Map flooding with the Sea Level Rise app for Catch the King: ht
+ tps://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nh-PORT-20270421@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270420T230600
+DTEND;TZID=America/New_York:20270421T010600
+SUMMARY:King tide near Portsmouth (49% chance of flooding)
+DESCRIPTION:Predicted high tide 9.22 ft MLLW at 12:06 AM at NOAA tide sta
+ tion Portsmouth (8423745). Predicted only: no water level sensor here\, 
+ so the chance comes from the NOAA gauge at Seavey Island (Portsmouth Har
+ bor). Check the National Weather Service water level forecast for Seavey
+  Island (Portsmouth Harbor) before you go: https://water.noaa.gov/gauges
+ /seim1 . Map flooding with the Sea Level Rise app for Catch the King: ht
+ tps://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nh-PORT-20270422@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270421T234800
+DTEND;TZID=America/New_York:20270422T014800
+SUMMARY:Amplified tide near Portsmouth (45% chance of flooding)
+DESCRIPTION:Predicted high tide 9.17 ft MLLW at 12:48 AM at NOAA tide sta
+ tion Portsmouth (8423745). Predicted only: no water level sensor here\, 
+ so the chance comes from the NOAA gauge at Seavey Island (Portsmouth Har
+ bor). Check the National Weather Service water level forecast for Seavey
+  Island (Portsmouth Harbor) before you go: https://water.noaa.gov/gauges
+ /seim1 . Map flooding with the Sea Level Rise app for Catch the King: ht
+ tps://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nh-PORT-20270423@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270423T002900
+DTEND;TZID=America/New_York:20270423T022900
+SUMMARY:Highest tides of the month near Portsmouth (26% chance of flooding)
+DESCRIPTION:Predicted high tide 8.98 ft MLLW at 1:29 AM at NOAA tide stat
+ ion Portsmouth (8423745). Predicted only: no water level sensor here\, s
+ o the chance comes from the NOAA gauge at Seavey Island (Portsmouth Harb
+ or). Check the National Weather Service water level forecast for Seavey 
+ Island (Portsmouth Harbor) before you go: https://water.noaa.gov/gauges/
+ seim1 . Map flooding with the Sea Level Rise app for Catch the King: htt
+ ps://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nh-PORT-20270507@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270506T231100
+DTEND;TZID=America/New_York:20270507T011100
+SUMMARY:King tide near Portsmouth (51% chance of flooding)
+DESCRIPTION:Predicted high tide 9.23 ft MLLW at 12:11 AM at NOAA tide sta
+ tion Portsmouth (8423745). Predicted only: no water level sensor here\, 
+ so the chance comes from the NOAA gauge at Seavey Island (Portsmouth Har
+ bor). Check the National Weather Service water level forecast for Seavey
+  Island (Portsmouth Harbor) before you go: https://water.noaa.gov/gauges
+ /seim1 . Map flooding with the Sea Level Rise app for Catch the King: ht
+ tps://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nh-PORT-20270508@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270507T235500
+DTEND;TZID=America/New_York:20270508T015500
+SUMMARY:King tide near Portsmouth (71% chance of flooding)
+DESCRIPTION:Predicted high tide 9.40 ft MLLW at 12:55 AM at NOAA tide sta
+ tion Portsmouth (8423745). Predicted only: no water level sensor here\, 
+ so the chance comes from the NOAA gauge at Seavey Island (Portsmouth Har
+ bor). Check the National Weather Service water level forecast for Seavey
+  Island (Portsmouth Harbor) before you go: https://water.noaa.gov/gauges
+ /seim1 . Map flooding with the Sea Level Rise app for Catch the King: ht
+ tps://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nh-PORT-20270509@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270509T004300
+DTEND;TZID=America/New_York:20270509T024300
+SUMMARY:King tide near Portsmouth (73% chance of flooding)
+DESCRIPTION:Predicted high tide 9.44 ft MLLW at 1:43 AM at NOAA tide stat
+ ion Portsmouth (8423745). Predicted only: no water level sensor here\, s
+ o the chance comes from the NOAA gauge at Seavey Island (Portsmouth Harb
+ or). Check the National Weather Service water level forecast for Seavey 
+ Island (Portsmouth Harbor) before you go: https://water.noaa.gov/gauges/
+ seim1 . Map flooding with the Sea Level Rise app for Catch the King: htt
+ ps://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nh-PORT-20270510@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270510T013300
+DTEND;TZID=America/New_York:20270510T033300
+SUMMARY:King tide near Portsmouth (62% chance of flooding)
+DESCRIPTION:Predicted high tide 9.33 ft MLLW at 2:33 AM at NOAA tide stat
+ ion Portsmouth (8423745). Predicted only: no water level sensor here\, s
+ o the chance comes from the NOAA gauge at Seavey Island (Portsmouth Harb
+ or). Check the National Weather Service water level forecast for Seavey 
+ Island (Portsmouth Harbor) before you go: https://water.noaa.gov/gauges/
+ seim1 . Map flooding with the Sea Level Rise app for Catch the King: htt
+ ps://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nh-PORT-20270511@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270511T022900
+DTEND;TZID=America/New_York:20270511T042900
+SUMMARY:Amplified tide near Portsmouth (37% chance of flooding)
+DESCRIPTION:Predicted high tide 9.10 ft MLLW at 3:29 AM at NOAA tide stat
+ ion Portsmouth (8423745). Predicted only: no water level sensor here\, s
+ o the chance comes from the NOAA gauge at Seavey Island (Portsmouth Harb
+ or). Check the National Weather Service water level forecast for Seavey 
+ Island (Portsmouth Harbor) before you go: https://water.noaa.gov/gauges/
+ seim1 . Map flooding with the Sea Level Rise app for Catch the King: htt
+ ps://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nh-PORT-20270603@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270603T215600
+DTEND;TZID=America/New_York:20270603T235600
+SUMMARY:King tide near Portsmouth (51% chance of flooding)
+DESCRIPTION:Predicted high tide 9.24 ft MLLW at 10:56 PM at NOAA tide sta
+ tion Portsmouth (8423745). Predicted only: no water level sensor here\, 
+ so the chance comes from the NOAA gauge at Seavey Island (Portsmouth Har
+ bor). Check the National Weather Service water level forecast for Seavey
+  Island (Portsmouth Harbor) before you go: https://water.noaa.gov/gauges
+ /seim1 . Map flooding with the Sea Level Rise app for Catch the King: ht
+ tps://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nh-PORT-20270604@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270604T224500
+DTEND;TZID=America/New_York:20270605T004500
+SUMMARY:King tide near Portsmouth (81% chance of flooding)
+DESCRIPTION:Predicted high tide 9.53 ft MLLW at 11:45 PM at NOAA tide sta
+ tion Portsmouth (8423745). Predicted only: no water level sensor here\, 
+ so the chance comes from the NOAA gauge at Seavey Island (Portsmouth Har
+ bor). Check the National Weather Service water level forecast for Seavey
+  Island (Portsmouth Harbor) before you go: https://water.noaa.gov/gauges
+ /seim1 . Map flooding with the Sea Level Rise app for Catch the King: ht
+ tps://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nh-PORT-20270606@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270605T233600
+DTEND;TZID=America/New_York:20270606T013600
+SUMMARY:King tide near Portsmouth (91% chance of flooding)
+DESCRIPTION:Predicted high tide 9.72 ft MLLW at 12:36 AM at NOAA tide sta
+ tion Portsmouth (8423745). Predicted only: no water level sensor here\, 
+ so the chance comes from the NOAA gauge at Seavey Island (Portsmouth Har
+ bor). Check the National Weather Service water level forecast for Seavey
+  Island (Portsmouth Harbor) before you go: https://water.noaa.gov/gauges
+ /seim1 . Map flooding with the Sea Level Rise app for Catch the King: ht
+ tps://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nh-PORT-20270607@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270607T002900
+DTEND;TZID=America/New_York:20270607T022900
+SUMMARY:King tide near Portsmouth (93% chance of flooding)
+DESCRIPTION:Predicted high tide 9.76 ft MLLW at 1:29 AM at NOAA tide stat
+ ion Portsmouth (8423745). Predicted only: no water level sensor here\, s
+ o the chance comes from the NOAA gauge at Seavey Island (Portsmouth Harb
+ or). Check the National Weather Service water level forecast for Seavey 
+ Island (Portsmouth Harbor) before you go: https://water.noaa.gov/gauges/
+ seim1 . Map flooding with the Sea Level Rise app for Catch the King: htt
+ ps://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nh-PORT-20270608@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270608T012300
+DTEND;TZID=America/New_York:20270608T032300
+SUMMARY:King tide near Portsmouth (88% chance of flooding)
+DESCRIPTION:Predicted high tide 9.65 ft MLLW at 2:23 AM at NOAA tide stat
+ ion Portsmouth (8423745). Predicted only: no water level sensor here\, s
+ o the chance comes from the NOAA gauge at Seavey Island (Portsmouth Harb
+ or). Check the National Weather Service water level forecast for Seavey 
+ Island (Portsmouth Harbor) before you go: https://water.noaa.gov/gauges/
+ seim1 . Map flooding with the Sea Level Rise app for Catch the King: htt
+ ps://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nh-PORT-20270609@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270609T022000
+DTEND;TZID=America/New_York:20270609T042000
+SUMMARY:King tide near Portsmouth (69% chance of flooding)
+DESCRIPTION:Predicted high tide 9.38 ft MLLW at 3:20 AM at NOAA tide stat
+ ion Portsmouth (8423745). Predicted only: no water level sensor here\, s
+ o the chance comes from the NOAA gauge at Seavey Island (Portsmouth Harb
+ or). Check the National Weather Service water level forecast for Seavey 
+ Island (Portsmouth Harbor) before you go: https://water.noaa.gov/gauges/
+ seim1 . Map flooding with the Sea Level Rise app for Catch the King: htt
+ ps://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nh-PORT-20270702@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270702T213100
+DTEND;TZID=America/New_York:20270702T233100
+SUMMARY:King tide near Portsmouth (67% chance of flooding)
+DESCRIPTION:Predicted high tide 9.37 ft MLLW at 10:31 PM at NOAA tide sta
+ tion Portsmouth (8423745). Predicted only: no water level sensor here\, 
+ so the chance comes from the NOAA gauge at Seavey Island (Portsmouth Har
+ bor). Check the National Weather Service water level forecast for Seavey
+  Island (Portsmouth Harbor) before you go: https://water.noaa.gov/gauges
+ /seim1 . Map flooding with the Sea Level Rise app for Catch the King: ht
+ tps://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nh-PORT-20270703@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270703T222600
+DTEND;TZID=America/New_York:20270704T002600
+SUMMARY:King tide near Portsmouth (90% chance of flooding)
+DESCRIPTION:Predicted high tide 9.70 ft MLLW at 11:26 PM at NOAA tide sta
+ tion Portsmouth (8423745). Predicted only: no water level sensor here\, 
+ so the chance comes from the NOAA gauge at Seavey Island (Portsmouth Har
+ bor). Check the National Weather Service water level forecast for Seavey
+  Island (Portsmouth Harbor) before you go: https://water.noaa.gov/gauges
+ /seim1 . Map flooding with the Sea Level Rise app for Catch the King: ht
+ tps://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nh-PORT-20270705@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270704T232100
+DTEND;TZID=America/New_York:20270705T012100
+SUMMARY:King tide near Portsmouth (96% chance of flooding)
+DESCRIPTION:Predicted high tide 9.91 ft MLLW at 12:21 AM at NOAA tide sta
+ tion Portsmouth (8423745). Predicted only: no water level sensor here\, 
+ so the chance comes from the NOAA gauge at Seavey Island (Portsmouth Har
+ bor). Check the National Weather Service water level forecast for Seavey
+  Island (Portsmouth Harbor) before you go: https://water.noaa.gov/gauges
+ /seim1 . Map flooding with the Sea Level Rise app for Catch the King: ht
+ tps://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nh-PORT-20270706@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270706T001600
+DTEND;TZID=America/New_York:20270706T021600
+SUMMARY:King tide near Portsmouth (97% chance of flooding)
+DESCRIPTION:Predicted high tide 9.97 ft MLLW at 1:16 AM at NOAA tide stat
+ ion Portsmouth (8423745). Predicted only: no water level sensor here\, s
+ o the chance comes from the NOAA gauge at Seavey Island (Portsmouth Harb
+ or). Check the National Weather Service water level forecast for Seavey 
+ Island (Portsmouth Harbor) before you go: https://water.noaa.gov/gauges/
+ seim1 . Map flooding with the Sea Level Rise app for Catch the King: htt
+ ps://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nh-PORT-20270707@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270707T011100
+DTEND;TZID=America/New_York:20270707T031100
+SUMMARY:King tide near Portsmouth (95% chance of flooding)
+DESCRIPTION:Predicted high tide 9.83 ft MLLW at 2:11 AM at NOAA tide stat
+ ion Portsmouth (8423745). Predicted only: no water level sensor here\, s
+ o the chance comes from the NOAA gauge at Seavey Island (Portsmouth Harb
+ or). Check the National Weather Service water level forecast for Seavey 
+ Island (Portsmouth Harbor) before you go: https://water.noaa.gov/gauges/
+ seim1 . Map flooding with the Sea Level Rise app for Catch the King: htt
+ ps://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nh-PORT-20270708@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270708T020600
+DTEND;TZID=America/New_York:20270708T040600
+SUMMARY:King tide near Portsmouth (78% chance of flooding)
+DESCRIPTION:Predicted high tide 9.50 ft MLLW at 3:06 AM at NOAA tide stat
+ ion Portsmouth (8423745). Predicted only: no water level sensor here\, s
+ o the chance comes from the NOAA gauge at Seavey Island (Portsmouth Harb
+ or). Check the National Weather Service water level forecast for Seavey 
+ Island (Portsmouth Harbor) before you go: https://water.noaa.gov/gauges/
+ seim1 . Map flooding with the Sea Level Rise app for Catch the King: htt
+ ps://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nh-PORT-20270731@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270731T211300
+DTEND;TZID=America/New_York:20270731T231300
+SUMMARY:King tide near Portsmouth (69% chance of flooding)
+DESCRIPTION:Predicted high tide 9.39 ft MLLW at 10:13 PM at NOAA tide sta
+ tion Portsmouth (8423745). Predicted only: no water level sensor here\, 
+ so the chance comes from the NOAA gauge at Seavey Island (Portsmouth Har
+ bor). Check the National Weather Service water level forecast for Seavey
+  Island (Portsmouth Harbor) before you go: https://water.noaa.gov/gauges
+ /seim1 . Map flooding with the Sea Level Rise app for Catch the King: ht
+ tps://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nh-PORT-20270801@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270801T221100
+DTEND;TZID=America/New_York:20270802T001100
+SUMMARY:King tide near Portsmouth (92% chance of flooding)
+DESCRIPTION:Predicted high tide 9.73 ft MLLW at 11:11 PM at NOAA tide sta
+ tion Portsmouth (8423745). Predicted only: no water level sensor here\, 
+ so the chance comes from the NOAA gauge at Seavey Island (Portsmouth Har
+ bor). Check the National Weather Service water level forecast for Seavey
+  Island (Portsmouth Harbor) before you go: https://water.noaa.gov/gauges
+ /seim1 . Map flooding with the Sea Level Rise app for Catch the King: ht
+ tps://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nh-PORT-20270803@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270802T230700
+DTEND;TZID=America/New_York:20270803T010700
+SUMMARY:King tide near Portsmouth (97% chance of flooding)
+DESCRIPTION:Predicted high tide 9.94 ft MLLW at 12:07 AM at NOAA tide sta
+ tion Portsmouth (8423745). Predicted only: no water level sensor here\, 
+ so the chance comes from the NOAA gauge at Seavey Island (Portsmouth Har
+ bor). Check the National Weather Service water level forecast for Seavey
+  Island (Portsmouth Harbor) before you go: https://water.noaa.gov/gauges
+ /seim1 . Map flooding with the Sea Level Rise app for Catch the King: ht
+ tps://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nh-PORT-20270804@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270804T000200
+DTEND;TZID=America/New_York:20270804T020200
+SUMMARY:King tide near Portsmouth (97% chance of flooding)
+DESCRIPTION:Predicted high tide 9.96 ft MLLW at 1:02 AM at NOAA tide stat
+ ion Portsmouth (8423745). Predicted only: no water level sensor here\, s
+ o the chance comes from the NOAA gauge at Seavey Island (Portsmouth Harb
+ or). Check the National Weather Service water level forecast for Seavey 
+ Island (Portsmouth Harbor) before you go: https://water.noaa.gov/gauges/
+ seim1 . Map flooding with the Sea Level Rise app for Catch the King: htt
+ ps://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nh-PORT-20270805@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270805T005500
+DTEND;TZID=America/New_York:20270805T025500
+SUMMARY:King tide near Portsmouth (93% chance of flooding)
+DESCRIPTION:Predicted high tide 9.77 ft MLLW at 1:55 AM at NOAA tide stat
+ ion Portsmouth (8423745). Predicted only: no water level sensor here\, s
+ o the chance comes from the NOAA gauge at Seavey Island (Portsmouth Harb
+ or). Check the National Weather Service water level forecast for Seavey 
+ Island (Portsmouth Harbor) before you go: https://water.noaa.gov/gauges/
+ seim1 . Map flooding with the Sea Level Rise app for Catch the King: htt
+ ps://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nh-PORT-20270806@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270806T014800
+DTEND;TZID=America/New_York:20270806T034800
+SUMMARY:King tide near Portsmouth (67% chance of flooding)
+DESCRIPTION:Predicted high tide 9.37 ft MLLW at 2:48 AM at NOAA tide stat
+ ion Portsmouth (8423745). Predicted only: no water level sensor here\, s
+ o the chance comes from the NOAA gauge at Seavey Island (Portsmouth Harb
+ or). Check the National Weather Service water level forecast for Seavey 
+ Island (Portsmouth Harbor) before you go: https://water.noaa.gov/gauges/
+ seim1 . Map flooding with the Sea Level Rise app for Catch the King: htt
+ ps://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nh-PORT-20270829@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270829T210000
+DTEND;TZID=America/New_York:20270829T230000
+SUMMARY:King tide near Portsmouth (57% chance of flooding)
+DESCRIPTION:Predicted high tide 9.28 ft MLLW at 10:00 PM at NOAA tide sta
+ tion Portsmouth (8423745). Predicted only: no water level sensor here\, 
+ so the chance comes from the NOAA gauge at Seavey Island (Portsmouth Har
+ bor). Check the National Weather Service water level forecast for Seavey
+  Island (Portsmouth Harbor) before you go: https://water.noaa.gov/gauges
+ /seim1 . Map flooding with the Sea Level Rise app for Catch the King: ht
+ tps://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nh-PORT-20270830@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270830T215700
+DTEND;TZID=America/New_York:20270830T235700
+SUMMARY:King tide near Portsmouth (86% chance of flooding)
+DESCRIPTION:Predicted high tide 9.59 ft MLLW at 10:57 PM at NOAA tide sta
+ tion Portsmouth (8423745). Predicted only: no water level sensor here\, 
+ so the chance comes from the NOAA gauge at Seavey Island (Portsmouth Har
+ bor). Check the National Weather Service water level forecast for Seavey
+  Island (Portsmouth Harbor) before you go: https://water.noaa.gov/gauges
+ /seim1 . Map flooding with the Sea Level Rise app for Catch the King: ht
+ tps://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nh-PORT-20270831@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270831T225200
+DTEND;TZID=America/New_York:20270901T005200
+SUMMARY:King tide near Portsmouth (92% chance of flooding)
+DESCRIPTION:Predicted high tide 9.74 ft MLLW at 11:52 PM at NOAA tide sta
+ tion Portsmouth (8423745). Predicted only: no water level sensor here\, 
+ so the chance comes from the NOAA gauge at Seavey Island (Portsmouth Har
+ bor). Check the National Weather Service water level forecast for Seavey
+  Island (Portsmouth Harbor) before you go: https://water.noaa.gov/gauges
+ /seim1 . Map flooding with the Sea Level Rise app for Catch the King: ht
+ tps://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nh-PORT-20270901@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270901T112400
+DTEND;TZID=America/New_York:20270901T132400
+SUMMARY:Amplified tide near Portsmouth (46% chance of flooding)
+DESCRIPTION:Predicted high tide 9.19 ft MLLW at 12:24 PM at NOAA tide sta
+ tion Portsmouth (8423745). Predicted only: no water level sensor here\, 
+ so the chance comes from the NOAA gauge at Seavey Island (Portsmouth Har
+ bor). Check the National Weather Service water level forecast for Seavey
+  Island (Portsmouth Harbor) before you go: https://water.noaa.gov/gauges
+ /seim1 . Map flooding with the Sea Level Rise app for Catch the King: ht
+ tps://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nh-PORT-20270902@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270901T234500
+DTEND;TZID=America/New_York:20270902T014500
+SUMMARY:King tide near Portsmouth (90% chance of flooding)
+DESCRIPTION:Predicted high tide 9.70 ft MLLW at 12:45 AM at NOAA tide sta
+ tion Portsmouth (8423745). Predicted only: no water level sensor here\, 
+ so the chance comes from the NOAA gauge at Seavey Island (Portsmouth Har
+ bor). Check the National Weather Service water level forecast for Seavey
+  Island (Portsmouth Harbor) before you go: https://water.noaa.gov/gauges
+ /seim1 . Map flooding with the Sea Level Rise app for Catch the King: ht
+ tps://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nh-PORT-20270903@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270903T130000
+DTEND;TZID=America/New_York:20270903T150000
+SUMMARY:King tide near Portsmouth (75% chance of flooding)
+DESCRIPTION:Predicted high tide 9.45 ft MLLW at 2:00 PM at NOAA tide stat
+ ion Portsmouth (8423745). Predicted only: no water level sensor here\, s
+ o the chance comes from the NOAA gauge at Seavey Island (Portsmouth Harb
+ or). Check the National Weather Service water level forecast for Seavey 
+ Island (Portsmouth Harbor) before you go: https://water.noaa.gov/gauges/
+ seim1 . Map flooding with the Sea Level Rise app for Catch the King: htt
+ ps://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nh-PORT-20270904@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270904T134800
+DTEND;TZID=America/New_York:20270904T154800
+SUMMARY:King tide near Portsmouth (56% chance of flooding)
+DESCRIPTION:Predicted high tide 9.27 ft MLLW at 2:48 PM at NOAA tide stat
+ ion Portsmouth (8423745). Predicted only: no water level sensor here\, s
+ o the chance comes from the NOAA gauge at Seavey Island (Portsmouth Harb
+ or). Check the National Weather Service water level forecast for Seavey 
+ Island (Portsmouth Harbor) before you go: https://water.noaa.gov/gauges/
+ seim1 . Map flooding with the Sea Level Rise app for Catch the King: htt
+ ps://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nh-PORT-20270928@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270928T214400
+DTEND;TZID=America/New_York:20270928T234400
+SUMMARY:King tide near Portsmouth (52% chance of flooding)
+DESCRIPTION:Predicted high tide 9.24 ft MLLW at 10:44 PM at NOAA tide sta
+ tion Portsmouth (8423745). Predicted only: no water level sensor here\, 
+ so the chance comes from the NOAA gauge at Seavey Island (Portsmouth Har
+ bor). Check the National Weather Service water level forecast for Seavey
+  Island (Portsmouth Harbor) before you go: https://water.noaa.gov/gauges
+ /seim1 . Map flooding with the Sea Level Rise app for Catch the King: ht
+ tps://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nh-PORT-20270929@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270929T223700
+DTEND;TZID=America/New_York:20270930T003700
+SUMMARY:King tide near Portsmouth (60% chance of flooding)
+DESCRIPTION:Predicted high tide 9.31 ft MLLW at 11:37 PM at NOAA tide sta
+ tion Portsmouth (8423745). Predicted only: no water level sensor here\, 
+ so the chance comes from the NOAA gauge at Seavey Island (Portsmouth Har
+ bor). Check the National Weather Service water level forecast for Seavey
+  Island (Portsmouth Harbor) before you go: https://water.noaa.gov/gauges
+ /seim1 . Map flooding with the Sea Level Rise app for Catch the King: ht
+ tps://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nh-PORT-20270930@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270930T105900
+DTEND;TZID=America/New_York:20270930T125900
+SUMMARY:King tide near Portsmouth (75% chance of flooding)
+DESCRIPTION:Predicted high tide 9.45 ft MLLW at 11:59 AM at NOAA tide sta
+ tion Portsmouth (8423745). Predicted only: no water level sensor here\, 
+ so the chance comes from the NOAA gauge at Seavey Island (Portsmouth Har
+ bor). Check the National Weather Service water level forecast for Seavey
+  Island (Portsmouth Harbor) before you go: https://water.noaa.gov/gauges
+ /seim1 . Map flooding with the Sea Level Rise app for Catch the King: ht
+ tps://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nh-PORT-20271001@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271001T114600
+DTEND;TZID=America/New_York:20271001T134600
+SUMMARY:King tide near Portsmouth (82% chance of flooding)
+DESCRIPTION:Predicted high tide 9.56 ft MLLW at 12:46 PM at NOAA tide sta
+ tion Portsmouth (8423745). Predicted only: no water level sensor here\, 
+ so the chance comes from the NOAA gauge at Seavey Island (Portsmouth Har
+ bor). Check the National Weather Service water level forecast for Seavey
+  Island (Portsmouth Harbor) before you go: https://water.noaa.gov/gauges
+ /seim1 . Map flooding with the Sea Level Rise app for Catch the King: ht
+ tps://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nh-PORT-20271002@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271002T123200
+DTEND;TZID=America/New_York:20271002T143200
+SUMMARY:King tide near Portsmouth (75% chance of flooding)
+DESCRIPTION:Predicted high tide 9.45 ft MLLW at 1:32 PM at NOAA tide stat
+ ion Portsmouth (8423745). Predicted only: no water level sensor here\, s
+ o the chance comes from the NOAA gauge at Seavey Island (Portsmouth Harb
+ or). Check the National Weather Service water level forecast for Seavey 
+ Island (Portsmouth Harbor) before you go: https://water.noaa.gov/gauges/
+ seim1 . Map flooding with the Sea Level Rise app for Catch the King: htt
+ ps://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nh-PORT-20271003@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271003T131700
+DTEND;TZID=America/New_York:20271003T151700
+SUMMARY:Amplified tide near Portsmouth (45% chance of flooding)
+DESCRIPTION:Predicted high tide 9.17 ft MLLW at 2:17 PM at NOAA tide stat
+ ion Portsmouth (8423745). Predicted only: no water level sensor here\, s
+ o the chance comes from the NOAA gauge at Seavey Island (Portsmouth Harb
+ or). Check the National Weather Service water level forecast for Seavey 
+ Island (Portsmouth Harbor) before you go: https://water.noaa.gov/gauges/
+ seim1 . Map flooding with the Sea Level Rise app for Catch the King: htt
+ ps://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nh-PORT-20271028@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271028T095000
+DTEND;TZID=America/New_York:20271028T115000
+SUMMARY:King tide near Portsmouth (57% chance of flooding)
+DESCRIPTION:Predicted high tide 9.28 ft MLLW at 10:50 AM at NOAA tide sta
+ tion Portsmouth (8423745). Predicted only: no water level sensor here\, 
+ so the chance comes from the NOAA gauge at Seavey Island (Portsmouth Har
+ bor). Check the National Weather Service water level forecast for Seavey
+  Island (Portsmouth Harbor) before you go: https://water.noaa.gov/gauges
+ /seim1 . Map flooding with the Sea Level Rise app for Catch the King: ht
+ tps://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nh-PORT-20271029@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271029T103700
+DTEND;TZID=America/New_York:20271029T123700
+SUMMARY:King tide near Portsmouth (73% chance of flooding)
+DESCRIPTION:Predicted high tide 9.44 ft MLLW at 11:37 AM at NOAA tide sta
+ tion Portsmouth (8423745). Predicted only: no water level sensor here\, 
+ so the chance comes from the NOAA gauge at Seavey Island (Portsmouth Har
+ bor). Check the National Weather Service water level forecast for Seavey
+  Island (Portsmouth Harbor) before you go: https://water.noaa.gov/gauges
+ /seim1 . Map flooding with the Sea Level Rise app for Catch the King: ht
+ tps://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nh-PORT-20271030@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271030T112200
+DTEND;TZID=America/New_York:20271030T132200
+SUMMARY:King tide near Portsmouth (72% chance of flooding)
+DESCRIPTION:Predicted high tide 9.42 ft MLLW at 12:22 PM at NOAA tide sta
+ tion Portsmouth (8423745). Predicted only: no water level sensor here\, 
+ so the chance comes from the NOAA gauge at Seavey Island (Portsmouth Har
+ bor). Check the National Weather Service water level forecast for Seavey
+  Island (Portsmouth Harbor) before you go: https://water.noaa.gov/gauges
+ /seim1 . Map flooding with the Sea Level Rise app for Catch the King: ht
+ tps://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nh-PORT-20271031@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271031T120600
+DTEND;TZID=America/New_York:20271031T140600
+SUMMARY:King tide near Portsmouth (54% chance of flooding)
+DESCRIPTION:Predicted high tide 9.25 ft MLLW at 1:06 PM at NOAA tide stat
+ ion Portsmouth (8423745). Predicted only: no water level sensor here\, s
+ o the chance comes from the NOAA gauge at Seavey Island (Portsmouth Harb
+ or). Check the National Weather Service water level forecast for Seavey 
+ Island (Portsmouth Harbor) before you go: https://water.noaa.gov/gauges/
+ seim1 . Map flooding with the Sea Level Rise app for Catch the King: htt
+ ps://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nh-PORT-20271115@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271115T103300
+DTEND;TZID=America/New_York:20271115T123300
+SUMMARY:Amplified tide near Portsmouth (40% chance of flooding)
+DESCRIPTION:Predicted high tide 9.13 ft MLLW at 11:33 AM at NOAA tide sta
+ tion Portsmouth (8423745). Predicted only: no water level sensor here\, 
+ so the chance comes from the NOAA gauge at Seavey Island (Portsmouth Har
+ bor). Check the National Weather Service water level forecast for Seavey
+  Island (Portsmouth Harbor) before you go: https://water.noaa.gov/gauges
+ /seim1 . Map flooding with the Sea Level Rise app for Catch the King: ht
+ tps://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nh-PORT-20271116@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271116T111800
+DTEND;TZID=America/New_York:20271116T131800
+SUMMARY:King tide near Portsmouth (47% chance of flooding)
+DESCRIPTION:Predicted high tide 9.20 ft MLLW at 12:18 PM at NOAA tide sta
+ tion Portsmouth (8423745). Predicted only: no water level sensor here\, 
+ so the chance comes from the NOAA gauge at Seavey Island (Portsmouth Har
+ bor). Check the National Weather Service water level forecast for Seavey
+  Island (Portsmouth Harbor) before you go: https://water.noaa.gov/gauges
+ /seim1 . Map flooding with the Sea Level Rise app for Catch the King: ht
+ tps://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nh-PORT-20271117@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271117T120600
+DTEND;TZID=America/New_York:20271117T140600
+SUMMARY:Amplified tide near Portsmouth (43% chance of flooding)
+DESCRIPTION:Predicted high tide 9.16 ft MLLW at 1:06 PM at NOAA tide stat
+ ion Portsmouth (8423745). Predicted only: no water level sensor here\, s
+ o the chance comes from the NOAA gauge at Seavey Island (Portsmouth Harb
+ or). Check the National Weather Service water level forecast for Seavey 
+ Island (Portsmouth Harbor) before you go: https://water.noaa.gov/gauges/
+ seim1 . Map flooding with the Sea Level Rise app for Catch the King: htt
+ ps://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nh-PORT-20271126@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271126T083100
+DTEND;TZID=America/New_York:20271126T103100
+SUMMARY:Amplified tide near Portsmouth (36% chance of flooding)
+DESCRIPTION:Predicted high tide 9.10 ft MLLW at 9:31 AM at NOAA tide stat
+ ion Portsmouth (8423745). Predicted only: no water level sensor here\, s
+ o the chance comes from the NOAA gauge at Seavey Island (Portsmouth Harb
+ or). Check the National Weather Service water level forecast for Seavey 
+ Island (Portsmouth Harbor) before you go: https://water.noaa.gov/gauges/
+ seim1 . Map flooding with the Sea Level Rise app for Catch the King: htt
+ ps://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nh-PORT-20271127@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271127T091800
+DTEND;TZID=America/New_York:20271127T111800
+SUMMARY:Amplified tide near Portsmouth (42% chance of flooding)
+DESCRIPTION:Predicted high tide 9.15 ft MLLW at 10:18 AM at NOAA tide sta
+ tion Portsmouth (8423745). Predicted only: no water level sensor here\, 
+ so the chance comes from the NOAA gauge at Seavey Island (Portsmouth Har
+ bor). Check the National Weather Service water level forecast for Seavey
+  Island (Portsmouth Harbor) before you go: https://water.noaa.gov/gauges
+ /seim1 . Map flooding with the Sea Level Rise app for Catch the King: ht
+ tps://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nh-PORT-20271128@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271128T100300
+DTEND;TZID=America/New_York:20271128T120300
+SUMMARY:Amplified tide near Portsmouth (35% chance of flooding)
+DESCRIPTION:Predicted high tide 9.08 ft MLLW at 11:03 AM at NOAA tide sta
+ tion Portsmouth (8423745). Predicted only: no water level sensor here\, 
+ so the chance comes from the NOAA gauge at Seavey Island (Portsmouth Har
+ bor). Check the National Weather Service water level forecast for Seavey
+  Island (Portsmouth Harbor) before you go: https://water.noaa.gov/gauges
+ /seim1 . Map flooding with the Sea Level Rise app for Catch the King: ht
+ tps://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nh-PORT-20271213@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271213T092500
+DTEND;TZID=America/New_York:20271213T112500
+SUMMARY:Amplified tide near Portsmouth (43% chance of flooding)
+DESCRIPTION:Predicted high tide 9.16 ft MLLW at 10:25 AM at NOAA tide sta
+ tion Portsmouth (8423745). Predicted only: no water level sensor here\, 
+ so the chance comes from the NOAA gauge at Seavey Island (Portsmouth Har
+ bor). Check the National Weather Service water level forecast for Seavey
+  Island (Portsmouth Harbor) before you go: https://water.noaa.gov/gauges
+ /seim1 . Map flooding with the Sea Level Rise app for Catch the King: ht
+ tps://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nh-PORT-20271214@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271214T101300
+DTEND;TZID=America/New_York:20271214T121300
+SUMMARY:King tide near Portsmouth (71% chance of flooding)
+DESCRIPTION:Predicted high tide 9.40 ft MLLW at 11:13 AM at NOAA tide sta
+ tion Portsmouth (8423745). Predicted only: no water level sensor here\, 
+ so the chance comes from the NOAA gauge at Seavey Island (Portsmouth Har
+ bor). Check the National Weather Service water level forecast for Seavey
+  Island (Portsmouth Harbor) before you go: https://water.noaa.gov/gauges
+ /seim1 . Map flooding with the Sea Level Rise app for Catch the King: ht
+ tps://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nh-PORT-20271215@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271215T110300
+DTEND;TZID=America/New_York:20271215T130300
+SUMMARY:King tide near Portsmouth (81% chance of flooding)
+DESCRIPTION:Predicted high tide 9.53 ft MLLW at 12:03 PM at NOAA tide sta
+ tion Portsmouth (8423745). Predicted only: no water level sensor here\, 
+ so the chance comes from the NOAA gauge at Seavey Island (Portsmouth Har
+ bor). Check the National Weather Service water level forecast for Seavey
+  Island (Portsmouth Harbor) before you go: https://water.noaa.gov/gauges
+ /seim1 . Map flooding with the Sea Level Rise app for Catch the King: ht
+ tps://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nh-PORT-20271216@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271216T115400
+DTEND;TZID=America/New_York:20271216T135400
+SUMMARY:King tide near Portsmouth (78% chance of flooding)
+DESCRIPTION:Predicted high tide 9.50 ft MLLW at 12:54 PM at NOAA tide sta
+ tion Portsmouth (8423745). Predicted only: no water level sensor here\, 
+ so the chance comes from the NOAA gauge at Seavey Island (Portsmouth Har
+ bor). Check the National Weather Service water level forecast for Seavey
+  Island (Portsmouth Harbor) before you go: https://water.noaa.gov/gauges
+ /seim1 . Map flooding with the Sea Level Rise app for Catch the King: ht
+ tps://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nh-PORT-20271217@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271217T124700
+DTEND;TZID=America/New_York:20271217T144700
+SUMMARY:King tide near Portsmouth (60% chance of flooding)
+DESCRIPTION:Predicted high tide 9.30 ft MLLW at 1:47 PM at NOAA tide stat
+ ion Portsmouth (8423745). Predicted only: no water level sensor here\, s
+ o the chance comes from the NOAA gauge at Seavey Island (Portsmouth Harb
+ or). Check the National Weather Service water level forecast for Seavey 
+ Island (Portsmouth Harbor) before you go: https://water.noaa.gov/gauges/
+ seim1 . Map flooding with the Sea Level Rise app for Catch the King: htt
+ ps://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR
