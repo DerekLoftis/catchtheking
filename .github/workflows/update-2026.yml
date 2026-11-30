@@ -30,6 +30,8 @@ jobs:
       - run: pip install numpy pandas
       - name: Fetch yesterday's data and grade
         run: python src/2026/live/update.py ${{ inputs.force && '--force' || '' }}
+      - name: Rebuild the VA page with prediction-only stations and CTK marks
+        run: python src/2026/stations/build_data.py
       - name: Check the site
         run: python tools/check_site.py
       - name: Commit updated grades

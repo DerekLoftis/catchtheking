@@ -76,13 +76,11 @@ rep('" Regions go to the nearest gauge along the water. Tap a gauge to open its 
 # selector: gauges first, then prediction-only stations, within each region
 rep("sel.innerHTML=regs.map(rg=>'<optgroup label=\"'+rg+'\">'+D.gauges.filter(g=>g.region==rg).map(g=>'<option value=\"'+g.id+'\">'+g.name+'</option>').join(\"\")+'</optgroup>').join(\"\");",
     "sel.innerHTML=regs.map(rg=>'<optgroup label=\"'+rg+'\">'+D.gauges.filter(g=>g.region==rg).map(g=>'<option value=\"'+g.id+'\">'+g.name+(g.kind==\"pred\"?\" (Predicted Only)\":\"\")+'</option>').join(\"\")+'</optgroup>').join(\"\");")
-rep("'</b></span><span>Last update '","'</b></span><span>Snapshot built '")
-rep("ET</span><span>Updates daily at 12:30 pm ET</span>';","ET</span><span>Test page: does not update daily (the <a href=\"../va/\">12-gauge page</a> does)</span>';")
 rep('localStorage.setItem("ctk26"+STATE,','localStorage.setItem("ctk26st"+STATE,'); rep('localStorage.getItem("ctk26"+STATE)','localStorage.getItem("ctk26st"+STATE)')
 rep("\"<b>Dynamic</b>: each gauge gets its own shading",
     "\"<b>Prediction-only stations</b>: "+str(npred)+" NOAA tide prediction stations in Virginia whose high tides come at least 30 minutes earlier or later, or run at least 0.4 ft higher or lower, than at the nearest gauge along the water (top 10% of 2026 high tides), keeping one where several are near copies and leaving out lighthouses. Each carries its gauge's flood level and King and Amplified heights through a line fit of its high tides to the gauge's, and borrows the gauge's measured surge, wind, rain and Gulf Stream, so its grades are estimates. \"+\"<b>Dynamic</b>: each gauge gets its own shading")
 rep('D.gauges.filter(g=>g.level_source!="NWS action")','D.gauges.filter(g=>g.kind!="pred"&&g.level_source!="NWS action")')
-rep('The page updates every day at 12:30 pm Eastern and grades the day before.','This test page is a snapshot graded through '+C['graded_through']+'; the 12-gauge page updates every day at 12:30 pm Eastern. Prediction-only stations use NOAA high and low tide predictions; their 30-minute curves are the gauge\'s, shifted and rescaled, so treat them as a sketch.')
+rep('The page updates every day at 12:30 pm Eastern and grades the day before.','The page updates every day at 12:30 pm Eastern and grades the day before; the Catch the King mark scores cover fall 2026 and change only when the mark analysis is rerun. Prediction-only stations use NOAA high and low tide predictions; their 30-minute curves are the gauge\'s, shifted and rescaled, so treat them as a sketch.')
 # analysis card
 def pct(x): return '—' if x!=x else f'{x:.0f}%'
 def row(r,lab): return f"<tr><td>{lab}</td><td>{r['days']}</td><td>{pct(r['right_pct'])}</td><td>{r['hits']}</td><td>{r['misses']}</td><td>{r['false_alarms']}</td><td>{r['correct_neg']}</td><td>{pct(r['shaded_pct'])}</td><td>{pct(r['hw_pct'])}</td></tr>"
@@ -100,7 +98,7 @@ tb+=row(sn['sensor, all days'],'Sensor, every day Sept 1–Nov 28')+row(sn['sens
 X=A['crosscheck']; xd=sum(r['days'] for r in X); xa=sum(r['agree'] for r in X); so=sum(r['sensor_only'] for r in X); mo=sum(r['marks_only'] for r in X)
 B=A['borrowed_vs_sensor']
 brow=''.join(f"<tr><td>{html.escape(b['name'])}</td><td>{html.escape(b['sensor_name'])}</td><td>{b['km']}</td><td>{b['bias_ft']:+.2f}</td><td>{b['r']:.2f}</td><td>{b['flag_agree_pct']:.0f}%</td></tr>" for b in B)
-card=f'''<div class="card" style="margin-top:20px">
+card=f'''<div class="card" style="margin-top:20px" id="marksCard">
   <h2>How the Original 2026 Calendar Did Where Volunteers Mapped</h2>
   <p class="note">Fall 2026 (Sept 1 to Nov 28): the Wet Run, both full moon events, Catch the King weekend and the Fall Storm Tides. A station-day counts as observed when 10 or more Catch the King high water marks, within 2 hours of that station's predicted high tide, fall nearest to it along the water. Each mark's water level is the 2016 USGS CoNED 1 m topobathymetric DEM elevation at the mark; marks below the station's mean sea level or more than 4 ft above its mean higher high water are dropped. The day reached the flood level when the median mark did. Graded against the original statewide calendar and each station's flood level.</p>
   <div class="tablewrap"><table class="mtab">{hdr}<tbody>{tb}</tbody></table></div>
@@ -109,7 +107,6 @@ card=f'''<div class="card" style="margin-top:20px">
   <h4>Borrowed Gauge Water vs a Nearby Sensor</h4>
   <div class="tablewrap"><table class="mtab"><thead><tr><th>Prediction-only station</th><th>Sensor</th><th>km</th><th>Bias (ft)</th><th>Correlation</th><th>Same flood call</th></tr></thead><tbody>{brow}</tbody></table></div>
   <p class="note">Where a Tidewatch sensor sits within 6 km, the estimated daily high (prediction here plus the gauge's measured surge) is compared with the sensor's measured high over Sept 1–Nov 28. Datum ties at prediction-only stations are approximate.</p>
-</div>
-<div class="cols">'''
-rep('<div class="cols">',card)
+</div>'''
+rep('<div class="legend" id="legend"></div>\n  </div>','<div class="legend" id="legend"></div>\n'+card+'\n  </div>')
 (ROOT/'2026/va-stations/index.html').write_text(T,encoding='utf-8'); print('wrote 2026/va-stations/index.html',len(T))
