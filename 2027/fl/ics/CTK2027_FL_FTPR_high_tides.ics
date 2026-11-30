@@ -1,0 +1,1082 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//VIMS CCRM//Florida Tidal Flooding Calendar 2027//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:2027 high tides (FL) - Fort Pierce Inlet (Binney Dock)
+X-WR-TIMEZONE:America/New_York
+REFRESH-INTERVAL;VALUE=DURATION:P7D
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:ctk2027-fl-FTPR-20270120@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270120T051800
+DTEND;TZID=America/New_York:20270120T071800
+SUMMARY:Amplified tide near Fort Pierce Inlet (Binney Dock) (50% chance o
+ f flooding)
+DESCRIPTION:Predicted high tide 2.69 ft MLLW at 6:18 AM at NOAA tide stat
+ ion Fort Pierce Inlet (Binney Dock) (8722213). Predicted only: no water 
+ level sensor here\, so the chance comes from the NOAA gauge at Lake Wort
+ h Pier. Check the National Weather Service water level forecast for Lake
+  Worth Pier before you go: https://water.noaa.gov/gauges/lkwf1 . Map flo
+ oding with the Sea Level Rise app for Catch the King: https://www.vims.e
+ du/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-FTPR-20270121@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270121T061000
+DTEND;TZID=America/New_York:20270121T081000
+SUMMARY:King tide near Fort Pierce Inlet (Binney Dock) (69% chance of flo
+ oding)
+DESCRIPTION:Predicted high tide 2.77 ft MLLW at 7:10 AM at NOAA tide stat
+ ion Fort Pierce Inlet (Binney Dock) (8722213). Predicted only: no water 
+ level sensor here\, so the chance comes from the NOAA gauge at Lake Wort
+ h Pier. Check the National Weather Service water level forecast for Lake
+  Worth Pier before you go: https://water.noaa.gov/gauges/lkwf1 . Map flo
+ oding with the Sea Level Rise app for Catch the King: https://www.vims.e
+ du/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-FTPR-20270122@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270122T065900
+DTEND;TZID=America/New_York:20270122T085900
+SUMMARY:King tide near Fort Pierce Inlet (Binney Dock) (77% chance of flo
+ oding)
+DESCRIPTION:Predicted high tide 2.80 ft MLLW at 7:59 AM at NOAA tide stat
+ ion Fort Pierce Inlet (Binney Dock) (8722213). Predicted only: no water 
+ level sensor here\, so the chance comes from the NOAA gauge at Lake Wort
+ h Pier. Check the National Weather Service water level forecast for Lake
+  Worth Pier before you go: https://water.noaa.gov/gauges/lkwf1 . Map flo
+ oding with the Sea Level Rise app for Catch the King: https://www.vims.e
+ du/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-FTPR-20270123@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270123T074600
+DTEND;TZID=America/New_York:20270123T094600
+SUMMARY:King tide near Fort Pierce Inlet (Binney Dock) (69% chance of flo
+ oding)
+DESCRIPTION:Predicted high tide 2.77 ft MLLW at 8:46 AM at NOAA tide stat
+ ion Fort Pierce Inlet (Binney Dock) (8722213). Predicted only: no water 
+ level sensor here\, so the chance comes from the NOAA gauge at Lake Wort
+ h Pier. Check the National Weather Service water level forecast for Lake
+  Worth Pier before you go: https://water.noaa.gov/gauges/lkwf1 . Map flo
+ oding with the Sea Level Rise app for Catch the King: https://www.vims.e
+ du/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-FTPR-20270124@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270124T083300
+DTEND;TZID=America/New_York:20270124T103300
+SUMMARY:Amplified tide near Fort Pierce Inlet (Binney Dock) (49% chance o
+ f flooding)
+DESCRIPTION:Predicted high tide 2.69 ft MLLW at 9:33 AM at NOAA tide stat
+ ion Fort Pierce Inlet (Binney Dock) (8722213). Predicted only: no water 
+ level sensor here\, so the chance comes from the NOAA gauge at Lake Wort
+ h Pier. Check the National Weather Service water level forecast for Lake
+  Worth Pier before you go: https://water.noaa.gov/gauges/lkwf1 . Map flo
+ oding with the Sea Level Rise app for Catch the King: https://www.vims.e
+ du/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-FTPR-20270218@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270218T050100
+DTEND;TZID=America/New_York:20270218T070100
+SUMMARY:Amplified tide near Fort Pierce Inlet (Binney Dock) (34% chance o
+ f flooding)
+DESCRIPTION:Predicted high tide 2.61 ft MLLW at 6:01 AM at NOAA tide stat
+ ion Fort Pierce Inlet (Binney Dock) (8722213). Predicted only: no water 
+ level sensor here\, so the chance comes from the NOAA gauge at Lake Wort
+ h Pier. Check the National Weather Service water level forecast for Lake
+  Worth Pier before you go: https://water.noaa.gov/gauges/lkwf1 . Map flo
+ oding with the Sea Level Rise app for Catch the King: https://www.vims.e
+ du/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-FTPR-20270219@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270219T055400
+DTEND;TZID=America/New_York:20270219T075400
+SUMMARY:Amplified tide near Fort Pierce Inlet (Binney Dock) (42% chance o
+ f flooding)
+DESCRIPTION:Predicted high tide 2.66 ft MLLW at 6:54 AM at NOAA tide stat
+ ion Fort Pierce Inlet (Binney Dock) (8722213). Predicted only: no water 
+ level sensor here\, so the chance comes from the NOAA gauge at Lake Wort
+ h Pier. Check the National Weather Service water level forecast for Lake
+  Worth Pier before you go: https://water.noaa.gov/gauges/lkwf1 . Map flo
+ oding with the Sea Level Rise app for Catch the King: https://www.vims.e
+ du/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-FTPR-20270220@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270220T064100
+DTEND;TZID=America/New_York:20270220T084100
+SUMMARY:Amplified tide near Fort Pierce Inlet (Binney Dock) (43% chance o
+ f flooding)
+DESCRIPTION:Predicted high tide 2.66 ft MLLW at 7:41 AM at NOAA tide stat
+ ion Fort Pierce Inlet (Binney Dock) (8722213). Predicted only: no water 
+ level sensor here\, so the chance comes from the NOAA gauge at Lake Wort
+ h Pier. Check the National Weather Service water level forecast for Lake
+  Worth Pier before you go: https://water.noaa.gov/gauges/lkwf1 . Map flo
+ oding with the Sea Level Rise app for Catch the King: https://www.vims.e
+ du/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-FTPR-20270221@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270221T072500
+DTEND;TZID=America/New_York:20270221T092500
+SUMMARY:Amplified tide near Fort Pierce Inlet (Binney Dock) (35% chance o
+ f flooding)
+DESCRIPTION:Predicted high tide 2.61 ft MLLW at 8:25 AM at NOAA tide stat
+ ion Fort Pierce Inlet (Binney Dock) (8722213). Predicted only: no water 
+ level sensor here\, so the chance comes from the NOAA gauge at Lake Wort
+ h Pier. Check the National Weather Service water level forecast for Lake
+  Worth Pier before you go: https://water.noaa.gov/gauges/lkwf1 . Map flo
+ oding with the Sea Level Rise app for Catch the King: https://www.vims.e
+ du/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-FTPR-20270321@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270321T071900
+DTEND;TZID=America/New_York:20270321T091900
+SUMMARY:Highest tides of the month near Fort Pierce Inlet (Binney Dock) (
+ 30% chance of flooding)
+DESCRIPTION:Predicted high tide 2.46 ft MLLW at 8:19 AM at NOAA tide stat
+ ion Fort Pierce Inlet (Binney Dock) (8722213). Predicted only: no water 
+ level sensor here\, so the chance comes from the NOAA gauge at Lake Wort
+ h Pier. Check the National Weather Service water level forecast for Lake
+  Worth Pier before you go: https://water.noaa.gov/gauges/lkwf1 . Map flo
+ oding with the Sea Level Rise app for Catch the King: https://www.vims.e
+ du/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-FTPR-20270322@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270322T203000
+DTEND;TZID=America/New_York:20270322T223000
+SUMMARY:Amplified tide near Fort Pierce Inlet (Binney Dock) (40% chance o
+ f flooding)
+DESCRIPTION:Predicted high tide 2.64 ft MLLW at 9:30 PM at NOAA tide stat
+ ion Fort Pierce Inlet (Binney Dock) (8722213). Predicted only: no water 
+ level sensor here\, so the chance comes from the NOAA gauge at Lake Wort
+ h Pier. Check the National Weather Service water level forecast for Lake
+  Worth Pier before you go: https://water.noaa.gov/gauges/lkwf1 . Map flo
+ oding with the Sea Level Rise app for Catch the King: https://www.vims.e
+ du/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-FTPR-20270323@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270323T211700
+DTEND;TZID=America/New_York:20270323T231700
+SUMMARY:Amplified tide near Fort Pierce Inlet (Binney Dock) (39% chance o
+ f flooding)
+DESCRIPTION:Predicted high tide 2.63 ft MLLW at 10:17 PM at NOAA tide sta
+ tion Fort Pierce Inlet (Binney Dock) (8722213). Predicted only: no water
+  level sensor here\, so the chance comes from the NOAA gauge at Lake Wor
+ th Pier. Check the National Weather Service water level forecast for Lak
+ e Worth Pier before you go: https://water.noaa.gov/gauges/lkwf1 . Map fl
+ ooding with the Sea Level Rise app for Catch the King: https://www.vims.
+ edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-FTPR-20270419@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270419T193000
+DTEND;TZID=America/New_York:20270419T213000
+SUMMARY:Amplified tide near Fort Pierce Inlet (Binney Dock) (42% chance o
+ f flooding)
+DESCRIPTION:Predicted high tide 2.66 ft MLLW at 8:30 PM at NOAA tide stat
+ ion Fort Pierce Inlet (Binney Dock) (8722213). Predicted only: no water 
+ level sensor here\, so the chance comes from the NOAA gauge at Lake Wort
+ h Pier. Check the National Weather Service water level forecast for Lake
+  Worth Pier before you go: https://water.noaa.gov/gauges/lkwf1 . Map flo
+ oding with the Sea Level Rise app for Catch the King: https://www.vims.e
+ du/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-FTPR-20270420@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270420T201400
+DTEND;TZID=America/New_York:20270420T221400
+SUMMARY:Amplified tide near Fort Pierce Inlet (Binney Dock) (43% chance o
+ f flooding)
+DESCRIPTION:Predicted high tide 2.67 ft MLLW at 9:14 PM at NOAA tide stat
+ ion Fort Pierce Inlet (Binney Dock) (8722213). Predicted only: no water 
+ level sensor here\, so the chance comes from the NOAA gauge at Lake Wort
+ h Pier. Check the National Weather Service water level forecast for Lake
+  Worth Pier before you go: https://water.noaa.gov/gauges/lkwf1 . Map flo
+ oding with the Sea Level Rise app for Catch the King: https://www.vims.e
+ du/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-FTPR-20270421@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270421T205700
+DTEND;TZID=America/New_York:20270421T225700
+SUMMARY:Amplified tide near Fort Pierce Inlet (Binney Dock) (37% chance o
+ f flooding)
+DESCRIPTION:Predicted high tide 2.62 ft MLLW at 9:57 PM at NOAA tide stat
+ ion Fort Pierce Inlet (Binney Dock) (8722213). Predicted only: no water 
+ level sensor here\, so the chance comes from the NOAA gauge at Lake Wort
+ h Pier. Check the National Weather Service water level forecast for Lake
+  Worth Pier before you go: https://water.noaa.gov/gauges/lkwf1 . Map flo
+ oding with the Sea Level Rise app for Catch the King: https://www.vims.e
+ du/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-FTPR-20270506@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270506T201800
+DTEND;TZID=America/New_York:20270506T221800
+SUMMARY:Amplified tide near Fort Pierce Inlet (Binney Dock) (45% chance o
+ f flooding)
+DESCRIPTION:Predicted high tide 2.67 ft MLLW at 9:18 PM at NOAA tide stat
+ ion Fort Pierce Inlet (Binney Dock) (8722213). Predicted only: no water 
+ level sensor here\, so the chance comes from the NOAA gauge at Lake Wort
+ h Pier. Check the National Weather Service water level forecast for Lake
+  Worth Pier before you go: https://water.noaa.gov/gauges/lkwf1 . Map flo
+ oding with the Sea Level Rise app for Catch the King: https://www.vims.e
+ du/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-FTPR-20270507@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270507T210400
+DTEND;TZID=America/New_York:20270507T230400
+SUMMARY:King tide near Fort Pierce Inlet (Binney Dock) (52% chance of flo
+ oding)
+DESCRIPTION:Predicted high tide 2.70 ft MLLW at 10:04 PM at NOAA tide sta
+ tion Fort Pierce Inlet (Binney Dock) (8722213). Predicted only: no water
+  level sensor here\, so the chance comes from the NOAA gauge at Lake Wor
+ th Pier. Check the National Weather Service water level forecast for Lak
+ e Worth Pier before you go: https://water.noaa.gov/gauges/lkwf1 . Map fl
+ ooding with the Sea Level Rise app for Catch the King: https://www.vims.
+ edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-FTPR-20270508@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270508T215400
+DTEND;TZID=America/New_York:20270508T235400
+SUMMARY:Amplified tide near Fort Pierce Inlet (Binney Dock) (51% chance o
+ f flooding)
+DESCRIPTION:Predicted high tide 2.70 ft MLLW at 10:54 PM at NOAA tide sta
+ tion Fort Pierce Inlet (Binney Dock) (8722213). Predicted only: no water
+  level sensor here\, so the chance comes from the NOAA gauge at Lake Wor
+ th Pier. Check the National Weather Service water level forecast for Lak
+ e Worth Pier before you go: https://water.noaa.gov/gauges/lkwf1 . Map fl
+ ooding with the Sea Level Rise app for Catch the King: https://www.vims.
+ edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-FTPR-20270509@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270509T224800
+DTEND;TZID=America/New_York:20270510T004800
+SUMMARY:Amplified tide near Fort Pierce Inlet (Binney Dock) (42% chance o
+ f flooding)
+DESCRIPTION:Predicted high tide 2.66 ft MLLW at 11:48 PM at NOAA tide sta
+ tion Fort Pierce Inlet (Binney Dock) (8722213). Predicted only: no water
+  level sensor here\, so the chance comes from the NOAA gauge at Lake Wor
+ th Pier. Check the National Weather Service water level forecast for Lak
+ e Worth Pier before you go: https://water.noaa.gov/gauges/lkwf1 . Map fl
+ ooding with the Sea Level Rise app for Catch the King: https://www.vims.
+ edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-FTPR-20270517@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270517T182700
+DTEND;TZID=America/New_York:20270517T202700
+SUMMARY:Amplified tide near Fort Pierce Inlet (Binney Dock) (36% chance o
+ f flooding)
+DESCRIPTION:Predicted high tide 2.62 ft MLLW at 7:27 PM at NOAA tide stat
+ ion Fort Pierce Inlet (Binney Dock) (8722213). Predicted only: no water 
+ level sensor here\, so the chance comes from the NOAA gauge at Lake Wort
+ h Pier. Check the National Weather Service water level forecast for Lake
+  Worth Pier before you go: https://water.noaa.gov/gauges/lkwf1 . Map flo
+ oding with the Sea Level Rise app for Catch the King: https://www.vims.e
+ du/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-FTPR-20270518@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270518T191400
+DTEND;TZID=America/New_York:20270518T211400
+SUMMARY:Amplified tide near Fort Pierce Inlet (Binney Dock) (40% chance o
+ f flooding)
+DESCRIPTION:Predicted high tide 2.64 ft MLLW at 8:14 PM at NOAA tide stat
+ ion Fort Pierce Inlet (Binney Dock) (8722213). Predicted only: no water 
+ level sensor here\, so the chance comes from the NOAA gauge at Lake Wort
+ h Pier. Check the National Weather Service water level forecast for Lake
+  Worth Pier before you go: https://water.noaa.gov/gauges/lkwf1 . Map flo
+ oding with the Sea Level Rise app for Catch the King: https://www.vims.e
+ du/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-FTPR-20270519@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270519T195800
+DTEND;TZID=America/New_York:20270519T215800
+SUMMARY:Amplified tide near Fort Pierce Inlet (Binney Dock) (36% chance o
+ f flooding)
+DESCRIPTION:Predicted high tide 2.61 ft MLLW at 8:58 PM at NOAA tide stat
+ ion Fort Pierce Inlet (Binney Dock) (8722213). Predicted only: no water 
+ level sensor here\, so the chance comes from the NOAA gauge at Lake Wort
+ h Pier. Check the National Weather Service water level forecast for Lake
+  Worth Pier before you go: https://water.noaa.gov/gauges/lkwf1 . Map flo
+ oding with the Sea Level Rise app for Catch the King: https://www.vims.e
+ du/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-FTPR-20270603@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270603T191600
+DTEND;TZID=America/New_York:20270603T211600
+SUMMARY:Amplified tide near Fort Pierce Inlet (Binney Dock) (47% chance o
+ f flooding)
+DESCRIPTION:Predicted high tide 2.68 ft MLLW at 8:16 PM at NOAA tide stat
+ ion Fort Pierce Inlet (Binney Dock) (8722213). Predicted only: no water 
+ level sensor here\, so the chance comes from the NOAA gauge at Lake Wort
+ h Pier. Check the National Weather Service water level forecast for Lake
+  Worth Pier before you go: https://water.noaa.gov/gauges/lkwf1 . Map flo
+ oding with the Sea Level Rise app for Catch the King: https://www.vims.e
+ du/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-FTPR-20270604@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270604T200300
+DTEND;TZID=America/New_York:20270604T220300
+SUMMARY:King tide near Fort Pierce Inlet (Binney Dock) (64% chance of flo
+ oding)
+DESCRIPTION:Predicted high tide 2.75 ft MLLW at 9:03 PM at NOAA tide stat
+ ion Fort Pierce Inlet (Binney Dock) (8722213). Predicted only: no water 
+ level sensor here\, so the chance comes from the NOAA gauge at Lake Wort
+ h Pier. Check the National Weather Service water level forecast for Lake
+  Worth Pier before you go: https://water.noaa.gov/gauges/lkwf1 . Map flo
+ oding with the Sea Level Rise app for Catch the King: https://www.vims.e
+ du/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-FTPR-20270605@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270605T205100
+DTEND;TZID=America/New_York:20270605T225100
+SUMMARY:King tide near Fort Pierce Inlet (Binney Dock) (71% chance of flo
+ oding)
+DESCRIPTION:Predicted high tide 2.78 ft MLLW at 9:51 PM at NOAA tide stat
+ ion Fort Pierce Inlet (Binney Dock) (8722213). Predicted only: no water 
+ level sensor here\, so the chance comes from the NOAA gauge at Lake Wort
+ h Pier. Check the National Weather Service water level forecast for Lake
+  Worth Pier before you go: https://water.noaa.gov/gauges/lkwf1 . Map flo
+ oding with the Sea Level Rise app for Catch the King: https://www.vims.e
+ du/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-FTPR-20270606@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270606T214200
+DTEND;TZID=America/New_York:20270606T234200
+SUMMARY:King tide near Fort Pierce Inlet (Binney Dock) (65% chance of flo
+ oding)
+DESCRIPTION:Predicted high tide 2.76 ft MLLW at 10:42 PM at NOAA tide sta
+ tion Fort Pierce Inlet (Binney Dock) (8722213). Predicted only: no water
+  level sensor here\, so the chance comes from the NOAA gauge at Lake Wor
+ th Pier. Check the National Weather Service water level forecast for Lak
+ e Worth Pier before you go: https://water.noaa.gov/gauges/lkwf1 . Map fl
+ ooding with the Sea Level Rise app for Catch the King: https://www.vims.
+ edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-FTPR-20270607@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270607T223500
+DTEND;TZID=America/New_York:20270608T003500
+SUMMARY:King tide near Fort Pierce Inlet (Binney Dock) (52% chance of flo
+ oding)
+DESCRIPTION:Predicted high tide 2.71 ft MLLW at 11:35 PM at NOAA tide sta
+ tion Fort Pierce Inlet (Binney Dock) (8722213). Predicted only: no water
+  level sensor here\, so the chance comes from the NOAA gauge at Lake Wor
+ th Pier. Check the National Weather Service water level forecast for Lak
+ e Worth Pier before you go: https://water.noaa.gov/gauges/lkwf1 . Map fl
+ ooding with the Sea Level Rise app for Catch the King: https://www.vims.
+ edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-FTPR-20270609@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270608T232800
+DTEND;TZID=America/New_York:20270609T012800
+SUMMARY:Amplified tide near Fort Pierce Inlet (Binney Dock) (36% chance o
+ f flooding)
+DESCRIPTION:Predicted high tide 2.62 ft MLLW at 12:28 AM at NOAA tide sta
+ tion Fort Pierce Inlet (Binney Dock) (8722213). Predicted only: no water
+  level sensor here\, so the chance comes from the NOAA gauge at Lake Wor
+ th Pier. Check the National Weather Service water level forecast for Lak
+ e Worth Pier before you go: https://water.noaa.gov/gauges/lkwf1 . Map fl
+ ooding with the Sea Level Rise app for Catch the King: https://www.vims.
+ edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-FTPR-20270701@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270701T180700
+DTEND;TZID=America/New_York:20270701T200700
+SUMMARY:Amplified tide near Fort Pierce Inlet (Binney Dock) (34% chance o
+ f flooding)
+DESCRIPTION:Predicted high tide 2.60 ft MLLW at 7:07 PM at NOAA tide stat
+ ion Fort Pierce Inlet (Binney Dock) (8722213). Predicted only: no water 
+ level sensor here\, so the chance comes from the NOAA gauge at Lake Wort
+ h Pier. Check the National Weather Service water level forecast for Lake
+  Worth Pier before you go: https://water.noaa.gov/gauges/lkwf1 . Map flo
+ oding with the Sea Level Rise app for Catch the King: https://www.vims.e
+ du/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-FTPR-20270702@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270702T185900
+DTEND;TZID=America/New_York:20270702T205900
+SUMMARY:King tide near Fort Pierce Inlet (Binney Dock) (52% chance of flo
+ oding)
+DESCRIPTION:Predicted high tide 2.71 ft MLLW at 7:59 PM at NOAA tide stat
+ ion Fort Pierce Inlet (Binney Dock) (8722213). Predicted only: no water 
+ level sensor here\, so the chance comes from the NOAA gauge at Lake Wort
+ h Pier. Check the National Weather Service water level forecast for Lake
+  Worth Pier before you go: https://water.noaa.gov/gauges/lkwf1 . Map flo
+ oding with the Sea Level Rise app for Catch the King: https://www.vims.e
+ du/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-FTPR-20270703@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270703T194800
+DTEND;TZID=America/New_York:20270703T214800
+SUMMARY:King tide near Fort Pierce Inlet (Binney Dock) (69% chance of flo
+ oding)
+DESCRIPTION:Predicted high tide 2.77 ft MLLW at 8:48 PM at NOAA tide stat
+ ion Fort Pierce Inlet (Binney Dock) (8722213). Predicted only: no water 
+ level sensor here\, so the chance comes from the NOAA gauge at Lake Wort
+ h Pier. Check the National Weather Service water level forecast for Lake
+  Worth Pier before you go: https://water.noaa.gov/gauges/lkwf1 . Map flo
+ oding with the Sea Level Rise app for Catch the King: https://www.vims.e
+ du/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-FTPR-20270704@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270704T203600
+DTEND;TZID=America/New_York:20270704T223600
+SUMMARY:King tide near Fort Pierce Inlet (Binney Dock) (74% chance of flo
+ oding)
+DESCRIPTION:Predicted high tide 2.79 ft MLLW at 9:36 PM at NOAA tide stat
+ ion Fort Pierce Inlet (Binney Dock) (8722213). Predicted only: no water 
+ level sensor here\, so the chance comes from the NOAA gauge at Lake Wort
+ h Pier. Check the National Weather Service water level forecast for Lake
+  Worth Pier before you go: https://water.noaa.gov/gauges/lkwf1 . Map flo
+ oding with the Sea Level Rise app for Catch the King: https://www.vims.e
+ du/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-FTPR-20270705@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270705T212600
+DTEND;TZID=America/New_York:20270705T232600
+SUMMARY:King tide near Fort Pierce Inlet (Binney Dock) (65% chance of flo
+ oding)
+DESCRIPTION:Predicted high tide 2.76 ft MLLW at 10:26 PM at NOAA tide sta
+ tion Fort Pierce Inlet (Binney Dock) (8722213). Predicted only: no water
+  level sensor here\, so the chance comes from the NOAA gauge at Lake Wor
+ th Pier. Check the National Weather Service water level forecast for Lak
+ e Worth Pier before you go: https://water.noaa.gov/gauges/lkwf1 . Map fl
+ ooding with the Sea Level Rise app for Catch the King: https://www.vims.
+ edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-FTPR-20270706@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270706T221600
+DTEND;TZID=America/New_York:20270707T001600
+SUMMARY:Amplified tide near Fort Pierce Inlet (Binney Dock) (48% chance o
+ f flooding)
+DESCRIPTION:Predicted high tide 2.68 ft MLLW at 11:16 PM at NOAA tide sta
+ tion Fort Pierce Inlet (Binney Dock) (8722213). Predicted only: no water
+  level sensor here\, so the chance comes from the NOAA gauge at Lake Wor
+ th Pier. Check the National Weather Service water level forecast for Lak
+ e Worth Pier before you go: https://water.noaa.gov/gauges/lkwf1 . Map fl
+ ooding with the Sea Level Rise app for Catch the King: https://www.vims.
+ edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-FTPR-20270731@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270731T184100
+DTEND;TZID=America/New_York:20270731T204100
+SUMMARY:Amplified tide near Fort Pierce Inlet (Binney Dock) (46% chance o
+ f flooding)
+DESCRIPTION:Predicted high tide 2.67 ft MLLW at 7:41 PM at NOAA tide stat
+ ion Fort Pierce Inlet (Binney Dock) (8722213). Predicted only: no water 
+ level sensor here\, so the chance comes from the NOAA gauge at Lake Wort
+ h Pier. Check the National Weather Service water level forecast for Lake
+  Worth Pier before you go: https://water.noaa.gov/gauges/lkwf1 . Map flo
+ oding with the Sea Level Rise app for Catch the King: https://www.vims.e
+ du/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-FTPR-20270801@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270801T193100
+DTEND;TZID=America/New_York:20270801T213100
+SUMMARY:King tide near Fort Pierce Inlet (Binney Dock) (58% chance of flo
+ oding)
+DESCRIPTION:Predicted high tide 2.73 ft MLLW at 8:31 PM at NOAA tide stat
+ ion Fort Pierce Inlet (Binney Dock) (8722213). Predicted only: no water 
+ level sensor here\, so the chance comes from the NOAA gauge at Lake Wort
+ h Pier. Check the National Weather Service water level forecast for Lake
+  Worth Pier before you go: https://water.noaa.gov/gauges/lkwf1 . Map flo
+ oding with the Sea Level Rise app for Catch the King: https://www.vims.e
+ du/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-FTPR-20270802@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270802T201700
+DTEND;TZID=America/New_York:20270802T221700
+SUMMARY:King tide near Fort Pierce Inlet (Binney Dock) (58% chance of flo
+ oding)
+DESCRIPTION:Predicted high tide 2.73 ft MLLW at 9:17 PM at NOAA tide stat
+ ion Fort Pierce Inlet (Binney Dock) (8722213). Predicted only: no water 
+ level sensor here\, so the chance comes from the NOAA gauge at Lake Wort
+ h Pier. Check the National Weather Service water level forecast for Lake
+  Worth Pier before you go: https://water.noaa.gov/gauges/lkwf1 . Map flo
+ oding with the Sea Level Rise app for Catch the King: https://www.vims.e
+ du/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-FTPR-20270803@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270803T210400
+DTEND;TZID=America/New_York:20270803T230400
+SUMMARY:Amplified tide near Fort Pierce Inlet (Binney Dock) (45% chance o
+ f flooding)
+DESCRIPTION:Predicted high tide 2.67 ft MLLW at 10:04 PM at NOAA tide sta
+ tion Fort Pierce Inlet (Binney Dock) (8722213). Predicted only: no water
+  level sensor here\, so the chance comes from the NOAA gauge at Lake Wor
+ th Pier. Check the National Weather Service water level forecast for Lak
+ e Worth Pier before you go: https://water.noaa.gov/gauges/lkwf1 . Map fl
+ ooding with the Sea Level Rise app for Catch the King: https://www.vims.
+ edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-FTPR-20270830@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270830T191000
+DTEND;TZID=America/New_York:20270830T211000
+SUMMARY:Amplified tide near Fort Pierce Inlet (Binney Dock) (34% chance o
+ f flooding)
+DESCRIPTION:Predicted high tide 2.61 ft MLLW at 8:10 PM at NOAA tide stat
+ ion Fort Pierce Inlet (Binney Dock) (8722213). Predicted only: no water 
+ level sensor here\, so the chance comes from the NOAA gauge at Lake Wort
+ h Pier. Check the National Weather Service water level forecast for Lake
+  Worth Pier before you go: https://water.noaa.gov/gauges/lkwf1 . Map flo
+ oding with the Sea Level Rise app for Catch the King: https://www.vims.e
+ du/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-FTPR-20270902@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270902T090800
+DTEND;TZID=America/New_York:20270902T110800
+SUMMARY:Amplified tide near Fort Pierce Inlet (Binney Dock) (41% chance o
+ f flooding)
+DESCRIPTION:Predicted high tide 2.65 ft MLLW at 10:08 AM at NOAA tide sta
+ tion Fort Pierce Inlet (Binney Dock) (8722213). Predicted only: no water
+  level sensor here\, so the chance comes from the NOAA gauge at Lake Wor
+ th Pier. Check the National Weather Service water level forecast for Lak
+ e Worth Pier before you go: https://water.noaa.gov/gauges/lkwf1 . Map fl
+ ooding with the Sea Level Rise app for Catch the King: https://www.vims.
+ edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-FTPR-20270903@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270903T100100
+DTEND;TZID=America/New_York:20270903T120100
+SUMMARY:Amplified tide near Fort Pierce Inlet (Binney Dock) (41% chance o
+ f flooding)
+DESCRIPTION:Predicted high tide 2.65 ft MLLW at 11:01 AM at NOAA tide sta
+ tion Fort Pierce Inlet (Binney Dock) (8722213). Predicted only: no water
+  level sensor here\, so the chance comes from the NOAA gauge at Lake Wor
+ th Pier. Check the National Weather Service water level forecast for Lak
+ e Worth Pier before you go: https://water.noaa.gov/gauges/lkwf1 . Map fl
+ ooding with the Sea Level Rise app for Catch the King: https://www.vims.
+ edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-FTPR-20270904@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270904T105400
+DTEND;TZID=America/New_York:20270904T125400
+SUMMARY:Amplified tide near Fort Pierce Inlet (Binney Dock) (34% chance o
+ f flooding)
+DESCRIPTION:Predicted high tide 2.60 ft MLLW at 11:54 AM at NOAA tide sta
+ tion Fort Pierce Inlet (Binney Dock) (8722213). Predicted only: no water
+  level sensor here\, so the chance comes from the NOAA gauge at Lake Wor
+ th Pier. Check the National Weather Service water level forecast for Lak
+ e Worth Pier before you go: https://water.noaa.gov/gauges/lkwf1 . Map fl
+ ooding with the Sea Level Rise app for Catch the King: https://www.vims.
+ edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-FTPR-20270929@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270929T071400
+DTEND;TZID=America/New_York:20270929T091400
+SUMMARY:Amplified tide near Fort Pierce Inlet (Binney Dock) (39% chance o
+ f flooding)
+DESCRIPTION:Predicted high tide 2.64 ft MLLW at 8:14 AM at NOAA tide stat
+ ion Fort Pierce Inlet (Binney Dock) (8722213). Predicted only: no water 
+ level sensor here\, so the chance comes from the NOAA gauge at Lake Wort
+ h Pier. Check the National Weather Service water level forecast for Lake
+  Worth Pier before you go: https://water.noaa.gov/gauges/lkwf1 . Map flo
+ oding with the Sea Level Rise app for Catch the King: https://www.vims.e
+ du/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-FTPR-20270930@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270930T080300
+DTEND;TZID=America/New_York:20270930T100300
+SUMMARY:King tide near Fort Pierce Inlet (Binney Dock) (58% chance of flo
+ oding)
+DESCRIPTION:Predicted high tide 2.73 ft MLLW at 9:03 AM at NOAA tide stat
+ ion Fort Pierce Inlet (Binney Dock) (8722213). Predicted only: no water 
+ level sensor here\, so the chance comes from the NOAA gauge at Lake Wort
+ h Pier. Check the National Weather Service water level forecast for Lake
+  Worth Pier before you go: https://water.noaa.gov/gauges/lkwf1 . Map flo
+ oding with the Sea Level Rise app for Catch the King: https://www.vims.e
+ du/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-FTPR-20271001@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271001T085100
+DTEND;TZID=America/New_York:20271001T105100
+SUMMARY:King tide near Fort Pierce Inlet (Binney Dock) (60% chance of flo
+ oding)
+DESCRIPTION:Predicted high tide 2.74 ft MLLW at 9:51 AM at NOAA tide stat
+ ion Fort Pierce Inlet (Binney Dock) (8722213). Predicted only: no water 
+ level sensor here\, so the chance comes from the NOAA gauge at Lake Wort
+ h Pier. Check the National Weather Service water level forecast for Lake
+  Worth Pier before you go: https://water.noaa.gov/gauges/lkwf1 . Map flo
+ oding with the Sea Level Rise app for Catch the King: https://www.vims.e
+ du/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-FTPR-20271002@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271002T093900
+DTEND;TZID=America/New_York:20271002T113900
+SUMMARY:Amplified tide near Fort Pierce Inlet (Binney Dock) (49% chance o
+ f flooding)
+DESCRIPTION:Predicted high tide 2.69 ft MLLW at 10:39 AM at NOAA tide sta
+ tion Fort Pierce Inlet (Binney Dock) (8722213). Predicted only: no water
+  level sensor here\, so the chance comes from the NOAA gauge at Lake Wor
+ th Pier. Check the National Weather Service water level forecast for Lak
+ e Worth Pier before you go: https://water.noaa.gov/gauges/lkwf1 . Map fl
+ ooding with the Sea Level Rise app for Catch the King: https://www.vims.
+ edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-FTPR-20271027@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271027T061200
+DTEND;TZID=America/New_York:20271027T081200
+SUMMARY:Amplified tide near Fort Pierce Inlet (Binney Dock) (37% chance o
+ f flooding)
+DESCRIPTION:Predicted high tide 2.63 ft MLLW at 7:12 AM at NOAA tide stat
+ ion Fort Pierce Inlet (Binney Dock) (8722213). Predicted only: no water 
+ level sensor here\, so the chance comes from the NOAA gauge at Lake Wort
+ h Pier. Check the National Weather Service water level forecast for Lake
+  Worth Pier before you go: https://water.noaa.gov/gauges/lkwf1 . Map flo
+ oding with the Sea Level Rise app for Catch the King: https://www.vims.e
+ du/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-FTPR-20271028@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271028T070200
+DTEND;TZID=America/New_York:20271028T090200
+SUMMARY:King tide near Fort Pierce Inlet (Binney Dock) (59% chance of flo
+ oding)
+DESCRIPTION:Predicted high tide 2.73 ft MLLW at 8:02 AM at NOAA tide stat
+ ion Fort Pierce Inlet (Binney Dock) (8722213). Predicted only: no water 
+ level sensor here\, so the chance comes from the NOAA gauge at Lake Wort
+ h Pier. Check the National Weather Service water level forecast for Lake
+  Worth Pier before you go: https://water.noaa.gov/gauges/lkwf1 . Map flo
+ oding with the Sea Level Rise app for Catch the King: https://www.vims.e
+ du/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-FTPR-20271029@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271029T074900
+DTEND;TZID=America/New_York:20271029T094900
+SUMMARY:King tide near Fort Pierce Inlet (Binney Dock) (66% chance of flo
+ oding)
+DESCRIPTION:Predicted high tide 2.76 ft MLLW at 8:49 AM at NOAA tide stat
+ ion Fort Pierce Inlet (Binney Dock) (8722213). Predicted only: no water 
+ level sensor here\, so the chance comes from the NOAA gauge at Lake Wort
+ h Pier. Check the National Weather Service water level forecast for Lake
+  Worth Pier before you go: https://water.noaa.gov/gauges/lkwf1 . Map flo
+ oding with the Sea Level Rise app for Catch the King: https://www.vims.e
+ du/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-FTPR-20271030@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271030T083400
+DTEND;TZID=America/New_York:20271030T103400
+SUMMARY:King tide near Fort Pierce Inlet (Binney Dock) (59% chance of flo
+ oding)
+DESCRIPTION:Predicted high tide 2.73 ft MLLW at 9:34 AM at NOAA tide stat
+ ion Fort Pierce Inlet (Binney Dock) (8722213). Predicted only: no water 
+ level sensor here\, so the chance comes from the NOAA gauge at Lake Wort
+ h Pier. Check the National Weather Service water level forecast for Lake
+  Worth Pier before you go: https://water.noaa.gov/gauges/lkwf1 . Map flo
+ oding with the Sea Level Rise app for Catch the King: https://www.vims.e
+ du/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-FTPR-20271031@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271031T092000
+DTEND;TZID=America/New_York:20271031T112000
+SUMMARY:Amplified tide near Fort Pierce Inlet (Binney Dock) (41% chance o
+ f flooding)
+DESCRIPTION:Predicted high tide 2.65 ft MLLW at 10:20 AM at NOAA tide sta
+ tion Fort Pierce Inlet (Binney Dock) (8722213). Predicted only: no water
+  level sensor here\, so the chance comes from the NOAA gauge at Lake Wor
+ th Pier. Check the National Weather Service water level forecast for Lak
+ e Worth Pier before you go: https://water.noaa.gov/gauges/lkwf1 . Map fl
+ ooding with the Sea Level Rise app for Catch the King: https://www.vims.
+ edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-FTPR-20271115@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271115T074100
+DTEND;TZID=America/New_York:20271115T094100
+SUMMARY:Amplified tide near Fort Pierce Inlet (Binney Dock) (39% chance o
+ f flooding)
+DESCRIPTION:Predicted high tide 2.63 ft MLLW at 8:41 AM at NOAA tide stat
+ ion Fort Pierce Inlet (Binney Dock) (8722213). Predicted only: no water 
+ level sensor here\, so the chance comes from the NOAA gauge at Lake Wort
+ h Pier. Check the National Weather Service water level forecast for Lake
+  Worth Pier before you go: https://water.noaa.gov/gauges/lkwf1 . Map flo
+ oding with the Sea Level Rise app for Catch the King: https://www.vims.e
+ du/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-FTPR-20271116@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271116T082700
+DTEND;TZID=America/New_York:20271116T102700
+SUMMARY:Amplified tide near Fort Pierce Inlet (Binney Dock) (40% chance o
+ f flooding)
+DESCRIPTION:Predicted high tide 2.64 ft MLLW at 9:27 AM at NOAA tide stat
+ ion Fort Pierce Inlet (Binney Dock) (8722213). Predicted only: no water 
+ level sensor here\, so the chance comes from the NOAA gauge at Lake Wort
+ h Pier. Check the National Weather Service water level forecast for Lake
+  Worth Pier before you go: https://water.noaa.gov/gauges/lkwf1 . Map flo
+ oding with the Sea Level Rise app for Catch the King: https://www.vims.e
+ du/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-FTPR-20271117@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271117T091700
+DTEND;TZID=America/New_York:20271117T111700
+SUMMARY:Amplified tide near Fort Pierce Inlet (Binney Dock) (36% chance o
+ f flooding)
+DESCRIPTION:Predicted high tide 2.62 ft MLLW at 10:17 AM at NOAA tide sta
+ tion Fort Pierce Inlet (Binney Dock) (8722213). Predicted only: no water
+  level sensor here\, so the chance comes from the NOAA gauge at Lake Wor
+ th Pier. Check the National Weather Service water level forecast for Lak
+ e Worth Pier before you go: https://water.noaa.gov/gauges/lkwf1 . Map fl
+ ooding with the Sea Level Rise app for Catch the King: https://www.vims.
+ edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-FTPR-20271125@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271125T045900
+DTEND;TZID=America/New_York:20271125T065900
+SUMMARY:Amplified tide near Fort Pierce Inlet (Binney Dock) (45% chance o
+ f flooding)
+DESCRIPTION:Predicted high tide 2.67 ft MLLW at 5:59 AM at NOAA tide stat
+ ion Fort Pierce Inlet (Binney Dock) (8722213). Predicted only: no water 
+ level sensor here\, so the chance comes from the NOAA gauge at Lake Wort
+ h Pier. Check the National Weather Service water level forecast for Lake
+  Worth Pier before you go: https://water.noaa.gov/gauges/lkwf1 . Map flo
+ oding with the Sea Level Rise app for Catch the King: https://www.vims.e
+ du/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-FTPR-20271126@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271126T055000
+DTEND;TZID=America/New_York:20271126T075000
+SUMMARY:King tide near Fort Pierce Inlet (Binney Dock) (54% chance of flo
+ oding)
+DESCRIPTION:Predicted high tide 2.72 ft MLLW at 6:50 AM at NOAA tide stat
+ ion Fort Pierce Inlet (Binney Dock) (8722213). Predicted only: no water 
+ level sensor here\, so the chance comes from the NOAA gauge at Lake Wort
+ h Pier. Check the National Weather Service water level forecast for Lake
+  Worth Pier before you go: https://water.noaa.gov/gauges/lkwf1 . Map flo
+ oding with the Sea Level Rise app for Catch the King: https://www.vims.e
+ du/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-FTPR-20271127@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271127T063700
+DTEND;TZID=America/New_York:20271127T083700
+SUMMARY:King tide near Fort Pierce Inlet (Binney Dock) (53% chance of flo
+ oding)
+DESCRIPTION:Predicted high tide 2.71 ft MLLW at 7:37 AM at NOAA tide stat
+ ion Fort Pierce Inlet (Binney Dock) (8722213). Predicted only: no water 
+ level sensor here\, so the chance comes from the NOAA gauge at Lake Wort
+ h Pier. Check the National Weather Service water level forecast for Lake
+  Worth Pier before you go: https://water.noaa.gov/gauges/lkwf1 . Map flo
+ oding with the Sea Level Rise app for Catch the King: https://www.vims.e
+ du/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-FTPR-20271128@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271128T072100
+DTEND;TZID=America/New_York:20271128T092100
+SUMMARY:Amplified tide near Fort Pierce Inlet (Binney Dock) (42% chance o
+ f flooding)
+DESCRIPTION:Predicted high tide 2.65 ft MLLW at 8:21 AM at NOAA tide stat
+ ion Fort Pierce Inlet (Binney Dock) (8722213). Predicted only: no water 
+ level sensor here\, so the chance comes from the NOAA gauge at Lake Wort
+ h Pier. Check the National Weather Service water level forecast for Lake
+  Worth Pier before you go: https://water.noaa.gov/gauges/lkwf1 . Map flo
+ oding with the Sea Level Rise app for Catch the King: https://www.vims.e
+ du/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-FTPR-20271213@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271213T064300
+DTEND;TZID=America/New_York:20271213T084300
+SUMMARY:Amplified tide near Fort Pierce Inlet (Binney Dock) (45% chance o
+ f flooding)
+DESCRIPTION:Predicted high tide 2.67 ft MLLW at 7:43 AM at NOAA tide stat
+ ion Fort Pierce Inlet (Binney Dock) (8722213). Predicted only: no water 
+ level sensor here\, so the chance comes from the NOAA gauge at Lake Wort
+ h Pier. Check the National Weather Service water level forecast for Lake
+  Worth Pier before you go: https://water.noaa.gov/gauges/lkwf1 . Map flo
+ oding with the Sea Level Rise app for Catch the King: https://www.vims.e
+ du/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-FTPR-20271214@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271214T072700
+DTEND;TZID=America/New_York:20271214T092700
+SUMMARY:King tide near Fort Pierce Inlet (Binney Dock) (54% chance of flo
+ oding)
+DESCRIPTION:Predicted high tide 2.72 ft MLLW at 8:27 AM at NOAA tide stat
+ ion Fort Pierce Inlet (Binney Dock) (8722213). Predicted only: no water 
+ level sensor here\, so the chance comes from the NOAA gauge at Lake Wort
+ h Pier. Check the National Weather Service water level forecast for Lake
+  Worth Pier before you go: https://water.noaa.gov/gauges/lkwf1 . Map flo
+ oding with the Sea Level Rise app for Catch the King: https://www.vims.e
+ du/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-FTPR-20271215@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271215T081400
+DTEND;TZID=America/New_York:20271215T101400
+SUMMARY:King tide near Fort Pierce Inlet (Binney Dock) (55% chance of flo
+ oding)
+DESCRIPTION:Predicted high tide 2.72 ft MLLW at 9:14 AM at NOAA tide stat
+ ion Fort Pierce Inlet (Binney Dock) (8722213). Predicted only: no water 
+ level sensor here\, so the chance comes from the NOAA gauge at Lake Wort
+ h Pier. Check the National Weather Service water level forecast for Lake
+  Worth Pier before you go: https://water.noaa.gov/gauges/lkwf1 . Map flo
+ oding with the Sea Level Rise app for Catch the King: https://www.vims.e
+ du/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-FTPR-20271216@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271216T090400
+DTEND;TZID=America/New_York:20271216T110400
+SUMMARY:Amplified tide near Fort Pierce Inlet (Binney Dock) (48% chance o
+ f flooding)
+DESCRIPTION:Predicted high tide 2.68 ft MLLW at 10:04 AM at NOAA tide sta
+ tion Fort Pierce Inlet (Binney Dock) (8722213). Predicted only: no water
+  level sensor here\, so the chance comes from the NOAA gauge at Lake Wor
+ th Pier. Check the National Weather Service water level forecast for Lak
+ e Worth Pier before you go: https://water.noaa.gov/gauges/lkwf1 . Map fl
+ ooding with the Sea Level Rise app for Catch the King: https://www.vims.
+ edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-FTPR-20271217@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271217T095400
+DTEND;TZID=America/New_York:20271217T115400
+SUMMARY:Amplified tide near Fort Pierce Inlet (Binney Dock) (35% chance o
+ f flooding)
+DESCRIPTION:Predicted high tide 2.61 ft MLLW at 10:54 AM at NOAA tide sta
+ tion Fort Pierce Inlet (Binney Dock) (8722213). Predicted only: no water
+  level sensor here\, so the chance comes from the NOAA gauge at Lake Wor
+ th Pier. Check the National Weather Service water level forecast for Lak
+ e Worth Pier before you go: https://water.noaa.gov/gauges/lkwf1 . Map fl
+ ooding with the Sea Level Rise app for Catch the King: https://www.vims.
+ edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-FTPR-20271224@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271224T044500
+DTEND;TZID=America/New_York:20271224T064500
+SUMMARY:Amplified tide near Fort Pierce Inlet (Binney Dock) (35% chance o
+ f flooding)
+DESCRIPTION:Predicted high tide 2.61 ft MLLW at 5:45 AM at NOAA tide stat
+ ion Fort Pierce Inlet (Binney Dock) (8722213). Predicted only: no water 
+ level sensor here\, so the chance comes from the NOAA gauge at Lake Wort
+ h Pier. Check the National Weather Service water level forecast for Lake
+  Worth Pier before you go: https://water.noaa.gov/gauges/lkwf1 . Map flo
+ oding with the Sea Level Rise app for Catch the King: https://www.vims.e
+ du/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-FTPR-20271225@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271225T053700
+DTEND;TZID=America/New_York:20271225T073700
+SUMMARY:Amplified tide near Fort Pierce Inlet (Binney Dock) (37% chance o
+ f flooding)
+DESCRIPTION:Predicted high tide 2.62 ft MLLW at 6:37 AM at NOAA tide stat
+ ion Fort Pierce Inlet (Binney Dock) (8722213). Predicted only: no water 
+ level sensor here\, so the chance comes from the NOAA gauge at Lake Wort
+ h Pier. Check the National Weather Service water level forecast for Lake
+  Worth Pier before you go: https://water.noaa.gov/gauges/lkwf1 . Map flo
+ oding with the Sea Level Rise app for Catch the King: https://www.vims.e
+ du/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-FTPR-20271226@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271226T062400
+DTEND;TZID=America/New_York:20271226T082400
+SUMMARY:Amplified tide near Fort Pierce Inlet (Binney Dock) (34% chance o
+ f flooding)
+DESCRIPTION:Predicted high tide 2.60 ft MLLW at 7:24 AM at NOAA tide stat
+ ion Fort Pierce Inlet (Binney Dock) (8722213). Predicted only: no water 
+ level sensor here\, so the chance comes from the NOAA gauge at Lake Wort
+ h Pier. Check the National Weather Service water level forecast for Lake
+  Worth Pier before you go: https://water.noaa.gov/gauges/lkwf1 . Map flo
+ oding with the Sea Level Rise app for Catch the King: https://www.vims.e
+ du/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

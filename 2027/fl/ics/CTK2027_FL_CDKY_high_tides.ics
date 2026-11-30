@@ -1,0 +1,1132 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//VIMS CCRM//Florida Tidal Flooding Calendar 2027//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:2027 high tides (FL) - Cedar Key
+X-WR-TIMEZONE:America/New_York
+REFRESH-INTERVAL;VALUE=DURATION:P7D
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:ctk2027-fl-CDKY-20270122@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270121T233800
+DTEND;TZID=America/New_York:20270122T013800
+SUMMARY:Highest tides of the month near Cedar Key (19% chance of flooding)
+DESCRIPTION:Predicted high tide 3.99 ft MLLW at 12:38 AM at NOAA gauge Ce
+ dar Key (8727520). Water there has been running about 0.54 ft above pred
+ ictions. Flood level used 4.9 ft MLLW. Check the National Weather Servic
+ e water level forecast for Cedar Key before you go: https://water.noaa.g
+ ov/gauges/ckyf1 . Map flooding with the Sea Level Rise app for Catch the
+  King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-CDKY-20270123@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270123T003100
+DTEND;TZID=America/New_York:20270123T023100
+SUMMARY:Highest tides of the month near Cedar Key (22% chance of flooding)
+DESCRIPTION:Predicted high tide 4.02 ft MLLW at 1:31 AM at NOAA gauge Ced
+ ar Key (8727520). Water there has been running about 0.54 ft above predi
+ ctions. Flood level used 4.9 ft MLLW. Check the National Weather Service
+  water level forecast for Cedar Key before you go: https://water.noaa.go
+ v/gauges/ckyf1 . Map flooding with the Sea Level Rise app for Catch the 
+ King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-CDKY-20270124@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270124T012200
+DTEND;TZID=America/New_York:20270124T032200
+SUMMARY:Highest tides of the month near Cedar Key (15% chance of flooding)
+DESCRIPTION:Predicted high tide 3.91 ft MLLW at 2:22 AM at NOAA gauge Ced
+ ar Key (8727520). Water there has been running about 0.54 ft above predi
+ ctions. Flood level used 4.9 ft MLLW. Check the National Weather Service
+  water level forecast for Cedar Key before you go: https://water.noaa.go
+ v/gauges/ckyf1 . Map flooding with the Sea Level Rise app for Catch the 
+ King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-CDKY-20270220@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270219T233900
+DTEND;TZID=America/New_York:20270220T013900
+SUMMARY:Highest tides of the month near Cedar Key (15% chance of flooding)
+DESCRIPTION:Predicted high tide 3.92 ft MLLW at 12:39 AM at NOAA gauge Ce
+ dar Key (8727520). Water there has been running about 0.54 ft above pred
+ ictions. Flood level used 4.9 ft MLLW. Check the National Weather Servic
+ e water level forecast for Cedar Key before you go: https://water.noaa.g
+ ov/gauges/ckyf1 . Map flooding with the Sea Level Rise app for Catch the
+  King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-CDKY-20270221@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270221T003200
+DTEND;TZID=America/New_York:20270221T023200
+SUMMARY:Highest tides of the month near Cedar Key (16% chance of flooding)
+DESCRIPTION:Predicted high tide 3.93 ft MLLW at 1:32 AM at NOAA gauge Ced
+ ar Key (8727520). Water there has been running about 0.54 ft above predi
+ ctions. Flood level used 4.9 ft MLLW. Check the National Weather Service
+  water level forecast for Cedar Key before you go: https://water.noaa.go
+ v/gauges/ckyf1 . Map flooding with the Sea Level Rise app for Catch the 
+ King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-CDKY-20270222@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270222T012000
+DTEND;TZID=America/New_York:20270222T032000
+SUMMARY:Highest tides of the month near Cedar Key (10% chance of flooding)
+DESCRIPTION:Predicted high tide 3.80 ft MLLW at 2:20 AM at NOAA gauge Ced
+ ar Key (8727520). Water there has been running about 0.54 ft above predi
+ ctions. Flood level used 4.9 ft MLLW. Check the National Weather Service
+  water level forecast for Cedar Key before you go: https://water.noaa.go
+ v/gauges/ckyf1 . Map flooding with the Sea Level Rise app for Catch the 
+ King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-CDKY-20270320@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270319T234200
+DTEND;TZID=America/New_York:20270320T014200
+SUMMARY:Highest tides of the month near Cedar Key (8% chance of flooding)
+DESCRIPTION:Predicted high tide 3.73 ft MLLW at 12:42 AM at NOAA gauge Ce
+ dar Key (8727520). Water there has been running about 0.54 ft above pred
+ ictions. Flood level used 4.9 ft MLLW. Check the National Weather Servic
+ e water level forecast for Cedar Key before you go: https://water.noaa.g
+ ov/gauges/ckyf1 . Map flooding with the Sea Level Rise app for Catch the
+  King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-CDKY-20270321@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270321T004000
+DTEND;TZID=America/New_York:20270321T024000
+SUMMARY:Highest tides of the month near Cedar Key (11% chance of flooding)
+DESCRIPTION:Predicted high tide 3.83 ft MLLW at 1:40 AM at NOAA gauge Ced
+ ar Key (8727520). Water there has been running about 0.54 ft above predi
+ ctions. Flood level used 4.9 ft MLLW. Check the National Weather Service
+  water level forecast for Cedar Key before you go: https://water.noaa.go
+ v/gauges/ckyf1 . Map flooding with the Sea Level Rise app for Catch the 
+ King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-CDKY-20270322@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270322T012900
+DTEND;TZID=America/New_York:20270322T032900
+SUMMARY:Highest tides of the month near Cedar Key (10% chance of flooding)
+DESCRIPTION:Predicted high tide 3.80 ft MLLW at 2:29 AM at NOAA gauge Ced
+ ar Key (8727520). Water there has been running about 0.54 ft above predi
+ ctions. Flood level used 4.9 ft MLLW. Check the National Weather Service
+  water level forecast for Cedar Key before you go: https://water.noaa.go
+ v/gauges/ckyf1 . Map flooding with the Sea Level Rise app for Catch the 
+ King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-CDKY-20270409@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270409T143800
+DTEND;TZID=America/New_York:20270409T163800
+SUMMARY:Highest tides of the month near Cedar Key (21% chance of flooding)
+DESCRIPTION:Predicted high tide 4.01 ft MLLW at 3:38 PM at NOAA gauge Ced
+ ar Key (8727520). Water there has been running about 0.54 ft above predi
+ ctions. Flood level used 4.9 ft MLLW. Check the National Weather Service
+  water level forecast for Cedar Key before you go: https://water.noaa.go
+ v/gauges/ckyf1 . Map flooding with the Sea Level Rise app for Catch the 
+ King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-CDKY-20270410@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270410T151500
+DTEND;TZID=America/New_York:20270410T171500
+SUMMARY:Highest tides of the month near Cedar Key (24% chance of flooding)
+DESCRIPTION:Predicted high tide 4.06 ft MLLW at 4:15 PM at NOAA gauge Ced
+ ar Key (8727520). Water there has been running about 0.54 ft above predi
+ ctions. Flood level used 4.9 ft MLLW. Check the National Weather Service
+  water level forecast for Cedar Key before you go: https://water.noaa.go
+ v/gauges/ckyf1 . Map flooding with the Sea Level Rise app for Catch the 
+ King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-CDKY-20270411@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270411T155800
+DTEND;TZID=America/New_York:20270411T175800
+SUMMARY:Highest tides of the month near Cedar Key (21% chance of flooding)
+DESCRIPTION:Predicted high tide 4.01 ft MLLW at 4:58 PM at NOAA gauge Ced
+ ar Key (8727520). Water there has been running about 0.54 ft above predi
+ ctions. Flood level used 4.9 ft MLLW. Check the National Weather Service
+  water level forecast for Cedar Key before you go: https://water.noaa.go
+ v/gauges/ckyf1 . Map flooding with the Sea Level Rise app for Catch the 
+ King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-CDKY-20270507@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270507T133300
+DTEND;TZID=America/New_York:20270507T153300
+SUMMARY:Amplified tide near Cedar Key (40% chance of flooding)
+DESCRIPTION:Predicted high tide 4.24 ft MLLW at 2:33 PM at NOAA gauge Ced
+ ar Key (8727520). Water there has been running about 0.54 ft above predi
+ ctions. Flood level used 4.9 ft MLLW. Check the National Weather Service
+  water level forecast for Cedar Key before you go: https://water.noaa.go
+ v/gauges/ckyf1 . Map flooding with the Sea Level Rise app for Catch the 
+ King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-CDKY-20270508@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270508T141300
+DTEND;TZID=America/New_York:20270508T161300
+SUMMARY:Amplified tide near Cedar Key (46% chance of flooding)
+DESCRIPTION:Predicted high tide 4.29 ft MLLW at 3:13 PM at NOAA gauge Ced
+ ar Key (8727520). Water there has been running about 0.54 ft above predi
+ ctions. Flood level used 4.9 ft MLLW. Check the National Weather Service
+  water level forecast for Cedar Key before you go: https://water.noaa.go
+ v/gauges/ckyf1 . Map flooding with the Sea Level Rise app for Catch the 
+ King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-CDKY-20270509@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270509T145700
+DTEND;TZID=America/New_York:20270509T165700
+SUMMARY:Amplified tide near Cedar Key (42% chance of flooding)
+DESCRIPTION:Predicted high tide 4.26 ft MLLW at 3:57 PM at NOAA gauge Ced
+ ar Key (8727520). Water there has been running about 0.54 ft above predi
+ ctions. Flood level used 4.9 ft MLLW. Check the National Weather Service
+  water level forecast for Cedar Key before you go: https://water.noaa.go
+ v/gauges/ckyf1 . Map flooding with the Sea Level Rise app for Catch the 
+ King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-CDKY-20270603@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270603T114300
+DTEND;TZID=America/New_York:20270603T134300
+SUMMARY:Amplified tide near Cedar Key (40% chance of flooding)
+DESCRIPTION:Predicted high tide 4.24 ft MLLW at 12:43 PM at NOAA gauge Ce
+ dar Key (8727520). Water there has been running about 0.54 ft above pred
+ ictions. Flood level used 4.9 ft MLLW. Check the National Weather Servic
+ e water level forecast for Cedar Key before you go: https://water.noaa.g
+ ov/gauges/ckyf1 . Map flooding with the Sea Level Rise app for Catch the
+  King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-CDKY-20270604@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270604T122600
+DTEND;TZID=America/New_York:20270604T142600
+SUMMARY:King tide near Cedar Key (55% chance of flooding)
+DESCRIPTION:Predicted high tide 4.38 ft MLLW at 1:26 PM at NOAA gauge Ced
+ ar Key (8727520). Water there has been running about 0.54 ft above predi
+ ctions. Flood level used 4.9 ft MLLW. Check the National Weather Service
+  water level forecast for Cedar Key before you go: https://water.noaa.go
+ v/gauges/ckyf1 . Map flooding with the Sea Level Rise app for Catch the 
+ King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-CDKY-20270605@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270605T131200
+DTEND;TZID=America/New_York:20270605T151200
+SUMMARY:King tide near Cedar Key (63% chance of flooding)
+DESCRIPTION:Predicted high tide 4.46 ft MLLW at 2:12 PM at NOAA gauge Ced
+ ar Key (8727520). Water there has been running about 0.54 ft above predi
+ ctions. Flood level used 4.9 ft MLLW. Check the National Weather Service
+  water level forecast for Cedar Key before you go: https://water.noaa.go
+ v/gauges/ckyf1 . Map flooding with the Sea Level Rise app for Catch the 
+ King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-CDKY-20270606@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270606T140100
+DTEND;TZID=America/New_York:20270606T160100
+SUMMARY:King tide near Cedar Key (63% chance of flooding)
+DESCRIPTION:Predicted high tide 4.46 ft MLLW at 3:01 PM at NOAA gauge Ced
+ ar Key (8727520). Water there has been running about 0.54 ft above predi
+ ctions. Flood level used 4.9 ft MLLW. Check the National Weather Service
+  water level forecast for Cedar Key before you go: https://water.noaa.go
+ v/gauges/ckyf1 . Map flooding with the Sea Level Rise app for Catch the 
+ King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-CDKY-20270607@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270607T145400
+DTEND;TZID=America/New_York:20270607T165400
+SUMMARY:King tide near Cedar Key (52% chance of flooding)
+DESCRIPTION:Predicted high tide 4.36 ft MLLW at 3:54 PM at NOAA gauge Ced
+ ar Key (8727520). Water there has been running about 0.54 ft above predi
+ ctions. Flood level used 4.9 ft MLLW. Check the National Weather Service
+  water level forecast for Cedar Key before you go: https://water.noaa.go
+ v/gauges/ckyf1 . Map flooding with the Sea Level Rise app for Catch the 
+ King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-CDKY-20270608@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270608T155200
+DTEND;TZID=America/New_York:20270608T175200
+SUMMARY:Amplified tide near Cedar Key (32% chance of flooding)
+DESCRIPTION:Predicted high tide 4.15 ft MLLW at 4:52 PM at NOAA gauge Ced
+ ar Key (8727520). Water there has been running about 0.54 ft above predi
+ ctions. Flood level used 4.9 ft MLLW. Check the National Weather Service
+  water level forecast for Cedar Key before you go: https://water.noaa.go
+ v/gauges/ckyf1 . Map flooding with the Sea Level Rise app for Catch the 
+ King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-CDKY-20270701@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270701T102300
+DTEND;TZID=America/New_York:20270701T122300
+SUMMARY:Amplified tide near Cedar Key (44% chance of flooding)
+DESCRIPTION:Predicted high tide 4.27 ft MLLW at 11:23 AM at NOAA gauge Ce
+ dar Key (8727520). Water there has been running about 0.54 ft above pred
+ ictions. Flood level used 4.9 ft MLLW. Check the National Weather Servic
+ e water level forecast for Cedar Key before you go: https://water.noaa.g
+ ov/gauges/ckyf1 . Map flooding with the Sea Level Rise app for Catch the
+  King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-CDKY-20270702@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270702T111600
+DTEND;TZID=America/New_York:20270702T131600
+SUMMARY:King tide near Cedar Key (60% chance of flooding)
+DESCRIPTION:Predicted high tide 4.43 ft MLLW at 12:16 PM at NOAA gauge Ce
+ dar Key (8727520). Water there has been running about 0.54 ft above pred
+ ictions. Flood level used 4.9 ft MLLW. Check the National Weather Servic
+ e water level forecast for Cedar Key before you go: https://water.noaa.g
+ ov/gauges/ckyf1 . Map flooding with the Sea Level Rise app for Catch the
+  King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-CDKY-20270703@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270703T121000
+DTEND;TZID=America/New_York:20270703T141000
+SUMMARY:King tide near Cedar Key (71% chance of flooding)
+DESCRIPTION:Predicted high tide 4.55 ft MLLW at 1:10 PM at NOAA gauge Ced
+ ar Key (8727520). Water there has been running about 0.54 ft above predi
+ ctions. Flood level used 4.9 ft MLLW. Check the National Weather Service
+  water level forecast for Cedar Key before you go: https://water.noaa.go
+ v/gauges/ckyf1 . Map flooding with the Sea Level Rise app for Catch the 
+ King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-CDKY-20270704@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270704T130500
+DTEND;TZID=America/New_York:20270704T150500
+SUMMARY:King tide near Cedar Key (75% chance of flooding)
+DESCRIPTION:Predicted high tide 4.61 ft MLLW at 2:05 PM at NOAA gauge Ced
+ ar Key (8727520). Water there has been running about 0.54 ft above predi
+ ctions. Flood level used 4.9 ft MLLW. Check the National Weather Service
+  water level forecast for Cedar Key before you go: https://water.noaa.go
+ v/gauges/ckyf1 . Map flooding with the Sea Level Rise app for Catch the 
+ King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-CDKY-20270705@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270705T140000
+DTEND;TZID=America/New_York:20270705T160000
+SUMMARY:King tide near Cedar Key (72% chance of flooding)
+DESCRIPTION:Predicted high tide 4.58 ft MLLW at 3:00 PM at NOAA gauge Ced
+ ar Key (8727520). Water there has been running about 0.54 ft above predi
+ ctions. Flood level used 4.9 ft MLLW. Check the National Weather Service
+  water level forecast for Cedar Key before you go: https://water.noaa.go
+ v/gauges/ckyf1 . Map flooding with the Sea Level Rise app for Catch the 
+ King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-CDKY-20270706@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270706T145600
+DTEND;TZID=America/New_York:20270706T165600
+SUMMARY:King tide near Cedar Key (60% chance of flooding)
+DESCRIPTION:Predicted high tide 4.43 ft MLLW at 3:56 PM at NOAA gauge Ced
+ ar Key (8727520). Water there has been running about 0.54 ft above predi
+ ctions. Flood level used 4.9 ft MLLW. Check the National Weather Service
+  water level forecast for Cedar Key before you go: https://water.noaa.go
+ v/gauges/ckyf1 . Map flooding with the Sea Level Rise app for Catch the 
+ King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-CDKY-20270707@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270707T155500
+DTEND;TZID=America/New_York:20270707T175500
+SUMMARY:Amplified tide near Cedar Key (35% chance of flooding)
+DESCRIPTION:Predicted high tide 4.18 ft MLLW at 4:55 PM at NOAA gauge Ced
+ ar Key (8727520). Water there has been running about 0.54 ft above predi
+ ctions. Flood level used 4.9 ft MLLW. Check the National Weather Service
+  water level forecast for Cedar Key before you go: https://water.noaa.go
+ v/gauges/ckyf1 . Map flooding with the Sea Level Rise app for Catch the 
+ King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-CDKY-20270729@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270729T085200
+DTEND;TZID=America/New_York:20270729T105200
+SUMMARY:Amplified tide near Cedar Key (38% chance of flooding)
+DESCRIPTION:Predicted high tide 4.22 ft MLLW at 9:52 AM at NOAA gauge Ced
+ ar Key (8727520). Water there has been running about 0.54 ft above predi
+ ctions. Flood level used 4.9 ft MLLW. Check the National Weather Service
+  water level forecast for Cedar Key before you go: https://water.noaa.go
+ v/gauges/ckyf1 . Map flooding with the Sea Level Rise app for Catch the 
+ King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-CDKY-20270730@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270730T095900
+DTEND;TZID=America/New_York:20270730T115900
+SUMMARY:King tide near Cedar Key (52% chance of flooding)
+DESCRIPTION:Predicted high tide 4.36 ft MLLW at 10:59 AM at NOAA gauge Ce
+ dar Key (8727520). Water there has been running about 0.54 ft above pred
+ ictions. Flood level used 4.9 ft MLLW. Check the National Weather Servic
+ e water level forecast for Cedar Key before you go: https://water.noaa.g
+ ov/gauges/ckyf1 . Map flooding with the Sea Level Rise app for Catch the
+  King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-CDKY-20270731@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270731T110400
+DTEND;TZID=America/New_York:20270731T130400
+SUMMARY:King tide near Cedar Key (67% chance of flooding)
+DESCRIPTION:Predicted high tide 4.51 ft MLLW at 12:04 PM at NOAA gauge Ce
+ dar Key (8727520). Water there has been running about 0.54 ft above pred
+ ictions. Flood level used 4.9 ft MLLW. Check the National Weather Servic
+ e water level forecast for Cedar Key before you go: https://water.noaa.g
+ ov/gauges/ckyf1 . Map flooding with the Sea Level Rise app for Catch the
+  King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-CDKY-20270801@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270801T120700
+DTEND;TZID=America/New_York:20270801T140700
+SUMMARY:King tide near Cedar Key (77% chance of flooding)
+DESCRIPTION:Predicted high tide 4.64 ft MLLW at 1:07 PM at NOAA gauge Ced
+ ar Key (8727520). Water there has been running about 0.54 ft above predi
+ ctions. Flood level used 4.9 ft MLLW. Check the National Weather Service
+  water level forecast for Cedar Key before you go: https://water.noaa.go
+ v/gauges/ckyf1 . Map flooding with the Sea Level Rise app for Catch the 
+ King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-CDKY-20270802@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270802T130600
+DTEND;TZID=America/New_York:20270802T150600
+SUMMARY:King tide near Cedar Key (80% chance of flooding)
+DESCRIPTION:Predicted high tide 4.70 ft MLLW at 2:06 PM at NOAA gauge Ced
+ ar Key (8727520). Water there has been running about 0.54 ft above predi
+ ctions. Flood level used 4.9 ft MLLW. Check the National Weather Service
+  water level forecast for Cedar Key before you go: https://water.noaa.go
+ v/gauges/ckyf1 . Map flooding with the Sea Level Rise app for Catch the 
+ King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-CDKY-20270803@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270803T140200
+DTEND;TZID=America/New_York:20270803T160200
+SUMMARY:King tide near Cedar Key (77% chance of flooding)
+DESCRIPTION:Predicted high tide 4.64 ft MLLW at 3:02 PM at NOAA gauge Ced
+ ar Key (8727520). Water there has been running about 0.54 ft above predi
+ ctions. Flood level used 4.9 ft MLLW. Check the National Weather Service
+  water level forecast for Cedar Key before you go: https://water.noaa.go
+ v/gauges/ckyf1 . Map flooding with the Sea Level Rise app for Catch the 
+ King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-CDKY-20270804@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270804T145700
+DTEND;TZID=America/New_York:20270804T165700
+SUMMARY:King tide near Cedar Key (63% chance of flooding)
+DESCRIPTION:Predicted high tide 4.47 ft MLLW at 3:57 PM at NOAA gauge Ced
+ ar Key (8727520). Water there has been running about 0.54 ft above predi
+ ctions. Flood level used 4.9 ft MLLW. Check the National Weather Service
+  water level forecast for Cedar Key before you go: https://water.noaa.go
+ v/gauges/ckyf1 . Map flooding with the Sea Level Rise app for Catch the 
+ King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-CDKY-20270805@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270805T155300
+DTEND;TZID=America/New_York:20270805T175300
+SUMMARY:Amplified tide near Cedar Key (35% chance of flooding)
+DESCRIPTION:Predicted high tide 4.18 ft MLLW at 4:53 PM at NOAA gauge Ced
+ ar Key (8727520). Water there has been running about 0.54 ft above predi
+ ctions. Flood level used 4.9 ft MLLW. Check the National Weather Service
+  water level forecast for Cedar Key before you go: https://water.noaa.go
+ v/gauges/ckyf1 . Map flooding with the Sea Level Rise app for Catch the 
+ King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-CDKY-20270823@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270823T044100
+DTEND;TZID=America/New_York:20270823T064100
+SUMMARY:Amplified tide near Cedar Key (36% chance of flooding)
+DESCRIPTION:Predicted high tide 4.20 ft MLLW at 5:41 AM at NOAA gauge Ced
+ ar Key (8727520). Water there has been running about 0.54 ft above predi
+ ctions. Flood level used 4.9 ft MLLW. Check the National Weather Service
+  water level forecast for Cedar Key before you go: https://water.noaa.go
+ v/gauges/ckyf1 . Map flooding with the Sea Level Rise app for Catch the 
+ King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-CDKY-20270824@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270824T052000
+DTEND;TZID=America/New_York:20270824T072000
+SUMMARY:Amplified tide near Cedar Key (42% chance of flooding)
+DESCRIPTION:Predicted high tide 4.26 ft MLLW at 6:20 AM at NOAA gauge Ced
+ ar Key (8727520). Water there has been running about 0.54 ft above predi
+ ctions. Flood level used 4.9 ft MLLW. Check the National Weather Service
+  water level forecast for Cedar Key before you go: https://water.noaa.go
+ v/gauges/ckyf1 . Map flooding with the Sea Level Rise app for Catch the 
+ King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-CDKY-20270825@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270825T060700
+DTEND;TZID=America/New_York:20270825T080700
+SUMMARY:Amplified tide near Cedar Key (41% chance of flooding)
+DESCRIPTION:Predicted high tide 4.25 ft MLLW at 7:07 AM at NOAA gauge Ced
+ ar Key (8727520). Water there has been running about 0.54 ft above predi
+ ctions. Flood level used 4.9 ft MLLW. Check the National Weather Service
+  water level forecast for Cedar Key before you go: https://water.noaa.go
+ v/gauges/ckyf1 . Map flooding with the Sea Level Rise app for Catch the 
+ King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-CDKY-20270826@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270826T070900
+DTEND;TZID=America/New_York:20270826T090900
+SUMMARY:Amplified tide near Cedar Key (36% chance of flooding)
+DESCRIPTION:Predicted high tide 4.20 ft MLLW at 8:09 AM at NOAA gauge Ced
+ ar Key (8727520). Water there has been running about 0.54 ft above predi
+ ctions. Flood level used 4.9 ft MLLW. Check the National Weather Service
+  water level forecast for Cedar Key before you go: https://water.noaa.go
+ v/gauges/ckyf1 . Map flooding with the Sea Level Rise app for Catch the 
+ King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-CDKY-20270827@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270827T082900
+DTEND;TZID=America/New_York:20270827T102900
+SUMMARY:Amplified tide near Cedar Key (35% chance of flooding)
+DESCRIPTION:Predicted high tide 4.18 ft MLLW at 9:29 AM at NOAA gauge Ced
+ ar Key (8727520). Water there has been running about 0.54 ft above predi
+ ctions. Flood level used 4.9 ft MLLW. Check the National Weather Service
+  water level forecast for Cedar Key before you go: https://water.noaa.go
+ v/gauges/ckyf1 . Map flooding with the Sea Level Rise app for Catch the 
+ King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-CDKY-20270828@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270828T095100
+DTEND;TZID=America/New_York:20270828T115100
+SUMMARY:Amplified tide near Cedar Key (45% chance of flooding)
+DESCRIPTION:Predicted high tide 4.29 ft MLLW at 10:51 AM at NOAA gauge Ce
+ dar Key (8727520). Water there has been running about 0.54 ft above pred
+ ictions. Flood level used 4.9 ft MLLW. Check the National Weather Servic
+ e water level forecast for Cedar Key before you go: https://water.noaa.g
+ ov/gauges/ckyf1 . Map flooding with the Sea Level Rise app for Catch the
+  King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-CDKY-20270829@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270829T110500
+DTEND;TZID=America/New_York:20270829T130500
+SUMMARY:King tide near Cedar Key (62% chance of flooding)
+DESCRIPTION:Predicted high tide 4.45 ft MLLW at 12:05 PM at NOAA gauge Ce
+ dar Key (8727520). Water there has been running about 0.54 ft above pred
+ ictions. Flood level used 4.9 ft MLLW. Check the National Weather Servic
+ e water level forecast for Cedar Key before you go: https://water.noaa.g
+ ov/gauges/ckyf1 . Map flooding with the Sea Level Rise app for Catch the
+  King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-CDKY-20270830@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270830T121100
+DTEND;TZID=America/New_York:20270830T141100
+SUMMARY:King tide near Cedar Key (74% chance of flooding)
+DESCRIPTION:Predicted high tide 4.60 ft MLLW at 1:11 PM at NOAA gauge Ced
+ ar Key (8727520). Water there has been running about 0.54 ft above predi
+ ctions. Flood level used 4.9 ft MLLW. Check the National Weather Service
+  water level forecast for Cedar Key before you go: https://water.noaa.go
+ v/gauges/ckyf1 . Map flooding with the Sea Level Rise app for Catch the 
+ King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-CDKY-20270831@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270831T130900
+DTEND;TZID=America/New_York:20270831T150900
+SUMMARY:King tide near Cedar Key (77% chance of flooding)
+DESCRIPTION:Predicted high tide 4.65 ft MLLW at 2:09 PM at NOAA gauge Ced
+ ar Key (8727520). Water there has been running about 0.54 ft above predi
+ ctions. Flood level used 4.9 ft MLLW. Check the National Weather Service
+  water level forecast for Cedar Key before you go: https://water.noaa.go
+ v/gauges/ckyf1 . Map flooding with the Sea Level Rise app for Catch the 
+ King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-CDKY-20270901@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270901T140300
+DTEND;TZID=America/New_York:20270901T160300
+SUMMARY:King tide near Cedar Key (72% chance of flooding)
+DESCRIPTION:Predicted high tide 4.57 ft MLLW at 3:03 PM at NOAA gauge Ced
+ ar Key (8727520). Water there has been running about 0.54 ft above predi
+ ctions. Flood level used 4.9 ft MLLW. Check the National Weather Service
+  water level forecast for Cedar Key before you go: https://water.noaa.go
+ v/gauges/ckyf1 . Map flooding with the Sea Level Rise app for Catch the 
+ King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-CDKY-20270902@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270902T145400
+DTEND;TZID=America/New_York:20270902T165400
+SUMMARY:King tide near Cedar Key (54% chance of flooding)
+DESCRIPTION:Predicted high tide 4.37 ft MLLW at 3:54 PM at NOAA gauge Ced
+ ar Key (8727520). Water there has been running about 0.54 ft above predi
+ ctions. Flood level used 4.9 ft MLLW. Check the National Weather Service
+  water level forecast for Cedar Key before you go: https://water.noaa.go
+ v/gauges/ckyf1 . Map flooding with the Sea Level Rise app for Catch the 
+ King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-CDKY-20270904@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270904T033000
+DTEND;TZID=America/New_York:20270904T053000
+SUMMARY:Amplified tide near Cedar Key (37% chance of flooding)
+DESCRIPTION:Predicted high tide 4.21 ft MLLW at 4:30 AM at NOAA gauge Ced
+ ar Key (8727520). Water there has been running about 0.54 ft above predi
+ ctions. Flood level used 4.9 ft MLLW. Check the National Weather Service
+  water level forecast for Cedar Key before you go: https://water.noaa.go
+ v/gauges/ckyf1 . Map flooding with the Sea Level Rise app for Catch the 
+ King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-CDKY-20270905@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270905T040300
+DTEND;TZID=America/New_York:20270905T060300
+SUMMARY:Amplified tide near Cedar Key (45% chance of flooding)
+DESCRIPTION:Predicted high tide 4.28 ft MLLW at 5:03 AM at NOAA gauge Ced
+ ar Key (8727520). Water there has been running about 0.54 ft above predi
+ ctions. Flood level used 4.9 ft MLLW. Check the National Weather Service
+  water level forecast for Cedar Key before you go: https://water.noaa.go
+ v/gauges/ckyf1 . Map flooding with the Sea Level Rise app for Catch the 
+ King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-CDKY-20270906@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270906T043900
+DTEND;TZID=America/New_York:20270906T063900
+SUMMARY:Amplified tide near Cedar Key (43% chance of flooding)
+DESCRIPTION:Predicted high tide 4.26 ft MLLW at 5:39 AM at NOAA gauge Ced
+ ar Key (8727520). Water there has been running about 0.54 ft above predi
+ ctions. Flood level used 4.9 ft MLLW. Check the National Weather Service
+  water level forecast for Cedar Key before you go: https://water.noaa.go
+ v/gauges/ckyf1 . Map flooding with the Sea Level Rise app for Catch the 
+ King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-CDKY-20270907@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270907T051800
+DTEND;TZID=America/New_York:20270907T071800
+SUMMARY:Amplified tide near Cedar Key (33% chance of flooding)
+DESCRIPTION:Predicted high tide 4.16 ft MLLW at 6:18 AM at NOAA gauge Ced
+ ar Key (8727520). Water there has been running about 0.54 ft above predi
+ ctions. Flood level used 4.9 ft MLLW. Check the National Weather Service
+  water level forecast for Cedar Key before you go: https://water.noaa.go
+ v/gauges/ckyf1 . Map flooding with the Sea Level Rise app for Catch the 
+ King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-CDKY-20270919@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270919T025500
+DTEND;TZID=America/New_York:20270919T045500
+SUMMARY:Amplified tide near Cedar Key (36% chance of flooding)
+DESCRIPTION:Predicted high tide 4.20 ft MLLW at 3:55 AM at NOAA gauge Ced
+ ar Key (8727520). Water there has been running about 0.54 ft above predi
+ ctions. Flood level used 4.9 ft MLLW. Check the National Weather Service
+  water level forecast for Cedar Key before you go: https://water.noaa.go
+ v/gauges/ckyf1 . Map flooding with the Sea Level Rise app for Catch the 
+ King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-CDKY-20270920@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270920T032500
+DTEND;TZID=America/New_York:20270920T052500
+SUMMARY:Amplified tide near Cedar Key (48% chance of flooding)
+DESCRIPTION:Predicted high tide 4.31 ft MLLW at 4:25 AM at NOAA gauge Ced
+ ar Key (8727520). Water there has been running about 0.54 ft above predi
+ ctions. Flood level used 4.9 ft MLLW. Check the National Weather Service
+  water level forecast for Cedar Key before you go: https://water.noaa.go
+ v/gauges/ckyf1 . Map flooding with the Sea Level Rise app for Catch the 
+ King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-CDKY-20270921@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270921T040100
+DTEND;TZID=America/New_York:20270921T060100
+SUMMARY:King tide near Cedar Key (53% chance of flooding)
+DESCRIPTION:Predicted high tide 4.37 ft MLLW at 5:01 AM at NOAA gauge Ced
+ ar Key (8727520). Water there has been running about 0.54 ft above predi
+ ctions. Flood level used 4.9 ft MLLW. Check the National Weather Service
+  water level forecast for Cedar Key before you go: https://water.noaa.go
+ v/gauges/ckyf1 . Map flooding with the Sea Level Rise app for Catch the 
+ King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-CDKY-20270922@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270922T044400
+DTEND;TZID=America/New_York:20270922T064400
+SUMMARY:Amplified tide near Cedar Key (50% chance of flooding)
+DESCRIPTION:Predicted high tide 4.34 ft MLLW at 5:44 AM at NOAA gauge Ced
+ ar Key (8727520). Water there has been running about 0.54 ft above predi
+ ctions. Flood level used 4.9 ft MLLW. Check the National Weather Service
+  water level forecast for Cedar Key before you go: https://water.noaa.go
+ v/gauges/ckyf1 . Map flooding with the Sea Level Rise app for Catch the 
+ King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-CDKY-20270923@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270923T053700
+DTEND;TZID=America/New_York:20270923T073700
+SUMMARY:Amplified tide near Cedar Key (39% chance of flooding)
+DESCRIPTION:Predicted high tide 4.22 ft MLLW at 6:37 AM at NOAA gauge Ced
+ ar Key (8727520). Water there has been running about 0.54 ft above predi
+ ctions. Flood level used 4.9 ft MLLW. Check the National Weather Service
+  water level forecast for Cedar Key before you go: https://water.noaa.go
+ v/gauges/ckyf1 . Map flooding with the Sea Level Rise app for Catch the 
+ King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-CDKY-20270927@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270927T111100
+DTEND;TZID=America/New_York:20270927T131100
+SUMMARY:Amplified tide near Cedar Key (36% chance of flooding)
+DESCRIPTION:Predicted high tide 4.20 ft MLLW at 12:11 PM at NOAA gauge Ce
+ dar Key (8727520). Water there has been running about 0.54 ft above pred
+ ictions. Flood level used 4.9 ft MLLW. Check the National Weather Servic
+ e water level forecast for Cedar Key before you go: https://water.noaa.g
+ ov/gauges/ckyf1 . Map flooding with the Sea Level Rise app for Catch the
+  King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-CDKY-20270928@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270928T121500
+DTEND;TZID=America/New_York:20270928T141500
+SUMMARY:Amplified tide near Cedar Key (50% chance of flooding)
+DESCRIPTION:Predicted high tide 4.33 ft MLLW at 1:15 PM at NOAA gauge Ced
+ ar Key (8727520). Water there has been running about 0.54 ft above predi
+ ctions. Flood level used 4.9 ft MLLW. Check the National Weather Service
+  water level forecast for Cedar Key before you go: https://water.noaa.go
+ v/gauges/ckyf1 . Map flooding with the Sea Level Rise app for Catch the 
+ King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-CDKY-20270929@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270929T131100
+DTEND;TZID=America/New_York:20270929T151100
+SUMMARY:King tide near Cedar Key (52% chance of flooding)
+DESCRIPTION:Predicted high tide 4.36 ft MLLW at 2:11 PM at NOAA gauge Ced
+ ar Key (8727520). Water there has been running about 0.54 ft above predi
+ ctions. Flood level used 4.9 ft MLLW. Check the National Weather Service
+  water level forecast for Cedar Key before you go: https://water.noaa.go
+ v/gauges/ckyf1 . Map flooding with the Sea Level Rise app for Catch the 
+ King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-CDKY-20270930@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270930T140100
+DTEND;TZID=America/New_York:20270930T160100
+SUMMARY:Amplified tide near Cedar Key (43% chance of flooding)
+DESCRIPTION:Predicted high tide 4.26 ft MLLW at 3:01 PM at NOAA gauge Ced
+ ar Key (8727520). Water there has been running about 0.54 ft above predi
+ ctions. Flood level used 4.9 ft MLLW. Check the National Weather Service
+  water level forecast for Cedar Key before you go: https://water.noaa.go
+ v/gauges/ckyf1 . Map flooding with the Sea Level Rise app for Catch the 
+ King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-CDKY-20271001@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271001T144800
+DTEND;TZID=America/New_York:20271001T164800
+SUMMARY:Amplified tide near Cedar Key (35% chance of flooding)
+DESCRIPTION:Predicted high tide 4.07 ft MLLW at 3:48 PM at NOAA gauge Ced
+ ar Key (8727520). Water there has been running about 0.54 ft above predi
+ ctions. Flood level used 4.9 ft MLLW. Check the National Weather Service
+  water level forecast for Cedar Key before you go: https://water.noaa.go
+ v/gauges/ckyf1 . Map flooding with the Sea Level Rise app for Catch the 
+ King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-CDKY-20271002@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271002T021500
+DTEND;TZID=America/New_York:20271002T041500
+SUMMARY:Amplified tide near Cedar Key (49% chance of flooding)
+DESCRIPTION:Predicted high tide 4.32 ft MLLW at 3:15 AM at NOAA gauge Ced
+ ar Key (8727520). Water there has been running about 0.54 ft above predi
+ ctions. Flood level used 4.9 ft MLLW. Check the National Weather Service
+  water level forecast for Cedar Key before you go: https://water.noaa.go
+ v/gauges/ckyf1 . Map flooding with the Sea Level Rise app for Catch the 
+ King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-CDKY-20271003@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271003T024600
+DTEND;TZID=America/New_York:20271003T044600
+SUMMARY:King tide near Cedar Key (54% chance of flooding)
+DESCRIPTION:Predicted high tide 4.37 ft MLLW at 3:46 AM at NOAA gauge Ced
+ ar Key (8727520). Water there has been running about 0.54 ft above predi
+ ctions. Flood level used 4.9 ft MLLW. Check the National Weather Service
+  water level forecast for Cedar Key before you go: https://water.noaa.go
+ v/gauges/ckyf1 . Map flooding with the Sea Level Rise app for Catch the 
+ King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-CDKY-20271004@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271004T031900
+DTEND;TZID=America/New_York:20271004T051900
+SUMMARY:Amplified tide near Cedar Key (51% chance of flooding)
+DESCRIPTION:Predicted high tide 4.34 ft MLLW at 4:19 AM at NOAA gauge Ced
+ ar Key (8727520). Water there has been running about 0.54 ft above predi
+ ctions. Flood level used 4.9 ft MLLW. Check the National Weather Service
+  water level forecast for Cedar Key before you go: https://water.noaa.go
+ v/gauges/ckyf1 . Map flooding with the Sea Level Rise app for Catch the 
+ King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-CDKY-20271005@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271005T035500
+DTEND;TZID=America/New_York:20271005T055500
+SUMMARY:Amplified tide near Cedar Key (39% chance of flooding)
+DESCRIPTION:Predicted high tide 4.22 ft MLLW at 4:55 AM at NOAA gauge Ced
+ ar Key (8727520). Water there has been running about 0.54 ft above predi
+ ctions. Flood level used 4.9 ft MLLW. Check the National Weather Service
+  water level forecast for Cedar Key before you go: https://water.noaa.go
+ v/gauges/ckyf1 . Map flooding with the Sea Level Rise app for Catch the 
+ King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-CDKY-20271017@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271017T014700
+DTEND;TZID=America/New_York:20271017T034700
+SUMMARY:Amplified tide near Cedar Key (35% chance of flooding)
+DESCRIPTION:Predicted high tide 4.19 ft MLLW at 2:47 AM at NOAA gauge Ced
+ ar Key (8727520). Water there has been running about 0.54 ft above predi
+ ctions. Flood level used 4.9 ft MLLW. Check the National Weather Service
+  water level forecast for Cedar Key before you go: https://water.noaa.go
+ v/gauges/ckyf1 . Map flooding with the Sea Level Rise app for Catch the 
+ King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-CDKY-20271018@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271018T021800
+DTEND;TZID=America/New_York:20271018T041800
+SUMMARY:Amplified tide near Cedar Key (47% chance of flooding)
+DESCRIPTION:Predicted high tide 4.30 ft MLLW at 3:18 AM at NOAA gauge Ced
+ ar Key (8727520). Water there has been running about 0.54 ft above predi
+ ctions. Flood level used 4.9 ft MLLW. Check the National Weather Service
+  water level forecast for Cedar Key before you go: https://water.noaa.go
+ v/gauges/ckyf1 . Map flooding with the Sea Level Rise app for Catch the 
+ King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-CDKY-20271019@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271019T025300
+DTEND;TZID=America/New_York:20271019T045300
+SUMMARY:King tide near Cedar Key (53% chance of flooding)
+DESCRIPTION:Predicted high tide 4.36 ft MLLW at 3:53 AM at NOAA gauge Ced
+ ar Key (8727520). Water there has been running about 0.54 ft above predi
+ ctions. Flood level used 4.9 ft MLLW. Check the National Weather Service
+  water level forecast for Cedar Key before you go: https://water.noaa.go
+ v/gauges/ckyf1 . Map flooding with the Sea Level Rise app for Catch the 
+ King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-CDKY-20271020@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271020T033400
+DTEND;TZID=America/New_York:20271020T053400
+SUMMARY:Amplified tide near Cedar Key (50% chance of flooding)
+DESCRIPTION:Predicted high tide 4.33 ft MLLW at 4:34 AM at NOAA gauge Ced
+ ar Key (8727520). Water there has been running about 0.54 ft above predi
+ ctions. Flood level used 4.9 ft MLLW. Check the National Weather Service
+  water level forecast for Cedar Key before you go: https://water.noaa.go
+ v/gauges/ckyf1 . Map flooding with the Sea Level Rise app for Catch the 
+ King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-CDKY-20271021@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271021T042300
+DTEND;TZID=America/New_York:20271021T062300
+SUMMARY:Amplified tide near Cedar Key (36% chance of flooding)
+DESCRIPTION:Predicted high tide 4.20 ft MLLW at 5:23 AM at NOAA gauge Ced
+ ar Key (8727520). Water there has been running about 0.54 ft above predi
+ ctions. Flood level used 4.9 ft MLLW. Check the National Weather Service
+  water level forecast for Cedar Key before you go: https://water.noaa.go
+ v/gauges/ckyf1 . Map flooding with the Sea Level Rise app for Catch the 
+ King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-CDKY-20271030@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271030T010600
+DTEND;TZID=America/New_York:20271030T030600
+SUMMARY:Amplified tide near Cedar Key (40% chance of flooding)
+DESCRIPTION:Predicted high tide 4.23 ft MLLW at 2:06 AM at NOAA gauge Ced
+ ar Key (8727520). Water there has been running about 0.54 ft above predi
+ ctions. Flood level used 4.9 ft MLLW. Check the National Weather Service
+  water level forecast for Cedar Key before you go: https://water.noaa.go
+ v/gauges/ckyf1 . Map flooding with the Sea Level Rise app for Catch the 
+ King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-CDKY-20271031@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271031T013800
+DTEND;TZID=America/New_York:20271031T033800
+SUMMARY:Amplified tide near Cedar Key (45% chance of flooding)
+DESCRIPTION:Predicted high tide 4.28 ft MLLW at 2:38 AM at NOAA gauge Ced
+ ar Key (8727520). Water there has been running about 0.54 ft above predi
+ ctions. Flood level used 4.9 ft MLLW. Check the National Weather Service
+  water level forecast for Cedar Key before you go: https://water.noaa.go
+ v/gauges/ckyf1 . Map flooding with the Sea Level Rise app for Catch the 
+ King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-CDKY-20271101@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271101T021100
+DTEND;TZID=America/New_York:20271101T041100
+SUMMARY:Amplified tide near Cedar Key (42% chance of flooding)
+DESCRIPTION:Predicted high tide 4.25 ft MLLW at 3:11 AM at NOAA gauge Ced
+ ar Key (8727520). Water there has been running about 0.54 ft above predi
+ ctions. Flood level used 4.9 ft MLLW. Check the National Weather Service
+  water level forecast for Cedar Key before you go: https://water.noaa.go
+ v/gauges/ckyf1 . Map flooding with the Sea Level Rise app for Catch the 
+ King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-CDKY-20271115@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271115T001600
+DTEND;TZID=America/New_York:20271115T021600
+SUMMARY:Amplified tide near Cedar Key (33% chance of flooding)
+DESCRIPTION:Predicted high tide 4.16 ft MLLW at 1:16 AM at NOAA gauge Ced
+ ar Key (8727520). Water there has been running about 0.54 ft above predi
+ ctions. Flood level used 4.9 ft MLLW. Check the National Weather Service
+  water level forecast for Cedar Key before you go: https://water.noaa.go
+ v/gauges/ckyf1 . Map flooding with the Sea Level Rise app for Catch the 
+ King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-CDKY-20271116@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271116T005400
+DTEND;TZID=America/New_York:20271116T025400
+SUMMARY:Amplified tide near Cedar Key (40% chance of flooding)
+DESCRIPTION:Predicted high tide 4.24 ft MLLW at 1:54 AM at NOAA gauge Ced
+ ar Key (8727520). Water there has been running about 0.54 ft above predi
+ ctions. Flood level used 4.9 ft MLLW. Check the National Weather Service
+  water level forecast for Cedar Key before you go: https://water.noaa.go
+ v/gauges/ckyf1 . Map flooding with the Sea Level Rise app for Catch the 
+ King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-CDKY-20271117@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271117T013500
+DTEND;TZID=America/New_York:20271117T033500
+SUMMARY:Amplified tide near Cedar Key (40% chance of flooding)
+DESCRIPTION:Predicted high tide 4.23 ft MLLW at 2:35 AM at NOAA gauge Ced
+ ar Key (8727520). Water there has been running about 0.54 ft above predi
+ ctions. Flood level used 4.9 ft MLLW. Check the National Weather Service
+  water level forecast for Cedar Key before you go: https://water.noaa.go
+ v/gauges/ckyf1 . Map flooding with the Sea Level Rise app for Catch the 
+ King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-CDKY-20271214@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271213T235800
+DTEND;TZID=America/New_York:20271214T015800
+SUMMARY:Highest tides of the month near Cedar Key (23% chance of flooding)
+DESCRIPTION:Predicted high tide 4.04 ft MLLW at 12:58 AM at NOAA gauge Ce
+ dar Key (8727520). Water there has been running about 0.54 ft above pred
+ ictions. Flood level used 4.9 ft MLLW. Check the National Weather Servic
+ e water level forecast for Cedar Key before you go: https://water.noaa.g
+ ov/gauges/ckyf1 . Map flooding with the Sea Level Rise app for Catch the
+  King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-CDKY-20271215@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271215T004300
+DTEND;TZID=America/New_York:20271215T024300
+SUMMARY:Highest tides of the month near Cedar Key (27% chance of flooding)
+DESCRIPTION:Predicted high tide 4.09 ft MLLW at 1:43 AM at NOAA gauge Ced
+ ar Key (8727520). Water there has been running about 0.54 ft above predi
+ ctions. Flood level used 4.9 ft MLLW. Check the National Weather Service
+  water level forecast for Cedar Key before you go: https://water.noaa.go
+ v/gauges/ckyf1 . Map flooding with the Sea Level Rise app for Catch the 
+ King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-CDKY-20271216@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271216T013100
+DTEND;TZID=America/New_York:20271216T033100
+SUMMARY:Highest tides of the month near Cedar Key (23% chance of flooding)
+DESCRIPTION:Predicted high tide 4.04 ft MLLW at 2:31 AM at NOAA gauge Ced
+ ar Key (8727520). Water there has been running about 0.54 ft above predi
+ ctions. Flood level used 4.9 ft MLLW. Check the National Weather Service
+  water level forecast for Cedar Key before you go: https://water.noaa.go
+ v/gauges/ckyf1 . Map flooding with the Sea Level Rise app for Catch the 
+ King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,1310 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//VIMS CCRM//Florida Tidal Flooding Calendar 2027//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:2027 high tides (FL) - Virginia Key (Miami)
+X-WR-TIMEZONE:America/New_York
+REFRESH-INTERVAL;VALUE=DURATION:P7D
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:ctk2027-fl-VAKY-20270122@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270122T073700
+DTEND;TZID=America/New_York:20270122T093700
+SUMMARY:Highest tides of the month near Virginia Key (Miami) (10% chance 
+ of flooding)
+DESCRIPTION:Predicted high tide 2.24 ft MLLW at 8:37 AM at NOAA gauge Vir
+ ginia Key (Miami) (8723214). Water there has been running about 0.56 ft 
+ above predictions. Flood level used 3.2 ft MLLW. Check the National Weat
+ her Service water level forecast for Virginia Key (Miami) before you go:
+  https://water.noaa.gov/gauges/vakf1 . Map flooding with the Sea Level R
+ ise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-VAKY-20270123@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270123T082600
+DTEND;TZID=America/New_York:20270123T102600
+SUMMARY:Highest tides of the month near Virginia Key (Miami) (13% chance 
+ of flooding)
+DESCRIPTION:Predicted high tide 2.28 ft MLLW at 9:26 AM at NOAA gauge Vir
+ ginia Key (Miami) (8723214). Water there has been running about 0.56 ft 
+ above predictions. Flood level used 3.2 ft MLLW. Check the National Weat
+ her Service water level forecast for Virginia Key (Miami) before you go:
+  https://water.noaa.gov/gauges/vakf1 . Map flooding with the Sea Level R
+ ise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-VAKY-20270124@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270124T091300
+DTEND;TZID=America/New_York:20270124T111300
+SUMMARY:Highest tides of the month near Virginia Key (Miami) (11% chance 
+ of flooding)
+DESCRIPTION:Predicted high tide 2.26 ft MLLW at 10:13 AM at NOAA gauge Vi
+ rginia Key (Miami) (8723214). Water there has been running about 0.56 ft
+  above predictions. Flood level used 3.2 ft MLLW. Check the National Wea
+ ther Service water level forecast for Virginia Key (Miami) before you go
+ : https://water.noaa.gov/gauges/vakf1 . Map flooding with the Sea Level 
+ Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-VAKY-20270220@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270220T071500
+DTEND;TZID=America/New_York:20270220T091500
+SUMMARY:Highest tides of the month near Virginia Key (Miami) (10% chance 
+ of flooding)
+DESCRIPTION:Predicted high tide 2.18 ft MLLW at 8:15 AM at NOAA gauge Vir
+ ginia Key (Miami) (8723214). Water there has been running about 0.56 ft 
+ above predictions. Flood level used 3.2 ft MLLW. Check the National Weat
+ her Service water level forecast for Virginia Key (Miami) before you go:
+  https://water.noaa.gov/gauges/vakf1 . Map flooding with the Sea Level R
+ ise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-VAKY-20270221@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270221T080200
+DTEND;TZID=America/New_York:20270221T100200
+SUMMARY:Highest tides of the month near Virginia Key (Miami) (12% chance 
+ of flooding)
+DESCRIPTION:Predicted high tide 2.22 ft MLLW at 9:02 AM at NOAA gauge Vir
+ ginia Key (Miami) (8723214). Water there has been running about 0.56 ft 
+ above predictions. Flood level used 3.2 ft MLLW. Check the National Weat
+ her Service water level forecast for Virginia Key (Miami) before you go:
+  https://water.noaa.gov/gauges/vakf1 . Map flooding with the Sea Level R
+ ise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-VAKY-20270222@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270222T084800
+DTEND;TZID=America/New_York:20270222T104800
+SUMMARY:Highest tides of the month near Virginia Key (Miami) (11% chance 
+ of flooding)
+DESCRIPTION:Predicted high tide 2.21 ft MLLW at 9:48 AM at NOAA gauge Vir
+ ginia Key (Miami) (8723214). Water there has been running about 0.56 ft 
+ above predictions. Flood level used 3.2 ft MLLW. Check the National Weat
+ her Service water level forecast for Virginia Key (Miami) before you go:
+  https://water.noaa.gov/gauges/vakf1 . Map flooding with the Sea Level R
+ ise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-VAKY-20270321@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270321T075000
+DTEND;TZID=America/New_York:20270321T095000
+SUMMARY:Highest tides of the month near Virginia Key (Miami) (18% chance 
+ of flooding)
+DESCRIPTION:Predicted high tide 2.23 ft MLLW at 8:50 AM at NOAA gauge Vir
+ ginia Key (Miami) (8723214). Water there has been running about 0.56 ft 
+ above predictions. Flood level used 3.2 ft MLLW. Check the National Weat
+ her Service water level forecast for Virginia Key (Miami) before you go:
+  https://water.noaa.gov/gauges/vakf1 . Map flooding with the Sea Level R
+ ise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-VAKY-20270322@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270322T083600
+DTEND;TZID=America/New_York:20270322T103600
+SUMMARY:Highest tides of the month near Virginia Key (Miami) (20% chance 
+ of flooding)
+DESCRIPTION:Predicted high tide 2.26 ft MLLW at 9:36 AM at NOAA gauge Vir
+ ginia Key (Miami) (8723214). Water there has been running about 0.56 ft 
+ above predictions. Flood level used 3.2 ft MLLW. Check the National Weat
+ her Service water level forecast for Virginia Key (Miami) before you go:
+  https://water.noaa.gov/gauges/vakf1 . Map flooding with the Sea Level R
+ ise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-VAKY-20270323@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270323T092100
+DTEND;TZID=America/New_York:20270323T112100
+SUMMARY:Highest tides of the month near Virginia Key (Miami) (17% chance 
+ of flooding)
+DESCRIPTION:Predicted high tide 2.24 ft MLLW at 10:21 AM at NOAA gauge Vi
+ rginia Key (Miami) (8723214). Water there has been running about 0.56 ft
+  above predictions. Flood level used 3.2 ft MLLW. Check the National Wea
+ ther Service water level forecast for Virginia Key (Miami) before you go
+ : https://water.noaa.gov/gauges/vakf1 . Map flooding with the Sea Level 
+ Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-VAKY-20270419@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270419T195800
+DTEND;TZID=America/New_York:20270419T215800
+SUMMARY:Highest tides of the month near Virginia Key (Miami) (21% chance 
+ of flooding)
+DESCRIPTION:Predicted high tide 2.39 ft MLLW at 8:58 PM at NOAA gauge Vir
+ ginia Key (Miami) (8723214). Water there has been running about 0.56 ft 
+ above predictions. Flood level used 3.2 ft MLLW. Check the National Weat
+ her Service water level forecast for Virginia Key (Miami) before you go:
+  https://water.noaa.gov/gauges/vakf1 . Map flooding with the Sea Level R
+ ise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-VAKY-20270420@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270420T204600
+DTEND;TZID=America/New_York:20270420T224600
+SUMMARY:Highest tides of the month near Virginia Key (Miami) (21% chance 
+ of flooding)
+DESCRIPTION:Predicted high tide 2.40 ft MLLW at 9:46 PM at NOAA gauge Vir
+ ginia Key (Miami) (8723214). Water there has been running about 0.56 ft 
+ above predictions. Flood level used 3.2 ft MLLW. Check the National Weat
+ her Service water level forecast for Virginia Key (Miami) before you go:
+  https://water.noaa.gov/gauges/vakf1 . Map flooding with the Sea Level R
+ ise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-VAKY-20270421@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270421T213000
+DTEND;TZID=America/New_York:20270421T233000
+SUMMARY:Highest tides of the month near Virginia Key (Miami) (18% chance 
+ of flooding)
+DESCRIPTION:Predicted high tide 2.36 ft MLLW at 10:30 PM at NOAA gauge Vi
+ rginia Key (Miami) (8723214). Water there has been running about 0.56 ft
+  above predictions. Flood level used 3.2 ft MLLW. Check the National Wea
+ ther Service water level forecast for Virginia Key (Miami) before you go
+ : https://water.noaa.gov/gauges/vakf1 . Map flooding with the Sea Level 
+ Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-VAKY-20270506@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270506T211300
+DTEND;TZID=America/New_York:20270506T231300
+SUMMARY:Highest tides of the month near Virginia Key (Miami) (16% chance 
+ of flooding)
+DESCRIPTION:Predicted high tide 2.34 ft MLLW at 10:13 PM at NOAA gauge Vi
+ rginia Key (Miami) (8723214). Water there has been running about 0.56 ft
+  above predictions. Flood level used 3.2 ft MLLW. Check the National Wea
+ ther Service water level forecast for Virginia Key (Miami) before you go
+ : https://water.noaa.gov/gauges/vakf1 . Map flooding with the Sea Level 
+ Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-VAKY-20270507@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270507T220000
+DTEND;TZID=America/New_York:20270508T000000
+SUMMARY:Highest tides of the month near Virginia Key (Miami) (17% chance 
+ of flooding)
+DESCRIPTION:Predicted high tide 2.35 ft MLLW at 11:00 PM at NOAA gauge Vi
+ rginia Key (Miami) (8723214). Water there has been running about 0.56 ft
+  above predictions. Flood level used 3.2 ft MLLW. Check the National Wea
+ ther Service water level forecast for Virginia Key (Miami) before you go
+ : https://water.noaa.gov/gauges/vakf1 . Map flooding with the Sea Level 
+ Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-VAKY-20270508@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270508T224900
+DTEND;TZID=America/New_York:20270509T004900
+SUMMARY:Highest tides of the month near Virginia Key (Miami) (16% chance 
+ of flooding)
+DESCRIPTION:Predicted high tide 2.33 ft MLLW at 11:49 PM at NOAA gauge Vi
+ rginia Key (Miami) (8723214). Water there has been running about 0.56 ft
+  above predictions. Flood level used 3.2 ft MLLW. Check the National Wea
+ ther Service water level forecast for Virginia Key (Miami) before you go
+ : https://water.noaa.gov/gauges/vakf1 . Map flooding with the Sea Level 
+ Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-VAKY-20270604@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270604T205300
+DTEND;TZID=America/New_York:20270604T225300
+SUMMARY:Highest tides of the month near Virginia Key (Miami) (14% chance 
+ of flooding)
+DESCRIPTION:Predicted high tide 2.30 ft MLLW at 9:53 PM at NOAA gauge Vir
+ ginia Key (Miami) (8723214). Water there has been running about 0.56 ft 
+ above predictions. Flood level used 3.2 ft MLLW. Check the National Weat
+ her Service water level forecast for Virginia Key (Miami) before you go:
+  https://water.noaa.gov/gauges/vakf1 . Map flooding with the Sea Level R
+ ise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-VAKY-20270605@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270605T214200
+DTEND;TZID=America/New_York:20270605T234200
+SUMMARY:Highest tides of the month near Virginia Key (Miami) (16% chance 
+ of flooding)
+DESCRIPTION:Predicted high tide 2.33 ft MLLW at 10:42 PM at NOAA gauge Vi
+ rginia Key (Miami) (8723214). Water there has been running about 0.56 ft
+  above predictions. Flood level used 3.2 ft MLLW. Check the National Wea
+ ther Service water level forecast for Virginia Key (Miami) before you go
+ : https://water.noaa.gov/gauges/vakf1 . Map flooding with the Sea Level 
+ Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-VAKY-20270606@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270606T223200
+DTEND;TZID=America/New_York:20270607T003200
+SUMMARY:Highest tides of the month near Virginia Key (Miami) (16% chance 
+ of flooding)
+DESCRIPTION:Predicted high tide 2.33 ft MLLW at 11:32 PM at NOAA gauge Vi
+ rginia Key (Miami) (8723214). Water there has been running about 0.56 ft
+  above predictions. Flood level used 3.2 ft MLLW. Check the National Wea
+ ther Service water level forecast for Virginia Key (Miami) before you go
+ : https://water.noaa.gov/gauges/vakf1 . Map flooding with the Sea Level 
+ Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-VAKY-20270703@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270703T203200
+DTEND;TZID=America/New_York:20270703T223200
+SUMMARY:Highest tides of the month near Virginia Key (Miami) (12% chance 
+ of flooding)
+DESCRIPTION:Predicted high tide 2.27 ft MLLW at 9:32 PM at NOAA gauge Vir
+ ginia Key (Miami) (8723214). Water there has been running about 0.56 ft 
+ above predictions. Flood level used 3.2 ft MLLW. Check the National Weat
+ her Service water level forecast for Virginia Key (Miami) before you go:
+  https://water.noaa.gov/gauges/vakf1 . Map flooding with the Sea Level R
+ ise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-VAKY-20270704@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270704T212300
+DTEND;TZID=America/New_York:20270704T232300
+SUMMARY:Highest tides of the month near Virginia Key (Miami) (16% chance 
+ of flooding)
+DESCRIPTION:Predicted high tide 2.34 ft MLLW at 10:23 PM at NOAA gauge Vi
+ rginia Key (Miami) (8723214). Water there has been running about 0.56 ft
+  above predictions. Flood level used 3.2 ft MLLW. Check the National Wea
+ ther Service water level forecast for Virginia Key (Miami) before you go
+ : https://water.noaa.gov/gauges/vakf1 . Map flooding with the Sea Level 
+ Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-VAKY-20270705@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270705T093400
+DTEND;TZID=America/New_York:20270705T113400
+SUMMARY:Highest tides of the month near Virginia Key (Miami) (18% chance 
+ of flooding)
+DESCRIPTION:Predicted high tide 2.24 ft MLLW at 10:34 AM at NOAA gauge Vi
+ rginia Key (Miami) (8723214). Water there has been running about 0.56 ft
+  above predictions. Flood level used 3.2 ft MLLW. Check the National Wea
+ ther Service water level forecast for Virginia Key (Miami) before you go
+ : https://water.noaa.gov/gauges/vakf1 . Map flooding with the Sea Level 
+ Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-VAKY-20270803@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270803T091900
+DTEND;TZID=America/New_York:20270803T111900
+SUMMARY:Amplified tide near Virginia Key (Miami) (35% chance of flooding)
+DESCRIPTION:Predicted high tide 2.48 ft MLLW at 10:19 AM at NOAA gauge Vi
+ rginia Key (Miami) (8723214). Water there has been running about 0.56 ft
+  above predictions. Flood level used 3.2 ft MLLW. Check the National Wea
+ ther Service water level forecast for Virginia Key (Miami) before you go
+ : https://water.noaa.gov/gauges/vakf1 . Map flooding with the Sea Level 
+ Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-VAKY-20270804@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270804T101100
+DTEND;TZID=America/New_York:20270804T121100
+SUMMARY:Amplified tide near Virginia Key (Miami) (34% chance of flooding)
+DESCRIPTION:Predicted high tide 2.51 ft MLLW at 11:11 AM at NOAA gauge Vi
+ rginia Key (Miami) (8723214). Water there has been running about 0.56 ft
+  above predictions. Flood level used 3.2 ft MLLW. Check the National Wea
+ ther Service water level forecast for Virginia Key (Miami) before you go
+ : https://water.noaa.gov/gauges/vakf1 . Map flooding with the Sea Level 
+ Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-VAKY-20270829@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270829T185500
+DTEND;TZID=America/New_York:20270829T205500
+SUMMARY:Amplified tide near Virginia Key (Miami) (38% chance of flooding)
+DESCRIPTION:Predicted high tide 2.55 ft MLLW at 7:55 PM at NOAA gauge Vir
+ ginia Key (Miami) (8723214). Water there has been running about 0.56 ft 
+ above predictions. Flood level used 3.2 ft MLLW. Check the National Weat
+ her Service water level forecast for Virginia Key (Miami) before you go:
+  https://water.noaa.gov/gauges/vakf1 . Map flooding with the Sea Level R
+ ise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-VAKY-20270830@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270830T071300
+DTEND;TZID=America/New_York:20270830T091300
+SUMMARY:King tide near Virginia Key (Miami) (53% chance of flooding)
+DESCRIPTION:Predicted high tide 2.62 ft MLLW at 8:13 AM at NOAA gauge Vir
+ ginia Key (Miami) (8723214). Water there has been running about 0.56 ft 
+ above predictions. Flood level used 3.2 ft MLLW. Check the National Weat
+ her Service water level forecast for Virginia Key (Miami) before you go:
+  https://water.noaa.gov/gauges/vakf1 . Map flooding with the Sea Level R
+ ise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-VAKY-20270831@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270831T080800
+DTEND;TZID=America/New_York:20270831T100800
+SUMMARY:King tide near Virginia Key (Miami) (64% chance of flooding)
+DESCRIPTION:Predicted high tide 2.75 ft MLLW at 9:08 AM at NOAA gauge Vir
+ ginia Key (Miami) (8723214). Water there has been running about 0.56 ft 
+ above predictions. Flood level used 3.2 ft MLLW. Check the National Weat
+ her Service water level forecast for Virginia Key (Miami) before you go:
+  https://water.noaa.gov/gauges/vakf1 . Map flooding with the Sea Level R
+ ise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-VAKY-20270901@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270901T090100
+DTEND;TZID=America/New_York:20270901T110100
+SUMMARY:King tide near Virginia Key (Miami) (73% chance of flooding)
+DESCRIPTION:Predicted high tide 2.82 ft MLLW at 10:01 AM at NOAA gauge Vi
+ rginia Key (Miami) (8723214). Water there has been running about 0.56 ft
+  above predictions. Flood level used 3.2 ft MLLW. Check the National Wea
+ ther Service water level forecast for Virginia Key (Miami) before you go
+ : https://water.noaa.gov/gauges/vakf1 . Map flooding with the Sea Level 
+ Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-VAKY-20270902@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270902T095100
+DTEND;TZID=America/New_York:20270902T115100
+SUMMARY:King tide near Virginia Key (Miami) (75% chance of flooding)
+DESCRIPTION:Predicted high tide 2.83 ft MLLW at 10:51 AM at NOAA gauge Vi
+ rginia Key (Miami) (8723214). Water there has been running about 0.56 ft
+  above predictions. Flood level used 3.2 ft MLLW. Check the National Wea
+ ther Service water level forecast for Virginia Key (Miami) before you go
+ : https://water.noaa.gov/gauges/vakf1 . Map flooding with the Sea Level 
+ Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-VAKY-20270903@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270903T104100
+DTEND;TZID=America/New_York:20270903T124100
+SUMMARY:King tide near Virginia Key (Miami) (68% chance of flooding)
+DESCRIPTION:Predicted high tide 2.78 ft MLLW at 11:41 AM at NOAA gauge Vi
+ rginia Key (Miami) (8723214). Water there has been running about 0.56 ft
+  above predictions. Flood level used 3.2 ft MLLW. Check the National Wea
+ ther Service water level forecast for Virginia Key (Miami) before you go
+ : https://water.noaa.gov/gauges/vakf1 . Map flooding with the Sea Level 
+ Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-VAKY-20270904@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270904T113100
+DTEND;TZID=America/New_York:20270904T133100
+SUMMARY:King tide near Virginia Key (Miami) (53% chance of flooding)
+DESCRIPTION:Predicted high tide 2.67 ft MLLW at 12:31 PM at NOAA gauge Vi
+ rginia Key (Miami) (8723214). Water there has been running about 0.56 ft
+  above predictions. Flood level used 3.2 ft MLLW. Check the National Wea
+ ther Service water level forecast for Virginia Key (Miami) before you go
+ : https://water.noaa.gov/gauges/vakf1 . Map flooding with the Sea Level 
+ Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-VAKY-20270905@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270905T122200
+DTEND;TZID=America/New_York:20270905T142200
+SUMMARY:Amplified tide near Virginia Key (Miami) (36% chance of flooding)
+DESCRIPTION:Predicted high tide 2.53 ft MLLW at 1:22 PM at NOAA gauge Vir
+ ginia Key (Miami) (8723214). Water there has been running about 0.56 ft 
+ above predictions. Flood level used 3.2 ft MLLW. Check the National Weat
+ her Service water level forecast for Virginia Key (Miami) before you go:
+  https://water.noaa.gov/gauges/vakf1 . Map flooding with the Sea Level R
+ ise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-VAKY-20270915@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270915T081900
+DTEND;TZID=America/New_York:20270915T101900
+SUMMARY:Amplified tide near Virginia Key (Miami) (35% chance of flooding)
+DESCRIPTION:Predicted high tide 2.53 ft MLLW at 9:19 AM at NOAA gauge Vir
+ ginia Key (Miami) (8723214). Water there has been running about 0.56 ft 
+ above predictions. Flood level used 3.2 ft MLLW. Check the National Weat
+ her Service water level forecast for Virginia Key (Miami) before you go:
+  https://water.noaa.gov/gauges/vakf1 . Map flooding with the Sea Level R
+ ise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-VAKY-20270916@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270916T090000
+DTEND;TZID=America/New_York:20270916T110000
+SUMMARY:Amplified tide near Virginia Key (Miami) (40% chance of flooding)
+DESCRIPTION:Predicted high tide 2.57 ft MLLW at 10:00 AM at NOAA gauge Vi
+ rginia Key (Miami) (8723214). Water there has been running about 0.56 ft
+  above predictions. Flood level used 3.2 ft MLLW. Check the National Wea
+ ther Service water level forecast for Virginia Key (Miami) before you go
+ : https://water.noaa.gov/gauges/vakf1 . Map flooding with the Sea Level 
+ Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-VAKY-20270917@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270917T094000
+DTEND;TZID=America/New_York:20270917T114000
+SUMMARY:Amplified tide near Virginia Key (Miami) (43% chance of flooding)
+DESCRIPTION:Predicted high tide 2.59 ft MLLW at 10:40 AM at NOAA gauge Vi
+ rginia Key (Miami) (8723214). Water there has been running about 0.56 ft
+  above predictions. Flood level used 3.2 ft MLLW. Check the National Wea
+ ther Service water level forecast for Virginia Key (Miami) before you go
+ : https://water.noaa.gov/gauges/vakf1 . Map flooding with the Sea Level 
+ Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-VAKY-20270918@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270918T101900
+DTEND;TZID=America/New_York:20270918T121900
+SUMMARY:Amplified tide near Virginia Key (Miami) (42% chance of flooding)
+DESCRIPTION:Predicted high tide 2.59 ft MLLW at 11:19 AM at NOAA gauge Vi
+ rginia Key (Miami) (8723214). Water there has been running about 0.56 ft
+  above predictions. Flood level used 3.2 ft MLLW. Check the National Wea
+ ther Service water level forecast for Virginia Key (Miami) before you go
+ : https://water.noaa.gov/gauges/vakf1 . Map flooding with the Sea Level 
+ Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-VAKY-20270919@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270919T110100
+DTEND;TZID=America/New_York:20270919T130100
+SUMMARY:Amplified tide near Virginia Key (Miami) (38% chance of flooding)
+DESCRIPTION:Predicted high tide 2.56 ft MLLW at 12:01 PM at NOAA gauge Vi
+ rginia Key (Miami) (8723214). Water there has been running about 0.56 ft
+  above predictions. Flood level used 3.2 ft MLLW. Check the National Wea
+ ther Service water level forecast for Virginia Key (Miami) before you go
+ : https://water.noaa.gov/gauges/vakf1 . Map flooding with the Sea Level 
+ Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-VAKY-20270920@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270920T114600
+DTEND;TZID=America/New_York:20270920T134600
+SUMMARY:Amplified tide near Virginia Key (Miami) (34% chance of flooding)
+DESCRIPTION:Predicted high tide 2.51 ft MLLW at 12:46 PM at NOAA gauge Vi
+ rginia Key (Miami) (8723214). Water there has been running about 0.56 ft
+  above predictions. Flood level used 3.2 ft MLLW. Check the National Wea
+ ther Service water level forecast for Virginia Key (Miami) before you go
+ : https://water.noaa.gov/gauges/vakf1 . Map flooding with the Sea Level 
+ Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-VAKY-20270925@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270925T164300
+DTEND;TZID=America/New_York:20270925T184300
+SUMMARY:Amplified tide near Virginia Key (Miami) (37% chance of flooding)
+DESCRIPTION:Predicted high tide 2.55 ft MLLW at 5:43 PM at NOAA gauge Vir
+ ginia Key (Miami) (8723214). Water there has been running about 0.56 ft 
+ above predictions. Flood level used 3.2 ft MLLW. Check the National Weat
+ her Service water level forecast for Virginia Key (Miami) before you go:
+  https://water.noaa.gov/gauges/vakf1 . Map flooding with the Sea Level R
+ ise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-VAKY-20270926@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270926T174000
+DTEND;TZID=America/New_York:20270926T194000
+SUMMARY:King tide near Virginia Key (Miami) (53% chance of flooding)
+DESCRIPTION:Predicted high tide 2.67 ft MLLW at 6:40 PM at NOAA gauge Vir
+ ginia Key (Miami) (8723214). Water there has been running about 0.56 ft 
+ above predictions. Flood level used 3.2 ft MLLW. Check the National Weat
+ her Service water level forecast for Virginia Key (Miami) before you go:
+  https://water.noaa.gov/gauges/vakf1 . Map flooding with the Sea Level R
+ ise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-VAKY-20270927@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270927T183100
+DTEND;TZID=America/New_York:20270927T203100
+SUMMARY:King tide near Virginia Key (Miami) (69% chance of flooding)
+DESCRIPTION:Predicted high tide 2.79 ft MLLW at 7:31 PM at NOAA gauge Vir
+ ginia Key (Miami) (8723214). Water there has been running about 0.56 ft 
+ above predictions. Flood level used 3.2 ft MLLW. Check the National Weat
+ her Service water level forecast for Virginia Key (Miami) before you go:
+  https://water.noaa.gov/gauges/vakf1 . Map flooding with the Sea Level R
+ ise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-VAKY-20270928@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270928T065800
+DTEND;TZID=America/New_York:20270928T085800
+SUMMARY:King tide near Virginia Key (Miami) (83% chance of flooding)
+DESCRIPTION:Predicted high tide 2.92 ft MLLW at 7:58 AM at NOAA gauge Vir
+ ginia Key (Miami) (8723214). Water there has been running about 0.56 ft 
+ above predictions. Flood level used 3.2 ft MLLW. Check the National Weat
+ her Service water level forecast for Virginia Key (Miami) before you go:
+  https://water.noaa.gov/gauges/vakf1 . Map flooding with the Sea Level R
+ ise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-VAKY-20270929@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270929T075100
+DTEND;TZID=America/New_York:20270929T095100
+SUMMARY:King tide near Virginia Key (Miami) (91% chance of flooding)
+DESCRIPTION:Predicted high tide 3.02 ft MLLW at 8:51 AM at NOAA gauge Vir
+ ginia Key (Miami) (8723214). Water there has been running about 0.56 ft 
+ above predictions. Flood level used 3.2 ft MLLW. Check the National Weat
+ her Service water level forecast for Virginia Key (Miami) before you go:
+  https://water.noaa.gov/gauges/vakf1 . Map flooding with the Sea Level R
+ ise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-VAKY-20270930@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270930T084100
+DTEND;TZID=America/New_York:20270930T104100
+SUMMARY:King tide near Virginia Key (Miami) (94% chance of flooding)
+DESCRIPTION:Predicted high tide 3.07 ft MLLW at 9:41 AM at NOAA gauge Vir
+ ginia Key (Miami) (8723214). Water there has been running about 0.56 ft 
+ above predictions. Flood level used 3.2 ft MLLW. Check the National Weat
+ her Service water level forecast for Virginia Key (Miami) before you go:
+  https://water.noaa.gov/gauges/vakf1 . Map flooding with the Sea Level R
+ ise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-VAKY-20271001@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271001T092900
+DTEND;TZID=America/New_York:20271001T112900
+SUMMARY:King tide near Virginia Key (Miami) (93% chance of flooding)
+DESCRIPTION:Predicted high tide 3.05 ft MLLW at 10:29 AM at NOAA gauge Vi
+ rginia Key (Miami) (8723214). Water there has been running about 0.56 ft
+  above predictions. Flood level used 3.2 ft MLLW. Check the National Wea
+ ther Service water level forecast for Virginia Key (Miami) before you go
+ : https://water.noaa.gov/gauges/vakf1 . Map flooding with the Sea Level 
+ Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-VAKY-20271002@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271002T101600
+DTEND;TZID=America/New_York:20271002T121600
+SUMMARY:King tide near Virginia Key (Miami) (88% chance of flooding)
+DESCRIPTION:Predicted high tide 2.97 ft MLLW at 11:16 AM at NOAA gauge Vi
+ rginia Key (Miami) (8723214). Water there has been running about 0.56 ft
+  above predictions. Flood level used 3.2 ft MLLW. Check the National Wea
+ ther Service water level forecast for Virginia Key (Miami) before you go
+ : https://water.noaa.gov/gauges/vakf1 . Map flooding with the Sea Level 
+ Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-VAKY-20271003@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271003T110400
+DTEND;TZID=America/New_York:20271003T130400
+SUMMARY:King tide near Virginia Key (Miami) (76% chance of flooding)
+DESCRIPTION:Predicted high tide 2.84 ft MLLW at 12:04 PM at NOAA gauge Vi
+ rginia Key (Miami) (8723214). Water there has been running about 0.56 ft
+  above predictions. Flood level used 3.2 ft MLLW. Check the National Wea
+ ther Service water level forecast for Virginia Key (Miami) before you go
+ : https://water.noaa.gov/gauges/vakf1 . Map flooding with the Sea Level 
+ Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-VAKY-20271004@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271004T115300
+DTEND;TZID=America/New_York:20271004T135300
+SUMMARY:King tide near Virginia Key (Miami) (57% chance of flooding)
+DESCRIPTION:Predicted high tide 2.70 ft MLLW at 12:53 PM at NOAA gauge Vi
+ rginia Key (Miami) (8723214). Water there has been running about 0.56 ft
+  above predictions. Flood level used 3.2 ft MLLW. Check the National Wea
+ ther Service water level forecast for Virginia Key (Miami) before you go
+ : https://water.noaa.gov/gauges/vakf1 . Map flooding with the Sea Level 
+ Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-VAKY-20271005@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271005T124400
+DTEND;TZID=America/New_York:20271005T144400
+SUMMARY:Amplified tide near Virginia Key (Miami) (38% chance of flooding)
+DESCRIPTION:Predicted high tide 2.56 ft MLLW at 1:44 PM at NOAA gauge Vir
+ ginia Key (Miami) (8723214). Water there has been running about 0.56 ft 
+ above predictions. Flood level used 3.2 ft MLLW. Check the National Weat
+ her Service water level forecast for Virginia Key (Miami) before you go:
+  https://water.noaa.gov/gauges/vakf1 . Map flooding with the Sea Level R
+ ise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-VAKY-20271012@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271012T062300
+DTEND;TZID=America/New_York:20271012T082300
+SUMMARY:Amplified tide near Virginia Key (Miami) (39% chance of flooding)
+DESCRIPTION:Predicted high tide 2.55 ft MLLW at 7:23 AM at NOAA gauge Vir
+ ginia Key (Miami) (8723214). Water there has been running about 0.56 ft 
+ above predictions. Flood level used 3.2 ft MLLW. Check the National Weat
+ her Service water level forecast for Virginia Key (Miami) before you go:
+  https://water.noaa.gov/gauges/vakf1 . Map flooding with the Sea Level R
+ ise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-VAKY-20271013@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271013T070800
+DTEND;TZID=America/New_York:20271013T090800
+SUMMARY:Amplified tide near Virginia Key (Miami) (51% chance of flooding)
+DESCRIPTION:Predicted high tide 2.65 ft MLLW at 8:08 AM at NOAA gauge Vir
+ ginia Key (Miami) (8723214). Water there has been running about 0.56 ft 
+ above predictions. Flood level used 3.2 ft MLLW. Check the National Weat
+ her Service water level forecast for Virginia Key (Miami) before you go:
+  https://water.noaa.gov/gauges/vakf1 . Map flooding with the Sea Level R
+ ise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-VAKY-20271014@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271014T075100
+DTEND;TZID=America/New_York:20271014T095100
+SUMMARY:King tide near Virginia Key (Miami) (61% chance of flooding)
+DESCRIPTION:Predicted high tide 2.73 ft MLLW at 8:51 AM at NOAA gauge Vir
+ ginia Key (Miami) (8723214). Water there has been running about 0.56 ft 
+ above predictions. Flood level used 3.2 ft MLLW. Check the National Weat
+ her Service water level forecast for Virginia Key (Miami) before you go:
+  https://water.noaa.gov/gauges/vakf1 . Map flooding with the Sea Level R
+ ise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-VAKY-20271015@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271015T083300
+DTEND;TZID=America/New_York:20271015T103300
+SUMMARY:King tide near Virginia Key (Miami) (68% chance of flooding)
+DESCRIPTION:Predicted high tide 2.78 ft MLLW at 9:33 AM at NOAA gauge Vir
+ ginia Key (Miami) (8723214). Water there has been running about 0.56 ft 
+ above predictions. Flood level used 3.2 ft MLLW. Check the National Weat
+ her Service water level forecast for Virginia Key (Miami) before you go:
+  https://water.noaa.gov/gauges/vakf1 . Map flooding with the Sea Level R
+ ise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-VAKY-20271016@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271016T091400
+DTEND;TZID=America/New_York:20271016T111400
+SUMMARY:King tide near Virginia Key (Miami) (71% chance of flooding)
+DESCRIPTION:Predicted high tide 2.81 ft MLLW at 10:14 AM at NOAA gauge Vi
+ rginia Key (Miami) (8723214). Water there has been running about 0.56 ft
+  above predictions. Flood level used 3.2 ft MLLW. Check the National Wea
+ ther Service water level forecast for Virginia Key (Miami) before you go
+ : https://water.noaa.gov/gauges/vakf1 . Map flooding with the Sea Level 
+ Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-VAKY-20271017@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271017T095600
+DTEND;TZID=America/New_York:20271017T115600
+SUMMARY:King tide near Virginia Key (Miami) (70% chance of flooding)
+DESCRIPTION:Predicted high tide 2.80 ft MLLW at 10:56 AM at NOAA gauge Vi
+ rginia Key (Miami) (8723214). Water there has been running about 0.56 ft
+  above predictions. Flood level used 3.2 ft MLLW. Check the National Wea
+ ther Service water level forecast for Virginia Key (Miami) before you go
+ : https://water.noaa.gov/gauges/vakf1 . Map flooding with the Sea Level 
+ Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-VAKY-20271018@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271018T104000
+DTEND;TZID=America/New_York:20271018T124000
+SUMMARY:King tide near Virginia Key (Miami) (66% chance of flooding)
+DESCRIPTION:Predicted high tide 2.76 ft MLLW at 11:40 AM at NOAA gauge Vi
+ rginia Key (Miami) (8723214). Water there has been running about 0.56 ft
+  above predictions. Flood level used 3.2 ft MLLW. Check the National Wea
+ ther Service water level forecast for Virginia Key (Miami) before you go
+ : https://water.noaa.gov/gauges/vakf1 . Map flooding with the Sea Level 
+ Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-VAKY-20271019@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271019T112700
+DTEND;TZID=America/New_York:20271019T132700
+SUMMARY:King tide near Virginia Key (Miami) (58% chance of flooding)
+DESCRIPTION:Predicted high tide 2.71 ft MLLW at 12:27 PM at NOAA gauge Vi
+ rginia Key (Miami) (8723214). Water there has been running about 0.56 ft
+  above predictions. Flood level used 3.2 ft MLLW. Check the National Wea
+ ther Service water level forecast for Virginia Key (Miami) before you go
+ : https://water.noaa.gov/gauges/vakf1 . Map flooding with the Sea Level 
+ Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-VAKY-20271020@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271020T122000
+DTEND;TZID=America/New_York:20271020T142000
+SUMMARY:Amplified tide near Virginia Key (Miami) (51% chance of flooding)
+DESCRIPTION:Predicted high tide 2.65 ft MLLW at 1:20 PM at NOAA gauge Vir
+ ginia Key (Miami) (8723214). Water there has been running about 0.56 ft 
+ above predictions. Flood level used 3.2 ft MLLW. Check the National Weat
+ her Service water level forecast for Virginia Key (Miami) before you go:
+  https://water.noaa.gov/gauges/vakf1 . Map flooding with the Sea Level R
+ ise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-VAKY-20271021@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271021T131700
+DTEND;TZID=America/New_York:20271021T151700
+SUMMARY:Amplified tide near Virginia Key (Miami) (44% chance of flooding)
+DESCRIPTION:Predicted high tide 2.60 ft MLLW at 2:17 PM at NOAA gauge Vir
+ ginia Key (Miami) (8723214). Water there has been running about 0.56 ft 
+ above predictions. Flood level used 3.2 ft MLLW. Check the National Weat
+ her Service water level forecast for Virginia Key (Miami) before you go:
+  https://water.noaa.gov/gauges/vakf1 . Map flooding with the Sea Level R
+ ise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-VAKY-20271022@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271022T141600
+DTEND;TZID=America/New_York:20271022T161600
+SUMMARY:Amplified tide near Virginia Key (Miami) (40% chance of flooding)
+DESCRIPTION:Predicted high tide 2.58 ft MLLW at 3:16 PM at NOAA gauge Vir
+ ginia Key (Miami) (8723214). Water there has been running about 0.56 ft 
+ above predictions. Flood level used 3.2 ft MLLW. Check the National Weat
+ her Service water level forecast for Virginia Key (Miami) before you go:
+  https://water.noaa.gov/gauges/vakf1 . Map flooding with the Sea Level R
+ ise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-VAKY-20271023@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271023T151700
+DTEND;TZID=America/New_York:20271023T171700
+SUMMARY:Amplified tide near Virginia Key (Miami) (42% chance of flooding)
+DESCRIPTION:Predicted high tide 2.58 ft MLLW at 4:17 PM at NOAA gauge Vir
+ ginia Key (Miami) (8723214). Water there has been running about 0.56 ft 
+ above predictions. Flood level used 3.2 ft MLLW. Check the National Weat
+ her Service water level forecast for Virginia Key (Miami) before you go:
+  https://water.noaa.gov/gauges/vakf1 . Map flooding with the Sea Level R
+ ise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-VAKY-20271024@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271024T161900
+DTEND;TZID=America/New_York:20271024T181900
+SUMMARY:Amplified tide near Virginia Key (Miami) (49% chance of flooding)
+DESCRIPTION:Predicted high tide 2.63 ft MLLW at 5:19 PM at NOAA gauge Vir
+ ginia Key (Miami) (8723214). Water there has been running about 0.56 ft 
+ above predictions. Flood level used 3.2 ft MLLW. Check the National Weat
+ her Service water level forecast for Virginia Key (Miami) before you go:
+  https://water.noaa.gov/gauges/vakf1 . Map flooding with the Sea Level R
+ ise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-VAKY-20271025@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271025T171500
+DTEND;TZID=America/New_York:20271025T191500
+SUMMARY:King tide near Virginia Key (Miami) (59% chance of flooding)
+DESCRIPTION:Predicted high tide 2.71 ft MLLW at 6:15 PM at NOAA gauge Vir
+ ginia Key (Miami) (8723214). Water there has been running about 0.56 ft 
+ above predictions. Flood level used 3.2 ft MLLW. Check the National Weat
+ her Service water level forecast for Virginia Key (Miami) before you go:
+  https://water.noaa.gov/gauges/vakf1 . Map flooding with the Sea Level R
+ ise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-VAKY-20271026@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271026T180600
+DTEND;TZID=America/New_York:20271026T200600
+SUMMARY:King tide near Virginia Key (Miami) (75% chance of flooding)
+DESCRIPTION:Predicted high tide 2.79 ft MLLW at 7:06 PM at NOAA gauge Vir
+ ginia Key (Miami) (8723214). Water there has been running about 0.56 ft 
+ above predictions. Flood level used 3.2 ft MLLW. Check the National Weat
+ her Service water level forecast for Virginia Key (Miami) before you go:
+  https://water.noaa.gov/gauges/vakf1 . Map flooding with the Sea Level R
+ ise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-VAKY-20271027@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271027T064100
+DTEND;TZID=America/New_York:20271027T084100
+SUMMARY:King tide near Virginia Key (Miami) (86% chance of flooding)
+DESCRIPTION:Predicted high tide 2.95 ft MLLW at 7:41 AM at NOAA gauge Vir
+ ginia Key (Miami) (8723214). Water there has been running about 0.56 ft 
+ above predictions. Flood level used 3.2 ft MLLW. Check the National Weat
+ her Service water level forecast for Virginia Key (Miami) before you go:
+  https://water.noaa.gov/gauges/vakf1 . Map flooding with the Sea Level R
+ ise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-VAKY-20271028@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271028T073200
+DTEND;TZID=America/New_York:20271028T093200
+SUMMARY:King tide near Virginia Key (Miami) (90% chance of flooding)
+DESCRIPTION:Predicted high tide 3.01 ft MLLW at 8:32 AM at NOAA gauge Vir
+ ginia Key (Miami) (8723214). Water there has been running about 0.56 ft 
+ above predictions. Flood level used 3.2 ft MLLW. Check the National Weat
+ her Service water level forecast for Virginia Key (Miami) before you go:
+  https://water.noaa.gov/gauges/vakf1 . Map flooding with the Sea Level R
+ ise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-VAKY-20271029@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271029T082100
+DTEND;TZID=America/New_York:20271029T102100
+SUMMARY:King tide near Virginia Key (Miami) (91% chance of flooding)
+DESCRIPTION:Predicted high tide 3.02 ft MLLW at 9:21 AM at NOAA gauge Vir
+ ginia Key (Miami) (8723214). Water there has been running about 0.56 ft 
+ above predictions. Flood level used 3.2 ft MLLW. Check the National Weat
+ her Service water level forecast for Virginia Key (Miami) before you go:
+  https://water.noaa.gov/gauges/vakf1 . Map flooding with the Sea Level R
+ ise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-VAKY-20271030@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271030T090800
+DTEND;TZID=America/New_York:20271030T110800
+SUMMARY:King tide near Virginia Key (Miami) (89% chance of flooding)
+DESCRIPTION:Predicted high tide 2.98 ft MLLW at 10:08 AM at NOAA gauge Vi
+ rginia Key (Miami) (8723214). Water there has been running about 0.56 ft
+  above predictions. Flood level used 3.2 ft MLLW. Check the National Wea
+ ther Service water level forecast for Virginia Key (Miami) before you go
+ : https://water.noaa.gov/gauges/vakf1 . Map flooding with the Sea Level 
+ Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-VAKY-20271031@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271031T095300
+DTEND;TZID=America/New_York:20271031T115300
+SUMMARY:King tide near Virginia Key (Miami) (81% chance of flooding)
+DESCRIPTION:Predicted high tide 2.89 ft MLLW at 10:53 AM at NOAA gauge Vi
+ rginia Key (Miami) (8723214). Water there has been running about 0.56 ft
+  above predictions. Flood level used 3.2 ft MLLW. Check the National Wea
+ ther Service water level forecast for Virginia Key (Miami) before you go
+ : https://water.noaa.gov/gauges/vakf1 . Map flooding with the Sea Level 
+ Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-VAKY-20271101@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271101T103800
+DTEND;TZID=America/New_York:20271101T123800
+SUMMARY:King tide near Virginia Key (Miami) (68% chance of flooding)
+DESCRIPTION:Predicted high tide 2.77 ft MLLW at 11:38 AM at NOAA gauge Vi
+ rginia Key (Miami) (8723214). Water there has been running about 0.56 ft
+  above predictions. Flood level used 3.2 ft MLLW. Check the National Wea
+ ther Service water level forecast for Virginia Key (Miami) before you go
+ : https://water.noaa.gov/gauges/vakf1 . Map flooding with the Sea Level 
+ Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-VAKY-20271102@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271102T112400
+DTEND;TZID=America/New_York:20271102T132400
+SUMMARY:Amplified tide near Virginia Key (Miami) (50% chance of flooding)
+DESCRIPTION:Predicted high tide 2.64 ft MLLW at 12:24 PM at NOAA gauge Vi
+ rginia Key (Miami) (8723214). Water there has been running about 0.56 ft
+  above predictions. Flood level used 3.2 ft MLLW. Check the National Wea
+ ther Service water level forecast for Virginia Key (Miami) before you go
+ : https://water.noaa.gov/gauges/vakf1 . Map flooding with the Sea Level 
+ Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-VAKY-20271103@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271103T121200
+DTEND;TZID=America/New_York:20271103T141200
+SUMMARY:Amplified tide near Virginia Key (Miami) (35% chance of flooding)
+DESCRIPTION:Predicted high tide 2.52 ft MLLW at 1:12 PM at NOAA gauge Vir
+ ginia Key (Miami) (8723214). Water there has been running about 0.56 ft 
+ above predictions. Flood level used 3.2 ft MLLW. Check the National Weat
+ her Service water level forecast for Virginia Key (Miami) before you go:
+  https://water.noaa.gov/gauges/vakf1 . Map flooding with the Sea Level R
+ ise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-VAKY-20271111@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271111T053600
+DTEND;TZID=America/New_York:20271111T073600
+SUMMARY:Amplified tide near Virginia Key (Miami) (37% chance of flooding)
+DESCRIPTION:Predicted high tide 2.54 ft MLLW at 6:36 AM at NOAA gauge Vir
+ ginia Key (Miami) (8723214). Water there has been running about 0.56 ft 
+ above predictions. Flood level used 3.2 ft MLLW. Check the National Weat
+ her Service water level forecast for Virginia Key (Miami) before you go:
+  https://water.noaa.gov/gauges/vakf1 . Map flooding with the Sea Level R
+ ise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-VAKY-20271112@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271112T062100
+DTEND;TZID=America/New_York:20271112T082100
+SUMMARY:Amplified tide near Virginia Key (Miami) (48% chance of flooding)
+DESCRIPTION:Predicted high tide 2.63 ft MLLW at 7:21 AM at NOAA gauge Vir
+ ginia Key (Miami) (8723214). Water there has been running about 0.56 ft 
+ above predictions. Flood level used 3.2 ft MLLW. Check the National Weat
+ her Service water level forecast for Virginia Key (Miami) before you go:
+  https://water.noaa.gov/gauges/vakf1 . Map flooding with the Sea Level R
+ ise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-VAKY-20271113@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271113T070600
+DTEND;TZID=America/New_York:20271113T090600
+SUMMARY:King tide near Virginia Key (Miami) (57% chance of flooding)
+DESCRIPTION:Predicted high tide 2.69 ft MLLW at 8:06 AM at NOAA gauge Vir
+ ginia Key (Miami) (8723214). Water there has been running about 0.56 ft 
+ above predictions. Flood level used 3.2 ft MLLW. Check the National Weat
+ her Service water level forecast for Virginia Key (Miami) before you go:
+  https://water.noaa.gov/gauges/vakf1 . Map flooding with the Sea Level R
+ ise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-VAKY-20271114@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271114T075100
+DTEND;TZID=America/New_York:20271114T095100
+SUMMARY:King tide near Virginia Key (Miami) (62% chance of flooding)
+DESCRIPTION:Predicted high tide 2.73 ft MLLW at 8:51 AM at NOAA gauge Vir
+ ginia Key (Miami) (8723214). Water there has been running about 0.56 ft 
+ above predictions. Flood level used 3.2 ft MLLW. Check the National Weat
+ her Service water level forecast for Virginia Key (Miami) before you go:
+  https://water.noaa.gov/gauges/vakf1 . Map flooding with the Sea Level R
+ ise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-VAKY-20271115@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271115T083600
+DTEND;TZID=America/New_York:20271115T103600
+SUMMARY:King tide near Virginia Key (Miami) (62% chance of flooding)
+DESCRIPTION:Predicted high tide 2.74 ft MLLW at 9:36 AM at NOAA gauge Vir
+ ginia Key (Miami) (8723214). Water there has been running about 0.56 ft 
+ above predictions. Flood level used 3.2 ft MLLW. Check the National Weat
+ her Service water level forecast for Virginia Key (Miami) before you go:
+  https://water.noaa.gov/gauges/vakf1 . Map flooding with the Sea Level R
+ ise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-VAKY-20271116@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271116T092200
+DTEND;TZID=America/New_York:20271116T112200
+SUMMARY:King tide near Virginia Key (Miami) (59% chance of flooding)
+DESCRIPTION:Predicted high tide 2.71 ft MLLW at 10:22 AM at NOAA gauge Vi
+ rginia Key (Miami) (8723214). Water there has been running about 0.56 ft
+  above predictions. Flood level used 3.2 ft MLLW. Check the National Wea
+ ther Service water level forecast for Virginia Key (Miami) before you go
+ : https://water.noaa.gov/gauges/vakf1 . Map flooding with the Sea Level 
+ Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-VAKY-20271117@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271117T101100
+DTEND;TZID=America/New_York:20271117T121100
+SUMMARY:King tide near Virginia Key (Miami) (52% chance of flooding)
+DESCRIPTION:Predicted high tide 2.66 ft MLLW at 11:11 AM at NOAA gauge Vi
+ rginia Key (Miami) (8723214). Water there has been running about 0.56 ft
+  above predictions. Flood level used 3.2 ft MLLW. Check the National Wea
+ ther Service water level forecast for Virginia Key (Miami) before you go
+ : https://water.noaa.gov/gauges/vakf1 . Map flooding with the Sea Level 
+ Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-VAKY-20271118@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271118T110300
+DTEND;TZID=America/New_York:20271118T130300
+SUMMARY:Amplified tide near Virginia Key (Miami) (44% chance of flooding)
+DESCRIPTION:Predicted high tide 2.60 ft MLLW at 12:03 PM at NOAA gauge Vi
+ rginia Key (Miami) (8723214). Water there has been running about 0.56 ft
+  above predictions. Flood level used 3.2 ft MLLW. Check the National Wea
+ ther Service water level forecast for Virginia Key (Miami) before you go
+ : https://water.noaa.gov/gauges/vakf1 . Map flooding with the Sea Level 
+ Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-VAKY-20271119@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271119T115800
+DTEND;TZID=America/New_York:20271119T135800
+SUMMARY:Amplified tide near Virginia Key (Miami) (37% chance of flooding)
+DESCRIPTION:Predicted high tide 2.54 ft MLLW at 12:58 PM at NOAA gauge Vi
+ rginia Key (Miami) (8723214). Water there has been running about 0.56 ft
+  above predictions. Flood level used 3.2 ft MLLW. Check the National Wea
+ ther Service water level forecast for Virginia Key (Miami) before you go
+ : https://water.noaa.gov/gauges/vakf1 . Map flooding with the Sea Level 
+ Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-VAKY-20271123@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271123T154800
+DTEND;TZID=America/New_York:20271123T174800
+SUMMARY:Amplified tide near Virginia Key (Miami) (34% chance of flooding)
+DESCRIPTION:Predicted high tide 2.46 ft MLLW at 4:48 PM at NOAA gauge Vir
+ ginia Key (Miami) (8723214). Water there has been running about 0.56 ft 
+ above predictions. Flood level used 3.2 ft MLLW. Check the National Weat
+ her Service water level forecast for Virginia Key (Miami) before you go:
+  https://water.noaa.gov/gauges/vakf1 . Map flooding with the Sea Level R
+ ise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-VAKY-20271124@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271124T164100
+DTEND;TZID=America/New_York:20271124T184100
+SUMMARY:Amplified tide near Virginia Key (Miami) (42% chance of flooding)
+DESCRIPTION:Predicted high tide 2.48 ft MLLW at 5:41 PM at NOAA gauge Vir
+ ginia Key (Miami) (8723214). Water there has been running about 0.56 ft 
+ above predictions. Flood level used 3.2 ft MLLW. Check the National Weat
+ her Service water level forecast for Virginia Key (Miami) before you go:
+  https://water.noaa.gov/gauges/vakf1 . Map flooding with the Sea Level R
+ ise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-VAKY-20271125@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271125T052300
+DTEND;TZID=America/New_York:20271125T072300
+SUMMARY:Amplified tide near Virginia Key (Miami) (51% chance of flooding)
+DESCRIPTION:Predicted high tide 2.65 ft MLLW at 6:23 AM at NOAA gauge Vir
+ ginia Key (Miami) (8723214). Water there has been running about 0.56 ft 
+ above predictions. Flood level used 3.2 ft MLLW. Check the National Weat
+ her Service water level forecast for Virginia Key (Miami) before you go:
+  https://water.noaa.gov/gauges/vakf1 . Map flooding with the Sea Level R
+ ise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-VAKY-20271126@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271126T061300
+DTEND;TZID=America/New_York:20271126T081300
+SUMMARY:King tide near Virginia Key (Miami) (53% chance of flooding)
+DESCRIPTION:Predicted high tide 2.67 ft MLLW at 7:13 AM at NOAA gauge Vir
+ ginia Key (Miami) (8723214). Water there has been running about 0.56 ft 
+ above predictions. Flood level used 3.2 ft MLLW. Check the National Weat
+ her Service water level forecast for Virginia Key (Miami) before you go:
+  https://water.noaa.gov/gauges/vakf1 . Map flooding with the Sea Level R
+ ise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-VAKY-20271127@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271127T070100
+DTEND;TZID=America/New_York:20271127T090100
+SUMMARY:King tide near Virginia Key (Miami) (53% chance of flooding)
+DESCRIPTION:Predicted high tide 2.67 ft MLLW at 8:01 AM at NOAA gauge Vir
+ ginia Key (Miami) (8723214). Water there has been running about 0.56 ft 
+ above predictions. Flood level used 3.2 ft MLLW. Check the National Weat
+ her Service water level forecast for Virginia Key (Miami) before you go:
+  https://water.noaa.gov/gauges/vakf1 . Map flooding with the Sea Level R
+ ise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-VAKY-20271128@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271128T074700
+DTEND;TZID=America/New_York:20271128T094700
+SUMMARY:Amplified tide near Virginia Key (Miami) (48% chance of flooding)
+DESCRIPTION:Predicted high tide 2.63 ft MLLW at 8:47 AM at NOAA gauge Vir
+ ginia Key (Miami) (8723214). Water there has been running about 0.56 ft 
+ above predictions. Flood level used 3.2 ft MLLW. Check the National Weat
+ her Service water level forecast for Virginia Key (Miami) before you go:
+  https://water.noaa.gov/gauges/vakf1 . Map flooding with the Sea Level R
+ ise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-VAKY-20271129@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271129T083100
+DTEND;TZID=America/New_York:20271129T103100
+SUMMARY:Amplified tide near Virginia Key (Miami) (39% chance of flooding)
+DESCRIPTION:Predicted high tide 2.56 ft MLLW at 9:31 AM at NOAA gauge Vir
+ ginia Key (Miami) (8723214). Water there has been running about 0.56 ft 
+ above predictions. Flood level used 3.2 ft MLLW. Check the National Weat
+ her Service water level forecast for Virginia Key (Miami) before you go:
+  https://water.noaa.gov/gauges/vakf1 . Map flooding with the Sea Level R
+ ise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-VAKY-20271214@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271214T081700
+DTEND;TZID=America/New_York:20271214T101700
+SUMMARY:Highest tides of the month near Virginia Key (Miami) (31% chance 
+ of flooding)
+DESCRIPTION:Predicted high tide 2.48 ft MLLW at 9:17 AM at NOAA gauge Vir
+ ginia Key (Miami) (8723214). Water there has been running about 0.56 ft 
+ above predictions. Flood level used 3.2 ft MLLW. Check the National Weat
+ her Service water level forecast for Virginia Key (Miami) before you go:
+  https://water.noaa.gov/gauges/vakf1 . Map flooding with the Sea Level R
+ ise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-VAKY-20271215@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271215T090400
+DTEND;TZID=America/New_York:20271215T110400
+SUMMARY:Highest tides of the month near Virginia Key (Miami) (31% chance 
+ of flooding)
+DESCRIPTION:Predicted high tide 2.49 ft MLLW at 10:04 AM at NOAA gauge Vi
+ rginia Key (Miami) (8723214). Water there has been running about 0.56 ft
+  above predictions. Flood level used 3.2 ft MLLW. Check the National Wea
+ ther Service water level forecast for Virginia Key (Miami) before you go
+ : https://water.noaa.gov/gauges/vakf1 . Map flooding with the Sea Level 
+ Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-VAKY-20271216@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271216T095300
+DTEND;TZID=America/New_York:20271216T115300
+SUMMARY:Highest tides of the month near Virginia Key (Miami) (27% chance 
+ of flooding)
+DESCRIPTION:Predicted high tide 2.46 ft MLLW at 10:53 AM at NOAA gauge Vi
+ rginia Key (Miami) (8723214). Water there has been running about 0.56 ft
+  above predictions. Flood level used 3.2 ft MLLW. Check the National Wea
+ ther Service water level forecast for Virginia Key (Miami) before you go
+ : https://water.noaa.gov/gauges/vakf1 . Map flooding with the Sea Level 
+ Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

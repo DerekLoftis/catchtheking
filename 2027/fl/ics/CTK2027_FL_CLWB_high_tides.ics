@@ -1,0 +1,1229 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//VIMS CCRM//Florida Tidal Flooding Calendar 2027//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:2027 high tides (FL) - Clearwater Beach
+X-WR-TIMEZONE:America/New_York
+REFRESH-INTERVAL;VALUE=DURATION:P7D
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:ctk2027-fl-CLWB-20270120@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270120T202500
+DTEND;TZID=America/New_York:20270120T222500
+SUMMARY:Highest tides of the month near Clearwater Beach (13% chance of f
+ looding)
+DESCRIPTION:Predicted high tide 2.88 ft MLLW at 9:25 PM at NOAA gauge Cle
+ arwater Beach (8726724). Water there has been running about 0.54 ft abov
+ e predictions. Flood level used 3.8 ft MLLW. Check the National Weather 
+ Service water level forecast for Clearwater Beach before you go: https:/
+ /water.noaa.gov/gauges/cwbf1 . Map flooding with the Sea Level Rise app 
+ for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-CLWB-20270121@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270121T212100
+DTEND;TZID=America/New_York:20270121T232100
+SUMMARY:Highest tides of the month near Clearwater Beach (23% chance of f
+ looding)
+DESCRIPTION:Predicted high tide 3.02 ft MLLW at 10:21 PM at NOAA gauge Cl
+ earwater Beach (8726724). Water there has been running about 0.54 ft abo
+ ve predictions. Flood level used 3.8 ft MLLW. Check the National Weather
+  Service water level forecast for Clearwater Beach before you go: https:
+ //water.noaa.gov/gauges/cwbf1 . Map flooding with the Sea Level Rise app
+  for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-CLWB-20270122@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270122T221200
+DTEND;TZID=America/New_York:20270123T001200
+SUMMARY:Highest tides of the month near Clearwater Beach (24% chance of f
+ looding)
+DESCRIPTION:Predicted high tide 3.03 ft MLLW at 11:12 PM at NOAA gauge Cl
+ earwater Beach (8726724). Water there has been running about 0.54 ft abo
+ ve predictions. Flood level used 3.8 ft MLLW. Check the National Weather
+  Service water level forecast for Clearwater Beach before you go: https:
+ //water.noaa.gov/gauges/cwbf1 . Map flooding with the Sea Level Rise app
+  for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-CLWB-20270218@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270218T203200
+DTEND;TZID=America/New_York:20270218T223200
+SUMMARY:Highest tides of the month near Clearwater Beach (11% chance of f
+ looding)
+DESCRIPTION:Predicted high tide 2.82 ft MLLW at 9:32 PM at NOAA gauge Cle
+ arwater Beach (8726724). Water there has been running about 0.54 ft abov
+ e predictions. Flood level used 3.8 ft MLLW. Check the National Weather 
+ Service water level forecast for Clearwater Beach before you go: https:/
+ /water.noaa.gov/gauges/cwbf1 . Map flooding with the Sea Level Rise app 
+ for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-CLWB-20270219@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270219T212700
+DTEND;TZID=America/New_York:20270219T232700
+SUMMARY:Highest tides of the month near Clearwater Beach (16% chance of f
+ looding)
+DESCRIPTION:Predicted high tide 2.91 ft MLLW at 10:27 PM at NOAA gauge Cl
+ earwater Beach (8726724). Water there has been running about 0.54 ft abo
+ ve predictions. Flood level used 3.8 ft MLLW. Check the National Weather
+  Service water level forecast for Clearwater Beach before you go: https:
+ //water.noaa.gov/gauges/cwbf1 . Map flooding with the Sea Level Rise app
+  for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-CLWB-20270220@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270220T221500
+DTEND;TZID=America/New_York:20270221T001500
+SUMMARY:Highest tides of the month near Clearwater Beach (13% chance of f
+ looding)
+DESCRIPTION:Predicted high tide 2.87 ft MLLW at 11:15 PM at NOAA gauge Cl
+ earwater Beach (8726724). Water there has been running about 0.54 ft abo
+ ve predictions. Flood level used 3.8 ft MLLW. Check the National Weather
+  Service water level forecast for Clearwater Beach before you go: https:
+ //water.noaa.gov/gauges/cwbf1 . Map flooding with the Sea Level Rise app
+  for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-CLWB-20270324@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270324T120400
+DTEND;TZID=America/New_York:20270324T140400
+SUMMARY:Highest tides of the month near Clearwater Beach (8% chance of fl
+ ooding)
+DESCRIPTION:Predicted high tide 2.73 ft MLLW at 1:04 PM at NOAA gauge Cle
+ arwater Beach (8726724). Water there has been running about 0.54 ft abov
+ e predictions. Flood level used 3.8 ft MLLW. Check the National Weather 
+ Service water level forecast for Clearwater Beach before you go: https:/
+ /water.noaa.gov/gauges/cwbf1 . Map flooding with the Sea Level Rise app 
+ for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-CLWB-20270325@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270325T123100
+DTEND;TZID=America/New_York:20270325T143100
+SUMMARY:Highest tides of the month near Clearwater Beach (8% chance of fl
+ ooding)
+DESCRIPTION:Predicted high tide 2.74 ft MLLW at 1:31 PM at NOAA gauge Cle
+ arwater Beach (8726724). Water there has been running about 0.54 ft abov
+ e predictions. Flood level used 3.8 ft MLLW. Check the National Weather 
+ Service water level forecast for Clearwater Beach before you go: https:/
+ /water.noaa.gov/gauges/cwbf1 . Map flooding with the Sea Level Rise app 
+ for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-CLWB-20270326@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270326T130100
+DTEND;TZID=America/New_York:20270326T150100
+SUMMARY:Highest tides of the month near Clearwater Beach (6% chance of fl
+ ooding)
+DESCRIPTION:Predicted high tide 2.67 ft MLLW at 2:01 PM at NOAA gauge Cle
+ arwater Beach (8726724). Water there has been running about 0.54 ft abov
+ e predictions. Flood level used 3.8 ft MLLW. Check the National Weather 
+ Service water level forecast for Clearwater Beach before you go: https:/
+ /water.noaa.gov/gauges/cwbf1 . Map flooding with the Sea Level Rise app 
+ for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-CLWB-20270421@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270421T105700
+DTEND;TZID=America/New_York:20270421T125700
+SUMMARY:Highest tides of the month near Clearwater Beach (20% chance of f
+ looding)
+DESCRIPTION:Predicted high tide 2.97 ft MLLW at 11:57 AM at NOAA gauge Cl
+ earwater Beach (8726724). Water there has been running about 0.54 ft abo
+ ve predictions. Flood level used 3.8 ft MLLW. Check the National Weather
+  Service water level forecast for Clearwater Beach before you go: https:
+ //water.noaa.gov/gauges/cwbf1 . Map flooding with the Sea Level Rise app
+  for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-CLWB-20270422@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270422T112500
+DTEND;TZID=America/New_York:20270422T132500
+SUMMARY:Highest tides of the month near Clearwater Beach (21% chance of f
+ looding)
+DESCRIPTION:Predicted high tide 2.99 ft MLLW at 12:25 PM at NOAA gauge Cl
+ earwater Beach (8726724). Water there has been running about 0.54 ft abo
+ ve predictions. Flood level used 3.8 ft MLLW. Check the National Weather
+  Service water level forecast for Clearwater Beach before you go: https:
+ //water.noaa.gov/gauges/cwbf1 . Map flooding with the Sea Level Rise app
+  for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-CLWB-20270423@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270423T115400
+DTEND;TZID=America/New_York:20270423T135400
+SUMMARY:Highest tides of the month near Clearwater Beach (19% chance of f
+ looding)
+DESCRIPTION:Predicted high tide 2.95 ft MLLW at 12:54 PM at NOAA gauge Cl
+ earwater Beach (8726724). Water there has been running about 0.54 ft abo
+ ve predictions. Flood level used 3.8 ft MLLW. Check the National Weather
+  Service water level forecast for Clearwater Beach before you go: https:
+ //water.noaa.gov/gauges/cwbf1 . Map flooding with the Sea Level Rise app
+  for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-CLWB-20270507@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270507T110400
+DTEND;TZID=America/New_York:20270507T130400
+SUMMARY:Amplified tide near Clearwater Beach (43% chance of flooding)
+DESCRIPTION:Predicted high tide 3.20 ft MLLW at 12:04 PM at NOAA gauge Cl
+ earwater Beach (8726724). Water there has been running about 0.54 ft abo
+ ve predictions. Flood level used 3.8 ft MLLW. Check the National Weather
+  Service water level forecast for Clearwater Beach before you go: https:
+ //water.noaa.gov/gauges/cwbf1 . Map flooding with the Sea Level Rise app
+  for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-CLWB-20270508@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270508T114100
+DTEND;TZID=America/New_York:20270508T134100
+SUMMARY:King tide near Clearwater Beach (51% chance of flooding)
+DESCRIPTION:Predicted high tide 3.25 ft MLLW at 12:41 PM at NOAA gauge Cl
+ earwater Beach (8726724). Water there has been running about 0.54 ft abo
+ ve predictions. Flood level used 3.8 ft MLLW. Check the National Weather
+  Service water level forecast for Clearwater Beach before you go: https:
+ //water.noaa.gov/gauges/cwbf1 . Map flooding with the Sea Level Rise app
+  for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-CLWB-20270509@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270509T122300
+DTEND;TZID=America/New_York:20270509T142300
+SUMMARY:Amplified tide near Clearwater Beach (47% chance of flooding)
+DESCRIPTION:Predicted high tide 3.23 ft MLLW at 1:23 PM at NOAA gauge Cle
+ arwater Beach (8726724). Water there has been running about 0.54 ft abov
+ e predictions. Flood level used 3.8 ft MLLW. Check the National Weather 
+ Service water level forecast for Clearwater Beach before you go: https:/
+ /water.noaa.gov/gauges/cwbf1 . Map flooding with the Sea Level Rise app 
+ for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-CLWB-20270510@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270510T131600
+DTEND;TZID=America/New_York:20270510T151600
+SUMMARY:Amplified tide near Clearwater Beach (31% chance of flooding)
+DESCRIPTION:Predicted high tide 3.10 ft MLLW at 2:16 PM at NOAA gauge Cle
+ arwater Beach (8726724). Water there has been running about 0.54 ft abov
+ e predictions. Flood level used 3.8 ft MLLW. Check the National Weather 
+ Service water level forecast for Clearwater Beach before you go: https:/
+ /water.noaa.gov/gauges/cwbf1 . Map flooding with the Sea Level Rise app 
+ for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-CLWB-20270603@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270603T092400
+DTEND;TZID=America/New_York:20270603T112400
+SUMMARY:Amplified tide near Clearwater Beach (35% chance of flooding)
+DESCRIPTION:Predicted high tide 3.14 ft MLLW at 10:24 AM at NOAA gauge Cl
+ earwater Beach (8726724). Water there has been running about 0.54 ft abo
+ ve predictions. Flood level used 3.8 ft MLLW. Check the National Weather
+  Service water level forecast for Clearwater Beach before you go: https:
+ //water.noaa.gov/gauges/cwbf1 . Map flooding with the Sea Level Rise app
+  for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-CLWB-20270604@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270604T100500
+DTEND;TZID=America/New_York:20270604T120500
+SUMMARY:King tide near Clearwater Beach (59% chance of flooding)
+DESCRIPTION:Predicted high tide 3.31 ft MLLW at 11:05 AM at NOAA gauge Cl
+ earwater Beach (8726724). Water there has been running about 0.54 ft abo
+ ve predictions. Flood level used 3.8 ft MLLW. Check the National Weather
+  Service water level forecast for Clearwater Beach before you go: https:
+ //water.noaa.gov/gauges/cwbf1 . Map flooding with the Sea Level Rise app
+  for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-CLWB-20270605@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270605T104800
+DTEND;TZID=America/New_York:20270605T124800
+SUMMARY:King tide near Clearwater Beach (75% chance of flooding)
+DESCRIPTION:Predicted high tide 3.43 ft MLLW at 11:48 AM at NOAA gauge Cl
+ earwater Beach (8726724). Water there has been running about 0.54 ft abo
+ ve predictions. Flood level used 3.8 ft MLLW. Check the National Weather
+  Service water level forecast for Clearwater Beach before you go: https:
+ //water.noaa.gov/gauges/cwbf1 . Map flooding with the Sea Level Rise app
+  for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-CLWB-20270606@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270606T113500
+DTEND;TZID=America/New_York:20270606T133500
+SUMMARY:King tide near Clearwater Beach (77% chance of flooding)
+DESCRIPTION:Predicted high tide 3.45 ft MLLW at 12:35 PM at NOAA gauge Cl
+ earwater Beach (8726724). Water there has been running about 0.54 ft abo
+ ve predictions. Flood level used 3.8 ft MLLW. Check the National Weather
+  Service water level forecast for Clearwater Beach before you go: https:
+ //water.noaa.gov/gauges/cwbf1 . Map flooding with the Sea Level Rise app
+  for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-CLWB-20270607@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270607T122500
+DTEND;TZID=America/New_York:20270607T142500
+SUMMARY:King tide near Clearwater Beach (67% chance of flooding)
+DESCRIPTION:Predicted high tide 3.36 ft MLLW at 1:25 PM at NOAA gauge Cle
+ arwater Beach (8726724). Water there has been running about 0.54 ft abov
+ e predictions. Flood level used 3.8 ft MLLW. Check the National Weather 
+ Service water level forecast for Clearwater Beach before you go: https:/
+ /water.noaa.gov/gauges/cwbf1 . Map flooding with the Sea Level Rise app 
+ for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-CLWB-20270608@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270608T132400
+DTEND;TZID=America/New_York:20270608T152400
+SUMMARY:Amplified tide near Clearwater Beach (38% chance of flooding)
+DESCRIPTION:Predicted high tide 3.16 ft MLLW at 2:24 PM at NOAA gauge Cle
+ arwater Beach (8726724). Water there has been running about 0.54 ft abov
+ e predictions. Flood level used 3.8 ft MLLW. Check the National Weather 
+ Service water level forecast for Clearwater Beach before you go: https:/
+ /water.noaa.gov/gauges/cwbf1 . Map flooding with the Sea Level Rise app 
+ for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-CLWB-20270702@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270702T090300
+DTEND;TZID=America/New_York:20270702T110300
+SUMMARY:King tide near Clearwater Beach (58% chance of flooding)
+DESCRIPTION:Predicted high tide 3.30 ft MLLW at 10:03 AM at NOAA gauge Cl
+ earwater Beach (8726724). Water there has been running about 0.54 ft abo
+ ve predictions. Flood level used 3.8 ft MLLW. Check the National Weather
+  Service water level forecast for Clearwater Beach before you go: https:
+ //water.noaa.gov/gauges/cwbf1 . Map flooding with the Sea Level Rise app
+  for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-CLWB-20270703@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270703T095600
+DTEND;TZID=America/New_York:20270703T115600
+SUMMARY:King tide near Clearwater Beach (80% chance of flooding)
+DESCRIPTION:Predicted high tide 3.49 ft MLLW at 10:56 AM at NOAA gauge Cl
+ earwater Beach (8726724). Water there has been running about 0.54 ft abo
+ ve predictions. Flood level used 3.8 ft MLLW. Check the National Weather
+  Service water level forecast for Clearwater Beach before you go: https:
+ //water.noaa.gov/gauges/cwbf1 . Map flooding with the Sea Level Rise app
+  for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-CLWB-20270704@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270704T104700
+DTEND;TZID=America/New_York:20270704T124700
+SUMMARY:King tide near Clearwater Beach (88% chance of flooding)
+DESCRIPTION:Predicted high tide 3.60 ft MLLW at 11:47 AM at NOAA gauge Cl
+ earwater Beach (8726724). Water there has been running about 0.54 ft abo
+ ve predictions. Flood level used 3.8 ft MLLW. Check the National Weather
+  Service water level forecast for Clearwater Beach before you go: https:
+ //water.noaa.gov/gauges/cwbf1 . Map flooding with the Sea Level Rise app
+  for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-CLWB-20270705@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270705T113800
+DTEND;TZID=America/New_York:20270705T133800
+SUMMARY:King tide near Clearwater Beach (87% chance of flooding)
+DESCRIPTION:Predicted high tide 3.58 ft MLLW at 12:38 PM at NOAA gauge Cl
+ earwater Beach (8726724). Water there has been running about 0.54 ft abo
+ ve predictions. Flood level used 3.8 ft MLLW. Check the National Weather
+  Service water level forecast for Clearwater Beach before you go: https:
+ //water.noaa.gov/gauges/cwbf1 . Map flooding with the Sea Level Rise app
+  for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-CLWB-20270706@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270706T123100
+DTEND;TZID=America/New_York:20270706T143100
+SUMMARY:King tide near Clearwater Beach (73% chance of flooding)
+DESCRIPTION:Predicted high tide 3.41 ft MLLW at 1:31 PM at NOAA gauge Cle
+ arwater Beach (8726724). Water there has been running about 0.54 ft abov
+ e predictions. Flood level used 3.8 ft MLLW. Check the National Weather 
+ Service water level forecast for Clearwater Beach before you go: https:/
+ /water.noaa.gov/gauges/cwbf1 . Map flooding with the Sea Level Rise app 
+ for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-CLWB-20270707@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270707T132900
+DTEND;TZID=America/New_York:20270707T152900
+SUMMARY:Amplified tide near Clearwater Beach (34% chance of flooding)
+DESCRIPTION:Predicted high tide 3.12 ft MLLW at 2:29 PM at NOAA gauge Cle
+ arwater Beach (8726724). Water there has been running about 0.54 ft abov
+ e predictions. Flood level used 3.8 ft MLLW. Check the National Weather 
+ Service water level forecast for Clearwater Beach before you go: https:/
+ /water.noaa.gov/gauges/cwbf1 . Map flooding with the Sea Level Rise app 
+ for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-CLWB-20270717@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270717T100600
+DTEND;TZID=America/New_York:20270717T120600
+SUMMARY:Amplified tide near Clearwater Beach (32% chance of flooding)
+DESCRIPTION:Predicted high tide 3.10 ft MLLW at 11:06 AM at NOAA gauge Cl
+ earwater Beach (8726724). Water there has been running about 0.54 ft abo
+ ve predictions. Flood level used 3.8 ft MLLW. Check the National Weather
+  Service water level forecast for Clearwater Beach before you go: https:
+ //water.noaa.gov/gauges/cwbf1 . Map flooding with the Sea Level Rise app
+  for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-CLWB-20270718@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270718T104300
+DTEND;TZID=America/New_York:20270718T124300
+SUMMARY:Amplified tide near Clearwater Beach (39% chance of flooding)
+DESCRIPTION:Predicted high tide 3.16 ft MLLW at 11:43 AM at NOAA gauge Cl
+ earwater Beach (8726724). Water there has been running about 0.54 ft abo
+ ve predictions. Flood level used 3.8 ft MLLW. Check the National Weather
+  Service water level forecast for Clearwater Beach before you go: https:
+ //water.noaa.gov/gauges/cwbf1 . Map flooding with the Sea Level Rise app
+  for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-CLWB-20270719@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270719T111700
+DTEND;TZID=America/New_York:20270719T131700
+SUMMARY:Amplified tide near Clearwater Beach (39% chance of flooding)
+DESCRIPTION:Predicted high tide 3.17 ft MLLW at 12:17 PM at NOAA gauge Cl
+ earwater Beach (8726724). Water there has been running about 0.54 ft abo
+ ve predictions. Flood level used 3.8 ft MLLW. Check the National Weather
+  Service water level forecast for Clearwater Beach before you go: https:
+ //water.noaa.gov/gauges/cwbf1 . Map flooding with the Sea Level Rise app
+  for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-CLWB-20270720@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270720T115100
+DTEND;TZID=America/New_York:20270720T135100
+SUMMARY:Amplified tide near Clearwater Beach (32% chance of flooding)
+DESCRIPTION:Predicted high tide 3.11 ft MLLW at 12:51 PM at NOAA gauge Cl
+ earwater Beach (8726724). Water there has been running about 0.54 ft abo
+ ve predictions. Flood level used 3.8 ft MLLW. Check the National Weather
+  Service water level forecast for Clearwater Beach before you go: https:
+ //water.noaa.gov/gauges/cwbf1 . Map flooding with the Sea Level Rise app
+  for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-CLWB-20270730@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270730T075600
+DTEND;TZID=America/New_York:20270730T095600
+SUMMARY:Amplified tide near Clearwater Beach (46% chance of flooding)
+DESCRIPTION:Predicted high tide 3.22 ft MLLW at 8:56 AM at NOAA gauge Cle
+ arwater Beach (8726724). Water there has been running about 0.54 ft abov
+ e predictions. Flood level used 3.8 ft MLLW. Check the National Weather 
+ Service water level forecast for Clearwater Beach before you go: https:/
+ /water.noaa.gov/gauges/cwbf1 . Map flooding with the Sea Level Rise app 
+ for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-CLWB-20270731@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270731T085900
+DTEND;TZID=America/New_York:20270731T105900
+SUMMARY:King tide near Clearwater Beach (77% chance of flooding)
+DESCRIPTION:Predicted high tide 3.46 ft MLLW at 9:59 AM at NOAA gauge Cle
+ arwater Beach (8726724). Water there has been running about 0.54 ft abov
+ e predictions. Flood level used 3.8 ft MLLW. Check the National Weather 
+ Service water level forecast for Clearwater Beach before you go: https:/
+ /water.noaa.gov/gauges/cwbf1 . Map flooding with the Sea Level Rise app 
+ for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-CLWB-20270801@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270801T095700
+DTEND;TZID=America/New_York:20270801T115700
+SUMMARY:King tide near Clearwater Beach (89% chance of flooding)
+DESCRIPTION:Predicted high tide 3.64 ft MLLW at 10:57 AM at NOAA gauge Cl
+ earwater Beach (8726724). Water there has been running about 0.54 ft abo
+ ve predictions. Flood level used 3.8 ft MLLW. Check the National Weather
+  Service water level forecast for Clearwater Beach before you go: https:
+ //water.noaa.gov/gauges/cwbf1 . Map flooding with the Sea Level Rise app
+  for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-CLWB-20270802@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270802T105000
+DTEND;TZID=America/New_York:20270802T125000
+SUMMARY:King tide near Clearwater Beach (92% chance of flooding)
+DESCRIPTION:Predicted high tide 3.70 ft MLLW at 11:50 AM at NOAA gauge Cl
+ earwater Beach (8726724). Water there has been running about 0.54 ft abo
+ ve predictions. Flood level used 3.8 ft MLLW. Check the National Weather
+  Service water level forecast for Clearwater Beach before you go: https:
+ //water.noaa.gov/gauges/cwbf1 . Map flooding with the Sea Level Rise app
+  for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-CLWB-20270803@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270803T114000
+DTEND;TZID=America/New_York:20270803T134000
+SUMMARY:King tide near Clearwater Beach (88% chance of flooding)
+DESCRIPTION:Predicted high tide 3.61 ft MLLW at 12:40 PM at NOAA gauge Cl
+ earwater Beach (8726724). Water there has been running about 0.54 ft abo
+ ve predictions. Flood level used 3.8 ft MLLW. Check the National Weather
+  Service water level forecast for Clearwater Beach before you go: https:
+ //water.noaa.gov/gauges/cwbf1 . Map flooding with the Sea Level Rise app
+  for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-CLWB-20270804@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270804T123100
+DTEND;TZID=America/New_York:20270804T143100
+SUMMARY:King tide near Clearwater Beach (68% chance of flooding)
+DESCRIPTION:Predicted high tide 3.37 ft MLLW at 1:31 PM at NOAA gauge Cle
+ arwater Beach (8726724). Water there has been running about 0.54 ft abov
+ e predictions. Flood level used 3.8 ft MLLW. Check the National Weather 
+ Service water level forecast for Clearwater Beach before you go: https:/
+ /water.noaa.gov/gauges/cwbf1 . Map flooding with the Sea Level Rise app 
+ for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-CLWB-20270815@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270815T100200
+DTEND;TZID=America/New_York:20270815T120200
+SUMMARY:Amplified tide near Clearwater Beach (41% chance of flooding)
+DESCRIPTION:Predicted high tide 3.18 ft MLLW at 11:02 AM at NOAA gauge Cl
+ earwater Beach (8726724). Water there has been running about 0.54 ft abo
+ ve predictions. Flood level used 3.8 ft MLLW. Check the National Weather
+  Service water level forecast for Clearwater Beach before you go: https:
+ //water.noaa.gov/gauges/cwbf1 . Map flooding with the Sea Level Rise app
+  for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-CLWB-20270816@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270816T103700
+DTEND;TZID=America/New_York:20270816T123700
+SUMMARY:Amplified tide near Clearwater Beach (48% chance of flooding)
+DESCRIPTION:Predicted high tide 3.23 ft MLLW at 11:37 AM at NOAA gauge Cl
+ earwater Beach (8726724). Water there has been running about 0.54 ft abo
+ ve predictions. Flood level used 3.8 ft MLLW. Check the National Weather
+  Service water level forecast for Clearwater Beach before you go: https:
+ //water.noaa.gov/gauges/cwbf1 . Map flooding with the Sea Level Rise app
+  for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-CLWB-20270817@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270817T110900
+DTEND;TZID=America/New_York:20270817T130900
+SUMMARY:Amplified tide near Clearwater Beach (46% chance of flooding)
+DESCRIPTION:Predicted high tide 3.22 ft MLLW at 12:09 PM at NOAA gauge Cl
+ earwater Beach (8726724). Water there has been running about 0.54 ft abo
+ ve predictions. Flood level used 3.8 ft MLLW. Check the National Weather
+  Service water level forecast for Clearwater Beach before you go: https:
+ //water.noaa.gov/gauges/cwbf1 . Map flooding with the Sea Level Rise app
+  for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-CLWB-20270818@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270818T114100
+DTEND;TZID=America/New_York:20270818T134100
+SUMMARY:Amplified tide near Clearwater Beach (36% chance of flooding)
+DESCRIPTION:Predicted high tide 3.14 ft MLLW at 12:41 PM at NOAA gauge Cl
+ earwater Beach (8726724). Water there has been running about 0.54 ft abo
+ ve predictions. Flood level used 3.8 ft MLLW. Check the National Weather
+  Service water level forecast for Clearwater Beach before you go: https:
+ //water.noaa.gov/gauges/cwbf1 . Map flooding with the Sea Level Rise app
+  for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-CLWB-20270827@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270827T063400
+DTEND;TZID=America/New_York:20270827T083400
+SUMMARY:Amplified tide near Clearwater Beach (31% chance of flooding)
+DESCRIPTION:Predicted high tide 3.10 ft MLLW at 7:34 AM at NOAA gauge Cle
+ arwater Beach (8726724). Water there has been running about 0.54 ft abov
+ e predictions. Flood level used 3.8 ft MLLW. Check the National Weather 
+ Service water level forecast for Clearwater Beach before you go: https:/
+ /water.noaa.gov/gauges/cwbf1 . Map flooding with the Sea Level Rise app 
+ for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-CLWB-20270828@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270828T075600
+DTEND;TZID=America/New_York:20270828T095600
+SUMMARY:King tide near Clearwater Beach (61% chance of flooding)
+DESCRIPTION:Predicted high tide 3.32 ft MLLW at 8:56 AM at NOAA gauge Cle
+ arwater Beach (8726724). Water there has been running about 0.54 ft abov
+ e predictions. Flood level used 3.8 ft MLLW. Check the National Weather 
+ Service water level forecast for Clearwater Beach before you go: https:/
+ /water.noaa.gov/gauges/cwbf1 . Map flooding with the Sea Level Rise app 
+ for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-CLWB-20270829@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270829T090300
+DTEND;TZID=America/New_York:20270829T110300
+SUMMARY:King tide near Clearwater Beach (84% chance of flooding)
+DESCRIPTION:Predicted high tide 3.53 ft MLLW at 10:03 AM at NOAA gauge Cl
+ earwater Beach (8726724). Water there has been running about 0.54 ft abo
+ ve predictions. Flood level used 3.8 ft MLLW. Check the National Weather
+  Service water level forecast for Clearwater Beach before you go: https:
+ //water.noaa.gov/gauges/cwbf1 . Map flooding with the Sea Level Rise app
+  for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-CLWB-20270830@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270830T100000
+DTEND;TZID=America/New_York:20270830T120000
+SUMMARY:King tide near Clearwater Beach (89% chance of flooding)
+DESCRIPTION:Predicted high tide 3.65 ft MLLW at 11:00 AM at NOAA gauge Cl
+ earwater Beach (8726724). Water there has been running about 0.54 ft abo
+ ve predictions. Flood level used 3.8 ft MLLW. Check the National Weather
+  Service water level forecast for Clearwater Beach before you go: https:
+ //water.noaa.gov/gauges/cwbf1 . Map flooding with the Sea Level Rise app
+  for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-CLWB-20270831@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270831T105100
+DTEND;TZID=America/New_York:20270831T125100
+SUMMARY:King tide near Clearwater Beach (89% chance of flooding)
+DESCRIPTION:Predicted high tide 3.63 ft MLLW at 11:51 AM at NOAA gauge Cl
+ earwater Beach (8726724). Water there has been running about 0.54 ft abo
+ ve predictions. Flood level used 3.8 ft MLLW. Check the National Weather
+  Service water level forecast for Clearwater Beach before you go: https:
+ //water.noaa.gov/gauges/cwbf1 . Map flooding with the Sea Level Rise app
+  for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-CLWB-20270901@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270901T113900
+DTEND;TZID=America/New_York:20270901T133900
+SUMMARY:King tide near Clearwater Beach (79% chance of flooding)
+DESCRIPTION:Predicted high tide 3.47 ft MLLW at 12:39 PM at NOAA gauge Cl
+ earwater Beach (8726724). Water there has been running about 0.54 ft abo
+ ve predictions. Flood level used 3.8 ft MLLW. Check the National Weather
+  Service water level forecast for Clearwater Beach before you go: https:
+ //water.noaa.gov/gauges/cwbf1 . Map flooding with the Sea Level Rise app
+  for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-CLWB-20270902@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270902T122700
+DTEND;TZID=America/New_York:20270902T142700
+SUMMARY:Amplified tide near Clearwater Beach (43% chance of flooding)
+DESCRIPTION:Predicted high tide 3.19 ft MLLW at 1:27 PM at NOAA gauge Cle
+ arwater Beach (8726724). Water there has been running about 0.54 ft abov
+ e predictions. Flood level used 3.8 ft MLLW. Check the National Weather 
+ Service water level forecast for Clearwater Beach before you go: https:/
+ /water.noaa.gov/gauges/cwbf1 . Map flooding with the Sea Level Rise app 
+ for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-CLWB-20270913@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270913T095100
+DTEND;TZID=America/New_York:20270913T115100
+SUMMARY:Amplified tide near Clearwater Beach (36% chance of flooding)
+DESCRIPTION:Predicted high tide 3.14 ft MLLW at 10:51 AM at NOAA gauge Cl
+ earwater Beach (8726724). Water there has been running about 0.54 ft abo
+ ve predictions. Flood level used 3.8 ft MLLW. Check the National Weather
+  Service water level forecast for Clearwater Beach before you go: https:
+ //water.noaa.gov/gauges/cwbf1 . Map flooding with the Sea Level Rise app
+  for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-CLWB-20270914@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270914T102500
+DTEND;TZID=America/New_York:20270914T122500
+SUMMARY:Amplified tide near Clearwater Beach (39% chance of flooding)
+DESCRIPTION:Predicted high tide 3.16 ft MLLW at 11:25 AM at NOAA gauge Cl
+ earwater Beach (8726724). Water there has been running about 0.54 ft abo
+ ve predictions. Flood level used 3.8 ft MLLW. Check the National Weather
+  Service water level forecast for Clearwater Beach before you go: https:
+ //water.noaa.gov/gauges/cwbf1 . Map flooding with the Sea Level Rise app
+  for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-CLWB-20270915@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270915T105800
+DTEND;TZID=America/New_York:20270915T125800
+SUMMARY:Amplified tide near Clearwater Beach (34% chance of flooding)
+DESCRIPTION:Predicted high tide 3.13 ft MLLW at 11:58 AM at NOAA gauge Cl
+ earwater Beach (8726724). Water there has been running about 0.54 ft abo
+ ve predictions. Flood level used 3.8 ft MLLW. Check the National Weather
+  Service water level forecast for Clearwater Beach before you go: https:
+ //water.noaa.gov/gauges/cwbf1 . Map flooding with the Sea Level Rise app
+  for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-CLWB-20270919@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270919T001400
+DTEND;TZID=America/New_York:20270919T021400
+SUMMARY:Amplified tide near Clearwater Beach (32% chance of flooding)
+DESCRIPTION:Predicted high tide 3.11 ft MLLW at 1:14 AM at NOAA gauge Cle
+ arwater Beach (8726724). Water there has been running about 0.54 ft abov
+ e predictions. Flood level used 3.8 ft MLLW. Check the National Weather 
+ Service water level forecast for Clearwater Beach before you go: https:/
+ /water.noaa.gov/gauges/cwbf1 . Map flooding with the Sea Level Rise app 
+ for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-CLWB-20270920@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270920T004000
+DTEND;TZID=America/New_York:20270920T024000
+SUMMARY:Amplified tide near Clearwater Beach (36% chance of flooding)
+DESCRIPTION:Predicted high tide 3.15 ft MLLW at 1:40 AM at NOAA gauge Cle
+ arwater Beach (8726724). Water there has been running about 0.54 ft abov
+ e predictions. Flood level used 3.8 ft MLLW. Check the National Weather 
+ Service water level forecast for Clearwater Beach before you go: https:/
+ /water.noaa.gov/gauges/cwbf1 . Map flooding with the Sea Level Rise app 
+ for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-CLWB-20270921@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270921T011500
+DTEND;TZID=America/New_York:20270921T031500
+SUMMARY:Amplified tide near Clearwater Beach (37% chance of flooding)
+DESCRIPTION:Predicted high tide 3.15 ft MLLW at 2:15 AM at NOAA gauge Cle
+ arwater Beach (8726724). Water there has been running about 0.54 ft abov
+ e predictions. Flood level used 3.8 ft MLLW. Check the National Weather 
+ Service water level forecast for Clearwater Beach before you go: https:/
+ /water.noaa.gov/gauges/cwbf1 . Map flooding with the Sea Level Rise app 
+ for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-CLWB-20270922@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270922T020200
+DTEND;TZID=America/New_York:20270922T040200
+SUMMARY:Amplified tide near Clearwater Beach (34% chance of flooding)
+DESCRIPTION:Predicted high tide 3.12 ft MLLW at 3:02 AM at NOAA gauge Cle
+ arwater Beach (8726724). Water there has been running about 0.54 ft abov
+ e predictions. Flood level used 3.8 ft MLLW. Check the National Weather 
+ Service water level forecast for Clearwater Beach before you go: https:/
+ /water.noaa.gov/gauges/cwbf1 . Map flooding with the Sea Level Rise app 
+ for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-CLWB-20270926@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270926T080100
+DTEND;TZID=America/New_York:20270926T100100
+SUMMARY:Amplified tide near Clearwater Beach (47% chance of flooding)
+DESCRIPTION:Predicted high tide 3.23 ft MLLW at 9:01 AM at NOAA gauge Cle
+ arwater Beach (8726724). Water there has been running about 0.54 ft abov
+ e predictions. Flood level used 3.8 ft MLLW. Check the National Weather 
+ Service water level forecast for Clearwater Beach before you go: https:/
+ /water.noaa.gov/gauges/cwbf1 . Map flooding with the Sea Level Rise app 
+ for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-CLWB-20270927@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270927T090700
+DTEND;TZID=America/New_York:20270927T110700
+SUMMARY:King tide near Clearwater Beach (65% chance of flooding)
+DESCRIPTION:Predicted high tide 3.35 ft MLLW at 10:07 AM at NOAA gauge Cl
+ earwater Beach (8726724). Water there has been running about 0.54 ft abo
+ ve predictions. Flood level used 3.8 ft MLLW. Check the National Weather
+  Service water level forecast for Clearwater Beach before you go: https:
+ //water.noaa.gov/gauges/cwbf1 . Map flooding with the Sea Level Rise app
+  for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-CLWB-20270928@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270928T100400
+DTEND;TZID=America/New_York:20270928T120400
+SUMMARY:King tide near Clearwater Beach (69% chance of flooding)
+DESCRIPTION:Predicted high tide 3.38 ft MLLW at 11:04 AM at NOAA gauge Cl
+ earwater Beach (8726724). Water there has been running about 0.54 ft abo
+ ve predictions. Flood level used 3.8 ft MLLW. Check the National Weather
+  Service water level forecast for Clearwater Beach before you go: https:
+ //water.noaa.gov/gauges/cwbf1 . Map flooding with the Sea Level Rise app
+  for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-CLWB-20270929@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270929T105300
+DTEND;TZID=America/New_York:20270929T125300
+SUMMARY:King tide near Clearwater Beach (57% chance of flooding)
+DESCRIPTION:Predicted high tide 3.29 ft MLLW at 11:53 AM at NOAA gauge Cl
+ earwater Beach (8726724). Water there has been running about 0.54 ft abo
+ ve predictions. Flood level used 3.8 ft MLLW. Check the National Weather
+  Service water level forecast for Clearwater Beach before you go: https:
+ //water.noaa.gov/gauges/cwbf1 . Map flooding with the Sea Level Rise app
+  for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-CLWB-20270930@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270930T113900
+DTEND;TZID=America/New_York:20270930T133900
+SUMMARY:Amplified tide near Clearwater Beach (32% chance of flooding)
+DESCRIPTION:Predicted high tide 3.10 ft MLLW at 12:39 PM at NOAA gauge Cl
+ earwater Beach (8726724). Water there has been running about 0.54 ft abo
+ ve predictions. Flood level used 3.8 ft MLLW. Check the National Weather
+  Service water level forecast for Clearwater Beach before you go: https:
+ //water.noaa.gov/gauges/cwbf1 . Map flooding with the Sea Level Rise app
+  for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-CLWB-20271001@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270930T230900
+DTEND;TZID=America/New_York:20271001T010900
+SUMMARY:King tide near Clearwater Beach (52% chance of flooding)
+DESCRIPTION:Predicted high tide 3.27 ft MLLW at 12:09 AM at NOAA gauge Cl
+ earwater Beach (8726724). Water there has been running about 0.54 ft abo
+ ve predictions. Flood level used 3.8 ft MLLW. Check the National Weather
+  Service water level forecast for Clearwater Beach before you go: https:
+ //water.noaa.gov/gauges/cwbf1 . Map flooding with the Sea Level Rise app
+  for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-CLWB-20271002@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271001T233500
+DTEND;TZID=America/New_York:20271002T013500
+SUMMARY:King tide near Clearwater Beach (63% chance of flooding)
+DESCRIPTION:Predicted high tide 3.34 ft MLLW at 12:35 AM at NOAA gauge Cl
+ earwater Beach (8726724). Water there has been running about 0.54 ft abo
+ ve predictions. Flood level used 3.8 ft MLLW. Check the National Weather
+  Service water level forecast for Clearwater Beach before you go: https:
+ //water.noaa.gov/gauges/cwbf1 . Map flooding with the Sea Level Rise app
+  for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-CLWB-20271003@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271003T000400
+DTEND;TZID=America/New_York:20271003T020400
+SUMMARY:King tide near Clearwater Beach (62% chance of flooding)
+DESCRIPTION:Predicted high tide 3.33 ft MLLW at 1:04 AM at NOAA gauge Cle
+ arwater Beach (8726724). Water there has been running about 0.54 ft abov
+ e predictions. Flood level used 3.8 ft MLLW. Check the National Weather 
+ Service water level forecast for Clearwater Beach before you go: https:/
+ /water.noaa.gov/gauges/cwbf1 . Map flooding with the Sea Level Rise app 
+ for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-CLWB-20271004@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271004T003700
+DTEND;TZID=America/New_York:20271004T023700
+SUMMARY:Amplified tide near Clearwater Beach (49% chance of flooding)
+DESCRIPTION:Predicted high tide 3.24 ft MLLW at 1:37 AM at NOAA gauge Cle
+ arwater Beach (8726724). Water there has been running about 0.54 ft abov
+ e predictions. Flood level used 3.8 ft MLLW. Check the National Weather 
+ Service water level forecast for Clearwater Beach before you go: https:/
+ /water.noaa.gov/gauges/cwbf1 . Map flooding with the Sea Level Rise app 
+ for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-CLWB-20271015@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271015T224400
+DTEND;TZID=America/New_York:20271016T004400
+SUMMARY:Amplified tide near Clearwater Beach (40% chance of flooding)
+DESCRIPTION:Predicted high tide 3.17 ft MLLW at 11:44 PM at NOAA gauge Cl
+ earwater Beach (8726724). Water there has been running about 0.54 ft abo
+ ve predictions. Flood level used 3.8 ft MLLW. Check the National Weather
+  Service water level forecast for Clearwater Beach before you go: https:
+ //water.noaa.gov/gauges/cwbf1 . Map flooding with the Sea Level Rise app
+  for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-CLWB-20271017@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271016T230700
+DTEND;TZID=America/New_York:20271017T010700
+SUMMARY:King tide near Clearwater Beach (50% chance of flooding)
+DESCRIPTION:Predicted high tide 3.25 ft MLLW at 12:07 AM at NOAA gauge Cl
+ earwater Beach (8726724). Water there has been running about 0.54 ft abo
+ ve predictions. Flood level used 3.8 ft MLLW. Check the National Weather
+  Service water level forecast for Clearwater Beach before you go: https:
+ //water.noaa.gov/gauges/cwbf1 . Map flooding with the Sea Level Rise app
+  for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-CLWB-20271018@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271017T233400
+DTEND;TZID=America/New_York:20271018T013400
+SUMMARY:King tide near Clearwater Beach (58% chance of flooding)
+DESCRIPTION:Predicted high tide 3.30 ft MLLW at 12:34 AM at NOAA gauge Cl
+ earwater Beach (8726724). Water there has been running about 0.54 ft abo
+ ve predictions. Flood level used 3.8 ft MLLW. Check the National Weather
+  Service water level forecast for Clearwater Beach before you go: https:
+ //water.noaa.gov/gauges/cwbf1 . Map flooding with the Sea Level Rise app
+  for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-CLWB-20271019@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271019T000700
+DTEND;TZID=America/New_York:20271019T020700
+SUMMARY:King tide near Clearwater Beach (59% chance of flooding)
+DESCRIPTION:Predicted high tide 3.31 ft MLLW at 1:07 AM at NOAA gauge Cle
+ arwater Beach (8726724). Water there has been running about 0.54 ft abov
+ e predictions. Flood level used 3.8 ft MLLW. Check the National Weather 
+ Service water level forecast for Clearwater Beach before you go: https:/
+ /water.noaa.gov/gauges/cwbf1 . Map flooding with the Sea Level Rise app 
+ for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-CLWB-20271020@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271020T004800
+DTEND;TZID=America/New_York:20271020T024800
+SUMMARY:King tide near Clearwater Beach (52% chance of flooding)
+DESCRIPTION:Predicted high tide 3.26 ft MLLW at 1:48 AM at NOAA gauge Cle
+ arwater Beach (8726724). Water there has been running about 0.54 ft abov
+ e predictions. Flood level used 3.8 ft MLLW. Check the National Weather 
+ Service water level forecast for Clearwater Beach before you go: https:/
+ /water.noaa.gov/gauges/cwbf1 . Map flooding with the Sea Level Rise app 
+ for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-CLWB-20271021@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271021T014400
+DTEND;TZID=America/New_York:20271021T034400
+SUMMARY:Amplified tide near Clearwater Beach (37% chance of flooding)
+DESCRIPTION:Predicted high tide 3.15 ft MLLW at 2:44 AM at NOAA gauge Cle
+ arwater Beach (8726724). Water there has been running about 0.54 ft abov
+ e predictions. Flood level used 3.8 ft MLLW. Check the National Weather 
+ Service water level forecast for Clearwater Beach before you go: https:/
+ /water.noaa.gov/gauges/cwbf1 . Map flooding with the Sea Level Rise app 
+ for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-CLWB-20271028@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271028T220100
+DTEND;TZID=America/New_York:20271029T000100
+SUMMARY:Amplified tide near Clearwater Beach (49% chance of flooding)
+DESCRIPTION:Predicted high tide 3.24 ft MLLW at 11:01 PM at NOAA gauge Cl
+ earwater Beach (8726724). Water there has been running about 0.54 ft abo
+ ve predictions. Flood level used 3.8 ft MLLW. Check the National Weather
+  Service water level forecast for Clearwater Beach before you go: https:
+ //water.noaa.gov/gauges/cwbf1 . Map flooding with the Sea Level Rise app
+  for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-CLWB-20271029@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271029T222900
+DTEND;TZID=America/New_York:20271030T002900
+SUMMARY:King tide near Clearwater Beach (62% chance of flooding)
+DESCRIPTION:Predicted high tide 3.33 ft MLLW at 11:29 PM at NOAA gauge Cl
+ earwater Beach (8726724). Water there has been running about 0.54 ft abo
+ ve predictions. Flood level used 3.8 ft MLLW. Check the National Weather
+  Service water level forecast for Clearwater Beach before you go: https:
+ //water.noaa.gov/gauges/cwbf1 . Map flooding with the Sea Level Rise app
+  for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-CLWB-20271031@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271030T230000
+DTEND;TZID=America/New_York:20271031T010000
+SUMMARY:King tide near Clearwater Beach (63% chance of flooding)
+DESCRIPTION:Predicted high tide 3.34 ft MLLW at 12:00 AM at NOAA gauge Cl
+ earwater Beach (8726724). Water there has been running about 0.54 ft abo
+ ve predictions. Flood level used 3.8 ft MLLW. Check the National Weather
+  Service water level forecast for Clearwater Beach before you go: https:
+ //water.noaa.gov/gauges/cwbf1 . Map flooding with the Sea Level Rise app
+  for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-CLWB-20271101@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271031T233200
+DTEND;TZID=America/New_York:20271101T013200
+SUMMARY:King tide near Clearwater Beach (53% chance of flooding)
+DESCRIPTION:Predicted high tide 3.27 ft MLLW at 12:32 AM at NOAA gauge Cl
+ earwater Beach (8726724). Water there has been running about 0.54 ft abo
+ ve predictions. Flood level used 3.8 ft MLLW. Check the National Weather
+  Service water level forecast for Clearwater Beach before you go: https:
+ //water.noaa.gov/gauges/cwbf1 . Map flooding with the Sea Level Rise app
+  for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-CLWB-20271102@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271102T000700
+DTEND;TZID=America/New_York:20271102T020700
+SUMMARY:Amplified tide near Clearwater Beach (37% chance of flooding)
+DESCRIPTION:Predicted high tide 3.15 ft MLLW at 1:07 AM at NOAA gauge Cle
+ arwater Beach (8726724). Water there has been running about 0.54 ft abov
+ e predictions. Flood level used 3.8 ft MLLW. Check the National Weather 
+ Service water level forecast for Clearwater Beach before you go: https:/
+ /water.noaa.gov/gauges/cwbf1 . Map flooding with the Sea Level Rise app 
+ for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-CLWB-20271113@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271113T210600
+DTEND;TZID=America/New_York:20271113T230600
+SUMMARY:Amplified tide near Clearwater Beach (36% chance of flooding)
+DESCRIPTION:Predicted high tide 3.14 ft MLLW at 10:06 PM at NOAA gauge Cl
+ earwater Beach (8726724). Water there has been running about 0.54 ft abo
+ ve predictions. Flood level used 3.8 ft MLLW. Check the National Weather
+  Service water level forecast for Clearwater Beach before you go: https:
+ //water.noaa.gov/gauges/cwbf1 . Map flooding with the Sea Level Rise app
+  for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-CLWB-20271114@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271114T213800
+DTEND;TZID=America/New_York:20271114T233800
+SUMMARY:Amplified tide near Clearwater Beach (49% chance of flooding)
+DESCRIPTION:Predicted high tide 3.24 ft MLLW at 10:38 PM at NOAA gauge Cl
+ earwater Beach (8726724). Water there has been running about 0.54 ft abo
+ ve predictions. Flood level used 3.8 ft MLLW. Check the National Weather
+  Service water level forecast for Clearwater Beach before you go: https:
+ //water.noaa.gov/gauges/cwbf1 . Map flooding with the Sea Level Rise app
+  for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-CLWB-20271115@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271115T221400
+DTEND;TZID=America/New_York:20271116T001400
+SUMMARY:King tide near Clearwater Beach (56% chance of flooding)
+DESCRIPTION:Predicted high tide 3.29 ft MLLW at 11:14 PM at NOAA gauge Cl
+ earwater Beach (8726724). Water there has been running about 0.54 ft abo
+ ve predictions. Flood level used 3.8 ft MLLW. Check the National Weather
+  Service water level forecast for Clearwater Beach before you go: https:
+ //water.noaa.gov/gauges/cwbf1 . Map flooding with the Sea Level Rise app
+  for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-CLWB-20271116@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271116T225600
+DTEND;TZID=America/New_York:20271117T005600
+SUMMARY:King tide near Clearwater Beach (52% chance of flooding)
+DESCRIPTION:Predicted high tide 3.27 ft MLLW at 11:56 PM at NOAA gauge Cl
+ earwater Beach (8726724). Water there has been running about 0.54 ft abo
+ ve predictions. Flood level used 3.8 ft MLLW. Check the National Weather
+  Service water level forecast for Clearwater Beach before you go: https:
+ //water.noaa.gov/gauges/cwbf1 . Map flooding with the Sea Level Rise app
+  for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-CLWB-20271118@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271117T234500
+DTEND;TZID=America/New_York:20271118T014500
+SUMMARY:Amplified tide near Clearwater Beach (37% chance of flooding)
+DESCRIPTION:Predicted high tide 3.15 ft MLLW at 12:45 AM at NOAA gauge Cl
+ earwater Beach (8726724). Water there has been running about 0.54 ft abo
+ ve predictions. Flood level used 3.8 ft MLLW. Check the National Weather
+  Service water level forecast for Clearwater Beach before you go: https:
+ //water.noaa.gov/gauges/cwbf1 . Map flooding with the Sea Level Rise app
+  for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-CLWB-20271212@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271212T204400
+DTEND;TZID=America/New_York:20271212T224400
+SUMMARY:Highest tides of the month near Clearwater Beach (21% chance of f
+ looding)
+DESCRIPTION:Predicted high tide 2.99 ft MLLW at 9:44 PM at NOAA gauge Cle
+ arwater Beach (8726724). Water there has been running about 0.54 ft abov
+ e predictions. Flood level used 3.8 ft MLLW. Check the National Weather 
+ Service water level forecast for Clearwater Beach before you go: https:/
+ /water.noaa.gov/gauges/cwbf1 . Map flooding with the Sea Level Rise app 
+ for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-CLWB-20271213@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271213T212700
+DTEND;TZID=America/New_York:20271213T232700
+SUMMARY:Amplified tide near Clearwater Beach (32% chance of flooding)
+DESCRIPTION:Predicted high tide 3.11 ft MLLW at 10:27 PM at NOAA gauge Cl
+ earwater Beach (8726724). Water there has been running about 0.54 ft abo
+ ve predictions. Flood level used 3.8 ft MLLW. Check the National Weather
+  Service water level forecast for Clearwater Beach before you go: https:
+ //water.noaa.gov/gauges/cwbf1 . Map flooding with the Sea Level Rise app
+  for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-CLWB-20271214@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271214T221200
+DTEND;TZID=America/New_York:20271215T001200
+SUMMARY:Amplified tide near Clearwater Beach (38% chance of flooding)
+DESCRIPTION:Predicted high tide 3.16 ft MLLW at 11:12 PM at NOAA gauge Cl
+ earwater Beach (8726724). Water there has been running about 0.54 ft abo
+ ve predictions. Flood level used 3.8 ft MLLW. Check the National Weather
+  Service water level forecast for Clearwater Beach before you go: https:
+ //water.noaa.gov/gauges/cwbf1 . Map flooding with the Sea Level Rise app
+  for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-CLWB-20271216@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271215T230100
+DTEND;TZID=America/New_York:20271216T010100
+SUMMARY:Amplified tide near Clearwater Beach (31% chance of flooding)
+DESCRIPTION:Predicted high tide 3.10 ft MLLW at 12:01 AM at NOAA gauge Cl
+ earwater Beach (8726724). Water there has been running about 0.54 ft abo
+ ve predictions. Flood level used 3.8 ft MLLW. Check the National Weather
+  Service water level forecast for Clearwater Beach before you go: https:
+ //water.noaa.gov/gauges/cwbf1 . Map flooding with the Sea Level Rise app
+  for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

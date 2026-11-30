@@ -1,0 +1,1194 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//VIMS CCRM//Florida Tidal Flooding Calendar 2027//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:2027 high tides (FL) - Port Canaveral (Trident Pier)
+X-WR-TIMEZONE:America/New_York
+REFRESH-INTERVAL;VALUE=DURATION:P7D
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:ctk2027-fl-TRID-20270121@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270121T052200
+DTEND;TZID=America/New_York:20270121T072200
+SUMMARY:Highest tides of the month near Port Canaveral (Trident Pier) (24
+ % chance of flooding)
+DESCRIPTION:Predicted high tide 4.36 ft MLLW at 6:22 AM at NOAA gauge Por
+ t Canaveral (Trident Pier) (8721604). Water there has been running about
+  0.52 ft above predictions. Flood level used 5.2 ft MLLW. Check the Nati
+ onal Weather Service water level forecast for Port Canaveral (Trident Pi
+ er) before you go: https://water.noaa.gov/gauges/trdf1 . Map flooding wi
+ th the Sea Level Rise app for Catch the King: https://www.vims.edu/kingt
+ ide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-TRID-20270122@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270122T061700
+DTEND;TZID=America/New_York:20270122T081700
+SUMMARY:Highest tides of the month near Port Canaveral (Trident Pier) (30
+ % chance of flooding)
+DESCRIPTION:Predicted high tide 4.44 ft MLLW at 7:17 AM at NOAA gauge Por
+ t Canaveral (Trident Pier) (8721604). Water there has been running about
+  0.52 ft above predictions. Flood level used 5.2 ft MLLW. Check the Nati
+ onal Weather Service water level forecast for Port Canaveral (Trident Pi
+ er) before you go: https://water.noaa.gov/gauges/trdf1 . Map flooding wi
+ th the Sea Level Rise app for Catch the King: https://www.vims.edu/kingt
+ ide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-TRID-20270123@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270123T070800
+DTEND;TZID=America/New_York:20270123T090800
+SUMMARY:Highest tides of the month near Port Canaveral (Trident Pier) (27
+ % chance of flooding)
+DESCRIPTION:Predicted high tide 4.40 ft MLLW at 8:08 AM at NOAA gauge Por
+ t Canaveral (Trident Pier) (8721604). Water there has been running about
+  0.52 ft above predictions. Flood level used 5.2 ft MLLW. Check the Nati
+ onal Weather Service water level forecast for Port Canaveral (Trident Pi
+ er) before you go: https://water.noaa.gov/gauges/trdf1 . Map flooding wi
+ th the Sea Level Rise app for Catch the King: https://www.vims.edu/kingt
+ ide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-TRID-20270219@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270219T050600
+DTEND;TZID=America/New_York:20270219T070600
+SUMMARY:Highest tides of the month near Port Canaveral (Trident Pier) (10
+ % chance of flooding)
+DESCRIPTION:Predicted high tide 4.11 ft MLLW at 6:06 AM at NOAA gauge Por
+ t Canaveral (Trident Pier) (8721604). Water there has been running about
+  0.52 ft above predictions. Flood level used 5.2 ft MLLW. Check the Nati
+ onal Weather Service water level forecast for Port Canaveral (Trident Pi
+ er) before you go: https://water.noaa.gov/gauges/trdf1 . Map flooding wi
+ th the Sea Level Rise app for Catch the King: https://www.vims.edu/kingt
+ ide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-TRID-20270220@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270220T055900
+DTEND;TZID=America/New_York:20270220T075900
+SUMMARY:Highest tides of the month near Port Canaveral (Trident Pier) (12
+ % chance of flooding)
+DESCRIPTION:Predicted high tide 4.15 ft MLLW at 6:59 AM at NOAA gauge Por
+ t Canaveral (Trident Pier) (8721604). Water there has been running about
+  0.52 ft above predictions. Flood level used 5.2 ft MLLW. Check the Nati
+ onal Weather Service water level forecast for Port Canaveral (Trident Pi
+ er) before you go: https://water.noaa.gov/gauges/trdf1 . Map flooding wi
+ th the Sea Level Rise app for Catch the King: https://www.vims.edu/kingt
+ ide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-TRID-20270221@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270221T064900
+DTEND;TZID=America/New_York:20270221T084900
+SUMMARY:Highest tides of the month near Port Canaveral (Trident Pier) (10
+ % chance of flooding)
+DESCRIPTION:Predicted high tide 4.08 ft MLLW at 7:49 AM at NOAA gauge Por
+ t Canaveral (Trident Pier) (8721604). Water there has been running about
+  0.52 ft above predictions. Flood level used 5.2 ft MLLW. Check the Nati
+ onal Weather Service water level forecast for Port Canaveral (Trident Pi
+ er) before you go: https://water.noaa.gov/gauges/trdf1 . Map flooding wi
+ th the Sea Level Rise app for Catch the King: https://www.vims.edu/kingt
+ ide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-TRID-20270322@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270322T195300
+DTEND;TZID=America/New_York:20270322T215300
+SUMMARY:Highest tides of the month near Port Canaveral (Trident Pier) (15
+ % chance of flooding)
+DESCRIPTION:Predicted high tide 4.20 ft MLLW at 8:53 PM at NOAA gauge Por
+ t Canaveral (Trident Pier) (8721604). Water there has been running about
+  0.52 ft above predictions. Flood level used 5.2 ft MLLW. Check the Nati
+ onal Weather Service water level forecast for Port Canaveral (Trident Pi
+ er) before you go: https://water.noaa.gov/gauges/trdf1 . Map flooding wi
+ th the Sea Level Rise app for Catch the King: https://www.vims.edu/kingt
+ ide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-TRID-20270323@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270323T203800
+DTEND;TZID=America/New_York:20270323T223800
+SUMMARY:Highest tides of the month near Port Canaveral (Trident Pier) (16
+ % chance of flooding)
+DESCRIPTION:Predicted high tide 4.23 ft MLLW at 9:38 PM at NOAA gauge Por
+ t Canaveral (Trident Pier) (8721604). Water there has been running about
+  0.52 ft above predictions. Flood level used 5.2 ft MLLW. Check the Nati
+ onal Weather Service water level forecast for Port Canaveral (Trident Pi
+ er) before you go: https://water.noaa.gov/gauges/trdf1 . Map flooding wi
+ th the Sea Level Rise app for Catch the King: https://www.vims.edu/kingt
+ ide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-TRID-20270324@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270324T212100
+DTEND;TZID=America/New_York:20270324T232100
+SUMMARY:Highest tides of the month near Port Canaveral (Trident Pier) (11
+ % chance of flooding)
+DESCRIPTION:Predicted high tide 4.14 ft MLLW at 10:21 PM at NOAA gauge Po
+ rt Canaveral (Trident Pier) (8721604). Water there has been running abou
+ t 0.52 ft above predictions. Flood level used 5.2 ft MLLW. Check the Nat
+ ional Weather Service water level forecast for Port Canaveral (Trident P
+ ier) before you go: https://water.noaa.gov/gauges/trdf1 . Map flooding w
+ ith the Sea Level Rise app for Catch the King: https://www.vims.edu/king
+ tide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-TRID-20270419@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270419T184700
+DTEND;TZID=America/New_York:20270419T204700
+SUMMARY:Highest tides of the month near Port Canaveral (Trident Pier) (16
+ % chance of flooding)
+DESCRIPTION:Predicted high tide 4.23 ft MLLW at 7:47 PM at NOAA gauge Por
+ t Canaveral (Trident Pier) (8721604). Water there has been running about
+  0.52 ft above predictions. Flood level used 5.2 ft MLLW. Check the Nati
+ onal Weather Service water level forecast for Port Canaveral (Trident Pi
+ er) before you go: https://water.noaa.gov/gauges/trdf1 . Map flooding wi
+ th the Sea Level Rise app for Catch the King: https://www.vims.edu/kingt
+ ide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-TRID-20270420@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270420T193200
+DTEND;TZID=America/New_York:20270420T213200
+SUMMARY:Highest tides of the month near Port Canaveral (Trident Pier) (21
+ % chance of flooding)
+DESCRIPTION:Predicted high tide 4.30 ft MLLW at 8:32 PM at NOAA gauge Por
+ t Canaveral (Trident Pier) (8721604). Water there has been running about
+  0.52 ft above predictions. Flood level used 5.2 ft MLLW. Check the Nati
+ onal Weather Service water level forecast for Port Canaveral (Trident Pi
+ er) before you go: https://water.noaa.gov/gauges/trdf1 . Map flooding wi
+ th the Sea Level Rise app for Catch the King: https://www.vims.edu/kingt
+ ide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-TRID-20270421@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270421T201400
+DTEND;TZID=America/New_York:20270421T221400
+SUMMARY:Highest tides of the month near Port Canaveral (Trident Pier) (19
+ % chance of flooding)
+DESCRIPTION:Predicted high tide 4.28 ft MLLW at 9:14 PM at NOAA gauge Por
+ t Canaveral (Trident Pier) (8721604). Water there has been running about
+  0.52 ft above predictions. Flood level used 5.2 ft MLLW. Check the Nati
+ onal Weather Service water level forecast for Port Canaveral (Trident Pi
+ er) before you go: https://water.noaa.gov/gauges/trdf1 . Map flooding wi
+ th the Sea Level Rise app for Catch the King: https://www.vims.edu/kingt
+ ide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-TRID-20270506@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270506T194300
+DTEND;TZID=America/New_York:20270506T214300
+SUMMARY:Highest tides of the month near Port Canaveral (Trident Pier) (25
+ % chance of flooding)
+DESCRIPTION:Predicted high tide 4.37 ft MLLW at 8:43 PM at NOAA gauge Por
+ t Canaveral (Trident Pier) (8721604). Water there has been running about
+  0.52 ft above predictions. Flood level used 5.2 ft MLLW. Check the Nati
+ onal Weather Service water level forecast for Port Canaveral (Trident Pi
+ er) before you go: https://water.noaa.gov/gauges/trdf1 . Map flooding wi
+ th the Sea Level Rise app for Catch the King: https://www.vims.edu/kingt
+ ide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-TRID-20270507@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270507T203100
+DTEND;TZID=America/New_York:20270507T223100
+SUMMARY:Amplified tide near Port Canaveral (Trident Pier) (32% chance of 
+ flooding)
+DESCRIPTION:Predicted high tide 4.46 ft MLLW at 9:31 PM at NOAA gauge Por
+ t Canaveral (Trident Pier) (8721604). Water there has been running about
+  0.52 ft above predictions. Flood level used 5.2 ft MLLW. Check the Nati
+ onal Weather Service water level forecast for Port Canaveral (Trident Pi
+ er) before you go: https://water.noaa.gov/gauges/trdf1 . Map flooding wi
+ th the Sea Level Rise app for Catch the King: https://www.vims.edu/kingt
+ ide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-TRID-20270508@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270508T212000
+DTEND;TZID=America/New_York:20270508T232000
+SUMMARY:Highest tides of the month near Port Canaveral (Trident Pier) (31
+ % chance of flooding)
+DESCRIPTION:Predicted high tide 4.44 ft MLLW at 10:20 PM at NOAA gauge Po
+ rt Canaveral (Trident Pier) (8721604). Water there has been running abou
+ t 0.52 ft above predictions. Flood level used 5.2 ft MLLW. Check the Nat
+ ional Weather Service water level forecast for Port Canaveral (Trident P
+ ier) before you go: https://water.noaa.gov/gauges/trdf1 . Map flooding w
+ ith the Sea Level Rise app for Catch the King: https://www.vims.edu/king
+ tide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-TRID-20270604@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270604T192300
+DTEND;TZID=America/New_York:20270604T212300
+SUMMARY:Highest tides of the month near Port Canaveral (Trident Pier) (27
+ % chance of flooding)
+DESCRIPTION:Predicted high tide 4.40 ft MLLW at 8:23 PM at NOAA gauge Por
+ t Canaveral (Trident Pier) (8721604). Water there has been running about
+  0.52 ft above predictions. Flood level used 5.2 ft MLLW. Check the Nati
+ onal Weather Service water level forecast for Port Canaveral (Trident Pi
+ er) before you go: https://water.noaa.gov/gauges/trdf1 . Map flooding wi
+ th the Sea Level Rise app for Catch the King: https://www.vims.edu/kingt
+ ide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-TRID-20270605@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270605T201400
+DTEND;TZID=America/New_York:20270605T221400
+SUMMARY:Amplified tide near Port Canaveral (Trident Pier) (34% chance of 
+ flooding)
+DESCRIPTION:Predicted high tide 4.48 ft MLLW at 9:14 PM at NOAA gauge Por
+ t Canaveral (Trident Pier) (8721604). Water there has been running about
+  0.52 ft above predictions. Flood level used 5.2 ft MLLW. Check the Nati
+ onal Weather Service water level forecast for Port Canaveral (Trident Pi
+ er) before you go: https://water.noaa.gov/gauges/trdf1 . Map flooding wi
+ th the Sea Level Rise app for Catch the King: https://www.vims.edu/kingt
+ ide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-TRID-20270606@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270606T210600
+DTEND;TZID=America/New_York:20270606T230600
+SUMMARY:Highest tides of the month near Port Canaveral (Trident Pier) (31
+ % chance of flooding)
+DESCRIPTION:Predicted high tide 4.44 ft MLLW at 10:06 PM at NOAA gauge Po
+ rt Canaveral (Trident Pier) (8721604). Water there has been running abou
+ t 0.52 ft above predictions. Flood level used 5.2 ft MLLW. Check the Nat
+ ional Weather Service water level forecast for Port Canaveral (Trident P
+ ier) before you go: https://water.noaa.gov/gauges/trdf1 . Map flooding w
+ ith the Sea Level Rise app for Catch the King: https://www.vims.edu/king
+ tide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-TRID-20270703@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270703T190400
+DTEND;TZID=America/New_York:20270703T210400
+SUMMARY:Highest tides of the month near Port Canaveral (Trident Pier) (26
+ % chance of flooding)
+DESCRIPTION:Predicted high tide 4.39 ft MLLW at 8:04 PM at NOAA gauge Por
+ t Canaveral (Trident Pier) (8721604). Water there has been running about
+  0.52 ft above predictions. Flood level used 5.2 ft MLLW. Check the Nati
+ onal Weather Service water level forecast for Port Canaveral (Trident Pi
+ er) before you go: https://water.noaa.gov/gauges/trdf1 . Map flooding wi
+ th the Sea Level Rise app for Catch the King: https://www.vims.edu/kingt
+ ide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-TRID-20270704@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270704T195800
+DTEND;TZID=America/New_York:20270704T215800
+SUMMARY:Highest tides of the month near Port Canaveral (Trident Pier) (31
+ % chance of flooding)
+DESCRIPTION:Predicted high tide 4.45 ft MLLW at 8:58 PM at NOAA gauge Por
+ t Canaveral (Trident Pier) (8721604). Water there has been running about
+  0.52 ft above predictions. Flood level used 5.2 ft MLLW. Check the Nati
+ onal Weather Service water level forecast for Port Canaveral (Trident Pi
+ er) before you go: https://water.noaa.gov/gauges/trdf1 . Map flooding wi
+ th the Sea Level Rise app for Catch the King: https://www.vims.edu/kingt
+ ide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-TRID-20270705@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270705T205000
+DTEND;TZID=America/New_York:20270705T225000
+SUMMARY:Highest tides of the month near Port Canaveral (Trident Pier) (26
+ % chance of flooding)
+DESCRIPTION:Predicted high tide 4.39 ft MLLW at 9:50 PM at NOAA gauge Por
+ t Canaveral (Trident Pier) (8721604). Water there has been running about
+  0.52 ft above predictions. Flood level used 5.2 ft MLLW. Check the Nati
+ onal Weather Service water level forecast for Port Canaveral (Trident Pi
+ er) before you go: https://water.noaa.gov/gauges/trdf1 . Map flooding wi
+ th the Sea Level Rise app for Catch the King: https://www.vims.edu/kingt
+ ide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-TRID-20270801@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270801T184500
+DTEND;TZID=America/New_York:20270801T204500
+SUMMARY:Amplified tide near Port Canaveral (Trident Pier) (34% chance of 
+ flooding)
+DESCRIPTION:Predicted high tide 4.47 ft MLLW at 7:45 PM at NOAA gauge Por
+ t Canaveral (Trident Pier) (8721604). Water there has been running about
+  0.52 ft above predictions. Flood level used 5.2 ft MLLW. Check the Nati
+ onal Weather Service water level forecast for Port Canaveral (Trident Pi
+ er) before you go: https://water.noaa.gov/gauges/trdf1 . Map flooding wi
+ th the Sea Level Rise app for Catch the King: https://www.vims.edu/kingt
+ ide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-TRID-20270802@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270802T193900
+DTEND;TZID=America/New_York:20270802T213900
+SUMMARY:Amplified tide near Port Canaveral (Trident Pier) (36% chance of 
+ flooding)
+DESCRIPTION:Predicted high tide 4.50 ft MLLW at 8:39 PM at NOAA gauge Por
+ t Canaveral (Trident Pier) (8721604). Water there has been running about
+  0.52 ft above predictions. Flood level used 5.2 ft MLLW. Check the Nati
+ onal Weather Service water level forecast for Port Canaveral (Trident Pi
+ er) before you go: https://water.noaa.gov/gauges/trdf1 . Map flooding wi
+ th the Sea Level Rise app for Catch the King: https://www.vims.edu/kingt
+ ide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-TRID-20270829@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270829T173100
+DTEND;TZID=America/New_York:20270829T193100
+SUMMARY:Amplified tide near Port Canaveral (Trident Pier) (41% chance of 
+ flooding)
+DESCRIPTION:Predicted high tide 4.56 ft MLLW at 6:31 PM at NOAA gauge Por
+ t Canaveral (Trident Pier) (8721604). Water there has been running about
+  0.52 ft above predictions. Flood level used 5.2 ft MLLW. Check the Nati
+ onal Weather Service water level forecast for Port Canaveral (Trident Pi
+ er) before you go: https://water.noaa.gov/gauges/trdf1 . Map flooding wi
+ th the Sea Level Rise app for Catch the King: https://www.vims.edu/kingt
+ ide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-TRID-20270830@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270830T182500
+DTEND;TZID=America/New_York:20270830T202500
+SUMMARY:Amplified tide near Port Canaveral (Trident Pier) (47% chance of 
+ flooding)
+DESCRIPTION:Predicted high tide 4.62 ft MLLW at 7:25 PM at NOAA gauge Por
+ t Canaveral (Trident Pier) (8721604). Water there has been running about
+  0.52 ft above predictions. Flood level used 5.2 ft MLLW. Check the Nati
+ onal Weather Service water level forecast for Port Canaveral (Trident Pi
+ er) before you go: https://water.noaa.gov/gauges/trdf1 . Map flooding wi
+ th the Sea Level Rise app for Catch the King: https://www.vims.edu/kingt
+ ide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-TRID-20270831@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270831T191700
+DTEND;TZID=America/New_York:20270831T211700
+SUMMARY:Amplified tide near Port Canaveral (Trident Pier) (44% chance of 
+ flooding)
+DESCRIPTION:Predicted high tide 4.59 ft MLLW at 8:17 PM at NOAA gauge Por
+ t Canaveral (Trident Pier) (8721604). Water there has been running about
+  0.52 ft above predictions. Flood level used 5.2 ft MLLW. Check the Nati
+ onal Weather Service water level forecast for Port Canaveral (Trident Pi
+ er) before you go: https://water.noaa.gov/gauges/trdf1 . Map flooding wi
+ th the Sea Level Rise app for Catch the King: https://www.vims.edu/kingt
+ ide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-TRID-20270901@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270901T074200
+DTEND;TZID=America/New_York:20270901T094200
+SUMMARY:Amplified tide near Port Canaveral (Trident Pier) (32% chance of 
+ flooding)
+DESCRIPTION:Predicted high tide 4.39 ft MLLW at 8:42 AM at NOAA gauge Por
+ t Canaveral (Trident Pier) (8721604). Water there has been running about
+  0.52 ft above predictions. Flood level used 5.2 ft MLLW. Check the Nati
+ onal Weather Service water level forecast for Port Canaveral (Trident Pi
+ er) before you go: https://water.noaa.gov/gauges/trdf1 . Map flooding wi
+ th the Sea Level Rise app for Catch the King: https://www.vims.edu/kingt
+ ide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-TRID-20270902@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270902T083400
+DTEND;TZID=America/New_York:20270902T103400
+SUMMARY:Amplified tide near Port Canaveral (Trident Pier) (40% chance of 
+ flooding)
+DESCRIPTION:Predicted high tide 4.54 ft MLLW at 9:34 AM at NOAA gauge Por
+ t Canaveral (Trident Pier) (8721604). Water there has been running about
+  0.52 ft above predictions. Flood level used 5.2 ft MLLW. Check the Nati
+ onal Weather Service water level forecast for Port Canaveral (Trident Pi
+ er) before you go: https://water.noaa.gov/gauges/trdf1 . Map flooding wi
+ th the Sea Level Rise app for Catch the King: https://www.vims.edu/kingt
+ ide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-TRID-20270903@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270903T092500
+DTEND;TZID=America/New_York:20270903T112500
+SUMMARY:Amplified tide near Port Canaveral (Trident Pier) (42% chance of 
+ flooding)
+DESCRIPTION:Predicted high tide 4.57 ft MLLW at 10:25 AM at NOAA gauge Po
+ rt Canaveral (Trident Pier) (8721604). Water there has been running abou
+ t 0.52 ft above predictions. Flood level used 5.2 ft MLLW. Check the Nat
+ ional Weather Service water level forecast for Port Canaveral (Trident P
+ ier) before you go: https://water.noaa.gov/gauges/trdf1 . Map flooding w
+ ith the Sea Level Rise app for Catch the King: https://www.vims.edu/king
+ tide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-TRID-20270904@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270904T101600
+DTEND;TZID=America/New_York:20270904T121600
+SUMMARY:Amplified tide near Port Canaveral (Trident Pier) (34% chance of 
+ flooding)
+DESCRIPTION:Predicted high tide 4.48 ft MLLW at 11:16 AM at NOAA gauge Po
+ rt Canaveral (Trident Pier) (8721604). Water there has been running abou
+ t 0.52 ft above predictions. Flood level used 5.2 ft MLLW. Check the Nat
+ ional Weather Service water level forecast for Port Canaveral (Trident P
+ ier) before you go: https://water.noaa.gov/gauges/trdf1 . Map flooding w
+ ith the Sea Level Rise app for Catch the King: https://www.vims.edu/king
+ tide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-TRID-20270925@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270925T151800
+DTEND;TZID=America/New_York:20270925T171800
+SUMMARY:Amplified tide near Port Canaveral (Trident Pier) (32% chance of 
+ flooding)
+DESCRIPTION:Predicted high tide 4.45 ft MLLW at 4:18 PM at NOAA gauge Por
+ t Canaveral (Trident Pier) (8721604). Water there has been running about
+  0.52 ft above predictions. Flood level used 5.2 ft MLLW. Check the Nati
+ onal Weather Service water level forecast for Port Canaveral (Trident Pi
+ er) before you go: https://water.noaa.gov/gauges/trdf1 . Map flooding wi
+ th the Sea Level Rise app for Catch the King: https://www.vims.edu/kingt
+ ide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-TRID-20270926@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270926T161800
+DTEND;TZID=America/New_York:20270926T181800
+SUMMARY:Amplified tide near Port Canaveral (Trident Pier) (41% chance of 
+ flooding)
+DESCRIPTION:Predicted high tide 4.56 ft MLLW at 5:18 PM at NOAA gauge Por
+ t Canaveral (Trident Pier) (8721604). Water there has been running about
+  0.52 ft above predictions. Flood level used 5.2 ft MLLW. Check the Nati
+ onal Weather Service water level forecast for Port Canaveral (Trident Pi
+ er) before you go: https://water.noaa.gov/gauges/trdf1 . Map flooding wi
+ th the Sea Level Rise app for Catch the King: https://www.vims.edu/kingt
+ ide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-TRID-20270927@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270927T171100
+DTEND;TZID=America/New_York:20270927T191100
+SUMMARY:Amplified tide near Port Canaveral (Trident Pier) (47% chance of 
+ flooding)
+DESCRIPTION:Predicted high tide 4.61 ft MLLW at 6:11 PM at NOAA gauge Por
+ t Canaveral (Trident Pier) (8721604). Water there has been running about
+  0.52 ft above predictions. Flood level used 5.2 ft MLLW. Check the Nati
+ onal Weather Service water level forecast for Port Canaveral (Trident Pi
+ er) before you go: https://water.noaa.gov/gauges/trdf1 . Map flooding wi
+ th the Sea Level Rise app for Catch the King: https://www.vims.edu/kingt
+ ide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-TRID-20270928@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270928T180300
+DTEND;TZID=America/New_York:20270928T200300
+SUMMARY:Amplified tide near Port Canaveral (Trident Pier) (45% chance of 
+ flooding)
+DESCRIPTION:Predicted high tide 4.60 ft MLLW at 7:03 PM at NOAA gauge Por
+ t Canaveral (Trident Pier) (8721604). Water there has been running about
+  0.52 ft above predictions. Flood level used 5.2 ft MLLW. Check the Nati
+ onal Weather Service water level forecast for Port Canaveral (Trident Pi
+ er) before you go: https://water.noaa.gov/gauges/trdf1 . Map flooding wi
+ th the Sea Level Rise app for Catch the King: https://www.vims.edu/kingt
+ ide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-TRID-20270929@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270929T063100
+DTEND;TZID=America/New_York:20270929T083100
+SUMMARY:King tide near Port Canaveral (Trident Pier) (64% chance of flood
+ ing)
+DESCRIPTION:Predicted high tide 4.79 ft MLLW at 7:31 AM at NOAA gauge Por
+ t Canaveral (Trident Pier) (8721604). Water there has been running about
+  0.52 ft above predictions. Flood level used 5.2 ft MLLW. Check the Nati
+ onal Weather Service water level forecast for Port Canaveral (Trident Pi
+ er) before you go: https://water.noaa.gov/gauges/trdf1 . Map flooding wi
+ th the Sea Level Rise app for Catch the King: https://www.vims.edu/kingt
+ ide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-TRID-20270930@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270930T072300
+DTEND;TZID=America/New_York:20270930T092300
+SUMMARY:King tide near Port Canaveral (Trident Pier) (82% chance of flood
+ ing)
+DESCRIPTION:Predicted high tide 4.98 ft MLLW at 8:23 AM at NOAA gauge Por
+ t Canaveral (Trident Pier) (8721604). Water there has been running about
+  0.52 ft above predictions. Flood level used 5.2 ft MLLW. Check the Nati
+ onal Weather Service water level forecast for Port Canaveral (Trident Pi
+ er) before you go: https://water.noaa.gov/gauges/trdf1 . Map flooding wi
+ th the Sea Level Rise app for Catch the King: https://www.vims.edu/kingt
+ ide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-TRID-20271001@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271001T081200
+DTEND;TZID=America/New_York:20271001T101200
+SUMMARY:King tide near Port Canaveral (Trident Pier) (87% chance of flood
+ ing)
+DESCRIPTION:Predicted high tide 5.05 ft MLLW at 9:12 AM at NOAA gauge Por
+ t Canaveral (Trident Pier) (8721604). Water there has been running about
+  0.52 ft above predictions. Flood level used 5.2 ft MLLW. Check the Nati
+ onal Weather Service water level forecast for Port Canaveral (Trident Pi
+ er) before you go: https://water.noaa.gov/gauges/trdf1 . Map flooding wi
+ th the Sea Level Rise app for Catch the King: https://www.vims.edu/kingt
+ ide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-TRID-20271002@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271002T085900
+DTEND;TZID=America/New_York:20271002T105900
+SUMMARY:King tide near Port Canaveral (Trident Pier) (82% chance of flood
+ ing)
+DESCRIPTION:Predicted high tide 4.99 ft MLLW at 9:59 AM at NOAA gauge Por
+ t Canaveral (Trident Pier) (8721604). Water there has been running about
+  0.52 ft above predictions. Flood level used 5.2 ft MLLW. Check the Nati
+ onal Weather Service water level forecast for Port Canaveral (Trident Pi
+ er) before you go: https://water.noaa.gov/gauges/trdf1 . Map flooding wi
+ th the Sea Level Rise app for Catch the King: https://www.vims.edu/kingt
+ ide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-TRID-20271003@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271003T094700
+DTEND;TZID=America/New_York:20271003T114700
+SUMMARY:King tide near Port Canaveral (Trident Pier) (68% chance of flood
+ ing)
+DESCRIPTION:Predicted high tide 4.82 ft MLLW at 10:47 AM at NOAA gauge Po
+ rt Canaveral (Trident Pier) (8721604). Water there has been running abou
+ t 0.52 ft above predictions. Flood level used 5.2 ft MLLW. Check the Nat
+ ional Weather Service water level forecast for Port Canaveral (Trident P
+ ier) before you go: https://water.noaa.gov/gauges/trdf1 . Map flooding w
+ ith the Sea Level Rise app for Catch the King: https://www.vims.edu/king
+ tide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-TRID-20271004@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271004T103600
+DTEND;TZID=America/New_York:20271004T123600
+SUMMARY:Amplified tide near Port Canaveral (Trident Pier) (44% chance of 
+ flooding)
+DESCRIPTION:Predicted high tide 4.59 ft MLLW at 11:36 AM at NOAA gauge Po
+ rt Canaveral (Trident Pier) (8721604). Water there has been running abou
+ t 0.52 ft above predictions. Flood level used 5.2 ft MLLW. Check the Nat
+ ional Weather Service water level forecast for Port Canaveral (Trident P
+ ier) before you go: https://water.noaa.gov/gauges/trdf1 . Map flooding w
+ ith the Sea Level Rise app for Catch the King: https://www.vims.edu/king
+ tide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-TRID-20271015@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271015T070500
+DTEND;TZID=America/New_York:20271015T090500
+SUMMARY:Amplified tide near Port Canaveral (Trident Pier) (40% chance of 
+ flooding)
+DESCRIPTION:Predicted high tide 4.54 ft MLLW at 8:05 AM at NOAA gauge Por
+ t Canaveral (Trident Pier) (8721604). Water there has been running about
+  0.52 ft above predictions. Flood level used 5.2 ft MLLW. Check the Nati
+ onal Weather Service water level forecast for Port Canaveral (Trident Pi
+ er) before you go: https://water.noaa.gov/gauges/trdf1 . Map flooding wi
+ th the Sea Level Rise app for Catch the King: https://www.vims.edu/kingt
+ ide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-TRID-20271016@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271016T074600
+DTEND;TZID=America/New_York:20271016T094600
+SUMMARY:King tide near Port Canaveral (Trident Pier) (53% chance of flood
+ ing)
+DESCRIPTION:Predicted high tide 4.68 ft MLLW at 8:46 AM at NOAA gauge Por
+ t Canaveral (Trident Pier) (8721604). Water there has been running about
+  0.52 ft above predictions. Flood level used 5.2 ft MLLW. Check the Nati
+ onal Weather Service water level forecast for Port Canaveral (Trident Pi
+ er) before you go: https://water.noaa.gov/gauges/trdf1 . Map flooding wi
+ th the Sea Level Rise app for Catch the King: https://www.vims.edu/kingt
+ ide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-TRID-20271017@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271017T082800
+DTEND;TZID=America/New_York:20271017T102800
+SUMMARY:King tide near Port Canaveral (Trident Pier) (62% chance of flood
+ ing)
+DESCRIPTION:Predicted high tide 4.76 ft MLLW at 9:28 AM at NOAA gauge Por
+ t Canaveral (Trident Pier) (8721604). Water there has been running about
+  0.52 ft above predictions. Flood level used 5.2 ft MLLW. Check the Nati
+ onal Weather Service water level forecast for Port Canaveral (Trident Pi
+ er) before you go: https://water.noaa.gov/gauges/trdf1 . Map flooding wi
+ th the Sea Level Rise app for Catch the King: https://www.vims.edu/kingt
+ ide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-TRID-20271018@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271018T091200
+DTEND;TZID=America/New_York:20271018T111200
+SUMMARY:King tide near Port Canaveral (Trident Pier) (63% chance of flood
+ ing)
+DESCRIPTION:Predicted high tide 4.78 ft MLLW at 10:12 AM at NOAA gauge Po
+ rt Canaveral (Trident Pier) (8721604). Water there has been running abou
+ t 0.52 ft above predictions. Flood level used 5.2 ft MLLW. Check the Nat
+ ional Weather Service water level forecast for Port Canaveral (Trident P
+ ier) before you go: https://water.noaa.gov/gauges/trdf1 . Map flooding w
+ ith the Sea Level Rise app for Catch the King: https://www.vims.edu/king
+ tide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-TRID-20271019@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271019T095900
+DTEND;TZID=America/New_York:20271019T115900
+SUMMARY:King tide near Port Canaveral (Trident Pier) (59% chance of flood
+ ing)
+DESCRIPTION:Predicted high tide 4.74 ft MLLW at 10:59 AM at NOAA gauge Po
+ rt Canaveral (Trident Pier) (8721604). Water there has been running abou
+ t 0.52 ft above predictions. Flood level used 5.2 ft MLLW. Check the Nat
+ ional Weather Service water level forecast for Port Canaveral (Trident P
+ ier) before you go: https://water.noaa.gov/gauges/trdf1 . Map flooding w
+ ith the Sea Level Rise app for Catch the King: https://www.vims.edu/king
+ tide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-TRID-20271020@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271020T105200
+DTEND;TZID=America/New_York:20271020T125200
+SUMMARY:King tide near Port Canaveral (Trident Pier) (51% chance of flood
+ ing)
+DESCRIPTION:Predicted high tide 4.66 ft MLLW at 11:52 AM at NOAA gauge Po
+ rt Canaveral (Trident Pier) (8721604). Water there has been running abou
+ t 0.52 ft above predictions. Flood level used 5.2 ft MLLW. Check the Nat
+ ional Weather Service water level forecast for Port Canaveral (Trident P
+ ier) before you go: https://water.noaa.gov/gauges/trdf1 . Map flooding w
+ ith the Sea Level Rise app for Catch the King: https://www.vims.edu/king
+ tide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-TRID-20271021@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271021T114900
+DTEND;TZID=America/New_York:20271021T134900
+SUMMARY:Amplified tide near Port Canaveral (Trident Pier) (43% chance of 
+ flooding)
+DESCRIPTION:Predicted high tide 4.58 ft MLLW at 12:49 PM at NOAA gauge Po
+ rt Canaveral (Trident Pier) (8721604). Water there has been running abou
+ t 0.52 ft above predictions. Flood level used 5.2 ft MLLW. Check the Nat
+ ional Weather Service water level forecast for Port Canaveral (Trident P
+ ier) before you go: https://water.noaa.gov/gauges/trdf1 . Map flooding w
+ ith the Sea Level Rise app for Catch the King: https://www.vims.edu/king
+ tide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-TRID-20271022@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271022T124900
+DTEND;TZID=America/New_York:20271022T144900
+SUMMARY:Amplified tide near Port Canaveral (Trident Pier) (34% chance of 
+ flooding)
+DESCRIPTION:Predicted high tide 4.48 ft MLLW at 1:49 PM at NOAA gauge Por
+ t Canaveral (Trident Pier) (8721604). Water there has been running about
+  0.52 ft above predictions. Flood level used 5.2 ft MLLW. Check the Nati
+ onal Weather Service water level forecast for Port Canaveral (Trident Pi
+ er) before you go: https://water.noaa.gov/gauges/trdf1 . Map flooding wi
+ th the Sea Level Rise app for Catch the King: https://www.vims.edu/kingt
+ ide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-TRID-20271026@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271026T043300
+DTEND;TZID=America/New_York:20271026T063300
+SUMMARY:Amplified tide near Port Canaveral (Trident Pier) (36% chance of 
+ flooding)
+DESCRIPTION:Predicted high tide 4.50 ft MLLW at 5:33 AM at NOAA gauge Por
+ t Canaveral (Trident Pier) (8721604). Water there has been running about
+  0.52 ft above predictions. Flood level used 5.2 ft MLLW. Check the Nati
+ onal Weather Service water level forecast for Port Canaveral (Trident Pi
+ er) before you go: https://water.noaa.gov/gauges/trdf1 . Map flooding wi
+ th the Sea Level Rise app for Catch the King: https://www.vims.edu/kingt
+ ide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-TRID-20271027@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271027T052500
+DTEND;TZID=America/New_York:20271027T072500
+SUMMARY:King tide near Port Canaveral (Trident Pier) (65% chance of flood
+ ing)
+DESCRIPTION:Predicted high tide 4.79 ft MLLW at 6:25 AM at NOAA gauge Por
+ t Canaveral (Trident Pier) (8721604). Water there has been running about
+  0.52 ft above predictions. Flood level used 5.2 ft MLLW. Check the Nati
+ onal Weather Service water level forecast for Port Canaveral (Trident Pi
+ er) before you go: https://water.noaa.gov/gauges/trdf1 . Map flooding wi
+ th the Sea Level Rise app for Catch the King: https://www.vims.edu/kingt
+ ide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-TRID-20271028@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271028T061600
+DTEND;TZID=America/New_York:20271028T081600
+SUMMARY:King tide near Port Canaveral (Trident Pier) (83% chance of flood
+ ing)
+DESCRIPTION:Predicted high tide 5.00 ft MLLW at 7:16 AM at NOAA gauge Por
+ t Canaveral (Trident Pier) (8721604). Water there has been running about
+  0.52 ft above predictions. Flood level used 5.2 ft MLLW. Check the Nati
+ onal Weather Service water level forecast for Port Canaveral (Trident Pi
+ er) before you go: https://water.noaa.gov/gauges/trdf1 . Map flooding wi
+ th the Sea Level Rise app for Catch the King: https://www.vims.edu/kingt
+ ide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-TRID-20271029@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271029T070500
+DTEND;TZID=America/New_York:20271029T090500
+SUMMARY:King tide near Port Canaveral (Trident Pier) (89% chance of flood
+ ing)
+DESCRIPTION:Predicted high tide 5.10 ft MLLW at 8:05 AM at NOAA gauge Por
+ t Canaveral (Trident Pier) (8721604). Water there has been running about
+  0.52 ft above predictions. Flood level used 5.2 ft MLLW. Check the Nati
+ onal Weather Service water level forecast for Port Canaveral (Trident Pi
+ er) before you go: https://water.noaa.gov/gauges/trdf1 . Map flooding wi
+ th the Sea Level Rise app for Catch the King: https://www.vims.edu/kingt
+ ide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-TRID-20271030@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271030T075200
+DTEND;TZID=America/New_York:20271030T095200
+SUMMARY:King tide near Port Canaveral (Trident Pier) (88% chance of flood
+ ing)
+DESCRIPTION:Predicted high tide 5.09 ft MLLW at 8:52 AM at NOAA gauge Por
+ t Canaveral (Trident Pier) (8721604). Water there has been running about
+  0.52 ft above predictions. Flood level used 5.2 ft MLLW. Check the Nati
+ onal Weather Service water level forecast for Port Canaveral (Trident Pi
+ er) before you go: https://water.noaa.gov/gauges/trdf1 . Map flooding wi
+ th the Sea Level Rise app for Catch the King: https://www.vims.edu/kingt
+ ide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-TRID-20271031@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271031T083600
+DTEND;TZID=America/New_York:20271031T103600
+SUMMARY:King tide near Port Canaveral (Trident Pier) (81% chance of flood
+ ing)
+DESCRIPTION:Predicted high tide 4.97 ft MLLW at 9:36 AM at NOAA gauge Por
+ t Canaveral (Trident Pier) (8721604). Water there has been running about
+  0.52 ft above predictions. Flood level used 5.2 ft MLLW. Check the Nati
+ onal Weather Service water level forecast for Port Canaveral (Trident Pi
+ er) before you go: https://water.noaa.gov/gauges/trdf1 . Map flooding wi
+ th the Sea Level Rise app for Catch the King: https://www.vims.edu/kingt
+ ide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-TRID-20271101@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271101T091900
+DTEND;TZID=America/New_York:20271101T111900
+SUMMARY:King tide near Port Canaveral (Trident Pier) (63% chance of flood
+ ing)
+DESCRIPTION:Predicted high tide 4.77 ft MLLW at 10:19 AM at NOAA gauge Po
+ rt Canaveral (Trident Pier) (8721604). Water there has been running abou
+ t 0.52 ft above predictions. Flood level used 5.2 ft MLLW. Check the Nat
+ ional Weather Service water level forecast for Port Canaveral (Trident P
+ ier) before you go: https://water.noaa.gov/gauges/trdf1 . Map flooding w
+ ith the Sea Level Rise app for Catch the King: https://www.vims.edu/king
+ tide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-TRID-20271102@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271102T100400
+DTEND;TZID=America/New_York:20271102T120400
+SUMMARY:Amplified tide near Port Canaveral (Trident Pier) (39% chance of 
+ flooding)
+DESCRIPTION:Predicted high tide 4.53 ft MLLW at 11:04 AM at NOAA gauge Po
+ rt Canaveral (Trident Pier) (8721604). Water there has been running abou
+ t 0.52 ft above predictions. Flood level used 5.2 ft MLLW. Check the Nat
+ ional Weather Service water level forecast for Port Canaveral (Trident P
+ ier) before you go: https://water.noaa.gov/gauges/trdf1 . Map flooding w
+ ith the Sea Level Rise app for Catch the King: https://www.vims.edu/king
+ tide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-TRID-20271112@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271112T045100
+DTEND;TZID=America/New_York:20271112T065100
+SUMMARY:Amplified tide near Port Canaveral (Trident Pier) (32% chance of 
+ flooding)
+DESCRIPTION:Predicted high tide 4.45 ft MLLW at 5:51 AM at NOAA gauge Por
+ t Canaveral (Trident Pier) (8721604). Water there has been running about
+  0.52 ft above predictions. Flood level used 5.2 ft MLLW. Check the Nati
+ onal Weather Service water level forecast for Port Canaveral (Trident Pi
+ er) before you go: https://water.noaa.gov/gauges/trdf1 . Map flooding wi
+ th the Sea Level Rise app for Catch the King: https://www.vims.edu/kingt
+ ide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-TRID-20271113@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271113T053600
+DTEND;TZID=America/New_York:20271113T073600
+SUMMARY:King tide near Port Canaveral (Trident Pier) (50% chance of flood
+ ing)
+DESCRIPTION:Predicted high tide 4.65 ft MLLW at 6:36 AM at NOAA gauge Por
+ t Canaveral (Trident Pier) (8721604). Water there has been running about
+  0.52 ft above predictions. Flood level used 5.2 ft MLLW. Check the Nati
+ onal Weather Service water level forecast for Port Canaveral (Trident Pi
+ er) before you go: https://water.noaa.gov/gauges/trdf1 . Map flooding wi
+ th the Sea Level Rise app for Catch the King: https://www.vims.edu/kingt
+ ide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-TRID-20271114@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271114T062100
+DTEND;TZID=America/New_York:20271114T082100
+SUMMARY:King tide near Port Canaveral (Trident Pier) (65% chance of flood
+ ing)
+DESCRIPTION:Predicted high tide 4.80 ft MLLW at 7:21 AM at NOAA gauge Por
+ t Canaveral (Trident Pier) (8721604). Water there has been running about
+  0.52 ft above predictions. Flood level used 5.2 ft MLLW. Check the Nati
+ onal Weather Service water level forecast for Port Canaveral (Trident Pi
+ er) before you go: https://water.noaa.gov/gauges/trdf1 . Map flooding wi
+ th the Sea Level Rise app for Catch the King: https://www.vims.edu/kingt
+ ide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-TRID-20271115@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271115T070700
+DTEND;TZID=America/New_York:20271115T090700
+SUMMARY:King tide near Port Canaveral (Trident Pier) (73% chance of flood
+ ing)
+DESCRIPTION:Predicted high tide 4.88 ft MLLW at 8:07 AM at NOAA gauge Por
+ t Canaveral (Trident Pier) (8721604). Water there has been running about
+  0.52 ft above predictions. Flood level used 5.2 ft MLLW. Check the Nati
+ onal Weather Service water level forecast for Port Canaveral (Trident Pi
+ er) before you go: https://water.noaa.gov/gauges/trdf1 . Map flooding wi
+ th the Sea Level Rise app for Catch the King: https://www.vims.edu/kingt
+ ide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-TRID-20271116@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271116T075400
+DTEND;TZID=America/New_York:20271116T095400
+SUMMARY:King tide near Port Canaveral (Trident Pier) (73% chance of flood
+ ing)
+DESCRIPTION:Predicted high tide 4.88 ft MLLW at 8:54 AM at NOAA gauge Por
+ t Canaveral (Trident Pier) (8721604). Water there has been running about
+  0.52 ft above predictions. Flood level used 5.2 ft MLLW. Check the Nati
+ onal Weather Service water level forecast for Port Canaveral (Trident Pi
+ er) before you go: https://water.noaa.gov/gauges/trdf1 . Map flooding wi
+ th the Sea Level Rise app for Catch the King: https://www.vims.edu/kingt
+ ide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-TRID-20271117@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271117T084300
+DTEND;TZID=America/New_York:20271117T104300
+SUMMARY:King tide near Port Canaveral (Trident Pier) (65% chance of flood
+ ing)
+DESCRIPTION:Predicted high tide 4.80 ft MLLW at 9:43 AM at NOAA gauge Por
+ t Canaveral (Trident Pier) (8721604). Water there has been running about
+  0.52 ft above predictions. Flood level used 5.2 ft MLLW. Check the Nati
+ onal Weather Service water level forecast for Port Canaveral (Trident Pi
+ er) before you go: https://water.noaa.gov/gauges/trdf1 . Map flooding wi
+ th the Sea Level Rise app for Catch the King: https://www.vims.edu/kingt
+ ide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-TRID-20271118@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271118T093600
+DTEND;TZID=America/New_York:20271118T113600
+SUMMARY:King tide near Port Canaveral (Trident Pier) (51% chance of flood
+ ing)
+DESCRIPTION:Predicted high tide 4.66 ft MLLW at 10:36 AM at NOAA gauge Po
+ rt Canaveral (Trident Pier) (8721604). Water there has been running abou
+ t 0.52 ft above predictions. Flood level used 5.2 ft MLLW. Check the Nat
+ ional Weather Service water level forecast for Port Canaveral (Trident P
+ ier) before you go: https://water.noaa.gov/gauges/trdf1 . Map flooding w
+ ith the Sea Level Rise app for Catch the King: https://www.vims.edu/king
+ tide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-TRID-20271119@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271119T103300
+DTEND;TZID=America/New_York:20271119T123300
+SUMMARY:Amplified tide near Port Canaveral (Trident Pier) (34% chance of 
+ flooding)
+DESCRIPTION:Predicted high tide 4.47 ft MLLW at 11:33 AM at NOAA gauge Po
+ rt Canaveral (Trident Pier) (8721604). Water there has been running abou
+ t 0.52 ft above predictions. Flood level used 5.2 ft MLLW. Check the Nat
+ ional Weather Service water level forecast for Port Canaveral (Trident P
+ ier) before you go: https://water.noaa.gov/gauges/trdf1 . Map flooding w
+ ith the Sea Level Rise app for Catch the King: https://www.vims.edu/king
+ tide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-TRID-20271125@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271125T041200
+DTEND;TZID=America/New_York:20271125T061200
+SUMMARY:Amplified tide near Port Canaveral (Trident Pier) (45% chance of 
+ flooding)
+DESCRIPTION:Predicted high tide 4.59 ft MLLW at 5:12 AM at NOAA gauge Por
+ t Canaveral (Trident Pier) (8721604). Water there has been running about
+  0.52 ft above predictions. Flood level used 5.2 ft MLLW. Check the Nati
+ onal Weather Service water level forecast for Port Canaveral (Trident Pi
+ er) before you go: https://water.noaa.gov/gauges/trdf1 . Map flooding wi
+ th the Sea Level Rise app for Catch the King: https://www.vims.edu/kingt
+ ide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-TRID-20271126@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271126T050100
+DTEND;TZID=America/New_York:20271126T070100
+SUMMARY:King tide near Port Canaveral (Trident Pier) (55% chance of flood
+ ing)
+DESCRIPTION:Predicted high tide 4.70 ft MLLW at 6:01 AM at NOAA gauge Por
+ t Canaveral (Trident Pier) (8721604). Water there has been running about
+  0.52 ft above predictions. Flood level used 5.2 ft MLLW. Check the Nati
+ onal Weather Service water level forecast for Port Canaveral (Trident Pi
+ er) before you go: https://water.noaa.gov/gauges/trdf1 . Map flooding wi
+ th the Sea Level Rise app for Catch the King: https://www.vims.edu/kingt
+ ide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-TRID-20271127@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271127T054900
+DTEND;TZID=America/New_York:20271127T074900
+SUMMARY:King tide near Port Canaveral (Trident Pier) (57% chance of flood
+ ing)
+DESCRIPTION:Predicted high tide 4.71 ft MLLW at 6:49 AM at NOAA gauge Por
+ t Canaveral (Trident Pier) (8721604). Water there has been running about
+  0.52 ft above predictions. Flood level used 5.2 ft MLLW. Check the Nati
+ onal Weather Service water level forecast for Port Canaveral (Trident Pi
+ er) before you go: https://water.noaa.gov/gauges/trdf1 . Map flooding wi
+ th the Sea Level Rise app for Catch the King: https://www.vims.edu/kingt
+ ide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-TRID-20271128@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271128T063300
+DTEND;TZID=America/New_York:20271128T083300
+SUMMARY:King tide near Port Canaveral (Trident Pier) (51% chance of flood
+ ing)
+DESCRIPTION:Predicted high tide 4.66 ft MLLW at 7:33 AM at NOAA gauge Por
+ t Canaveral (Trident Pier) (8721604). Water there has been running about
+  0.52 ft above predictions. Flood level used 5.2 ft MLLW. Check the Nati
+ onal Weather Service water level forecast for Port Canaveral (Trident Pi
+ er) before you go: https://water.noaa.gov/gauges/trdf1 . Map flooding wi
+ th the Sea Level Rise app for Catch the King: https://www.vims.edu/kingt
+ ide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-TRID-20271129@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271129T071500
+DTEND;TZID=America/New_York:20271129T091500
+SUMMARY:Amplified tide near Port Canaveral (Trident Pier) (40% chance of 
+ flooding)
+DESCRIPTION:Predicted high tide 4.55 ft MLLW at 8:15 AM at NOAA gauge Por
+ t Canaveral (Trident Pier) (8721604). Water there has been running about
+  0.52 ft above predictions. Flood level used 5.2 ft MLLW. Check the Nati
+ onal Weather Service water level forecast for Port Canaveral (Trident Pi
+ er) before you go: https://water.noaa.gov/gauges/trdf1 . Map flooding wi
+ th the Sea Level Rise app for Catch the King: https://www.vims.edu/kingt
+ ide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-TRID-20271213@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271213T055900
+DTEND;TZID=America/New_York:20271213T075900
+SUMMARY:Amplified tide near Port Canaveral (Trident Pier) (44% chance of 
+ flooding)
+DESCRIPTION:Predicted high tide 4.59 ft MLLW at 6:59 AM at NOAA gauge Por
+ t Canaveral (Trident Pier) (8721604). Water there has been running about
+  0.52 ft above predictions. Flood level used 5.2 ft MLLW. Check the Nati
+ onal Weather Service water level forecast for Port Canaveral (Trident Pi
+ er) before you go: https://water.noaa.gov/gauges/trdf1 . Map flooding wi
+ th the Sea Level Rise app for Catch the King: https://www.vims.edu/kingt
+ ide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-TRID-20271214@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271214T064900
+DTEND;TZID=America/New_York:20271214T084900
+SUMMARY:King tide near Port Canaveral (Trident Pier) (54% chance of flood
+ ing)
+DESCRIPTION:Predicted high tide 4.69 ft MLLW at 7:49 AM at NOAA gauge Por
+ t Canaveral (Trident Pier) (8721604). Water there has been running about
+  0.52 ft above predictions. Flood level used 5.2 ft MLLW. Check the Nati
+ onal Weather Service water level forecast for Port Canaveral (Trident Pi
+ er) before you go: https://water.noaa.gov/gauges/trdf1 . Map flooding wi
+ th the Sea Level Rise app for Catch the King: https://www.vims.edu/kingt
+ ide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-TRID-20271215@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271215T073800
+DTEND;TZID=America/New_York:20271215T093800
+SUMMARY:King tide near Port Canaveral (Trident Pier) (54% chance of flood
+ ing)
+DESCRIPTION:Predicted high tide 4.69 ft MLLW at 8:38 AM at NOAA gauge Por
+ t Canaveral (Trident Pier) (8721604). Water there has been running about
+  0.52 ft above predictions. Flood level used 5.2 ft MLLW. Check the Nati
+ onal Weather Service water level forecast for Port Canaveral (Trident Pi
+ er) before you go: https://water.noaa.gov/gauges/trdf1 . Map flooding wi
+ th the Sea Level Rise app for Catch the King: https://www.vims.edu/kingt
+ ide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-TRID-20271216@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271216T082800
+DTEND;TZID=America/New_York:20271216T102800
+SUMMARY:Amplified tide near Port Canaveral (Trident Pier) (44% chance of 
+ flooding)
+DESCRIPTION:Predicted high tide 4.58 ft MLLW at 9:28 AM at NOAA gauge Por
+ t Canaveral (Trident Pier) (8721604). Water there has been running about
+  0.52 ft above predictions. Flood level used 5.2 ft MLLW. Check the Nati
+ onal Weather Service water level forecast for Port Canaveral (Trident Pi
+ er) before you go: https://water.noaa.gov/gauges/trdf1 . Map flooding wi
+ th the Sea Level Rise app for Catch the King: https://www.vims.edu/kingt
+ ide/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

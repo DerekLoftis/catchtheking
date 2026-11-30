@@ -1,0 +1,1290 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//VIMS CCRM//Florida Tidal Flooding Calendar 2027//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:2027 high tides (FL) - Tarpon Springs (Anclote River)
+X-WR-TIMEZONE:America/New_York
+REFRESH-INTERVAL;VALUE=DURATION:P7D
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:ctk2027-fl-TARP-20270119@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270119T202100
+DTEND;TZID=America/New_York:20270119T222100
+SUMMARY:Highest tides of the month near Tarpon Springs (Anclote River) (6
+ % chance of flooding)
+DESCRIPTION:Predicted high tide 2.91 ft MLLW at 9:21 PM at NOAA tide stat
+ ion Tarpon Springs (Anclote River) (8726905). Predicted only: no water l
+ evel sensor here\, so the chance comes from the NOAA gauge at Clearwater
+  Beach. Check the National Weather Service water level forecast for Clea
+ rwater Beach before you go: https://water.noaa.gov/gauges/cwbf1 . Map fl
+ ooding with the Sea Level Rise app for Catch the King: https://www.vims.
+ edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-TARP-20270120@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270120T212500
+DTEND;TZID=America/New_York:20270120T232500
+SUMMARY:Highest tides of the month near Tarpon Springs (Anclote River) (1
+ 3% chance of flooding)
+DESCRIPTION:Predicted high tide 3.14 ft MLLW at 10:25 PM at NOAA tide sta
+ tion Tarpon Springs (Anclote River) (8726905). Predicted only: no water 
+ level sensor here\, so the chance comes from the NOAA gauge at Clearwate
+ r Beach. Check the National Weather Service water level forecast for Cle
+ arwater Beach before you go: https://water.noaa.gov/gauges/cwbf1 . Map f
+ looding with the Sea Level Rise app for Catch the King: https://www.vims
+ .edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-TARP-20270121@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270121T222100
+DTEND;TZID=America/New_York:20270122T002100
+SUMMARY:Highest tides of the month near Tarpon Springs (Anclote River) (2
+ 3% chance of flooding)
+DESCRIPTION:Predicted high tide 3.29 ft MLLW at 11:21 PM at NOAA tide sta
+ tion Tarpon Springs (Anclote River) (8726905). Predicted only: no water 
+ level sensor here\, so the chance comes from the NOAA gauge at Clearwate
+ r Beach. Check the National Weather Service water level forecast for Cle
+ arwater Beach before you go: https://water.noaa.gov/gauges/cwbf1 . Map f
+ looding with the Sea Level Rise app for Catch the King: https://www.vims
+ .edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-TARP-20270217@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270217T202600
+DTEND;TZID=America/New_York:20270217T222600
+SUMMARY:Highest tides of the month near Tarpon Springs (Anclote River) (5
+ % chance of flooding)
+DESCRIPTION:Predicted high tide 2.87 ft MLLW at 9:26 PM at NOAA tide stat
+ ion Tarpon Springs (Anclote River) (8726905). Predicted only: no water l
+ evel sensor here\, so the chance comes from the NOAA gauge at Clearwater
+  Beach. Check the National Weather Service water level forecast for Clea
+ rwater Beach before you go: https://water.noaa.gov/gauges/cwbf1 . Map fl
+ ooding with the Sea Level Rise app for Catch the King: https://www.vims.
+ edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-TARP-20270218@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270218T213200
+DTEND;TZID=America/New_York:20270218T233200
+SUMMARY:Highest tides of the month near Tarpon Springs (Anclote River) (1
+ 0% chance of flooding)
+DESCRIPTION:Predicted high tide 3.07 ft MLLW at 10:32 PM at NOAA tide sta
+ tion Tarpon Springs (Anclote River) (8726905). Predicted only: no water 
+ level sensor here\, so the chance comes from the NOAA gauge at Clearwate
+ r Beach. Check the National Weather Service water level forecast for Cle
+ arwater Beach before you go: https://water.noaa.gov/gauges/cwbf1 . Map f
+ looding with the Sea Level Rise app for Catch the King: https://www.vims
+ .edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-TARP-20270219@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270219T222700
+DTEND;TZID=America/New_York:20270220T002700
+SUMMARY:Highest tides of the month near Tarpon Springs (Anclote River) (1
+ 5% chance of flooding)
+DESCRIPTION:Predicted high tide 3.18 ft MLLW at 11:27 PM at NOAA tide sta
+ tion Tarpon Springs (Anclote River) (8726905). Predicted only: no water 
+ level sensor here\, so the chance comes from the NOAA gauge at Clearwate
+ r Beach. Check the National Weather Service water level forecast for Cle
+ arwater Beach before you go: https://water.noaa.gov/gauges/cwbf1 . Map f
+ looding with the Sea Level Rise app for Catch the King: https://www.vims
+ .edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-TARP-20270324@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270324T130400
+DTEND;TZID=America/New_York:20270324T150400
+SUMMARY:Highest tides of the month near Tarpon Springs (Anclote River) (8
+ % chance of flooding)
+DESCRIPTION:Predicted high tide 2.98 ft MLLW at 2:04 PM at NOAA tide stat
+ ion Tarpon Springs (Anclote River) (8726905). Predicted only: no water l
+ evel sensor here\, so the chance comes from the NOAA gauge at Clearwater
+  Beach. Check the National Weather Service water level forecast for Clea
+ rwater Beach before you go: https://water.noaa.gov/gauges/cwbf1 . Map fl
+ ooding with the Sea Level Rise app for Catch the King: https://www.vims.
+ edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-TARP-20270325@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270325T133100
+DTEND;TZID=America/New_York:20270325T153100
+SUMMARY:Highest tides of the month near Tarpon Springs (Anclote River) (8
+ % chance of flooding)
+DESCRIPTION:Predicted high tide 2.98 ft MLLW at 2:31 PM at NOAA tide stat
+ ion Tarpon Springs (Anclote River) (8726905). Predicted only: no water l
+ evel sensor here\, so the chance comes from the NOAA gauge at Clearwater
+  Beach. Check the National Weather Service water level forecast for Clea
+ rwater Beach before you go: https://water.noaa.gov/gauges/cwbf1 . Map fl
+ ooding with the Sea Level Rise app for Catch the King: https://www.vims.
+ edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-TARP-20270326@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270326T140100
+DTEND;TZID=America/New_York:20270326T160100
+SUMMARY:Highest tides of the month near Tarpon Springs (Anclote River) (6
+ % chance of flooding)
+DESCRIPTION:Predicted high tide 2.91 ft MLLW at 3:01 PM at NOAA tide stat
+ ion Tarpon Springs (Anclote River) (8726905). Predicted only: no water l
+ evel sensor here\, so the chance comes from the NOAA gauge at Clearwater
+  Beach. Check the National Weather Service water level forecast for Clea
+ rwater Beach before you go: https://water.noaa.gov/gauges/cwbf1 . Map fl
+ ooding with the Sea Level Rise app for Catch the King: https://www.vims.
+ edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-TARP-20270421@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270421T115700
+DTEND;TZID=America/New_York:20270421T135700
+SUMMARY:Highest tides of the month near Tarpon Springs (Anclote River) (1
+ 9% chance of flooding)
+DESCRIPTION:Predicted high tide 3.24 ft MLLW at 12:57 PM at NOAA tide sta
+ tion Tarpon Springs (Anclote River) (8726905). Predicted only: no water 
+ level sensor here\, so the chance comes from the NOAA gauge at Clearwate
+ r Beach. Check the National Weather Service water level forecast for Cle
+ arwater Beach before you go: https://water.noaa.gov/gauges/cwbf1 . Map f
+ looding with the Sea Level Rise app for Catch the King: https://www.vims
+ .edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-TARP-20270422@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270422T122500
+DTEND;TZID=America/New_York:20270422T142500
+SUMMARY:Highest tides of the month near Tarpon Springs (Anclote River) (2
+ 1% chance of flooding)
+DESCRIPTION:Predicted high tide 3.26 ft MLLW at 1:25 PM at NOAA tide stat
+ ion Tarpon Springs (Anclote River) (8726905). Predicted only: no water l
+ evel sensor here\, so the chance comes from the NOAA gauge at Clearwater
+  Beach. Check the National Weather Service water level forecast for Clea
+ rwater Beach before you go: https://water.noaa.gov/gauges/cwbf1 . Map fl
+ ooding with the Sea Level Rise app for Catch the King: https://www.vims.
+ edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-TARP-20270423@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270423T125400
+DTEND;TZID=America/New_York:20270423T145400
+SUMMARY:Highest tides of the month near Tarpon Springs (Anclote River) (1
+ 8% chance of flooding)
+DESCRIPTION:Predicted high tide 3.22 ft MLLW at 1:54 PM at NOAA tide stat
+ ion Tarpon Springs (Anclote River) (8726905). Predicted only: no water l
+ evel sensor here\, so the chance comes from the NOAA gauge at Clearwater
+  Beach. Check the National Weather Service water level forecast for Clea
+ rwater Beach before you go: https://water.noaa.gov/gauges/cwbf1 . Map fl
+ ooding with the Sea Level Rise app for Catch the King: https://www.vims.
+ edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-TARP-20270507@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270507T120400
+DTEND;TZID=America/New_York:20270507T140400
+SUMMARY:Amplified tide near Tarpon Springs (Anclote River) (43% chance of
+  flooding)
+DESCRIPTION:Predicted high tide 3.49 ft MLLW at 1:04 PM at NOAA tide stat
+ ion Tarpon Springs (Anclote River) (8726905). Predicted only: no water l
+ evel sensor here\, so the chance comes from the NOAA gauge at Clearwater
+  Beach. Check the National Weather Service water level forecast for Clea
+ rwater Beach before you go: https://water.noaa.gov/gauges/cwbf1 . Map fl
+ ooding with the Sea Level Rise app for Catch the King: https://www.vims.
+ edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-TARP-20270508@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270508T124100
+DTEND;TZID=America/New_York:20270508T144100
+SUMMARY:Amplified tide near Tarpon Springs (Anclote River) (51% chance of
+  flooding)
+DESCRIPTION:Predicted high tide 3.55 ft MLLW at 1:41 PM at NOAA tide stat
+ ion Tarpon Springs (Anclote River) (8726905). Predicted only: no water l
+ evel sensor here\, so the chance comes from the NOAA gauge at Clearwater
+  Beach. Check the National Weather Service water level forecast for Clea
+ rwater Beach before you go: https://water.noaa.gov/gauges/cwbf1 . Map fl
+ ooding with the Sea Level Rise app for Catch the King: https://www.vims.
+ edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-TARP-20270509@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270509T132300
+DTEND;TZID=America/New_York:20270509T152300
+SUMMARY:Amplified tide near Tarpon Springs (Anclote River) (47% chance of
+  flooding)
+DESCRIPTION:Predicted high tide 3.52 ft MLLW at 2:23 PM at NOAA tide stat
+ ion Tarpon Springs (Anclote River) (8726905). Predicted only: no water l
+ evel sensor here\, so the chance comes from the NOAA gauge at Clearwater
+  Beach. Check the National Weather Service water level forecast for Clea
+ rwater Beach before you go: https://water.noaa.gov/gauges/cwbf1 . Map fl
+ ooding with the Sea Level Rise app for Catch the King: https://www.vims.
+ edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-TARP-20270603@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270603T102400
+DTEND;TZID=America/New_York:20270603T122400
+SUMMARY:Amplified tide near Tarpon Springs (Anclote River) (35% chance of
+  flooding)
+DESCRIPTION:Predicted high tide 3.42 ft MLLW at 11:24 AM at NOAA tide sta
+ tion Tarpon Springs (Anclote River) (8726905). Predicted only: no water 
+ level sensor here\, so the chance comes from the NOAA gauge at Clearwate
+ r Beach. Check the National Weather Service water level forecast for Cle
+ arwater Beach before you go: https://water.noaa.gov/gauges/cwbf1 . Map f
+ looding with the Sea Level Rise app for Catch the King: https://www.vims
+ .edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-TARP-20270604@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270604T110500
+DTEND;TZID=America/New_York:20270604T130500
+SUMMARY:King tide near Tarpon Springs (Anclote River) (59% chance of floo
+ ding)
+DESCRIPTION:Predicted high tide 3.61 ft MLLW at 12:05 PM at NOAA tide sta
+ tion Tarpon Springs (Anclote River) (8726905). Predicted only: no water 
+ level sensor here\, so the chance comes from the NOAA gauge at Clearwate
+ r Beach. Check the National Weather Service water level forecast for Cle
+ arwater Beach before you go: https://water.noaa.gov/gauges/cwbf1 . Map f
+ looding with the Sea Level Rise app for Catch the King: https://www.vims
+ .edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-TARP-20270605@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270605T114800
+DTEND;TZID=America/New_York:20270605T134800
+SUMMARY:King tide near Tarpon Springs (Anclote River) (75% chance of floo
+ ding)
+DESCRIPTION:Predicted high tide 3.74 ft MLLW at 12:48 PM at NOAA tide sta
+ tion Tarpon Springs (Anclote River) (8726905). Predicted only: no water 
+ level sensor here\, so the chance comes from the NOAA gauge at Clearwate
+ r Beach. Check the National Weather Service water level forecast for Cle
+ arwater Beach before you go: https://water.noaa.gov/gauges/cwbf1 . Map f
+ looding with the Sea Level Rise app for Catch the King: https://www.vims
+ .edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-TARP-20270606@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270606T123500
+DTEND;TZID=America/New_York:20270606T143500
+SUMMARY:King tide near Tarpon Springs (Anclote River) (77% chance of floo
+ ding)
+DESCRIPTION:Predicted high tide 3.76 ft MLLW at 1:35 PM at NOAA tide stat
+ ion Tarpon Springs (Anclote River) (8726905). Predicted only: no water l
+ evel sensor here\, so the chance comes from the NOAA gauge at Clearwater
+  Beach. Check the National Weather Service water level forecast for Clea
+ rwater Beach before you go: https://water.noaa.gov/gauges/cwbf1 . Map fl
+ ooding with the Sea Level Rise app for Catch the King: https://www.vims.
+ edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-TARP-20270607@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270607T132500
+DTEND;TZID=America/New_York:20270607T152500
+SUMMARY:King tide near Tarpon Springs (Anclote River) (67% chance of floo
+ ding)
+DESCRIPTION:Predicted high tide 3.67 ft MLLW at 2:25 PM at NOAA tide stat
+ ion Tarpon Springs (Anclote River) (8726905). Predicted only: no water l
+ evel sensor here\, so the chance comes from the NOAA gauge at Clearwater
+  Beach. Check the National Weather Service water level forecast for Clea
+ rwater Beach before you go: https://water.noaa.gov/gauges/cwbf1 . Map fl
+ ooding with the Sea Level Rise app for Catch the King: https://www.vims.
+ edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-TARP-20270608@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270608T142400
+DTEND;TZID=America/New_York:20270608T162400
+SUMMARY:Amplified tide near Tarpon Springs (Anclote River) (38% chance of
+  flooding)
+DESCRIPTION:Predicted high tide 3.44 ft MLLW at 3:24 PM at NOAA tide stat
+ ion Tarpon Springs (Anclote River) (8726905). Predicted only: no water l
+ evel sensor here\, so the chance comes from the NOAA gauge at Clearwater
+  Beach. Check the National Weather Service water level forecast for Clea
+ rwater Beach before you go: https://water.noaa.gov/gauges/cwbf1 . Map fl
+ ooding with the Sea Level Rise app for Catch the King: https://www.vims.
+ edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-TARP-20270702@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270702T100300
+DTEND;TZID=America/New_York:20270702T120300
+SUMMARY:King tide near Tarpon Springs (Anclote River) (58% chance of floo
+ ding)
+DESCRIPTION:Predicted high tide 3.60 ft MLLW at 11:03 AM at NOAA tide sta
+ tion Tarpon Springs (Anclote River) (8726905). Predicted only: no water 
+ level sensor here\, so the chance comes from the NOAA gauge at Clearwate
+ r Beach. Check the National Weather Service water level forecast for Cle
+ arwater Beach before you go: https://water.noaa.gov/gauges/cwbf1 . Map f
+ looding with the Sea Level Rise app for Catch the King: https://www.vims
+ .edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-TARP-20270703@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270703T105600
+DTEND;TZID=America/New_York:20270703T125600
+SUMMARY:King tide near Tarpon Springs (Anclote River) (80% chance of floo
+ ding)
+DESCRIPTION:Predicted high tide 3.81 ft MLLW at 11:56 AM at NOAA tide sta
+ tion Tarpon Springs (Anclote River) (8726905). Predicted only: no water 
+ level sensor here\, so the chance comes from the NOAA gauge at Clearwate
+ r Beach. Check the National Weather Service water level forecast for Cle
+ arwater Beach before you go: https://water.noaa.gov/gauges/cwbf1 . Map f
+ looding with the Sea Level Rise app for Catch the King: https://www.vims
+ .edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-TARP-20270704@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270704T114700
+DTEND;TZID=America/New_York:20270704T134700
+SUMMARY:King tide near Tarpon Springs (Anclote River) (88% chance of floo
+ ding)
+DESCRIPTION:Predicted high tide 3.92 ft MLLW at 12:47 PM at NOAA tide sta
+ tion Tarpon Springs (Anclote River) (8726905). Predicted only: no water 
+ level sensor here\, so the chance comes from the NOAA gauge at Clearwate
+ r Beach. Check the National Weather Service water level forecast for Cle
+ arwater Beach before you go: https://water.noaa.gov/gauges/cwbf1 . Map f
+ looding with the Sea Level Rise app for Catch the King: https://www.vims
+ .edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-TARP-20270705@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270705T123800
+DTEND;TZID=America/New_York:20270705T143800
+SUMMARY:King tide near Tarpon Springs (Anclote River) (87% chance of floo
+ ding)
+DESCRIPTION:Predicted high tide 3.90 ft MLLW at 1:38 PM at NOAA tide stat
+ ion Tarpon Springs (Anclote River) (8726905). Predicted only: no water l
+ evel sensor here\, so the chance comes from the NOAA gauge at Clearwater
+  Beach. Check the National Weather Service water level forecast for Clea
+ rwater Beach before you go: https://water.noaa.gov/gauges/cwbf1 . Map fl
+ ooding with the Sea Level Rise app for Catch the King: https://www.vims.
+ edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-TARP-20270706@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270706T133100
+DTEND;TZID=America/New_York:20270706T153100
+SUMMARY:King tide near Tarpon Springs (Anclote River) (73% chance of floo
+ ding)
+DESCRIPTION:Predicted high tide 3.72 ft MLLW at 2:31 PM at NOAA tide stat
+ ion Tarpon Springs (Anclote River) (8726905). Predicted only: no water l
+ evel sensor here\, so the chance comes from the NOAA gauge at Clearwater
+  Beach. Check the National Weather Service water level forecast for Clea
+ rwater Beach before you go: https://water.noaa.gov/gauges/cwbf1 . Map fl
+ ooding with the Sea Level Rise app for Catch the King: https://www.vims.
+ edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-TARP-20270707@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270707T142900
+DTEND;TZID=America/New_York:20270707T162900
+SUMMARY:Amplified tide near Tarpon Springs (Anclote River) (33% chance of
+  flooding)
+DESCRIPTION:Predicted high tide 3.40 ft MLLW at 3:29 PM at NOAA tide stat
+ ion Tarpon Springs (Anclote River) (8726905). Predicted only: no water l
+ evel sensor here\, so the chance comes from the NOAA gauge at Clearwater
+  Beach. Check the National Weather Service water level forecast for Clea
+ rwater Beach before you go: https://water.noaa.gov/gauges/cwbf1 . Map fl
+ ooding with the Sea Level Rise app for Catch the King: https://www.vims.
+ edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-TARP-20270718@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270718T114300
+DTEND;TZID=America/New_York:20270718T134300
+SUMMARY:Amplified tide near Tarpon Springs (Anclote River) (39% chance of
+  flooding)
+DESCRIPTION:Predicted high tide 3.45 ft MLLW at 12:43 PM at NOAA tide sta
+ tion Tarpon Springs (Anclote River) (8726905). Predicted only: no water 
+ level sensor here\, so the chance comes from the NOAA gauge at Clearwate
+ r Beach. Check the National Weather Service water level forecast for Cle
+ arwater Beach before you go: https://water.noaa.gov/gauges/cwbf1 . Map f
+ looding with the Sea Level Rise app for Catch the King: https://www.vims
+ .edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-TARP-20270719@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270719T121700
+DTEND;TZID=America/New_York:20270719T141700
+SUMMARY:Amplified tide near Tarpon Springs (Anclote River) (39% chance of
+  flooding)
+DESCRIPTION:Predicted high tide 3.45 ft MLLW at 1:17 PM at NOAA tide stat
+ ion Tarpon Springs (Anclote River) (8726905). Predicted only: no water l
+ evel sensor here\, so the chance comes from the NOAA gauge at Clearwater
+  Beach. Check the National Weather Service water level forecast for Clea
+ rwater Beach before you go: https://water.noaa.gov/gauges/cwbf1 . Map fl
+ ooding with the Sea Level Rise app for Catch the King: https://www.vims.
+ edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-TARP-20270730@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270730T085600
+DTEND;TZID=America/New_York:20270730T105600
+SUMMARY:Amplified tide near Tarpon Springs (Anclote River) (46% chance of
+  flooding)
+DESCRIPTION:Predicted high tide 3.51 ft MLLW at 9:56 AM at NOAA tide stat
+ ion Tarpon Springs (Anclote River) (8726905). Predicted only: no water l
+ evel sensor here\, so the chance comes from the NOAA gauge at Clearwater
+  Beach. Check the National Weather Service water level forecast for Clea
+ rwater Beach before you go: https://water.noaa.gov/gauges/cwbf1 . Map fl
+ ooding with the Sea Level Rise app for Catch the King: https://www.vims.
+ edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-TARP-20270731@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270731T095900
+DTEND;TZID=America/New_York:20270731T115900
+SUMMARY:King tide near Tarpon Springs (Anclote River) (77% chance of floo
+ ding)
+DESCRIPTION:Predicted high tide 3.77 ft MLLW at 10:59 AM at NOAA tide sta
+ tion Tarpon Springs (Anclote River) (8726905). Predicted only: no water 
+ level sensor here\, so the chance comes from the NOAA gauge at Clearwate
+ r Beach. Check the National Weather Service water level forecast for Cle
+ arwater Beach before you go: https://water.noaa.gov/gauges/cwbf1 . Map f
+ looding with the Sea Level Rise app for Catch the King: https://www.vims
+ .edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-TARP-20270801@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270801T105700
+DTEND;TZID=America/New_York:20270801T125700
+SUMMARY:King tide near Tarpon Springs (Anclote River) (89% chance of floo
+ ding)
+DESCRIPTION:Predicted high tide 3.96 ft MLLW at 11:57 AM at NOAA tide sta
+ tion Tarpon Springs (Anclote River) (8726905). Predicted only: no water 
+ level sensor here\, so the chance comes from the NOAA gauge at Clearwate
+ r Beach. Check the National Weather Service water level forecast for Cle
+ arwater Beach before you go: https://water.noaa.gov/gauges/cwbf1 . Map f
+ looding with the Sea Level Rise app for Catch the King: https://www.vims
+ .edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-TARP-20270802@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270802T115000
+DTEND;TZID=America/New_York:20270802T135000
+SUMMARY:King tide near Tarpon Springs (Anclote River) (92% chance of floo
+ ding)
+DESCRIPTION:Predicted high tide 4.03 ft MLLW at 12:50 PM at NOAA tide sta
+ tion Tarpon Springs (Anclote River) (8726905). Predicted only: no water 
+ level sensor here\, so the chance comes from the NOAA gauge at Clearwate
+ r Beach. Check the National Weather Service water level forecast for Cle
+ arwater Beach before you go: https://water.noaa.gov/gauges/cwbf1 . Map f
+ looding with the Sea Level Rise app for Catch the King: https://www.vims
+ .edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-TARP-20270803@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270803T124000
+DTEND;TZID=America/New_York:20270803T144000
+SUMMARY:King tide near Tarpon Springs (Anclote River) (88% chance of floo
+ ding)
+DESCRIPTION:Predicted high tide 3.94 ft MLLW at 1:40 PM at NOAA tide stat
+ ion Tarpon Springs (Anclote River) (8726905). Predicted only: no water l
+ evel sensor here\, so the chance comes from the NOAA gauge at Clearwater
+  Beach. Check the National Weather Service water level forecast for Clea
+ rwater Beach before you go: https://water.noaa.gov/gauges/cwbf1 . Map fl
+ ooding with the Sea Level Rise app for Catch the King: https://www.vims.
+ edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-TARP-20270804@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270804T133100
+DTEND;TZID=America/New_York:20270804T153100
+SUMMARY:King tide near Tarpon Springs (Anclote River) (68% chance of floo
+ ding)
+DESCRIPTION:Predicted high tide 3.68 ft MLLW at 2:31 PM at NOAA tide stat
+ ion Tarpon Springs (Anclote River) (8726905). Predicted only: no water l
+ evel sensor here\, so the chance comes from the NOAA gauge at Clearwater
+  Beach. Check the National Weather Service water level forecast for Clea
+ rwater Beach before you go: https://water.noaa.gov/gauges/cwbf1 . Map fl
+ ooding with the Sea Level Rise app for Catch the King: https://www.vims.
+ edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-TARP-20270815@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270815T110200
+DTEND;TZID=America/New_York:20270815T130200
+SUMMARY:Amplified tide near Tarpon Springs (Anclote River) (41% chance of
+  flooding)
+DESCRIPTION:Predicted high tide 3.46 ft MLLW at 12:02 PM at NOAA tide sta
+ tion Tarpon Springs (Anclote River) (8726905). Predicted only: no water 
+ level sensor here\, so the chance comes from the NOAA gauge at Clearwate
+ r Beach. Check the National Weather Service water level forecast for Cle
+ arwater Beach before you go: https://water.noaa.gov/gauges/cwbf1 . Map f
+ looding with the Sea Level Rise app for Catch the King: https://www.vims
+ .edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-TARP-20270816@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270816T113700
+DTEND;TZID=America/New_York:20270816T133700
+SUMMARY:Amplified tide near Tarpon Springs (Anclote River) (48% chance of
+  flooding)
+DESCRIPTION:Predicted high tide 3.52 ft MLLW at 12:37 PM at NOAA tide sta
+ tion Tarpon Springs (Anclote River) (8726905). Predicted only: no water 
+ level sensor here\, so the chance comes from the NOAA gauge at Clearwate
+ r Beach. Check the National Weather Service water level forecast for Cle
+ arwater Beach before you go: https://water.noaa.gov/gauges/cwbf1 . Map f
+ looding with the Sea Level Rise app for Catch the King: https://www.vims
+ .edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-TARP-20270817@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270817T120900
+DTEND;TZID=America/New_York:20270817T140900
+SUMMARY:Amplified tide near Tarpon Springs (Anclote River) (46% chance of
+  flooding)
+DESCRIPTION:Predicted high tide 3.51 ft MLLW at 1:09 PM at NOAA tide stat
+ ion Tarpon Springs (Anclote River) (8726905). Predicted only: no water l
+ evel sensor here\, so the chance comes from the NOAA gauge at Clearwater
+  Beach. Check the National Weather Service water level forecast for Clea
+ rwater Beach before you go: https://water.noaa.gov/gauges/cwbf1 . Map fl
+ ooding with the Sea Level Rise app for Catch the King: https://www.vims.
+ edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-TARP-20270818@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270818T124100
+DTEND;TZID=America/New_York:20270818T144100
+SUMMARY:Amplified tide near Tarpon Springs (Anclote River) (36% chance of
+  flooding)
+DESCRIPTION:Predicted high tide 3.43 ft MLLW at 1:41 PM at NOAA tide stat
+ ion Tarpon Springs (Anclote River) (8726905). Predicted only: no water l
+ evel sensor here\, so the chance comes from the NOAA gauge at Clearwater
+  Beach. Check the National Weather Service water level forecast for Clea
+ rwater Beach before you go: https://water.noaa.gov/gauges/cwbf1 . Map fl
+ ooding with the Sea Level Rise app for Catch the King: https://www.vims.
+ edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-TARP-20270828@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270828T085600
+DTEND;TZID=America/New_York:20270828T105600
+SUMMARY:King tide near Tarpon Springs (Anclote River) (61% chance of floo
+ ding)
+DESCRIPTION:Predicted high tide 3.62 ft MLLW at 9:56 AM at NOAA tide stat
+ ion Tarpon Springs (Anclote River) (8726905). Predicted only: no water l
+ evel sensor here\, so the chance comes from the NOAA gauge at Clearwater
+  Beach. Check the National Weather Service water level forecast for Clea
+ rwater Beach before you go: https://water.noaa.gov/gauges/cwbf1 . Map fl
+ ooding with the Sea Level Rise app for Catch the King: https://www.vims.
+ edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-TARP-20270829@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270829T100300
+DTEND;TZID=America/New_York:20270829T120300
+SUMMARY:King tide near Tarpon Springs (Anclote River) (84% chance of floo
+ ding)
+DESCRIPTION:Predicted high tide 3.85 ft MLLW at 11:03 AM at NOAA tide sta
+ tion Tarpon Springs (Anclote River) (8726905). Predicted only: no water 
+ level sensor here\, so the chance comes from the NOAA gauge at Clearwate
+ r Beach. Check the National Weather Service water level forecast for Cle
+ arwater Beach before you go: https://water.noaa.gov/gauges/cwbf1 . Map f
+ looding with the Sea Level Rise app for Catch the King: https://www.vims
+ .edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-TARP-20270830@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270830T110000
+DTEND;TZID=America/New_York:20270830T130000
+SUMMARY:King tide near Tarpon Springs (Anclote River) (89% chance of floo
+ ding)
+DESCRIPTION:Predicted high tide 3.98 ft MLLW at 12:00 PM at NOAA tide sta
+ tion Tarpon Springs (Anclote River) (8726905). Predicted only: no water 
+ level sensor here\, so the chance comes from the NOAA gauge at Clearwate
+ r Beach. Check the National Weather Service water level forecast for Cle
+ arwater Beach before you go: https://water.noaa.gov/gauges/cwbf1 . Map f
+ looding with the Sea Level Rise app for Catch the King: https://www.vims
+ .edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-TARP-20270831@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270831T115100
+DTEND;TZID=America/New_York:20270831T135100
+SUMMARY:King tide near Tarpon Springs (Anclote River) (89% chance of floo
+ ding)
+DESCRIPTION:Predicted high tide 3.96 ft MLLW at 12:51 PM at NOAA tide sta
+ tion Tarpon Springs (Anclote River) (8726905). Predicted only: no water 
+ level sensor here\, so the chance comes from the NOAA gauge at Clearwate
+ r Beach. Check the National Weather Service water level forecast for Cle
+ arwater Beach before you go: https://water.noaa.gov/gauges/cwbf1 . Map f
+ looding with the Sea Level Rise app for Catch the King: https://www.vims
+ .edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-TARP-20270901@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270901T123900
+DTEND;TZID=America/New_York:20270901T143900
+SUMMARY:King tide near Tarpon Springs (Anclote River) (79% chance of floo
+ ding)
+DESCRIPTION:Predicted high tide 3.79 ft MLLW at 1:39 PM at NOAA tide stat
+ ion Tarpon Springs (Anclote River) (8726905). Predicted only: no water l
+ evel sensor here\, so the chance comes from the NOAA gauge at Clearwater
+  Beach. Check the National Weather Service water level forecast for Clea
+ rwater Beach before you go: https://water.noaa.gov/gauges/cwbf1 . Map fl
+ ooding with the Sea Level Rise app for Catch the King: https://www.vims.
+ edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-TARP-20270902@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270902T132700
+DTEND;TZID=America/New_York:20270902T152700
+SUMMARY:Amplified tide near Tarpon Springs (Anclote River) (43% chance of
+  flooding)
+DESCRIPTION:Predicted high tide 3.48 ft MLLW at 2:27 PM at NOAA tide stat
+ ion Tarpon Springs (Anclote River) (8726905). Predicted only: no water l
+ evel sensor here\, so the chance comes from the NOAA gauge at Clearwater
+  Beach. Check the National Weather Service water level forecast for Clea
+ rwater Beach before you go: https://water.noaa.gov/gauges/cwbf1 . Map fl
+ ooding with the Sea Level Rise app for Catch the King: https://www.vims.
+ edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-TARP-20270913@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270913T105100
+DTEND;TZID=America/New_York:20270913T125100
+SUMMARY:Amplified tide near Tarpon Springs (Anclote River) (35% chance of
+  flooding)
+DESCRIPTION:Predicted high tide 3.42 ft MLLW at 11:51 AM at NOAA tide sta
+ tion Tarpon Springs (Anclote River) (8726905). Predicted only: no water 
+ level sensor here\, so the chance comes from the NOAA gauge at Clearwate
+ r Beach. Check the National Weather Service water level forecast for Cle
+ arwater Beach before you go: https://water.noaa.gov/gauges/cwbf1 . Map f
+ looding with the Sea Level Rise app for Catch the King: https://www.vims
+ .edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-TARP-20270914@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270914T112500
+DTEND;TZID=America/New_York:20270914T132500
+SUMMARY:Amplified tide near Tarpon Springs (Anclote River) (39% chance of
+  flooding)
+DESCRIPTION:Predicted high tide 3.45 ft MLLW at 12:25 PM at NOAA tide sta
+ tion Tarpon Springs (Anclote River) (8726905). Predicted only: no water 
+ level sensor here\, so the chance comes from the NOAA gauge at Clearwate
+ r Beach. Check the National Weather Service water level forecast for Cle
+ arwater Beach before you go: https://water.noaa.gov/gauges/cwbf1 . Map f
+ looding with the Sea Level Rise app for Catch the King: https://www.vims
+ .edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-TARP-20270915@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270915T115800
+DTEND;TZID=America/New_York:20270915T135800
+SUMMARY:Amplified tide near Tarpon Springs (Anclote River) (34% chance of
+  flooding)
+DESCRIPTION:Predicted high tide 3.41 ft MLLW at 12:58 PM at NOAA tide sta
+ tion Tarpon Springs (Anclote River) (8726905). Predicted only: no water 
+ level sensor here\, so the chance comes from the NOAA gauge at Clearwate
+ r Beach. Check the National Weather Service water level forecast for Cle
+ arwater Beach before you go: https://water.noaa.gov/gauges/cwbf1 . Map f
+ looding with the Sea Level Rise app for Catch the King: https://www.vims
+ .edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-TARP-20270920@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270920T014000
+DTEND;TZID=America/New_York:20270920T034000
+SUMMARY:Amplified tide near Tarpon Springs (Anclote River) (36% chance of
+  flooding)
+DESCRIPTION:Predicted high tide 3.43 ft MLLW at 2:40 AM at NOAA tide stat
+ ion Tarpon Springs (Anclote River) (8726905). Predicted only: no water l
+ evel sensor here\, so the chance comes from the NOAA gauge at Clearwater
+  Beach. Check the National Weather Service water level forecast for Clea
+ rwater Beach before you go: https://water.noaa.gov/gauges/cwbf1 . Map fl
+ ooding with the Sea Level Rise app for Catch the King: https://www.vims.
+ edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-TARP-20270921@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270921T021500
+DTEND;TZID=America/New_York:20270921T041500
+SUMMARY:Amplified tide near Tarpon Springs (Anclote River) (37% chance of
+  flooding)
+DESCRIPTION:Predicted high tide 3.44 ft MLLW at 3:15 AM at NOAA tide stat
+ ion Tarpon Springs (Anclote River) (8726905). Predicted only: no water l
+ evel sensor here\, so the chance comes from the NOAA gauge at Clearwater
+  Beach. Check the National Weather Service water level forecast for Clea
+ rwater Beach before you go: https://water.noaa.gov/gauges/cwbf1 . Map fl
+ ooding with the Sea Level Rise app for Catch the King: https://www.vims.
+ edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-TARP-20270922@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270922T030200
+DTEND;TZID=America/New_York:20270922T050200
+SUMMARY:Amplified tide near Tarpon Springs (Anclote River) (33% chance of
+  flooding)
+DESCRIPTION:Predicted high tide 3.40 ft MLLW at 4:02 AM at NOAA tide stat
+ ion Tarpon Springs (Anclote River) (8726905). Predicted only: no water l
+ evel sensor here\, so the chance comes from the NOAA gauge at Clearwater
+  Beach. Check the National Weather Service water level forecast for Clea
+ rwater Beach before you go: https://water.noaa.gov/gauges/cwbf1 . Map fl
+ ooding with the Sea Level Rise app for Catch the King: https://www.vims.
+ edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-TARP-20270926@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270926T090100
+DTEND;TZID=America/New_York:20270926T110100
+SUMMARY:Amplified tide near Tarpon Springs (Anclote River) (47% chance of
+  flooding)
+DESCRIPTION:Predicted high tide 3.52 ft MLLW at 10:01 AM at NOAA tide sta
+ tion Tarpon Springs (Anclote River) (8726905). Predicted only: no water 
+ level sensor here\, so the chance comes from the NOAA gauge at Clearwate
+ r Beach. Check the National Weather Service water level forecast for Cle
+ arwater Beach before you go: https://water.noaa.gov/gauges/cwbf1 . Map f
+ looding with the Sea Level Rise app for Catch the King: https://www.vims
+ .edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-TARP-20270927@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270927T100700
+DTEND;TZID=America/New_York:20270927T120700
+SUMMARY:King tide near Tarpon Springs (Anclote River) (65% chance of floo
+ ding)
+DESCRIPTION:Predicted high tide 3.65 ft MLLW at 11:07 AM at NOAA tide sta
+ tion Tarpon Springs (Anclote River) (8726905). Predicted only: no water 
+ level sensor here\, so the chance comes from the NOAA gauge at Clearwate
+ r Beach. Check the National Weather Service water level forecast for Cle
+ arwater Beach before you go: https://water.noaa.gov/gauges/cwbf1 . Map f
+ looding with the Sea Level Rise app for Catch the King: https://www.vims
+ .edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-TARP-20270928@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270928T110400
+DTEND;TZID=America/New_York:20270928T130400
+SUMMARY:King tide near Tarpon Springs (Anclote River) (69% chance of floo
+ ding)
+DESCRIPTION:Predicted high tide 3.68 ft MLLW at 12:04 PM at NOAA tide sta
+ tion Tarpon Springs (Anclote River) (8726905). Predicted only: no water 
+ level sensor here\, so the chance comes from the NOAA gauge at Clearwate
+ r Beach. Check the National Weather Service water level forecast for Cle
+ arwater Beach before you go: https://water.noaa.gov/gauges/cwbf1 . Map f
+ looding with the Sea Level Rise app for Catch the King: https://www.vims
+ .edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-TARP-20270929@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270929T115300
+DTEND;TZID=America/New_York:20270929T135300
+SUMMARY:King tide near Tarpon Springs (Anclote River) (57% chance of floo
+ ding)
+DESCRIPTION:Predicted high tide 3.59 ft MLLW at 12:53 PM at NOAA tide sta
+ tion Tarpon Springs (Anclote River) (8726905). Predicted only: no water 
+ level sensor here\, so the chance comes from the NOAA gauge at Clearwate
+ r Beach. Check the National Weather Service water level forecast for Cle
+ arwater Beach before you go: https://water.noaa.gov/gauges/cwbf1 . Map f
+ looding with the Sea Level Rise app for Catch the King: https://www.vims
+ .edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-TARP-20270930@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270930T123900
+DTEND;TZID=America/New_York:20270930T143900
+SUMMARY:Amplified tide near Tarpon Springs (Anclote River) (33% chance of
+  flooding)
+DESCRIPTION:Predicted high tide 3.38 ft MLLW at 1:39 PM at NOAA tide stat
+ ion Tarpon Springs (Anclote River) (8726905). Predicted only: no water l
+ evel sensor here\, so the chance comes from the NOAA gauge at Clearwater
+  Beach. Check the National Weather Service water level forecast for Clea
+ rwater Beach before you go: https://water.noaa.gov/gauges/cwbf1 . Map fl
+ ooding with the Sea Level Rise app for Catch the King: https://www.vims.
+ edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-TARP-20271001@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271001T000900
+DTEND;TZID=America/New_York:20271001T020900
+SUMMARY:King tide near Tarpon Springs (Anclote River) (52% chance of floo
+ ding)
+DESCRIPTION:Predicted high tide 3.56 ft MLLW at 1:09 AM at NOAA tide stat
+ ion Tarpon Springs (Anclote River) (8726905). Predicted only: no water l
+ evel sensor here\, so the chance comes from the NOAA gauge at Clearwater
+  Beach. Check the National Weather Service water level forecast for Clea
+ rwater Beach before you go: https://water.noaa.gov/gauges/cwbf1 . Map fl
+ ooding with the Sea Level Rise app for Catch the King: https://www.vims.
+ edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-TARP-20271002@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271002T003500
+DTEND;TZID=America/New_York:20271002T023500
+SUMMARY:King tide near Tarpon Springs (Anclote River) (63% chance of floo
+ ding)
+DESCRIPTION:Predicted high tide 3.64 ft MLLW at 1:35 AM at NOAA tide stat
+ ion Tarpon Springs (Anclote River) (8726905). Predicted only: no water l
+ evel sensor here\, so the chance comes from the NOAA gauge at Clearwater
+  Beach. Check the National Weather Service water level forecast for Clea
+ rwater Beach before you go: https://water.noaa.gov/gauges/cwbf1 . Map fl
+ ooding with the Sea Level Rise app for Catch the King: https://www.vims.
+ edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-TARP-20271003@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271003T010400
+DTEND;TZID=America/New_York:20271003T030400
+SUMMARY:King tide near Tarpon Springs (Anclote River) (62% chance of floo
+ ding)
+DESCRIPTION:Predicted high tide 3.63 ft MLLW at 2:04 AM at NOAA tide stat
+ ion Tarpon Springs (Anclote River) (8726905). Predicted only: no water l
+ evel sensor here\, so the chance comes from the NOAA gauge at Clearwater
+  Beach. Check the National Weather Service water level forecast for Clea
+ rwater Beach before you go: https://water.noaa.gov/gauges/cwbf1 . Map fl
+ ooding with the Sea Level Rise app for Catch the King: https://www.vims.
+ edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-TARP-20271004@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271004T013700
+DTEND;TZID=America/New_York:20271004T033700
+SUMMARY:Amplified tide near Tarpon Springs (Anclote River) (49% chance of
+  flooding)
+DESCRIPTION:Predicted high tide 3.53 ft MLLW at 2:37 AM at NOAA tide stat
+ ion Tarpon Springs (Anclote River) (8726905). Predicted only: no water l
+ evel sensor here\, so the chance comes from the NOAA gauge at Clearwater
+  Beach. Check the National Weather Service water level forecast for Clea
+ rwater Beach before you go: https://water.noaa.gov/gauges/cwbf1 . Map fl
+ ooding with the Sea Level Rise app for Catch the King: https://www.vims.
+ edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-TARP-20271016@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271015T234400
+DTEND;TZID=America/New_York:20271016T014400
+SUMMARY:Amplified tide near Tarpon Springs (Anclote River) (40% chance of
+  flooding)
+DESCRIPTION:Predicted high tide 3.46 ft MLLW at 12:44 AM at NOAA tide sta
+ tion Tarpon Springs (Anclote River) (8726905). Predicted only: no water 
+ level sensor here\, so the chance comes from the NOAA gauge at Clearwate
+ r Beach. Check the National Weather Service water level forecast for Cle
+ arwater Beach before you go: https://water.noaa.gov/gauges/cwbf1 . Map f
+ looding with the Sea Level Rise app for Catch the King: https://www.vims
+ .edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-TARP-20271017@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271017T000700
+DTEND;TZID=America/New_York:20271017T020700
+SUMMARY:Amplified tide near Tarpon Springs (Anclote River) (50% chance of
+  flooding)
+DESCRIPTION:Predicted high tide 3.54 ft MLLW at 1:07 AM at NOAA tide stat
+ ion Tarpon Springs (Anclote River) (8726905). Predicted only: no water l
+ evel sensor here\, so the chance comes from the NOAA gauge at Clearwater
+  Beach. Check the National Weather Service water level forecast for Clea
+ rwater Beach before you go: https://water.noaa.gov/gauges/cwbf1 . Map fl
+ ooding with the Sea Level Rise app for Catch the King: https://www.vims.
+ edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-TARP-20271018@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271018T003400
+DTEND;TZID=America/New_York:20271018T023400
+SUMMARY:King tide near Tarpon Springs (Anclote River) (58% chance of floo
+ ding)
+DESCRIPTION:Predicted high tide 3.60 ft MLLW at 1:34 AM at NOAA tide stat
+ ion Tarpon Springs (Anclote River) (8726905). Predicted only: no water l
+ evel sensor here\, so the chance comes from the NOAA gauge at Clearwater
+  Beach. Check the National Weather Service water level forecast for Clea
+ rwater Beach before you go: https://water.noaa.gov/gauges/cwbf1 . Map fl
+ ooding with the Sea Level Rise app for Catch the King: https://www.vims.
+ edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-TARP-20271019@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271019T010700
+DTEND;TZID=America/New_York:20271019T030700
+SUMMARY:King tide near Tarpon Springs (Anclote River) (59% chance of floo
+ ding)
+DESCRIPTION:Predicted high tide 3.61 ft MLLW at 2:07 AM at NOAA tide stat
+ ion Tarpon Springs (Anclote River) (8726905). Predicted only: no water l
+ evel sensor here\, so the chance comes from the NOAA gauge at Clearwater
+  Beach. Check the National Weather Service water level forecast for Clea
+ rwater Beach before you go: https://water.noaa.gov/gauges/cwbf1 . Map fl
+ ooding with the Sea Level Rise app for Catch the King: https://www.vims.
+ edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-TARP-20271020@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271020T014800
+DTEND;TZID=America/New_York:20271020T034800
+SUMMARY:King tide near Tarpon Springs (Anclote River) (52% chance of floo
+ ding)
+DESCRIPTION:Predicted high tide 3.55 ft MLLW at 2:48 AM at NOAA tide stat
+ ion Tarpon Springs (Anclote River) (8726905). Predicted only: no water l
+ evel sensor here\, so the chance comes from the NOAA gauge at Clearwater
+  Beach. Check the National Weather Service water level forecast for Clea
+ rwater Beach before you go: https://water.noaa.gov/gauges/cwbf1 . Map fl
+ ooding with the Sea Level Rise app for Catch the King: https://www.vims.
+ edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-TARP-20271021@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271021T024400
+DTEND;TZID=America/New_York:20271021T044400
+SUMMARY:Amplified tide near Tarpon Springs (Anclote River) (36% chance of
+  flooding)
+DESCRIPTION:Predicted high tide 3.43 ft MLLW at 3:44 AM at NOAA tide stat
+ ion Tarpon Springs (Anclote River) (8726905). Predicted only: no water l
+ evel sensor here\, so the chance comes from the NOAA gauge at Clearwater
+  Beach. Check the National Weather Service water level forecast for Clea
+ rwater Beach before you go: https://water.noaa.gov/gauges/cwbf1 . Map fl
+ ooding with the Sea Level Rise app for Catch the King: https://www.vims.
+ edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-TARP-20271029@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271028T230100
+DTEND;TZID=America/New_York:20271029T010100
+SUMMARY:Amplified tide near Tarpon Springs (Anclote River) (49% chance of
+  flooding)
+DESCRIPTION:Predicted high tide 3.53 ft MLLW at 12:01 AM at NOAA tide sta
+ tion Tarpon Springs (Anclote River) (8726905). Predicted only: no water 
+ level sensor here\, so the chance comes from the NOAA gauge at Clearwate
+ r Beach. Check the National Weather Service water level forecast for Cle
+ arwater Beach before you go: https://water.noaa.gov/gauges/cwbf1 . Map f
+ looding with the Sea Level Rise app for Catch the King: https://www.vims
+ .edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-TARP-20271030@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271029T232900
+DTEND;TZID=America/New_York:20271030T012900
+SUMMARY:King tide near Tarpon Springs (Anclote River) (62% chance of floo
+ ding)
+DESCRIPTION:Predicted high tide 3.63 ft MLLW at 12:29 AM at NOAA tide sta
+ tion Tarpon Springs (Anclote River) (8726905). Predicted only: no water 
+ level sensor here\, so the chance comes from the NOAA gauge at Clearwate
+ r Beach. Check the National Weather Service water level forecast for Cle
+ arwater Beach before you go: https://water.noaa.gov/gauges/cwbf1 . Map f
+ looding with the Sea Level Rise app for Catch the King: https://www.vims
+ .edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-TARP-20271031@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271031T000000
+DTEND;TZID=America/New_York:20271031T020000
+SUMMARY:King tide near Tarpon Springs (Anclote River) (63% chance of floo
+ ding)
+DESCRIPTION:Predicted high tide 3.64 ft MLLW at 1:00 AM at NOAA tide stat
+ ion Tarpon Springs (Anclote River) (8726905). Predicted only: no water l
+ evel sensor here\, so the chance comes from the NOAA gauge at Clearwater
+  Beach. Check the National Weather Service water level forecast for Clea
+ rwater Beach before you go: https://water.noaa.gov/gauges/cwbf1 . Map fl
+ ooding with the Sea Level Rise app for Catch the King: https://www.vims.
+ edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-TARP-20271101@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271101T003200
+DTEND;TZID=America/New_York:20271101T023200
+SUMMARY:King tide near Tarpon Springs (Anclote River) (53% chance of floo
+ ding)
+DESCRIPTION:Predicted high tide 3.57 ft MLLW at 1:32 AM at NOAA tide stat
+ ion Tarpon Springs (Anclote River) (8726905). Predicted only: no water l
+ evel sensor here\, so the chance comes from the NOAA gauge at Clearwater
+  Beach. Check the National Weather Service water level forecast for Clea
+ rwater Beach before you go: https://water.noaa.gov/gauges/cwbf1 . Map fl
+ ooding with the Sea Level Rise app for Catch the King: https://www.vims.
+ edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-TARP-20271102@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271102T010700
+DTEND;TZID=America/New_York:20271102T030700
+SUMMARY:Amplified tide near Tarpon Springs (Anclote River) (37% chance of
+  flooding)
+DESCRIPTION:Predicted high tide 3.44 ft MLLW at 2:07 AM at NOAA tide stat
+ ion Tarpon Springs (Anclote River) (8726905). Predicted only: no water l
+ evel sensor here\, so the chance comes from the NOAA gauge at Clearwater
+  Beach. Check the National Weather Service water level forecast for Clea
+ rwater Beach before you go: https://water.noaa.gov/gauges/cwbf1 . Map fl
+ ooding with the Sea Level Rise app for Catch the King: https://www.vims.
+ edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-TARP-20271113@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271113T220600
+DTEND;TZID=America/New_York:20271114T000600
+SUMMARY:Amplified tide near Tarpon Springs (Anclote River) (36% chance of
+  flooding)
+DESCRIPTION:Predicted high tide 3.43 ft MLLW at 11:06 PM at NOAA tide sta
+ tion Tarpon Springs (Anclote River) (8726905). Predicted only: no water 
+ level sensor here\, so the chance comes from the NOAA gauge at Clearwate
+ r Beach. Check the National Weather Service water level forecast for Cle
+ arwater Beach before you go: https://water.noaa.gov/gauges/cwbf1 . Map f
+ looding with the Sea Level Rise app for Catch the King: https://www.vims
+ .edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-TARP-20271114@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271114T223800
+DTEND;TZID=America/New_York:20271115T003800
+SUMMARY:Amplified tide near Tarpon Springs (Anclote River) (48% chance of
+  flooding)
+DESCRIPTION:Predicted high tide 3.53 ft MLLW at 11:38 PM at NOAA tide sta
+ tion Tarpon Springs (Anclote River) (8726905). Predicted only: no water 
+ level sensor here\, so the chance comes from the NOAA gauge at Clearwate
+ r Beach. Check the National Weather Service water level forecast for Cle
+ arwater Beach before you go: https://water.noaa.gov/gauges/cwbf1 . Map f
+ looding with the Sea Level Rise app for Catch the King: https://www.vims
+ .edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-TARP-20271116@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271115T231400
+DTEND;TZID=America/New_York:20271116T011400
+SUMMARY:King tide near Tarpon Springs (Anclote River) (56% chance of floo
+ ding)
+DESCRIPTION:Predicted high tide 3.58 ft MLLW at 12:14 AM at NOAA tide sta
+ tion Tarpon Springs (Anclote River) (8726905). Predicted only: no water 
+ level sensor here\, so the chance comes from the NOAA gauge at Clearwate
+ r Beach. Check the National Weather Service water level forecast for Cle
+ arwater Beach before you go: https://water.noaa.gov/gauges/cwbf1 . Map f
+ looding with the Sea Level Rise app for Catch the King: https://www.vims
+ .edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-TARP-20271117@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271116T235600
+DTEND;TZID=America/New_York:20271117T015600
+SUMMARY:King tide near Tarpon Springs (Anclote River) (52% chance of floo
+ ding)
+DESCRIPTION:Predicted high tide 3.56 ft MLLW at 12:56 AM at NOAA tide sta
+ tion Tarpon Springs (Anclote River) (8726905). Predicted only: no water 
+ level sensor here\, so the chance comes from the NOAA gauge at Clearwate
+ r Beach. Check the National Weather Service water level forecast for Cle
+ arwater Beach before you go: https://water.noaa.gov/gauges/cwbf1 . Map f
+ looding with the Sea Level Rise app for Catch the King: https://www.vims
+ .edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-TARP-20271118@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271118T004500
+DTEND;TZID=America/New_York:20271118T024500
+SUMMARY:Amplified tide near Tarpon Springs (Anclote River) (37% chance of
+  flooding)
+DESCRIPTION:Predicted high tide 3.44 ft MLLW at 1:45 AM at NOAA tide stat
+ ion Tarpon Springs (Anclote River) (8726905). Predicted only: no water l
+ evel sensor here\, so the chance comes from the NOAA gauge at Clearwater
+  Beach. Check the National Weather Service water level forecast for Clea
+ rwater Beach before you go: https://water.noaa.gov/gauges/cwbf1 . Map fl
+ ooding with the Sea Level Rise app for Catch the King: https://www.vims.
+ edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-TARP-20271215@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271214T231200
+DTEND;TZID=America/New_York:20271215T011200
+SUMMARY:Amplified tide near Tarpon Springs (Anclote River) (38% chance of
+  flooding)
+DESCRIPTION:Predicted high tide 3.44 ft MLLW at 12:12 AM at NOAA tide sta
+ tion Tarpon Springs (Anclote River) (8726905). Predicted only: no water 
+ level sensor here\, so the chance comes from the NOAA gauge at Clearwate
+ r Beach. Check the National Weather Service water level forecast for Cle
+ arwater Beach before you go: https://water.noaa.gov/gauges/cwbf1 . Map f
+ looding with the Sea Level Rise app for Catch the King: https://www.vims
+ .edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-TARP-20271216@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271216T000100
+DTEND;TZID=America/New_York:20271216T020100
+SUMMARY:Highest tides of the month near Tarpon Springs (Anclote River) (3
+ 1% chance of flooding)
+DESCRIPTION:Predicted high tide 3.38 ft MLLW at 1:01 AM at NOAA tide stat
+ ion Tarpon Springs (Anclote River) (8726905). Predicted only: no water l
+ evel sensor here\, so the chance comes from the NOAA gauge at Clearwater
+  Beach. Check the National Weather Service water level forecast for Clea
+ rwater Beach before you go: https://water.noaa.gov/gauges/cwbf1 . Map fl
+ ooding with the Sea Level Rise app for Catch the King: https://www.vims.
+ edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-TARP-20271217@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271217T005500
+DTEND;TZID=America/New_York:20271217T025500
+SUMMARY:Highest tides of the month near Tarpon Springs (Anclote River) (1
+ 6% chance of flooding)
+DESCRIPTION:Predicted high tide 3.18 ft MLLW at 1:55 AM at NOAA tide stat
+ ion Tarpon Springs (Anclote River) (8726905). Predicted only: no water l
+ evel sensor here\, so the chance comes from the NOAA gauge at Clearwater
+  Beach. Check the National Weather Service water level forecast for Clea
+ rwater Beach before you go: https://water.noaa.gov/gauges/cwbf1 . Map fl
+ ooding with the Sea Level Rise app for Catch the King: https://www.vims.
+ edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR
