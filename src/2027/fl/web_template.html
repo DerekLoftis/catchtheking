@@ -36,8 +36,8 @@ h1 span{color:var(--navy)}
 .intro p{margin:0 0 6px;max-width:70ch}
 .intro .links{display:flex;flex-wrap:wrap;gap:4px 16px;font-size:14px}
 .intro a{color:var(--navy)}
-.ctk{display:inline-flex;align-items:center;gap:6px;font-weight:700}
-.ctk img{width:20px}
+.ctk{display:inline;font-weight:700;white-space:nowrap}
+.ctk img{height:1.25em;width:auto;vertical-align:-0.28em;margin-right:3px}
 .day>span,.day>svg{position:relative;z-index:1}
 .day .bgi{position:absolute;z-index:0;left:50%;top:50%;width:84%;aspect-ratio:1;transform:translate(-50%,-50%);border-radius:50%;box-sizing:border-box;pointer-events:none}
 .day .bgi.full{background:var(--full);border:1.5px solid var(--moonline)}
@@ -143,10 +143,10 @@ svg text{fill:var(--muted);font-family:var(--body)}
 <div class="intro">
   <div>
     <p><b>Catch the King</b> is a king tide flood mapping effort, started in Virginia by VIMS and Wetlands Watch, that invites community volunteers to use the "Sea Level Rise" mobile app to collect inundation data in their neighborhoods. This calendar brings the same approach to the Florida coast. It shows when the highest tides of 2027 are most likely to put water over low ground, so you can plan flood mapping all year.</p>
-    <div class="links"><a href="https://tidesandcurrents.noaa.gov/high-tide-flooding/monthly-outlook.html" target="_blank" rel="noopener">NOAA | Monthly High Tide Flooding Outlook</a><a href="https://water.noaa.gov/" target="_blank" rel="noopener">NWS | Water level forecasts</a><a href="https://www.vims.edu/kingtide/" target="_blank" rel="noopener">VIMS | Catch the King</a><a href="https://www.wetlandswatch.org/what-is-a-king-tide" target="_blank" rel="noopener">Wetlands Watch | What is a King Tide?</a></div>
+    <div class="links"><a href="https://tidesandcurrents.noaa.gov/high-tide-flooding/monthly-outlook.html" target="_blank" rel="noopener">NOAA | Monthly High Tide Flooding Outlook</a><a href="https://water.noaa.gov/" target="_blank" rel="noopener">NWS | Water Level Forecasts</a><a href="https://www.vims.edu/kingtide/" target="_blank" rel="noopener">VIMS | Catch the King</a><a href="https://www.wetlandswatch.org/what-is-a-king-tide" target="_blank" rel="noopener">Wetlands Watch | What Is a King Tide?</a></div>
   </div>
   <div>
-    <p><b>23 NOAA tide gauges, 8 regions, one calendar.</b> It follows every NOAA water level gauge on the Florida coast: Northeast Florida and the St. Johns River, the Space and Treasure Coast, Southeast Florida, the Keys, Southwest Florida, Tampa Bay, the Big Bend and the Panhandle. Each gauge's King tide is keyed to the National Weather Service action level (a local level about 1 ft above MHHW at nine gauges where the action level cannot work), and its Amplified height marks about a 1 in 3 chance. <b>Predicted-only stations</b> (marked ◇) are NOAA tide prediction sites with no sensor, added where the tide runs materially higher, lower or later than at the nearest gauge; each borrows the chance from one gauge. Pick the gauge or station nearest you, or a whole region.</p>
+    <p><b>23 NOAA Tide Gauges, 8 Regions, One Calendar.</b> It follows every NOAA water level gauge on the Florida coast: Northeast Florida and the St. Johns River, the Space and Treasure Coast, Southeast Florida, the Keys, Southwest Florida, Tampa Bay, the Big Bend and the Panhandle. Each gauge's King tide is keyed to the National Weather Service action level (a local level about 1 ft above MHHW at nine gauges where the action level cannot work), and its Amplified height marks about a 1 in 3 chance. <b>Predicted-Only Stations</b> (marked ◇) are NOAA tide prediction sites with no sensor, added where the tide runs materially higher, lower or later than at the nearest gauge; each borrows the chance from one gauge. Pick the gauge or station nearest you, or a whole region.</p>
     <div class="subs" id="subs"></div>
   </div>
 </div>
@@ -156,15 +156,15 @@ svg text{fill:var(--muted);font-family:var(--body)}
     <select id="stSel"></select>
   </label>
   <div class="seg" role="group" aria-label="Filter">
-    <button id="fDay" aria-pressed="false" type="button">Daylight high tides only</button>
-    <button id="fWe" aria-pressed="false" type="button">Weekends only</button>
+    <button id="fDay" aria-pressed="false" type="button">Daylight High Tides Only</button>
+    <button id="fWe" aria-pressed="false" type="button">Weekends Only</button>
   </div>
   <div class="seg" role="group" aria-label="Number shown on each day">
-    <button id="vPct" aria-pressed="true" type="button">Flood chance %</button>
-    <button id="vFt" aria-pressed="false" type="button">Peak tide (ft MLLW)</button>
+    <button id="vPct" aria-pressed="true" type="button">Flood Chance %</button>
+    <button id="vFt" aria-pressed="false" type="button">Peak Tide (ft MLLW)</button>
   </div>
   <div class="seg" role="group" aria-label="Tide curves">
-    <button id="vCurve" aria-pressed="false" type="button">Daily tide curves</button>
+    <button id="vCurve" aria-pressed="false" type="button">Daily Tide Curves</button>
   </div>
 </div>
 
@@ -176,7 +176,7 @@ svg text{fill:var(--muted);font-family:var(--body)}
   <aside>
     <div class="card" id="detail"></div>
     <div class="card">
-      <h4 style="margin-top:0">Nearest-gauge regions</h4>
+      <h4 style="margin-top:0">Nearest-Gauge Regions</h4>
       <svg class="map" id="map" viewBox="-60 0 420 368" width="100%" role="img" aria-label="Map of the 23 tide gauges, the shoreline each one covers, and the predicted-only stations"></svg>
     </div>
   </aside>
@@ -184,11 +184,11 @@ svg text{fill:var(--muted);font-family:var(--body)}
 
 <div class="cols">
   <div>
-    <h3>How to read a day</h3>
+    <h3>How to Read a Day</h3>
     <p class="note"><b>King tide</b> (dark blue): the predicted high tide is high enough that water is about as likely as not (roughly 50% or more) to reach the gauge's flood level. <b>Amplified tide</b> (light blue): about a 1 in 3 chance. Each gauge has its own two heights in feet above MLLW, rounded to the nearest 0.05 ft so they are easy to remember, listed in the table below. The flood level is the NWS <b>action</b> level, except at three gauges where a local level is used (see the table below). The chance adds how far water has been running above NOAA's predictions at that gauge (2024–2026 average) and the gauge's day-to-day weather spread (2019–2026). Because the heights follow real water levels, shaded days increase as sea level rises. A gold underline marks each month's three highest predicted tides.</p>
   </div>
   <div>
-    <h3>How good was this method?</h3>
+    <h3>How Good Was This Method?</h3>
     <p class="note">Hindcast 2019–2026 at all 23 gauges, each year predicted without seeing itself: on King tide days water reached the flood level <b>65%</b> of the time, on Amplified days <b>35%</b>, and on unshaded days <b>7%</b>. Stated chances held up well (days given 65–80% flooded 72% of the time). Predicted-only stations cannot be scored, since they have no sensor; they inherit their gauge's record. Wind, rain and storms are what no annual calendar can see, so check the <a href="https://water.noaa.gov/" target="_blank" rel="noopener">National Weather Service water level forecast</a> for your gauge before heading out.</p>
   </div>
   <div>
@@ -196,7 +196,7 @@ svg text{fill:var(--muted);font-family:var(--body)}
     <p class="note">Heights are feet above MLLW at that gauge or station. NWS publishes Florida flood levels in feet above MHHW; they are converted here to MLLW with NOAA's datums at each gauge, so add the gauge's MHHW (listed in the data workbook) to compare. Each place has its own tide range, so the same height means different things at Fernandina Beach (6.6 ft range) and Vaca Key (1.0 ft). Times are local: Eastern, except Central time at Panama City, Panama City Beach, Destin and Pensacola. Predictions from NOAA CO-OPS; flood levels from NOAA NWPS.</p>
   </div>
 </div>
-<section style="margin-top:22px"><h3 style="font-family:var(--display);font-size:20px;margin:0 0 6px;color:var(--navy)">Each gauge's King and Amplified tide heights (ft above MLLW)</h3>
+<section style="margin-top:22px"><h3 style="font-family:var(--display);font-size:20px;margin:0 0 6px;color:var(--navy)">Each gauge's King and Amplified Tide Heights (ft above MLLW)</h3>
 <div class="tablewrap"><table id="gtab"></table></div>
 <p class="note">A predicted high tide at or above the King height is shaded dark; at or above the Amplified height, light. Fourteen gauges use the NWS action level. Nine use a local level, set so their King days come about as often as at the median action-level gauge in Florida (7.6% of predicted daily highs): Port Canaveral 5.2, Fort Myers 2.3, East Bay 3.7 and Pensacola 2.3 ft (NWS lists no action level), and Port Manatee 3.2, St. Petersburg 3.2, Old Port Tampa 3.5, Clearwater Beach 3.8 and Cedar Key 4.9 ft (predicted tides almost never reach the 2 ft-above-MHHW action level on the Gulf coast). All nine land 1.0–1.25 ft above MHHW, the same as the NWS action level at Miami, Fort Lauderdale and Key West. Calendar feeds are posted at derekloftis.github.io/catchtheking/2027/fl/ics/. Subscribe once and your calendar picks up any updates.</p></section>
 <section style="margin-top:22px"><h3 style="font-family:var(--display);font-size:20px;margin:0 0 6px;color:var(--navy)">Predicted-only stations ◇ (no sensor; chance borrowed from one gauge)</h3>
@@ -277,9 +277,9 @@ function render(){
       if(state.sel==i) cls+=" sel";
       if(ds===TODAY) cls+=" today";
       const me=D.moon[ds]||[]; const ctk=false;
-      if(ctk){cls+=" ctkday";inner='<img class="bgi crown" src="'+A.logos.crown+'" alt="">'+inner; title+=" · Catch the King 2027";}
+      if(ctk){cls+=" ctkday";inner='<img class="bgi crown" src="'+A.logos.crown+'" alt="">'+inner; title+=" | Catch the King 2027";}
       else if(me.length){const ph=me.includes("full")?"full":me.includes("new")?"new":""; const pg=me.includes("perigee");
-        inner='<i class="bgi '+(ph||"peri")+(ph&&pg?" super":"")+'"></i>'+inner; if(ph)cls+=" moon"; title+=" · "+moonText(ds);}
+        inner='<i class="bgi '+(ph||"peri")+(ph&&pg?" super":"")+'"></i>'+inner; if(ph)cls+=" moon"; title+=" | "+moonText(ds);}
       h+='<div class="'+cls+'" tabindex="0" role="button" data-i="'+i+'" title="'+title+'" aria-label="'+title+'">'+inner+'</div>';
     }
     h+='</div></div>';
@@ -317,8 +317,8 @@ function detail(){
     const AG=state.st=="VA"?GA:D.stations.filter(s=>s.region==REG[+state.st.slice(1)]);
     const rows=AG.map(s=>({s,r:rec(s.id,i)})).sort((a,b)=>b.r[F.p_action]-a.r[F.p_action]);
     const v=vaDay(i);
-    el.innerHTML='<h2>'+fmtDate(i)+'</h2><p class="note" style="margin:4px 0 0">'+(state.st=="VA"?'All of Florida':'All of '+REG[+state.st.slice(1)])+': King tide at <b>'+v.k+'</b> of '+v.n+' gauges'+(mt?' · '+mt:'')+'</p>'+
-     '<h4>Chance of reaching flood level</h4><div class="tablewrap"><table><thead><tr><th>Gauge</th><th>High tide</th><th>ft</th><th>Chance</th></tr></thead><tbody>'+
+    el.innerHTML='<h2>'+fmtDate(i)+'</h2><p class="note" style="margin:4px 0 0">'+(state.st=="VA"?'All of Florida':'All of '+REG[+state.st.slice(1)])+': King tide at <b>'+v.k+'</b> of '+v.n+' gauges'+(mt?' | '+mt:'')+'</p>'+
+     '<h4>Chance of Reaching Flood Level</h4><div class="tablewrap"><table><thead><tr><th>Gauge</th><th>High tide</th><th>ft</th><th>Chance</th></tr></thead><tbody>'+
      rows.map(({s,r})=>'<tr data-st="'+s.id+'"><td>'+(s.pred_only?'◇ ':'')+s.name+'</td><td>'+t12(r[F.pred_time])+'</td><td>'+(r[F.pred_max]==null?'–':r[F.pred_max].toFixed(1))+'</td><td><span class="chip t'+r[F.tier]+'">'+r[F.p_action]+'%</span></td></tr>').join("")+
      '</tbody></table></div><p class="note">Tap a gauge to open its calendar.</p>';
     el.querySelectorAll("tr[data-st]").forEach(tr=>tr.onclick=()=>{state.st=tr.dataset.st;document.getElementById("stSel").value=state.st;save();render()});
@@ -327,18 +327,18 @@ function detail(){
     if(r[F.pred_max]==null){el.innerHTML='<h2>'+fmtDate(i)+'</h2><p class="note">'+s.name+': no high tide on this calendar day. The tide here is mostly once a day, and today its high falls just before midnight on one side and just after midnight on the other, so it is counted on those days.</p>'+dayCurve(s,i);return}
     const tg=s.pred_only?ST[s.tie]:null;
     const dayHigh=r[F.day_high]!=null && r[F.day_high_time]!=r[F.pred_time];
-    el.innerHTML='<h2>'+fmtDate(i)+'</h2><p class="note" style="margin:4px 0 8px">'+s.name+' · <span class="chip t'+r[F.tier]+'">'+lab+'</span>'+(mt?' · '+mt:'')+'</p>'+
+    el.innerHTML='<h2>'+fmtDate(i)+'</h2><p class="note" style="margin:4px 0 8px">'+s.name+' | <span class="chip t'+r[F.tier]+'">'+lab+'</span>'+(mt?' | '+mt:'')+'</p>'+
      '<div class="big">'+r[F.p_action]+'%</div>'+(s.pred_only?
        '<div class="note"><b>Predicted only</b> (no sensor here). Chance that the tie gauge, <a href="#" data-go="'+s.tie+'">'+tg.name+'</a>, reaches '+lvlName(tg)+' ('+tg.action.toFixed(1)+' ft MLLW there) on this tide. Its high tides average '+Math.round(s.ratio*100)+'% of the height above MLLW at '+tg.name+' and come '+lagTxt(s.lag)+'.</div>'
-      :'<div class="note">chance water reaches '+lvlName(s)+' ('+s.action.toFixed(1)+' ft'+(s.local?(s.nws_action?'; NWS action is '+s.nws_action.toFixed(1)+' ft':'; NWS lists no action level here'):'')+') · '+r[F.p_minor]+'% chance of minor flooding ('+s.minor.toFixed(1)+' ft)</div>'+gauge(s,r))+
+      :'<div class="note">chance water reaches '+lvlName(s)+' ('+s.action.toFixed(1)+' ft'+(s.local?(s.nws_action?'; NWS action is '+s.nws_action.toFixed(1)+' ft':'; NWS lists no action level here'):'')+') | '+r[F.p_minor]+'% chance of minor flooding ('+s.minor.toFixed(1)+' ft)</div>'+gauge(s,r))+
      dayCurve(s,i)+
      '<dl><dt>Highest tide</dt><dd>'+r[F.pred_max].toFixed(2)+' ft at '+t12(r[F.pred_time])+'</dd>'+
      (dayHigh?'<dt>Best daylight tide</dt><dd>'+r[F.day_high].toFixed(2)+' ft at '+t12(r[F.day_high_time])+'</dd>':'')+
      (s.pred_only?'<dt>Tied to</dt><dd>'+tg.name+' (NOAA '+tg.nos+')</dd>':'<dt>Running above prediction</dt><dd>+'+s.offset.toFixed(2)+' ft (2024–26 average)</dd>')+
      '<dt>Daylight</dt><dd>'+t12(r[F.sunrise])+' – '+t12(r[F.sunset])+'</dd>'+
      '<dt>King tide here</dt><dd>predicted ≥ '+s.king_ft.toFixed(2)+' ft</dd><dt>Amplified here</dt><dd>'+s.amp_ft.toFixed(2)+' ft up to '+s.king_ft.toFixed(2)+' ft</dd></dl>'+
-     (r[F.tier]>0||r[F.best_window]?'<p style="margin:8px 0 0"><a class="btn" target="_blank" rel="noopener" href="'+gcalDay(s,i)+'">Add this day to Google Calendar</a></p>':'')+
-     '<p class="note">Map from about an hour before to an hour after the high tide. <a href="'+s.tw+'" target="_blank" rel="noopener">NWS water level forecast for '+(s.pred_only?tg.name:s.name)+'</a> · <a href="https://tidesandcurrents.noaa.gov/'+(s.pred_only?'noaatidepredictions.html?id=':'stationhome.html?id=')+s.nos+'" target="_blank" rel="noopener">NOAA '+s.nos+'</a></p>';
+     (r[F.tier]>0||r[F.best_window]?'<p style="margin:8px 0 0"><a class="btn" target="_blank" rel="noopener" href="'+gcalDay(s,i)+'">Add This Day to Google Calendar</a></p>':'')+
+     '<p class="note">Map from about an hour before to an hour after the high tide. <a href="'+s.tw+'" target="_blank" rel="noopener">NWS water level forecast for '+(s.pred_only?tg.name:s.name)+'</a> | <a href="https://tidesandcurrents.noaa.gov/'+(s.pred_only?'noaatidepredictions.html?id=':'stationhome.html?id=')+s.nos+'" target="_blank" rel="noopener">NOAA '+s.nos+'</a></p>';
     el.querySelectorAll("[data-go]").forEach(a=>a.onclick=e=>{e.preventDefault();state.st=a.dataset.go;document.getElementById("stSel").value=state.st;save();render()});
   }
 }
@@ -381,14 +381,14 @@ function dayCurve(s,i){ // NOAA-style daily curve with high/low labels
   const x=m=>L+m/1440*(W-L-Rr), y=h=>T+(b-h)/(b-a)*(H-T-B); const r=rec(id,i);
   const hm=t=>{const [p,q]=t.split(":").map(Number);return p*60+q}; const sr=hm(r[F.sunrise]), ss=hm(r[F.sunset]);
   let d=""; for(let k=0;k<=96;k++){const m=k*15; d+=(k?"L":"M")+x(m).toFixed(1)+","+y(tideAt(id,i*1440+m)).toFixed(1)}
-  let out='<h4>Predicted tide this day</h4><svg viewBox="0 0 '+W+' '+H+'" width="100%" role="img" aria-label="Predicted tide curve for the day">'+
+  let out='<h4>Predicted Tide This Day</h4><svg viewBox="0 0 '+W+' '+H+'" width="100%" role="img" aria-label="Predicted tide curve for the day">'+
     '<rect x="'+L+'" y="'+T+'" width="'+(x(sr)-L)+'" height="'+(H-T-B)+'" fill="var(--chip)"/><rect x="'+x(ss)+'" y="'+T+'" width="'+(W-Rr-x(ss))+'" height="'+(H-T-B)+'" fill="var(--chip)"/>'+
     '<line x1="'+L+'" x2="'+(W-Rr)+'" y1="'+y(s.king_ft)+'" y2="'+y(s.king_ft)+'" stroke="var(--king)" stroke-dasharray="4 3"/><text x="'+(L+2)+'" y="'+(y(s.king_ft)-3)+'" font-size="9" text-anchor="start">King '+s.king_ft.toFixed(2)+'</text>'+
     '<line x1="'+L+'" x2="'+(W-Rr)+'" y1="'+y(s.amp_ft)+'" y2="'+y(s.amp_ft)+'" stroke="var(--amp)" stroke-dasharray="4 3"/>'+
     '<path d="'+d+'L'+x(1440)+','+(H-B)+'L'+x(0)+','+(H-B)+'Z" fill="var(--watch)" stroke="none"/><path d="'+d+'" fill="none" stroke="var(--navy)" stroke-width="2"/>';
   const e=EV[id]; for(let k=0;k<e.length;k+=2){const m=e[k]-i*1440; if(m<0||m>=1440)continue; const h=e[k+1]/100; const up=tideAt(id,e[k]-30)<h; const hh=Math.floor(m/60),mm=m%60;
     const xx=Math.min(Math.max(x(m),L+22),W-Rr-22);
-    out+='<circle cx="'+x(m)+'" cy="'+y(h)+'" r="2.5" fill="var(--navy)"/><text x="'+xx+'" y="'+(up?y(h)-5:y(h)+11)+'" font-size="9.5" text-anchor="middle" style="fill:var(--ink)">'+h.toFixed(1)+' ft · '+t12(String(hh).padStart(2,"0")+":"+String(mm).padStart(2,"0")).replace(" ","")+'</text>'}
+    out+='<circle cx="'+x(m)+'" cy="'+y(h)+'" r="2.5" fill="var(--navy)"/><text x="'+xx+'" y="'+(up?y(h)-5:y(h)+11)+'" font-size="9.5" text-anchor="middle" style="fill:var(--ink)">'+h.toFixed(1)+' ft | '+t12(String(hh).padStart(2,"0")+":"+String(mm).padStart(2,"0")).replace(" ","")+'</text>'}
   out+=[0,6,12,18,24].map(hh=>'<text x="'+x(hh*60)+'" y="'+(H-5)+'" font-size="9" text-anchor="'+(hh==0?"start":hh==24?"end":"middle")+'">'+(hh==0||hh==24?"12am":hh==12?"noon":hh>12?(hh-12)+"pm":hh+"am")+'</text>').join("");
   return out+'</svg>';
 }

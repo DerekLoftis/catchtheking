@@ -83,12 +83,11 @@ def page(title, body, depth):
 <header><a href="{up}"><img src="{up}assets/CTK2027_king_cutout.png" alt="Catch the King"></a></header>
 {body}
 <footer>
-<p>Catch the King is a community science king tide flood mapping effort led by Wetlands Watch and the Virginia Institute of Marine Science (VIMS) Center for Coastal Resources Management, with local media and community partners.
-Tide predictions come from NOAA CO-OPS. The chances shown on each calendar are estimates from past water levels and are not a flood forecast; check
+<p>Catch the King is run by <a href="https://wetlandswatch.org/">Wetlands Watch</a> and the <a href="https://www.vims.edu/kingtide/">Virginia Institute of Marine Science (VIMS) Center for Coastal Resources Management (CCRM)</a> in collaboration with our invaluable community partners:</p>
+<img src="{up}assets/CTK2027_community_partners_logos.png" alt="Catch the King community partners">
+<p>Tide predictions come from NOAA CO-OPS. The chances shown on each calendar are estimates from past water levels and are not a flood forecast; check
 <a href="https://tidesandcurrents.noaa.gov/high-tide-flooding/monthly-outlook.html">NOAA's Monthly High Tide Flooding Outlook</a>, your National Weather Service water level forecast, or
 <a href="https://cmap22.vims.edu/SCHISM/TidewatchViewer.html">VIMS Tidewatch</a> before you go.</p>
-<p><a href="https://www.vims.edu/kingtide/">VIMS | Catch the King</a> · <a href="https://wetlandswatch.org/catchtheking">Wetlands Watch | Catch the King</a></p>
-<img src="{up}assets/CTK2027_community_partners_logos.png" alt="Catch the King community partners">
 </footer>
 </main></body></html>
 """
@@ -109,28 +108,28 @@ def build():
             if c.get("live"):
                 b.append(
                     f'<div class="card"><h3>{html.escape(c["name"])}</h3><p>{html.escape(c["blurb"])}</p>'
-                    f'<div class="btns"><a class="btn primary" href="{d}">Open live scorecard</a>'
-                    f'<a class="btn" href="{c["year"]}/{c["scores"]}">Scores (csv)</a></div></div>')
+                    f'<div class="btns"><a class="btn primary" href="{d}">Open Live Scorecard</a>'
+                    f'<a class="btn" href="{c["year"]}/{c["scores"]}">Scores (CSV)</a></div></div>')
                 continue
             n = len(gauges(c["year"], c["state"]))
             b.append(
                 f'<div class="card"><h3>{html.escape(c["name"])}</h3><p>{html.escape(c["blurb"])}</p>'
-                f'<div class="btns"><a class="btn primary" href="{d}">Open calendar</a>'
-                f'<a class="btn" href="subscribe/#{y}-{c["state"]}">Subscribe ({n} feeds)</a>'
+                f'<div class="btns"><a class="btn primary" href="{d}">Open Calendar</a>'
+                f'<a class="btn" href="subscribe/#{y}-{c["state"]}">Subscribe ({n} Feeds)</a>'
                 f'<a class="btn" href="{d}{c["pdf"]}">Print PDF</a>'
-                f'<a class="btn" href="{d}{c["xlsx"]}">Data (xlsx)</a></div></div>')
+                f'<a class="btn" href="{d}{c["xlsx"]}">Data (XLSX)</a></div></div>')
         b.append("</div>")
-    b.append('<h2>Add the high tides to your calendar</h2>'
+    b.append('<h2>Add the High Tides to Your Calendar</h2>'
              '<p>Every tide gauge has its own calendar feed. Subscribe once and your phone or computer picks up any updates automatically. '
-             '<a href="subscribe/">Pick your gauge and calendar app</a>.</p>')
+             '<a href="subscribe/">Pick Your Gauge and Calendar App</a>.</p>')
     (ROOT / "index.html").write_text(page("Catch the King Tidal Flooding Calendars", "\n".join(b), 0), encoding="utf-8")
 
     # Subscribe page
-    s = ["<h1>Subscribe to the high tide calendars</h1>",
+    s = ["<h1>Subscribe to the High Tide Calendars</h1>",
          '<p class="lede">Pick the tide gauge nearest the place you want to map. Each feed lists that gauge\'s shaded high tides for the year '
          "(time, predicted height and the chance of reaching the flood level), plus the month's highest tides. "
          "Subscribing keeps your calendar in step if we post a correction.</p>",
-         "<h2>How to subscribe</h2>",
+         "<h2>How to Subscribe</h2>",
          "<h3>Google Calendar</h3><ol>"
          "<li>Click <b>Google</b> next to your gauge below while signed in to Google on a computer.</li>"
          "<li>Google asks whether to add the calendar. Click <b>Add</b>.</li>"
@@ -143,8 +142,8 @@ def build():
     for y in years:
         for c in [c for c in cfg if c["year"] == y and not c.get("live")]:
             s.append(f'<h2 id="{y}-{c["state"]}">{html.escape(c["name"])} {y}</h2>'
-                     f'<p class="note"><a href="../{y}/{c["state"]}/">Open the {html.escape(c["name"])} calendar</a></p>'
-                     '<div class="wrap"><table><thead><tr><th>Tide gauge</th><th>Events</th><th>Subscribe</th><th>Copy link</th></tr></thead><tbody>')
+                     f'<p class="note"><a href="../{y}/{c["state"]}/">Open the {html.escape(c["name"])} Calendar</a></p>'
+                     '<div class="wrap"><table><thead><tr><th>Tide Gauge</th><th>Events</th><th>Subscribe</th><th>Copy Link</th></tr></thead><tbody>')
             for g in gauges(y, c["state"]):
                 s.append(f'<tr><td>{html.escape(g["name"])}</td><td>{g["events"]}</td>'
                          f'<td class="links"><a href="{g["google"]}" target="_blank" rel="noopener">Google</a>'
@@ -153,7 +152,7 @@ def build():
                          f'<td><code>{html.escape(g["url"])}</code></td></tr>')
             s.append("</tbody></table></div>")
     (ROOT / "subscribe").mkdir(exist_ok=True)
-    (ROOT / "subscribe" / "index.html").write_text(page("Subscribe to high tide calendars", "\n".join(s), 1), encoding="utf-8")
+    (ROOT / "subscribe" / "index.html").write_text(page("Subscribe to High Tide Calendars", "\n".join(s), 1), encoding="utf-8")
     print("wrote index.html and subscribe/index.html")
 
 
