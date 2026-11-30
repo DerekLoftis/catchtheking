@@ -30,7 +30,7 @@ Kings Point KPTN6, Montauk MTKN6, Turkey Point TKPN6 (no NWS levels), Bridgeport
 Left out: Reedy Point (no data since Feb 2026, 3 km from Delaware City), Bergen Point (no data in 2026), Brandywine Shoal (mid-bay, no NWS point),
 Coxsackie (record starts 2025, too short for the 3-year offset), Bridesburg (5 km from Philadelphia).
 
-Flood level: NWS action level at Kings Point (9.5) and Ocean City Inlet (3.5). NWS lists no action level at the others (The Battery's 7.0 = minor
+Flood level: NWS action level at Kings Point (9.5) and Ocean City Inlet (3.5). NWS minor (Derek 2026-11-30) where the Sewells-matched level came out higher: Sandy Hook 6.7, Atlantic City 6.0, Cape May 6.7, Marcus Hook 7.7, Burlington 9.3, Bridgeport 8.7, Lewes 6.0 ft. NWS lists no action level at the others (The Battery's 7.0 = minor
 sits above every predicted tide), so they use a local level matched to Sewells Point's King-day frequency, as the VA and MD calendars do
 (freqmatch.py, 0.1 ft): Battery 6.6, Sandy Hook 6.9, Atlantic City 6.2, Cape May 7.2, Ship John Shoal 8.0, Marcus Hook 7.8, Philadelphia 8.2,
 Burlington 9.4, Newbold 10.0, Bridgeport 9.0, New Haven 8.3, New London 4.2, Montauk 3.7, Turkey Point 5.6, Lewes 6.2, Delaware City 7.5 ft MLLW.

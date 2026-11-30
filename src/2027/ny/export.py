@@ -1,6 +1,6 @@
 import pandas as pd,numpy as np,json,sys,os
 S=sys.argv[1]; OUT=sys.argv[2]; os.makedirs(OUT,exist_ok=True)
-sys.path.insert(0,os.path.dirname(os.path.abspath(__file__))); from cfg import LOCAL_LEVEL as LOCAL, ABBR, NAME, STATE   # gauges on a local flood level
+sys.path.insert(0,os.path.dirname(os.path.abspath(__file__))); from cfg import LOCAL_LEVEL as LOCAL, ABBR, NAME, STATE, MINOR_USED   # gauges on a local flood level
 t=pd.read_pickle(f"{S}/data/cal2027.pkl"); mn=pd.read_pickle(f"{S}/data/moon2027.pkl"); m=json.load(open(f"{S}/data/meta.json"))
 sys.path.insert(0,os.path.dirname(os.path.abspath(__file__))); from stations import REG
 SUBT=json.load(open(f"{S}/data/subties.json"))["kept"]
@@ -29,7 +29,7 @@ def sdict(k,v):
     g=v.get("tie",k)
     return dict(id=k,name=v["short"],region=v["region"],lat=v["lat"],lon=v["lon"],nos=v["nos"],nwps=v["lid"],
       king_ft=float(round(KING[k],2)),amp_ft=float(round(AMPH[k],2)),action=float(TH.action[g]),nws_action=v["cats"]["action"] or None,tz=v["tz"],
-      tw="https://water.noaa.gov/gauges/"+v["lid"].lower(),local=g in LOCAL,minor=v["cats"]["minor"],minor_est=bool(m[g].get("minor_est")),moderate=v["cats"]["moderate"],
+      tw="https://water.noaa.gov/gauges/"+v["lid"].lower(),local=g in LOCAL,minor=v["cats"]["minor"],minor_est=bool(m[g].get("minor_est")),minor_used=g in MINOR_USED,moderate=v["cats"]["moderate"],
       offset=round(float(t[t.st==k].offset.iloc[0]),2),pred_only=bool(v.get("pred_only")),tie=v.get("tie"),
       tie_name=m[g]["short"] if v.get("tie") else None, a=SUBT[k]["a"] if k in SUBT else None, b=SUBT[k]["b"] if k in SUBT else None,
       lag=SUBT[k]["lag_min"] if k in SUBT else None, rmse=SUBT[k]["rmse"] if k in SUBT else None, ratio=SUBT[k]["ratio_mean_high"] if k in SUBT else None)

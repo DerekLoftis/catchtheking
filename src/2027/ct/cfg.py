@@ -85,8 +85,11 @@ LON0,LON1,LAT0,LAT1=C["BBOX"]
 # Sewells-matched frequency (freqmatch.py, 2026-11-30), rounded to 0.1 ft. NWS lists no action level at any of these except The Battery,
 # where action (7.0 = minor) sits above every 2019-2027 predicted high once the offset is added (0 King days a year). Lewes and Delaware City
 # match the Maryland 2027 calendar. Kings Point (action 9.5) and Ocean City Inlet (action 3.5) use the NWS action level.
-LOCAL_LEVEL={"BATT":6.6,"SDHK":6.9,"ACYN":6.2,"CMAY":7.2,"SHJS":8.0,"MRCH":7.8,"PHIL":8.2,"BURL":9.4,"NWBD":10.0,
-             "BRGP":9.0,"NHVN":8.3,"NLON":4.2,"MTK":3.7,"TKPT":5.6,"LEWE":6.2,"DELC":7.5}
+LOCAL_LEVEL={"BATT":6.6,"SDHK":6.7,"ACYN":6.0,"CMAY":6.7,"SHJS":8.0,"MRCH":7.7,"PHIL":8.2,"BURL":9.3,"NWBD":10.0,
+             "BRGP":8.7,"NHVN":8.3,"NLON":4.2,"MTK":3.7,"TKPT":5.6,"LEWE":6.0,"DELC":7.5}
+# Derek 2026-11-30: where the Sewells-matched level came out above the NWS minor flood level, use NWS minor instead
+# (Sandy Hook 6.9->6.7, Atlantic City 6.2->6.0, Cape May 7.2->6.7, Marcus Hook 7.8->7.7, Burlington 9.4->9.3, Bridgeport 9.0->8.7, Lewes 6.2->6.0).
+MINOR_USED={"SDHK","ACYN","CMAY","MRCH","BURL","BRGP","LEWE"}
 
 # Hand-picked ties (subties.py otherwise picks by fit scatter + distance): Haverstraw's predicted highs track Kings Point, The Battery and
 # Turkey Point about equally loosely (0.23-0.25 ft); it sits on the lower Hudson, which NOAA references to The Battery.

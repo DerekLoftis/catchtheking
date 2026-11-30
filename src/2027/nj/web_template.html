@@ -302,7 +302,7 @@ function gauge(s,r){ // horizontal scale: 0..moderate+0.5
    '<rect x="12" y="26" width="'+(W-24)+'" height="8" rx="2" fill="var(--chip)"/>'+
    '<rect x="12" y="26" width="'+(x(r[F.pred_max])-12)+'" height="8" rx="2" fill="var(--amp)"/>'+
    '<rect x="'+x(r[F.pred_max])+'" y="26" width="'+(x(exp)-x(r[F.pred_max]))+'" height="8" fill="var(--king)"/>'+
-   [[s.local?"local":"action",s.action,"var(--sun)"],["minor",s.minor,"var(--flood)"]].map(([l,v,c])=>{const lft=(l=="minor")==(s.minor<s.action); return '<line x1="'+x(v)+'" x2="'+x(v)+'" y1="18" y2="42" stroke="'+c+'" stroke-width="2"/><text x="'+(lft?x(v)-3:x(v)+3)+'" y="14" font-size="10" text-anchor="'+(lft?"end":"start")+'">'+l+' '+v.toFixed(1)+'</text>'}).join("")+
+   (s.minor_used?[["minor",s.minor,"var(--flood)"]]:[[s.local?"local":"action",s.action,"var(--sun)"],["minor",s.minor,"var(--flood)"]]).map(([l,v,c])=>{const lft=(l=="minor")==(s.minor<s.action); return '<line x1="'+x(v)+'" x2="'+x(v)+'" y1="18" y2="42" stroke="'+c+'" stroke-width="2"/><text x="'+(lft?x(v)-3:x(v)+3)+'" y="14" font-size="10" text-anchor="'+(lft?"end":"start")+'">'+l+' '+v.toFixed(1)+'</text>'}).join("")+
    '<text x="12" y="56" font-size="10">0 ft MLLW</text><text x="'+x(exp)+'" y="56" font-size="10" text-anchor="middle">likely '+exp.toFixed(1)+'</text></svg>';
 }
 function fmtDate(i){return days[i].toLocaleDateString("en-US",{weekday:"long",month:"long",day:"numeric",timeZone:"UTC"})}
@@ -366,7 +366,7 @@ function drawMap(){
 }
 const EV=/*EVENTS*/null;
 function lagTxt(lg){lg=Math.round(lg||0); return Math.abs(lg)<5?'at the same time':(Math.abs(lg)>=60?Math.floor(Math.abs(lg)/60)+' h '+String(Math.abs(lg)%60).padStart(2,'0')+' min':Math.abs(lg)+' min')+(lg>0?' later':' earlier')}
-function lvlName(s){return s.local?"the local flood level":"NWS action level"}
+function lvlName(s){return s.minor_used?"NWS minor flood level":s.local?"the local flood level":"NWS action level"}
 function tideAt(id,t){ // cosine interpolation between high/low events; t = minutes since Jan 1
   const e=EV[id]; let lo=0,hi=e.length/2-1; if(t<=e[0])return e[1]/100; if(t>=e[hi*2])return e[hi*2+1]/100;
   while(hi-lo>1){const m=(lo+hi)>>1; if(e[m*2]<=t)lo=m; else hi=m}
@@ -408,7 +408,7 @@ function chrome(){
   document.getElementById("brand").innerHTML='<img class="king" src="'+A.logos.king+'" alt="Catch the King king mapping flooding with a phone"><span class="logobg"><img class="vims" src="'+A.logos.vims+'" alt="William &amp; Mary Virginia Institute of Marine Science, Center for Coastal Resources Management"></span>';
   const cnt=id=>{let k=0,a=0; D.data[id].forEach(r=>{if(r[F.tier]==2)k++; else if(r[F.tier]==1)a++}); return [k,a]};
   document.getElementById("gtab").innerHTML='<thead><tr><th>Gauge</th><th>Region</th><th>NWS action</th><th>Flood level used</th><th>King tide ≥</th><th>Amplified ≥</th><th>Running above prediction</th><th>2027 King days</th><th>2027 Amplified days</th><th>Forecast</th></tr></thead><tbody>'+
-    GA.map(s=>{const [k,a]=cnt(s.id); return '<tr data-st="'+s.id+'"><td>'+s.name+'</td><td>'+s.region+'</td><td>'+(s.nws_action?s.nws_action.toFixed(2):'none listed')+'</td><td>'+s.action.toFixed(1)+(s.local?' (local)':'')+'</td><td>'+s.king_ft.toFixed(2)+'</td><td>'+s.amp_ft.toFixed(2)+'</td><td>+'+s.offset.toFixed(2)+'</td><td>'+k+'</td><td>'+a+'</td><td><a href="'+s.tw+'" target="_blank" rel="noopener">NWS</a></td></tr>'}).join("")+'</tbody>';
+    GA.map(s=>{const [k,a]=cnt(s.id); return '<tr data-st="'+s.id+'"><td>'+s.name+'</td><td>'+s.region+'</td><td>'+(s.nws_action?s.nws_action.toFixed(2):'none listed')+'</td><td>'+s.action.toFixed(1)+(s.minor_used?' (NWS minor)':s.local?' (local)':'')+'</td><td>'+s.king_ft.toFixed(2)+'</td><td>'+s.amp_ft.toFixed(2)+'</td><td>+'+s.offset.toFixed(2)+'</td><td>'+k+'</td><td>'+a+'</td><td><a href="'+s.tw+'" target="_blank" rel="noopener">NWS</a></td></tr>'}).join("")+'</tbody>';
   document.getElementById("ptab").innerHTML='<thead><tr><th>Station</th><th>Region</th><th>NOAA id</th><th>Tied to gauge</th><th>Fit scatter (ft)</th><th>High tide vs gauge</th><th>King tide ≥</th><th>Amplified ≥</th><th>2027 King days</th><th>2027 Amplified days</th></tr></thead><tbody>'+
     D.stations.filter(s=>s.pred_only).map(s=>{const [k,a]=cnt(s.id); const lg=Math.round(s.lag||0); return '<tr data-st="'+s.id+'"><td>◇ '+s.name+'</td><td>'+s.region+'</td><td><a href="https://tidesandcurrents.noaa.gov/noaatidepredictions.html?id='+s.nos+'" target="_blank" rel="noopener">'+s.nos+'</a></td><td>'+ST[s.tie].name+'</td><td>±'+s.rmse.toFixed(2)+'</td><td>'+lagTxt(lg)+'</td><td>'+s.king_ft.toFixed(2)+'</td><td>'+s.amp_ft.toFixed(2)+'</td><td>'+k+'</td><td>'+a+'</td></tr>'}).join("")+'</tbody>';
   document.querySelectorAll("#gtab tr[data-st],#ptab tr[data-st]").forEach(tr=>tr.onclick=e=>{if(e.target.closest("a"))return;state.st=tr.dataset.st;document.getElementById("stSel").value=state.st;save();render();window.scrollTo({top:0,behavior:"smooth"})});
