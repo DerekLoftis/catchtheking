@@ -10,6 +10,7 @@ It is published with GitHub Pages at **https://derekloftis.github.io/catchthekin
 | Virginia 2027 interactive calendar, print PDF, data workbook, 12 `.ics` feeds | `2027/va/` |
 | Maryland 2027 (12 gauges incl. DC, Dahlgren, Lewes, Delaware City) | `2027/md/` |
 | Georgia 2027 (Skidaway Island, 5 stations + Fort Pulaski) | `2027/ga/` |
+| Georgia coast 2027 (Tybee to St. Marys: 3 NOAA gauges + 7 prediction-only stations) | `2027/ga-coast/` |
 | Florida 2027 (23 gauges in 8 regions, plus 11 predicted-only NOAA tide stations) | `2027/fl/` |
 | Virginia and North Carolina 2026, graded live every day (original and dynamic calendars) | `2026/va/`, `2026/nc/` |
 

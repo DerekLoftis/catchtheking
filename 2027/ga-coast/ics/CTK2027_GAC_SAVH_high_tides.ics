@@ -1,0 +1,854 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//VIMS CCRM//Georgia Coast Tidal Flooding Calendar 2027//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:2027 high tides (GA coast) - Savannah, downtown
+X-WR-TIMEZONE:America/New_York
+REFRESH-INTERVAL;VALUE=DURATION:P7D
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:ctk2027-gac-SAVH-20270122@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270122T072300
+DTEND;TZID=America/New_York:20270122T092300
+SUMMARY:Highest tides of the month near Savannah\, downtown (predicted on
+ ly) (17% chance of flooding)
+DESCRIPTION:Predicted high tide 9.38 ft MLLW at 8:23 AM at NOAA tide pred
+ iction station Bull Street\, Savannah River (8670681). PREDICTED ONLY: t
+ here is no NOAA water level sensor here\, so the chance uses water measu
+ red at Fort Pulaski\, which has been running about 0.60 ft above predict
+ ions. Flood level used 10.5 ft MLLW (no NWS level here\; carried from Fo
+ rt Pulaski\, Tybee Island). Check the National Weather Service water lev
+ el forecast for Fort Pulaski\, Tybee Island before you go: https://water
+ .noaa.gov/gauges/fpkg1 . Map flooding with the Sea Level Rise app for Ca
+ tch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-gac-SAVH-20270123@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270123T081500
+DTEND;TZID=America/New_York:20270123T101500
+SUMMARY:Highest tides of the month near Savannah\, downtown (predicted on
+ ly) (19% chance of flooding)
+DESCRIPTION:Predicted high tide 9.42 ft MLLW at 9:15 AM at NOAA tide pred
+ iction station Bull Street\, Savannah River (8670681). PREDICTED ONLY: t
+ here is no NOAA water level sensor here\, so the chance uses water measu
+ red at Fort Pulaski\, which has been running about 0.60 ft above predict
+ ions. Flood level used 10.5 ft MLLW (no NWS level here\; carried from Fo
+ rt Pulaski\, Tybee Island). Check the National Weather Service water lev
+ el forecast for Fort Pulaski\, Tybee Island before you go: https://water
+ .noaa.gov/gauges/fpkg1 . Map flooding with the Sea Level Rise app for Ca
+ tch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-gac-SAVH-20270124@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270124T090500
+DTEND;TZID=America/New_York:20270124T110500
+SUMMARY:Highest tides of the month near Savannah\, downtown (predicted on
+ ly) (9% chance of flooding)
+DESCRIPTION:Predicted high tide 9.21 ft MLLW at 10:05 AM at NOAA tide pre
+ diction station Bull Street\, Savannah River (8670681). PREDICTED ONLY: 
+ there is no NOAA water level sensor here\, so the chance uses water meas
+ ured at Fort Pulaski\, which has been running about 0.60 ft above predic
+ tions. Flood level used 10.5 ft MLLW (no NWS level here\; carried from F
+ ort Pulaski\, Tybee Island). Check the National Weather Service water le
+ vel forecast for Fort Pulaski\, Tybee Island before you go: https://wate
+ r.noaa.gov/gauges/fpkg1 . Map flooding with the Sea Level Rise app for C
+ atch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-gac-SAVH-20270220@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270220T070700
+DTEND;TZID=America/New_York:20270220T090700
+SUMMARY:Highest tides of the month near Savannah\, downtown (predicted on
+ ly) (7% chance of flooding)
+DESCRIPTION:Predicted high tide 9.17 ft MLLW at 8:07 AM at NOAA tide pred
+ iction station Bull Street\, Savannah River (8670681). PREDICTED ONLY: t
+ here is no NOAA water level sensor here\, so the chance uses water measu
+ red at Fort Pulaski\, which has been running about 0.60 ft above predict
+ ions. Flood level used 10.5 ft MLLW (no NWS level here\; carried from Fo
+ rt Pulaski\, Tybee Island). Check the National Weather Service water lev
+ el forecast for Fort Pulaski\, Tybee Island before you go: https://water
+ .noaa.gov/gauges/fpkg1 . Map flooding with the Sea Level Rise app for Ca
+ tch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-gac-SAVH-20270221@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270221T075500
+DTEND;TZID=America/New_York:20270221T095500
+SUMMARY:Highest tides of the month near Savannah\, downtown (predicted on
+ ly) (8% chance of flooding)
+DESCRIPTION:Predicted high tide 9.19 ft MLLW at 8:55 AM at NOAA tide pred
+ iction station Bull Street\, Savannah River (8670681). PREDICTED ONLY: t
+ here is no NOAA water level sensor here\, so the chance uses water measu
+ red at Fort Pulaski\, which has been running about 0.60 ft above predict
+ ions. Flood level used 10.5 ft MLLW (no NWS level here\; carried from Fo
+ rt Pulaski\, Tybee Island). Check the National Weather Service water lev
+ el forecast for Fort Pulaski\, Tybee Island before you go: https://water
+ .noaa.gov/gauges/fpkg1 . Map flooding with the Sea Level Rise app for Ca
+ tch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-gac-SAVH-20270222@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270222T084200
+DTEND;TZID=America/New_York:20270222T104200
+SUMMARY:Highest tides of the month near Savannah\, downtown (predicted on
+ ly) (3% chance of flooding)
+DESCRIPTION:Predicted high tide 8.97 ft MLLW at 9:42 AM at NOAA tide pred
+ iction station Bull Street\, Savannah River (8670681). PREDICTED ONLY: t
+ here is no NOAA water level sensor here\, so the chance uses water measu
+ red at Fort Pulaski\, which has been running about 0.60 ft above predict
+ ions. Flood level used 10.5 ft MLLW (no NWS level here\; carried from Fo
+ rt Pulaski\, Tybee Island). Check the National Weather Service water lev
+ el forecast for Fort Pulaski\, Tybee Island before you go: https://water
+ .noaa.gov/gauges/fpkg1 . Map flooding with the Sea Level Rise app for Ca
+ tch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-gac-SAVH-20270321@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270321T201500
+DTEND;TZID=America/New_York:20270321T221500
+SUMMARY:Highest tides of the month near Savannah\, downtown (predicted on
+ ly) (6% chance of flooding)
+DESCRIPTION:Predicted high tide 9.12 ft MLLW at 9:15 PM at NOAA tide pred
+ iction station Bull Street\, Savannah River (8670681). PREDICTED ONLY: t
+ here is no NOAA water level sensor here\, so the chance uses water measu
+ red at Fort Pulaski\, which has been running about 0.60 ft above predict
+ ions. Flood level used 10.5 ft MLLW (no NWS level here\; carried from Fo
+ rt Pulaski\, Tybee Island). Check the National Weather Service water lev
+ el forecast for Fort Pulaski\, Tybee Island before you go: https://water
+ .noaa.gov/gauges/fpkg1 . Map flooding with the Sea Level Rise app for Ca
+ tch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-gac-SAVH-20270322@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270322T210000
+DTEND;TZID=America/New_York:20270322T230000
+SUMMARY:Highest tides of the month near Savannah\, downtown (predicted on
+ ly) (12% chance of flooding)
+DESCRIPTION:Predicted high tide 9.30 ft MLLW at 10:00 PM at NOAA tide pre
+ diction station Bull Street\, Savannah River (8670681). PREDICTED ONLY: 
+ there is no NOAA water level sensor here\, so the chance uses water meas
+ ured at Fort Pulaski\, which has been running about 0.60 ft above predic
+ tions. Flood level used 10.5 ft MLLW (no NWS level here\; carried from F
+ ort Pulaski\, Tybee Island). Check the National Weather Service water le
+ vel forecast for Fort Pulaski\, Tybee Island before you go: https://wate
+ r.noaa.gov/gauges/fpkg1 . Map flooding with the Sea Level Rise app for C
+ atch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-gac-SAVH-20270323@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270323T214300
+DTEND;TZID=America/New_York:20270323T234300
+SUMMARY:Highest tides of the month near Savannah\, downtown (predicted on
+ ly) (10% chance of flooding)
+DESCRIPTION:Predicted high tide 9.24 ft MLLW at 10:43 PM at NOAA tide pre
+ diction station Bull Street\, Savannah River (8670681). PREDICTED ONLY: 
+ there is no NOAA water level sensor here\, so the chance uses water meas
+ ured at Fort Pulaski\, which has been running about 0.60 ft above predic
+ tions. Flood level used 10.5 ft MLLW (no NWS level here\; carried from F
+ ort Pulaski\, Tybee Island). Check the National Weather Service water le
+ vel forecast for Fort Pulaski\, Tybee Island before you go: https://wate
+ r.noaa.gov/gauges/fpkg1 . Map flooding with the Sea Level Rise app for C
+ atch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-gac-SAVH-20270419@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270419T195200
+DTEND;TZID=America/New_York:20270419T215200
+SUMMARY:Highest tides of the month near Savannah\, downtown (predicted on
+ ly) (16% chance of flooding)
+DESCRIPTION:Predicted high tide 9.38 ft MLLW at 8:52 PM at NOAA tide pred
+ iction station Bull Street\, Savannah River (8670681). PREDICTED ONLY: t
+ here is no NOAA water level sensor here\, so the chance uses water measu
+ red at Fort Pulaski\, which has been running about 0.60 ft above predict
+ ions. Flood level used 10.5 ft MLLW (no NWS level here\; carried from Fo
+ rt Pulaski\, Tybee Island). Check the National Weather Service water lev
+ el forecast for Fort Pulaski\, Tybee Island before you go: https://water
+ .noaa.gov/gauges/fpkg1 . Map flooding with the Sea Level Rise app for Ca
+ tch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-gac-SAVH-20270420@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270420T203500
+DTEND;TZID=America/New_York:20270420T223500
+SUMMARY:Highest tides of the month near Savannah\, downtown (predicted on
+ ly) (20% chance of flooding)
+DESCRIPTION:Predicted high tide 9.45 ft MLLW at 9:35 PM at NOAA tide pred
+ iction station Bull Street\, Savannah River (8670681). PREDICTED ONLY: t
+ here is no NOAA water level sensor here\, so the chance uses water measu
+ red at Fort Pulaski\, which has been running about 0.60 ft above predict
+ ions. Flood level used 10.5 ft MLLW (no NWS level here\; carried from Fo
+ rt Pulaski\, Tybee Island). Check the National Weather Service water lev
+ el forecast for Fort Pulaski\, Tybee Island before you go: https://water
+ .noaa.gov/gauges/fpkg1 . Map flooding with the Sea Level Rise app for Ca
+ tch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-gac-SAVH-20270421@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270421T211600
+DTEND;TZID=America/New_York:20270421T231600
+SUMMARY:Highest tides of the month near Savannah\, downtown (predicted on
+ ly) (13% chance of flooding)
+DESCRIPTION:Predicted high tide 9.32 ft MLLW at 10:16 PM at NOAA tide pre
+ diction station Bull Street\, Savannah River (8670681). PREDICTED ONLY: 
+ there is no NOAA water level sensor here\, so the chance uses water meas
+ ured at Fort Pulaski\, which has been running about 0.60 ft above predic
+ tions. Flood level used 10.5 ft MLLW (no NWS level here\; carried from F
+ ort Pulaski\, Tybee Island). Check the National Weather Service water le
+ vel forecast for Fort Pulaski\, Tybee Island before you go: https://wate
+ r.noaa.gov/gauges/fpkg1 . Map flooding with the Sea Level Rise app for C
+ atch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-gac-SAVH-20270506@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270506T203800
+DTEND;TZID=America/New_York:20270506T223800
+SUMMARY:Highest tides of the month near Savannah\, downtown (predicted on
+ ly) (22% chance of flooding)
+DESCRIPTION:Predicted high tide 9.49 ft MLLW at 9:38 PM at NOAA tide pred
+ iction station Bull Street\, Savannah River (8670681). PREDICTED ONLY: t
+ here is no NOAA water level sensor here\, so the chance uses water measu
+ red at Fort Pulaski\, which has been running about 0.60 ft above predict
+ ions. Flood level used 10.5 ft MLLW (no NWS level here\; carried from Fo
+ rt Pulaski\, Tybee Island). Check the National Weather Service water lev
+ el forecast for Fort Pulaski\, Tybee Island before you go: https://water
+ .noaa.gov/gauges/fpkg1 . Map flooding with the Sea Level Rise app for Ca
+ tch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-gac-SAVH-20270507@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270507T212400
+DTEND;TZID=America/New_York:20270507T232400
+SUMMARY:Highest tides of the month near Savannah\, downtown (predicted on
+ ly) (25% chance of flooding)
+DESCRIPTION:Predicted high tide 9.55 ft MLLW at 10:24 PM at NOAA tide pre
+ diction station Bull Street\, Savannah River (8670681). PREDICTED ONLY: 
+ there is no NOAA water level sensor here\, so the chance uses water meas
+ ured at Fort Pulaski\, which has been running about 0.60 ft above predic
+ tions. Flood level used 10.5 ft MLLW (no NWS level here\; carried from F
+ ort Pulaski\, Tybee Island). Check the National Weather Service water le
+ vel forecast for Fort Pulaski\, Tybee Island before you go: https://wate
+ r.noaa.gov/gauges/fpkg1 . Map flooding with the Sea Level Rise app for C
+ atch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-gac-SAVH-20270508@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270508T221300
+DTEND;TZID=America/New_York:20270509T001300
+SUMMARY:Highest tides of the month near Savannah\, downtown (predicted on
+ ly) (19% chance of flooding)
+DESCRIPTION:Predicted high tide 9.43 ft MLLW at 11:13 PM at NOAA tide pre
+ diction station Bull Street\, Savannah River (8670681). PREDICTED ONLY: 
+ there is no NOAA water level sensor here\, so the chance uses water meas
+ ured at Fort Pulaski\, which has been running about 0.60 ft above predic
+ tions. Flood level used 10.5 ft MLLW (no NWS level here\; carried from F
+ ort Pulaski\, Tybee Island). Check the National Weather Service water le
+ vel forecast for Fort Pulaski\, Tybee Island before you go: https://wate
+ r.noaa.gov/gauges/fpkg1 . Map flooding with the Sea Level Rise app for C
+ atch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-gac-SAVH-20270604@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270604T201900
+DTEND;TZID=America/New_York:20270604T221900
+SUMMARY:Amplified tide near Savannah\, downtown (predicted only) (31% cha
+ nce of flooding)
+DESCRIPTION:Predicted high tide 9.62 ft MLLW at 9:19 PM at NOAA tide pred
+ iction station Bull Street\, Savannah River (8670681). PREDICTED ONLY: t
+ here is no NOAA water level sensor here\, so the chance uses water measu
+ red at Fort Pulaski\, which has been running about 0.60 ft above predict
+ ions. Flood level used 10.5 ft MLLW (no NWS level here\; carried from Fo
+ rt Pulaski\, Tybee Island). Check the National Weather Service water lev
+ el forecast for Fort Pulaski\, Tybee Island before you go: https://water
+ .noaa.gov/gauges/fpkg1 . Map flooding with the Sea Level Rise app for Ca
+ tch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-gac-SAVH-20270605@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270605T211100
+DTEND;TZID=America/New_York:20270605T231100
+SUMMARY:Amplified tide near Savannah\, downtown (predicted only) (37% cha
+ nce of flooding)
+DESCRIPTION:Predicted high tide 9.68 ft MLLW at 10:11 PM at NOAA tide pre
+ diction station Bull Street\, Savannah River (8670681). PREDICTED ONLY: 
+ there is no NOAA water level sensor here\, so the chance uses water meas
+ ured at Fort Pulaski\, which has been running about 0.60 ft above predic
+ tions. Flood level used 10.5 ft MLLW (no NWS level here\; carried from F
+ ort Pulaski\, Tybee Island). Check the National Weather Service water le
+ vel forecast for Fort Pulaski\, Tybee Island before you go: https://wate
+ r.noaa.gov/gauges/fpkg1 . Map flooding with the Sea Level Rise app for C
+ atch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-gac-SAVH-20270606@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270606T220500
+DTEND;TZID=America/New_York:20270607T000500
+SUMMARY:Highest tides of the month near Savannah\, downtown (predicted on
+ ly) (27% chance of flooding)
+DESCRIPTION:Predicted high tide 9.57 ft MLLW at 11:05 PM at NOAA tide pre
+ diction station Bull Street\, Savannah River (8670681). PREDICTED ONLY: 
+ there is no NOAA water level sensor here\, so the chance uses water meas
+ ured at Fort Pulaski\, which has been running about 0.60 ft above predic
+ tions. Flood level used 10.5 ft MLLW (no NWS level here\; carried from F
+ ort Pulaski\, Tybee Island). Check the National Weather Service water le
+ vel forecast for Fort Pulaski\, Tybee Island before you go: https://wate
+ r.noaa.gov/gauges/fpkg1 . Map flooding with the Sea Level Rise app for C
+ atch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-gac-SAVH-20270703@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270703T200300
+DTEND;TZID=America/New_York:20270703T220300
+SUMMARY:Amplified tide near Savannah\, downtown (predicted only) (34% cha
+ nce of flooding)
+DESCRIPTION:Predicted high tide 9.66 ft MLLW at 9:03 PM at NOAA tide pred
+ iction station Bull Street\, Savannah River (8670681). PREDICTED ONLY: t
+ here is no NOAA water level sensor here\, so the chance uses water measu
+ red at Fort Pulaski\, which has been running about 0.60 ft above predict
+ ions. Flood level used 10.5 ft MLLW (no NWS level here\; carried from Fo
+ rt Pulaski\, Tybee Island). Check the National Weather Service water lev
+ el forecast for Fort Pulaski\, Tybee Island before you go: https://water
+ .noaa.gov/gauges/fpkg1 . Map flooding with the Sea Level Rise app for Ca
+ tch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-gac-SAVH-20270704@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270704T205800
+DTEND;TZID=America/New_York:20270704T225800
+SUMMARY:Amplified tide near Savannah\, downtown (predicted only) (43% cha
+ nce of flooding)
+DESCRIPTION:Predicted high tide 9.76 ft MLLW at 9:58 PM at NOAA tide pred
+ iction station Bull Street\, Savannah River (8670681). PREDICTED ONLY: t
+ here is no NOAA water level sensor here\, so the chance uses water measu
+ red at Fort Pulaski\, which has been running about 0.60 ft above predict
+ ions. Flood level used 10.5 ft MLLW (no NWS level here\; carried from Fo
+ rt Pulaski\, Tybee Island). Check the National Weather Service water lev
+ el forecast for Fort Pulaski\, Tybee Island before you go: https://water
+ .noaa.gov/gauges/fpkg1 . Map flooding with the Sea Level Rise app for Ca
+ tch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-gac-SAVH-20270705@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270705T215300
+DTEND;TZID=America/New_York:20270705T235300
+SUMMARY:Amplified tide near Savannah\, downtown (predicted only) (35% cha
+ nce of flooding)
+DESCRIPTION:Predicted high tide 9.66 ft MLLW at 10:53 PM at NOAA tide pre
+ diction station Bull Street\, Savannah River (8670681). PREDICTED ONLY: 
+ there is no NOAA water level sensor here\, so the chance uses water meas
+ ured at Fort Pulaski\, which has been running about 0.60 ft above predic
+ tions. Flood level used 10.5 ft MLLW (no NWS level here\; carried from F
+ ort Pulaski\, Tybee Island). Check the National Weather Service water le
+ vel forecast for Fort Pulaski\, Tybee Island before you go: https://wate
+ r.noaa.gov/gauges/fpkg1 . Map flooding with the Sea Level Rise app for C
+ atch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-gac-SAVH-20270801@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270801T194800
+DTEND;TZID=America/New_York:20270801T214800
+SUMMARY:Amplified tide near Savannah\, downtown (predicted only) (47% cha
+ nce of flooding)
+DESCRIPTION:Predicted high tide 9.80 ft MLLW at 8:48 PM at NOAA tide pred
+ iction station Bull Street\, Savannah River (8670681). PREDICTED ONLY: t
+ here is no NOAA water level sensor here\, so the chance uses water measu
+ red at Fort Pulaski\, which has been running about 0.60 ft above predict
+ ions. Flood level used 10.5 ft MLLW (no NWS level here\; carried from Fo
+ rt Pulaski\, Tybee Island). Check the National Weather Service water lev
+ el forecast for Fort Pulaski\, Tybee Island before you go: https://water
+ .noaa.gov/gauges/fpkg1 . Map flooding with the Sea Level Rise app for Ca
+ tch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-gac-SAVH-20270802@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270802T204200
+DTEND;TZID=America/New_York:20270802T224200
+SUMMARY:King tide near Savannah\, downtown (predicted only) (56% chance o
+ f flooding)
+DESCRIPTION:Predicted high tide 9.91 ft MLLW at 9:42 PM at NOAA tide pred
+ iction station Bull Street\, Savannah River (8670681). PREDICTED ONLY: t
+ here is no NOAA water level sensor here\, so the chance uses water measu
+ red at Fort Pulaski\, which has been running about 0.60 ft above predict
+ ions. Flood level used 10.5 ft MLLW (no NWS level here\; carried from Fo
+ rt Pulaski\, Tybee Island). Check the National Weather Service water lev
+ el forecast for Fort Pulaski\, Tybee Island before you go: https://water
+ .noaa.gov/gauges/fpkg1 . Map flooding with the Sea Level Rise app for Ca
+ tch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-gac-SAVH-20270803@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270803T213500
+DTEND;TZID=America/New_York:20270803T233500
+SUMMARY:Amplified tide near Savannah\, downtown (predicted only) (46% cha
+ nce of flooding)
+DESCRIPTION:Predicted high tide 9.80 ft MLLW at 10:35 PM at NOAA tide pre
+ diction station Bull Street\, Savannah River (8670681). PREDICTED ONLY: 
+ there is no NOAA water level sensor here\, so the chance uses water meas
+ ured at Fort Pulaski\, which has been running about 0.60 ft above predic
+ tions. Flood level used 10.5 ft MLLW (no NWS level here\; carried from F
+ ort Pulaski\, Tybee Island). Check the National Weather Service water le
+ vel forecast for Fort Pulaski\, Tybee Island before you go: https://wate
+ r.noaa.gov/gauges/fpkg1 . Map flooding with the Sea Level Rise app for C
+ atch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-gac-SAVH-20270829@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270829T183500
+DTEND;TZID=America/New_York:20270829T203500
+SUMMARY:Amplified tide near Savannah\, downtown (predicted only) (40% cha
+ nce of flooding)
+DESCRIPTION:Predicted high tide 9.72 ft MLLW at 7:35 PM at NOAA tide pred
+ iction station Bull Street\, Savannah River (8670681). PREDICTED ONLY: t
+ here is no NOAA water level sensor here\, so the chance uses water measu
+ red at Fort Pulaski\, which has been running about 0.60 ft above predict
+ ions. Flood level used 10.5 ft MLLW (no NWS level here\; carried from Fo
+ rt Pulaski\, Tybee Island). Check the National Weather Service water lev
+ el forecast for Fort Pulaski\, Tybee Island before you go: https://water
+ .noaa.gov/gauges/fpkg1 . Map flooding with the Sea Level Rise app for Ca
+ tch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-gac-SAVH-20270830@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270830T193100
+DTEND;TZID=America/New_York:20270830T213100
+SUMMARY:King tide near Savannah\, downtown (predicted only) (61% chance o
+ f flooding)
+DESCRIPTION:Predicted high tide 9.96 ft MLLW at 8:31 PM at NOAA tide pred
+ iction station Bull Street\, Savannah River (8670681). PREDICTED ONLY: t
+ here is no NOAA water level sensor here\, so the chance uses water measu
+ red at Fort Pulaski\, which has been running about 0.60 ft above predict
+ ions. Flood level used 10.5 ft MLLW (no NWS level here\; carried from Fo
+ rt Pulaski\, Tybee Island). Check the National Weather Service water lev
+ el forecast for Fort Pulaski\, Tybee Island before you go: https://water
+ .noaa.gov/gauges/fpkg1 . Map flooding with the Sea Level Rise app for Ca
+ tch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-gac-SAVH-20270831@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270831T202300
+DTEND;TZID=America/New_York:20270831T222300
+SUMMARY:King tide near Savannah\, downtown (predicted only) (65% chance o
+ f flooding)
+DESCRIPTION:Predicted high tide 10.02 ft MLLW at 9:23 PM at NOAA tide pre
+ diction station Bull Street\, Savannah River (8670681). PREDICTED ONLY: 
+ there is no NOAA water level sensor here\, so the chance uses water meas
+ ured at Fort Pulaski\, which has been running about 0.60 ft above predic
+ tions. Flood level used 10.5 ft MLLW (no NWS level here\; carried from F
+ ort Pulaski\, Tybee Island). Check the National Weather Service water le
+ vel forecast for Fort Pulaski\, Tybee Island before you go: https://wate
+ r.noaa.gov/gauges/fpkg1 . Map flooding with the Sea Level Rise app for C
+ atch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-gac-SAVH-20270901@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270901T211300
+DTEND;TZID=America/New_York:20270901T231300
+SUMMARY:King tide near Savannah\, downtown (predicted only) (52% chance o
+ f flooding)
+DESCRIPTION:Predicted high tide 9.85 ft MLLW at 10:13 PM at NOAA tide pre
+ diction station Bull Street\, Savannah River (8670681). PREDICTED ONLY: 
+ there is no NOAA water level sensor here\, so the chance uses water meas
+ ured at Fort Pulaski\, which has been running about 0.60 ft above predic
+ tions. Flood level used 10.5 ft MLLW (no NWS level here\; carried from F
+ ort Pulaski\, Tybee Island). Check the National Weather Service water le
+ vel forecast for Fort Pulaski\, Tybee Island before you go: https://wate
+ r.noaa.gov/gauges/fpkg1 . Map flooding with the Sea Level Rise app for C
+ atch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-gac-SAVH-20270902@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270902T094500
+DTEND;TZID=America/New_York:20270902T114500
+SUMMARY:Amplified tide near Savannah\, downtown (predicted only) (33% cha
+ nce of flooding)
+DESCRIPTION:Predicted high tide 9.64 ft MLLW at 10:45 AM at NOAA tide pre
+ diction station Bull Street\, Savannah River (8670681). PREDICTED ONLY: 
+ there is no NOAA water level sensor here\, so the chance uses water meas
+ ured at Fort Pulaski\, which has been running about 0.60 ft above predic
+ tions. Flood level used 10.5 ft MLLW (no NWS level here\; carried from F
+ ort Pulaski\, Tybee Island). Check the National Weather Service water le
+ vel forecast for Fort Pulaski\, Tybee Island before you go: https://wate
+ r.noaa.gov/gauges/fpkg1 . Map flooding with the Sea Level Rise app for C
+ atch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-gac-SAVH-20270927@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270927T181700
+DTEND;TZID=America/New_York:20270927T201700
+SUMMARY:Amplified tide near Savannah\, downtown (predicted only) (39% cha
+ nce of flooding)
+DESCRIPTION:Predicted high tide 9.71 ft MLLW at 7:17 PM at NOAA tide pred
+ iction station Bull Street\, Savannah River (8670681). PREDICTED ONLY: t
+ here is no NOAA water level sensor here\, so the chance uses water measu
+ red at Fort Pulaski\, which has been running about 0.60 ft above predict
+ ions. Flood level used 10.5 ft MLLW (no NWS level here\; carried from Fo
+ rt Pulaski\, Tybee Island). Check the National Weather Service water lev
+ el forecast for Fort Pulaski\, Tybee Island before you go: https://water
+ .noaa.gov/gauges/fpkg1 . Map flooding with the Sea Level Rise app for Ca
+ tch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-gac-SAVH-20270928@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270928T191100
+DTEND;TZID=America/New_York:20270928T211100
+SUMMARY:Amplified tide near Savannah\, downtown (predicted only) (51% cha
+ nce of flooding)
+DESCRIPTION:Predicted high tide 9.84 ft MLLW at 8:11 PM at NOAA tide pred
+ iction station Bull Street\, Savannah River (8670681). PREDICTED ONLY: t
+ here is no NOAA water level sensor here\, so the chance uses water measu
+ red at Fort Pulaski\, which has been running about 0.60 ft above predict
+ ions. Flood level used 10.5 ft MLLW (no NWS level here\; carried from Fo
+ rt Pulaski\, Tybee Island). Check the National Weather Service water lev
+ el forecast for Fort Pulaski\, Tybee Island before you go: https://water
+ .noaa.gov/gauges/fpkg1 . Map flooding with the Sea Level Rise app for Ca
+ tch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-gac-SAVH-20270929@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270929T074300
+DTEND;TZID=America/New_York:20270929T094300
+SUMMARY:King tide near Savannah\, downtown (predicted only) (52% chance o
+ f flooding)
+DESCRIPTION:Predicted high tide 9.85 ft MLLW at 8:43 AM at NOAA tide pred
+ iction station Bull Street\, Savannah River (8670681). PREDICTED ONLY: t
+ here is no NOAA water level sensor here\, so the chance uses water measu
+ red at Fort Pulaski\, which has been running about 0.60 ft above predict
+ ions. Flood level used 10.5 ft MLLW (no NWS level here\; carried from Fo
+ rt Pulaski\, Tybee Island). Check the National Weather Service water lev
+ el forecast for Fort Pulaski\, Tybee Island before you go: https://water
+ .noaa.gov/gauges/fpkg1 . Map flooding with the Sea Level Rise app for Ca
+ tch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-gac-SAVH-20270930@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270930T083200
+DTEND;TZID=America/New_York:20270930T103200
+SUMMARY:King tide near Savannah\, downtown (predicted only) (72% chance o
+ f flooding)
+DESCRIPTION:Predicted high tide 10.11 ft MLLW at 9:32 AM at NOAA tide pre
+ diction station Bull Street\, Savannah River (8670681). PREDICTED ONLY: 
+ there is no NOAA water level sensor here\, so the chance uses water meas
+ ured at Fort Pulaski\, which has been running about 0.60 ft above predic
+ tions. Flood level used 10.5 ft MLLW (no NWS level here\; carried from F
+ ort Pulaski\, Tybee Island). Check the National Weather Service water le
+ vel forecast for Fort Pulaski\, Tybee Island before you go: https://wate
+ r.noaa.gov/gauges/fpkg1 . Map flooding with the Sea Level Rise app for C
+ atch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-gac-SAVH-20271001@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271001T092000
+DTEND;TZID=America/New_York:20271001T112000
+SUMMARY:King tide near Savannah\, downtown (predicted only) (74% chance o
+ f flooding)
+DESCRIPTION:Predicted high tide 10.13 ft MLLW at 10:20 AM at NOAA tide pr
+ ediction station Bull Street\, Savannah River (8670681). PREDICTED ONLY:
+  there is no NOAA water level sensor here\, so the chance uses water mea
+ sured at Fort Pulaski\, which has been running about 0.60 ft above predi
+ ctions. Flood level used 10.5 ft MLLW (no NWS level here\; carried from 
+ Fort Pulaski\, Tybee Island). Check the National Weather Service water l
+ evel forecast for Fort Pulaski\, Tybee Island before you go: https://wat
+ er.noaa.gov/gauges/fpkg1 . Map flooding with the Sea Level Rise app for 
+ Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-gac-SAVH-20271002@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271002T100700
+DTEND;TZID=America/New_York:20271002T120700
+SUMMARY:King tide near Savannah\, downtown (predicted only) (58% chance o
+ f flooding)
+DESCRIPTION:Predicted high tide 9.93 ft MLLW at 11:07 AM at NOAA tide pre
+ diction station Bull Street\, Savannah River (8670681). PREDICTED ONLY: 
+ there is no NOAA water level sensor here\, so the chance uses water meas
+ ured at Fort Pulaski\, which has been running about 0.60 ft above predic
+ tions. Flood level used 10.5 ft MLLW (no NWS level here\; carried from F
+ ort Pulaski\, Tybee Island). Check the National Weather Service water le
+ vel forecast for Fort Pulaski\, Tybee Island before you go: https://wate
+ r.noaa.gov/gauges/fpkg1 . Map flooding with the Sea Level Rise app for C
+ atch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-gac-SAVH-20271027@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271027T063400
+DTEND;TZID=America/New_York:20271027T083400
+SUMMARY:Amplified tide near Savannah\, downtown (predicted only) (31% cha
+ nce of flooding)
+DESCRIPTION:Predicted high tide 9.63 ft MLLW at 7:34 AM at NOAA tide pred
+ iction station Bull Street\, Savannah River (8670681). PREDICTED ONLY: t
+ here is no NOAA water level sensor here\, so the chance uses water measu
+ red at Fort Pulaski\, which has been running about 0.60 ft above predict
+ ions. Flood level used 10.5 ft MLLW (no NWS level here\; carried from Fo
+ rt Pulaski\, Tybee Island). Check the National Weather Service water lev
+ el forecast for Fort Pulaski\, Tybee Island before you go: https://water
+ .noaa.gov/gauges/fpkg1 . Map flooding with the Sea Level Rise app for Ca
+ tch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-gac-SAVH-20271028@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271028T072400
+DTEND;TZID=America/New_York:20271028T092400
+SUMMARY:King tide near Savannah\, downtown (predicted only) (60% chance o
+ f flooding)
+DESCRIPTION:Predicted high tide 9.96 ft MLLW at 8:24 AM at NOAA tide pred
+ iction station Bull Street\, Savannah River (8670681). PREDICTED ONLY: t
+ here is no NOAA water level sensor here\, so the chance uses water measu
+ red at Fort Pulaski\, which has been running about 0.60 ft above predict
+ ions. Flood level used 10.5 ft MLLW (no NWS level here\; carried from Fo
+ rt Pulaski\, Tybee Island). Check the National Weather Service water lev
+ el forecast for Fort Pulaski\, Tybee Island before you go: https://water
+ .noaa.gov/gauges/fpkg1 . Map flooding with the Sea Level Rise app for Ca
+ tch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-gac-SAVH-20271029@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271029T081100
+DTEND;TZID=America/New_York:20271029T101100
+SUMMARY:King tide near Savannah\, downtown (predicted only) (71% chance o
+ f flooding)
+DESCRIPTION:Predicted high tide 10.09 ft MLLW at 9:11 AM at NOAA tide pre
+ diction station Bull Street\, Savannah River (8670681). PREDICTED ONLY: 
+ there is no NOAA water level sensor here\, so the chance uses water meas
+ ured at Fort Pulaski\, which has been running about 0.60 ft above predic
+ tions. Flood level used 10.5 ft MLLW (no NWS level here\; carried from F
+ ort Pulaski\, Tybee Island). Check the National Weather Service water le
+ vel forecast for Fort Pulaski\, Tybee Island before you go: https://wate
+ r.noaa.gov/gauges/fpkg1 . Map flooding with the Sea Level Rise app for C
+ atch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-gac-SAVH-20271030@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271030T085600
+DTEND;TZID=America/New_York:20271030T105600
+SUMMARY:King tide near Savannah\, downtown (predicted only) (64% chance o
+ f flooding)
+DESCRIPTION:Predicted high tide 10.01 ft MLLW at 9:56 AM at NOAA tide pre
+ diction station Bull Street\, Savannah River (8670681). PREDICTED ONLY: 
+ there is no NOAA water level sensor here\, so the chance uses water meas
+ ured at Fort Pulaski\, which has been running about 0.60 ft above predic
+ tions. Flood level used 10.5 ft MLLW (no NWS level here\; carried from F
+ ort Pulaski\, Tybee Island). Check the National Weather Service water le
+ vel forecast for Fort Pulaski\, Tybee Island before you go: https://wate
+ r.noaa.gov/gauges/fpkg1 . Map flooding with the Sea Level Rise app for C
+ atch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-gac-SAVH-20271031@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271031T094000
+DTEND;TZID=America/New_York:20271031T114000
+SUMMARY:Amplified tide near Savannah\, downtown (predicted only) (41% cha
+ nce of flooding)
+DESCRIPTION:Predicted high tide 9.74 ft MLLW at 10:40 AM at NOAA tide pre
+ diction station Bull Street\, Savannah River (8670681). PREDICTED ONLY: 
+ there is no NOAA water level sensor here\, so the chance uses water meas
+ ured at Fort Pulaski\, which has been running about 0.60 ft above predic
+ tions. Flood level used 10.5 ft MLLW (no NWS level here\; carried from F
+ ort Pulaski\, Tybee Island). Check the National Weather Service water le
+ vel forecast for Fort Pulaski\, Tybee Island before you go: https://wate
+ r.noaa.gov/gauges/fpkg1 . Map flooding with the Sea Level Rise app for C
+ atch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-gac-SAVH-20271114@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271114T071700
+DTEND;TZID=America/New_York:20271114T091700
+SUMMARY:Highest tides of the month near Savannah\, downtown (predicted on
+ ly) (22% chance of flooding)
+DESCRIPTION:Predicted high tide 9.49 ft MLLW at 8:17 AM at NOAA tide pred
+ iction station Bull Street\, Savannah River (8670681). PREDICTED ONLY: t
+ here is no NOAA water level sensor here\, so the chance uses water measu
+ red at Fort Pulaski\, which has been running about 0.60 ft above predict
+ ions. Flood level used 10.5 ft MLLW (no NWS level here\; carried from Fo
+ rt Pulaski\, Tybee Island). Check the National Weather Service water lev
+ el forecast for Fort Pulaski\, Tybee Island before you go: https://water
+ .noaa.gov/gauges/fpkg1 . Map flooding with the Sea Level Rise app for Ca
+ tch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-gac-SAVH-20271115@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271115T080100
+DTEND;TZID=America/New_York:20271115T100100
+SUMMARY:Highest tides of the month near Savannah\, downtown (predicted on
+ ly) (28% chance of flooding)
+DESCRIPTION:Predicted high tide 9.59 ft MLLW at 9:01 AM at NOAA tide pred
+ iction station Bull Street\, Savannah River (8670681). PREDICTED ONLY: t
+ here is no NOAA water level sensor here\, so the chance uses water measu
+ red at Fort Pulaski\, which has been running about 0.60 ft above predict
+ ions. Flood level used 10.5 ft MLLW (no NWS level here\; carried from Fo
+ rt Pulaski\, Tybee Island). Check the National Weather Service water lev
+ el forecast for Fort Pulaski\, Tybee Island before you go: https://water
+ .noaa.gov/gauges/fpkg1 . Map flooding with the Sea Level Rise app for Ca
+ tch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-gac-SAVH-20271116@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271116T084800
+DTEND;TZID=America/New_York:20271116T104800
+SUMMARY:Highest tides of the month near Savannah\, downtown (predicted on
+ ly) (26% chance of flooding)
+DESCRIPTION:Predicted high tide 9.55 ft MLLW at 9:48 AM at NOAA tide pred
+ iction station Bull Street\, Savannah River (8670681). PREDICTED ONLY: t
+ here is no NOAA water level sensor here\, so the chance uses water measu
+ red at Fort Pulaski\, which has been running about 0.60 ft above predict
+ ions. Flood level used 10.5 ft MLLW (no NWS level here\; carried from Fo
+ rt Pulaski\, Tybee Island). Check the National Weather Service water lev
+ el forecast for Fort Pulaski\, Tybee Island before you go: https://water
+ .noaa.gov/gauges/fpkg1 . Map flooding with the Sea Level Rise app for Ca
+ tch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-gac-SAVH-20271214@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271214T074800
+DTEND;TZID=America/New_York:20271214T094800
+SUMMARY:Highest tides of the month near Savannah\, downtown (predicted on
+ ly) (18% chance of flooding)
+DESCRIPTION:Predicted high tide 9.40 ft MLLW at 8:48 AM at NOAA tide pred
+ iction station Bull Street\, Savannah River (8670681). PREDICTED ONLY: t
+ here is no NOAA water level sensor here\, so the chance uses water measu
+ red at Fort Pulaski\, which has been running about 0.60 ft above predict
+ ions. Flood level used 10.5 ft MLLW (no NWS level here\; carried from Fo
+ rt Pulaski\, Tybee Island). Check the National Weather Service water lev
+ el forecast for Fort Pulaski\, Tybee Island before you go: https://water
+ .noaa.gov/gauges/fpkg1 . Map flooding with the Sea Level Rise app for Ca
+ tch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-gac-SAVH-20271215@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271215T083800
+DTEND;TZID=America/New_York:20271215T103800
+SUMMARY:Highest tides of the month near Savannah\, downtown (predicted on
+ ly) (19% chance of flooding)
+DESCRIPTION:Predicted high tide 9.42 ft MLLW at 9:38 AM at NOAA tide pred
+ iction station Bull Street\, Savannah River (8670681). PREDICTED ONLY: t
+ here is no NOAA water level sensor here\, so the chance uses water measu
+ red at Fort Pulaski\, which has been running about 0.60 ft above predict
+ ions. Flood level used 10.5 ft MLLW (no NWS level here\; carried from Fo
+ rt Pulaski\, Tybee Island). Check the National Weather Service water lev
+ el forecast for Fort Pulaski\, Tybee Island before you go: https://water
+ .noaa.gov/gauges/fpkg1 . Map flooding with the Sea Level Rise app for Ca
+ tch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-gac-SAVH-20271216@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271216T093100
+DTEND;TZID=America/New_York:20271216T113100
+SUMMARY:Highest tides of the month near Savannah\, downtown (predicted on
+ ly) (11% chance of flooding)
+DESCRIPTION:Predicted high tide 9.28 ft MLLW at 10:31 AM at NOAA tide pre
+ diction station Bull Street\, Savannah River (8670681). PREDICTED ONLY: 
+ there is no NOAA water level sensor here\, so the chance uses water meas
+ ured at Fort Pulaski\, which has been running about 0.60 ft above predic
+ tions. Flood level used 10.5 ft MLLW (no NWS level here\; carried from F
+ ort Pulaski\, Tybee Island). Check the National Weather Service water le
+ vel forecast for Fort Pulaski\, Tybee Island before you go: https://wate
+ r.noaa.gov/gauges/fpkg1 . Map flooding with the Sea Level Rise app for C
+ atch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR
