@@ -1,0 +1,860 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//VIMS CCRM//Georgia Coast Tidal Flooding Calendar 2027//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:2027 high tides (GA coast) - Darien
+X-WR-TIMEZONE:America/New_York
+REFRESH-INTERVAL;VALUE=DURATION:P7D
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:ctk2027-gac-DARN-20270122@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270122T074700
+DTEND;TZID=America/New_York:20270122T094700
+SUMMARY:Highest tides of the month near Darien (predicted only) (17% chan
+ ce of flooding)
+DESCRIPTION:Predicted high tide 8.73 ft MLLW at 8:47 AM at NOAA tide pred
+ iction station Darien\, Darien River (8675779). PREDICTED ONLY: there is
+  no NOAA water level sensor here\, so the chance uses water measured at 
+ Fort Pulaski and Fernandina Beach\, which has been running about 0.53 ft
+  above predictions. Flood level used 9.8 ft MLLW (no NWS level here\; ca
+ rried from Fort Pulaski\, Tybee Island). Check the National Weather Serv
+ ice water level forecast for Fort Pulaski\, Tybee Island before you go: 
+ https://water.noaa.gov/gauges/fpkg1 . Map flooding with the Sea Level Ri
+ se app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-gac-DARN-20270123@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270123T083900
+DTEND;TZID=America/New_York:20270123T103900
+SUMMARY:Highest tides of the month near Darien (predicted only) (19% chan
+ ce of flooding)
+DESCRIPTION:Predicted high tide 8.76 ft MLLW at 9:39 AM at NOAA tide pred
+ iction station Darien\, Darien River (8675779). PREDICTED ONLY: there is
+  no NOAA water level sensor here\, so the chance uses water measured at 
+ Fort Pulaski and Fernandina Beach\, which has been running about 0.53 ft
+  above predictions. Flood level used 9.8 ft MLLW (no NWS level here\; ca
+ rried from Fort Pulaski\, Tybee Island). Check the National Weather Serv
+ ice water level forecast for Fort Pulaski\, Tybee Island before you go: 
+ https://water.noaa.gov/gauges/fpkg1 . Map flooding with the Sea Level Ri
+ se app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-gac-DARN-20270124@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270124T092900
+DTEND;TZID=America/New_York:20270124T112900
+SUMMARY:Highest tides of the month near Darien (predicted only) (10% chan
+ ce of flooding)
+DESCRIPTION:Predicted high tide 8.57 ft MLLW at 10:29 AM at NOAA tide pre
+ diction station Darien\, Darien River (8675779). PREDICTED ONLY: there i
+ s no NOAA water level sensor here\, so the chance uses water measured at
+  Fort Pulaski and Fernandina Beach\, which has been running about 0.53 f
+ t above predictions. Flood level used 9.8 ft MLLW (no NWS level here\; c
+ arried from Fort Pulaski\, Tybee Island). Check the National Weather Ser
+ vice water level forecast for Fort Pulaski\, Tybee Island before you go:
+  https://water.noaa.gov/gauges/fpkg1 . Map flooding with the Sea Level R
+ ise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-gac-DARN-20270220@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270220T073100
+DTEND;TZID=America/New_York:20270220T093100
+SUMMARY:Highest tides of the month near Darien (predicted only) (8% chanc
+ e of flooding)
+DESCRIPTION:Predicted high tide 8.52 ft MLLW at 8:31 AM at NOAA tide pred
+ iction station Darien\, Darien River (8675779). PREDICTED ONLY: there is
+  no NOAA water level sensor here\, so the chance uses water measured at 
+ Fort Pulaski and Fernandina Beach\, which has been running about 0.53 ft
+  above predictions. Flood level used 9.8 ft MLLW (no NWS level here\; ca
+ rried from Fort Pulaski\, Tybee Island). Check the National Weather Serv
+ ice water level forecast for Fort Pulaski\, Tybee Island before you go: 
+ https://water.noaa.gov/gauges/fpkg1 . Map flooding with the Sea Level Ri
+ se app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-gac-DARN-20270221@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270221T081900
+DTEND;TZID=America/New_York:20270221T101900
+SUMMARY:Highest tides of the month near Darien (predicted only) (9% chanc
+ e of flooding)
+DESCRIPTION:Predicted high tide 8.54 ft MLLW at 9:19 AM at NOAA tide pred
+ iction station Darien\, Darien River (8675779). PREDICTED ONLY: there is
+  no NOAA water level sensor here\, so the chance uses water measured at 
+ Fort Pulaski and Fernandina Beach\, which has been running about 0.53 ft
+  above predictions. Flood level used 9.8 ft MLLW (no NWS level here\; ca
+ rried from Fort Pulaski\, Tybee Island). Check the National Weather Serv
+ ice water level forecast for Fort Pulaski\, Tybee Island before you go: 
+ https://water.noaa.gov/gauges/fpkg1 . Map flooding with the Sea Level Ri
+ se app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-gac-DARN-20270222@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270222T090600
+DTEND;TZID=America/New_York:20270222T110600
+SUMMARY:Highest tides of the month near Darien (predicted only) (4% chanc
+ e of flooding)
+DESCRIPTION:Predicted high tide 8.34 ft MLLW at 10:06 AM at NOAA tide pre
+ diction station Darien\, Darien River (8675779). PREDICTED ONLY: there i
+ s no NOAA water level sensor here\, so the chance uses water measured at
+  Fort Pulaski and Fernandina Beach\, which has been running about 0.53 f
+ t above predictions. Flood level used 9.8 ft MLLW (no NWS level here\; c
+ arried from Fort Pulaski\, Tybee Island). Check the National Weather Ser
+ vice water level forecast for Fort Pulaski\, Tybee Island before you go:
+  https://water.noaa.gov/gauges/fpkg1 . Map flooding with the Sea Level R
+ ise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-gac-DARN-20270321@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270321T203900
+DTEND;TZID=America/New_York:20270321T223900
+SUMMARY:Highest tides of the month near Darien (predicted only) (7% chanc
+ e of flooding)
+DESCRIPTION:Predicted high tide 8.48 ft MLLW at 9:39 PM at NOAA tide pred
+ iction station Darien\, Darien River (8675779). PREDICTED ONLY: there is
+  no NOAA water level sensor here\, so the chance uses water measured at 
+ Fort Pulaski and Fernandina Beach\, which has been running about 0.53 ft
+  above predictions. Flood level used 9.8 ft MLLW (no NWS level here\; ca
+ rried from Fort Pulaski\, Tybee Island). Check the National Weather Serv
+ ice water level forecast for Fort Pulaski\, Tybee Island before you go: 
+ https://water.noaa.gov/gauges/fpkg1 . Map flooding with the Sea Level Ri
+ se app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-gac-DARN-20270322@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270322T212400
+DTEND;TZID=America/New_York:20270322T232400
+SUMMARY:Highest tides of the month near Darien (predicted only) (13% chan
+ ce of flooding)
+DESCRIPTION:Predicted high tide 8.65 ft MLLW at 10:24 PM at NOAA tide pre
+ diction station Darien\, Darien River (8675779). PREDICTED ONLY: there i
+ s no NOAA water level sensor here\, so the chance uses water measured at
+  Fort Pulaski and Fernandina Beach\, which has been running about 0.53 f
+ t above predictions. Flood level used 9.8 ft MLLW (no NWS level here\; c
+ arried from Fort Pulaski\, Tybee Island). Check the National Weather Ser
+ vice water level forecast for Fort Pulaski\, Tybee Island before you go:
+  https://water.noaa.gov/gauges/fpkg1 . Map flooding with the Sea Level R
+ ise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-gac-DARN-20270323@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270323T220700
+DTEND;TZID=America/New_York:20270324T000700
+SUMMARY:Highest tides of the month near Darien (predicted only) (11% chan
+ ce of flooding)
+DESCRIPTION:Predicted high tide 8.59 ft MLLW at 11:07 PM at NOAA tide pre
+ diction station Darien\, Darien River (8675779). PREDICTED ONLY: there i
+ s no NOAA water level sensor here\, so the chance uses water measured at
+  Fort Pulaski and Fernandina Beach\, which has been running about 0.53 f
+ t above predictions. Flood level used 9.8 ft MLLW (no NWS level here\; c
+ arried from Fort Pulaski\, Tybee Island). Check the National Weather Ser
+ vice water level forecast for Fort Pulaski\, Tybee Island before you go:
+  https://water.noaa.gov/gauges/fpkg1 . Map flooding with the Sea Level R
+ ise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-gac-DARN-20270419@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270419T201600
+DTEND;TZID=America/New_York:20270419T221600
+SUMMARY:Highest tides of the month near Darien (predicted only) (16% chan
+ ce of flooding)
+DESCRIPTION:Predicted high tide 8.72 ft MLLW at 9:16 PM at NOAA tide pred
+ iction station Darien\, Darien River (8675779). PREDICTED ONLY: there is
+  no NOAA water level sensor here\, so the chance uses water measured at 
+ Fort Pulaski and Fernandina Beach\, which has been running about 0.53 ft
+  above predictions. Flood level used 9.8 ft MLLW (no NWS level here\; ca
+ rried from Fort Pulaski\, Tybee Island). Check the National Weather Serv
+ ice water level forecast for Fort Pulaski\, Tybee Island before you go: 
+ https://water.noaa.gov/gauges/fpkg1 . Map flooding with the Sea Level Ri
+ se app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-gac-DARN-20270420@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270420T205900
+DTEND;TZID=America/New_York:20270420T225900
+SUMMARY:Highest tides of the month near Darien (predicted only) (20% chan
+ ce of flooding)
+DESCRIPTION:Predicted high tide 8.79 ft MLLW at 9:59 PM at NOAA tide pred
+ iction station Darien\, Darien River (8675779). PREDICTED ONLY: there is
+  no NOAA water level sensor here\, so the chance uses water measured at 
+ Fort Pulaski and Fernandina Beach\, which has been running about 0.53 ft
+  above predictions. Flood level used 9.8 ft MLLW (no NWS level here\; ca
+ rried from Fort Pulaski\, Tybee Island). Check the National Weather Serv
+ ice water level forecast for Fort Pulaski\, Tybee Island before you go: 
+ https://water.noaa.gov/gauges/fpkg1 . Map flooding with the Sea Level Ri
+ se app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-gac-DARN-20270421@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270421T214000
+DTEND;TZID=America/New_York:20270421T234000
+SUMMARY:Highest tides of the month near Darien (predicted only) (14% chan
+ ce of flooding)
+DESCRIPTION:Predicted high tide 8.67 ft MLLW at 10:40 PM at NOAA tide pre
+ diction station Darien\, Darien River (8675779). PREDICTED ONLY: there i
+ s no NOAA water level sensor here\, so the chance uses water measured at
+  Fort Pulaski and Fernandina Beach\, which has been running about 0.53 f
+ t above predictions. Flood level used 9.8 ft MLLW (no NWS level here\; c
+ arried from Fort Pulaski\, Tybee Island). Check the National Weather Ser
+ vice water level forecast for Fort Pulaski\, Tybee Island before you go:
+  https://water.noaa.gov/gauges/fpkg1 . Map flooding with the Sea Level R
+ ise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-gac-DARN-20270506@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270506T210200
+DTEND;TZID=America/New_York:20270506T230200
+SUMMARY:Highest tides of the month near Darien (predicted only) (22% chan
+ ce of flooding)
+DESCRIPTION:Predicted high tide 8.82 ft MLLW at 10:02 PM at NOAA tide pre
+ diction station Darien\, Darien River (8675779). PREDICTED ONLY: there i
+ s no NOAA water level sensor here\, so the chance uses water measured at
+  Fort Pulaski and Fernandina Beach\, which has been running about 0.53 f
+ t above predictions. Flood level used 9.8 ft MLLW (no NWS level here\; c
+ arried from Fort Pulaski\, Tybee Island). Check the National Weather Ser
+ vice water level forecast for Fort Pulaski\, Tybee Island before you go:
+  https://water.noaa.gov/gauges/fpkg1 . Map flooding with the Sea Level R
+ ise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-gac-DARN-20270507@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270507T214800
+DTEND;TZID=America/New_York:20270507T234800
+SUMMARY:Highest tides of the month near Darien (predicted only) (25% chan
+ ce of flooding)
+DESCRIPTION:Predicted high tide 8.88 ft MLLW at 10:48 PM at NOAA tide pre
+ diction station Darien\, Darien River (8675779). PREDICTED ONLY: there i
+ s no NOAA water level sensor here\, so the chance uses water measured at
+  Fort Pulaski and Fernandina Beach\, which has been running about 0.53 f
+ t above predictions. Flood level used 9.8 ft MLLW (no NWS level here\; c
+ arried from Fort Pulaski\, Tybee Island). Check the National Weather Ser
+ vice water level forecast for Fort Pulaski\, Tybee Island before you go:
+  https://water.noaa.gov/gauges/fpkg1 . Map flooding with the Sea Level R
+ ise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-gac-DARN-20270508@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270508T223700
+DTEND;TZID=America/New_York:20270509T003700
+SUMMARY:Highest tides of the month near Darien (predicted only) (19% chan
+ ce of flooding)
+DESCRIPTION:Predicted high tide 8.77 ft MLLW at 11:37 PM at NOAA tide pre
+ diction station Darien\, Darien River (8675779). PREDICTED ONLY: there i
+ s no NOAA water level sensor here\, so the chance uses water measured at
+  Fort Pulaski and Fernandina Beach\, which has been running about 0.53 f
+ t above predictions. Flood level used 9.8 ft MLLW (no NWS level here\; c
+ arried from Fort Pulaski\, Tybee Island). Check the National Weather Ser
+ vice water level forecast for Fort Pulaski\, Tybee Island before you go:
+  https://water.noaa.gov/gauges/fpkg1 . Map flooding with the Sea Level R
+ ise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-gac-DARN-20270604@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270604T204300
+DTEND;TZID=America/New_York:20270604T224300
+SUMMARY:Amplified tide near Darien (predicted only) (31% chance of floodi
+ ng)
+DESCRIPTION:Predicted high tide 8.95 ft MLLW at 9:43 PM at NOAA tide pred
+ iction station Darien\, Darien River (8675779). PREDICTED ONLY: there is
+  no NOAA water level sensor here\, so the chance uses water measured at 
+ Fort Pulaski and Fernandina Beach\, which has been running about 0.53 ft
+  above predictions. Flood level used 9.8 ft MLLW (no NWS level here\; ca
+ rried from Fort Pulaski\, Tybee Island). Check the National Weather Serv
+ ice water level forecast for Fort Pulaski\, Tybee Island before you go: 
+ https://water.noaa.gov/gauges/fpkg1 . Map flooding with the Sea Level Ri
+ se app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-gac-DARN-20270605@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270605T213500
+DTEND;TZID=America/New_York:20270605T233500
+SUMMARY:Amplified tide near Darien (predicted only) (35% chance of floodi
+ ng)
+DESCRIPTION:Predicted high tide 9.00 ft MLLW at 10:35 PM at NOAA tide pre
+ diction station Darien\, Darien River (8675779). PREDICTED ONLY: there i
+ s no NOAA water level sensor here\, so the chance uses water measured at
+  Fort Pulaski and Fernandina Beach\, which has been running about 0.53 f
+ t above predictions. Flood level used 9.8 ft MLLW (no NWS level here\; c
+ arried from Fort Pulaski\, Tybee Island). Check the National Weather Ser
+ vice water level forecast for Fort Pulaski\, Tybee Island before you go:
+  https://water.noaa.gov/gauges/fpkg1 . Map flooding with the Sea Level R
+ ise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-gac-DARN-20270606@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270606T222900
+DTEND;TZID=America/New_York:20270607T002900
+SUMMARY:Highest tides of the month near Darien (predicted only) (27% chan
+ ce of flooding)
+DESCRIPTION:Predicted high tide 8.90 ft MLLW at 11:29 PM at NOAA tide pre
+ diction station Darien\, Darien River (8675779). PREDICTED ONLY: there i
+ s no NOAA water level sensor here\, so the chance uses water measured at
+  Fort Pulaski and Fernandina Beach\, which has been running about 0.53 f
+ t above predictions. Flood level used 9.8 ft MLLW (no NWS level here\; c
+ arried from Fort Pulaski\, Tybee Island). Check the National Weather Ser
+ vice water level forecast for Fort Pulaski\, Tybee Island before you go:
+  https://water.noaa.gov/gauges/fpkg1 . Map flooding with the Sea Level R
+ ise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-gac-DARN-20270703@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270703T202700
+DTEND;TZID=America/New_York:20270703T222700
+SUMMARY:Amplified tide near Darien (predicted only) (33% chance of floodi
+ ng)
+DESCRIPTION:Predicted high tide 8.98 ft MLLW at 9:27 PM at NOAA tide pred
+ iction station Darien\, Darien River (8675779). PREDICTED ONLY: there is
+  no NOAA water level sensor here\, so the chance uses water measured at 
+ Fort Pulaski and Fernandina Beach\, which has been running about 0.53 ft
+  above predictions. Flood level used 9.8 ft MLLW (no NWS level here\; ca
+ rried from Fort Pulaski\, Tybee Island). Check the National Weather Serv
+ ice water level forecast for Fort Pulaski\, Tybee Island before you go: 
+ https://water.noaa.gov/gauges/fpkg1 . Map flooding with the Sea Level Ri
+ se app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-gac-DARN-20270704@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270704T212200
+DTEND;TZID=America/New_York:20270704T232200
+SUMMARY:Amplified tide near Darien (predicted only) (40% chance of floodi
+ ng)
+DESCRIPTION:Predicted high tide 9.07 ft MLLW at 10:22 PM at NOAA tide pre
+ diction station Darien\, Darien River (8675779). PREDICTED ONLY: there i
+ s no NOAA water level sensor here\, so the chance uses water measured at
+  Fort Pulaski and Fernandina Beach\, which has been running about 0.53 f
+ t above predictions. Flood level used 9.8 ft MLLW (no NWS level here\; c
+ arried from Fort Pulaski\, Tybee Island). Check the National Weather Ser
+ vice water level forecast for Fort Pulaski\, Tybee Island before you go:
+  https://water.noaa.gov/gauges/fpkg1 . Map flooding with the Sea Level R
+ ise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-gac-DARN-20270705@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270705T221700
+DTEND;TZID=America/New_York:20270706T001700
+SUMMARY:Amplified tide near Darien (predicted only) (34% chance of floodi
+ ng)
+DESCRIPTION:Predicted high tide 8.99 ft MLLW at 11:17 PM at NOAA tide pre
+ diction station Darien\, Darien River (8675779). PREDICTED ONLY: there i
+ s no NOAA water level sensor here\, so the chance uses water measured at
+  Fort Pulaski and Fernandina Beach\, which has been running about 0.53 f
+ t above predictions. Flood level used 9.8 ft MLLW (no NWS level here\; c
+ arried from Fort Pulaski\, Tybee Island). Check the National Weather Ser
+ vice water level forecast for Fort Pulaski\, Tybee Island before you go:
+  https://water.noaa.gov/gauges/fpkg1 . Map flooding with the Sea Level R
+ ise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-gac-DARN-20270801@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270801T201200
+DTEND;TZID=America/New_York:20270801T221200
+SUMMARY:Amplified tide near Darien (predicted only) (45% chance of floodi
+ ng)
+DESCRIPTION:Predicted high tide 9.12 ft MLLW at 9:12 PM at NOAA tide pred
+ iction station Darien\, Darien River (8675779). PREDICTED ONLY: there is
+  no NOAA water level sensor here\, so the chance uses water measured at 
+ Fort Pulaski and Fernandina Beach\, which has been running about 0.53 ft
+  above predictions. Flood level used 9.8 ft MLLW (no NWS level here\; ca
+ rried from Fort Pulaski\, Tybee Island). Check the National Weather Serv
+ ice water level forecast for Fort Pulaski\, Tybee Island before you go: 
+ https://water.noaa.gov/gauges/fpkg1 . Map flooding with the Sea Level Ri
+ se app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-gac-DARN-20270802@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270802T210600
+DTEND;TZID=America/New_York:20270802T230600
+SUMMARY:King tide near Darien (predicted only) (54% chance of flooding)
+DESCRIPTION:Predicted high tide 9.21 ft MLLW at 10:06 PM at NOAA tide pre
+ diction station Darien\, Darien River (8675779). PREDICTED ONLY: there i
+ s no NOAA water level sensor here\, so the chance uses water measured at
+  Fort Pulaski and Fernandina Beach\, which has been running about 0.53 f
+ t above predictions. Flood level used 9.8 ft MLLW (no NWS level here\; c
+ arried from Fort Pulaski\, Tybee Island). Check the National Weather Ser
+ vice water level forecast for Fort Pulaski\, Tybee Island before you go:
+  https://water.noaa.gov/gauges/fpkg1 . Map flooding with the Sea Level R
+ ise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-gac-DARN-20270803@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270803T215900
+DTEND;TZID=America/New_York:20270803T235900
+SUMMARY:Amplified tide near Darien (predicted only) (44% chance of floodi
+ ng)
+DESCRIPTION:Predicted high tide 9.11 ft MLLW at 10:59 PM at NOAA tide pre
+ diction station Darien\, Darien River (8675779). PREDICTED ONLY: there i
+ s no NOAA water level sensor here\, so the chance uses water measured at
+  Fort Pulaski and Fernandina Beach\, which has been running about 0.53 f
+ t above predictions. Flood level used 9.8 ft MLLW (no NWS level here\; c
+ arried from Fort Pulaski\, Tybee Island). Check the National Weather Ser
+ vice water level forecast for Fort Pulaski\, Tybee Island before you go:
+  https://water.noaa.gov/gauges/fpkg1 . Map flooding with the Sea Level R
+ ise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-gac-DARN-20270829@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270829T185900
+DTEND;TZID=America/New_York:20270829T205900
+SUMMARY:Amplified tide near Darien (predicted only) (38% chance of floodi
+ ng)
+DESCRIPTION:Predicted high tide 9.04 ft MLLW at 7:59 PM at NOAA tide pred
+ iction station Darien\, Darien River (8675779). PREDICTED ONLY: there is
+  no NOAA water level sensor here\, so the chance uses water measured at 
+ Fort Pulaski and Fernandina Beach\, which has been running about 0.53 ft
+  above predictions. Flood level used 9.8 ft MLLW (no NWS level here\; ca
+ rried from Fort Pulaski\, Tybee Island). Check the National Weather Serv
+ ice water level forecast for Fort Pulaski\, Tybee Island before you go: 
+ https://water.noaa.gov/gauges/fpkg1 . Map flooding with the Sea Level Ri
+ se app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-gac-DARN-20270830@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270830T195500
+DTEND;TZID=America/New_York:20270830T215500
+SUMMARY:King tide near Darien (predicted only) (59% chance of flooding)
+DESCRIPTION:Predicted high tide 9.26 ft MLLW at 8:55 PM at NOAA tide pred
+ iction station Darien\, Darien River (8675779). PREDICTED ONLY: there is
+  no NOAA water level sensor here\, so the chance uses water measured at 
+ Fort Pulaski and Fernandina Beach\, which has been running about 0.53 ft
+  above predictions. Flood level used 9.8 ft MLLW (no NWS level here\; ca
+ rried from Fort Pulaski\, Tybee Island). Check the National Weather Serv
+ ice water level forecast for Fort Pulaski\, Tybee Island before you go: 
+ https://water.noaa.gov/gauges/fpkg1 . Map flooding with the Sea Level Ri
+ se app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-gac-DARN-20270831@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270831T204700
+DTEND;TZID=America/New_York:20270831T224700
+SUMMARY:King tide near Darien (predicted only) (62% chance of flooding)
+DESCRIPTION:Predicted high tide 9.31 ft MLLW at 9:47 PM at NOAA tide pred
+ iction station Darien\, Darien River (8675779). PREDICTED ONLY: there is
+  no NOAA water level sensor here\, so the chance uses water measured at 
+ Fort Pulaski and Fernandina Beach\, which has been running about 0.53 ft
+  above predictions. Flood level used 9.8 ft MLLW (no NWS level here\; ca
+ rried from Fort Pulaski\, Tybee Island). Check the National Weather Serv
+ ice water level forecast for Fort Pulaski\, Tybee Island before you go: 
+ https://water.noaa.gov/gauges/fpkg1 . Map flooding with the Sea Level Ri
+ se app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-gac-DARN-20270901@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270901T213700
+DTEND;TZID=America/New_York:20270901T233700
+SUMMARY:King tide near Darien (predicted only) (49% chance of flooding)
+DESCRIPTION:Predicted high tide 9.16 ft MLLW at 10:37 PM at NOAA tide pre
+ diction station Darien\, Darien River (8675779). PREDICTED ONLY: there i
+ s no NOAA water level sensor here\, so the chance uses water measured at
+  Fort Pulaski and Fernandina Beach\, which has been running about 0.53 f
+ t above predictions. Flood level used 9.8 ft MLLW (no NWS level here\; c
+ arried from Fort Pulaski\, Tybee Island). Check the National Weather Ser
+ vice water level forecast for Fort Pulaski\, Tybee Island before you go:
+  https://water.noaa.gov/gauges/fpkg1 . Map flooding with the Sea Level R
+ ise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-gac-DARN-20270902@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270902T100900
+DTEND;TZID=America/New_York:20270902T120900
+SUMMARY:Amplified tide near Darien (predicted only) (32% chance of floodi
+ ng)
+DESCRIPTION:Predicted high tide 8.96 ft MLLW at 11:09 AM at NOAA tide pre
+ diction station Darien\, Darien River (8675779). PREDICTED ONLY: there i
+ s no NOAA water level sensor here\, so the chance uses water measured at
+  Fort Pulaski and Fernandina Beach\, which has been running about 0.53 f
+ t above predictions. Flood level used 9.8 ft MLLW (no NWS level here\; c
+ arried from Fort Pulaski\, Tybee Island). Check the National Weather Ser
+ vice water level forecast for Fort Pulaski\, Tybee Island before you go:
+  https://water.noaa.gov/gauges/fpkg1 . Map flooding with the Sea Level R
+ ise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-gac-DARN-20270903@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270903T110100
+DTEND;TZID=America/New_York:20270903T130100
+SUMMARY:Amplified tide near Darien (predicted only) (27% chance of floodi
+ ng)
+DESCRIPTION:Predicted high tide 8.90 ft MLLW at 12:01 PM at NOAA tide pre
+ diction station Darien\, Darien River (8675779). PREDICTED ONLY: there i
+ s no NOAA water level sensor here\, so the chance uses water measured at
+  Fort Pulaski and Fernandina Beach\, which has been running about 0.53 f
+ t above predictions. Flood level used 9.8 ft MLLW (no NWS level here\; c
+ arried from Fort Pulaski\, Tybee Island). Check the National Weather Ser
+ vice water level forecast for Fort Pulaski\, Tybee Island before you go:
+  https://water.noaa.gov/gauges/fpkg1 . Map flooding with the Sea Level R
+ ise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-gac-DARN-20270927@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270927T184100
+DTEND;TZID=America/New_York:20270927T204100
+SUMMARY:Amplified tide near Darien (predicted only) (37% chance of floodi
+ ng)
+DESCRIPTION:Predicted high tide 9.03 ft MLLW at 7:41 PM at NOAA tide pred
+ iction station Darien\, Darien River (8675779). PREDICTED ONLY: there is
+  no NOAA water level sensor here\, so the chance uses water measured at 
+ Fort Pulaski and Fernandina Beach\, which has been running about 0.53 ft
+  above predictions. Flood level used 9.8 ft MLLW (no NWS level here\; ca
+ rried from Fort Pulaski\, Tybee Island). Check the National Weather Serv
+ ice water level forecast for Fort Pulaski\, Tybee Island before you go: 
+ https://water.noaa.gov/gauges/fpkg1 . Map flooding with the Sea Level Ri
+ se app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-gac-DARN-20270928@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270928T193500
+DTEND;TZID=America/New_York:20270928T213500
+SUMMARY:King tide near Darien (predicted only) (48% chance of flooding)
+DESCRIPTION:Predicted high tide 9.15 ft MLLW at 8:35 PM at NOAA tide pred
+ iction station Darien\, Darien River (8675779). PREDICTED ONLY: there is
+  no NOAA water level sensor here\, so the chance uses water measured at 
+ Fort Pulaski and Fernandina Beach\, which has been running about 0.53 ft
+  above predictions. Flood level used 9.8 ft MLLW (no NWS level here\; ca
+ rried from Fort Pulaski\, Tybee Island). Check the National Weather Serv
+ ice water level forecast for Fort Pulaski\, Tybee Island before you go: 
+ https://water.noaa.gov/gauges/fpkg1 . Map flooding with the Sea Level Ri
+ se app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-gac-DARN-20270929@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270929T080700
+DTEND;TZID=America/New_York:20270929T100700
+SUMMARY:King tide near Darien (predicted only) (50% chance of flooding)
+DESCRIPTION:Predicted high tide 9.16 ft MLLW at 9:07 AM at NOAA tide pred
+ iction station Darien\, Darien River (8675779). PREDICTED ONLY: there is
+  no NOAA water level sensor here\, so the chance uses water measured at 
+ Fort Pulaski and Fernandina Beach\, which has been running about 0.53 ft
+  above predictions. Flood level used 9.8 ft MLLW (no NWS level here\; ca
+ rried from Fort Pulaski\, Tybee Island). Check the National Weather Serv
+ ice water level forecast for Fort Pulaski\, Tybee Island before you go: 
+ https://water.noaa.gov/gauges/fpkg1 . Map flooding with the Sea Level Ri
+ se app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-gac-DARN-20270930@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270930T085600
+DTEND;TZID=America/New_York:20270930T105600
+SUMMARY:King tide near Darien (predicted only) (69% chance of flooding)
+DESCRIPTION:Predicted high tide 9.40 ft MLLW at 9:56 AM at NOAA tide pred
+ iction station Darien\, Darien River (8675779). PREDICTED ONLY: there is
+  no NOAA water level sensor here\, so the chance uses water measured at 
+ Fort Pulaski and Fernandina Beach\, which has been running about 0.53 ft
+  above predictions. Flood level used 9.8 ft MLLW (no NWS level here\; ca
+ rried from Fort Pulaski\, Tybee Island). Check the National Weather Serv
+ ice water level forecast for Fort Pulaski\, Tybee Island before you go: 
+ https://water.noaa.gov/gauges/fpkg1 . Map flooding with the Sea Level Ri
+ se app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-gac-DARN-20271001@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271001T094400
+DTEND;TZID=America/New_York:20271001T114400
+SUMMARY:King tide near Darien (predicted only) (71% chance of flooding)
+DESCRIPTION:Predicted high tide 9.42 ft MLLW at 10:44 AM at NOAA tide pre
+ diction station Darien\, Darien River (8675779). PREDICTED ONLY: there i
+ s no NOAA water level sensor here\, so the chance uses water measured at
+  Fort Pulaski and Fernandina Beach\, which has been running about 0.53 f
+ t above predictions. Flood level used 9.8 ft MLLW (no NWS level here\; c
+ arried from Fort Pulaski\, Tybee Island). Check the National Weather Ser
+ vice water level forecast for Fort Pulaski\, Tybee Island before you go:
+  https://water.noaa.gov/gauges/fpkg1 . Map flooding with the Sea Level R
+ ise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-gac-DARN-20271002@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271002T103100
+DTEND;TZID=America/New_York:20271002T123100
+SUMMARY:King tide near Darien (predicted only) (56% chance of flooding)
+DESCRIPTION:Predicted high tide 9.23 ft MLLW at 11:31 AM at NOAA tide pre
+ diction station Darien\, Darien River (8675779). PREDICTED ONLY: there i
+ s no NOAA water level sensor here\, so the chance uses water measured at
+  Fort Pulaski and Fernandina Beach\, which has been running about 0.53 f
+ t above predictions. Flood level used 9.8 ft MLLW (no NWS level here\; c
+ arried from Fort Pulaski\, Tybee Island). Check the National Weather Ser
+ vice water level forecast for Fort Pulaski\, Tybee Island before you go:
+  https://water.noaa.gov/gauges/fpkg1 . Map flooding with the Sea Level R
+ ise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-gac-DARN-20271027@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271027T065800
+DTEND;TZID=America/New_York:20271027T085800
+SUMMARY:Amplified tide near Darien (predicted only) (31% chance of floodi
+ ng)
+DESCRIPTION:Predicted high tide 8.95 ft MLLW at 7:58 AM at NOAA tide pred
+ iction station Darien\, Darien River (8675779). PREDICTED ONLY: there is
+  no NOAA water level sensor here\, so the chance uses water measured at 
+ Fort Pulaski and Fernandina Beach\, which has been running about 0.53 ft
+  above predictions. Flood level used 9.8 ft MLLW (no NWS level here\; ca
+ rried from Fort Pulaski\, Tybee Island). Check the National Weather Serv
+ ice water level forecast for Fort Pulaski\, Tybee Island before you go: 
+ https://water.noaa.gov/gauges/fpkg1 . Map flooding with the Sea Level Ri
+ se app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-gac-DARN-20271028@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271028T074800
+DTEND;TZID=America/New_York:20271028T094800
+SUMMARY:King tide near Darien (predicted only) (58% chance of flooding)
+DESCRIPTION:Predicted high tide 9.26 ft MLLW at 8:48 AM at NOAA tide pred
+ iction station Darien\, Darien River (8675779). PREDICTED ONLY: there is
+  no NOAA water level sensor here\, so the chance uses water measured at 
+ Fort Pulaski and Fernandina Beach\, which has been running about 0.53 ft
+  above predictions. Flood level used 9.8 ft MLLW (no NWS level here\; ca
+ rried from Fort Pulaski\, Tybee Island). Check the National Weather Serv
+ ice water level forecast for Fort Pulaski\, Tybee Island before you go: 
+ https://water.noaa.gov/gauges/fpkg1 . Map flooding with the Sea Level Ri
+ se app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-gac-DARN-20271029@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271029T083500
+DTEND;TZID=America/New_York:20271029T103500
+SUMMARY:King tide near Darien (predicted only) (68% chance of flooding)
+DESCRIPTION:Predicted high tide 9.38 ft MLLW at 9:35 AM at NOAA tide pred
+ iction station Darien\, Darien River (8675779). PREDICTED ONLY: there is
+  no NOAA water level sensor here\, so the chance uses water measured at 
+ Fort Pulaski and Fernandina Beach\, which has been running about 0.53 ft
+  above predictions. Flood level used 9.8 ft MLLW (no NWS level here\; ca
+ rried from Fort Pulaski\, Tybee Island). Check the National Weather Serv
+ ice water level forecast for Fort Pulaski\, Tybee Island before you go: 
+ https://water.noaa.gov/gauges/fpkg1 . Map flooding with the Sea Level Ri
+ se app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-gac-DARN-20271030@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271030T092000
+DTEND;TZID=America/New_York:20271030T112000
+SUMMARY:King tide near Darien (predicted only) (62% chance of flooding)
+DESCRIPTION:Predicted high tide 9.30 ft MLLW at 10:20 AM at NOAA tide pre
+ diction station Darien\, Darien River (8675779). PREDICTED ONLY: there i
+ s no NOAA water level sensor here\, so the chance uses water measured at
+  Fort Pulaski and Fernandina Beach\, which has been running about 0.53 f
+ t above predictions. Flood level used 9.8 ft MLLW (no NWS level here\; c
+ arried from Fort Pulaski\, Tybee Island). Check the National Weather Ser
+ vice water level forecast for Fort Pulaski\, Tybee Island before you go:
+  https://water.noaa.gov/gauges/fpkg1 . Map flooding with the Sea Level R
+ ise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-gac-DARN-20271031@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271031T100400
+DTEND;TZID=America/New_York:20271031T120400
+SUMMARY:Amplified tide near Darien (predicted only) (39% chance of floodi
+ ng)
+DESCRIPTION:Predicted high tide 9.06 ft MLLW at 11:04 AM at NOAA tide pre
+ diction station Darien\, Darien River (8675779). PREDICTED ONLY: there i
+ s no NOAA water level sensor here\, so the chance uses water measured at
+  Fort Pulaski and Fernandina Beach\, which has been running about 0.53 f
+ t above predictions. Flood level used 9.8 ft MLLW (no NWS level here\; c
+ arried from Fort Pulaski\, Tybee Island). Check the National Weather Ser
+ vice water level forecast for Fort Pulaski\, Tybee Island before you go:
+  https://water.noaa.gov/gauges/fpkg1 . Map flooding with the Sea Level R
+ ise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-gac-DARN-20271114@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271114T074100
+DTEND;TZID=America/New_York:20271114T094100
+SUMMARY:Highest tides of the month near Darien (predicted only) (22% chan
+ ce of flooding)
+DESCRIPTION:Predicted high tide 8.82 ft MLLW at 8:41 AM at NOAA tide pred
+ iction station Darien\, Darien River (8675779). PREDICTED ONLY: there is
+  no NOAA water level sensor here\, so the chance uses water measured at 
+ Fort Pulaski and Fernandina Beach\, which has been running about 0.53 ft
+  above predictions. Flood level used 9.8 ft MLLW (no NWS level here\; ca
+ rried from Fort Pulaski\, Tybee Island). Check the National Weather Serv
+ ice water level forecast for Fort Pulaski\, Tybee Island before you go: 
+ https://water.noaa.gov/gauges/fpkg1 . Map flooding with the Sea Level Ri
+ se app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-gac-DARN-20271115@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271115T082500
+DTEND;TZID=America/New_York:20271115T102500
+SUMMARY:Amplified tide near Darien (predicted only) (28% chance of floodi
+ ng)
+DESCRIPTION:Predicted high tide 8.91 ft MLLW at 9:25 AM at NOAA tide pred
+ iction station Darien\, Darien River (8675779). PREDICTED ONLY: there is
+  no NOAA water level sensor here\, so the chance uses water measured at 
+ Fort Pulaski and Fernandina Beach\, which has been running about 0.53 ft
+  above predictions. Flood level used 9.8 ft MLLW (no NWS level here\; ca
+ rried from Fort Pulaski\, Tybee Island). Check the National Weather Serv
+ ice water level forecast for Fort Pulaski\, Tybee Island before you go: 
+ https://water.noaa.gov/gauges/fpkg1 . Map flooding with the Sea Level Ri
+ se app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-gac-DARN-20271116@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271116T091200
+DTEND;TZID=America/New_York:20271116T111200
+SUMMARY:Highest tides of the month near Darien (predicted only) (25% chan
+ ce of flooding)
+DESCRIPTION:Predicted high tide 8.88 ft MLLW at 10:12 AM at NOAA tide pre
+ diction station Darien\, Darien River (8675779). PREDICTED ONLY: there i
+ s no NOAA water level sensor here\, so the chance uses water measured at
+  Fort Pulaski and Fernandina Beach\, which has been running about 0.53 f
+ t above predictions. Flood level used 9.8 ft MLLW (no NWS level here\; c
+ arried from Fort Pulaski\, Tybee Island). Check the National Weather Ser
+ vice water level forecast for Fort Pulaski\, Tybee Island before you go:
+  https://water.noaa.gov/gauges/fpkg1 . Map flooding with the Sea Level R
+ ise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-gac-DARN-20271214@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271214T081200
+DTEND;TZID=America/New_York:20271214T101200
+SUMMARY:Highest tides of the month near Darien (predicted only) (18% chan
+ ce of flooding)
+DESCRIPTION:Predicted high tide 8.74 ft MLLW at 9:12 AM at NOAA tide pred
+ iction station Darien\, Darien River (8675779). PREDICTED ONLY: there is
+  no NOAA water level sensor here\, so the chance uses water measured at 
+ Fort Pulaski and Fernandina Beach\, which has been running about 0.53 ft
+  above predictions. Flood level used 9.8 ft MLLW (no NWS level here\; ca
+ rried from Fort Pulaski\, Tybee Island). Check the National Weather Serv
+ ice water level forecast for Fort Pulaski\, Tybee Island before you go: 
+ https://water.noaa.gov/gauges/fpkg1 . Map flooding with the Sea Level Ri
+ se app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-gac-DARN-20271215@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271215T090200
+DTEND;TZID=America/New_York:20271215T110200
+SUMMARY:Highest tides of the month near Darien (predicted only) (19% chan
+ ce of flooding)
+DESCRIPTION:Predicted high tide 8.76 ft MLLW at 10:02 AM at NOAA tide pre
+ diction station Darien\, Darien River (8675779). PREDICTED ONLY: there i
+ s no NOAA water level sensor here\, so the chance uses water measured at
+  Fort Pulaski and Fernandina Beach\, which has been running about 0.53 f
+ t above predictions. Flood level used 9.8 ft MLLW (no NWS level here\; c
+ arried from Fort Pulaski\, Tybee Island). Check the National Weather Ser
+ vice water level forecast for Fort Pulaski\, Tybee Island before you go:
+  https://water.noaa.gov/gauges/fpkg1 . Map flooding with the Sea Level R
+ ise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-gac-DARN-20271216@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271216T095500
+DTEND;TZID=America/New_York:20271216T115500
+SUMMARY:Highest tides of the month near Darien (predicted only) (12% chan
+ ce of flooding)
+DESCRIPTION:Predicted high tide 8.63 ft MLLW at 10:55 AM at NOAA tide pre
+ diction station Darien\, Darien River (8675779). PREDICTED ONLY: there i
+ s no NOAA water level sensor here\, so the chance uses water measured at
+  Fort Pulaski and Fernandina Beach\, which has been running about 0.53 f
+ t above predictions. Flood level used 9.8 ft MLLW (no NWS level here\; c
+ arried from Fort Pulaski\, Tybee Island). Check the National Weather Ser
+ vice water level forecast for Fort Pulaski\, Tybee Island before you go:
+  https://water.noaa.gov/gauges/fpkg1 . Map flooding with the Sea Level R
+ ise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

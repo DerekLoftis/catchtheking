@@ -1,0 +1,890 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//VIMS CCRM//Georgia Coast Tidal Flooding Calendar 2027//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:2027 high tides (GA coast) - Sunbury, Medway River
+X-WR-TIMEZONE:America/New_York
+REFRESH-INTERVAL;VALUE=DURATION:P7D
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:ctk2027-gac-SUNB-20270121@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270121T063500
+DTEND;TZID=America/New_York:20270121T083500
+SUMMARY:Highest tides of the month near Sunbury\, Medway River (predicted
+  only) (15% chance of flooding)
+DESCRIPTION:Predicted high tide 8.71 ft MLLW at 7:35 AM at NOAA tide pred
+ iction station Sunbury\, Sunbury Channel (8672875). PREDICTED ONLY: ther
+ e is no NOAA water level sensor here\, so the chance uses water measured
+  at Fort Pulaski and Fernandina Beach\, which has been running about 0.5
+ 8 ft above predictions. Flood level used 9.8 ft MLLW (no NWS level here\
+ ; carried from Fort Pulaski\, Tybee Island). Check the National Weather 
+ Service water level forecast for Fort Pulaski\, Tybee Island before you 
+ go: https://water.noaa.gov/gauges/fpkg1 . Map flooding with the Sea Leve
+ l Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-gac-SUNB-20270122@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270122T073000
+DTEND;TZID=America/New_York:20270122T093000
+SUMMARY:Highest tides of the month near Sunbury\, Medway River (predicted
+  only) (25% chance of flooding)
+DESCRIPTION:Predicted high tide 8.91 ft MLLW at 8:30 AM at NOAA tide pred
+ iction station Sunbury\, Sunbury Channel (8672875). PREDICTED ONLY: ther
+ e is no NOAA water level sensor here\, so the chance uses water measured
+  at Fort Pulaski and Fernandina Beach\, which has been running about 0.5
+ 8 ft above predictions. Flood level used 9.8 ft MLLW (no NWS level here\
+ ; carried from Fort Pulaski\, Tybee Island). Check the National Weather 
+ Service water level forecast for Fort Pulaski\, Tybee Island before you 
+ go: https://water.noaa.gov/gauges/fpkg1 . Map flooding with the Sea Leve
+ l Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-gac-SUNB-20270123@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270123T082100
+DTEND;TZID=America/New_York:20270123T102100
+SUMMARY:Highest tides of the month near Sunbury\, Medway River (predicted
+  only) (26% chance of flooding)
+DESCRIPTION:Predicted high tide 8.91 ft MLLW at 9:21 AM at NOAA tide pred
+ iction station Sunbury\, Sunbury Channel (8672875). PREDICTED ONLY: ther
+ e is no NOAA water level sensor here\, so the chance uses water measured
+  at Fort Pulaski and Fernandina Beach\, which has been running about 0.5
+ 8 ft above predictions. Flood level used 9.8 ft MLLW (no NWS level here\
+ ; carried from Fort Pulaski\, Tybee Island). Check the National Weather 
+ Service water level forecast for Fort Pulaski\, Tybee Island before you 
+ go: https://water.noaa.gov/gauges/fpkg1 . Map flooding with the Sea Leve
+ l Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-gac-SUNB-20270219@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270219T062200
+DTEND;TZID=America/New_York:20270219T082200
+SUMMARY:Highest tides of the month near Sunbury\, Medway River (predicted
+  only) (4% chance of flooding)
+DESCRIPTION:Predicted high tide 8.37 ft MLLW at 7:22 AM at NOAA tide pred
+ iction station Sunbury\, Sunbury Channel (8672875). PREDICTED ONLY: ther
+ e is no NOAA water level sensor here\, so the chance uses water measured
+  at Fort Pulaski and Fernandina Beach\, which has been running about 0.5
+ 8 ft above predictions. Flood level used 9.8 ft MLLW (no NWS level here\
+ ; carried from Fort Pulaski\, Tybee Island). Check the National Weather 
+ Service water level forecast for Fort Pulaski\, Tybee Island before you 
+ go: https://water.noaa.gov/gauges/fpkg1 . Map flooding with the Sea Leve
+ l Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-gac-SUNB-20270220@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270220T071500
+DTEND;TZID=America/New_York:20270220T091500
+SUMMARY:Highest tides of the month near Sunbury\, Medway River (predicted
+  only) (7% chance of flooding)
+DESCRIPTION:Predicted high tide 8.54 ft MLLW at 8:15 AM at NOAA tide pred
+ iction station Sunbury\, Sunbury Channel (8672875). PREDICTED ONLY: ther
+ e is no NOAA water level sensor here\, so the chance uses water measured
+  at Fort Pulaski and Fernandina Beach\, which has been running about 0.5
+ 8 ft above predictions. Flood level used 9.8 ft MLLW (no NWS level here\
+ ; carried from Fort Pulaski\, Tybee Island). Check the National Weather 
+ Service water level forecast for Fort Pulaski\, Tybee Island before you 
+ go: https://water.noaa.gov/gauges/fpkg1 . Map flooding with the Sea Leve
+ l Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-gac-SUNB-20270221@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270221T080300
+DTEND;TZID=America/New_York:20270221T100300
+SUMMARY:Highest tides of the month near Sunbury\, Medway River (predicted
+  only) (7% chance of flooding)
+DESCRIPTION:Predicted high tide 8.53 ft MLLW at 9:03 AM at NOAA tide pred
+ iction station Sunbury\, Sunbury Channel (8672875). PREDICTED ONLY: ther
+ e is no NOAA water level sensor here\, so the chance uses water measured
+  at Fort Pulaski and Fernandina Beach\, which has been running about 0.5
+ 8 ft above predictions. Flood level used 9.8 ft MLLW (no NWS level here\
+ ; carried from Fort Pulaski\, Tybee Island). Check the National Weather 
+ Service water level forecast for Fort Pulaski\, Tybee Island before you 
+ go: https://water.noaa.gov/gauges/fpkg1 . Map flooding with the Sea Leve
+ l Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-gac-SUNB-20270322@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270322T210500
+DTEND;TZID=America/New_York:20270322T230500
+SUMMARY:Highest tides of the month near Sunbury\, Medway River (predicted
+  only) (6% chance of flooding)
+DESCRIPTION:Predicted high tide 8.48 ft MLLW at 10:05 PM at NOAA tide pre
+ diction station Sunbury\, Sunbury Channel (8672875). PREDICTED ONLY: the
+ re is no NOAA water level sensor here\, so the chance uses water measure
+ d at Fort Pulaski and Fernandina Beach\, which has been running about 0.
+ 58 ft above predictions. Flood level used 9.8 ft MLLW (no NWS level here
+ \; carried from Fort Pulaski\, Tybee Island). Check the National Weather
+  Service water level forecast for Fort Pulaski\, Tybee Island before you
+  go: https://water.noaa.gov/gauges/fpkg1 . Map flooding with the Sea Lev
+ el Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-gac-SUNB-20270323@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270323T214800
+DTEND;TZID=America/New_York:20270323T234800
+SUMMARY:Highest tides of the month near Sunbury\, Medway River (predicted
+  only) (6% chance of flooding)
+DESCRIPTION:Predicted high tide 8.49 ft MLLW at 10:48 PM at NOAA tide pre
+ diction station Sunbury\, Sunbury Channel (8672875). PREDICTED ONLY: the
+ re is no NOAA water level sensor here\, so the chance uses water measure
+ d at Fort Pulaski and Fernandina Beach\, which has been running about 0.
+ 58 ft above predictions. Flood level used 9.8 ft MLLW (no NWS level here
+ \; carried from Fort Pulaski\, Tybee Island). Check the National Weather
+  Service water level forecast for Fort Pulaski\, Tybee Island before you
+  go: https://water.noaa.gov/gauges/fpkg1 . Map flooding with the Sea Lev
+ el Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-gac-SUNB-20270324@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270324T222900
+DTEND;TZID=America/New_York:20270325T002900
+SUMMARY:Highest tides of the month near Sunbury\, Medway River (predicted
+  only) (3% chance of flooding)
+DESCRIPTION:Predicted high tide 8.32 ft MLLW at 11:29 PM at NOAA tide pre
+ diction station Sunbury\, Sunbury Channel (8672875). PREDICTED ONLY: the
+ re is no NOAA water level sensor here\, so the chance uses water measure
+ d at Fort Pulaski and Fernandina Beach\, which has been running about 0.
+ 58 ft above predictions. Flood level used 9.8 ft MLLW (no NWS level here
+ \; carried from Fort Pulaski\, Tybee Island). Check the National Weather
+  Service water level forecast for Fort Pulaski\, Tybee Island before you
+  go: https://water.noaa.gov/gauges/fpkg1 . Map flooding with the Sea Lev
+ el Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-gac-SUNB-20270407@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270407T210500
+DTEND;TZID=America/New_York:20270407T230500
+SUMMARY:Highest tides of the month near Sunbury\, Medway River (predicted
+  only) (6% chance of flooding)
+DESCRIPTION:Predicted high tide 8.48 ft MLLW at 10:05 PM at NOAA tide pre
+ diction station Sunbury\, Sunbury Channel (8672875). PREDICTED ONLY: the
+ re is no NOAA water level sensor here\, so the chance uses water measure
+ d at Fort Pulaski and Fernandina Beach\, which has been running about 0.
+ 58 ft above predictions. Flood level used 9.8 ft MLLW (no NWS level here
+ \; carried from Fort Pulaski\, Tybee Island). Check the National Weather
+  Service water level forecast for Fort Pulaski\, Tybee Island before you
+  go: https://water.noaa.gov/gauges/fpkg1 . Map flooding with the Sea Lev
+ el Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-gac-SUNB-20270408@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270408T214600
+DTEND;TZID=America/New_York:20270408T234600
+SUMMARY:Highest tides of the month near Sunbury\, Medway River (predicted
+  only) (13% chance of flooding)
+DESCRIPTION:Predicted high tide 8.68 ft MLLW at 10:46 PM at NOAA tide pre
+ diction station Sunbury\, Sunbury Channel (8672875). PREDICTED ONLY: the
+ re is no NOAA water level sensor here\, so the chance uses water measure
+ d at Fort Pulaski and Fernandina Beach\, which has been running about 0.
+ 58 ft above predictions. Flood level used 9.8 ft MLLW (no NWS level here
+ \; carried from Fort Pulaski\, Tybee Island). Check the National Weather
+  Service water level forecast for Fort Pulaski\, Tybee Island before you
+  go: https://water.noaa.gov/gauges/fpkg1 . Map flooding with the Sea Lev
+ el Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-gac-SUNB-20270409@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270409T223200
+DTEND;TZID=America/New_York:20270410T003200
+SUMMARY:Highest tides of the month near Sunbury\, Medway River (predicted
+  only) (15% chance of flooding)
+DESCRIPTION:Predicted high tide 8.71 ft MLLW at 11:32 PM at NOAA tide pre
+ diction station Sunbury\, Sunbury Channel (8672875). PREDICTED ONLY: the
+ re is no NOAA water level sensor here\, so the chance uses water measure
+ d at Fort Pulaski and Fernandina Beach\, which has been running about 0.
+ 58 ft above predictions. Flood level used 9.8 ft MLLW (no NWS level here
+ \; carried from Fort Pulaski\, Tybee Island). Check the National Weather
+  Service water level forecast for Fort Pulaski\, Tybee Island before you
+  go: https://water.noaa.gov/gauges/fpkg1 . Map flooding with the Sea Lev
+ el Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-gac-SUNB-20270506@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270506T204400
+DTEND;TZID=America/New_York:20270506T224400
+SUMMARY:Highest tides of the month near Sunbury\, Medway River (predicted
+  only) (27% chance of flooding)
+DESCRIPTION:Predicted high tide 8.93 ft MLLW at 9:44 PM at NOAA tide pred
+ iction station Sunbury\, Sunbury Channel (8672875). PREDICTED ONLY: ther
+ e is no NOAA water level sensor here\, so the chance uses water measured
+  at Fort Pulaski and Fernandina Beach\, which has been running about 0.5
+ 8 ft above predictions. Flood level used 9.8 ft MLLW (no NWS level here\
+ ; carried from Fort Pulaski\, Tybee Island). Check the National Weather 
+ Service water level forecast for Fort Pulaski\, Tybee Island before you 
+ go: https://water.noaa.gov/gauges/fpkg1 . Map flooding with the Sea Leve
+ l Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-gac-SUNB-20270507@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270507T213100
+DTEND;TZID=America/New_York:20270507T233100
+SUMMARY:Amplified tide near Sunbury\, Medway River (predicted only) (39% 
+ chance of flooding)
+DESCRIPTION:Predicted high tide 9.07 ft MLLW at 10:31 PM at NOAA tide pre
+ diction station Sunbury\, Sunbury Channel (8672875). PREDICTED ONLY: the
+ re is no NOAA water level sensor here\, so the chance uses water measure
+ d at Fort Pulaski and Fernandina Beach\, which has been running about 0.
+ 58 ft above predictions. Flood level used 9.8 ft MLLW (no NWS level here
+ \; carried from Fort Pulaski\, Tybee Island). Check the National Weather
+  Service water level forecast for Fort Pulaski\, Tybee Island before you
+  go: https://water.noaa.gov/gauges/fpkg1 . Map flooding with the Sea Lev
+ el Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-gac-SUNB-20270508@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270508T222100
+DTEND;TZID=America/New_York:20270509T002100
+SUMMARY:Amplified tide near Sunbury\, Medway River (predicted only) (35% 
+ chance of flooding)
+DESCRIPTION:Predicted high tide 9.03 ft MLLW at 11:21 PM at NOAA tide pre
+ diction station Sunbury\, Sunbury Channel (8672875). PREDICTED ONLY: the
+ re is no NOAA water level sensor here\, so the chance uses water measure
+ d at Fort Pulaski and Fernandina Beach\, which has been running about 0.
+ 58 ft above predictions. Flood level used 9.8 ft MLLW (no NWS level here
+ \; carried from Fort Pulaski\, Tybee Island). Check the National Weather
+  Service water level forecast for Fort Pulaski\, Tybee Island before you
+  go: https://water.noaa.gov/gauges/fpkg1 . Map flooding with the Sea Lev
+ el Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-gac-SUNB-20270604@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270604T202700
+DTEND;TZID=America/New_York:20270604T222700
+SUMMARY:Amplified tide near Sunbury\, Medway River (predicted only) (41% 
+ chance of flooding)
+DESCRIPTION:Predicted high tide 9.10 ft MLLW at 9:27 PM at NOAA tide pred
+ iction station Sunbury\, Sunbury Channel (8672875). PREDICTED ONLY: ther
+ e is no NOAA water level sensor here\, so the chance uses water measured
+  at Fort Pulaski and Fernandina Beach\, which has been running about 0.5
+ 8 ft above predictions. Flood level used 9.8 ft MLLW (no NWS level here\
+ ; carried from Fort Pulaski\, Tybee Island). Check the National Weather 
+ Service water level forecast for Fort Pulaski\, Tybee Island before you 
+ go: https://water.noaa.gov/gauges/fpkg1 . Map flooding with the Sea Leve
+ l Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-gac-SUNB-20270605@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270605T211900
+DTEND;TZID=America/New_York:20270605T231900
+SUMMARY:King tide near Sunbury\, Medway River (predicted only) (53% chanc
+ e of flooding)
+DESCRIPTION:Predicted high tide 9.22 ft MLLW at 10:19 PM at NOAA tide pre
+ diction station Sunbury\, Sunbury Channel (8672875). PREDICTED ONLY: the
+ re is no NOAA water level sensor here\, so the chance uses water measure
+ d at Fort Pulaski and Fernandina Beach\, which has been running about 0.
+ 58 ft above predictions. Flood level used 9.8 ft MLLW (no NWS level here
+ \; carried from Fort Pulaski\, Tybee Island). Check the National Weather
+  Service water level forecast for Fort Pulaski\, Tybee Island before you
+  go: https://water.noaa.gov/gauges/fpkg1 . Map flooding with the Sea Lev
+ el Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-gac-SUNB-20270606@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270606T221100
+DTEND;TZID=America/New_York:20270607T001100
+SUMMARY:Amplified tide near Sunbury\, Medway River (predicted only) (45% 
+ chance of flooding)
+DESCRIPTION:Predicted high tide 9.14 ft MLLW at 11:11 PM at NOAA tide pre
+ diction station Sunbury\, Sunbury Channel (8672875). PREDICTED ONLY: the
+ re is no NOAA water level sensor here\, so the chance uses water measure
+ d at Fort Pulaski and Fernandina Beach\, which has been running about 0.
+ 58 ft above predictions. Flood level used 9.8 ft MLLW (no NWS level here
+ \; carried from Fort Pulaski\, Tybee Island). Check the National Weather
+  Service water level forecast for Fort Pulaski\, Tybee Island before you
+  go: https://water.noaa.gov/gauges/fpkg1 . Map flooding with the Sea Lev
+ el Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-gac-SUNB-20270703@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270703T201300
+DTEND;TZID=America/New_York:20270703T221300
+SUMMARY:Amplified tide near Sunbury\, Medway River (predicted only) (43% 
+ chance of flooding)
+DESCRIPTION:Predicted high tide 9.12 ft MLLW at 9:13 PM at NOAA tide pred
+ iction station Sunbury\, Sunbury Channel (8672875). PREDICTED ONLY: ther
+ e is no NOAA water level sensor here\, so the chance uses water measured
+  at Fort Pulaski and Fernandina Beach\, which has been running about 0.5
+ 8 ft above predictions. Flood level used 9.8 ft MLLW (no NWS level here\
+ ; carried from Fort Pulaski\, Tybee Island). Check the National Weather 
+ Service water level forecast for Fort Pulaski\, Tybee Island before you 
+ go: https://water.noaa.gov/gauges/fpkg1 . Map flooding with the Sea Leve
+ l Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-gac-SUNB-20270704@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270704T210700
+DTEND;TZID=America/New_York:20270704T230700
+SUMMARY:King tide near Sunbury\, Medway River (predicted only) (55% chanc
+ e of flooding)
+DESCRIPTION:Predicted high tide 9.25 ft MLLW at 10:07 PM at NOAA tide pre
+ diction station Sunbury\, Sunbury Channel (8672875). PREDICTED ONLY: the
+ re is no NOAA water level sensor here\, so the chance uses water measure
+ d at Fort Pulaski and Fernandina Beach\, which has been running about 0.
+ 58 ft above predictions. Flood level used 9.8 ft MLLW (no NWS level here
+ \; carried from Fort Pulaski\, Tybee Island). Check the National Weather
+  Service water level forecast for Fort Pulaski\, Tybee Island before you
+  go: https://water.noaa.gov/gauges/fpkg1 . Map flooding with the Sea Lev
+ el Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-gac-SUNB-20270705@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270705T220000
+DTEND;TZID=America/New_York:20270706T000000
+SUMMARY:Amplified tide near Sunbury\, Medway River (predicted only) (49% 
+ chance of flooding)
+DESCRIPTION:Predicted high tide 9.18 ft MLLW at 11:00 PM at NOAA tide pre
+ diction station Sunbury\, Sunbury Channel (8672875). PREDICTED ONLY: the
+ re is no NOAA water level sensor here\, so the chance uses water measure
+ d at Fort Pulaski and Fernandina Beach\, which has been running about 0.
+ 58 ft above predictions. Flood level used 9.8 ft MLLW (no NWS level here
+ \; carried from Fort Pulaski\, Tybee Island). Check the National Weather
+  Service water level forecast for Fort Pulaski\, Tybee Island before you
+  go: https://water.noaa.gov/gauges/fpkg1 . Map flooding with the Sea Lev
+ el Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-gac-SUNB-20270801@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270801T200000
+DTEND;TZID=America/New_York:20270801T220000
+SUMMARY:Amplified tide near Sunbury\, Medway River (predicted only) (42% 
+ chance of flooding)
+DESCRIPTION:Predicted high tide 9.12 ft MLLW at 9:00 PM at NOAA tide pred
+ iction station Sunbury\, Sunbury Channel (8672875). PREDICTED ONLY: ther
+ e is no NOAA water level sensor here\, so the chance uses water measured
+  at Fort Pulaski and Fernandina Beach\, which has been running about 0.5
+ 8 ft above predictions. Flood level used 9.8 ft MLLW (no NWS level here\
+ ; carried from Fort Pulaski\, Tybee Island). Check the National Weather 
+ Service water level forecast for Fort Pulaski\, Tybee Island before you 
+ go: https://water.noaa.gov/gauges/fpkg1 . Map flooding with the Sea Leve
+ l Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-gac-SUNB-20270802@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270802T205300
+DTEND;TZID=America/New_York:20270802T225300
+SUMMARY:King tide near Sunbury\, Medway River (predicted only) (55% chanc
+ e of flooding)
+DESCRIPTION:Predicted high tide 9.24 ft MLLW at 9:53 PM at NOAA tide pred
+ iction station Sunbury\, Sunbury Channel (8672875). PREDICTED ONLY: ther
+ e is no NOAA water level sensor here\, so the chance uses water measured
+  at Fort Pulaski and Fernandina Beach\, which has been running about 0.5
+ 8 ft above predictions. Flood level used 9.8 ft MLLW (no NWS level here\
+ ; carried from Fort Pulaski\, Tybee Island). Check the National Weather 
+ Service water level forecast for Fort Pulaski\, Tybee Island before you 
+ go: https://water.noaa.gov/gauges/fpkg1 . Map flooding with the Sea Leve
+ l Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-gac-SUNB-20270803@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270803T214300
+DTEND;TZID=America/New_York:20270803T234300
+SUMMARY:Amplified tide near Sunbury\, Medway River (predicted only) (47% 
+ chance of flooding)
+DESCRIPTION:Predicted high tide 9.16 ft MLLW at 10:43 PM at NOAA tide pre
+ diction station Sunbury\, Sunbury Channel (8672875). PREDICTED ONLY: the
+ re is no NOAA water level sensor here\, so the chance uses water measure
+ d at Fort Pulaski and Fernandina Beach\, which has been running about 0.
+ 58 ft above predictions. Flood level used 9.8 ft MLLW (no NWS level here
+ \; carried from Fort Pulaski\, Tybee Island). Check the National Weather
+  Service water level forecast for Fort Pulaski\, Tybee Island before you
+  go: https://water.noaa.gov/gauges/fpkg1 . Map flooding with the Sea Lev
+ el Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-gac-SUNB-20270830@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270830T194400
+DTEND;TZID=America/New_York:20270830T214400
+SUMMARY:Amplified tide near Sunbury\, Medway River (predicted only) (36% 
+ chance of flooding)
+DESCRIPTION:Predicted high tide 9.04 ft MLLW at 8:44 PM at NOAA tide pred
+ iction station Sunbury\, Sunbury Channel (8672875). PREDICTED ONLY: ther
+ e is no NOAA water level sensor here\, so the chance uses water measured
+  at Fort Pulaski and Fernandina Beach\, which has been running about 0.5
+ 8 ft above predictions. Flood level used 9.8 ft MLLW (no NWS level here\
+ ; carried from Fort Pulaski\, Tybee Island). Check the National Weather 
+ Service water level forecast for Fort Pulaski\, Tybee Island before you 
+ go: https://water.noaa.gov/gauges/fpkg1 . Map flooding with the Sea Leve
+ l Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-gac-SUNB-20270831@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270831T203500
+DTEND;TZID=America/New_York:20270831T223500
+SUMMARY:Amplified tide near Sunbury\, Medway River (predicted only) (43% 
+ chance of flooding)
+DESCRIPTION:Predicted high tide 9.12 ft MLLW at 9:35 PM at NOAA tide pred
+ iction station Sunbury\, Sunbury Channel (8672875). PREDICTED ONLY: ther
+ e is no NOAA water level sensor here\, so the chance uses water measured
+  at Fort Pulaski and Fernandina Beach\, which has been running about 0.5
+ 8 ft above predictions. Flood level used 9.8 ft MLLW (no NWS level here\
+ ; carried from Fort Pulaski\, Tybee Island). Check the National Weather 
+ Service water level forecast for Fort Pulaski\, Tybee Island before you 
+ go: https://water.noaa.gov/gauges/fpkg1 . Map flooding with the Sea Leve
+ l Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-gac-SUNB-20270901@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270901T085900
+DTEND;TZID=America/New_York:20270901T105900
+SUMMARY:Amplified tide near Sunbury\, Medway River (predicted only) (34% 
+ chance of flooding)
+DESCRIPTION:Predicted high tide 8.97 ft MLLW at 9:59 AM at NOAA tide pred
+ iction station Sunbury\, Sunbury Channel (8672875). PREDICTED ONLY: ther
+ e is no NOAA water level sensor here\, so the chance uses water measured
+  at Fort Pulaski and Fernandina Beach\, which has been running about 0.5
+ 8 ft above predictions. Flood level used 9.8 ft MLLW (no NWS level here\
+ ; carried from Fort Pulaski\, Tybee Island). Check the National Weather 
+ Service water level forecast for Fort Pulaski\, Tybee Island before you 
+ go: https://water.noaa.gov/gauges/fpkg1 . Map flooding with the Sea Leve
+ l Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-gac-SUNB-20270902@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270902T094800
+DTEND;TZID=America/New_York:20270902T114800
+SUMMARY:Amplified tide near Sunbury\, Medway River (predicted only) (43% 
+ chance of flooding)
+DESCRIPTION:Predicted high tide 9.12 ft MLLW at 10:48 AM at NOAA tide pre
+ diction station Sunbury\, Sunbury Channel (8672875). PREDICTED ONLY: the
+ re is no NOAA water level sensor here\, so the chance uses water measure
+ d at Fort Pulaski and Fernandina Beach\, which has been running about 0.
+ 58 ft above predictions. Flood level used 9.8 ft MLLW (no NWS level here
+ \; carried from Fort Pulaski\, Tybee Island). Check the National Weather
+  Service water level forecast for Fort Pulaski\, Tybee Island before you
+  go: https://water.noaa.gov/gauges/fpkg1 . Map flooding with the Sea Lev
+ el Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-gac-SUNB-20270903@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270903T103600
+DTEND;TZID=America/New_York:20270903T123600
+SUMMARY:Amplified tide near Sunbury\, Medway River (predicted only) (37% 
+ chance of flooding)
+DESCRIPTION:Predicted high tide 9.05 ft MLLW at 11:36 AM at NOAA tide pre
+ diction station Sunbury\, Sunbury Channel (8672875). PREDICTED ONLY: the
+ re is no NOAA water level sensor here\, so the chance uses water measure
+ d at Fort Pulaski and Fernandina Beach\, which has been running about 0.
+ 58 ft above predictions. Flood level used 9.8 ft MLLW (no NWS level here
+ \; carried from Fort Pulaski\, Tybee Island). Check the National Weather
+  Service water level forecast for Fort Pulaski\, Tybee Island before you
+  go: https://water.noaa.gov/gauges/fpkg1 . Map flooding with the Sea Lev
+ el Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-gac-SUNB-20270929@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270929T075100
+DTEND;TZID=America/New_York:20270929T095100
+SUMMARY:Amplified tide near Sunbury\, Medway River (predicted only) (36% 
+ chance of flooding)
+DESCRIPTION:Predicted high tide 9.05 ft MLLW at 8:51 AM at NOAA tide pred
+ iction station Sunbury\, Sunbury Channel (8672875). PREDICTED ONLY: ther
+ e is no NOAA water level sensor here\, so the chance uses water measured
+  at Fort Pulaski and Fernandina Beach\, which has been running about 0.5
+ 8 ft above predictions. Flood level used 9.8 ft MLLW (no NWS level here\
+ ; carried from Fort Pulaski\, Tybee Island). Check the National Weather 
+ Service water level forecast for Fort Pulaski\, Tybee Island before you 
+ go: https://water.noaa.gov/gauges/fpkg1 . Map flooding with the Sea Leve
+ l Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-gac-SUNB-20270930@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270930T083900
+DTEND;TZID=America/New_York:20270930T103900
+SUMMARY:King tide near Sunbury\, Medway River (predicted only) (61% chanc
+ e of flooding)
+DESCRIPTION:Predicted high tide 9.33 ft MLLW at 9:39 AM at NOAA tide pred
+ iction station Sunbury\, Sunbury Channel (8672875). PREDICTED ONLY: ther
+ e is no NOAA water level sensor here\, so the chance uses water measured
+  at Fort Pulaski and Fernandina Beach\, which has been running about 0.5
+ 8 ft above predictions. Flood level used 9.8 ft MLLW (no NWS level here\
+ ; carried from Fort Pulaski\, Tybee Island). Check the National Weather 
+ Service water level forecast for Fort Pulaski\, Tybee Island before you 
+ go: https://water.noaa.gov/gauges/fpkg1 . Map flooding with the Sea Leve
+ l Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-gac-SUNB-20271001@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271001T092400
+DTEND;TZID=America/New_York:20271001T112400
+SUMMARY:King tide near Sunbury\, Medway River (predicted only) (66% chanc
+ e of flooding)
+DESCRIPTION:Predicted high tide 9.39 ft MLLW at 10:24 AM at NOAA tide pre
+ diction station Sunbury\, Sunbury Channel (8672875). PREDICTED ONLY: the
+ re is no NOAA water level sensor here\, so the chance uses water measure
+ d at Fort Pulaski and Fernandina Beach\, which has been running about 0.
+ 58 ft above predictions. Flood level used 9.8 ft MLLW (no NWS level here
+ \; carried from Fort Pulaski\, Tybee Island). Check the National Weather
+  Service water level forecast for Fort Pulaski\, Tybee Island before you
+  go: https://water.noaa.gov/gauges/fpkg1 . Map flooding with the Sea Lev
+ el Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-gac-SUNB-20271002@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271002T100800
+DTEND;TZID=America/New_York:20271002T120800
+SUMMARY:King tide near Sunbury\, Medway River (predicted only) (54% chanc
+ e of flooding)
+DESCRIPTION:Predicted high tide 9.23 ft MLLW at 11:08 AM at NOAA tide pre
+ diction station Sunbury\, Sunbury Channel (8672875). PREDICTED ONLY: the
+ re is no NOAA water level sensor here\, so the chance uses water measure
+ d at Fort Pulaski and Fernandina Beach\, which has been running about 0.
+ 58 ft above predictions. Flood level used 9.8 ft MLLW (no NWS level here
+ \; carried from Fort Pulaski\, Tybee Island). Check the National Weather
+  Service water level forecast for Fort Pulaski\, Tybee Island before you
+  go: https://water.noaa.gov/gauges/fpkg1 . Map flooding with the Sea Lev
+ el Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-gac-SUNB-20271003@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271003T105300
+DTEND;TZID=America/New_York:20271003T125300
+SUMMARY:Highest tides of the month near Sunbury\, Medway River (predicted
+  only) (25% chance of flooding)
+DESCRIPTION:Predicted high tide 8.91 ft MLLW at 11:53 AM at NOAA tide pre
+ diction station Sunbury\, Sunbury Channel (8672875). PREDICTED ONLY: the
+ re is no NOAA water level sensor here\, so the chance uses water measure
+ d at Fort Pulaski and Fernandina Beach\, which has been running about 0.
+ 58 ft above predictions. Flood level used 9.8 ft MLLW (no NWS level here
+ \; carried from Fort Pulaski\, Tybee Island). Check the National Weather
+  Service water level forecast for Fort Pulaski\, Tybee Island before you
+  go: https://water.noaa.gov/gauges/fpkg1 . Map flooding with the Sea Lev
+ el Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-gac-SUNB-20271017@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271017T092100
+DTEND;TZID=America/New_York:20271017T112100
+SUMMARY:Amplified tide near Sunbury\, Medway River (predicted only) (32% 
+ chance of flooding)
+DESCRIPTION:Predicted high tide 8.99 ft MLLW at 10:21 AM at NOAA tide pre
+ diction station Sunbury\, Sunbury Channel (8672875). PREDICTED ONLY: the
+ re is no NOAA water level sensor here\, so the chance uses water measure
+ d at Fort Pulaski and Fernandina Beach\, which has been running about 0.
+ 58 ft above predictions. Flood level used 9.8 ft MLLW (no NWS level here
+ \; carried from Fort Pulaski\, Tybee Island). Check the National Weather
+  Service water level forecast for Fort Pulaski\, Tybee Island before you
+  go: https://water.noaa.gov/gauges/fpkg1 . Map flooding with the Sea Lev
+ el Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-gac-SUNB-20271018@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271018T100300
+DTEND;TZID=America/New_York:20271018T120300
+SUMMARY:Amplified tide near Sunbury\, Medway River (predicted only) (37% 
+ chance of flooding)
+DESCRIPTION:Predicted high tide 9.05 ft MLLW at 11:03 AM at NOAA tide pre
+ diction station Sunbury\, Sunbury Channel (8672875). PREDICTED ONLY: the
+ re is no NOAA water level sensor here\, so the chance uses water measure
+ d at Fort Pulaski and Fernandina Beach\, which has been running about 0.
+ 58 ft above predictions. Flood level used 9.8 ft MLLW (no NWS level here
+ \; carried from Fort Pulaski\, Tybee Island). Check the National Weather
+  Service water level forecast for Fort Pulaski\, Tybee Island before you
+  go: https://water.noaa.gov/gauges/fpkg1 . Map flooding with the Sea Lev
+ el Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-gac-SUNB-20271019@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271019T105100
+DTEND;TZID=America/New_York:20271019T125100
+SUMMARY:Amplified tide near Sunbury\, Medway River (predicted only) (31% 
+ chance of flooding)
+DESCRIPTION:Predicted high tide 8.97 ft MLLW at 11:51 AM at NOAA tide pre
+ diction station Sunbury\, Sunbury Channel (8672875). PREDICTED ONLY: the
+ re is no NOAA water level sensor here\, so the chance uses water measure
+ d at Fort Pulaski and Fernandina Beach\, which has been running about 0.
+ 58 ft above predictions. Flood level used 9.8 ft MLLW (no NWS level here
+ \; carried from Fort Pulaski\, Tybee Island). Check the National Weather
+  Service water level forecast for Fort Pulaski\, Tybee Island before you
+  go: https://water.noaa.gov/gauges/fpkg1 . Map flooding with the Sea Lev
+ el Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-gac-SUNB-20271028@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271028T073300
+DTEND;TZID=America/New_York:20271028T093300
+SUMMARY:Amplified tide near Sunbury\, Medway River (predicted only) (35% 
+ chance of flooding)
+DESCRIPTION:Predicted high tide 9.03 ft MLLW at 8:33 AM at NOAA tide pred
+ iction station Sunbury\, Sunbury Channel (8672875). PREDICTED ONLY: ther
+ e is no NOAA water level sensor here\, so the chance uses water measured
+  at Fort Pulaski and Fernandina Beach\, which has been running about 0.5
+ 8 ft above predictions. Flood level used 9.8 ft MLLW (no NWS level here\
+ ; carried from Fort Pulaski\, Tybee Island). Check the National Weather 
+ Service water level forecast for Fort Pulaski\, Tybee Island before you 
+ go: https://water.noaa.gov/gauges/fpkg1 . Map flooding with the Sea Leve
+ l Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-gac-SUNB-20271029@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271029T081800
+DTEND;TZID=America/New_York:20271029T101800
+SUMMARY:Amplified tide near Sunbury\, Medway River (predicted only) (49% 
+ chance of flooding)
+DESCRIPTION:Predicted high tide 9.18 ft MLLW at 9:18 AM at NOAA tide pred
+ iction station Sunbury\, Sunbury Channel (8672875). PREDICTED ONLY: ther
+ e is no NOAA water level sensor here\, so the chance uses water measured
+  at Fort Pulaski and Fernandina Beach\, which has been running about 0.5
+ 8 ft above predictions. Flood level used 9.8 ft MLLW (no NWS level here\
+ ; carried from Fort Pulaski\, Tybee Island). Check the National Weather 
+ Service water level forecast for Fort Pulaski\, Tybee Island before you 
+ go: https://water.noaa.gov/gauges/fpkg1 . Map flooding with the Sea Leve
+ l Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-gac-SUNB-20271030@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271030T090100
+DTEND;TZID=America/New_York:20271030T110100
+SUMMARY:Amplified tide near Sunbury\, Medway River (predicted only) (46% 
+ chance of flooding)
+DESCRIPTION:Predicted high tide 9.16 ft MLLW at 10:01 AM at NOAA tide pre
+ diction station Sunbury\, Sunbury Channel (8672875). PREDICTED ONLY: the
+ re is no NOAA water level sensor here\, so the chance uses water measure
+ d at Fort Pulaski and Fernandina Beach\, which has been running about 0.
+ 58 ft above predictions. Flood level used 9.8 ft MLLW (no NWS level here
+ \; carried from Fort Pulaski\, Tybee Island). Check the National Weather
+  Service water level forecast for Fort Pulaski\, Tybee Island before you
+  go: https://water.noaa.gov/gauges/fpkg1 . Map flooding with the Sea Lev
+ el Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-gac-SUNB-20271031@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271031T094200
+DTEND;TZID=America/New_York:20271031T114200
+SUMMARY:Amplified tide near Sunbury\, Medway River (predicted only) (31% 
+ chance of flooding)
+DESCRIPTION:Predicted high tide 8.97 ft MLLW at 10:42 AM at NOAA tide pre
+ diction station Sunbury\, Sunbury Channel (8672875). PREDICTED ONLY: the
+ re is no NOAA water level sensor here\, so the chance uses water measure
+ d at Fort Pulaski and Fernandina Beach\, which has been running about 0.
+ 58 ft above predictions. Flood level used 9.8 ft MLLW (no NWS level here
+ \; carried from Fort Pulaski\, Tybee Island). Check the National Weather
+  Service water level forecast for Fort Pulaski\, Tybee Island before you
+  go: https://water.noaa.gov/gauges/fpkg1 . Map flooding with the Sea Lev
+ el Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-gac-SUNB-20271114@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271114T072100
+DTEND;TZID=America/New_York:20271114T092100
+SUMMARY:Amplified tide near Sunbury\, Medway River (predicted only) (29% 
+ chance of flooding)
+DESCRIPTION:Predicted high tide 8.95 ft MLLW at 8:21 AM at NOAA tide pred
+ iction station Sunbury\, Sunbury Channel (8672875). PREDICTED ONLY: ther
+ e is no NOAA water level sensor here\, so the chance uses water measured
+  at Fort Pulaski and Fernandina Beach\, which has been running about 0.5
+ 8 ft above predictions. Flood level used 9.8 ft MLLW (no NWS level here\
+ ; carried from Fort Pulaski\, Tybee Island). Check the National Weather 
+ Service water level forecast for Fort Pulaski\, Tybee Island before you 
+ go: https://water.noaa.gov/gauges/fpkg1 . Map flooding with the Sea Leve
+ l Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-gac-SUNB-20271115@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271115T080500
+DTEND;TZID=America/New_York:20271115T100500
+SUMMARY:Amplified tide near Sunbury\, Medway River (predicted only) (45% 
+ chance of flooding)
+DESCRIPTION:Predicted high tide 9.14 ft MLLW at 9:05 AM at NOAA tide pred
+ iction station Sunbury\, Sunbury Channel (8672875). PREDICTED ONLY: ther
+ e is no NOAA water level sensor here\, so the chance uses water measured
+  at Fort Pulaski and Fernandina Beach\, which has been running about 0.5
+ 8 ft above predictions. Flood level used 9.8 ft MLLW (no NWS level here\
+ ; carried from Fort Pulaski\, Tybee Island). Check the National Weather 
+ Service water level forecast for Fort Pulaski\, Tybee Island before you 
+ go: https://water.noaa.gov/gauges/fpkg1 . Map flooding with the Sea Leve
+ l Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-gac-SUNB-20271116@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271116T085100
+DTEND;TZID=America/New_York:20271116T105100
+SUMMARY:Amplified tide near Sunbury\, Medway River (predicted only) (48% 
+ chance of flooding)
+DESCRIPTION:Predicted high tide 9.17 ft MLLW at 9:51 AM at NOAA tide pred
+ iction station Sunbury\, Sunbury Channel (8672875). PREDICTED ONLY: ther
+ e is no NOAA water level sensor here\, so the chance uses water measured
+  at Fort Pulaski and Fernandina Beach\, which has been running about 0.5
+ 8 ft above predictions. Flood level used 9.8 ft MLLW (no NWS level here\
+ ; carried from Fort Pulaski\, Tybee Island). Check the National Weather 
+ Service water level forecast for Fort Pulaski\, Tybee Island before you 
+ go: https://water.noaa.gov/gauges/fpkg1 . Map flooding with the Sea Leve
+ l Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-gac-SUNB-20271117@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271117T094200
+DTEND;TZID=America/New_York:20271117T114200
+SUMMARY:Amplified tide near Sunbury\, Medway River (predicted only) (36% 
+ chance of flooding)
+DESCRIPTION:Predicted high tide 9.04 ft MLLW at 10:42 AM at NOAA tide pre
+ diction station Sunbury\, Sunbury Channel (8672875). PREDICTED ONLY: the
+ re is no NOAA water level sensor here\, so the chance uses water measure
+ d at Fort Pulaski and Fernandina Beach\, which has been running about 0.
+ 58 ft above predictions. Flood level used 9.8 ft MLLW (no NWS level here
+ \; carried from Fort Pulaski\, Tybee Island). Check the National Weather
+  Service water level forecast for Fort Pulaski\, Tybee Island before you
+  go: https://water.noaa.gov/gauges/fpkg1 . Map flooding with the Sea Lev
+ el Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-gac-SUNB-20271214@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271214T075200
+DTEND;TZID=America/New_York:20271214T095200
+SUMMARY:Amplified tide near Sunbury\, Medway River (predicted only) (36% 
+ chance of flooding)
+DESCRIPTION:Predicted high tide 9.04 ft MLLW at 8:52 AM at NOAA tide pred
+ iction station Sunbury\, Sunbury Channel (8672875). PREDICTED ONLY: ther
+ e is no NOAA water level sensor here\, so the chance uses water measured
+  at Fort Pulaski and Fernandina Beach\, which has been running about 0.5
+ 8 ft above predictions. Flood level used 9.8 ft MLLW (no NWS level here\
+ ; carried from Fort Pulaski\, Tybee Island). Check the National Weather 
+ Service water level forecast for Fort Pulaski\, Tybee Island before you 
+ go: https://water.noaa.gov/gauges/fpkg1 . Map flooding with the Sea Leve
+ l Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-gac-SUNB-20271215@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271215T084200
+DTEND;TZID=America/New_York:20271215T104200
+SUMMARY:Amplified tide near Sunbury\, Medway River (predicted only) (39% 
+ chance of flooding)
+DESCRIPTION:Predicted high tide 9.08 ft MLLW at 9:42 AM at NOAA tide pred
+ iction station Sunbury\, Sunbury Channel (8672875). PREDICTED ONLY: ther
+ e is no NOAA water level sensor here\, so the chance uses water measured
+  at Fort Pulaski and Fernandina Beach\, which has been running about 0.5
+ 8 ft above predictions. Flood level used 9.8 ft MLLW (no NWS level here\
+ ; carried from Fort Pulaski\, Tybee Island). Check the National Weather 
+ Service water level forecast for Fort Pulaski\, Tybee Island before you 
+ go: https://water.noaa.gov/gauges/fpkg1 . Map flooding with the Sea Leve
+ l Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-gac-SUNB-20271216@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271216T093400
+DTEND;TZID=America/New_York:20271216T113400
+SUMMARY:Highest tides of the month near Sunbury\, Medway River (predicted
+  only) (28% chance of flooding)
+DESCRIPTION:Predicted high tide 8.94 ft MLLW at 10:34 AM at NOAA tide pre
+ diction station Sunbury\, Sunbury Channel (8672875). PREDICTED ONLY: the
+ re is no NOAA water level sensor here\, so the chance uses water measure
+ d at Fort Pulaski and Fernandina Beach\, which has been running about 0.
+ 58 ft above predictions. Flood level used 9.8 ft MLLW (no NWS level here
+ \; carried from Fort Pulaski\, Tybee Island). Check the National Weather
+  Service water level forecast for Fort Pulaski\, Tybee Island before you
+  go: https://water.noaa.gov/gauges/fpkg1 . Map flooding with the Sea Lev
+ el Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

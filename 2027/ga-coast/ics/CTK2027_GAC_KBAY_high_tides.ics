@@ -1,0 +1,572 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//VIMS CCRM//Georgia Coast Tidal Flooding Calendar 2027//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:2027 high tides (GA coast) - Kings Bay
+X-WR-TIMEZONE:America/New_York
+REFRESH-INTERVAL;VALUE=DURATION:P7D
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:ctk2027-gac-KBAY-20270121@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270121T064900
+DTEND;TZID=America/New_York:20270121T084900
+SUMMARY:Highest tides of the month near Kings Bay (8% chance of flooding)
+DESCRIPTION:Predicted high tide 7.34 ft MLLW at 7:49 AM at NOAA tide gaug
+ e Kings Bay (8679598). Water there has been running about 0.48 ft above 
+ predictions. Flood level used 8.4 ft MLLW (NWS action level). Check the 
+ National Weather Service water level forecast before you go: https://wat
+ er.noaa.gov/gauges/kbmg1 . Map flooding with the Sea Level Rise app for 
+ Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-gac-KBAY-20270122@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270122T074200
+DTEND;TZID=America/New_York:20270122T094200
+SUMMARY:Highest tides of the month near Kings Bay (13% chance of flooding)
+DESCRIPTION:Predicted high tide 7.50 ft MLLW at 8:42 AM at NOAA tide gaug
+ e Kings Bay (8679598). Water there has been running about 0.48 ft above 
+ predictions. Flood level used 8.4 ft MLLW (NWS action level). Check the 
+ National Weather Service water level forecast before you go: https://wat
+ er.noaa.gov/gauges/kbmg1 . Map flooding with the Sea Level Rise app for 
+ Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-gac-KBAY-20270123@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270123T083400
+DTEND;TZID=America/New_York:20270123T103400
+SUMMARY:Highest tides of the month near Kings Bay (12% chance of flooding)
+DESCRIPTION:Predicted high tide 7.48 ft MLLW at 9:34 AM at NOAA tide gaug
+ e Kings Bay (8679598). Water there has been running about 0.48 ft above 
+ predictions. Flood level used 8.4 ft MLLW (NWS action level). Check the 
+ National Weather Service water level forecast before you go: https://wat
+ er.noaa.gov/gauges/kbmg1 . Map flooding with the Sea Level Rise app for 
+ Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-gac-KBAY-20270219@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270219T063100
+DTEND;TZID=America/New_York:20270219T083100
+SUMMARY:Highest tides of the month near Kings Bay (4% chance of flooding)
+DESCRIPTION:Predicted high tide 7.17 ft MLLW at 7:31 AM at NOAA tide gaug
+ e Kings Bay (8679598). Water there has been running about 0.48 ft above 
+ predictions. Flood level used 8.4 ft MLLW (NWS action level). Check the 
+ National Weather Service water level forecast before you go: https://wat
+ er.noaa.gov/gauges/kbmg1 . Map flooding with the Sea Level Rise app for 
+ Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-gac-KBAY-20270220@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270220T072200
+DTEND;TZID=America/New_York:20270220T092200
+SUMMARY:Highest tides of the month near Kings Bay (6% chance of flooding)
+DESCRIPTION:Predicted high tide 7.28 ft MLLW at 8:22 AM at NOAA tide gaug
+ e Kings Bay (8679598). Water there has been running about 0.48 ft above 
+ predictions. Flood level used 8.4 ft MLLW (NWS action level). Check the 
+ National Weather Service water level forecast before you go: https://wat
+ er.noaa.gov/gauges/kbmg1 . Map flooding with the Sea Level Rise app for 
+ Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-gac-KBAY-20270221@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270221T081000
+DTEND;TZID=America/New_York:20270221T101000
+SUMMARY:Highest tides of the month near Kings Bay (5% chance of flooding)
+DESCRIPTION:Predicted high tide 7.23 ft MLLW at 9:10 AM at NOAA tide gaug
+ e Kings Bay (8679598). Water there has been running about 0.48 ft above 
+ predictions. Flood level used 8.4 ft MLLW (NWS action level). Check the 
+ National Weather Service water level forecast before you go: https://wat
+ er.noaa.gov/gauges/kbmg1 . Map flooding with the Sea Level Rise app for 
+ Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-gac-KBAY-20270321@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270321T202300
+DTEND;TZID=America/New_York:20270321T222300
+SUMMARY:Highest tides of the month near Kings Bay (6% chance of flooding)
+DESCRIPTION:Predicted high tide 7.25 ft MLLW at 9:23 PM at NOAA tide gaug
+ e Kings Bay (8679598). Water there has been running about 0.48 ft above 
+ predictions. Flood level used 8.4 ft MLLW (NWS action level). Check the 
+ National Weather Service water level forecast before you go: https://wat
+ er.noaa.gov/gauges/kbmg1 . Map flooding with the Sea Level Rise app for 
+ Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-gac-KBAY-20270322@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270322T211000
+DTEND;TZID=America/New_York:20270322T231000
+SUMMARY:Highest tides of the month near Kings Bay (8% chance of flooding)
+DESCRIPTION:Predicted high tide 7.35 ft MLLW at 10:10 PM at NOAA tide gau
+ ge Kings Bay (8679598). Water there has been running about 0.48 ft above
+  predictions. Flood level used 8.4 ft MLLW (NWS action level). Check the
+  National Weather Service water level forecast before you go: https://wa
+ ter.noaa.gov/gauges/kbmg1 . Map flooding with the Sea Level Rise app for
+  Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-gac-KBAY-20270323@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270323T215500
+DTEND;TZID=America/New_York:20270323T235500
+SUMMARY:Highest tides of the month near Kings Bay (6% chance of flooding)
+DESCRIPTION:Predicted high tide 7.28 ft MLLW at 10:55 PM at NOAA tide gau
+ ge Kings Bay (8679598). Water there has been running about 0.48 ft above
+  predictions. Flood level used 8.4 ft MLLW (NWS action level). Check the
+  National Weather Service water level forecast before you go: https://wa
+ ter.noaa.gov/gauges/kbmg1 . Map flooding with the Sea Level Rise app for
+  Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-gac-KBAY-20270419@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270419T200000
+DTEND;TZID=America/New_York:20270419T220000
+SUMMARY:Highest tides of the month near Kings Bay (10% chance of flooding)
+DESCRIPTION:Predicted high tide 7.43 ft MLLW at 9:00 PM at NOAA tide gaug
+ e Kings Bay (8679598). Water there has been running about 0.48 ft above 
+ predictions. Flood level used 8.4 ft MLLW (NWS action level). Check the 
+ National Weather Service water level forecast before you go: https://wat
+ er.noaa.gov/gauges/kbmg1 . Map flooding with the Sea Level Rise app for 
+ Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-gac-KBAY-20270420@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270420T204500
+DTEND;TZID=America/New_York:20270420T224500
+SUMMARY:Highest tides of the month near Kings Bay (10% chance of flooding)
+DESCRIPTION:Predicted high tide 7.43 ft MLLW at 9:45 PM at NOAA tide gaug
+ e Kings Bay (8679598). Water there has been running about 0.48 ft above 
+ predictions. Flood level used 8.4 ft MLLW (NWS action level). Check the 
+ National Weather Service water level forecast before you go: https://wat
+ er.noaa.gov/gauges/kbmg1 . Map flooding with the Sea Level Rise app for 
+ Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-gac-KBAY-20270421@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270421T212800
+DTEND;TZID=America/New_York:20270421T232800
+SUMMARY:Highest tides of the month near Kings Bay (7% chance of flooding)
+DESCRIPTION:Predicted high tide 7.30 ft MLLW at 10:28 PM at NOAA tide gau
+ ge Kings Bay (8679598). Water there has been running about 0.48 ft above
+  predictions. Flood level used 8.4 ft MLLW (NWS action level). Check the
+  National Weather Service water level forecast before you go: https://wa
+ ter.noaa.gov/gauges/kbmg1 . Map flooding with the Sea Level Rise app for
+  Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-gac-KBAY-20270506@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270506T210500
+DTEND;TZID=America/New_York:20270506T230500
+SUMMARY:Highest tides of the month near Kings Bay (10% chance of flooding)
+DESCRIPTION:Predicted high tide 7.42 ft MLLW at 10:05 PM at NOAA tide gau
+ ge Kings Bay (8679598). Water there has been running about 0.48 ft above
+  predictions. Flood level used 8.4 ft MLLW (NWS action level). Check the
+  National Weather Service water level forecast before you go: https://wa
+ ter.noaa.gov/gauges/kbmg1 . Map flooding with the Sea Level Rise app for
+  Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-gac-KBAY-20270507@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270507T215500
+DTEND;TZID=America/New_York:20270507T235500
+SUMMARY:Highest tides of the month near Kings Bay (11% chance of flooding)
+DESCRIPTION:Predicted high tide 7.46 ft MLLW at 10:55 PM at NOAA tide gau
+ ge Kings Bay (8679598). Water there has been running about 0.48 ft above
+  predictions. Flood level used 8.4 ft MLLW (NWS action level). Check the
+  National Weather Service water level forecast before you go: https://wa
+ ter.noaa.gov/gauges/kbmg1 . Map flooding with the Sea Level Rise app for
+  Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-gac-KBAY-20270508@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270508T224800
+DTEND;TZID=America/New_York:20270509T004800
+SUMMARY:Highest tides of the month near Kings Bay (10% chance of flooding)
+DESCRIPTION:Predicted high tide 7.42 ft MLLW at 11:48 PM at NOAA tide gau
+ ge Kings Bay (8679598). Water there has been running about 0.48 ft above
+  predictions. Flood level used 8.4 ft MLLW (NWS action level). Check the
+  National Weather Service water level forecast before you go: https://wa
+ ter.noaa.gov/gauges/kbmg1 . Map flooding with the Sea Level Rise app for
+  Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-gac-KBAY-20270604@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270604T204700
+DTEND;TZID=America/New_York:20270604T224700
+SUMMARY:Highest tides of the month near Kings Bay (15% chance of flooding)
+DESCRIPTION:Predicted high tide 7.53 ft MLLW at 9:47 PM at NOAA tide gaug
+ e Kings Bay (8679598). Water there has been running about 0.48 ft above 
+ predictions. Flood level used 8.4 ft MLLW (NWS action level). Check the 
+ National Weather Service water level forecast before you go: https://wat
+ er.noaa.gov/gauges/kbmg1 . Map flooding with the Sea Level Rise app for 
+ Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-gac-KBAY-20270605@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270605T214100
+DTEND;TZID=America/New_York:20270605T234100
+SUMMARY:Highest tides of the month near Kings Bay (17% chance of flooding)
+DESCRIPTION:Predicted high tide 7.60 ft MLLW at 10:41 PM at NOAA tide gau
+ ge Kings Bay (8679598). Water there has been running about 0.48 ft above
+  predictions. Flood level used 8.4 ft MLLW (NWS action level). Check the
+  National Weather Service water level forecast before you go: https://wa
+ ter.noaa.gov/gauges/kbmg1 . Map flooding with the Sea Level Rise app for
+  Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-gac-KBAY-20270606@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270606T223600
+DTEND;TZID=America/New_York:20270607T003600
+SUMMARY:Highest tides of the month near Kings Bay (16% chance of flooding)
+DESCRIPTION:Predicted high tide 7.56 ft MLLW at 11:36 PM at NOAA tide gau
+ ge Kings Bay (8679598). Water there has been running about 0.48 ft above
+  predictions. Flood level used 8.4 ft MLLW (NWS action level). Check the
+  National Weather Service water level forecast before you go: https://wa
+ ter.noaa.gov/gauges/kbmg1 . Map flooding with the Sea Level Rise app for
+  Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-gac-KBAY-20270703@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270703T203000
+DTEND;TZID=America/New_York:20270703T223000
+SUMMARY:Highest tides of the month near Kings Bay (17% chance of flooding)
+DESCRIPTION:Predicted high tide 7.59 ft MLLW at 9:30 PM at NOAA tide gaug
+ e Kings Bay (8679598). Water there has been running about 0.48 ft above 
+ predictions. Flood level used 8.4 ft MLLW (NWS action level). Check the 
+ National Weather Service water level forecast before you go: https://wat
+ er.noaa.gov/gauges/kbmg1 . Map flooding with the Sea Level Rise app for 
+ Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-gac-KBAY-20270704@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270704T212500
+DTEND;TZID=America/New_York:20270704T232500
+SUMMARY:Highest tides of the month near Kings Bay (21% chance of flooding)
+DESCRIPTION:Predicted high tide 7.68 ft MLLW at 10:25 PM at NOAA tide gau
+ ge Kings Bay (8679598). Water there has been running about 0.48 ft above
+  predictions. Flood level used 8.4 ft MLLW (NWS action level). Check the
+  National Weather Service water level forecast before you go: https://wa
+ ter.noaa.gov/gauges/kbmg1 . Map flooding with the Sea Level Rise app for
+  Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-gac-KBAY-20270705@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270705T222000
+DTEND;TZID=America/New_York:20270706T002000
+SUMMARY:Highest tides of the month near Kings Bay (19% chance of flooding)
+DESCRIPTION:Predicted high tide 7.63 ft MLLW at 11:20 PM at NOAA tide gau
+ ge Kings Bay (8679598). Water there has been running about 0.48 ft above
+  predictions. Flood level used 8.4 ft MLLW (NWS action level). Check the
+  National Weather Service water level forecast before you go: https://wa
+ ter.noaa.gov/gauges/kbmg1 . Map flooding with the Sea Level Rise app for
+  Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-gac-KBAY-20270829@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270829T185600
+DTEND;TZID=America/New_York:20270829T205600
+SUMMARY:Highest tides of the month near Kings Bay (25% chance of flooding)
+DESCRIPTION:Predicted high tide 7.74 ft MLLW at 7:56 PM at NOAA tide gaug
+ e Kings Bay (8679598). Water there has been running about 0.48 ft above 
+ predictions. Flood level used 8.4 ft MLLW (NWS action level). Check the 
+ National Weather Service water level forecast before you go: https://wat
+ er.noaa.gov/gauges/kbmg1 . Map flooding with the Sea Level Rise app for 
+ Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-gac-KBAY-20270830@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270830T195000
+DTEND;TZID=America/New_York:20270830T215000
+SUMMARY:Amplified tide near Kings Bay (34% chance of flooding)
+DESCRIPTION:Predicted high tide 7.90 ft MLLW at 8:50 PM at NOAA tide gaug
+ e Kings Bay (8679598). Water there has been running about 0.48 ft above 
+ predictions. Flood level used 8.4 ft MLLW (NWS action level). Check the 
+ National Weather Service water level forecast before you go: https://wat
+ er.noaa.gov/gauges/kbmg1 . Map flooding with the Sea Level Rise app for 
+ Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-gac-KBAY-20270831@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270831T204200
+DTEND;TZID=America/New_York:20270831T224200
+SUMMARY:Amplified tide near Kings Bay (35% chance of flooding)
+DESCRIPTION:Predicted high tide 7.91 ft MLLW at 9:42 PM at NOAA tide gaug
+ e Kings Bay (8679598). Water there has been running about 0.48 ft above 
+ predictions. Flood level used 8.4 ft MLLW (NWS action level). Check the 
+ National Weather Service water level forecast before you go: https://wat
+ er.noaa.gov/gauges/kbmg1 . Map flooding with the Sea Level Rise app for 
+ Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-gac-KBAY-20270928@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270928T192700
+DTEND;TZID=America/New_York:20270928T212700
+SUMMARY:Highest tides of the month near Kings Bay (30% chance of flooding)
+DESCRIPTION:Predicted high tide 7.81 ft MLLW at 8:27 PM at NOAA tide gaug
+ e Kings Bay (8679598). Water there has been running about 0.48 ft above 
+ predictions. Flood level used 8.4 ft MLLW (NWS action level). Check the 
+ National Weather Service water level forecast before you go: https://wat
+ er.noaa.gov/gauges/kbmg1 . Map flooding with the Sea Level Rise app for 
+ Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-gac-KBAY-20270929@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270929T075600
+DTEND;TZID=America/New_York:20270929T095600
+SUMMARY:Amplified tide near Kings Bay (41% chance of flooding)
+DESCRIPTION:Predicted high tide 7.98 ft MLLW at 8:56 AM at NOAA tide gaug
+ e Kings Bay (8679598). Water there has been running about 0.48 ft above 
+ predictions. Flood level used 8.4 ft MLLW (NWS action level). Check the 
+ National Weather Service water level forecast before you go: https://wat
+ er.noaa.gov/gauges/kbmg1 . Map flooding with the Sea Level Rise app for 
+ Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-gac-KBAY-20270930@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270930T084600
+DTEND;TZID=America/New_York:20270930T104600
+SUMMARY:King tide near Kings Bay (54% chance of flooding)
+DESCRIPTION:Predicted high tide 8.16 ft MLLW at 9:46 AM at NOAA tide gaug
+ e Kings Bay (8679598). Water there has been running about 0.48 ft above 
+ predictions. Flood level used 8.4 ft MLLW (NWS action level). Check the 
+ National Weather Service water level forecast before you go: https://wat
+ er.noaa.gov/gauges/kbmg1 . Map flooding with the Sea Level Rise app for 
+ Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-gac-KBAY-20271001@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271001T093500
+DTEND;TZID=America/New_York:20271001T113500
+SUMMARY:King tide near Kings Bay (55% chance of flooding)
+DESCRIPTION:Predicted high tide 8.17 ft MLLW at 10:35 AM at NOAA tide gau
+ ge Kings Bay (8679598). Water there has been running about 0.48 ft above
+  predictions. Flood level used 8.4 ft MLLW (NWS action level). Check the
+  National Weather Service water level forecast before you go: https://wa
+ ter.noaa.gov/gauges/kbmg1 . Map flooding with the Sea Level Rise app for
+  Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-gac-KBAY-20271002@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271002T102400
+DTEND;TZID=America/New_York:20271002T122400
+SUMMARY:Amplified tide near Kings Bay (45% chance of flooding)
+DESCRIPTION:Predicted high tide 8.04 ft MLLW at 11:24 AM at NOAA tide gau
+ ge Kings Bay (8679598). Water there has been running about 0.48 ft above
+  predictions. Flood level used 8.4 ft MLLW (NWS action level). Check the
+  National Weather Service water level forecast before you go: https://wa
+ ter.noaa.gov/gauges/kbmg1 . Map flooding with the Sea Level Rise app for
+  Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-gac-KBAY-20271028@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271028T073600
+DTEND;TZID=America/New_York:20271028T093600
+SUMMARY:Amplified tide near Kings Bay (47% chance of flooding)
+DESCRIPTION:Predicted high tide 8.06 ft MLLW at 8:36 AM at NOAA tide gaug
+ e Kings Bay (8679598). Water there has been running about 0.48 ft above 
+ predictions. Flood level used 8.4 ft MLLW (NWS action level). Check the 
+ National Weather Service water level forecast before you go: https://wat
+ er.noaa.gov/gauges/kbmg1 . Map flooding with the Sea Level Rise app for 
+ Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-gac-KBAY-20271029@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271029T082400
+DTEND;TZID=America/New_York:20271029T102400
+SUMMARY:King tide near Kings Bay (52% chance of flooding)
+DESCRIPTION:Predicted high tide 8.13 ft MLLW at 9:24 AM at NOAA tide gaug
+ e Kings Bay (8679598). Water there has been running about 0.48 ft above 
+ predictions. Flood level used 8.4 ft MLLW (NWS action level). Check the 
+ National Weather Service water level forecast before you go: https://wat
+ er.noaa.gov/gauges/kbmg1 . Map flooding with the Sea Level Rise app for 
+ Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-gac-KBAY-20271030@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271030T091100
+DTEND;TZID=America/New_York:20271030T111100
+SUMMARY:Amplified tide near Kings Bay (46% chance of flooding)
+DESCRIPTION:Predicted high tide 8.05 ft MLLW at 10:11 AM at NOAA tide gau
+ ge Kings Bay (8679598). Water there has been running about 0.48 ft above
+  predictions. Flood level used 8.4 ft MLLW (NWS action level). Check the
+  National Weather Service water level forecast before you go: https://wa
+ ter.noaa.gov/gauges/kbmg1 . Map flooding with the Sea Level Rise app for
+  Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-gac-KBAY-20271031@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271031T095700
+DTEND;TZID=America/New_York:20271031T115700
+SUMMARY:Amplified tide near Kings Bay (32% chance of flooding)
+DESCRIPTION:Predicted high tide 7.86 ft MLLW at 10:57 AM at NOAA tide gau
+ ge Kings Bay (8679598). Water there has been running about 0.48 ft above
+  predictions. Flood level used 8.4 ft MLLW (NWS action level). Check the
+  National Weather Service water level forecast before you go: https://wa
+ ter.noaa.gov/gauges/kbmg1 . Map flooding with the Sea Level Rise app for
+  Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-gac-KBAY-20271115@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271115T083300
+DTEND;TZID=America/New_York:20271115T103300
+SUMMARY:Highest tides of the month near Kings Bay (23% chance of flooding)
+DESCRIPTION:Predicted high tide 7.72 ft MLLW at 9:33 AM at NOAA tide gaug
+ e Kings Bay (8679598). Water there has been running about 0.48 ft above 
+ predictions. Flood level used 8.4 ft MLLW (NWS action level). Check the 
+ National Weather Service water level forecast before you go: https://wat
+ er.noaa.gov/gauges/kbmg1 . Map flooding with the Sea Level Rise app for 
+ Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-gac-KBAY-20271116@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271116T092300
+DTEND;TZID=America/New_York:20271116T112300
+SUMMARY:Highest tides of the month near Kings Bay (23% chance of flooding)
+DESCRIPTION:Predicted high tide 7.72 ft MLLW at 10:23 AM at NOAA tide gau
+ ge Kings Bay (8679598). Water there has been running about 0.48 ft above
+  predictions. Flood level used 8.4 ft MLLW (NWS action level). Check the
+  National Weather Service water level forecast before you go: https://wa
+ ter.noaa.gov/gauges/kbmg1 . Map flooding with the Sea Level Rise app for
+  Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-gac-KBAY-20271117@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271117T101400
+DTEND;TZID=America/New_York:20271117T121400
+SUMMARY:Highest tides of the month near Kings Bay (20% chance of flooding)
+DESCRIPTION:Predicted high tide 7.65 ft MLLW at 11:14 AM at NOAA tide gau
+ ge Kings Bay (8679598). Water there has been running about 0.48 ft above
+  predictions. Flood level used 8.4 ft MLLW (NWS action level). Check the
+  National Weather Service water level forecast before you go: https://wa
+ ter.noaa.gov/gauges/kbmg1 . Map flooding with the Sea Level Rise app for
+  Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-gac-KBAY-20271214@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271214T081700
+DTEND;TZID=America/New_York:20271214T101700
+SUMMARY:Highest tides of the month near Kings Bay (17% chance of flooding)
+DESCRIPTION:Predicted high tide 7.58 ft MLLW at 9:17 AM at NOAA tide gaug
+ e Kings Bay (8679598). Water there has been running about 0.48 ft above 
+ predictions. Flood level used 8.4 ft MLLW (NWS action level). Check the 
+ National Weather Service water level forecast before you go: https://wat
+ er.noaa.gov/gauges/kbmg1 . Map flooding with the Sea Level Rise app for 
+ Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-gac-KBAY-20271215@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271215T090900
+DTEND;TZID=America/New_York:20271215T110900
+SUMMARY:Highest tides of the month near Kings Bay (18% chance of flooding)
+DESCRIPTION:Predicted high tide 7.61 ft MLLW at 10:09 AM at NOAA tide gau
+ ge Kings Bay (8679598). Water there has been running about 0.48 ft above
+  predictions. Flood level used 8.4 ft MLLW (NWS action level). Check the
+  National Weather Service water level forecast before you go: https://wa
+ ter.noaa.gov/gauges/kbmg1 . Map flooding with the Sea Level Rise app for
+  Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-gac-KBAY-20271216@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271216T100100
+DTEND;TZID=America/New_York:20271216T120100
+SUMMARY:Highest tides of the month near Kings Bay (15% chance of flooding)
+DESCRIPTION:Predicted high tide 7.52 ft MLLW at 11:01 AM at NOAA tide gau
+ ge Kings Bay (8679598). Water there has been running about 0.48 ft above
+  predictions. Flood level used 8.4 ft MLLW (NWS action level). Check the
+  National Weather Service water level forecast before you go: https://wa
+ ter.noaa.gov/gauges/kbmg1 . Map flooding with the Sea Level Rise app for
+  Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,802 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//VIMS CCRM//Georgia Coast Tidal Flooding Calendar 2027//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:2027 high tides (GA coast) - Brunswick
+X-WR-TIMEZONE:America/New_York
+REFRESH-INTERVAL;VALUE=DURATION:P7D
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:ctk2027-gac-BRUN-20270121@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270121T062100
+DTEND;TZID=America/New_York:20270121T082100
+SUMMARY:Highest tides of the month near Brunswick (predicted only) (18% c
+ hance of flooding)
+DESCRIPTION:Predicted high tide 8.70 ft MLLW at 7:21 AM at NOAA tide pred
+ iction station Howe Street Pier\, Brunswick (8677406). PREDICTED ONLY: t
+ here is no NOAA water level sensor here\, so the chance uses water measu
+ red at Fort Pulaski and Fernandina Beach\, which has been running about 
+ 0.51 ft above predictions. Flood level used 9.7 ft MLLW (NWS action leve
+ l). Check the National Weather Service water level forecast before you g
+ o: https://water.noaa.gov/gauges/sbng1 . Map flooding with the Sea Level
+  Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-gac-BRUN-20270122@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270122T071400
+DTEND;TZID=America/New_York:20270122T091400
+SUMMARY:Amplified tide near Brunswick (predicted only) (30% chance of flo
+ oding)
+DESCRIPTION:Predicted high tide 8.88 ft MLLW at 8:14 AM at NOAA tide pred
+ iction station Howe Street Pier\, Brunswick (8677406). PREDICTED ONLY: t
+ here is no NOAA water level sensor here\, so the chance uses water measu
+ red at Fort Pulaski and Fernandina Beach\, which has been running about 
+ 0.51 ft above predictions. Flood level used 9.7 ft MLLW (NWS action leve
+ l). Check the National Weather Service water level forecast before you g
+ o: https://water.noaa.gov/gauges/sbng1 . Map flooding with the Sea Level
+  Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-gac-BRUN-20270123@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270123T080600
+DTEND;TZID=America/New_York:20270123T100600
+SUMMARY:Amplified tide near Brunswick (predicted only) (29% chance of flo
+ oding)
+DESCRIPTION:Predicted high tide 8.87 ft MLLW at 9:06 AM at NOAA tide pred
+ iction station Howe Street Pier\, Brunswick (8677406). PREDICTED ONLY: t
+ here is no NOAA water level sensor here\, so the chance uses water measu
+ red at Fort Pulaski and Fernandina Beach\, which has been running about 
+ 0.51 ft above predictions. Flood level used 9.7 ft MLLW (NWS action leve
+ l). Check the National Weather Service water level forecast before you g
+ o: https://water.noaa.gov/gauges/sbng1 . Map flooding with the Sea Level
+  Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-gac-BRUN-20270219@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270219T060700
+DTEND;TZID=America/New_York:20270219T080700
+SUMMARY:Highest tides of the month near Brunswick (predicted only) (6% ch
+ ance of flooding)
+DESCRIPTION:Predicted high tide 8.35 ft MLLW at 7:07 AM at NOAA tide pred
+ iction station Howe Street Pier\, Brunswick (8677406). PREDICTED ONLY: t
+ here is no NOAA water level sensor here\, so the chance uses water measu
+ red at Fort Pulaski and Fernandina Beach\, which has been running about 
+ 0.51 ft above predictions. Flood level used 9.7 ft MLLW (NWS action leve
+ l). Check the National Weather Service water level forecast before you g
+ o: https://water.noaa.gov/gauges/sbng1 . Map flooding with the Sea Level
+  Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-gac-BRUN-20270220@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270220T065900
+DTEND;TZID=America/New_York:20270220T085900
+SUMMARY:Highest tides of the month near Brunswick (predicted only) (10% c
+ hance of flooding)
+DESCRIPTION:Predicted high tide 8.52 ft MLLW at 7:59 AM at NOAA tide pred
+ iction station Howe Street Pier\, Brunswick (8677406). PREDICTED ONLY: t
+ here is no NOAA water level sensor here\, so the chance uses water measu
+ red at Fort Pulaski and Fernandina Beach\, which has been running about 
+ 0.51 ft above predictions. Flood level used 9.7 ft MLLW (NWS action leve
+ l). Check the National Weather Service water level forecast before you g
+ o: https://water.noaa.gov/gauges/sbng1 . Map flooding with the Sea Level
+  Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-gac-BRUN-20270221@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270221T074800
+DTEND;TZID=America/New_York:20270221T094800
+SUMMARY:Highest tides of the month near Brunswick (predicted only) (10% c
+ hance of flooding)
+DESCRIPTION:Predicted high tide 8.49 ft MLLW at 8:48 AM at NOAA tide pred
+ iction station Howe Street Pier\, Brunswick (8677406). PREDICTED ONLY: t
+ here is no NOAA water level sensor here\, so the chance uses water measu
+ red at Fort Pulaski and Fernandina Beach\, which has been running about 
+ 0.51 ft above predictions. Flood level used 9.7 ft MLLW (NWS action leve
+ l). Check the National Weather Service water level forecast before you g
+ o: https://water.noaa.gov/gauges/sbng1 . Map flooding with the Sea Level
+  Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-gac-BRUN-20270321@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270321T200500
+DTEND;TZID=America/New_York:20270321T220500
+SUMMARY:Highest tides of the month near Brunswick (predicted only) (4% ch
+ ance of flooding)
+DESCRIPTION:Predicted high tide 8.27 ft MLLW at 9:05 PM at NOAA tide pred
+ iction station Howe Street Pier\, Brunswick (8677406). PREDICTED ONLY: t
+ here is no NOAA water level sensor here\, so the chance uses water measu
+ red at Fort Pulaski and Fernandina Beach\, which has been running about 
+ 0.51 ft above predictions. Flood level used 9.7 ft MLLW (NWS action leve
+ l). Check the National Weather Service water level forecast before you g
+ o: https://water.noaa.gov/gauges/sbng1 . Map flooding with the Sea Level
+  Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-gac-BRUN-20270322@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270322T205000
+DTEND;TZID=America/New_York:20270322T225000
+SUMMARY:Highest tides of the month near Brunswick (predicted only) (8% ch
+ ance of flooding)
+DESCRIPTION:Predicted high tide 8.44 ft MLLW at 9:50 PM at NOAA tide pred
+ iction station Howe Street Pier\, Brunswick (8677406). PREDICTED ONLY: t
+ here is no NOAA water level sensor here\, so the chance uses water measu
+ red at Fort Pulaski and Fernandina Beach\, which has been running about 
+ 0.51 ft above predictions. Flood level used 9.7 ft MLLW (NWS action leve
+ l). Check the National Weather Service water level forecast before you g
+ o: https://water.noaa.gov/gauges/sbng1 . Map flooding with the Sea Level
+  Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-gac-BRUN-20270323@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270323T213400
+DTEND;TZID=America/New_York:20270323T233400
+SUMMARY:Highest tides of the month near Brunswick (predicted only) (8% ch
+ ance of flooding)
+DESCRIPTION:Predicted high tide 8.42 ft MLLW at 10:34 PM at NOAA tide pre
+ diction station Howe Street Pier\, Brunswick (8677406). PREDICTED ONLY: 
+ there is no NOAA water level sensor here\, so the chance uses water meas
+ ured at Fort Pulaski and Fernandina Beach\, which has been running about
+  0.51 ft above predictions. Flood level used 9.7 ft MLLW (NWS action lev
+ el). Check the National Weather Service water level forecast before you 
+ go: https://water.noaa.gov/gauges/sbng1 . Map flooding with the Sea Leve
+ l Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-gac-BRUN-20270407@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270407T205500
+DTEND;TZID=America/New_York:20270407T225500
+SUMMARY:Highest tides of the month near Brunswick (predicted only) (5% ch
+ ance of flooding)
+DESCRIPTION:Predicted high tide 8.31 ft MLLW at 9:55 PM at NOAA tide pred
+ iction station Howe Street Pier\, Brunswick (8677406). PREDICTED ONLY: t
+ here is no NOAA water level sensor here\, so the chance uses water measu
+ red at Fort Pulaski and Fernandina Beach\, which has been running about 
+ 0.51 ft above predictions. Flood level used 9.7 ft MLLW (NWS action leve
+ l). Check the National Weather Service water level forecast before you g
+ o: https://water.noaa.gov/gauges/sbng1 . Map flooding with the Sea Level
+  Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-gac-BRUN-20270408@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270408T213800
+DTEND;TZID=America/New_York:20270408T233800
+SUMMARY:Highest tides of the month near Brunswick (predicted only) (9% ch
+ ance of flooding)
+DESCRIPTION:Predicted high tide 8.47 ft MLLW at 10:38 PM at NOAA tide pre
+ diction station Howe Street Pier\, Brunswick (8677406). PREDICTED ONLY: 
+ there is no NOAA water level sensor here\, so the chance uses water meas
+ ured at Fort Pulaski and Fernandina Beach\, which has been running about
+  0.51 ft above predictions. Flood level used 9.7 ft MLLW (NWS action lev
+ el). Check the National Weather Service water level forecast before you 
+ go: https://water.noaa.gov/gauges/sbng1 . Map flooding with the Sea Leve
+ l Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-gac-BRUN-20270409@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270409T222500
+DTEND;TZID=America/New_York:20270410T002500
+SUMMARY:Highest tides of the month near Brunswick (predicted only) (10% c
+ hance of flooding)
+DESCRIPTION:Predicted high tide 8.49 ft MLLW at 11:25 PM at NOAA tide pre
+ diction station Howe Street Pier\, Brunswick (8677406). PREDICTED ONLY: 
+ there is no NOAA water level sensor here\, so the chance uses water meas
+ ured at Fort Pulaski and Fernandina Beach\, which has been running about
+  0.51 ft above predictions. Flood level used 9.7 ft MLLW (NWS action lev
+ el). Check the National Weather Service water level forecast before you 
+ go: https://water.noaa.gov/gauges/sbng1 . Map flooding with the Sea Leve
+ l Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-gac-BRUN-20270506@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270506T203200
+DTEND;TZID=America/New_York:20270506T223200
+SUMMARY:Highest tides of the month near Brunswick (predicted only) (20% c
+ hance of flooding)
+DESCRIPTION:Predicted high tide 8.73 ft MLLW at 9:32 PM at NOAA tide pred
+ iction station Howe Street Pier\, Brunswick (8677406). PREDICTED ONLY: t
+ here is no NOAA water level sensor here\, so the chance uses water measu
+ red at Fort Pulaski and Fernandina Beach\, which has been running about 
+ 0.51 ft above predictions. Flood level used 9.7 ft MLLW (NWS action leve
+ l). Check the National Weather Service water level forecast before you g
+ o: https://water.noaa.gov/gauges/sbng1 . Map flooding with the Sea Level
+  Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-gac-BRUN-20270507@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270507T212000
+DTEND;TZID=America/New_York:20270507T232000
+SUMMARY:Highest tides of the month near Brunswick (predicted only) (27% c
+ hance of flooding)
+DESCRIPTION:Predicted high tide 8.84 ft MLLW at 10:20 PM at NOAA tide pre
+ diction station Howe Street Pier\, Brunswick (8677406). PREDICTED ONLY: 
+ there is no NOAA water level sensor here\, so the chance uses water meas
+ ured at Fort Pulaski and Fernandina Beach\, which has been running about
+  0.51 ft above predictions. Flood level used 9.7 ft MLLW (NWS action lev
+ el). Check the National Weather Service water level forecast before you 
+ go: https://water.noaa.gov/gauges/sbng1 . Map flooding with the Sea Leve
+ l Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-gac-BRUN-20270508@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270508T221200
+DTEND;TZID=America/New_York:20270509T001200
+SUMMARY:Highest tides of the month near Brunswick (predicted only) (23% c
+ hance of flooding)
+DESCRIPTION:Predicted high tide 8.79 ft MLLW at 11:12 PM at NOAA tide pre
+ diction station Howe Street Pier\, Brunswick (8677406). PREDICTED ONLY: 
+ there is no NOAA water level sensor here\, so the chance uses water meas
+ ured at Fort Pulaski and Fernandina Beach\, which has been running about
+  0.51 ft above predictions. Flood level used 9.7 ft MLLW (NWS action lev
+ el). Check the National Weather Service water level forecast before you 
+ go: https://water.noaa.gov/gauges/sbng1 . Map flooding with the Sea Leve
+ l Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-gac-BRUN-20270604@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270604T201400
+DTEND;TZID=America/New_York:20270604T221400
+SUMMARY:Amplified tide near Brunswick (predicted only) (29% chance of flo
+ oding)
+DESCRIPTION:Predicted high tide 8.87 ft MLLW at 9:14 PM at NOAA tide pred
+ iction station Howe Street Pier\, Brunswick (8677406). PREDICTED ONLY: t
+ here is no NOAA water level sensor here\, so the chance uses water measu
+ red at Fort Pulaski and Fernandina Beach\, which has been running about 
+ 0.51 ft above predictions. Flood level used 9.7 ft MLLW (NWS action leve
+ l). Check the National Weather Service water level forecast before you g
+ o: https://water.noaa.gov/gauges/sbng1 . Map flooding with the Sea Level
+  Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-gac-BRUN-20270605@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270605T210600
+DTEND;TZID=America/New_York:20270605T230600
+SUMMARY:Amplified tide near Brunswick (predicted only) (35% chance of flo
+ oding)
+DESCRIPTION:Predicted high tide 8.96 ft MLLW at 10:06 PM at NOAA tide pre
+ diction station Howe Street Pier\, Brunswick (8677406). PREDICTED ONLY: 
+ there is no NOAA water level sensor here\, so the chance uses water meas
+ ured at Fort Pulaski and Fernandina Beach\, which has been running about
+  0.51 ft above predictions. Flood level used 9.7 ft MLLW (NWS action lev
+ el). Check the National Weather Service water level forecast before you 
+ go: https://water.noaa.gov/gauges/sbng1 . Map flooding with the Sea Leve
+ l Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-gac-BRUN-20270606@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270606T220000
+DTEND;TZID=America/New_York:20270607T000000
+SUMMARY:Amplified tide near Brunswick (predicted only) (30% chance of flo
+ oding)
+DESCRIPTION:Predicted high tide 8.88 ft MLLW at 11:00 PM at NOAA tide pre
+ diction station Howe Street Pier\, Brunswick (8677406). PREDICTED ONLY: 
+ there is no NOAA water level sensor here\, so the chance uses water meas
+ ured at Fort Pulaski and Fernandina Beach\, which has been running about
+  0.51 ft above predictions. Flood level used 9.7 ft MLLW (NWS action lev
+ el). Check the National Weather Service water level forecast before you 
+ go: https://water.noaa.gov/gauges/sbng1 . Map flooding with the Sea Leve
+ l Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-gac-BRUN-20270703@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270703T195900
+DTEND;TZID=America/New_York:20270703T215900
+SUMMARY:Amplified tide near Brunswick (predicted only) (30% chance of flo
+ oding)
+DESCRIPTION:Predicted high tide 8.88 ft MLLW at 8:59 PM at NOAA tide pred
+ iction station Howe Street Pier\, Brunswick (8677406). PREDICTED ONLY: t
+ here is no NOAA water level sensor here\, so the chance uses water measu
+ red at Fort Pulaski and Fernandina Beach\, which has been running about 
+ 0.51 ft above predictions. Flood level used 9.7 ft MLLW (NWS action leve
+ l). Check the National Weather Service water level forecast before you g
+ o: https://water.noaa.gov/gauges/sbng1 . Map flooding with the Sea Level
+  Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-gac-BRUN-20270704@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270704T205200
+DTEND;TZID=America/New_York:20270704T225200
+SUMMARY:Amplified tide near Brunswick (predicted only) (38% chance of flo
+ oding)
+DESCRIPTION:Predicted high tide 8.99 ft MLLW at 9:52 PM at NOAA tide pred
+ iction station Howe Street Pier\, Brunswick (8677406). PREDICTED ONLY: t
+ here is no NOAA water level sensor here\, so the chance uses water measu
+ red at Fort Pulaski and Fernandina Beach\, which has been running about 
+ 0.51 ft above predictions. Flood level used 9.7 ft MLLW (NWS action leve
+ l). Check the National Weather Service water level forecast before you g
+ o: https://water.noaa.gov/gauges/sbng1 . Map flooding with the Sea Level
+  Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-gac-BRUN-20270705@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270705T214700
+DTEND;TZID=America/New_York:20270705T234700
+SUMMARY:Amplified tide near Brunswick (predicted only) (33% chance of flo
+ oding)
+DESCRIPTION:Predicted high tide 8.92 ft MLLW at 10:47 PM at NOAA tide pre
+ diction station Howe Street Pier\, Brunswick (8677406). PREDICTED ONLY: 
+ there is no NOAA water level sensor here\, so the chance uses water meas
+ ured at Fort Pulaski and Fernandina Beach\, which has been running about
+  0.51 ft above predictions. Flood level used 9.7 ft MLLW (NWS action lev
+ el). Check the National Weather Service water level forecast before you 
+ go: https://water.noaa.gov/gauges/sbng1 . Map flooding with the Sea Leve
+ l Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-gac-BRUN-20270801@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270801T194500
+DTEND;TZID=America/New_York:20270801T214500
+SUMMARY:Amplified tide near Brunswick (predicted only) (33% chance of flo
+ oding)
+DESCRIPTION:Predicted high tide 8.92 ft MLLW at 8:45 PM at NOAA tide pred
+ iction station Howe Street Pier\, Brunswick (8677406). PREDICTED ONLY: t
+ here is no NOAA water level sensor here\, so the chance uses water measu
+ red at Fort Pulaski and Fernandina Beach\, which has been running about 
+ 0.51 ft above predictions. Flood level used 9.7 ft MLLW (NWS action leve
+ l). Check the National Weather Service water level forecast before you g
+ o: https://water.noaa.gov/gauges/sbng1 . Map flooding with the Sea Level
+  Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-gac-BRUN-20270802@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270802T203700
+DTEND;TZID=America/New_York:20270802T223700
+SUMMARY:Amplified tide near Brunswick (predicted only) (42% chance of flo
+ oding)
+DESCRIPTION:Predicted high tide 9.03 ft MLLW at 9:37 PM at NOAA tide pred
+ iction station Howe Street Pier\, Brunswick (8677406). PREDICTED ONLY: t
+ here is no NOAA water level sensor here\, so the chance uses water measu
+ red at Fort Pulaski and Fernandina Beach\, which has been running about 
+ 0.51 ft above predictions. Flood level used 9.7 ft MLLW (NWS action leve
+ l). Check the National Weather Service water level forecast before you g
+ o: https://water.noaa.gov/gauges/sbng1 . Map flooding with the Sea Level
+  Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-gac-BRUN-20270803@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270803T212900
+DTEND;TZID=America/New_York:20270803T232900
+SUMMARY:Amplified tide near Brunswick (predicted only) (34% chance of flo
+ oding)
+DESCRIPTION:Predicted high tide 8.94 ft MLLW at 10:29 PM at NOAA tide pre
+ diction station Howe Street Pier\, Brunswick (8677406). PREDICTED ONLY: 
+ there is no NOAA water level sensor here\, so the chance uses water meas
+ ured at Fort Pulaski and Fernandina Beach\, which has been running about
+  0.51 ft above predictions. Flood level used 9.7 ft MLLW (NWS action lev
+ el). Check the National Weather Service water level forecast before you 
+ go: https://water.noaa.gov/gauges/sbng1 . Map flooding with the Sea Leve
+ l Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-gac-BRUN-20270830@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270830T192900
+DTEND;TZID=America/New_York:20270830T212900
+SUMMARY:Amplified tide near Brunswick (predicted only) (33% chance of flo
+ oding)
+DESCRIPTION:Predicted high tide 8.93 ft MLLW at 8:29 PM at NOAA tide pred
+ iction station Howe Street Pier\, Brunswick (8677406). PREDICTED ONLY: t
+ here is no NOAA water level sensor here\, so the chance uses water measu
+ red at Fort Pulaski and Fernandina Beach\, which has been running about 
+ 0.51 ft above predictions. Flood level used 9.7 ft MLLW (NWS action leve
+ l). Check the National Weather Service water level forecast before you g
+ o: https://water.noaa.gov/gauges/sbng1 . Map flooding with the Sea Level
+  Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-gac-BRUN-20270831@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270831T201900
+DTEND;TZID=America/New_York:20270831T221900
+SUMMARY:Amplified tide near Brunswick (predicted only) (39% chance of flo
+ oding)
+DESCRIPTION:Predicted high tide 9.01 ft MLLW at 9:19 PM at NOAA tide pred
+ iction station Howe Street Pier\, Brunswick (8677406). PREDICTED ONLY: t
+ here is no NOAA water level sensor here\, so the chance uses water measu
+ red at Fort Pulaski and Fernandina Beach\, which has been running about 
+ 0.51 ft above predictions. Flood level used 9.7 ft MLLW (NWS action leve
+ l). Check the National Weather Service water level forecast before you g
+ o: https://water.noaa.gov/gauges/sbng1 . Map flooding with the Sea Level
+  Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-gac-BRUN-20270901@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270901T084400
+DTEND;TZID=America/New_York:20270901T104400
+SUMMARY:Amplified tide near Brunswick (predicted only) (30% chance of flo
+ oding)
+DESCRIPTION:Predicted high tide 8.87 ft MLLW at 9:44 AM at NOAA tide pred
+ iction station Howe Street Pier\, Brunswick (8677406). PREDICTED ONLY: t
+ here is no NOAA water level sensor here\, so the chance uses water measu
+ red at Fort Pulaski and Fernandina Beach\, which has been running about 
+ 0.51 ft above predictions. Flood level used 9.7 ft MLLW (NWS action leve
+ l). Check the National Weather Service water level forecast before you g
+ o: https://water.noaa.gov/gauges/sbng1 . Map flooding with the Sea Level
+  Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-gac-BRUN-20270902@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270902T093400
+DTEND;TZID=America/New_York:20270902T113400
+SUMMARY:Amplified tide near Brunswick (predicted only) (39% chance of flo
+ oding)
+DESCRIPTION:Predicted high tide 9.01 ft MLLW at 10:34 AM at NOAA tide pre
+ diction station Howe Street Pier\, Brunswick (8677406). PREDICTED ONLY: 
+ there is no NOAA water level sensor here\, so the chance uses water meas
+ ured at Fort Pulaski and Fernandina Beach\, which has been running about
+  0.51 ft above predictions. Flood level used 9.7 ft MLLW (NWS action lev
+ el). Check the National Weather Service water level forecast before you 
+ go: https://water.noaa.gov/gauges/sbng1 . Map flooding with the Sea Leve
+ l Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-gac-BRUN-20270903@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270903T102400
+DTEND;TZID=America/New_York:20270903T122400
+SUMMARY:Amplified tide near Brunswick (predicted only) (34% chance of flo
+ oding)
+DESCRIPTION:Predicted high tide 8.93 ft MLLW at 11:24 AM at NOAA tide pre
+ diction station Howe Street Pier\, Brunswick (8677406). PREDICTED ONLY: 
+ there is no NOAA water level sensor here\, so the chance uses water meas
+ ured at Fort Pulaski and Fernandina Beach\, which has been running about
+  0.51 ft above predictions. Flood level used 9.7 ft MLLW (NWS action lev
+ el). Check the National Weather Service water level forecast before you 
+ go: https://water.noaa.gov/gauges/sbng1 . Map flooding with the Sea Leve
+ l Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-gac-BRUN-20270928@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270928T064600
+DTEND;TZID=America/New_York:20270928T084600
+SUMMARY:Highest tides of the month near Brunswick (predicted only) (19% c
+ hance of flooding)
+DESCRIPTION:Predicted high tide 8.61 ft MLLW at 7:46 AM at NOAA tide pred
+ iction station Howe Street Pier\, Brunswick (8677406). PREDICTED ONLY: t
+ here is no NOAA water level sensor here\, so the chance uses water measu
+ red at Fort Pulaski and Fernandina Beach\, which has been running about 
+ 0.51 ft above predictions. Flood level used 9.7 ft MLLW (NWS action leve
+ l). Check the National Weather Service water level forecast before you g
+ o: https://water.noaa.gov/gauges/sbng1 . Map flooding with the Sea Level
+  Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-gac-BRUN-20270929@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270929T073600
+DTEND;TZID=America/New_York:20270929T093600
+SUMMARY:Amplified tide near Brunswick (predicted only) (45% chance of flo
+ oding)
+DESCRIPTION:Predicted high tide 9.07 ft MLLW at 8:36 AM at NOAA tide pred
+ iction station Howe Street Pier\, Brunswick (8677406). PREDICTED ONLY: t
+ here is no NOAA water level sensor here\, so the chance uses water measu
+ red at Fort Pulaski and Fernandina Beach\, which has been running about 
+ 0.51 ft above predictions. Flood level used 9.7 ft MLLW (NWS action leve
+ l). Check the National Weather Service water level forecast before you g
+ o: https://water.noaa.gov/gauges/sbng1 . Map flooding with the Sea Level
+  Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-gac-BRUN-20270930@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270930T082300
+DTEND;TZID=America/New_York:20270930T102300
+SUMMARY:King tide near Brunswick (predicted only) (67% chance of flooding)
+DESCRIPTION:Predicted high tide 9.32 ft MLLW at 9:23 AM at NOAA tide pred
+ iction station Howe Street Pier\, Brunswick (8677406). PREDICTED ONLY: t
+ here is no NOAA water level sensor here\, so the chance uses water measu
+ red at Fort Pulaski and Fernandina Beach\, which has been running about 
+ 0.51 ft above predictions. Flood level used 9.7 ft MLLW (NWS action leve
+ l). Check the National Weather Service water level forecast before you g
+ o: https://water.noaa.gov/gauges/sbng1 . Map flooding with the Sea Level
+  Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-gac-BRUN-20271001@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271001T090900
+DTEND;TZID=America/New_York:20271001T110900
+SUMMARY:King tide near Brunswick (predicted only) (69% chance of flooding)
+DESCRIPTION:Predicted high tide 9.34 ft MLLW at 10:09 AM at NOAA tide pre
+ diction station Howe Street Pier\, Brunswick (8677406). PREDICTED ONLY: 
+ there is no NOAA water level sensor here\, so the chance uses water meas
+ ured at Fort Pulaski and Fernandina Beach\, which has been running about
+  0.51 ft above predictions. Flood level used 9.7 ft MLLW (NWS action lev
+ el). Check the National Weather Service water level forecast before you 
+ go: https://water.noaa.gov/gauges/sbng1 . Map flooding with the Sea Leve
+ l Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-gac-BRUN-20271002@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271002T095600
+DTEND;TZID=America/New_York:20271002T115600
+SUMMARY:King tide near Brunswick (predicted only) (54% chance of flooding)
+DESCRIPTION:Predicted high tide 9.16 ft MLLW at 10:56 AM at NOAA tide pre
+ diction station Howe Street Pier\, Brunswick (8677406). PREDICTED ONLY: 
+ there is no NOAA water level sensor here\, so the chance uses water meas
+ ured at Fort Pulaski and Fernandina Beach\, which has been running about
+  0.51 ft above predictions. Flood level used 9.7 ft MLLW (NWS action lev
+ el). Check the National Weather Service water level forecast before you 
+ go: https://water.noaa.gov/gauges/sbng1 . Map flooding with the Sea Leve
+ l Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-gac-BRUN-20271018@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271018T095700
+DTEND;TZID=America/New_York:20271018T115700
+SUMMARY:Amplified tide near Brunswick (predicted only) (30% chance of flo
+ oding)
+DESCRIPTION:Predicted high tide 8.88 ft MLLW at 10:57 AM at NOAA tide pre
+ diction station Howe Street Pier\, Brunswick (8677406). PREDICTED ONLY: 
+ there is no NOAA water level sensor here\, so the chance uses water meas
+ ured at Fort Pulaski and Fernandina Beach\, which has been running about
+  0.51 ft above predictions. Flood level used 9.7 ft MLLW (NWS action lev
+ el). Check the National Weather Service water level forecast before you 
+ go: https://water.noaa.gov/gauges/sbng1 . Map flooding with the Sea Leve
+ l Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-gac-BRUN-20271028@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271028T071700
+DTEND;TZID=America/New_York:20271028T091700
+SUMMARY:King tide near Brunswick (predicted only) (49% chance of flooding)
+DESCRIPTION:Predicted high tide 9.10 ft MLLW at 8:17 AM at NOAA tide pred
+ iction station Howe Street Pier\, Brunswick (8677406). PREDICTED ONLY: t
+ here is no NOAA water level sensor here\, so the chance uses water measu
+ red at Fort Pulaski and Fernandina Beach\, which has been running about 
+ 0.51 ft above predictions. Flood level used 9.7 ft MLLW (NWS action leve
+ l). Check the National Weather Service water level forecast before you g
+ o: https://water.noaa.gov/gauges/sbng1 . Map flooding with the Sea Level
+  Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-gac-BRUN-20271029@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271029T080200
+DTEND;TZID=America/New_York:20271029T100200
+SUMMARY:King tide near Brunswick (predicted only) (60% chance of flooding)
+DESCRIPTION:Predicted high tide 9.23 ft MLLW at 9:02 AM at NOAA tide pred
+ iction station Howe Street Pier\, Brunswick (8677406). PREDICTED ONLY: t
+ here is no NOAA water level sensor here\, so the chance uses water measu
+ red at Fort Pulaski and Fernandina Beach\, which has been running about 
+ 0.51 ft above predictions. Flood level used 9.7 ft MLLW (NWS action leve
+ l). Check the National Weather Service water level forecast before you g
+ o: https://water.noaa.gov/gauges/sbng1 . Map flooding with the Sea Level
+  Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-gac-BRUN-20271030@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271030T084500
+DTEND;TZID=America/New_York:20271030T104500
+SUMMARY:King tide near Brunswick (predicted only) (54% chance of flooding)
+DESCRIPTION:Predicted high tide 9.16 ft MLLW at 9:45 AM at NOAA tide pred
+ iction station Howe Street Pier\, Brunswick (8677406). PREDICTED ONLY: t
+ here is no NOAA water level sensor here\, so the chance uses water measu
+ red at Fort Pulaski and Fernandina Beach\, which has been running about 
+ 0.51 ft above predictions. Flood level used 9.7 ft MLLW (NWS action leve
+ l). Check the National Weather Service water level forecast before you g
+ o: https://water.noaa.gov/gauges/sbng1 . Map flooding with the Sea Level
+  Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-gac-BRUN-20271031@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271031T092900
+DTEND;TZID=America/New_York:20271031T112900
+SUMMARY:Amplified tide near Brunswick (predicted only) (34% chance of flo
+ oding)
+DESCRIPTION:Predicted high tide 8.94 ft MLLW at 10:29 AM at NOAA tide pre
+ diction station Howe Street Pier\, Brunswick (8677406). PREDICTED ONLY: 
+ there is no NOAA water level sensor here\, so the chance uses water meas
+ ured at Fort Pulaski and Fernandina Beach\, which has been running about
+  0.51 ft above predictions. Flood level used 9.7 ft MLLW (NWS action lev
+ el). Check the National Weather Service water level forecast before you 
+ go: https://water.noaa.gov/gauges/sbng1 . Map flooding with the Sea Leve
+ l Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-gac-BRUN-20271114@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271114T070900
+DTEND;TZID=America/New_York:20271114T090900
+SUMMARY:Amplified tide near Brunswick (predicted only) (32% chance of flo
+ oding)
+DESCRIPTION:Predicted high tide 8.91 ft MLLW at 8:09 AM at NOAA tide pred
+ iction station Howe Street Pier\, Brunswick (8677406). PREDICTED ONLY: t
+ here is no NOAA water level sensor here\, so the chance uses water measu
+ red at Fort Pulaski and Fernandina Beach\, which has been running about 
+ 0.51 ft above predictions. Flood level used 9.7 ft MLLW (NWS action leve
+ l). Check the National Weather Service water level forecast before you g
+ o: https://water.noaa.gov/gauges/sbng1 . Map flooding with the Sea Level
+  Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-gac-BRUN-20271115@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271115T075400
+DTEND;TZID=America/New_York:20271115T095400
+SUMMARY:Amplified tide near Brunswick (predicted only) (44% chance of flo
+ oding)
+DESCRIPTION:Predicted high tide 9.06 ft MLLW at 8:54 AM at NOAA tide pred
+ iction station Howe Street Pier\, Brunswick (8677406). PREDICTED ONLY: t
+ here is no NOAA water level sensor here\, so the chance uses water measu
+ red at Fort Pulaski and Fernandina Beach\, which has been running about 
+ 0.51 ft above predictions. Flood level used 9.7 ft MLLW (NWS action leve
+ l). Check the National Weather Service water level forecast before you g
+ o: https://water.noaa.gov/gauges/sbng1 . Map flooding with the Sea Level
+  Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-gac-BRUN-20271116@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271116T084200
+DTEND;TZID=America/New_York:20271116T104200
+SUMMARY:Amplified tide near Brunswick (predicted only) (44% chance of flo
+ oding)
+DESCRIPTION:Predicted high tide 9.06 ft MLLW at 9:42 AM at NOAA tide pred
+ iction station Howe Street Pier\, Brunswick (8677406). PREDICTED ONLY: t
+ here is no NOAA water level sensor here\, so the chance uses water measu
+ red at Fort Pulaski and Fernandina Beach\, which has been running about 
+ 0.51 ft above predictions. Flood level used 9.7 ft MLLW (NWS action leve
+ l). Check the National Weather Service water level forecast before you g
+ o: https://water.noaa.gov/gauges/sbng1 . Map flooding with the Sea Level
+  Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-gac-BRUN-20271117@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271117T093400
+DTEND;TZID=America/New_York:20271117T113400
+SUMMARY:Amplified tide near Brunswick (predicted only) (33% chance of flo
+ oding)
+DESCRIPTION:Predicted high tide 8.93 ft MLLW at 10:34 AM at NOAA tide pre
+ diction station Howe Street Pier\, Brunswick (8677406). PREDICTED ONLY: 
+ there is no NOAA water level sensor here\, so the chance uses water meas
+ ured at Fort Pulaski and Fernandina Beach\, which has been running about
+  0.51 ft above predictions. Flood level used 9.7 ft MLLW (NWS action lev
+ el). Check the National Weather Service water level forecast before you 
+ go: https://water.noaa.gov/gauges/sbng1 . Map flooding with the Sea Leve
+ l Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-gac-BRUN-20271214@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271214T073900
+DTEND;TZID=America/New_York:20271214T093900
+SUMMARY:Amplified tide near Brunswick (predicted only) (37% chance of flo
+ oding)
+DESCRIPTION:Predicted high tide 8.98 ft MLLW at 8:39 AM at NOAA tide pred
+ iction station Howe Street Pier\, Brunswick (8677406). PREDICTED ONLY: t
+ here is no NOAA water level sensor here\, so the chance uses water measu
+ red at Fort Pulaski and Fernandina Beach\, which has been running about 
+ 0.51 ft above predictions. Flood level used 9.7 ft MLLW (NWS action leve
+ l). Check the National Weather Service water level forecast before you g
+ o: https://water.noaa.gov/gauges/sbng1 . Map flooding with the Sea Level
+  Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-gac-BRUN-20271215@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271215T083000
+DTEND;TZID=America/New_York:20271215T103000
+SUMMARY:Amplified tide near Brunswick (predicted only) (38% chance of flo
+ oding)
+DESCRIPTION:Predicted high tide 9.00 ft MLLW at 9:30 AM at NOAA tide pred
+ iction station Howe Street Pier\, Brunswick (8677406). PREDICTED ONLY: t
+ here is no NOAA water level sensor here\, so the chance uses water measu
+ red at Fort Pulaski and Fernandina Beach\, which has been running about 
+ 0.51 ft above predictions. Flood level used 9.7 ft MLLW (NWS action leve
+ l). Check the National Weather Service water level forecast before you g
+ o: https://water.noaa.gov/gauges/sbng1 . Map flooding with the Sea Level
+  Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-gac-BRUN-20271216@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271216T092400
+DTEND;TZID=America/New_York:20271216T112400
+SUMMARY:Amplified tide near Brunswick (predicted only) (28% chance of flo
+ oding)
+DESCRIPTION:Predicted high tide 8.86 ft MLLW at 10:24 AM at NOAA tide pre
+ diction station Howe Street Pier\, Brunswick (8677406). PREDICTED ONLY: 
+ there is no NOAA water level sensor here\, so the chance uses water meas
+ ured at Fort Pulaski and Fernandina Beach\, which has been running about
+  0.51 ft above predictions. Flood level used 9.7 ft MLLW (NWS action lev
+ el). Check the National Weather Service water level forecast before you 
+ go: https://water.noaa.gov/gauges/sbng1 . Map flooding with the Sea Leve
+ l Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR
