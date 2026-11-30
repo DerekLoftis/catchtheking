@@ -124,6 +124,10 @@ tbody tr{cursor:pointer} tbody tr:hover{background:var(--watch)}
 svg text{fill:var(--muted);font-family:var(--body)}
 .map circle{cursor:pointer}
 @media (prefers-reduced-motion:no-preference){.day{transition:background .15s}}
+/* today: bold border that grows and shrinks */
+.day.today::before{content:"";position:absolute;inset:-3px;border:3px solid var(--ink);border-radius:5px;pointer-events:none;z-index:4;animation:ctkpulse 1.6s ease-in-out infinite}
+@keyframes ctkpulse{0%,100%{inset:-2px;border-width:3px}50%{inset:-6px;border-width:5px}}
+@media (prefers-reduced-motion:reduce){.day.today::before{animation:none;inset:-4px;border-width:4px}}
 </style>
 
 <div class="wrap">
@@ -209,6 +213,7 @@ const F={}; D.fields.forEach((f,i)=>F[f]=i);
 const ST={}; D.stations.forEach(s=>ST[s.id]=s);
 const days=[]; for(let d=new Date(Date.UTC(2027,0,1));d.getUTCFullYear()==2027;d=new Date(d.getTime()+864e5)) days.push(d);
 const iso=d=>d.toISOString().slice(0,10);
+const TODAY=new Intl.DateTimeFormat("en-CA",{timeZone:"America/New_York",year:"numeric",month:"2-digit",day:"2-digit"}).format(new Date());
 let state={st:"VA",sel:null,fDay:false,fWe:false,val:"pct",curve:false};
 try{const s=JSON.parse(localStorage.getItem("ctk27md")||"{}"); if(s.st&&(s.st=="VA"||ST[s.st])) state.st=s.st;}catch(e){}
 function save(){try{localStorage.setItem("ctk27md",JSON.stringify({st:state.st}))}catch(e){}}
@@ -257,6 +262,7 @@ function render(){
         title+=": "+p+"% chance of reaching "+lvlName(ST[state.st])+", peak "+r[F.pred_max].toFixed(2)+" ft MLLW";}
       if(state.fWe && !we) cls+=" dim";
       if(state.sel==i) cls+=" sel";
+      if(ds===TODAY) cls+=" today";
       const me=D.moon[ds]||[]; const ctk=false;
       if(ctk){cls+=" ctkday";inner='<img class="bgi crown" src="'+A.logos.crown+'" alt="">'+inner; title+=" · Catch the King 2027";}
       else if(me.length){const ph=me.includes("full")?"full":me.includes("new")?"new":""; const pg=me.includes("perigee");

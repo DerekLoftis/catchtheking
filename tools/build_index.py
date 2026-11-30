@@ -106,6 +106,12 @@ def build():
         b.append(f"<h2>{y}</h2><div class=\"cards\">")
         for c in [c for c in cfg if c["year"] == y]:
             d = f"{c['year']}/{c['state']}/"
+            if c.get("live"):
+                b.append(
+                    f'<div class="card"><h3>{html.escape(c["name"])}</h3><p>{html.escape(c["blurb"])}</p>'
+                    f'<div class="btns"><a class="btn primary" href="{d}">Open live scorecard</a>'
+                    f'<a class="btn" href="{c["year"]}/{c["scores"]}">Scores (csv)</a></div></div>')
+                continue
             n = len(gauges(c["year"], c["state"]))
             b.append(
                 f'<div class="card"><h3>{html.escape(c["name"])}</h3><p>{html.escape(c["blurb"])}</p>'
@@ -135,7 +141,7 @@ def build():
          "<h3>Outlook</h3><ol><li>Click <b>Outlook</b> next to your gauge below (Outlook.com or Microsoft 365 on the web).</li><li>Click <b>Import</b>.</li></ol>"
          '<p class="note">Desktop Outlook: Add Calendar, From Internet, and paste the feed address.</p>']
     for y in years:
-        for c in [c for c in cfg if c["year"] == y]:
+        for c in [c for c in cfg if c["year"] == y and not c.get("live")]:
             s.append(f'<h2 id="{y}-{c["state"]}">{html.escape(c["name"])} {y}</h2>'
                      f'<p class="note"><a href="../{y}/{c["state"]}/">Open the {html.escape(c["name"])} calendar</a></p>'
                      '<div class="wrap"><table><thead><tr><th>Tide gauge</th><th>Events</th><th>Subscribe</th><th>Copy link</th></tr></thead><tbody>')
