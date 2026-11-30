@@ -29,6 +29,13 @@
       "xlsx": "GA_Tidal_Flooding_Calendar_2027_data.xlsx"
     },
     {
+      "year": "2027", "state": "ga-coast", "name": "Georgia Coast",
+      "title": "Georgia Coast Tidal Flooding Calendar 2027",
+      "blurb": "The whole Georgia coast from Tybee and Savannah to Brunswick and St. Marys: 3 NOAA gauges plus 7 NOAA tide prediction stations (marked predicted only).",
+      "pdf": "GA_Coast_Tidal_Flooding_Calendar_2027_print.pdf",
+      "xlsx": "GA_Coast_Tidal_Flooding_Calendar_2027_data.xlsx"
+    },
+    {
       "year": "2027", "state": "nc", "name": "North Carolina",
       "title": "North Carolina Tidal Flooding Calendar 2027",
       "blurb": "All six NOAA tide gauges on the North Carolina coast, from Duck and the Outer Banks to Wilmington.",
@@ -52,7 +59,7 @@
     {
       "year": "2026",
       "state": "va",
-      "name": "Virginia 2026, graded live",
+      "name": "Virginia 2026",
       "live": true,
       "scores": "CTK2026_live_scores.csv",
       "blurb": "The 2026 Virginia calendar and a dynamic per-gauge version, each graded every day at 12 NOAA gauges with wind, rain and the Gulf Stream taken into account."
@@ -60,7 +67,7 @@
     {
       "year": "2026",
       "state": "nc",
-      "name": "North Carolina 2026, graded live",
+      "name": "North Carolina 2026",
       "live": true,
       "scores": "CTK2026_live_scores.csv",
       "blurb": "The 2026 North Carolina King Tides calendar and a dynamic per-gauge version, each graded every day at the six NOAA gauges in North Carolina."
