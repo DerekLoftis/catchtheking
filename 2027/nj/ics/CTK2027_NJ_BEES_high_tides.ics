@@ -1,0 +1,1087 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//VIMS CCRM//New Jersey Tidal Flooding Calendar 2027//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:2027 high tides (NJ) - Beesleys Point (Ocean City)
+X-WR-TIMEZONE:America/New_York
+REFRESH-INTERVAL;VALUE=DURATION:P7D
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:ctk2027-nj-BEES-20270121@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270121T055600
+DTEND;TZID=America/New_York:20270121T075600
+SUMMARY:Highest tides of the month near Beesleys Point (Ocean City) (24% 
+ chance of flooding)
+DESCRIPTION:Predicted high tide 4.36 ft MLLW at 6:56 AM at NOAA tide stat
+ ion Beesleys Point (Ocean City) (8534975). Predicted only: no water leve
+ l sensor here\, so the chance comes from the NOAA gauge at Atlantic City
+ . Check the National Weather Service water level forecast for Atlantic C
+ ity before you go: https://water.noaa.gov/gauges/acyn4 . Map flooding wi
+ th the Sea Level Rise app for Catch the King: https://www.vims.edu/kingt
+ ide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-BEES-20270122@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270122T065000
+DTEND;TZID=America/New_York:20270122T085000
+SUMMARY:Amplified tide near Beesleys Point (Ocean City) (35% chance of fl
+ ooding)
+DESCRIPTION:Predicted high tide 4.49 ft MLLW at 7:50 AM at NOAA tide stat
+ ion Beesleys Point (Ocean City) (8534975). Predicted only: no water leve
+ l sensor here\, so the chance comes from the NOAA gauge at Atlantic City
+ . Check the National Weather Service water level forecast for Atlantic C
+ ity before you go: https://water.noaa.gov/gauges/acyn4 . Map flooding wi
+ th the Sea Level Rise app for Catch the King: https://www.vims.edu/kingt
+ ide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-BEES-20270123@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270123T074100
+DTEND;TZID=America/New_York:20270123T094100
+SUMMARY:Amplified tide near Beesleys Point (Ocean City) (34% chance of fl
+ ooding)
+DESCRIPTION:Predicted high tide 4.49 ft MLLW at 8:41 AM at NOAA tide stat
+ ion Beesleys Point (Ocean City) (8534975). Predicted only: no water leve
+ l sensor here\, so the chance comes from the NOAA gauge at Atlantic City
+ . Check the National Weather Service water level forecast for Atlantic C
+ ity before you go: https://water.noaa.gov/gauges/acyn4 . Map flooding wi
+ th the Sea Level Rise app for Catch the King: https://www.vims.edu/kingt
+ ide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-BEES-20270219@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270219T054300
+DTEND;TZID=America/New_York:20270219T074300
+SUMMARY:Highest tides of the month near Beesleys Point (Ocean City) (15% 
+ chance of flooding)
+DESCRIPTION:Predicted high tide 4.19 ft MLLW at 6:43 AM at NOAA tide stat
+ ion Beesleys Point (Ocean City) (8534975). Predicted only: no water leve
+ l sensor here\, so the chance comes from the NOAA gauge at Atlantic City
+ . Check the National Weather Service water level forecast for Atlantic C
+ ity before you go: https://water.noaa.gov/gauges/acyn4 . Map flooding wi
+ th the Sea Level Rise app for Catch the King: https://www.vims.edu/kingt
+ ide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-BEES-20270220@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270220T063600
+DTEND;TZID=America/New_York:20270220T083600
+SUMMARY:Highest tides of the month near Beesleys Point (Ocean City) (20% 
+ chance of flooding)
+DESCRIPTION:Predicted high tide 4.29 ft MLLW at 7:36 AM at NOAA tide stat
+ ion Beesleys Point (Ocean City) (8534975). Predicted only: no water leve
+ l sensor here\, so the chance comes from the NOAA gauge at Atlantic City
+ . Check the National Weather Service water level forecast for Atlantic C
+ ity before you go: https://water.noaa.gov/gauges/acyn4 . Map flooding wi
+ th the Sea Level Rise app for Catch the King: https://www.vims.edu/kingt
+ ide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-BEES-20270221@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270221T072400
+DTEND;TZID=America/New_York:20270221T092400
+SUMMARY:Highest tides of the month near Beesleys Point (Ocean City) (19% 
+ chance of flooding)
+DESCRIPTION:Predicted high tide 4.26 ft MLLW at 8:24 AM at NOAA tide stat
+ ion Beesleys Point (Ocean City) (8534975). Predicted only: no water leve
+ l sensor here\, so the chance comes from the NOAA gauge at Atlantic City
+ . Check the National Weather Service water level forecast for Atlantic C
+ ity before you go: https://water.noaa.gov/gauges/acyn4 . Map flooding wi
+ th the Sea Level Rise app for Catch the King: https://www.vims.edu/kingt
+ ide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-BEES-20270322@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270322T202800
+DTEND;TZID=America/New_York:20270322T222800
+SUMMARY:Highest tides of the month near Beesleys Point (Ocean City) (15% 
+ chance of flooding)
+DESCRIPTION:Predicted high tide 4.18 ft MLLW at 9:28 PM at NOAA tide stat
+ ion Beesleys Point (Ocean City) (8534975). Predicted only: no water leve
+ l sensor here\, so the chance comes from the NOAA gauge at Atlantic City
+ . Check the National Weather Service water level forecast for Atlantic C
+ ity before you go: https://water.noaa.gov/gauges/acyn4 . Map flooding wi
+ th the Sea Level Rise app for Catch the King: https://www.vims.edu/kingt
+ ide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-BEES-20270323@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270323T211000
+DTEND;TZID=America/New_York:20270323T231000
+SUMMARY:Highest tides of the month near Beesleys Point (Ocean City) (16% 
+ chance of flooding)
+DESCRIPTION:Predicted high tide 4.21 ft MLLW at 10:10 PM at NOAA tide sta
+ tion Beesleys Point (Ocean City) (8534975). Predicted only: no water lev
+ el sensor here\, so the chance comes from the NOAA gauge at Atlantic Cit
+ y. Check the National Weather Service water level forecast for Atlantic 
+ City before you go: https://water.noaa.gov/gauges/acyn4 . Map flooding w
+ ith the Sea Level Rise app for Catch the King: https://www.vims.edu/king
+ tide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-BEES-20270324@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270324T215100
+DTEND;TZID=America/New_York:20270324T235100
+SUMMARY:Highest tides of the month near Beesleys Point (Ocean City) (13% 
+ chance of flooding)
+DESCRIPTION:Predicted high tide 4.11 ft MLLW at 10:51 PM at NOAA tide sta
+ tion Beesleys Point (Ocean City) (8534975). Predicted only: no water lev
+ el sensor here\, so the chance comes from the NOAA gauge at Atlantic Cit
+ y. Check the National Weather Service water level forecast for Atlantic 
+ City before you go: https://water.noaa.gov/gauges/acyn4 . Map flooding w
+ ith the Sea Level Rise app for Catch the King: https://www.vims.edu/king
+ tide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-BEES-20270419@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270419T191900
+DTEND;TZID=America/New_York:20270419T211900
+SUMMARY:Highest tides of the month near Beesleys Point (Ocean City) (20% 
+ chance of flooding)
+DESCRIPTION:Predicted high tide 4.29 ft MLLW at 8:19 PM at NOAA tide stat
+ ion Beesleys Point (Ocean City) (8534975). Predicted only: no water leve
+ l sensor here\, so the chance comes from the NOAA gauge at Atlantic City
+ . Check the National Weather Service water level forecast for Atlantic C
+ ity before you go: https://water.noaa.gov/gauges/acyn4 . Map flooding wi
+ th the Sea Level Rise app for Catch the King: https://www.vims.edu/kingt
+ ide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-BEES-20270420@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270420T200200
+DTEND;TZID=America/New_York:20270420T220200
+SUMMARY:Highest tides of the month near Beesleys Point (Ocean City) (26% 
+ chance of flooding)
+DESCRIPTION:Predicted high tide 4.37 ft MLLW at 9:02 PM at NOAA tide stat
+ ion Beesleys Point (Ocean City) (8534975). Predicted only: no water leve
+ l sensor here\, so the chance comes from the NOAA gauge at Atlantic City
+ . Check the National Weather Service water level forecast for Atlantic C
+ ity before you go: https://water.noaa.gov/gauges/acyn4 . Map flooding wi
+ th the Sea Level Rise app for Catch the King: https://www.vims.edu/kingt
+ ide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-BEES-20270421@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270421T204300
+DTEND;TZID=America/New_York:20270421T224300
+SUMMARY:Highest tides of the month near Beesleys Point (Ocean City) (24% 
+ chance of flooding)
+DESCRIPTION:Predicted high tide 4.36 ft MLLW at 9:43 PM at NOAA tide stat
+ ion Beesleys Point (Ocean City) (8534975). Predicted only: no water leve
+ l sensor here\, so the chance comes from the NOAA gauge at Atlantic City
+ . Check the National Weather Service water level forecast for Atlantic C
+ ity before you go: https://water.noaa.gov/gauges/acyn4 . Map flooding wi
+ th the Sea Level Rise app for Catch the King: https://www.vims.edu/kingt
+ ide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-BEES-20270506@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270506T201000
+DTEND;TZID=America/New_York:20270506T221000
+SUMMARY:Amplified tide near Beesleys Point (Ocean City) (36% chance of fl
+ ooding)
+DESCRIPTION:Predicted high tide 4.50 ft MLLW at 9:10 PM at NOAA tide stat
+ ion Beesleys Point (Ocean City) (8534975). Predicted only: no water leve
+ l sensor here\, so the chance comes from the NOAA gauge at Atlantic City
+ . Check the National Weather Service water level forecast for Atlantic C
+ ity before you go: https://water.noaa.gov/gauges/acyn4 . Map flooding wi
+ th the Sea Level Rise app for Catch the King: https://www.vims.edu/kingt
+ ide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-BEES-20270507@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270507T205500
+DTEND;TZID=America/New_York:20270507T225500
+SUMMARY:Amplified tide near Beesleys Point (Ocean City) (46% chance of fl
+ ooding)
+DESCRIPTION:Predicted high tide 4.59 ft MLLW at 9:55 PM at NOAA tide stat
+ ion Beesleys Point (Ocean City) (8534975). Predicted only: no water leve
+ l sensor here\, so the chance comes from the NOAA gauge at Atlantic City
+ . Check the National Weather Service water level forecast for Atlantic C
+ ity before you go: https://water.noaa.gov/gauges/acyn4 . Map flooding wi
+ th the Sea Level Rise app for Catch the King: https://www.vims.edu/kingt
+ ide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-BEES-20270508@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270508T214200
+DTEND;TZID=America/New_York:20270508T234200
+SUMMARY:Amplified tide near Beesleys Point (Ocean City) (45% chance of fl
+ ooding)
+DESCRIPTION:Predicted high tide 4.58 ft MLLW at 10:42 PM at NOAA tide sta
+ tion Beesleys Point (Ocean City) (8534975). Predicted only: no water lev
+ el sensor here\, so the chance comes from the NOAA gauge at Atlantic Cit
+ y. Check the National Weather Service water level forecast for Atlantic 
+ City before you go: https://water.noaa.gov/gauges/acyn4 . Map flooding w
+ ith the Sea Level Rise app for Catch the King: https://www.vims.edu/king
+ tide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-BEES-20270509@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270509T223500
+DTEND;TZID=America/New_York:20270510T003500
+SUMMARY:Amplified tide near Beesleys Point (Ocean City) (34% chance of fl
+ ooding)
+DESCRIPTION:Predicted high tide 4.48 ft MLLW at 11:35 PM at NOAA tide sta
+ tion Beesleys Point (Ocean City) (8534975). Predicted only: no water lev
+ el sensor here\, so the chance comes from the NOAA gauge at Atlantic Cit
+ y. Check the National Weather Service water level forecast for Atlantic 
+ City before you go: https://water.noaa.gov/gauges/acyn4 . Map flooding w
+ ith the Sea Level Rise app for Catch the King: https://www.vims.edu/king
+ tide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-BEES-20270603@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270603T190000
+DTEND;TZID=America/New_York:20270603T210000
+SUMMARY:Amplified tide near Beesleys Point (Ocean City) (41% chance of fl
+ ooding)
+DESCRIPTION:Predicted high tide 4.55 ft MLLW at 8:00 PM at NOAA tide stat
+ ion Beesleys Point (Ocean City) (8534975). Predicted only: no water leve
+ l sensor here\, so the chance comes from the NOAA gauge at Atlantic City
+ . Check the National Weather Service water level forecast for Atlantic C
+ ity before you go: https://water.noaa.gov/gauges/acyn4 . Map flooding wi
+ th the Sea Level Rise app for Catch the King: https://www.vims.edu/kingt
+ ide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-BEES-20270604@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270604T195000
+DTEND;TZID=America/New_York:20270604T215000
+SUMMARY:King tide near Beesleys Point (Ocean City) (62% chance of flooding)
+DESCRIPTION:Predicted high tide 4.74 ft MLLW at 8:50 PM at NOAA tide stat
+ ion Beesleys Point (Ocean City) (8534975). Predicted only: no water leve
+ l sensor here\, so the chance comes from the NOAA gauge at Atlantic City
+ . Check the National Weather Service water level forecast for Atlantic C
+ ity before you go: https://water.noaa.gov/gauges/acyn4 . Map flooding wi
+ th the Sea Level Rise app for Catch the King: https://www.vims.edu/kingt
+ ide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-BEES-20270605@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270605T204100
+DTEND;TZID=America/New_York:20270605T224100
+SUMMARY:King tide near Beesleys Point (Ocean City) (71% chance of flooding)
+DESCRIPTION:Predicted high tide 4.83 ft MLLW at 9:41 PM at NOAA tide stat
+ ion Beesleys Point (Ocean City) (8534975). Predicted only: no water leve
+ l sensor here\, so the chance comes from the NOAA gauge at Atlantic City
+ . Check the National Weather Service water level forecast for Atlantic C
+ ity before you go: https://water.noaa.gov/gauges/acyn4 . Map flooding wi
+ th the Sea Level Rise app for Catch the King: https://www.vims.edu/kingt
+ ide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-BEES-20270606@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270606T213200
+DTEND;TZID=America/New_York:20270606T233200
+SUMMARY:King tide near Beesleys Point (Ocean City) (69% chance of flooding)
+DESCRIPTION:Predicted high tide 4.80 ft MLLW at 10:32 PM at NOAA tide sta
+ tion Beesleys Point (Ocean City) (8534975). Predicted only: no water lev
+ el sensor here\, so the chance comes from the NOAA gauge at Atlantic Cit
+ y. Check the National Weather Service water level forecast for Atlantic 
+ City before you go: https://water.noaa.gov/gauges/acyn4 . Map flooding w
+ ith the Sea Level Rise app for Catch the King: https://www.vims.edu/king
+ tide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-BEES-20270607@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270607T222600
+DTEND;TZID=America/New_York:20270608T002600
+SUMMARY:King tide near Beesleys Point (Ocean City) (54% chance of flooding)
+DESCRIPTION:Predicted high tide 4.66 ft MLLW at 11:26 PM at NOAA tide sta
+ tion Beesleys Point (Ocean City) (8534975). Predicted only: no water lev
+ el sensor here\, so the chance comes from the NOAA gauge at Atlantic Cit
+ y. Check the National Weather Service water level forecast for Atlantic 
+ City before you go: https://water.noaa.gov/gauges/acyn4 . Map flooding w
+ ith the Sea Level Rise app for Catch the King: https://www.vims.edu/king
+ tide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-BEES-20270609@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270608T232200
+DTEND;TZID=America/New_York:20270609T012200
+SUMMARY:Amplified tide near Beesleys Point (Ocean City) (31% chance of fl
+ ooding)
+DESCRIPTION:Predicted high tide 4.44 ft MLLW at 12:22 AM at NOAA tide sta
+ tion Beesleys Point (Ocean City) (8534975). Predicted only: no water lev
+ el sensor here\, so the chance comes from the NOAA gauge at Atlantic Cit
+ y. Check the National Weather Service water level forecast for Atlantic 
+ City before you go: https://water.noaa.gov/gauges/acyn4 . Map flooding w
+ ith the Sea Level Rise app for Catch the King: https://www.vims.edu/king
+ tide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-BEES-20270701@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270701T174400
+DTEND;TZID=America/New_York:20270701T194400
+SUMMARY:Amplified tide near Beesleys Point (Ocean City) (28% chance of fl
+ ooding)
+DESCRIPTION:Predicted high tide 4.41 ft MLLW at 6:44 PM at NOAA tide stat
+ ion Beesleys Point (Ocean City) (8534975). Predicted only: no water leve
+ l sensor here\, so the chance comes from the NOAA gauge at Atlantic City
+ . Check the National Weather Service water level forecast for Atlantic C
+ ity before you go: https://water.noaa.gov/gauges/acyn4 . Map flooding wi
+ th the Sea Level Rise app for Catch the King: https://www.vims.edu/kingt
+ ide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-BEES-20270702@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270702T183900
+DTEND;TZID=America/New_York:20270702T203900
+SUMMARY:King tide near Beesleys Point (Ocean City) (53% chance of flooding)
+DESCRIPTION:Predicted high tide 4.66 ft MLLW at 7:39 PM at NOAA tide stat
+ ion Beesleys Point (Ocean City) (8534975). Predicted only: no water leve
+ l sensor here\, so the chance comes from the NOAA gauge at Atlantic City
+ . Check the National Weather Service water level forecast for Atlantic C
+ ity before you go: https://water.noaa.gov/gauges/acyn4 . Map flooding wi
+ th the Sea Level Rise app for Catch the King: https://www.vims.edu/kingt
+ ide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-BEES-20270703@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270703T193500
+DTEND;TZID=America/New_York:20270703T213500
+SUMMARY:King tide near Beesleys Point (Ocean City) (73% chance of flooding)
+DESCRIPTION:Predicted high tide 4.85 ft MLLW at 8:35 PM at NOAA tide stat
+ ion Beesleys Point (Ocean City) (8534975). Predicted only: no water leve
+ l sensor here\, so the chance comes from the NOAA gauge at Atlantic City
+ . Check the National Weather Service water level forecast for Atlantic C
+ ity before you go: https://water.noaa.gov/gauges/acyn4 . Map flooding wi
+ th the Sea Level Rise app for Catch the King: https://www.vims.edu/kingt
+ ide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-BEES-20270704@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270704T202800
+DTEND;TZID=America/New_York:20270704T222800
+SUMMARY:King tide near Beesleys Point (Ocean City) (80% chance of flooding)
+DESCRIPTION:Predicted high tide 4.93 ft MLLW at 9:28 PM at NOAA tide stat
+ ion Beesleys Point (Ocean City) (8534975). Predicted only: no water leve
+ l sensor here\, so the chance comes from the NOAA gauge at Atlantic City
+ . Check the National Weather Service water level forecast for Atlantic C
+ ity before you go: https://water.noaa.gov/gauges/acyn4 . Map flooding wi
+ th the Sea Level Rise app for Catch the King: https://www.vims.edu/kingt
+ ide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-BEES-20270705@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270705T212000
+DTEND;TZID=America/New_York:20270705T232000
+SUMMARY:King tide near Beesleys Point (Ocean City) (77% chance of flooding)
+DESCRIPTION:Predicted high tide 4.89 ft MLLW at 10:20 PM at NOAA tide sta
+ tion Beesleys Point (Ocean City) (8534975). Predicted only: no water lev
+ el sensor here\, so the chance comes from the NOAA gauge at Atlantic Cit
+ y. Check the National Weather Service water level forecast for Atlantic 
+ City before you go: https://water.noaa.gov/gauges/acyn4 . Map flooding w
+ ith the Sea Level Rise app for Catch the King: https://www.vims.edu/king
+ tide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-BEES-20270706@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270706T221200
+DTEND;TZID=America/New_York:20270707T001200
+SUMMARY:King tide near Beesleys Point (Ocean City) (60% chance of flooding)
+DESCRIPTION:Predicted high tide 4.72 ft MLLW at 11:12 PM at NOAA tide sta
+ tion Beesleys Point (Ocean City) (8534975). Predicted only: no water lev
+ el sensor here\, so the chance comes from the NOAA gauge at Atlantic Cit
+ y. Check the National Weather Service water level forecast for Atlantic 
+ City before you go: https://water.noaa.gov/gauges/acyn4 . Map flooding w
+ ith the Sea Level Rise app for Catch the King: https://www.vims.edu/king
+ tide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-BEES-20270708@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270707T230500
+DTEND;TZID=America/New_York:20270708T010500
+SUMMARY:Amplified tide near Beesleys Point (Ocean City) (31% chance of fl
+ ooding)
+DESCRIPTION:Predicted high tide 4.44 ft MLLW at 12:05 AM at NOAA tide sta
+ tion Beesleys Point (Ocean City) (8534975). Predicted only: no water lev
+ el sensor here\, so the chance comes from the NOAA gauge at Atlantic Cit
+ y. Check the National Weather Service water level forecast for Atlantic 
+ City before you go: https://water.noaa.gov/gauges/acyn4 . Map flooding w
+ ith the Sea Level Rise app for Catch the King: https://www.vims.edu/king
+ tide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-BEES-20270730@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270730T172600
+DTEND;TZID=America/New_York:20270730T192600
+SUMMARY:Amplified tide near Beesleys Point (Ocean City) (33% chance of fl
+ ooding)
+DESCRIPTION:Predicted high tide 4.46 ft MLLW at 6:26 PM at NOAA tide stat
+ ion Beesleys Point (Ocean City) (8534975). Predicted only: no water leve
+ l sensor here\, so the chance comes from the NOAA gauge at Atlantic City
+ . Check the National Weather Service water level forecast for Atlantic C
+ ity before you go: https://water.noaa.gov/gauges/acyn4 . Map flooding wi
+ th the Sea Level Rise app for Catch the King: https://www.vims.edu/kingt
+ ide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-BEES-20270731@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270731T182300
+DTEND;TZID=America/New_York:20270731T202300
+SUMMARY:King tide near Beesleys Point (Ocean City) (58% chance of flooding)
+DESCRIPTION:Predicted high tide 4.71 ft MLLW at 7:23 PM at NOAA tide stat
+ ion Beesleys Point (Ocean City) (8534975). Predicted only: no water leve
+ l sensor here\, so the chance comes from the NOAA gauge at Atlantic City
+ . Check the National Weather Service water level forecast for Atlantic C
+ ity before you go: https://water.noaa.gov/gauges/acyn4 . Map flooding wi
+ th the Sea Level Rise app for Catch the King: https://www.vims.edu/kingt
+ ide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-BEES-20270801@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270801T192000
+DTEND;TZID=America/New_York:20270801T212000
+SUMMARY:King tide near Beesleys Point (Ocean City) (76% chance of flooding)
+DESCRIPTION:Predicted high tide 4.88 ft MLLW at 8:20 PM at NOAA tide stat
+ ion Beesleys Point (Ocean City) (8534975). Predicted only: no water leve
+ l sensor here\, so the chance comes from the NOAA gauge at Atlantic City
+ . Check the National Weather Service water level forecast for Atlantic C
+ ity before you go: https://water.noaa.gov/gauges/acyn4 . Map flooding wi
+ th the Sea Level Rise app for Catch the King: https://www.vims.edu/kingt
+ ide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-BEES-20270802@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270802T201300
+DTEND;TZID=America/New_York:20270802T221300
+SUMMARY:King tide near Beesleys Point (Ocean City) (80% chance of flooding)
+DESCRIPTION:Predicted high tide 4.94 ft MLLW at 9:13 PM at NOAA tide stat
+ ion Beesleys Point (Ocean City) (8534975). Predicted only: no water leve
+ l sensor here\, so the chance comes from the NOAA gauge at Atlantic City
+ . Check the National Weather Service water level forecast for Atlantic C
+ ity before you go: https://water.noaa.gov/gauges/acyn4 . Map flooding wi
+ th the Sea Level Rise app for Catch the King: https://www.vims.edu/kingt
+ ide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-BEES-20270803@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270803T210300
+DTEND;TZID=America/New_York:20270803T230300
+SUMMARY:King tide near Beesleys Point (Ocean City) (74% chance of flooding)
+DESCRIPTION:Predicted high tide 4.87 ft MLLW at 10:03 PM at NOAA tide sta
+ tion Beesleys Point (Ocean City) (8534975). Predicted only: no water lev
+ el sensor here\, so the chance comes from the NOAA gauge at Atlantic Cit
+ y. Check the National Weather Service water level forecast for Atlantic 
+ City before you go: https://water.noaa.gov/gauges/acyn4 . Map flooding w
+ ith the Sea Level Rise app for Catch the King: https://www.vims.edu/king
+ tide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-BEES-20270804@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270804T215200
+DTEND;TZID=America/New_York:20270804T235200
+SUMMARY:King tide near Beesleys Point (Ocean City) (52% chance of flooding)
+DESCRIPTION:Predicted high tide 4.65 ft MLLW at 10:52 PM at NOAA tide sta
+ tion Beesleys Point (Ocean City) (8534975). Predicted only: no water lev
+ el sensor here\, so the chance comes from the NOAA gauge at Atlantic Cit
+ y. Check the National Weather Service water level forecast for Atlantic 
+ City before you go: https://water.noaa.gov/gauges/acyn4 . Map flooding w
+ ith the Sea Level Rise app for Catch the King: https://www.vims.edu/king
+ tide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-BEES-20270828@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270828T171100
+DTEND;TZID=America/New_York:20270828T191100
+SUMMARY:Amplified tide near Beesleys Point (Ocean City) (34% chance of fl
+ ooding)
+DESCRIPTION:Predicted high tide 4.48 ft MLLW at 6:11 PM at NOAA tide stat
+ ion Beesleys Point (Ocean City) (8534975). Predicted only: no water leve
+ l sensor here\, so the chance comes from the NOAA gauge at Atlantic City
+ . Check the National Weather Service water level forecast for Atlantic C
+ ity before you go: https://water.noaa.gov/gauges/acyn4 . Map flooding wi
+ th the Sea Level Rise app for Catch the King: https://www.vims.edu/kingt
+ ide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-BEES-20270829@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270829T180800
+DTEND;TZID=America/New_York:20270829T200800
+SUMMARY:King tide near Beesleys Point (Ocean City) (56% chance of flooding)
+DESCRIPTION:Predicted high tide 4.68 ft MLLW at 7:08 PM at NOAA tide stat
+ ion Beesleys Point (Ocean City) (8534975). Predicted only: no water leve
+ l sensor here\, so the chance comes from the NOAA gauge at Atlantic City
+ . Check the National Weather Service water level forecast for Atlantic C
+ ity before you go: https://water.noaa.gov/gauges/acyn4 . Map flooding wi
+ th the Sea Level Rise app for Catch the King: https://www.vims.edu/kingt
+ ide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-BEES-20270830@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270830T190300
+DTEND;TZID=America/New_York:20270830T210300
+SUMMARY:King tide near Beesleys Point (Ocean City) (68% chance of flooding)
+DESCRIPTION:Predicted high tide 4.80 ft MLLW at 8:03 PM at NOAA tide stat
+ ion Beesleys Point (Ocean City) (8534975). Predicted only: no water leve
+ l sensor here\, so the chance comes from the NOAA gauge at Atlantic City
+ . Check the National Weather Service water level forecast for Atlantic C
+ ity before you go: https://water.noaa.gov/gauges/acyn4 . Map flooding wi
+ th the Sea Level Rise app for Catch the King: https://www.vims.edu/kingt
+ ide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-BEES-20270831@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270831T195400
+DTEND;TZID=America/New_York:20270831T215400
+SUMMARY:King tide near Beesleys Point (Ocean City) (69% chance of flooding)
+DESCRIPTION:Predicted high tide 4.81 ft MLLW at 8:54 PM at NOAA tide stat
+ ion Beesleys Point (Ocean City) (8534975). Predicted only: no water leve
+ l sensor here\, so the chance comes from the NOAA gauge at Atlantic City
+ . Check the National Weather Service water level forecast for Atlantic C
+ ity before you go: https://water.noaa.gov/gauges/acyn4 . Map flooding wi
+ th the Sea Level Rise app for Catch the King: https://www.vims.edu/kingt
+ ide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-BEES-20270901@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270901T204300
+DTEND;TZID=America/New_York:20270901T224300
+SUMMARY:King tide near Beesleys Point (Ocean City) (57% chance of flooding)
+DESCRIPTION:Predicted high tide 4.69 ft MLLW at 9:43 PM at NOAA tide stat
+ ion Beesleys Point (Ocean City) (8534975). Predicted only: no water leve
+ l sensor here\, so the chance comes from the NOAA gauge at Atlantic City
+ . Check the National Weather Service water level forecast for Atlantic C
+ ity before you go: https://water.noaa.gov/gauges/acyn4 . Map flooding wi
+ th the Sea Level Rise app for Catch the King: https://www.vims.edu/kingt
+ ide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-BEES-20270902@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270902T091100
+DTEND;TZID=America/New_York:20270902T111100
+SUMMARY:King tide near Beesleys Point (Ocean City) (47% chance of flooding)
+DESCRIPTION:Predicted high tide 4.61 ft MLLW at 10:11 AM at NOAA tide sta
+ tion Beesleys Point (Ocean City) (8534975). Predicted only: no water lev
+ el sensor here\, so the chance comes from the NOAA gauge at Atlantic Cit
+ y. Check the National Weather Service water level forecast for Atlantic 
+ City before you go: https://water.noaa.gov/gauges/acyn4 . Map flooding w
+ ith the Sea Level Rise app for Catch the King: https://www.vims.edu/king
+ tide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-BEES-20270903@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270903T095800
+DTEND;TZID=America/New_York:20270903T115800
+SUMMARY:King tide near Beesleys Point (Ocean City) (47% chance of flooding)
+DESCRIPTION:Predicted high tide 4.60 ft MLLW at 10:58 AM at NOAA tide sta
+ tion Beesleys Point (Ocean City) (8534975). Predicted only: no water lev
+ el sensor here\, so the chance comes from the NOAA gauge at Atlantic Cit
+ y. Check the National Weather Service water level forecast for Atlantic 
+ City before you go: https://water.noaa.gov/gauges/acyn4 . Map flooding w
+ ith the Sea Level Rise app for Catch the King: https://www.vims.edu/king
+ tide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-BEES-20270904@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270904T104600
+DTEND;TZID=America/New_York:20270904T124600
+SUMMARY:Amplified tide near Beesleys Point (Ocean City) (35% chance of fl
+ ooding)
+DESCRIPTION:Predicted high tide 4.49 ft MLLW at 11:46 AM at NOAA tide sta
+ tion Beesleys Point (Ocean City) (8534975). Predicted only: no water lev
+ el sensor here\, so the chance comes from the NOAA gauge at Atlantic Cit
+ y. Check the National Weather Service water level forecast for Atlantic 
+ City before you go: https://water.noaa.gov/gauges/acyn4 . Map flooding w
+ ith the Sea Level Rise app for Catch the King: https://www.vims.edu/king
+ tide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-BEES-20270927@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270927T175100
+DTEND;TZID=America/New_York:20270927T195100
+SUMMARY:Amplified tide near Beesleys Point (Ocean City) (35% chance of fl
+ ooding)
+DESCRIPTION:Predicted high tide 4.49 ft MLLW at 6:51 PM at NOAA tide stat
+ ion Beesleys Point (Ocean City) (8534975). Predicted only: no water leve
+ l sensor here\, so the chance comes from the NOAA gauge at Atlantic City
+ . Check the National Weather Service water level forecast for Atlantic C
+ ity before you go: https://water.noaa.gov/gauges/acyn4 . Map flooding wi
+ th the Sea Level Rise app for Catch the King: https://www.vims.edu/kingt
+ ide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-BEES-20270928@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270928T184300
+DTEND;TZID=America/New_York:20270928T204300
+SUMMARY:Amplified tide near Beesleys Point (Ocean City) (39% chance of fl
+ ooding)
+DESCRIPTION:Predicted high tide 4.53 ft MLLW at 7:43 PM at NOAA tide stat
+ ion Beesleys Point (Ocean City) (8534975). Predicted only: no water leve
+ l sensor here\, so the chance comes from the NOAA gauge at Atlantic City
+ . Check the National Weather Service water level forecast for Atlantic C
+ ity before you go: https://water.noaa.gov/gauges/acyn4 . Map flooding wi
+ th the Sea Level Rise app for Catch the King: https://www.vims.edu/kingt
+ ide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-BEES-20270929@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270929T071300
+DTEND;TZID=America/New_York:20270929T091300
+SUMMARY:Amplified tide near Beesleys Point (Ocean City) (43% chance of fl
+ ooding)
+DESCRIPTION:Predicted high tide 4.57 ft MLLW at 8:13 AM at NOAA tide stat
+ ion Beesleys Point (Ocean City) (8534975). Predicted only: no water leve
+ l sensor here\, so the chance comes from the NOAA gauge at Atlantic City
+ . Check the National Weather Service water level forecast for Atlantic C
+ ity before you go: https://water.noaa.gov/gauges/acyn4 . Map flooding wi
+ th the Sea Level Rise app for Catch the King: https://www.vims.edu/kingt
+ ide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-BEES-20270930@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270930T080000
+DTEND;TZID=America/New_York:20270930T100000
+SUMMARY:King tide near Beesleys Point (Ocean City) (65% chance of flooding)
+DESCRIPTION:Predicted high tide 4.76 ft MLLW at 9:00 AM at NOAA tide stat
+ ion Beesleys Point (Ocean City) (8534975). Predicted only: no water leve
+ l sensor here\, so the chance comes from the NOAA gauge at Atlantic City
+ . Check the National Weather Service water level forecast for Atlantic C
+ ity before you go: https://water.noaa.gov/gauges/acyn4 . Map flooding wi
+ th the Sea Level Rise app for Catch the King: https://www.vims.edu/kingt
+ ide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-BEES-20271001@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271001T084500
+DTEND;TZID=America/New_York:20271001T104500
+SUMMARY:King tide near Beesleys Point (Ocean City) (71% chance of flooding)
+DESCRIPTION:Predicted high tide 4.82 ft MLLW at 9:45 AM at NOAA tide stat
+ ion Beesleys Point (Ocean City) (8534975). Predicted only: no water leve
+ l sensor here\, so the chance comes from the NOAA gauge at Atlantic City
+ . Check the National Weather Service water level forecast for Atlantic C
+ ity before you go: https://water.noaa.gov/gauges/acyn4 . Map flooding wi
+ th the Sea Level Rise app for Catch the King: https://www.vims.edu/kingt
+ ide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-BEES-20271002@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271002T092900
+DTEND;TZID=America/New_York:20271002T112900
+SUMMARY:King tide near Beesleys Point (Ocean City) (64% chance of flooding)
+DESCRIPTION:Predicted high tide 4.75 ft MLLW at 10:29 AM at NOAA tide sta
+ tion Beesleys Point (Ocean City) (8534975). Predicted only: no water lev
+ el sensor here\, so the chance comes from the NOAA gauge at Atlantic Cit
+ y. Check the National Weather Service water level forecast for Atlantic 
+ City before you go: https://water.noaa.gov/gauges/acyn4 . Map flooding w
+ ith the Sea Level Rise app for Catch the King: https://www.vims.edu/king
+ tide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-BEES-20271003@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271003T101400
+DTEND;TZID=America/New_York:20271003T121400
+SUMMARY:Amplified tide near Beesleys Point (Ocean City) (43% chance of fl
+ ooding)
+DESCRIPTION:Predicted high tide 4.57 ft MLLW at 11:14 AM at NOAA tide sta
+ tion Beesleys Point (Ocean City) (8534975). Predicted only: no water lev
+ el sensor here\, so the chance comes from the NOAA gauge at Atlantic Cit
+ y. Check the National Weather Service water level forecast for Atlantic 
+ City before you go: https://water.noaa.gov/gauges/acyn4 . Map flooding w
+ ith the Sea Level Rise app for Catch the King: https://www.vims.edu/king
+ tide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-BEES-20271017@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271017T085100
+DTEND;TZID=America/New_York:20271017T105100
+SUMMARY:Amplified tide near Beesleys Point (Ocean City) (30% chance of fl
+ ooding)
+DESCRIPTION:Predicted high tide 4.43 ft MLLW at 9:51 AM at NOAA tide stat
+ ion Beesleys Point (Ocean City) (8534975). Predicted only: no water leve
+ l sensor here\, so the chance comes from the NOAA gauge at Atlantic City
+ . Check the National Weather Service water level forecast for Atlantic C
+ ity before you go: https://water.noaa.gov/gauges/acyn4 . Map flooding wi
+ th the Sea Level Rise app for Catch the King: https://www.vims.edu/kingt
+ ide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-BEES-20271018@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271018T093100
+DTEND;TZID=America/New_York:20271018T113100
+SUMMARY:Amplified tide near Beesleys Point (Ocean City) (32% chance of fl
+ ooding)
+DESCRIPTION:Predicted high tide 4.45 ft MLLW at 10:31 AM at NOAA tide sta
+ tion Beesleys Point (Ocean City) (8534975). Predicted only: no water lev
+ el sensor here\, so the chance comes from the NOAA gauge at Atlantic Cit
+ y. Check the National Weather Service water level forecast for Atlantic 
+ City before you go: https://water.noaa.gov/gauges/acyn4 . Map flooding w
+ ith the Sea Level Rise app for Catch the King: https://www.vims.edu/king
+ tide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-BEES-20271019@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271019T101500
+DTEND;TZID=America/New_York:20271019T121500
+SUMMARY:Amplified tide near Beesleys Point (Ocean City) (28% chance of fl
+ ooding)
+DESCRIPTION:Predicted high tide 4.41 ft MLLW at 11:15 AM at NOAA tide sta
+ tion Beesleys Point (Ocean City) (8534975). Predicted only: no water lev
+ el sensor here\, so the chance comes from the NOAA gauge at Atlantic Cit
+ y. Check the National Weather Service water level forecast for Atlantic 
+ City before you go: https://water.noaa.gov/gauges/acyn4 . Map flooding w
+ ith the Sea Level Rise app for Catch the King: https://www.vims.edu/king
+ tide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-BEES-20271027@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271027T060400
+DTEND;TZID=America/New_York:20271027T080400
+SUMMARY:Amplified tide near Beesleys Point (Ocean City) (29% chance of fl
+ ooding)
+DESCRIPTION:Predicted high tide 4.41 ft MLLW at 7:04 AM at NOAA tide stat
+ ion Beesleys Point (Ocean City) (8534975). Predicted only: no water leve
+ l sensor here\, so the chance comes from the NOAA gauge at Atlantic City
+ . Check the National Weather Service water level forecast for Atlantic C
+ ity before you go: https://water.noaa.gov/gauges/acyn4 . Map flooding wi
+ th the Sea Level Rise app for Catch the King: https://www.vims.edu/kingt
+ ide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-BEES-20271028@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271028T065100
+DTEND;TZID=America/New_York:20271028T085100
+SUMMARY:King tide near Beesleys Point (Ocean City) (50% chance of flooding)
+DESCRIPTION:Predicted high tide 4.63 ft MLLW at 7:51 AM at NOAA tide stat
+ ion Beesleys Point (Ocean City) (8534975). Predicted only: no water leve
+ l sensor here\, so the chance comes from the NOAA gauge at Atlantic City
+ . Check the National Weather Service water level forecast for Atlantic C
+ ity before you go: https://water.noaa.gov/gauges/acyn4 . Map flooding wi
+ th the Sea Level Rise app for Catch the King: https://www.vims.edu/kingt
+ ide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-BEES-20271029@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271029T073700
+DTEND;TZID=America/New_York:20271029T093700
+SUMMARY:King tide near Beesleys Point (Ocean City) (63% chance of flooding)
+DESCRIPTION:Predicted high tide 4.75 ft MLLW at 8:37 AM at NOAA tide stat
+ ion Beesleys Point (Ocean City) (8534975). Predicted only: no water leve
+ l sensor here\, so the chance comes from the NOAA gauge at Atlantic City
+ . Check the National Weather Service water level forecast for Atlantic C
+ ity before you go: https://water.noaa.gov/gauges/acyn4 . Map flooding wi
+ th the Sea Level Rise app for Catch the King: https://www.vims.edu/kingt
+ ide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-BEES-20271030@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271030T082100
+DTEND;TZID=America/New_York:20271030T102100
+SUMMARY:King tide near Beesleys Point (Ocean City) (63% chance of flooding)
+DESCRIPTION:Predicted high tide 4.75 ft MLLW at 9:21 AM at NOAA tide stat
+ ion Beesleys Point (Ocean City) (8534975). Predicted only: no water leve
+ l sensor here\, so the chance comes from the NOAA gauge at Atlantic City
+ . Check the National Weather Service water level forecast for Atlantic C
+ ity before you go: https://water.noaa.gov/gauges/acyn4 . Map flooding wi
+ th the Sea Level Rise app for Catch the King: https://www.vims.edu/kingt
+ ide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-BEES-20271031@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271031T090400
+DTEND;TZID=America/New_York:20271031T110400
+SUMMARY:King tide near Beesleys Point (Ocean City) (51% chance of flooding)
+DESCRIPTION:Predicted high tide 4.64 ft MLLW at 10:04 AM at NOAA tide sta
+ tion Beesleys Point (Ocean City) (8534975). Predicted only: no water lev
+ el sensor here\, so the chance comes from the NOAA gauge at Atlantic Cit
+ y. Check the National Weather Service water level forecast for Atlantic 
+ City before you go: https://water.noaa.gov/gauges/acyn4 . Map flooding w
+ ith the Sea Level Rise app for Catch the King: https://www.vims.edu/king
+ tide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-BEES-20271101@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271101T094600
+DTEND;TZID=America/New_York:20271101T114600
+SUMMARY:Amplified tide near Beesleys Point (Ocean City) (32% chance of fl
+ ooding)
+DESCRIPTION:Predicted high tide 4.45 ft MLLW at 10:46 AM at NOAA tide sta
+ tion Beesleys Point (Ocean City) (8534975). Predicted only: no water lev
+ el sensor here\, so the chance comes from the NOAA gauge at Atlantic Cit
+ y. Check the National Weather Service water level forecast for Atlantic 
+ City before you go: https://water.noaa.gov/gauges/acyn4 . Map flooding w
+ ith the Sea Level Rise app for Catch the King: https://www.vims.edu/king
+ tide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-BEES-20271114@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271114T064800
+DTEND;TZID=America/New_York:20271114T084800
+SUMMARY:Amplified tide near Beesleys Point (Ocean City) (32% chance of fl
+ ooding)
+DESCRIPTION:Predicted high tide 4.45 ft MLLW at 7:48 AM at NOAA tide stat
+ ion Beesleys Point (Ocean City) (8534975). Predicted only: no water leve
+ l sensor here\, so the chance comes from the NOAA gauge at Atlantic City
+ . Check the National Weather Service water level forecast for Atlantic C
+ ity before you go: https://water.noaa.gov/gauges/acyn4 . Map flooding wi
+ th the Sea Level Rise app for Catch the King: https://www.vims.edu/kingt
+ ide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-BEES-20271115@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271115T073100
+DTEND;TZID=America/New_York:20271115T093100
+SUMMARY:Amplified tide near Beesleys Point (Ocean City) (41% chance of fl
+ ooding)
+DESCRIPTION:Predicted high tide 4.55 ft MLLW at 8:31 AM at NOAA tide stat
+ ion Beesleys Point (Ocean City) (8534975). Predicted only: no water leve
+ l sensor here\, so the chance comes from the NOAA gauge at Atlantic City
+ . Check the National Weather Service water level forecast for Atlantic C
+ ity before you go: https://water.noaa.gov/gauges/acyn4 . Map flooding wi
+ th the Sea Level Rise app for Catch the King: https://www.vims.edu/kingt
+ ide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-BEES-20271116@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271116T081600
+DTEND;TZID=America/New_York:20271116T101600
+SUMMARY:Amplified tide near Beesleys Point (Ocean City) (42% chance of fl
+ ooding)
+DESCRIPTION:Predicted high tide 4.56 ft MLLW at 9:16 AM at NOAA tide stat
+ ion Beesleys Point (Ocean City) (8534975). Predicted only: no water leve
+ l sensor here\, so the chance comes from the NOAA gauge at Atlantic City
+ . Check the National Weather Service water level forecast for Atlantic C
+ ity before you go: https://water.noaa.gov/gauges/acyn4 . Map flooding wi
+ th the Sea Level Rise app for Catch the King: https://www.vims.edu/kingt
+ ide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-BEES-20271117@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271117T090500
+DTEND;TZID=America/New_York:20271117T110500
+SUMMARY:Amplified tide near Beesleys Point (Ocean City) (34% chance of fl
+ ooding)
+DESCRIPTION:Predicted high tide 4.49 ft MLLW at 10:05 AM at NOAA tide sta
+ tion Beesleys Point (Ocean City) (8534975). Predicted only: no water lev
+ el sensor here\, so the chance comes from the NOAA gauge at Atlantic Cit
+ y. Check the National Weather Service water level forecast for Atlantic 
+ City before you go: https://water.noaa.gov/gauges/acyn4 . Map flooding w
+ ith the Sea Level Rise app for Catch the King: https://www.vims.edu/king
+ tide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-BEES-20271127@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271127T061700
+DTEND;TZID=America/New_York:20271127T081700
+SUMMARY:Amplified tide near Beesleys Point (Ocean City) (30% chance of fl
+ ooding)
+DESCRIPTION:Predicted high tide 4.43 ft MLLW at 7:17 AM at NOAA tide stat
+ ion Beesleys Point (Ocean City) (8534975). Predicted only: no water leve
+ l sensor here\, so the chance comes from the NOAA gauge at Atlantic City
+ . Check the National Weather Service water level forecast for Atlantic C
+ ity before you go: https://water.noaa.gov/gauges/acyn4 . Map flooding wi
+ th the Sea Level Rise app for Catch the King: https://www.vims.edu/kingt
+ ide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-BEES-20271128@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271128T070100
+DTEND;TZID=America/New_York:20271128T090100
+SUMMARY:Amplified tide near Beesleys Point (Ocean City) (29% chance of fl
+ ooding)
+DESCRIPTION:Predicted high tide 4.42 ft MLLW at 8:01 AM at NOAA tide stat
+ ion Beesleys Point (Ocean City) (8534975). Predicted only: no water leve
+ l sensor here\, so the chance comes from the NOAA gauge at Atlantic City
+ . Check the National Weather Service water level forecast for Atlantic C
+ ity before you go: https://water.noaa.gov/gauges/acyn4 . Map flooding wi
+ th the Sea Level Rise app for Catch the King: https://www.vims.edu/kingt
+ ide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-BEES-20271214@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271214T071700
+DTEND;TZID=America/New_York:20271214T091700
+SUMMARY:Amplified tide near Beesleys Point (Ocean City) (38% chance of fl
+ ooding)
+DESCRIPTION:Predicted high tide 4.51 ft MLLW at 8:17 AM at NOAA tide stat
+ ion Beesleys Point (Ocean City) (8534975). Predicted only: no water leve
+ l sensor here\, so the chance comes from the NOAA gauge at Atlantic City
+ . Check the National Weather Service water level forecast for Atlantic C
+ ity before you go: https://water.noaa.gov/gauges/acyn4 . Map flooding wi
+ th the Sea Level Rise app for Catch the King: https://www.vims.edu/kingt
+ ide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-BEES-20271215@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271215T080500
+DTEND;TZID=America/New_York:20271215T100500
+SUMMARY:Amplified tide near Beesleys Point (Ocean City) (40% chance of fl
+ ooding)
+DESCRIPTION:Predicted high tide 4.54 ft MLLW at 9:05 AM at NOAA tide stat
+ ion Beesleys Point (Ocean City) (8534975). Predicted only: no water leve
+ l sensor here\, so the chance comes from the NOAA gauge at Atlantic City
+ . Check the National Weather Service water level forecast for Atlantic C
+ ity before you go: https://water.noaa.gov/gauges/acyn4 . Map flooding wi
+ th the Sea Level Rise app for Catch the King: https://www.vims.edu/kingt
+ ide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-BEES-20271216@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271216T085500
+DTEND;TZID=America/New_York:20271216T105500
+SUMMARY:Amplified tide near Beesleys Point (Ocean City) (31% chance of fl
+ ooding)
+DESCRIPTION:Predicted high tide 4.45 ft MLLW at 9:55 AM at NOAA tide stat
+ ion Beesleys Point (Ocean City) (8534975). Predicted only: no water leve
+ l sensor here\, so the chance comes from the NOAA gauge at Atlantic City
+ . Check the National Weather Service water level forecast for Atlantic C
+ ity before you go: https://water.noaa.gov/gauges/acyn4 . Map flooding wi
+ th the Sea Level Rise app for Catch the King: https://www.vims.edu/kingt
+ ide/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

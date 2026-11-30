@@ -1,0 +1,836 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//VIMS CCRM//Connecticut Tidal Flooding Calendar 2027//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:2027 high tides (CT) - Hartford (Connecticut River)
+X-WR-TIMEZONE:America/New_York
+REFRESH-INTERVAL;VALUE=DURATION:P7D
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:ctk2027-ct-HART-20270121@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270121T122300
+DTEND;TZID=America/New_York:20270121T142300
+SUMMARY:Highest tides of the month near Hartford (Connecticut River) (18%
+  chance of flooding)
+DESCRIPTION:Predicted high tide 2.36 ft MLLW at 1:23 PM at NOAA tide stat
+ ion Hartford (Connecticut River) (8464464). Predicted only: no water lev
+ el sensor here\, so the chance comes from the NOAA gauge at New London. 
+ Check the National Weather Service water level forecast for New London b
+ efore you go: https://water.noaa.gov/gauges/nlhc3 . Map flooding with th
+ e Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ct-HART-20270122@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270122T131400
+DTEND;TZID=America/New_York:20270122T151400
+SUMMARY:Highest tides of the month near Hartford (Connecticut River) (20%
+  chance of flooding)
+DESCRIPTION:Predicted high tide 2.39 ft MLLW at 2:14 PM at NOAA tide stat
+ ion Hartford (Connecticut River) (8464464). Predicted only: no water lev
+ el sensor here\, so the chance comes from the NOAA gauge at New London. 
+ Check the National Weather Service water level forecast for New London b
+ efore you go: https://water.noaa.gov/gauges/nlhc3 . Map flooding with th
+ e Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ct-HART-20270123@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270123T140500
+DTEND;TZID=America/New_York:20270123T160500
+SUMMARY:Highest tides of the month near Hartford (Connecticut River) (17%
+  chance of flooding)
+DESCRIPTION:Predicted high tide 2.34 ft MLLW at 3:05 PM at NOAA tide stat
+ ion Hartford (Connecticut River) (8464464). Predicted only: no water lev
+ el sensor here\, so the chance comes from the NOAA gauge at New London. 
+ Check the National Weather Service water level forecast for New London b
+ efore you go: https://water.noaa.gov/gauges/nlhc3 . Map flooding with th
+ e Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ct-HART-20270219@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270219T120900
+DTEND;TZID=America/New_York:20270219T140900
+SUMMARY:Highest tides of the month near Hartford (Connecticut River) (11%
+  chance of flooding)
+DESCRIPTION:Predicted high tide 2.24 ft MLLW at 1:09 PM at NOAA tide stat
+ ion Hartford (Connecticut River) (8464464). Predicted only: no water lev
+ el sensor here\, so the chance comes from the NOAA gauge at New London. 
+ Check the National Weather Service water level forecast for New London b
+ efore you go: https://water.noaa.gov/gauges/nlhc3 . Map flooding with th
+ e Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ct-HART-20270220@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270220T125900
+DTEND;TZID=America/New_York:20270220T145900
+SUMMARY:Highest tides of the month near Hartford (Connecticut River) (12%
+  chance of flooding)
+DESCRIPTION:Predicted high tide 2.25 ft MLLW at 1:59 PM at NOAA tide stat
+ ion Hartford (Connecticut River) (8464464). Predicted only: no water lev
+ el sensor here\, so the chance comes from the NOAA gauge at New London. 
+ Check the National Weather Service water level forecast for New London b
+ efore you go: https://water.noaa.gov/gauges/nlhc3 . Map flooding with th
+ e Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ct-HART-20270221@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270221T134700
+DTEND;TZID=America/New_York:20270221T154700
+SUMMARY:Highest tides of the month near Hartford (Connecticut River) (10%
+  chance of flooding)
+DESCRIPTION:Predicted high tide 2.19 ft MLLW at 2:47 PM at NOAA tide stat
+ ion Hartford (Connecticut River) (8464464). Predicted only: no water lev
+ el sensor here\, so the chance comes from the NOAA gauge at New London. 
+ Check the National Weather Service water level forecast for New London b
+ efore you go: https://water.noaa.gov/gauges/nlhc3 . Map flooding with th
+ e Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ct-HART-20270323@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270323T024500
+DTEND;TZID=America/New_York:20270323T044500
+SUMMARY:Highest tides of the month near Hartford (Connecticut River) (18%
+  chance of flooding)
+DESCRIPTION:Predicted high tide 2.34 ft MLLW at 3:45 AM at NOAA tide stat
+ ion Hartford (Connecticut River) (8464464). Predicted only: no water lev
+ el sensor here\, so the chance comes from the NOAA gauge at New London. 
+ Check the National Weather Service water level forecast for New London b
+ efore you go: https://water.noaa.gov/gauges/nlhc3 . Map flooding with th
+ e Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ct-HART-20270324@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270324T033100
+DTEND;TZID=America/New_York:20270324T053100
+SUMMARY:Highest tides of the month near Hartford (Connecticut River) (18%
+  chance of flooding)
+DESCRIPTION:Predicted high tide 2.35 ft MLLW at 4:31 AM at NOAA tide stat
+ ion Hartford (Connecticut River) (8464464). Predicted only: no water lev
+ el sensor here\, so the chance comes from the NOAA gauge at New London. 
+ Check the National Weather Service water level forecast for New London b
+ efore you go: https://water.noaa.gov/gauges/nlhc3 . Map flooding with th
+ e Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ct-HART-20270325@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270325T041700
+DTEND;TZID=America/New_York:20270325T061700
+SUMMARY:Highest tides of the month near Hartford (Connecticut River) (15%
+  chance of flooding)
+DESCRIPTION:Predicted high tide 2.30 ft MLLW at 5:17 AM at NOAA tide stat
+ ion Hartford (Connecticut River) (8464464). Predicted only: no water lev
+ el sensor here\, so the chance comes from the NOAA gauge at New London. 
+ Check the National Weather Service water level forecast for New London b
+ efore you go: https://water.noaa.gov/gauges/nlhc3 . Map flooding with th
+ e Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ct-HART-20270420@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270420T013800
+DTEND;TZID=America/New_York:20270420T033800
+SUMMARY:Highest tides of the month near Hartford (Connecticut River) (25%
+  chance of flooding)
+DESCRIPTION:Predicted high tide 2.45 ft MLLW at 2:38 AM at NOAA tide stat
+ ion Hartford (Connecticut River) (8464464). Predicted only: no water lev
+ el sensor here\, so the chance comes from the NOAA gauge at New London. 
+ Check the National Weather Service water level forecast for New London b
+ efore you go: https://water.noaa.gov/gauges/nlhc3 . Map flooding with th
+ e Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ct-HART-20270421@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270421T022200
+DTEND;TZID=America/New_York:20270421T042200
+SUMMARY:Highest tides of the month near Hartford (Connecticut River) (27%
+  chance of flooding)
+DESCRIPTION:Predicted high tide 2.48 ft MLLW at 3:22 AM at NOAA tide stat
+ ion Hartford (Connecticut River) (8464464). Predicted only: no water lev
+ el sensor here\, so the chance comes from the NOAA gauge at New London. 
+ Check the National Weather Service water level forecast for New London b
+ efore you go: https://water.noaa.gov/gauges/nlhc3 . Map flooding with th
+ e Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ct-HART-20270422@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270422T030500
+DTEND;TZID=America/New_York:20270422T050500
+SUMMARY:Highest tides of the month near Hartford (Connecticut River) (24%
+  chance of flooding)
+DESCRIPTION:Predicted high tide 2.45 ft MLLW at 4:05 AM at NOAA tide stat
+ ion Hartford (Connecticut River) (8464464). Predicted only: no water lev
+ el sensor here\, so the chance comes from the NOAA gauge at New London. 
+ Check the National Weather Service water level forecast for New London b
+ efore you go: https://water.noaa.gov/gauges/nlhc3 . Map flooding with th
+ e Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ct-HART-20270507@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270507T023800
+DTEND;TZID=America/New_York:20270507T043800
+SUMMARY:Amplified tide near Hartford (Connecticut River) (33% chance of f
+ looding)
+DESCRIPTION:Predicted high tide 2.54 ft MLLW at 3:38 AM at NOAA tide stat
+ ion Hartford (Connecticut River) (8464464). Predicted only: no water lev
+ el sensor here\, so the chance comes from the NOAA gauge at New London. 
+ Check the National Weather Service water level forecast for New London b
+ efore you go: https://water.noaa.gov/gauges/nlhc3 . Map flooding with th
+ e Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ct-HART-20270508@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270508T032300
+DTEND;TZID=America/New_York:20270508T052300
+SUMMARY:Amplified tide near Hartford (Connecticut River) (33% chance of f
+ looding)
+DESCRIPTION:Predicted high tide 2.54 ft MLLW at 4:23 AM at NOAA tide stat
+ ion Hartford (Connecticut River) (8464464). Predicted only: no water lev
+ el sensor here\, so the chance comes from the NOAA gauge at New London. 
+ Check the National Weather Service water level forecast for New London b
+ efore you go: https://water.noaa.gov/gauges/nlhc3 . Map flooding with th
+ e Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ct-HART-20270509@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270509T041300
+DTEND;TZID=America/New_York:20270509T061300
+SUMMARY:Highest tides of the month near Hartford (Connecticut River) (29%
+  chance of flooding)
+DESCRIPTION:Predicted high tide 2.50 ft MLLW at 5:13 AM at NOAA tide stat
+ ion Hartford (Connecticut River) (8464464). Predicted only: no water lev
+ el sensor here\, so the chance comes from the NOAA gauge at New London. 
+ Check the National Weather Service water level forecast for New London b
+ efore you go: https://water.noaa.gov/gauges/nlhc3 . Map flooding with th
+ e Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ct-HART-20270603@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270603T004500
+DTEND;TZID=America/New_York:20270603T024500
+SUMMARY:Amplified tide near Hartford (Connecticut River) (32% chance of f
+ looding)
+DESCRIPTION:Predicted high tide 2.53 ft MLLW at 1:45 AM at NOAA tide stat
+ ion Hartford (Connecticut River) (8464464). Predicted only: no water lev
+ el sensor here\, so the chance comes from the NOAA gauge at New London. 
+ Check the National Weather Service water level forecast for New London b
+ efore you go: https://water.noaa.gov/gauges/nlhc3 . Map flooding with th
+ e Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ct-HART-20270604@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270604T012900
+DTEND;TZID=America/New_York:20270604T032900
+SUMMARY:Amplified tide near Hartford (Connecticut River) (42% chance of f
+ looding)
+DESCRIPTION:Predicted high tide 2.61 ft MLLW at 2:29 AM at NOAA tide stat
+ ion Hartford (Connecticut River) (8464464). Predicted only: no water lev
+ el sensor here\, so the chance comes from the NOAA gauge at New London. 
+ Check the National Weather Service water level forecast for New London b
+ efore you go: https://water.noaa.gov/gauges/nlhc3 . Map flooding with th
+ e Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ct-HART-20270605@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270605T021700
+DTEND;TZID=America/New_York:20270605T041700
+SUMMARY:King tide near Hartford (Connecticut River) (49% chance of floodi
+ ng)
+DESCRIPTION:Predicted high tide 2.66 ft MLLW at 3:17 AM at NOAA tide stat
+ ion Hartford (Connecticut River) (8464464). Predicted only: no water lev
+ el sensor here\, so the chance comes from the NOAA gauge at New London. 
+ Check the National Weather Service water level forecast for New London b
+ efore you go: https://water.noaa.gov/gauges/nlhc3 . Map flooding with th
+ e Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ct-HART-20270606@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270606T030700
+DTEND;TZID=America/New_York:20270606T050700
+SUMMARY:King tide near Hartford (Connecticut River) (49% chance of floodi
+ ng)
+DESCRIPTION:Predicted high tide 2.66 ft MLLW at 4:07 AM at NOAA tide stat
+ ion Hartford (Connecticut River) (8464464). Predicted only: no water lev
+ el sensor here\, so the chance comes from the NOAA gauge at New London. 
+ Check the National Weather Service water level forecast for New London b
+ efore you go: https://water.noaa.gov/gauges/nlhc3 . Map flooding with th
+ e Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ct-HART-20270607@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270607T040100
+DTEND;TZID=America/New_York:20270607T060100
+SUMMARY:Amplified tide near Hartford (Connecticut River) (41% chance of f
+ looding)
+DESCRIPTION:Predicted high tide 2.60 ft MLLW at 5:01 AM at NOAA tide stat
+ ion Hartford (Connecticut River) (8464464). Predicted only: no water lev
+ el sensor here\, so the chance comes from the NOAA gauge at New London. 
+ Check the National Weather Service water level forecast for New London b
+ efore you go: https://water.noaa.gov/gauges/nlhc3 . Map flooding with th
+ e Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ct-HART-20270608@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270608T045800
+DTEND;TZID=America/New_York:20270608T065800
+SUMMARY:Amplified tide near Hartford (Connecticut River) (29% chance of f
+ looding)
+DESCRIPTION:Predicted high tide 2.50 ft MLLW at 5:58 AM at NOAA tide stat
+ ion Hartford (Connecticut River) (8464464). Predicted only: no water lev
+ el sensor here\, so the chance comes from the NOAA gauge at New London. 
+ Check the National Weather Service water level forecast for New London b
+ efore you go: https://water.noaa.gov/gauges/nlhc3 . Map flooding with th
+ e Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ct-HART-20270702@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270702T001900
+DTEND;TZID=America/New_York:20270702T021900
+SUMMARY:Amplified tide near Hartford (Connecticut River) (35% chance of f
+ looding)
+DESCRIPTION:Predicted high tide 2.56 ft MLLW at 1:19 AM at NOAA tide stat
+ ion Hartford (Connecticut River) (8464464). Predicted only: no water lev
+ el sensor here\, so the chance comes from the NOAA gauge at New London. 
+ Check the National Weather Service water level forecast for New London b
+ efore you go: https://water.noaa.gov/gauges/nlhc3 . Map flooding with th
+ e Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ct-HART-20270703@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270703T010900
+DTEND;TZID=America/New_York:20270703T030900
+SUMMARY:Amplified tide near Hartford (Connecticut River) (47% chance of f
+ looding)
+DESCRIPTION:Predicted high tide 2.65 ft MLLW at 2:09 AM at NOAA tide stat
+ ion Hartford (Connecticut River) (8464464). Predicted only: no water lev
+ el sensor here\, so the chance comes from the NOAA gauge at New London. 
+ Check the National Weather Service water level forecast for New London b
+ efore you go: https://water.noaa.gov/gauges/nlhc3 . Map flooding with th
+ e Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ct-HART-20270704@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270704T020100
+DTEND;TZID=America/New_York:20270704T040100
+SUMMARY:King tide near Hartford (Connecticut River) (55% chance of floodi
+ ng)
+DESCRIPTION:Predicted high tide 2.70 ft MLLW at 3:01 AM at NOAA tide stat
+ ion Hartford (Connecticut River) (8464464). Predicted only: no water lev
+ el sensor here\, so the chance comes from the NOAA gauge at New London. 
+ Check the National Weather Service water level forecast for New London b
+ efore you go: https://water.noaa.gov/gauges/nlhc3 . Map flooding with th
+ e Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ct-HART-20270705@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270705T025300
+DTEND;TZID=America/New_York:20270705T045300
+SUMMARY:King tide near Hartford (Connecticut River) (55% chance of floodi
+ ng)
+DESCRIPTION:Predicted high tide 2.69 ft MLLW at 3:53 AM at NOAA tide stat
+ ion Hartford (Connecticut River) (8464464). Predicted only: no water lev
+ el sensor here\, so the chance comes from the NOAA gauge at New London. 
+ Check the National Weather Service water level forecast for New London b
+ efore you go: https://water.noaa.gov/gauges/nlhc3 . Map flooding with th
+ e Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ct-HART-20270706@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270706T034600
+DTEND;TZID=America/New_York:20270706T054600
+SUMMARY:Amplified tide near Hartford (Connecticut River) (44% chance of f
+ looding)
+DESCRIPTION:Predicted high tide 2.63 ft MLLW at 4:46 AM at NOAA tide stat
+ ion Hartford (Connecticut River) (8464464). Predicted only: no water lev
+ el sensor here\, so the chance comes from the NOAA gauge at New London. 
+ Check the National Weather Service water level forecast for New London b
+ efore you go: https://water.noaa.gov/gauges/nlhc3 . Map flooding with th
+ e Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ct-HART-20270707@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270707T044000
+DTEND;TZID=America/New_York:20270707T064000
+SUMMARY:Amplified tide near Hartford (Connecticut River) (29% chance of f
+ looding)
+DESCRIPTION:Predicted high tide 2.50 ft MLLW at 5:40 AM at NOAA tide stat
+ ion Hartford (Connecticut River) (8464464). Predicted only: no water lev
+ el sensor here\, so the chance comes from the NOAA gauge at New London. 
+ Check the National Weather Service water level forecast for New London b
+ efore you go: https://water.noaa.gov/gauges/nlhc3 . Map flooding with th
+ e Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ct-HART-20270731@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270731T000000
+DTEND;TZID=America/New_York:20270731T020000
+SUMMARY:Amplified tide near Hartford (Connecticut River) (33% chance of f
+ looding)
+DESCRIPTION:Predicted high tide 2.54 ft MLLW at 1:00 AM at NOAA tide stat
+ ion Hartford (Connecticut River) (8464464). Predicted only: no water lev
+ el sensor here\, so the chance comes from the NOAA gauge at New London. 
+ Check the National Weather Service water level forecast for New London b
+ efore you go: https://water.noaa.gov/gauges/nlhc3 . Map flooding with th
+ e Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ct-HART-20270801@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270801T005200
+DTEND;TZID=America/New_York:20270801T025200
+SUMMARY:Amplified tide near Hartford (Connecticut River) (44% chance of f
+ looding)
+DESCRIPTION:Predicted high tide 2.63 ft MLLW at 1:52 AM at NOAA tide stat
+ ion Hartford (Connecticut River) (8464464). Predicted only: no water lev
+ el sensor here\, so the chance comes from the NOAA gauge at New London. 
+ Check the National Weather Service water level forecast for New London b
+ efore you go: https://water.noaa.gov/gauges/nlhc3 . Map flooding with th
+ e Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ct-HART-20270802@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270802T014500
+DTEND;TZID=America/New_York:20270802T034500
+SUMMARY:King tide near Hartford (Connecticut River) (51% chance of floodi
+ ng)
+DESCRIPTION:Predicted high tide 2.67 ft MLLW at 2:45 AM at NOAA tide stat
+ ion Hartford (Connecticut River) (8464464). Predicted only: no water lev
+ el sensor here\, so the chance comes from the NOAA gauge at New London. 
+ Check the National Weather Service water level forecast for New London b
+ efore you go: https://water.noaa.gov/gauges/nlhc3 . Map flooding with th
+ e Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ct-HART-20270803@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270803T023600
+DTEND;TZID=America/New_York:20270803T043600
+SUMMARY:King tide near Hartford (Connecticut River) (48% chance of floodi
+ ng)
+DESCRIPTION:Predicted high tide 2.65 ft MLLW at 3:36 AM at NOAA tide stat
+ ion Hartford (Connecticut River) (8464464). Predicted only: no water lev
+ el sensor here\, so the chance comes from the NOAA gauge at New London. 
+ Check the National Weather Service water level forecast for New London b
+ efore you go: https://water.noaa.gov/gauges/nlhc3 . Map flooding with th
+ e Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ct-HART-20270804@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270804T032600
+DTEND;TZID=America/New_York:20270804T052600
+SUMMARY:Amplified tide near Hartford (Connecticut River) (36% chance of f
+ looding)
+DESCRIPTION:Predicted high tide 2.56 ft MLLW at 4:26 AM at NOAA tide stat
+ ion Hartford (Connecticut River) (8464464). Predicted only: no water lev
+ el sensor here\, so the chance comes from the NOAA gauge at New London. 
+ Check the National Weather Service water level forecast for New London b
+ efore you go: https://water.noaa.gov/gauges/nlhc3 . Map flooding with th
+ e Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ct-HART-20270830@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270830T003600
+DTEND;TZID=America/New_York:20270830T023600
+SUMMARY:Amplified tide near Hartford (Connecticut River) (35% chance of f
+ looding)
+DESCRIPTION:Predicted high tide 2.55 ft MLLW at 1:36 AM at NOAA tide stat
+ ion Hartford (Connecticut River) (8464464). Predicted only: no water lev
+ el sensor here\, so the chance comes from the NOAA gauge at New London. 
+ Check the National Weather Service water level forecast for New London b
+ efore you go: https://water.noaa.gov/gauges/nlhc3 . Map flooding with th
+ e Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ct-HART-20270831@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270831T012600
+DTEND;TZID=America/New_York:20270831T032600
+SUMMARY:Amplified tide near Hartford (Connecticut River) (37% chance of f
+ looding)
+DESCRIPTION:Predicted high tide 2.57 ft MLLW at 2:26 AM at NOAA tide stat
+ ion Hartford (Connecticut River) (8464464). Predicted only: no water lev
+ el sensor here\, so the chance comes from the NOAA gauge at New London. 
+ Check the National Weather Service water level forecast for New London b
+ efore you go: https://water.noaa.gov/gauges/nlhc3 . Map flooding with th
+ e Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ct-HART-20270901@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270901T144100
+DTEND;TZID=America/New_York:20270901T164100
+SUMMARY:Amplified tide near Hartford (Connecticut River) (32% chance of f
+ looding)
+DESCRIPTION:Predicted high tide 2.53 ft MLLW at 3:41 PM at NOAA tide stat
+ ion Hartford (Connecticut River) (8464464). Predicted only: no water lev
+ el sensor here\, so the chance comes from the NOAA gauge at New London. 
+ Check the National Weather Service water level forecast for New London b
+ efore you go: https://water.noaa.gov/gauges/nlhc3 . Map flooding with th
+ e Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ct-HART-20270902@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270902T153200
+DTEND;TZID=America/New_York:20270902T173200
+SUMMARY:Amplified tide near Hartford (Connecticut River) (42% chance of f
+ looding)
+DESCRIPTION:Predicted high tide 2.61 ft MLLW at 4:32 PM at NOAA tide stat
+ ion Hartford (Connecticut River) (8464464). Predicted only: no water lev
+ el sensor here\, so the chance comes from the NOAA gauge at New London. 
+ Check the National Weather Service water level forecast for New London b
+ efore you go: https://water.noaa.gov/gauges/nlhc3 . Map flooding with th
+ e Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ct-HART-20270903@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270903T162300
+DTEND;TZID=America/New_York:20270903T182300
+SUMMARY:Amplified tide near Hartford (Connecticut River) (44% chance of f
+ looding)
+DESCRIPTION:Predicted high tide 2.63 ft MLLW at 5:23 PM at NOAA tide stat
+ ion Hartford (Connecticut River) (8464464). Predicted only: no water lev
+ el sensor here\, so the chance comes from the NOAA gauge at New London. 
+ Check the National Weather Service water level forecast for New London b
+ efore you go: https://water.noaa.gov/gauges/nlhc3 . Map flooding with th
+ e Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ct-HART-20270904@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270904T171600
+DTEND;TZID=America/New_York:20270904T191600
+SUMMARY:Amplified tide near Hartford (Connecticut River) (38% chance of f
+ looding)
+DESCRIPTION:Predicted high tide 2.58 ft MLLW at 6:16 PM at NOAA tide stat
+ ion Hartford (Connecticut River) (8464464). Predicted only: no water lev
+ el sensor here\, so the chance comes from the NOAA gauge at New London. 
+ Check the National Weather Service water level forecast for New London b
+ efore you go: https://water.noaa.gov/gauges/nlhc3 . Map flooding with th
+ e Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ct-HART-20270929@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270929T133200
+DTEND;TZID=America/New_York:20270929T153200
+SUMMARY:Amplified tide near Hartford (Connecticut River) (37% chance of f
+ looding)
+DESCRIPTION:Predicted high tide 2.58 ft MLLW at 2:32 PM at NOAA tide stat
+ ion Hartford (Connecticut River) (8464464). Predicted only: no water lev
+ el sensor here\, so the chance comes from the NOAA gauge at New London. 
+ Check the National Weather Service water level forecast for New London b
+ efore you go: https://water.noaa.gov/gauges/nlhc3 . Map flooding with th
+ e Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ct-HART-20270930@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270930T141900
+DTEND;TZID=America/New_York:20270930T161900
+SUMMARY:King tide near Hartford (Connecticut River) (52% chance of floodi
+ ng)
+DESCRIPTION:Predicted high tide 2.68 ft MLLW at 3:19 PM at NOAA tide stat
+ ion Hartford (Connecticut River) (8464464). Predicted only: no water lev
+ el sensor here\, so the chance comes from the NOAA gauge at New London. 
+ Check the National Weather Service water level forecast for New London b
+ efore you go: https://water.noaa.gov/gauges/nlhc3 . Map flooding with th
+ e Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ct-HART-20271001@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271001T150600
+DTEND;TZID=America/New_York:20271001T170600
+SUMMARY:King tide near Hartford (Connecticut River) (58% chance of floodi
+ ng)
+DESCRIPTION:Predicted high tide 2.71 ft MLLW at 4:06 PM at NOAA tide stat
+ ion Hartford (Connecticut River) (8464464). Predicted only: no water lev
+ el sensor here\, so the chance comes from the NOAA gauge at New London. 
+ Check the National Weather Service water level forecast for New London b
+ efore you go: https://water.noaa.gov/gauges/nlhc3 . Map flooding with th
+ e Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ct-HART-20271002@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271002T155400
+DTEND;TZID=America/New_York:20271002T175400
+SUMMARY:King tide near Hartford (Connecticut River) (50% chance of floodi
+ ng)
+DESCRIPTION:Predicted high tide 2.67 ft MLLW at 4:54 PM at NOAA tide stat
+ ion Hartford (Connecticut River) (8464464). Predicted only: no water lev
+ el sensor here\, so the chance comes from the NOAA gauge at New London. 
+ Check the National Weather Service water level forecast for New London b
+ efore you go: https://water.noaa.gov/gauges/nlhc3 . Map flooding with th
+ e Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ct-HART-20271003@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271003T164400
+DTEND;TZID=America/New_York:20271003T184400
+SUMMARY:Amplified tide near Hartford (Connecticut River) (35% chance of f
+ looding)
+DESCRIPTION:Predicted high tide 2.56 ft MLLW at 5:44 PM at NOAA tide stat
+ ion Hartford (Connecticut River) (8464464). Predicted only: no water lev
+ el sensor here\, so the chance comes from the NOAA gauge at New London. 
+ Check the National Weather Service water level forecast for New London b
+ efore you go: https://water.noaa.gov/gauges/nlhc3 . Map flooding with th
+ e Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ct-HART-20271027@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271027T122700
+DTEND;TZID=America/New_York:20271027T142700
+SUMMARY:Amplified tide near Hartford (Connecticut River) (29% chance of f
+ looding)
+DESCRIPTION:Predicted high tide 2.51 ft MLLW at 1:27 PM at NOAA tide stat
+ ion Hartford (Connecticut River) (8464464). Predicted only: no water lev
+ el sensor here\, so the chance comes from the NOAA gauge at New London. 
+ Check the National Weather Service water level forecast for New London b
+ efore you go: https://water.noaa.gov/gauges/nlhc3 . Map flooding with th
+ e Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ct-HART-20271028@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271028T131300
+DTEND;TZID=America/New_York:20271028T151300
+SUMMARY:Amplified tide near Hartford (Connecticut River) (42% chance of f
+ looding)
+DESCRIPTION:Predicted high tide 2.62 ft MLLW at 2:13 PM at NOAA tide stat
+ ion Hartford (Connecticut River) (8464464). Predicted only: no water lev
+ el sensor here\, so the chance comes from the NOAA gauge at New London. 
+ Check the National Weather Service water level forecast for New London b
+ efore you go: https://water.noaa.gov/gauges/nlhc3 . Map flooding with th
+ e Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ct-HART-20271029@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271029T135800
+DTEND;TZID=America/New_York:20271029T155800
+SUMMARY:King tide near Hartford (Connecticut River) (49% chance of floodi
+ ng)
+DESCRIPTION:Predicted high tide 2.66 ft MLLW at 2:58 PM at NOAA tide stat
+ ion Hartford (Connecticut River) (8464464). Predicted only: no water lev
+ el sensor here\, so the chance comes from the NOAA gauge at New London. 
+ Check the National Weather Service water level forecast for New London b
+ efore you go: https://water.noaa.gov/gauges/nlhc3 . Map flooding with th
+ e Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ct-HART-20271030@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271030T144300
+DTEND;TZID=America/New_York:20271030T164300
+SUMMARY:Amplified tide near Hartford (Connecticut River) (45% chance of f
+ looding)
+DESCRIPTION:Predicted high tide 2.63 ft MLLW at 3:43 PM at NOAA tide stat
+ ion Hartford (Connecticut River) (8464464). Predicted only: no water lev
+ el sensor here\, so the chance comes from the NOAA gauge at New London. 
+ Check the National Weather Service water level forecast for New London b
+ efore you go: https://water.noaa.gov/gauges/nlhc3 . Map flooding with th
+ e Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ct-HART-20271031@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271031T152900
+DTEND;TZID=America/New_York:20271031T172900
+SUMMARY:Amplified tide near Hartford (Connecticut River) (34% chance of f
+ looding)
+DESCRIPTION:Predicted high tide 2.55 ft MLLW at 4:29 PM at NOAA tide stat
+ ion Hartford (Connecticut River) (8464464). Predicted only: no water lev
+ el sensor here\, so the chance comes from the NOAA gauge at New London. 
+ Check the National Weather Service water level forecast for New London b
+ efore you go: https://water.noaa.gov/gauges/nlhc3 . Map flooding with th
+ e Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ct-HART-20271114@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271114T132300
+DTEND;TZID=America/New_York:20271114T152300
+SUMMARY:Highest tides of the month near Hartford (Connecticut River) (26%
+  chance of flooding)
+DESCRIPTION:Predicted high tide 2.46 ft MLLW at 2:23 PM at NOAA tide stat
+ ion Hartford (Connecticut River) (8464464). Predicted only: no water lev
+ el sensor here\, so the chance comes from the NOAA gauge at New London. 
+ Check the National Weather Service water level forecast for New London b
+ efore you go: https://water.noaa.gov/gauges/nlhc3 . Map flooding with th
+ e Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ct-HART-20271115@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271115T140400
+DTEND;TZID=America/New_York:20271115T160400
+SUMMARY:Highest tides of the month near Hartford (Connecticut River) (26%
+  chance of flooding)
+DESCRIPTION:Predicted high tide 2.47 ft MLLW at 3:04 PM at NOAA tide stat
+ ion Hartford (Connecticut River) (8464464). Predicted only: no water lev
+ el sensor here\, so the chance comes from the NOAA gauge at New London. 
+ Check the National Weather Service water level forecast for New London b
+ efore you go: https://water.noaa.gov/gauges/nlhc3 . Map flooding with th
+ e Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ct-HART-20271116@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271116T144900
+DTEND;TZID=America/New_York:20271116T164900
+SUMMARY:Highest tides of the month near Hartford (Connecticut River) (24%
+  chance of flooding)
+DESCRIPTION:Predicted high tide 2.44 ft MLLW at 3:49 PM at NOAA tide stat
+ ion Hartford (Connecticut River) (8464464). Predicted only: no water lev
+ el sensor here\, so the chance comes from the NOAA gauge at New London. 
+ Check the National Weather Service water level forecast for New London b
+ efore you go: https://water.noaa.gov/gauges/nlhc3 . Map flooding with th
+ e Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ct-HART-20271213@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271213T130100
+DTEND;TZID=America/New_York:20271213T150100
+SUMMARY:Highest tides of the month near Hartford (Connecticut River) (20%
+  chance of flooding)
+DESCRIPTION:Predicted high tide 2.40 ft MLLW at 2:01 PM at NOAA tide stat
+ ion Hartford (Connecticut River) (8464464). Predicted only: no water lev
+ el sensor here\, so the chance comes from the NOAA gauge at New London. 
+ Check the National Weather Service water level forecast for New London b
+ efore you go: https://water.noaa.gov/gauges/nlhc3 . Map flooding with th
+ e Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ct-HART-20271214@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271214T134700
+DTEND;TZID=America/New_York:20271214T154700
+SUMMARY:Highest tides of the month near Hartford (Connecticut River) (22%
+  chance of flooding)
+DESCRIPTION:Predicted high tide 2.42 ft MLLW at 2:47 PM at NOAA tide stat
+ ion Hartford (Connecticut River) (8464464). Predicted only: no water lev
+ el sensor here\, so the chance comes from the NOAA gauge at New London. 
+ Check the National Weather Service water level forecast for New London b
+ efore you go: https://water.noaa.gov/gauges/nlhc3 . Map flooding with th
+ e Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ct-HART-20271215@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271215T143500
+DTEND;TZID=America/New_York:20271215T163500
+SUMMARY:Highest tides of the month near Hartford (Connecticut River) (21%
+  chance of flooding)
+DESCRIPTION:Predicted high tide 2.40 ft MLLW at 3:35 PM at NOAA tide stat
+ ion Hartford (Connecticut River) (8464464). Predicted only: no water lev
+ el sensor here\, so the chance comes from the NOAA gauge at New London. 
+ Check the National Weather Service water level forecast for New London b
+ efore you go: https://water.noaa.gov/gauges/nlhc3 . Map flooding with th
+ e Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

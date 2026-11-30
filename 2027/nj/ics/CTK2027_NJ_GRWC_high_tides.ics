@@ -1,0 +1,805 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//VIMS CCRM//New Jersey Tidal Flooding Calendar 2027//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:2027 high tides (NJ) - Greenwich (Cohansey River)
+X-WR-TIMEZONE:America/New_York
+REFRESH-INTERVAL;VALUE=DURATION:P7D
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:ctk2027-nj-GRWC-20270122@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270122T085600
+DTEND;TZID=America/New_York:20270122T105600
+SUMMARY:Highest tides of the month near Greenwich (Cohansey River) (4% ch
+ ance of flooding)
+DESCRIPTION:Predicted high tide 5.73 ft MLLW at 9:56 AM at NOAA tide stat
+ ion Greenwich (Cohansey River) (8537374). Predicted only: no water level
+  sensor here\, so the chance comes from the NOAA gauge at Ship John Shoa
+ l (Delaware Bay). Check the National Weather Service water level forecas
+ t for Ship John Shoal (Delaware Bay) before you go: https://water.noaa.g
+ ov/gauges/ . Map flooding with the Sea Level Rise app for Catch the King
+ : https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-GRWC-20270123@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270123T094900
+DTEND;TZID=America/New_York:20270123T114900
+SUMMARY:Highest tides of the month near Greenwich (Cohansey River) (4% ch
+ ance of flooding)
+DESCRIPTION:Predicted high tide 5.76 ft MLLW at 10:49 AM at NOAA tide sta
+ tion Greenwich (Cohansey River) (8537374). Predicted only: no water leve
+ l sensor here\, so the chance comes from the NOAA gauge at Ship John Sho
+ al (Delaware Bay). Check the National Weather Service water level foreca
+ st for Ship John Shoal (Delaware Bay) before you go: https://water.noaa.
+ gov/gauges/ . Map flooding with the Sea Level Rise app for Catch the Kin
+ g: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-GRWC-20270124@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270124T104100
+DTEND;TZID=America/New_York:20270124T124100
+SUMMARY:Highest tides of the month near Greenwich (Cohansey River) (4% ch
+ ance of flooding)
+DESCRIPTION:Predicted high tide 5.70 ft MLLW at 11:41 AM at NOAA tide sta
+ tion Greenwich (Cohansey River) (8537374). Predicted only: no water leve
+ l sensor here\, so the chance comes from the NOAA gauge at Ship John Sho
+ al (Delaware Bay). Check the National Weather Service water level foreca
+ st for Ship John Shoal (Delaware Bay) before you go: https://water.noaa.
+ gov/gauges/ . Map flooding with the Sea Level Rise app for Catch the Kin
+ g: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-GRWC-20270220@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270220T084200
+DTEND;TZID=America/New_York:20270220T104200
+SUMMARY:Highest tides of the month near Greenwich (Cohansey River) (4% ch
+ ance of flooding)
+DESCRIPTION:Predicted high tide 5.75 ft MLLW at 9:42 AM at NOAA tide stat
+ ion Greenwich (Cohansey River) (8537374). Predicted only: no water level
+  sensor here\, so the chance comes from the NOAA gauge at Ship John Shoa
+ l (Delaware Bay). Check the National Weather Service water level forecas
+ t for Ship John Shoal (Delaware Bay) before you go: https://water.noaa.g
+ ov/gauges/ . Map flooding with the Sea Level Rise app for Catch the King
+ : https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-GRWC-20270221@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270221T093200
+DTEND;TZID=America/New_York:20270221T113200
+SUMMARY:Highest tides of the month near Greenwich (Cohansey River) (5% ch
+ ance of flooding)
+DESCRIPTION:Predicted high tide 5.78 ft MLLW at 10:32 AM at NOAA tide sta
+ tion Greenwich (Cohansey River) (8537374). Predicted only: no water leve
+ l sensor here\, so the chance comes from the NOAA gauge at Ship John Sho
+ al (Delaware Bay). Check the National Weather Service water level foreca
+ st for Ship John Shoal (Delaware Bay) before you go: https://water.noaa.
+ gov/gauges/ . Map flooding with the Sea Level Rise app for Catch the Kin
+ g: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-GRWC-20270222@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270222T102000
+DTEND;TZID=America/New_York:20270222T122000
+SUMMARY:Highest tides of the month near Greenwich (Cohansey River) (4% ch
+ ance of flooding)
+DESCRIPTION:Predicted high tide 5.70 ft MLLW at 11:20 AM at NOAA tide sta
+ tion Greenwich (Cohansey River) (8537374). Predicted only: no water leve
+ l sensor here\, so the chance comes from the NOAA gauge at Ship John Sho
+ al (Delaware Bay). Check the National Weather Service water level foreca
+ st for Ship John Shoal (Delaware Bay) before you go: https://water.noaa.
+ gov/gauges/ . Map flooding with the Sea Level Rise app for Catch the Kin
+ g: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-GRWC-20270324@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270323T231800
+DTEND;TZID=America/New_York:20270324T011800
+SUMMARY:Highest tides of the month near Greenwich (Cohansey River) (9% ch
+ ance of flooding)
+DESCRIPTION:Predicted high tide 6.01 ft MLLW at 12:18 AM at NOAA tide sta
+ tion Greenwich (Cohansey River) (8537374). Predicted only: no water leve
+ l sensor here\, so the chance comes from the NOAA gauge at Ship John Sho
+ al (Delaware Bay). Check the National Weather Service water level foreca
+ st for Ship John Shoal (Delaware Bay) before you go: https://water.noaa.
+ gov/gauges/ . Map flooding with the Sea Level Rise app for Catch the Kin
+ g: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-GRWC-20270325@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270325T000100
+DTEND;TZID=America/New_York:20270325T020100
+SUMMARY:Highest tides of the month near Greenwich (Cohansey River) (8% ch
+ ance of flooding)
+DESCRIPTION:Predicted high tide 5.95 ft MLLW at 1:01 AM at NOAA tide stat
+ ion Greenwich (Cohansey River) (8537374). Predicted only: no water level
+  sensor here\, so the chance comes from the NOAA gauge at Ship John Shoa
+ l (Delaware Bay). Check the National Weather Service water level forecas
+ t for Ship John Shoal (Delaware Bay) before you go: https://water.noaa.g
+ ov/gauges/ . Map flooding with the Sea Level Rise app for Catch the King
+ : https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-GRWC-20270326@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270326T004400
+DTEND;TZID=America/New_York:20270326T024400
+SUMMARY:Highest tides of the month near Greenwich (Cohansey River) (5% ch
+ ance of flooding)
+DESCRIPTION:Predicted high tide 5.81 ft MLLW at 1:44 AM at NOAA tide stat
+ ion Greenwich (Cohansey River) (8537374). Predicted only: no water level
+  sensor here\, so the chance comes from the NOAA gauge at Ship John Shoa
+ l (Delaware Bay). Check the National Weather Service water level forecas
+ t for Ship John Shoal (Delaware Bay) before you go: https://water.noaa.g
+ ov/gauges/ . Map flooding with the Sea Level Rise app for Catch the King
+ : https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-GRWC-20270419@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270419T212600
+DTEND;TZID=America/New_York:20270419T232600
+SUMMARY:Highest tides of the month near Greenwich (Cohansey River) (24% c
+ hance of flooding)
+DESCRIPTION:Predicted high tide 6.28 ft MLLW at 10:26 PM at NOAA tide sta
+ tion Greenwich (Cohansey River) (8537374). Predicted only: no water leve
+ l sensor here\, so the chance comes from the NOAA gauge at Ship John Sho
+ al (Delaware Bay). Check the National Weather Service water level foreca
+ st for Ship John Shoal (Delaware Bay) before you go: https://water.noaa.
+ gov/gauges/ . Map flooding with the Sea Level Rise app for Catch the Kin
+ g: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-GRWC-20270420@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270420T220900
+DTEND;TZID=America/New_York:20270421T000900
+SUMMARY:Highest tides of the month near Greenwich (Cohansey River) (27% c
+ hance of flooding)
+DESCRIPTION:Predicted high tide 6.32 ft MLLW at 11:09 PM at NOAA tide sta
+ tion Greenwich (Cohansey River) (8537374). Predicted only: no water leve
+ l sensor here\, so the chance comes from the NOAA gauge at Ship John Sho
+ al (Delaware Bay). Check the National Weather Service water level foreca
+ st for Ship John Shoal (Delaware Bay) before you go: https://water.noaa.
+ gov/gauges/ . Map flooding with the Sea Level Rise app for Catch the Kin
+ g: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-GRWC-20270421@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270421T225100
+DTEND;TZID=America/New_York:20270422T005100
+SUMMARY:Highest tides of the month near Greenwich (Cohansey River) (24% c
+ hance of flooding)
+DESCRIPTION:Predicted high tide 6.28 ft MLLW at 11:51 PM at NOAA tide sta
+ tion Greenwich (Cohansey River) (8537374). Predicted only: no water leve
+ l sensor here\, so the chance comes from the NOAA gauge at Ship John Sho
+ al (Delaware Bay). Check the National Weather Service water level foreca
+ st for Ship John Shoal (Delaware Bay) before you go: https://water.noaa.
+ gov/gauges/ . Map flooding with the Sea Level Rise app for Catch the Kin
+ g: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-GRWC-20270517@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270517T201600
+DTEND;TZID=America/New_York:20270517T221600
+SUMMARY:Highest tides of the month near Greenwich (Cohansey River) (28% c
+ hance of flooding)
+DESCRIPTION:Predicted high tide 6.33 ft MLLW at 9:16 PM at NOAA tide stat
+ ion Greenwich (Cohansey River) (8537374). Predicted only: no water level
+  sensor here\, so the chance comes from the NOAA gauge at Ship John Shoa
+ l (Delaware Bay). Check the National Weather Service water level forecas
+ t for Ship John Shoal (Delaware Bay) before you go: https://water.noaa.g
+ ov/gauges/ . Map flooding with the Sea Level Rise app for Catch the King
+ : https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-GRWC-20270518@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270518T210200
+DTEND;TZID=America/New_York:20270518T230200
+SUMMARY:Amplified tide near Greenwich (Cohansey River) (35% chance of flo
+ oding)
+DESCRIPTION:Predicted high tide 6.41 ft MLLW at 10:02 PM at NOAA tide sta
+ tion Greenwich (Cohansey River) (8537374). Predicted only: no water leve
+ l sensor here\, so the chance comes from the NOAA gauge at Ship John Sho
+ al (Delaware Bay). Check the National Weather Service water level foreca
+ st for Ship John Shoal (Delaware Bay) before you go: https://water.noaa.
+ gov/gauges/ . Map flooding with the Sea Level Rise app for Catch the Kin
+ g: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-GRWC-20270519@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270519T214500
+DTEND;TZID=America/New_York:20270519T234500
+SUMMARY:Amplified tide near Greenwich (Cohansey River) (33% chance of flo
+ oding)
+DESCRIPTION:Predicted high tide 6.38 ft MLLW at 10:45 PM at NOAA tide sta
+ tion Greenwich (Cohansey River) (8537374). Predicted only: no water leve
+ l sensor here\, so the chance comes from the NOAA gauge at Ship John Sho
+ al (Delaware Bay). Check the National Weather Service water level foreca
+ st for Ship John Shoal (Delaware Bay) before you go: https://water.noaa.
+ gov/gauges/ . Map flooding with the Sea Level Rise app for Catch the Kin
+ g: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-GRWC-20270603@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270603T210700
+DTEND;TZID=America/New_York:20270603T230700
+SUMMARY:Highest tides of the month near Greenwich (Cohansey River) (26% c
+ hance of flooding)
+DESCRIPTION:Predicted high tide 6.31 ft MLLW at 10:07 PM at NOAA tide sta
+ tion Greenwich (Cohansey River) (8537374). Predicted only: no water leve
+ l sensor here\, so the chance comes from the NOAA gauge at Ship John Sho
+ al (Delaware Bay). Check the National Weather Service water level foreca
+ st for Ship John Shoal (Delaware Bay) before you go: https://water.noaa.
+ gov/gauges/ . Map flooding with the Sea Level Rise app for Catch the Kin
+ g: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-GRWC-20270604@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270604T215500
+DTEND;TZID=America/New_York:20270604T235500
+SUMMARY:Amplified tide near Greenwich (Cohansey River) (37% chance of flo
+ oding)
+DESCRIPTION:Predicted high tide 6.41 ft MLLW at 10:55 PM at NOAA tide sta
+ tion Greenwich (Cohansey River) (8537374). Predicted only: no water leve
+ l sensor here\, so the chance comes from the NOAA gauge at Ship John Sho
+ al (Delaware Bay). Check the National Weather Service water level foreca
+ st for Ship John Shoal (Delaware Bay) before you go: https://water.noaa.
+ gov/gauges/ . Map flooding with the Sea Level Rise app for Catch the Kin
+ g: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-GRWC-20270605@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270605T224500
+DTEND;TZID=America/New_York:20270606T004500
+SUMMARY:Amplified tide near Greenwich (Cohansey River) (40% chance of flo
+ oding)
+DESCRIPTION:Predicted high tide 6.45 ft MLLW at 11:45 PM at NOAA tide sta
+ tion Greenwich (Cohansey River) (8537374). Predicted only: no water leve
+ l sensor here\, so the chance comes from the NOAA gauge at Ship John Sho
+ al (Delaware Bay). Check the National Weather Service water level foreca
+ st for Ship John Shoal (Delaware Bay) before you go: https://water.noaa.
+ gov/gauges/ . Map flooding with the Sea Level Rise app for Catch the Kin
+ g: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-GRWC-20270607@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270606T233700
+DTEND;TZID=America/New_York:20270607T013700
+SUMMARY:Amplified tide near Greenwich (Cohansey River) (35% chance of flo
+ oding)
+DESCRIPTION:Predicted high tide 6.41 ft MLLW at 12:37 AM at NOAA tide sta
+ tion Greenwich (Cohansey River) (8537374). Predicted only: no water leve
+ l sensor here\, so the chance comes from the NOAA gauge at Ship John Sho
+ al (Delaware Bay). Check the National Weather Service water level foreca
+ st for Ship John Shoal (Delaware Bay) before you go: https://water.noaa.
+ gov/gauges/ . Map flooding with the Sea Level Rise app for Catch the Kin
+ g: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-GRWC-20270702@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270702T204600
+DTEND;TZID=America/New_York:20270702T224600
+SUMMARY:Amplified tide near Greenwich (Cohansey River) (31% chance of flo
+ oding)
+DESCRIPTION:Predicted high tide 6.37 ft MLLW at 9:46 PM at NOAA tide stat
+ ion Greenwich (Cohansey River) (8537374). Predicted only: no water level
+  sensor here\, so the chance comes from the NOAA gauge at Ship John Shoa
+ l (Delaware Bay). Check the National Weather Service water level forecas
+ t for Ship John Shoal (Delaware Bay) before you go: https://water.noaa.g
+ ov/gauges/ . Map flooding with the Sea Level Rise app for Catch the King
+ : https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-GRWC-20270703@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270703T214000
+DTEND;TZID=America/New_York:20270703T234000
+SUMMARY:Amplified tide near Greenwich (Cohansey River) (45% chance of flo
+ oding)
+DESCRIPTION:Predicted high tide 6.49 ft MLLW at 10:40 PM at NOAA tide sta
+ tion Greenwich (Cohansey River) (8537374). Predicted only: no water leve
+ l sensor here\, so the chance comes from the NOAA gauge at Ship John Sho
+ al (Delaware Bay). Check the National Weather Service water level foreca
+ st for Ship John Shoal (Delaware Bay) before you go: https://water.noaa.
+ gov/gauges/ . Map flooding with the Sea Level Rise app for Catch the Kin
+ g: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-GRWC-20270704@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270704T223300
+DTEND;TZID=America/New_York:20270705T003300
+SUMMARY:Amplified tide near Greenwich (Cohansey River) (51% chance of flo
+ oding)
+DESCRIPTION:Predicted high tide 6.54 ft MLLW at 11:33 PM at NOAA tide sta
+ tion Greenwich (Cohansey River) (8537374). Predicted only: no water leve
+ l sensor here\, so the chance comes from the NOAA gauge at Ship John Sho
+ al (Delaware Bay). Check the National Weather Service water level foreca
+ st for Ship John Shoal (Delaware Bay) before you go: https://water.noaa.
+ gov/gauges/ . Map flooding with the Sea Level Rise app for Catch the Kin
+ g: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-GRWC-20270706@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270705T232700
+DTEND;TZID=America/New_York:20270706T012700
+SUMMARY:Amplified tide near Greenwich (Cohansey River) (48% chance of flo
+ oding)
+DESCRIPTION:Predicted high tide 6.51 ft MLLW at 12:27 AM at NOAA tide sta
+ tion Greenwich (Cohansey River) (8537374). Predicted only: no water leve
+ l sensor here\, so the chance comes from the NOAA gauge at Ship John Sho
+ al (Delaware Bay). Check the National Weather Service water level foreca
+ st for Ship John Shoal (Delaware Bay) before you go: https://water.noaa.
+ gov/gauges/ . Map flooding with the Sea Level Rise app for Catch the Kin
+ g: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-GRWC-20270707@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270707T002100
+DTEND;TZID=America/New_York:20270707T022100
+SUMMARY:Amplified tide near Greenwich (Cohansey River) (37% chance of flo
+ oding)
+DESCRIPTION:Predicted high tide 6.41 ft MLLW at 1:21 AM at NOAA tide stat
+ ion Greenwich (Cohansey River) (8537374). Predicted only: no water level
+  sensor here\, so the chance comes from the NOAA gauge at Ship John Shoa
+ l (Delaware Bay). Check the National Weather Service water level forecas
+ t for Ship John Shoal (Delaware Bay) before you go: https://water.noaa.g
+ ov/gauges/ . Map flooding with the Sea Level Rise app for Catch the King
+ : https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-GRWC-20270731@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270731T203000
+DTEND;TZID=America/New_York:20270731T223000
+SUMMARY:Amplified tide near Greenwich (Cohansey River) (35% chance of flo
+ oding)
+DESCRIPTION:Predicted high tide 6.41 ft MLLW at 9:30 PM at NOAA tide stat
+ ion Greenwich (Cohansey River) (8537374). Predicted only: no water level
+  sensor here\, so the chance comes from the NOAA gauge at Ship John Shoa
+ l (Delaware Bay). Check the National Weather Service water level forecas
+ t for Ship John Shoal (Delaware Bay) before you go: https://water.noaa.g
+ ov/gauges/ . Map flooding with the Sea Level Rise app for Catch the King
+ : https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-GRWC-20270801@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270801T212600
+DTEND;TZID=America/New_York:20270801T232600
+SUMMARY:King tide near Greenwich (Cohansey River) (52% chance of flooding)
+DESCRIPTION:Predicted high tide 6.55 ft MLLW at 10:26 PM at NOAA tide sta
+ tion Greenwich (Cohansey River) (8537374). Predicted only: no water leve
+ l sensor here\, so the chance comes from the NOAA gauge at Ship John Sho
+ al (Delaware Bay). Check the National Weather Service water level foreca
+ st for Ship John Shoal (Delaware Bay) before you go: https://water.noaa.
+ gov/gauges/ . Map flooding with the Sea Level Rise app for Catch the Kin
+ g: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-GRWC-20270802@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270802T222000
+DTEND;TZID=America/New_York:20270803T002000
+SUMMARY:King tide near Greenwich (Cohansey River) (59% chance of flooding)
+DESCRIPTION:Predicted high tide 6.62 ft MLLW at 11:20 PM at NOAA tide sta
+ tion Greenwich (Cohansey River) (8537374). Predicted only: no water leve
+ l sensor here\, so the chance comes from the NOAA gauge at Ship John Sho
+ al (Delaware Bay). Check the National Weather Service water level foreca
+ st for Ship John Shoal (Delaware Bay) before you go: https://water.noaa.
+ gov/gauges/ . Map flooding with the Sea Level Rise app for Catch the Kin
+ g: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-GRWC-20270804@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270803T231200
+DTEND;TZID=America/New_York:20270804T011200
+SUMMARY:King tide near Greenwich (Cohansey River) (57% chance of flooding)
+DESCRIPTION:Predicted high tide 6.58 ft MLLW at 12:12 AM at NOAA tide sta
+ tion Greenwich (Cohansey River) (8537374). Predicted only: no water leve
+ l sensor here\, so the chance comes from the NOAA gauge at Ship John Sho
+ al (Delaware Bay). Check the National Weather Service water level foreca
+ st for Ship John Shoal (Delaware Bay) before you go: https://water.noaa.
+ gov/gauges/ . Map flooding with the Sea Level Rise app for Catch the Kin
+ g: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-GRWC-20270805@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270805T000300
+DTEND;TZID=America/New_York:20270805T020300
+SUMMARY:Amplified tide near Greenwich (Cohansey River) (41% chance of flo
+ oding)
+DESCRIPTION:Predicted high tide 6.45 ft MLLW at 1:03 AM at NOAA tide stat
+ ion Greenwich (Cohansey River) (8537374). Predicted only: no water level
+  sensor here\, so the chance comes from the NOAA gauge at Ship John Shoa
+ l (Delaware Bay). Check the National Weather Service water level forecas
+ t for Ship John Shoal (Delaware Bay) before you go: https://water.noaa.g
+ ov/gauges/ . Map flooding with the Sea Level Rise app for Catch the King
+ : https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-GRWC-20270829@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270829T201600
+DTEND;TZID=America/New_York:20270829T221600
+SUMMARY:Amplified tide near Greenwich (Cohansey River) (38% chance of flo
+ oding)
+DESCRIPTION:Predicted high tide 6.43 ft MLLW at 9:16 PM at NOAA tide stat
+ ion Greenwich (Cohansey River) (8537374). Predicted only: no water level
+  sensor here\, so the chance comes from the NOAA gauge at Ship John Shoa
+ l (Delaware Bay). Check the National Weather Service water level forecas
+ t for Ship John Shoal (Delaware Bay) before you go: https://water.noaa.g
+ ov/gauges/ . Map flooding with the Sea Level Rise app for Catch the King
+ : https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-GRWC-20270830@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270830T211100
+DTEND;TZID=America/New_York:20270830T231100
+SUMMARY:King tide near Greenwich (Cohansey River) (54% chance of flooding)
+DESCRIPTION:Predicted high tide 6.57 ft MLLW at 10:11 PM at NOAA tide sta
+ tion Greenwich (Cohansey River) (8537374). Predicted only: no water leve
+ l sensor here\, so the chance comes from the NOAA gauge at Ship John Sho
+ al (Delaware Bay). Check the National Weather Service water level foreca
+ st for Ship John Shoal (Delaware Bay) before you go: https://water.noaa.
+ gov/gauges/ . Map flooding with the Sea Level Rise app for Catch the Kin
+ g: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-GRWC-20270831@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270831T220200
+DTEND;TZID=America/New_York:20270901T000200
+SUMMARY:King tide near Greenwich (Cohansey River) (58% chance of flooding)
+DESCRIPTION:Predicted high tide 6.61 ft MLLW at 11:02 PM at NOAA tide sta
+ tion Greenwich (Cohansey River) (8537374). Predicted only: no water leve
+ l sensor here\, so the chance comes from the NOAA gauge at Ship John Sho
+ al (Delaware Bay). Check the National Weather Service water level foreca
+ st for Ship John Shoal (Delaware Bay) before you go: https://water.noaa.
+ gov/gauges/ . Map flooding with the Sea Level Rise app for Catch the Kin
+ g: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-GRWC-20270901@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270901T225200
+DTEND;TZID=America/New_York:20270902T005200
+SUMMARY:Amplified tide near Greenwich (Cohansey River) (51% chance of flo
+ oding)
+DESCRIPTION:Predicted high tide 6.53 ft MLLW at 11:52 PM at NOAA tide sta
+ tion Greenwich (Cohansey River) (8537374). Predicted only: no water leve
+ l sensor here\, so the chance comes from the NOAA gauge at Ship John Sho
+ al (Delaware Bay). Check the National Weather Service water level foreca
+ st for Ship John Shoal (Delaware Bay) before you go: https://water.noaa.
+ gov/gauges/ . Map flooding with the Sea Level Rise app for Catch the Kin
+ g: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-GRWC-20270902@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270902T112000
+DTEND;TZID=America/New_York:20270902T132000
+SUMMARY:Highest tides of the month near Greenwich (Cohansey River) (28% c
+ hance of flooding)
+DESCRIPTION:Predicted high tide 6.34 ft MLLW at 12:20 PM at NOAA tide sta
+ tion Greenwich (Cohansey River) (8537374). Predicted only: no water leve
+ l sensor here\, so the chance comes from the NOAA gauge at Ship John Sho
+ al (Delaware Bay). Check the National Weather Service water level foreca
+ st for Ship John Shoal (Delaware Bay) before you go: https://water.noaa.
+ gov/gauges/ . Map flooding with the Sea Level Rise app for Catch the Kin
+ g: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-GRWC-20270903@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270903T120900
+DTEND;TZID=America/New_York:20270903T140900
+SUMMARY:Amplified tide near Greenwich (Cohansey River) (32% chance of flo
+ oding)
+DESCRIPTION:Predicted high tide 6.38 ft MLLW at 1:09 PM at NOAA tide stat
+ ion Greenwich (Cohansey River) (8537374). Predicted only: no water level
+  sensor here\, so the chance comes from the NOAA gauge at Ship John Shoa
+ l (Delaware Bay). Check the National Weather Service water level forecas
+ t for Ship John Shoal (Delaware Bay) before you go: https://water.noaa.g
+ ov/gauges/ . Map flooding with the Sea Level Rise app for Catch the King
+ : https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-GRWC-20270928@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270928T205200
+DTEND;TZID=America/New_York:20270928T225200
+SUMMARY:Amplified tide near Greenwich (Cohansey River) (34% chance of flo
+ oding)
+DESCRIPTION:Predicted high tide 6.39 ft MLLW at 9:52 PM at NOAA tide stat
+ ion Greenwich (Cohansey River) (8537374). Predicted only: no water level
+  sensor here\, so the chance comes from the NOAA gauge at Ship John Shoa
+ l (Delaware Bay). Check the National Weather Service water level forecas
+ t for Ship John Shoal (Delaware Bay) before you go: https://water.noaa.g
+ ov/gauges/ . Map flooding with the Sea Level Rise app for Catch the King
+ : https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-GRWC-20270929@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270929T092100
+DTEND;TZID=America/New_York:20270929T112100
+SUMMARY:Amplified tide near Greenwich (Cohansey River) (31% chance of flo
+ oding)
+DESCRIPTION:Predicted high tide 6.31 ft MLLW at 10:21 AM at NOAA tide sta
+ tion Greenwich (Cohansey River) (8537374). Predicted only: no water leve
+ l sensor here\, so the chance comes from the NOAA gauge at Ship John Sho
+ al (Delaware Bay). Check the National Weather Service water level foreca
+ st for Ship John Shoal (Delaware Bay) before you go: https://water.noaa.
+ gov/gauges/ . Map flooding with the Sea Level Rise app for Catch the Kin
+ g: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-GRWC-20270930@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270930T100800
+DTEND;TZID=America/New_York:20270930T120800
+SUMMARY:Amplified tide near Greenwich (Cohansey River) (43% chance of flo
+ oding)
+DESCRIPTION:Predicted high tide 6.47 ft MLLW at 11:08 AM at NOAA tide sta
+ tion Greenwich (Cohansey River) (8537374). Predicted only: no water leve
+ l sensor here\, so the chance comes from the NOAA gauge at Ship John Sho
+ al (Delaware Bay). Check the National Weather Service water level foreca
+ st for Ship John Shoal (Delaware Bay) before you go: https://water.noaa.
+ gov/gauges/ . Map flooding with the Sea Level Rise app for Catch the Kin
+ g: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-GRWC-20271001@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271001T105500
+DTEND;TZID=America/New_York:20271001T125500
+SUMMARY:Amplified tide near Greenwich (Cohansey River) (49% chance of flo
+ oding)
+DESCRIPTION:Predicted high tide 6.52 ft MLLW at 11:55 AM at NOAA tide sta
+ tion Greenwich (Cohansey River) (8537374). Predicted only: no water leve
+ l sensor here\, so the chance comes from the NOAA gauge at Ship John Sho
+ al (Delaware Bay). Check the National Weather Service water level foreca
+ st for Ship John Shoal (Delaware Bay) before you go: https://water.noaa.
+ gov/gauges/ . Map flooding with the Sea Level Rise app for Catch the Kin
+ g: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-GRWC-20271002@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271002T114000
+DTEND;TZID=America/New_York:20271002T134000
+SUMMARY:Amplified tide near Greenwich (Cohansey River) (42% chance of flo
+ oding)
+DESCRIPTION:Predicted high tide 6.47 ft MLLW at 12:40 PM at NOAA tide sta
+ tion Greenwich (Cohansey River) (8537374). Predicted only: no water leve
+ l sensor here\, so the chance comes from the NOAA gauge at Ship John Sho
+ al (Delaware Bay). Check the National Weather Service water level foreca
+ st for Ship John Shoal (Delaware Bay) before you go: https://water.noaa.
+ gov/gauges/ . Map flooding with the Sea Level Rise app for Catch the Kin
+ g: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-GRWC-20271003@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271003T122500
+DTEND;TZID=America/New_York:20271003T142500
+SUMMARY:Highest tides of the month near Greenwich (Cohansey River) (28% c
+ hance of flooding)
+DESCRIPTION:Predicted high tide 6.33 ft MLLW at 1:25 PM at NOAA tide stat
+ ion Greenwich (Cohansey River) (8537374). Predicted only: no water level
+  sensor here\, so the chance comes from the NOAA gauge at Ship John Shoa
+ l (Delaware Bay). Check the National Weather Service water level forecas
+ t for Ship John Shoal (Delaware Bay) before you go: https://water.noaa.g
+ ov/gauges/ . Map flooding with the Sea Level Rise app for Catch the King
+ : https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-GRWC-20271029@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271029T094600
+DTEND;TZID=America/New_York:20271029T114600
+SUMMARY:Amplified tide near Greenwich (Cohansey River) (35% chance of flo
+ oding)
+DESCRIPTION:Predicted high tide 6.40 ft MLLW at 10:46 AM at NOAA tide sta
+ tion Greenwich (Cohansey River) (8537374). Predicted only: no water leve
+ l sensor here\, so the chance comes from the NOAA gauge at Ship John Sho
+ al (Delaware Bay). Check the National Weather Service water level foreca
+ st for Ship John Shoal (Delaware Bay) before you go: https://water.noaa.
+ gov/gauges/ . Map flooding with the Sea Level Rise app for Catch the Kin
+ g: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-GRWC-20271030@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271030T103000
+DTEND;TZID=America/New_York:20271030T123000
+SUMMARY:Amplified tide near Greenwich (Cohansey River) (31% chance of flo
+ oding)
+DESCRIPTION:Predicted high tide 6.37 ft MLLW at 11:30 AM at NOAA tide sta
+ tion Greenwich (Cohansey River) (8537374). Predicted only: no water leve
+ l sensor here\, so the chance comes from the NOAA gauge at Ship John Sho
+ al (Delaware Bay). Check the National Weather Service water level foreca
+ st for Ship John Shoal (Delaware Bay) before you go: https://water.noaa.
+ gov/gauges/ . Map flooding with the Sea Level Rise app for Catch the Kin
+ g: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-GRWC-20271126@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271126T073900
+DTEND;TZID=America/New_York:20271126T093900
+SUMMARY:Highest tides of the month near Greenwich (Cohansey River) (10% c
+ hance of flooding)
+DESCRIPTION:Predicted high tide 6.02 ft MLLW at 8:39 AM at NOAA tide stat
+ ion Greenwich (Cohansey River) (8537374). Predicted only: no water level
+  sensor here\, so the chance comes from the NOAA gauge at Ship John Shoa
+ l (Delaware Bay). Check the National Weather Service water level forecas
+ t for Ship John Shoal (Delaware Bay) before you go: https://water.noaa.g
+ ov/gauges/ . Map flooding with the Sea Level Rise app for Catch the King
+ : https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-GRWC-20271127@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271127T082400
+DTEND;TZID=America/New_York:20271127T102400
+SUMMARY:Highest tides of the month near Greenwich (Cohansey River) (10% c
+ hance of flooding)
+DESCRIPTION:Predicted high tide 6.03 ft MLLW at 9:24 AM at NOAA tide stat
+ ion Greenwich (Cohansey River) (8537374). Predicted only: no water level
+  sensor here\, so the chance comes from the NOAA gauge at Ship John Shoa
+ l (Delaware Bay). Check the National Weather Service water level forecas
+ t for Ship John Shoal (Delaware Bay) before you go: https://water.noaa.g
+ ov/gauges/ . Map flooding with the Sea Level Rise app for Catch the King
+ : https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-GRWC-20271128@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271128T090800
+DTEND;TZID=America/New_York:20271128T110800
+SUMMARY:Highest tides of the month near Greenwich (Cohansey River) (8% ch
+ ance of flooding)
+DESCRIPTION:Predicted high tide 5.95 ft MLLW at 10:08 AM at NOAA tide sta
+ tion Greenwich (Cohansey River) (8537374). Predicted only: no water leve
+ l sensor here\, so the chance comes from the NOAA gauge at Ship John Sho
+ al (Delaware Bay). Check the National Weather Service water level foreca
+ st for Ship John Shoal (Delaware Bay) before you go: https://water.noaa.
+ gov/gauges/ . Map flooding with the Sea Level Rise app for Catch the Kin
+ g: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-GRWC-20271214@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271214T092100
+DTEND;TZID=America/New_York:20271214T112100
+SUMMARY:Highest tides of the month near Greenwich (Cohansey River) (4% ch
+ ance of flooding)
+DESCRIPTION:Predicted high tide 5.70 ft MLLW at 10:21 AM at NOAA tide sta
+ tion Greenwich (Cohansey River) (8537374). Predicted only: no water leve
+ l sensor here\, so the chance comes from the NOAA gauge at Ship John Sho
+ al (Delaware Bay). Check the National Weather Service water level foreca
+ st for Ship John Shoal (Delaware Bay) before you go: https://water.noaa.
+ gov/gauges/ . Map flooding with the Sea Level Rise app for Catch the Kin
+ g: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-GRWC-20271215@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271215T101100
+DTEND;TZID=America/New_York:20271215T121100
+SUMMARY:Highest tides of the month near Greenwich (Cohansey River) (4% ch
+ ance of flooding)
+DESCRIPTION:Predicted high tide 5.71 ft MLLW at 11:11 AM at NOAA tide sta
+ tion Greenwich (Cohansey River) (8537374). Predicted only: no water leve
+ l sensor here\, so the chance comes from the NOAA gauge at Ship John Sho
+ al (Delaware Bay). Check the National Weather Service water level foreca
+ st for Ship John Shoal (Delaware Bay) before you go: https://water.noaa.
+ gov/gauges/ . Map flooding with the Sea Level Rise app for Catch the Kin
+ g: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-GRWC-20271216@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271216T110300
+DTEND;TZID=America/New_York:20271216T130300
+SUMMARY:Highest tides of the month near Greenwich (Cohansey River) (3% ch
+ ance of flooding)
+DESCRIPTION:Predicted high tide 5.66 ft MLLW at 12:03 PM at NOAA tide sta
+ tion Greenwich (Cohansey River) (8537374). Predicted only: no water leve
+ l sensor here\, so the chance comes from the NOAA gauge at Ship John Sho
+ al (Delaware Bay). Check the National Weather Service water level foreca
+ st for Ship John Shoal (Delaware Bay) before you go: https://water.noaa.
+ gov/gauges/ . Map flooding with the Sea Level Rise app for Catch the Kin
+ g: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,1528 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//VIMS CCRM//New Jersey Tidal Flooding Calendar 2027//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:2027 high tides (NJ) - Bidwell Creek (Reeds Beach)
+X-WR-TIMEZONE:America/New_York
+REFRESH-INTERVAL;VALUE=DURATION:P7D
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:ctk2027-nj-BIDW-20270120@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270120T054100
+DTEND;TZID=America/New_York:20270120T074100
+SUMMARY:Amplified tide near Bidwell Creek (Reeds Beach) (39% chance of fl
+ ooding)
+DESCRIPTION:Predicted high tide 6.74 ft MLLW at 6:41 AM at NOAA tide stat
+ ion Bidwell Creek (Reeds Beach) (8536581). Predicted only: no water leve
+ l sensor here\, so the chance comes from the NOAA gauge at Cape May (fer
+ ry terminal). Check the National Weather Service water level forecast fo
+ r Cape May (ferry terminal) before you go: https://water.noaa.gov/gauges
+ /cman4 . Map flooding with the Sea Level Rise app for Catch the King: ht
+ tps://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-BIDW-20270121@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270121T063600
+DTEND;TZID=America/New_York:20270121T083600
+SUMMARY:King tide near Bidwell Creek (Reeds Beach) (61% chance of flooding)
+DESCRIPTION:Predicted high tide 7.01 ft MLLW at 7:36 AM at NOAA tide stat
+ ion Bidwell Creek (Reeds Beach) (8536581). Predicted only: no water leve
+ l sensor here\, so the chance comes from the NOAA gauge at Cape May (fer
+ ry terminal). Check the National Weather Service water level forecast fo
+ r Cape May (ferry terminal) before you go: https://water.noaa.gov/gauges
+ /cman4 . Map flooding with the Sea Level Rise app for Catch the King: ht
+ tps://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-BIDW-20270122@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270122T072900
+DTEND;TZID=America/New_York:20270122T092900
+SUMMARY:King tide near Bidwell Creek (Reeds Beach) (74% chance of flooding)
+DESCRIPTION:Predicted high tide 7.16 ft MLLW at 8:29 AM at NOAA tide stat
+ ion Bidwell Creek (Reeds Beach) (8536581). Predicted only: no water leve
+ l sensor here\, so the chance comes from the NOAA gauge at Cape May (fer
+ ry terminal). Check the National Weather Service water level forecast fo
+ r Cape May (ferry terminal) before you go: https://water.noaa.gov/gauges
+ /cman4 . Map flooding with the Sea Level Rise app for Catch the King: ht
+ tps://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-BIDW-20270123@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270123T081900
+DTEND;TZID=America/New_York:20270123T101900
+SUMMARY:King tide near Bidwell Creek (Reeds Beach) (73% chance of flooding)
+DESCRIPTION:Predicted high tide 7.16 ft MLLW at 9:19 AM at NOAA tide stat
+ ion Bidwell Creek (Reeds Beach) (8536581). Predicted only: no water leve
+ l sensor here\, so the chance comes from the NOAA gauge at Cape May (fer
+ ry terminal). Check the National Weather Service water level forecast fo
+ r Cape May (ferry terminal) before you go: https://water.noaa.gov/gauges
+ /cman4 . Map flooding with the Sea Level Rise app for Catch the King: ht
+ tps://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-BIDW-20270124@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270124T090900
+DTEND;TZID=America/New_York:20270124T110900
+SUMMARY:King tide near Bidwell Creek (Reeds Beach) (61% chance of flooding)
+DESCRIPTION:Predicted high tide 6.99 ft MLLW at 10:09 AM at NOAA tide sta
+ tion Bidwell Creek (Reeds Beach) (8536581). Predicted only: no water lev
+ el sensor here\, so the chance comes from the NOAA gauge at Cape May (fe
+ rry terminal). Check the National Weather Service water level forecast f
+ or Cape May (ferry terminal) before you go: https://water.noaa.gov/gauge
+ s/cman4 . Map flooding with the Sea Level Rise app for Catch the King: h
+ ttps://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-BIDW-20270125@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270125T095700
+DTEND;TZID=America/New_York:20270125T115700
+SUMMARY:Amplified tide near Bidwell Creek (Reeds Beach) (34% chance of fl
+ ooding)
+DESCRIPTION:Predicted high tide 6.69 ft MLLW at 10:57 AM at NOAA tide sta
+ tion Bidwell Creek (Reeds Beach) (8536581). Predicted only: no water lev
+ el sensor here\, so the chance comes from the NOAA gauge at Cape May (fe
+ rry terminal). Check the National Weather Service water level forecast f
+ or Cape May (ferry terminal) before you go: https://water.noaa.gov/gauge
+ s/cman4 . Map flooding with the Sea Level Rise app for Catch the King: h
+ ttps://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-BIDW-20270218@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270218T052700
+DTEND;TZID=America/New_York:20270218T072700
+SUMMARY:Amplified tide near Bidwell Creek (Reeds Beach) (30% chance of fl
+ ooding)
+DESCRIPTION:Predicted high tide 6.62 ft MLLW at 6:27 AM at NOAA tide stat
+ ion Bidwell Creek (Reeds Beach) (8536581). Predicted only: no water leve
+ l sensor here\, so the chance comes from the NOAA gauge at Cape May (fer
+ ry terminal). Check the National Weather Service water level forecast fo
+ r Cape May (ferry terminal) before you go: https://water.noaa.gov/gauges
+ /cman4 . Map flooding with the Sea Level Rise app for Catch the King: ht
+ tps://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-BIDW-20270219@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270219T062300
+DTEND;TZID=America/New_York:20270219T082300
+SUMMARY:Amplified tide near Bidwell Creek (Reeds Beach) (45% chance of fl
+ ooding)
+DESCRIPTION:Predicted high tide 6.83 ft MLLW at 7:23 AM at NOAA tide stat
+ ion Bidwell Creek (Reeds Beach) (8536581). Predicted only: no water leve
+ l sensor here\, so the chance comes from the NOAA gauge at Cape May (fer
+ ry terminal). Check the National Weather Service water level forecast fo
+ r Cape May (ferry terminal) before you go: https://water.noaa.gov/gauges
+ /cman4 . Map flooding with the Sea Level Rise app for Catch the King: ht
+ tps://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-BIDW-20270220@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270220T071400
+DTEND;TZID=America/New_York:20270220T091400
+SUMMARY:King tide near Bidwell Creek (Reeds Beach) (54% chance of flooding)
+DESCRIPTION:Predicted high tide 6.92 ft MLLW at 8:14 AM at NOAA tide stat
+ ion Bidwell Creek (Reeds Beach) (8536581). Predicted only: no water leve
+ l sensor here\, so the chance comes from the NOAA gauge at Cape May (fer
+ ry terminal). Check the National Weather Service water level forecast fo
+ r Cape May (ferry terminal) before you go: https://water.noaa.gov/gauges
+ /cman4 . Map flooding with the Sea Level Rise app for Catch the King: ht
+ tps://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-BIDW-20270221@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270221T080200
+DTEND;TZID=America/New_York:20270221T100200
+SUMMARY:Amplified tide near Bidwell Creek (Reeds Beach) (49% chance of fl
+ ooding)
+DESCRIPTION:Predicted high tide 6.86 ft MLLW at 9:02 AM at NOAA tide stat
+ ion Bidwell Creek (Reeds Beach) (8536581). Predicted only: no water leve
+ l sensor here\, so the chance comes from the NOAA gauge at Cape May (fer
+ ry terminal). Check the National Weather Service water level forecast fo
+ r Cape May (ferry terminal) before you go: https://water.noaa.gov/gauges
+ /cman4 . Map flooding with the Sea Level Rise app for Catch the King: ht
+ tps://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-BIDW-20270222@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270222T084800
+DTEND;TZID=America/New_York:20270222T104800
+SUMMARY:Amplified tide near Bidwell Creek (Reeds Beach) (33% chance of fl
+ ooding)
+DESCRIPTION:Predicted high tide 6.66 ft MLLW at 9:48 AM at NOAA tide stat
+ ion Bidwell Creek (Reeds Beach) (8536581). Predicted only: no water leve
+ l sensor here\, so the chance comes from the NOAA gauge at Cape May (fer
+ ry terminal). Check the National Weather Service water level forecast fo
+ r Cape May (ferry terminal) before you go: https://water.noaa.gov/gauges
+ /cman4 . Map flooding with the Sea Level Rise app for Catch the King: ht
+ tps://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-BIDW-20270321@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270321T075600
+DTEND;TZID=America/New_York:20270321T095600
+SUMMARY:Highest tides of the month near Bidwell Creek (Reeds Beach) (25% 
+ chance of flooding)
+DESCRIPTION:Predicted high tide 6.55 ft MLLW at 8:56 AM at NOAA tide stat
+ ion Bidwell Creek (Reeds Beach) (8536581). Predicted only: no water leve
+ l sensor here\, so the chance comes from the NOAA gauge at Cape May (fer
+ ry terminal). Check the National Weather Service water level forecast fo
+ r Cape May (ferry terminal) before you go: https://water.noaa.gov/gauges
+ /cman4 . Map flooding with the Sea Level Rise app for Catch the King: ht
+ tps://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-BIDW-20270322@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270322T084100
+DTEND;TZID=America/New_York:20270322T104100
+SUMMARY:Highest tides of the month near Bidwell Creek (Reeds Beach) (25% 
+ chance of flooding)
+DESCRIPTION:Predicted high tide 6.43 ft MLLW at 9:41 AM at NOAA tide stat
+ ion Bidwell Creek (Reeds Beach) (8536581). Predicted only: no water leve
+ l sensor here\, so the chance comes from the NOAA gauge at Cape May (fer
+ ry terminal). Check the National Weather Service water level forecast fo
+ r Cape May (ferry terminal) before you go: https://water.noaa.gov/gauges
+ /cman4 . Map flooding with the Sea Level Rise app for Catch the King: ht
+ tps://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-BIDW-20270323@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270323T214500
+DTEND;TZID=America/New_York:20270323T234500
+SUMMARY:Amplified tide near Bidwell Creek (Reeds Beach) (29% chance of fl
+ ooding)
+DESCRIPTION:Predicted high tide 6.60 ft MLLW at 10:45 PM at NOAA tide sta
+ tion Bidwell Creek (Reeds Beach) (8536581). Predicted only: no water lev
+ el sensor here\, so the chance comes from the NOAA gauge at Cape May (fe
+ rry terminal). Check the National Weather Service water level forecast f
+ or Cape May (ferry terminal) before you go: https://water.noaa.gov/gauge
+ s/cman4 . Map flooding with the Sea Level Rise app for Catch the King: h
+ ttps://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-BIDW-20270407@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270407T211400
+DTEND;TZID=America/New_York:20270407T231400
+SUMMARY:Highest tides of the month near Bidwell Creek (Reeds Beach) (24% 
+ chance of flooding)
+DESCRIPTION:Predicted high tide 6.54 ft MLLW at 10:14 PM at NOAA tide sta
+ tion Bidwell Creek (Reeds Beach) (8536581). Predicted only: no water lev
+ el sensor here\, so the chance comes from the NOAA gauge at Cape May (fe
+ rry terminal). Check the National Weather Service water level forecast f
+ or Cape May (ferry terminal) before you go: https://water.noaa.gov/gauge
+ s/cman4 . Map flooding with the Sea Level Rise app for Catch the King: h
+ ttps://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-BIDW-20270408@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270408T215600
+DTEND;TZID=America/New_York:20270408T235600
+SUMMARY:Amplified tide near Bidwell Creek (Reeds Beach) (39% chance of fl
+ ooding)
+DESCRIPTION:Predicted high tide 6.74 ft MLLW at 10:56 PM at NOAA tide sta
+ tion Bidwell Creek (Reeds Beach) (8536581). Predicted only: no water lev
+ el sensor here\, so the chance comes from the NOAA gauge at Cape May (fe
+ rry terminal). Check the National Weather Service water level forecast f
+ or Cape May (ferry terminal) before you go: https://water.noaa.gov/gauge
+ s/cman4 . Map flooding with the Sea Level Rise app for Catch the King: h
+ ttps://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-BIDW-20270409@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270409T224200
+DTEND;TZID=America/New_York:20270410T004200
+SUMMARY:Amplified tide near Bidwell Creek (Reeds Beach) (46% chance of fl
+ ooding)
+DESCRIPTION:Predicted high tide 6.84 ft MLLW at 11:42 PM at NOAA tide sta
+ tion Bidwell Creek (Reeds Beach) (8536581). Predicted only: no water lev
+ el sensor here\, so the chance comes from the NOAA gauge at Cape May (fe
+ rry terminal). Check the National Weather Service water level forecast f
+ or Cape May (ferry terminal) before you go: https://water.noaa.gov/gauge
+ s/cman4 . Map flooding with the Sea Level Rise app for Catch the King: h
+ ttps://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-BIDW-20270411@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270410T233300
+DTEND;TZID=America/New_York:20270411T013300
+SUMMARY:Amplified tide near Bidwell Creek (Reeds Beach) (45% chance of fl
+ ooding)
+DESCRIPTION:Predicted high tide 6.83 ft MLLW at 12:33 AM at NOAA tide sta
+ tion Bidwell Creek (Reeds Beach) (8536581). Predicted only: no water lev
+ el sensor here\, so the chance comes from the NOAA gauge at Cape May (fe
+ rry terminal). Check the National Weather Service water level forecast f
+ or Cape May (ferry terminal) before you go: https://water.noaa.gov/gauge
+ s/cman4 . Map flooding with the Sea Level Rise app for Catch the King: h
+ ttps://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-BIDW-20270412@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270412T002800
+DTEND;TZID=America/New_York:20270412T022800
+SUMMARY:Amplified tide near Bidwell Creek (Reeds Beach) (38% chance of fl
+ ooding)
+DESCRIPTION:Predicted high tide 6.72 ft MLLW at 1:28 AM at NOAA tide stat
+ ion Bidwell Creek (Reeds Beach) (8536581). Predicted only: no water leve
+ l sensor here\, so the chance comes from the NOAA gauge at Cape May (fer
+ ry terminal). Check the National Weather Service water level forecast fo
+ r Cape May (ferry terminal) before you go: https://water.noaa.gov/gauges
+ /cman4 . Map flooding with the Sea Level Rise app for Catch the King: ht
+ tps://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-BIDW-20270420@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270420T204000
+DTEND;TZID=America/New_York:20270420T224000
+SUMMARY:Amplified tide near Bidwell Creek (Reeds Beach) (33% chance of fl
+ ooding)
+DESCRIPTION:Predicted high tide 6.68 ft MLLW at 9:40 PM at NOAA tide stat
+ ion Bidwell Creek (Reeds Beach) (8536581). Predicted only: no water leve
+ l sensor here\, so the chance comes from the NOAA gauge at Cape May (fer
+ ry terminal). Check the National Weather Service water level forecast fo
+ r Cape May (ferry terminal) before you go: https://water.noaa.gov/gauges
+ /cman4 . Map flooding with the Sea Level Rise app for Catch the King: ht
+ tps://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-BIDW-20270421@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270421T211900
+DTEND;TZID=America/New_York:20270421T231900
+SUMMARY:Amplified tide near Bidwell Creek (Reeds Beach) (32% chance of fl
+ ooding)
+DESCRIPTION:Predicted high tide 6.66 ft MLLW at 10:19 PM at NOAA tide sta
+ tion Bidwell Creek (Reeds Beach) (8536581). Predicted only: no water lev
+ el sensor here\, so the chance comes from the NOAA gauge at Cape May (fe
+ rry terminal). Check the National Weather Service water level forecast f
+ or Cape May (ferry terminal) before you go: https://water.noaa.gov/gauge
+ s/cman4 . Map flooding with the Sea Level Rise app for Catch the King: h
+ ttps://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-BIDW-20270505@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270505T200700
+DTEND;TZID=America/New_York:20270505T220700
+SUMMARY:Amplified tide near Bidwell Creek (Reeds Beach) (35% chance of fl
+ ooding)
+DESCRIPTION:Predicted high tide 6.70 ft MLLW at 9:07 PM at NOAA tide stat
+ ion Bidwell Creek (Reeds Beach) (8536581). Predicted only: no water leve
+ l sensor here\, so the chance comes from the NOAA gauge at Cape May (fer
+ ry terminal). Check the National Weather Service water level forecast fo
+ r Cape May (ferry terminal) before you go: https://water.noaa.gov/gauges
+ /cman4 . Map flooding with the Sea Level Rise app for Catch the King: ht
+ tps://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-BIDW-20270506@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270506T205000
+DTEND;TZID=America/New_York:20270506T225000
+SUMMARY:King tide near Bidwell Creek (Reeds Beach) (58% chance of flooding)
+DESCRIPTION:Predicted high tide 6.97 ft MLLW at 9:50 PM at NOAA tide stat
+ ion Bidwell Creek (Reeds Beach) (8536581). Predicted only: no water leve
+ l sensor here\, so the chance comes from the NOAA gauge at Cape May (fer
+ ry terminal). Check the National Weather Service water level forecast fo
+ r Cape May (ferry terminal) before you go: https://water.noaa.gov/gauges
+ /cman4 . Map flooding with the Sea Level Rise app for Catch the King: ht
+ tps://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-BIDW-20270507@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270507T213600
+DTEND;TZID=America/New_York:20270507T233600
+SUMMARY:King tide near Bidwell Creek (Reeds Beach) (71% chance of flooding)
+DESCRIPTION:Predicted high tide 7.14 ft MLLW at 10:36 PM at NOAA tide sta
+ tion Bidwell Creek (Reeds Beach) (8536581). Predicted only: no water lev
+ el sensor here\, so the chance comes from the NOAA gauge at Cape May (fe
+ rry terminal). Check the National Weather Service water level forecast f
+ or Cape May (ferry terminal) before you go: https://water.noaa.gov/gauge
+ s/cman4 . Map flooding with the Sea Level Rise app for Catch the King: h
+ ttps://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-BIDW-20270508@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270508T222600
+DTEND;TZID=America/New_York:20270509T002600
+SUMMARY:King tide near Bidwell Creek (Reeds Beach) (75% chance of flooding)
+DESCRIPTION:Predicted high tide 7.18 ft MLLW at 11:26 PM at NOAA tide sta
+ tion Bidwell Creek (Reeds Beach) (8536581). Predicted only: no water lev
+ el sensor here\, so the chance comes from the NOAA gauge at Cape May (fe
+ rry terminal). Check the National Weather Service water level forecast f
+ or Cape May (ferry terminal) before you go: https://water.noaa.gov/gauge
+ s/cman4 . Map flooding with the Sea Level Rise app for Catch the King: h
+ ttps://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-BIDW-20270510@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270509T232000
+DTEND;TZID=America/New_York:20270510T012000
+SUMMARY:King tide near Bidwell Creek (Reeds Beach) (69% chance of flooding)
+DESCRIPTION:Predicted high tide 7.11 ft MLLW at 12:20 AM at NOAA tide sta
+ tion Bidwell Creek (Reeds Beach) (8536581). Predicted only: no water lev
+ el sensor here\, so the chance comes from the NOAA gauge at Cape May (fe
+ rry terminal). Check the National Weather Service water level forecast f
+ or Cape May (ferry terminal) before you go: https://water.noaa.gov/gauge
+ s/cman4 . Map flooding with the Sea Level Rise app for Catch the King: h
+ ttps://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-BIDW-20270511@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270511T001600
+DTEND;TZID=America/New_York:20270511T021600
+SUMMARY:King tide near Bidwell Creek (Reeds Beach) (56% chance of flooding)
+DESCRIPTION:Predicted high tide 6.95 ft MLLW at 1:16 AM at NOAA tide stat
+ ion Bidwell Creek (Reeds Beach) (8536581). Predicted only: no water leve
+ l sensor here\, so the chance comes from the NOAA gauge at Cape May (fer
+ ry terminal). Check the National Weather Service water level forecast fo
+ r Cape May (ferry terminal) before you go: https://water.noaa.gov/gauges
+ /cman4 . Map flooding with the Sea Level Rise app for Catch the King: ht
+ tps://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-BIDW-20270512@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270512T011500
+DTEND;TZID=America/New_York:20270512T031500
+SUMMARY:Amplified tide near Bidwell Creek (Reeds Beach) (35% chance of fl
+ ooding)
+DESCRIPTION:Predicted high tide 6.70 ft MLLW at 2:15 AM at NOAA tide stat
+ ion Bidwell Creek (Reeds Beach) (8536581). Predicted only: no water leve
+ l sensor here\, so the chance comes from the NOAA gauge at Cape May (fer
+ ry terminal). Check the National Weather Service water level forecast fo
+ r Cape May (ferry terminal) before you go: https://water.noaa.gov/gauges
+ /cman4 . Map flooding with the Sea Level Rise app for Catch the King: ht
+ tps://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-BIDW-20270602@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270602T185500
+DTEND;TZID=America/New_York:20270602T205500
+SUMMARY:Amplified tide near Bidwell Creek (Reeds Beach) (30% chance of fl
+ ooding)
+DESCRIPTION:Predicted high tide 6.62 ft MLLW at 7:55 PM at NOAA tide stat
+ ion Bidwell Creek (Reeds Beach) (8536581). Predicted only: no water leve
+ l sensor here\, so the chance comes from the NOAA gauge at Cape May (fer
+ ry terminal). Check the National Weather Service water level forecast fo
+ r Cape May (ferry terminal) before you go: https://water.noaa.gov/gauges
+ /cman4 . Map flooding with the Sea Level Rise app for Catch the King: ht
+ tps://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-BIDW-20270603@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270603T194300
+DTEND;TZID=America/New_York:20270603T214300
+SUMMARY:King tide near Bidwell Creek (Reeds Beach) (58% chance of flooding)
+DESCRIPTION:Predicted high tide 6.96 ft MLLW at 8:43 PM at NOAA tide stat
+ ion Bidwell Creek (Reeds Beach) (8536581). Predicted only: no water leve
+ l sensor here\, so the chance comes from the NOAA gauge at Cape May (fer
+ ry terminal). Check the National Weather Service water level forecast fo
+ r Cape May (ferry terminal) before you go: https://water.noaa.gov/gauges
+ /cman4 . Map flooding with the Sea Level Rise app for Catch the King: ht
+ tps://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-BIDW-20270604@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270604T203100
+DTEND;TZID=America/New_York:20270604T223100
+SUMMARY:King tide near Bidwell Creek (Reeds Beach) (78% chance of flooding)
+DESCRIPTION:Predicted high tide 7.22 ft MLLW at 9:31 PM at NOAA tide stat
+ ion Bidwell Creek (Reeds Beach) (8536581). Predicted only: no water leve
+ l sensor here\, so the chance comes from the NOAA gauge at Cape May (fer
+ ry terminal). Check the National Weather Service water level forecast fo
+ r Cape May (ferry terminal) before you go: https://water.noaa.gov/gauges
+ /cman4 . Map flooding with the Sea Level Rise app for Catch the King: ht
+ tps://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-BIDW-20270605@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270605T212100
+DTEND;TZID=America/New_York:20270605T232100
+SUMMARY:King tide near Bidwell Creek (Reeds Beach) (85% chance of flooding)
+DESCRIPTION:Predicted high tide 7.36 ft MLLW at 10:21 PM at NOAA tide sta
+ tion Bidwell Creek (Reeds Beach) (8536581). Predicted only: no water lev
+ el sensor here\, so the chance comes from the NOAA gauge at Cape May (fe
+ rry terminal). Check the National Weather Service water level forecast f
+ or Cape May (ferry terminal) before you go: https://water.noaa.gov/gauge
+ s/cman4 . Map flooding with the Sea Level Rise app for Catch the King: h
+ ttps://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-BIDW-20270606@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270606T221300
+DTEND;TZID=America/New_York:20270607T001300
+SUMMARY:King tide near Bidwell Creek (Reeds Beach) (85% chance of flooding)
+DESCRIPTION:Predicted high tide 7.37 ft MLLW at 11:13 PM at NOAA tide sta
+ tion Bidwell Creek (Reeds Beach) (8536581). Predicted only: no water lev
+ el sensor here\, so the chance comes from the NOAA gauge at Cape May (fe
+ rry terminal). Check the National Weather Service water level forecast f
+ or Cape May (ferry terminal) before you go: https://water.noaa.gov/gauge
+ s/cman4 . Map flooding with the Sea Level Rise app for Catch the King: h
+ ttps://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-BIDW-20270608@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270607T230700
+DTEND;TZID=America/New_York:20270608T010700
+SUMMARY:King tide near Bidwell Creek (Reeds Beach) (81% chance of flooding)
+DESCRIPTION:Predicted high tide 7.26 ft MLLW at 12:07 AM at NOAA tide sta
+ tion Bidwell Creek (Reeds Beach) (8536581). Predicted only: no water lev
+ el sensor here\, so the chance comes from the NOAA gauge at Cape May (fe
+ rry terminal). Check the National Weather Service water level forecast f
+ or Cape May (ferry terminal) before you go: https://water.noaa.gov/gauge
+ s/cman4 . Map flooding with the Sea Level Rise app for Catch the King: h
+ ttps://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-BIDW-20270609@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270609T000300
+DTEND;TZID=America/New_York:20270609T020300
+SUMMARY:King tide near Bidwell Creek (Reeds Beach) (63% chance of flooding)
+DESCRIPTION:Predicted high tide 7.04 ft MLLW at 1:03 AM at NOAA tide stat
+ ion Bidwell Creek (Reeds Beach) (8536581). Predicted only: no water leve
+ l sensor here\, so the chance comes from the NOAA gauge at Cape May (fer
+ ry terminal). Check the National Weather Service water level forecast fo
+ r Cape May (ferry terminal) before you go: https://water.noaa.gov/gauges
+ /cman4 . Map flooding with the Sea Level Rise app for Catch the King: ht
+ tps://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-BIDW-20270610@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270610T005900
+DTEND;TZID=America/New_York:20270610T025900
+SUMMARY:Amplified tide near Bidwell Creek (Reeds Beach) (37% chance of fl
+ ooding)
+DESCRIPTION:Predicted high tide 6.72 ft MLLW at 1:59 AM at NOAA tide stat
+ ion Bidwell Creek (Reeds Beach) (8536581). Predicted only: no water leve
+ l sensor here\, so the chance comes from the NOAA gauge at Cape May (fer
+ ry terminal). Check the National Weather Service water level forecast fo
+ r Cape May (ferry terminal) before you go: https://water.noaa.gov/gauges
+ /cman4 . Map flooding with the Sea Level Rise app for Catch the King: ht
+ tps://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-BIDW-20270701@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270701T183000
+DTEND;TZID=America/New_York:20270701T203000
+SUMMARY:Amplified tide near Bidwell Creek (Reeds Beach) (42% chance of fl
+ ooding)
+DESCRIPTION:Predicted high tide 6.77 ft MLLW at 7:30 PM at NOAA tide stat
+ ion Bidwell Creek (Reeds Beach) (8536581). Predicted only: no water leve
+ l sensor here\, so the chance comes from the NOAA gauge at Cape May (fer
+ ry terminal). Check the National Weather Service water level forecast fo
+ r Cape May (ferry terminal) before you go: https://water.noaa.gov/gauges
+ /cman4 . Map flooding with the Sea Level Rise app for Catch the King: ht
+ tps://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-BIDW-20270702@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270702T192300
+DTEND;TZID=America/New_York:20270702T212300
+SUMMARY:King tide near Bidwell Creek (Reeds Beach) (69% chance of flooding)
+DESCRIPTION:Predicted high tide 7.10 ft MLLW at 8:23 PM at NOAA tide stat
+ ion Bidwell Creek (Reeds Beach) (8536581). Predicted only: no water leve
+ l sensor here\, so the chance comes from the NOAA gauge at Cape May (fer
+ ry terminal). Check the National Weather Service water level forecast fo
+ r Cape May (ferry terminal) before you go: https://water.noaa.gov/gauges
+ /cman4 . Map flooding with the Sea Level Rise app for Catch the King: ht
+ tps://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-BIDW-20270703@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270703T201500
+DTEND;TZID=America/New_York:20270703T221500
+SUMMARY:King tide near Bidwell Creek (Reeds Beach) (84% chance of flooding)
+DESCRIPTION:Predicted high tide 7.35 ft MLLW at 9:15 PM at NOAA tide stat
+ ion Bidwell Creek (Reeds Beach) (8536581). Predicted only: no water leve
+ l sensor here\, so the chance comes from the NOAA gauge at Cape May (fer
+ ry terminal). Check the National Weather Service water level forecast fo
+ r Cape May (ferry terminal) before you go: https://water.noaa.gov/gauges
+ /cman4 . Map flooding with the Sea Level Rise app for Catch the King: ht
+ tps://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-BIDW-20270704@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270704T210700
+DTEND;TZID=America/New_York:20270704T230700
+SUMMARY:King tide near Bidwell Creek (Reeds Beach) (89% chance of flooding)
+DESCRIPTION:Predicted high tide 7.47 ft MLLW at 10:07 PM at NOAA tide sta
+ tion Bidwell Creek (Reeds Beach) (8536581). Predicted only: no water lev
+ el sensor here\, so the chance comes from the NOAA gauge at Cape May (fe
+ rry terminal). Check the National Weather Service water level forecast f
+ or Cape May (ferry terminal) before you go: https://water.noaa.gov/gauge
+ s/cman4 . Map flooding with the Sea Level Rise app for Catch the King: h
+ ttps://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-BIDW-20270705@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270705T215900
+DTEND;TZID=America/New_York:20270705T235900
+SUMMARY:King tide near Bidwell Creek (Reeds Beach) (88% chance of flooding)
+DESCRIPTION:Predicted high tide 7.45 ft MLLW at 10:59 PM at NOAA tide sta
+ tion Bidwell Creek (Reeds Beach) (8536581). Predicted only: no water lev
+ el sensor here\, so the chance comes from the NOAA gauge at Cape May (fe
+ rry terminal). Check the National Weather Service water level forecast f
+ or Cape May (ferry terminal) before you go: https://water.noaa.gov/gauge
+ s/cman4 . Map flooding with the Sea Level Rise app for Catch the King: h
+ ttps://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-BIDW-20270706@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270706T225100
+DTEND;TZID=America/New_York:20270707T005100
+SUMMARY:King tide near Bidwell Creek (Reeds Beach) (82% chance of flooding)
+DESCRIPTION:Predicted high tide 7.29 ft MLLW at 11:51 PM at NOAA tide sta
+ tion Bidwell Creek (Reeds Beach) (8536581). Predicted only: no water lev
+ el sensor here\, so the chance comes from the NOAA gauge at Cape May (fe
+ rry terminal). Check the National Weather Service water level forecast f
+ or Cape May (ferry terminal) before you go: https://water.noaa.gov/gauge
+ s/cman4 . Map flooding with the Sea Level Rise app for Catch the King: h
+ ttps://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-BIDW-20270708@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270707T234400
+DTEND;TZID=America/New_York:20270708T014400
+SUMMARY:King tide near Bidwell Creek (Reeds Beach) (61% chance of flooding)
+DESCRIPTION:Predicted high tide 6.99 ft MLLW at 12:44 AM at NOAA tide sta
+ tion Bidwell Creek (Reeds Beach) (8536581). Predicted only: no water lev
+ el sensor here\, so the chance comes from the NOAA gauge at Cape May (fe
+ rry terminal). Check the National Weather Service water level forecast f
+ or Cape May (ferry terminal) before you go: https://water.noaa.gov/gauge
+ s/cman4 . Map flooding with the Sea Level Rise app for Catch the King: h
+ ttps://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-BIDW-20270730@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270730T181100
+DTEND;TZID=America/New_York:20270730T201100
+SUMMARY:Amplified tide near Bidwell Creek (Reeds Beach) (48% chance of fl
+ ooding)
+DESCRIPTION:Predicted high tide 6.86 ft MLLW at 7:11 PM at NOAA tide stat
+ ion Bidwell Creek (Reeds Beach) (8536581). Predicted only: no water leve
+ l sensor here\, so the chance comes from the NOAA gauge at Cape May (fer
+ ry terminal). Check the National Weather Service water level forecast fo
+ r Cape May (ferry terminal) before you go: https://water.noaa.gov/gauges
+ /cman4 . Map flooding with the Sea Level Rise app for Catch the King: ht
+ tps://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-BIDW-20270731@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270731T190700
+DTEND;TZID=America/New_York:20270731T210700
+SUMMARY:King tide near Bidwell Creek (Reeds Beach) (74% chance of flooding)
+DESCRIPTION:Predicted high tide 7.17 ft MLLW at 8:07 PM at NOAA tide stat
+ ion Bidwell Creek (Reeds Beach) (8536581). Predicted only: no water leve
+ l sensor here\, so the chance comes from the NOAA gauge at Cape May (fer
+ ry terminal). Check the National Weather Service water level forecast fo
+ r Cape May (ferry terminal) before you go: https://water.noaa.gov/gauges
+ /cman4 . Map flooding with the Sea Level Rise app for Catch the King: ht
+ tps://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-BIDW-20270801@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270801T200100
+DTEND;TZID=America/New_York:20270801T220100
+SUMMARY:King tide near Bidwell Creek (Reeds Beach) (86% chance of flooding)
+DESCRIPTION:Predicted high tide 7.39 ft MLLW at 9:01 PM at NOAA tide stat
+ ion Bidwell Creek (Reeds Beach) (8536581). Predicted only: no water leve
+ l sensor here\, so the chance comes from the NOAA gauge at Cape May (fer
+ ry terminal). Check the National Weather Service water level forecast fo
+ r Cape May (ferry terminal) before you go: https://water.noaa.gov/gauges
+ /cman4 . Map flooding with the Sea Level Rise app for Catch the King: ht
+ tps://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-BIDW-20270802@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270802T205200
+DTEND;TZID=America/New_York:20270802T225200
+SUMMARY:King tide near Bidwell Creek (Reeds Beach) (89% chance of flooding)
+DESCRIPTION:Predicted high tide 7.47 ft MLLW at 9:52 PM at NOAA tide stat
+ ion Bidwell Creek (Reeds Beach) (8536581). Predicted only: no water leve
+ l sensor here\, so the chance comes from the NOAA gauge at Cape May (fer
+ ry terminal). Check the National Weather Service water level forecast fo
+ r Cape May (ferry terminal) before you go: https://water.noaa.gov/gauges
+ /cman4 . Map flooding with the Sea Level Rise app for Catch the King: ht
+ tps://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-BIDW-20270803@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270803T214200
+DTEND;TZID=America/New_York:20270803T234200
+SUMMARY:King tide near Bidwell Creek (Reeds Beach) (86% chance of flooding)
+DESCRIPTION:Predicted high tide 7.39 ft MLLW at 10:42 PM at NOAA tide sta
+ tion Bidwell Creek (Reeds Beach) (8536581). Predicted only: no water lev
+ el sensor here\, so the chance comes from the NOAA gauge at Cape May (fe
+ rry terminal). Check the National Weather Service water level forecast f
+ or Cape May (ferry terminal) before you go: https://water.noaa.gov/gauge
+ s/cman4 . Map flooding with the Sea Level Rise app for Catch the King: h
+ ttps://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-BIDW-20270804@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270804T223100
+DTEND;TZID=America/New_York:20270805T003100
+SUMMARY:King tide near Bidwell Creek (Reeds Beach) (74% chance of flooding)
+DESCRIPTION:Predicted high tide 7.16 ft MLLW at 11:31 PM at NOAA tide sta
+ tion Bidwell Creek (Reeds Beach) (8536581). Predicted only: no water lev
+ el sensor here\, so the chance comes from the NOAA gauge at Cape May (fe
+ rry terminal). Check the National Weather Service water level forecast f
+ or Cape May (ferry terminal) before you go: https://water.noaa.gov/gauge
+ s/cman4 . Map flooding with the Sea Level Rise app for Catch the King: h
+ ttps://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-BIDW-20270806@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270805T232100
+DTEND;TZID=America/New_York:20270806T012100
+SUMMARY:Amplified tide near Bidwell Creek (Reeds Beach) (43% chance of fl
+ ooding)
+DESCRIPTION:Predicted high tide 6.80 ft MLLW at 12:21 AM at NOAA tide sta
+ tion Bidwell Creek (Reeds Beach) (8536581). Predicted only: no water lev
+ el sensor here\, so the chance comes from the NOAA gauge at Cape May (fe
+ rry terminal). Check the National Weather Service water level forecast f
+ or Cape May (ferry terminal) before you go: https://water.noaa.gov/gauge
+ s/cman4 . Map flooding with the Sea Level Rise app for Catch the King: h
+ ttps://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-BIDW-20270828@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270828T175400
+DTEND;TZID=America/New_York:20270828T195400
+SUMMARY:Amplified tide near Bidwell Creek (Reeds Beach) (49% chance of fl
+ ooding)
+DESCRIPTION:Predicted high tide 6.87 ft MLLW at 6:54 PM at NOAA tide stat
+ ion Bidwell Creek (Reeds Beach) (8536581). Predicted only: no water leve
+ l sensor here\, so the chance comes from the NOAA gauge at Cape May (fer
+ ry terminal). Check the National Weather Service water level forecast fo
+ r Cape May (ferry terminal) before you go: https://water.noaa.gov/gauges
+ /cman4 . Map flooding with the Sea Level Rise app for Catch the King: ht
+ tps://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-BIDW-20270829@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270829T185200
+DTEND;TZID=America/New_York:20270829T205200
+SUMMARY:King tide near Bidwell Creek (Reeds Beach) (70% chance of flooding)
+DESCRIPTION:Predicted high tide 7.12 ft MLLW at 7:52 PM at NOAA tide stat
+ ion Bidwell Creek (Reeds Beach) (8536581). Predicted only: no water leve
+ l sensor here\, so the chance comes from the NOAA gauge at Cape May (fer
+ ry terminal). Check the National Weather Service water level forecast fo
+ r Cape May (ferry terminal) before you go: https://water.noaa.gov/gauges
+ /cman4 . Map flooding with the Sea Level Rise app for Catch the King: ht
+ tps://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-BIDW-20270830@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270830T194400
+DTEND;TZID=America/New_York:20270830T214400
+SUMMARY:King tide near Bidwell Creek (Reeds Beach) (81% chance of flooding)
+DESCRIPTION:Predicted high tide 7.27 ft MLLW at 8:44 PM at NOAA tide stat
+ ion Bidwell Creek (Reeds Beach) (8536581). Predicted only: no water leve
+ l sensor here\, so the chance comes from the NOAA gauge at Cape May (fer
+ ry terminal). Check the National Weather Service water level forecast fo
+ r Cape May (ferry terminal) before you go: https://water.noaa.gov/gauges
+ /cman4 . Map flooding with the Sea Level Rise app for Catch the King: ht
+ tps://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-BIDW-20270831@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270831T203400
+DTEND;TZID=America/New_York:20270831T223400
+SUMMARY:King tide near Bidwell Creek (Reeds Beach) (82% chance of flooding)
+DESCRIPTION:Predicted high tide 7.27 ft MLLW at 9:34 PM at NOAA tide stat
+ ion Bidwell Creek (Reeds Beach) (8536581). Predicted only: no water leve
+ l sensor here\, so the chance comes from the NOAA gauge at Cape May (fer
+ ry terminal). Check the National Weather Service water level forecast fo
+ r Cape May (ferry terminal) before you go: https://water.noaa.gov/gauges
+ /cman4 . Map flooding with the Sea Level Rise app for Catch the King: ht
+ tps://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-BIDW-20270901@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270901T212100
+DTEND;TZID=America/New_York:20270901T232100
+SUMMARY:King tide near Bidwell Creek (Reeds Beach) (70% chance of flooding)
+DESCRIPTION:Predicted high tide 7.12 ft MLLW at 10:21 PM at NOAA tide sta
+ tion Bidwell Creek (Reeds Beach) (8536581). Predicted only: no water lev
+ el sensor here\, so the chance comes from the NOAA gauge at Cape May (fe
+ rry terminal). Check the National Weather Service water level forecast f
+ or Cape May (ferry terminal) before you go: https://water.noaa.gov/gauge
+ s/cman4 . Map flooding with the Sea Level Rise app for Catch the King: h
+ ttps://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-BIDW-20270902@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270902T094500
+DTEND;TZID=America/New_York:20270902T114500
+SUMMARY:King tide near Bidwell Creek (Reeds Beach) (56% chance of flooding)
+DESCRIPTION:Predicted high tide 6.93 ft MLLW at 10:45 AM at NOAA tide sta
+ tion Bidwell Creek (Reeds Beach) (8536581). Predicted only: no water lev
+ el sensor here\, so the chance comes from the NOAA gauge at Cape May (fe
+ rry terminal). Check the National Weather Service water level forecast f
+ or Cape May (ferry terminal) before you go: https://water.noaa.gov/gauge
+ s/cman4 . Map flooding with the Sea Level Rise app for Catch the King: h
+ ttps://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-BIDW-20270903@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270903T103200
+DTEND;TZID=America/New_York:20270903T123200
+SUMMARY:King tide near Bidwell Creek (Reeds Beach) (59% chance of flooding)
+DESCRIPTION:Predicted high tide 6.97 ft MLLW at 11:32 AM at NOAA tide sta
+ tion Bidwell Creek (Reeds Beach) (8536581). Predicted only: no water lev
+ el sensor here\, so the chance comes from the NOAA gauge at Cape May (fe
+ rry terminal). Check the National Weather Service water level forecast f
+ or Cape May (ferry terminal) before you go: https://water.noaa.gov/gauge
+ s/cman4 . Map flooding with the Sea Level Rise app for Catch the King: h
+ ttps://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-BIDW-20270904@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270904T112100
+DTEND;TZID=America/New_York:20270904T132100
+SUMMARY:Amplified tide near Bidwell Creek (Reeds Beach) (50% chance of fl
+ ooding)
+DESCRIPTION:Predicted high tide 6.88 ft MLLW at 12:21 PM at NOAA tide sta
+ tion Bidwell Creek (Reeds Beach) (8536581). Predicted only: no water lev
+ el sensor here\, so the chance comes from the NOAA gauge at Cape May (fe
+ rry terminal). Check the National Weather Service water level forecast f
+ or Cape May (ferry terminal) before you go: https://water.noaa.gov/gauge
+ s/cman4 . Map flooding with the Sea Level Rise app for Catch the King: h
+ ttps://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-BIDW-20270905@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270905T121000
+DTEND;TZID=America/New_York:20270905T141000
+SUMMARY:Amplified tide near Bidwell Creek (Reeds Beach) (33% chance of fl
+ ooding)
+DESCRIPTION:Predicted high tide 6.68 ft MLLW at 1:10 PM at NOAA tide stat
+ ion Bidwell Creek (Reeds Beach) (8536581). Predicted only: no water leve
+ l sensor here\, so the chance comes from the NOAA gauge at Cape May (fer
+ ry terminal). Check the National Weather Service water level forecast fo
+ r Cape May (ferry terminal) before you go: https://water.noaa.gov/gauges
+ /cman4 . Map flooding with the Sea Level Rise app for Catch the King: ht
+ tps://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-BIDW-20270920@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270920T112500
+DTEND;TZID=America/New_York:20270920T132500
+SUMMARY:Amplified tide near Bidwell Creek (Reeds Beach) (29% chance of fl
+ ooding)
+DESCRIPTION:Predicted high tide 6.61 ft MLLW at 12:25 PM at NOAA tide sta
+ tion Bidwell Creek (Reeds Beach) (8536581). Predicted only: no water lev
+ el sensor here\, so the chance comes from the NOAA gauge at Cape May (fe
+ rry terminal). Check the National Weather Service water level forecast f
+ or Cape May (ferry terminal) before you go: https://water.noaa.gov/gauge
+ s/cman4 . Map flooding with the Sea Level Rise app for Catch the King: h
+ ttps://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-BIDW-20270921@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270921T121600
+DTEND;TZID=America/New_York:20270921T141600
+SUMMARY:Amplified tide near Bidwell Creek (Reeds Beach) (29% chance of fl
+ ooding)
+DESCRIPTION:Predicted high tide 6.61 ft MLLW at 1:16 PM at NOAA tide stat
+ ion Bidwell Creek (Reeds Beach) (8536581). Predicted only: no water leve
+ l sensor here\, so the chance comes from the NOAA gauge at Cape May (fer
+ ry terminal). Check the National Weather Service water level forecast fo
+ r Cape May (ferry terminal) before you go: https://water.noaa.gov/gauges
+ /cman4 . Map flooding with the Sea Level Rise app for Catch the King: ht
+ tps://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-BIDW-20270926@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270926T173800
+DTEND;TZID=America/New_York:20270926T193800
+SUMMARY:Amplified tide near Bidwell Creek (Reeds Beach) (38% chance of fl
+ ooding)
+DESCRIPTION:Predicted high tide 6.73 ft MLLW at 6:38 PM at NOAA tide stat
+ ion Bidwell Creek (Reeds Beach) (8536581). Predicted only: no water leve
+ l sensor here\, so the chance comes from the NOAA gauge at Cape May (fer
+ ry terminal). Check the National Weather Service water level forecast fo
+ r Cape May (ferry terminal) before you go: https://water.noaa.gov/gauges
+ /cman4 . Map flooding with the Sea Level Rise app for Catch the King: ht
+ tps://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-BIDW-20270927@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270927T183500
+DTEND;TZID=America/New_York:20270927T203500
+SUMMARY:Amplified tide near Bidwell Creek (Reeds Beach) (49% chance of fl
+ ooding)
+DESCRIPTION:Predicted high tide 6.86 ft MLLW at 7:35 PM at NOAA tide stat
+ ion Bidwell Creek (Reeds Beach) (8536581). Predicted only: no water leve
+ l sensor here\, so the chance comes from the NOAA gauge at Cape May (fer
+ ry terminal). Check the National Weather Service water level forecast fo
+ r Cape May (ferry terminal) before you go: https://water.noaa.gov/gauges
+ /cman4 . Map flooding with the Sea Level Rise app for Catch the King: ht
+ tps://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-BIDW-20270928@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270928T192600
+DTEND;TZID=America/New_York:20270928T212600
+SUMMARY:Amplified tide near Bidwell Creek (Reeds Beach) (52% chance of fl
+ ooding)
+DESCRIPTION:Predicted high tide 6.90 ft MLLW at 8:26 PM at NOAA tide stat
+ ion Bidwell Creek (Reeds Beach) (8536581). Predicted only: no water leve
+ l sensor here\, so the chance comes from the NOAA gauge at Cape May (fer
+ ry terminal). Check the National Weather Service water level forecast fo
+ r Cape May (ferry terminal) before you go: https://water.noaa.gov/gauges
+ /cman4 . Map flooding with the Sea Level Rise app for Catch the King: ht
+ tps://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-BIDW-20270929@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270929T075000
+DTEND;TZID=America/New_York:20270929T095000
+SUMMARY:Amplified tide near Bidwell Creek (Reeds Beach) (48% chance of fl
+ ooding)
+DESCRIPTION:Predicted high tide 6.86 ft MLLW at 8:50 AM at NOAA tide stat
+ ion Bidwell Creek (Reeds Beach) (8536581). Predicted only: no water leve
+ l sensor here\, so the chance comes from the NOAA gauge at Cape May (fer
+ ry terminal). Check the National Weather Service water level forecast fo
+ r Cape May (ferry terminal) before you go: https://water.noaa.gov/gauges
+ /cman4 . Map flooding with the Sea Level Rise app for Catch the King: ht
+ tps://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-BIDW-20270930@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270930T083600
+DTEND;TZID=America/New_York:20270930T103600
+SUMMARY:King tide near Bidwell Creek (Reeds Beach) (68% chance of flooding)
+DESCRIPTION:Predicted high tide 7.09 ft MLLW at 9:36 AM at NOAA tide stat
+ ion Bidwell Creek (Reeds Beach) (8536581). Predicted only: no water leve
+ l sensor here\, so the chance comes from the NOAA gauge at Cape May (fer
+ ry terminal). Check the National Weather Service water level forecast fo
+ r Cape May (ferry terminal) before you go: https://water.noaa.gov/gauges
+ /cman4 . Map flooding with the Sea Level Rise app for Catch the King: ht
+ tps://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-BIDW-20271001@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271001T092100
+DTEND;TZID=America/New_York:20271001T112100
+SUMMARY:King tide near Bidwell Creek (Reeds Beach) (75% chance of flooding)
+DESCRIPTION:Predicted high tide 7.17 ft MLLW at 10:21 AM at NOAA tide sta
+ tion Bidwell Creek (Reeds Beach) (8536581). Predicted only: no water lev
+ el sensor here\, so the chance comes from the NOAA gauge at Cape May (fe
+ rry terminal). Check the National Weather Service water level forecast f
+ or Cape May (ferry terminal) before you go: https://water.noaa.gov/gauge
+ s/cman4 . Map flooding with the Sea Level Rise app for Catch the King: h
+ ttps://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-BIDW-20271002@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271002T100500
+DTEND;TZID=America/New_York:20271002T120500
+SUMMARY:King tide near Bidwell Creek (Reeds Beach) (69% chance of flooding)
+DESCRIPTION:Predicted high tide 7.11 ft MLLW at 11:05 AM at NOAA tide sta
+ tion Bidwell Creek (Reeds Beach) (8536581). Predicted only: no water lev
+ el sensor here\, so the chance comes from the NOAA gauge at Cape May (fe
+ rry terminal). Check the National Weather Service water level forecast f
+ or Cape May (ferry terminal) before you go: https://water.noaa.gov/gauge
+ s/cman4 . Map flooding with the Sea Level Rise app for Catch the King: h
+ ttps://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-BIDW-20271003@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271003T105000
+DTEND;TZID=America/New_York:20271003T125000
+SUMMARY:King tide near Bidwell Creek (Reeds Beach) (54% chance of flooding)
+DESCRIPTION:Predicted high tide 6.92 ft MLLW at 11:50 AM at NOAA tide sta
+ tion Bidwell Creek (Reeds Beach) (8536581). Predicted only: no water lev
+ el sensor here\, so the chance comes from the NOAA gauge at Cape May (fe
+ rry terminal). Check the National Weather Service water level forecast f
+ or Cape May (ferry terminal) before you go: https://water.noaa.gov/gauge
+ s/cman4 . Map flooding with the Sea Level Rise app for Catch the King: h
+ ttps://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-BIDW-20271004@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271004T113700
+DTEND;TZID=America/New_York:20271004T133700
+SUMMARY:Amplified tide near Bidwell Creek (Reeds Beach) (32% chance of fl
+ ooding)
+DESCRIPTION:Predicted high tide 6.65 ft MLLW at 12:37 PM at NOAA tide sta
+ tion Bidwell Creek (Reeds Beach) (8536581). Predicted only: no water lev
+ el sensor here\, so the chance comes from the NOAA gauge at Cape May (fe
+ rry terminal). Check the National Weather Service water level forecast f
+ or Cape May (ferry terminal) before you go: https://water.noaa.gov/gauge
+ s/cman4 . Map flooding with the Sea Level Rise app for Catch the King: h
+ ttps://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-BIDW-20271016@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271016T085300
+DTEND;TZID=America/New_York:20271016T105300
+SUMMARY:Amplified tide near Bidwell Creek (Reeds Beach) (30% chance of fl
+ ooding)
+DESCRIPTION:Predicted high tide 6.63 ft MLLW at 9:53 AM at NOAA tide stat
+ ion Bidwell Creek (Reeds Beach) (8536581). Predicted only: no water leve
+ l sensor here\, so the chance comes from the NOAA gauge at Cape May (fer
+ ry terminal). Check the National Weather Service water level forecast fo
+ r Cape May (ferry terminal) before you go: https://water.noaa.gov/gauges
+ /cman4 . Map flooding with the Sea Level Rise app for Catch the King: ht
+ tps://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-BIDW-20271017@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271017T093300
+DTEND;TZID=America/New_York:20271017T113300
+SUMMARY:Amplified tide near Bidwell Creek (Reeds Beach) (43% chance of fl
+ ooding)
+DESCRIPTION:Predicted high tide 6.80 ft MLLW at 10:33 AM at NOAA tide sta
+ tion Bidwell Creek (Reeds Beach) (8536581). Predicted only: no water lev
+ el sensor here\, so the chance comes from the NOAA gauge at Cape May (fe
+ rry terminal). Check the National Weather Service water level forecast f
+ or Cape May (ferry terminal) before you go: https://water.noaa.gov/gauge
+ s/cman4 . Map flooding with the Sea Level Rise app for Catch the King: h
+ ttps://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-BIDW-20271018@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271018T101600
+DTEND;TZID=America/New_York:20271018T121600
+SUMMARY:Amplified tide near Bidwell Creek (Reeds Beach) (52% chance of fl
+ ooding)
+DESCRIPTION:Predicted high tide 6.89 ft MLLW at 11:16 AM at NOAA tide sta
+ tion Bidwell Creek (Reeds Beach) (8536581). Predicted only: no water lev
+ el sensor here\, so the chance comes from the NOAA gauge at Cape May (fe
+ rry terminal). Check the National Weather Service water level forecast f
+ or Cape May (ferry terminal) before you go: https://water.noaa.gov/gauge
+ s/cman4 . Map flooding with the Sea Level Rise app for Catch the King: h
+ ttps://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-BIDW-20271019@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271019T110400
+DTEND;TZID=America/New_York:20271019T130400
+SUMMARY:King tide near Bidwell Creek (Reeds Beach) (52% chance of flooding)
+DESCRIPTION:Predicted high tide 6.90 ft MLLW at 12:04 PM at NOAA tide sta
+ tion Bidwell Creek (Reeds Beach) (8536581). Predicted only: no water lev
+ el sensor here\, so the chance comes from the NOAA gauge at Cape May (fe
+ rry terminal). Check the National Weather Service water level forecast f
+ or Cape May (ferry terminal) before you go: https://water.noaa.gov/gauge
+ s/cman4 . Map flooding with the Sea Level Rise app for Catch the King: h
+ ttps://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-BIDW-20271020@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271020T115800
+DTEND;TZID=America/New_York:20271020T135800
+SUMMARY:Amplified tide near Bidwell Creek (Reeds Beach) (45% chance of fl
+ ooding)
+DESCRIPTION:Predicted high tide 6.83 ft MLLW at 12:58 PM at NOAA tide sta
+ tion Bidwell Creek (Reeds Beach) (8536581). Predicted only: no water lev
+ el sensor here\, so the chance comes from the NOAA gauge at Cape May (fe
+ rry terminal). Check the National Weather Service water level forecast f
+ or Cape May (ferry terminal) before you go: https://water.noaa.gov/gauge
+ s/cman4 . Map flooding with the Sea Level Rise app for Catch the King: h
+ ttps://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-BIDW-20271021@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271021T125500
+DTEND;TZID=America/New_York:20271021T145500
+SUMMARY:Amplified tide near Bidwell Creek (Reeds Beach) (34% chance of fl
+ ooding)
+DESCRIPTION:Predicted high tide 6.70 ft MLLW at 1:55 PM at NOAA tide stat
+ ion Bidwell Creek (Reeds Beach) (8536581). Predicted only: no water leve
+ l sensor here\, so the chance comes from the NOAA gauge at Cape May (fer
+ ry terminal). Check the National Weather Service water level forecast fo
+ r Cape May (ferry terminal) before you go: https://water.noaa.gov/gauges
+ /cman4 . Map flooding with the Sea Level Rise app for Catch the King: ht
+ tps://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-BIDW-20271027@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271027T064400
+DTEND;TZID=America/New_York:20271027T084400
+SUMMARY:Amplified tide near Bidwell Creek (Reeds Beach) (33% chance of fl
+ ooding)
+DESCRIPTION:Predicted high tide 6.68 ft MLLW at 7:44 AM at NOAA tide stat
+ ion Bidwell Creek (Reeds Beach) (8536581). Predicted only: no water leve
+ l sensor here\, so the chance comes from the NOAA gauge at Cape May (fer
+ ry terminal). Check the National Weather Service water level forecast fo
+ r Cape May (ferry terminal) before you go: https://water.noaa.gov/gauges
+ /cman4 . Map flooding with the Sea Level Rise app for Catch the King: ht
+ tps://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-BIDW-20271028@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271028T073200
+DTEND;TZID=America/New_York:20271028T093200
+SUMMARY:King tide near Bidwell Creek (Reeds Beach) (56% chance of flooding)
+DESCRIPTION:Predicted high tide 6.95 ft MLLW at 8:32 AM at NOAA tide stat
+ ion Bidwell Creek (Reeds Beach) (8536581). Predicted only: no water leve
+ l sensor here\, so the chance comes from the NOAA gauge at Cape May (fer
+ ry terminal). Check the National Weather Service water level forecast fo
+ r Cape May (ferry terminal) before you go: https://water.noaa.gov/gauges
+ /cman4 . Map flooding with the Sea Level Rise app for Catch the King: ht
+ tps://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-BIDW-20271029@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271029T081600
+DTEND;TZID=America/New_York:20271029T101600
+SUMMARY:King tide near Bidwell Creek (Reeds Beach) (66% chance of flooding)
+DESCRIPTION:Predicted high tide 7.07 ft MLLW at 9:16 AM at NOAA tide stat
+ ion Bidwell Creek (Reeds Beach) (8536581). Predicted only: no water leve
+ l sensor here\, so the chance comes from the NOAA gauge at Cape May (fer
+ ry terminal). Check the National Weather Service water level forecast fo
+ r Cape May (ferry terminal) before you go: https://water.noaa.gov/gauges
+ /cman4 . Map flooding with the Sea Level Rise app for Catch the King: ht
+ tps://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-BIDW-20271030@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271030T085800
+DTEND;TZID=America/New_York:20271030T105800
+SUMMARY:King tide near Bidwell Creek (Reeds Beach) (65% chance of flooding)
+DESCRIPTION:Predicted high tide 7.06 ft MLLW at 9:58 AM at NOAA tide stat
+ ion Bidwell Creek (Reeds Beach) (8536581). Predicted only: no water leve
+ l sensor here\, so the chance comes from the NOAA gauge at Cape May (fer
+ ry terminal). Check the National Weather Service water level forecast fo
+ r Cape May (ferry terminal) before you go: https://water.noaa.gov/gauges
+ /cman4 . Map flooding with the Sea Level Rise app for Catch the King: ht
+ tps://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-BIDW-20271031@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271031T094000
+DTEND;TZID=America/New_York:20271031T114000
+SUMMARY:King tide near Bidwell Creek (Reeds Beach) (55% chance of flooding)
+DESCRIPTION:Predicted high tide 6.93 ft MLLW at 10:40 AM at NOAA tide sta
+ tion Bidwell Creek (Reeds Beach) (8536581). Predicted only: no water lev
+ el sensor here\, so the chance comes from the NOAA gauge at Cape May (fe
+ rry terminal). Check the National Weather Service water level forecast f
+ or Cape May (ferry terminal) before you go: https://water.noaa.gov/gauge
+ s/cman4 . Map flooding with the Sea Level Rise app for Catch the King: h
+ ttps://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-BIDW-20271101@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271101T102200
+DTEND;TZID=America/New_York:20271101T122200
+SUMMARY:Amplified tide near Bidwell Creek (Reeds Beach) (38% chance of fl
+ ooding)
+DESCRIPTION:Predicted high tide 6.72 ft MLLW at 11:22 AM at NOAA tide sta
+ tion Bidwell Creek (Reeds Beach) (8536581). Predicted only: no water lev
+ el sensor here\, so the chance comes from the NOAA gauge at Cape May (fe
+ rry terminal). Check the National Weather Service water level forecast f
+ or Cape May (ferry terminal) before you go: https://water.noaa.gov/gauge
+ s/cman4 . Map flooding with the Sea Level Rise app for Catch the King: h
+ ttps://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-BIDW-20271114@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271114T072900
+DTEND;TZID=America/New_York:20271114T092900
+SUMMARY:Amplified tide near Bidwell Creek (Reeds Beach) (45% chance of fl
+ ooding)
+DESCRIPTION:Predicted high tide 6.81 ft MLLW at 8:29 AM at NOAA tide stat
+ ion Bidwell Creek (Reeds Beach) (8536581). Predicted only: no water leve
+ l sensor here\, so the chance comes from the NOAA gauge at Cape May (fer
+ ry terminal). Check the National Weather Service water level forecast fo
+ r Cape May (ferry terminal) before you go: https://water.noaa.gov/gauges
+ /cman4 . Map flooding with the Sea Level Rise app for Catch the King: ht
+ tps://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-BIDW-20271115@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271115T081200
+DTEND;TZID=America/New_York:20271115T101200
+SUMMARY:King tide near Bidwell Creek (Reeds Beach) (60% chance of flooding)
+DESCRIPTION:Predicted high tide 6.98 ft MLLW at 9:12 AM at NOAA tide stat
+ ion Bidwell Creek (Reeds Beach) (8536581). Predicted only: no water leve
+ l sensor here\, so the chance comes from the NOAA gauge at Cape May (fer
+ ry terminal). Check the National Weather Service water level forecast fo
+ r Cape May (ferry terminal) before you go: https://water.noaa.gov/gauges
+ /cman4 . Map flooding with the Sea Level Rise app for Catch the King: ht
+ tps://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-BIDW-20271116@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271116T085900
+DTEND;TZID=America/New_York:20271116T105900
+SUMMARY:King tide near Bidwell Creek (Reeds Beach) (65% chance of flooding)
+DESCRIPTION:Predicted high tide 7.06 ft MLLW at 9:59 AM at NOAA tide stat
+ ion Bidwell Creek (Reeds Beach) (8536581). Predicted only: no water leve
+ l sensor here\, so the chance comes from the NOAA gauge at Cape May (fer
+ ry terminal). Check the National Weather Service water level forecast fo
+ r Cape May (ferry terminal) before you go: https://water.noaa.gov/gauges
+ /cman4 . Map flooding with the Sea Level Rise app for Catch the King: ht
+ tps://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-BIDW-20271117@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271117T095000
+DTEND;TZID=America/New_York:20271117T115000
+SUMMARY:King tide near Bidwell Creek (Reeds Beach) (62% chance of flooding)
+DESCRIPTION:Predicted high tide 7.03 ft MLLW at 10:50 AM at NOAA tide sta
+ tion Bidwell Creek (Reeds Beach) (8536581). Predicted only: no water lev
+ el sensor here\, so the chance comes from the NOAA gauge at Cape May (fe
+ rry terminal). Check the National Weather Service water level forecast f
+ or Cape May (ferry terminal) before you go: https://water.noaa.gov/gauge
+ s/cman4 . Map flooding with the Sea Level Rise app for Catch the King: h
+ ttps://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-BIDW-20271118@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271118T104400
+DTEND;TZID=America/New_York:20271118T124400
+SUMMARY:King tide near Bidwell Creek (Reeds Beach) (53% chance of flooding)
+DESCRIPTION:Predicted high tide 6.91 ft MLLW at 11:44 AM at NOAA tide sta
+ tion Bidwell Creek (Reeds Beach) (8536581). Predicted only: no water lev
+ el sensor here\, so the chance comes from the NOAA gauge at Cape May (fe
+ rry terminal). Check the National Weather Service water level forecast f
+ or Cape May (ferry terminal) before you go: https://water.noaa.gov/gauge
+ s/cman4 . Map flooding with the Sea Level Rise app for Catch the King: h
+ ttps://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-BIDW-20271119@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271119T114200
+DTEND;TZID=America/New_York:20271119T134200
+SUMMARY:Amplified tide near Bidwell Creek (Reeds Beach) (36% chance of fl
+ ooding)
+DESCRIPTION:Predicted high tide 6.71 ft MLLW at 12:42 PM at NOAA tide sta
+ tion Bidwell Creek (Reeds Beach) (8536581). Predicted only: no water lev
+ el sensor here\, so the chance comes from the NOAA gauge at Cape May (fe
+ rry terminal). Check the National Weather Service water level forecast f
+ or Cape May (ferry terminal) before you go: https://water.noaa.gov/gauge
+ s/cman4 . Map flooding with the Sea Level Rise app for Catch the King: h
+ ttps://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-BIDW-20271126@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271126T061300
+DTEND;TZID=America/New_York:20271126T081300
+SUMMARY:Amplified tide near Bidwell Creek (Reeds Beach) (34% chance of fl
+ ooding)
+DESCRIPTION:Predicted high tide 6.69 ft MLLW at 7:13 AM at NOAA tide stat
+ ion Bidwell Creek (Reeds Beach) (8536581). Predicted only: no water leve
+ l sensor here\, so the chance comes from the NOAA gauge at Cape May (fer
+ ry terminal). Check the National Weather Service water level forecast fo
+ r Cape May (ferry terminal) before you go: https://water.noaa.gov/gauges
+ /cman4 . Map flooding with the Sea Level Rise app for Catch the King: ht
+ tps://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-BIDW-20271127@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271127T065700
+DTEND;TZID=America/New_York:20271127T085700
+SUMMARY:Amplified tide near Bidwell Creek (Reeds Beach) (38% chance of fl
+ ooding)
+DESCRIPTION:Predicted high tide 6.73 ft MLLW at 7:57 AM at NOAA tide stat
+ ion Bidwell Creek (Reeds Beach) (8536581). Predicted only: no water leve
+ l sensor here\, so the chance comes from the NOAA gauge at Cape May (fer
+ ry terminal). Check the National Weather Service water level forecast fo
+ r Cape May (ferry terminal) before you go: https://water.noaa.gov/gauges
+ /cman4 . Map flooding with the Sea Level Rise app for Catch the King: ht
+ tps://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-BIDW-20271128@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271128T073900
+DTEND;TZID=America/New_York:20271128T093900
+SUMMARY:Amplified tide near Bidwell Creek (Reeds Beach) (33% chance of fl
+ ooding)
+DESCRIPTION:Predicted high tide 6.67 ft MLLW at 8:39 AM at NOAA tide stat
+ ion Bidwell Creek (Reeds Beach) (8536581). Predicted only: no water leve
+ l sensor here\, so the chance comes from the NOAA gauge at Cape May (fer
+ ry terminal). Check the National Weather Service water level forecast fo
+ r Cape May (ferry terminal) before you go: https://water.noaa.gov/gauges
+ /cman4 . Map flooding with the Sea Level Rise app for Catch the King: ht
+ tps://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-BIDW-20271213@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271213T070900
+DTEND;TZID=America/New_York:20271213T090900
+SUMMARY:Amplified tide near Bidwell Creek (Reeds Beach) (47% chance of fl
+ ooding)
+DESCRIPTION:Predicted high tide 6.84 ft MLLW at 8:09 AM at NOAA tide stat
+ ion Bidwell Creek (Reeds Beach) (8536581). Predicted only: no water leve
+ l sensor here\, so the chance comes from the NOAA gauge at Cape May (fer
+ ry terminal). Check the National Weather Service water level forecast fo
+ r Cape May (ferry terminal) before you go: https://water.noaa.gov/gauges
+ /cman4 . Map flooding with the Sea Level Rise app for Catch the King: ht
+ tps://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-BIDW-20271214@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271214T075700
+DTEND;TZID=America/New_York:20271214T095700
+SUMMARY:King tide near Bidwell Creek (Reeds Beach) (63% chance of flooding)
+DESCRIPTION:Predicted high tide 7.04 ft MLLW at 8:57 AM at NOAA tide stat
+ ion Bidwell Creek (Reeds Beach) (8536581). Predicted only: no water leve
+ l sensor here\, so the chance comes from the NOAA gauge at Cape May (fer
+ ry terminal). Check the National Weather Service water level forecast fo
+ r Cape May (ferry terminal) before you go: https://water.noaa.gov/gauges
+ /cman4 . Map flooding with the Sea Level Rise app for Catch the King: ht
+ tps://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-BIDW-20271215@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271215T084600
+DTEND;TZID=America/New_York:20271215T104600
+SUMMARY:King tide near Bidwell Creek (Reeds Beach) (70% chance of flooding)
+DESCRIPTION:Predicted high tide 7.12 ft MLLW at 9:46 AM at NOAA tide stat
+ ion Bidwell Creek (Reeds Beach) (8536581). Predicted only: no water leve
+ l sensor here\, so the chance comes from the NOAA gauge at Cape May (fer
+ ry terminal). Check the National Weather Service water level forecast fo
+ r Cape May (ferry terminal) before you go: https://water.noaa.gov/gauges
+ /cman4 . Map flooding with the Sea Level Rise app for Catch the King: ht
+ tps://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-BIDW-20271216@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271216T093700
+DTEND;TZID=America/New_York:20271216T113700
+SUMMARY:King tide near Bidwell Creek (Reeds Beach) (67% chance of flooding)
+DESCRIPTION:Predicted high tide 7.08 ft MLLW at 10:37 AM at NOAA tide sta
+ tion Bidwell Creek (Reeds Beach) (8536581). Predicted only: no water lev
+ el sensor here\, so the chance comes from the NOAA gauge at Cape May (fe
+ rry terminal). Check the National Weather Service water level forecast f
+ or Cape May (ferry terminal) before you go: https://water.noaa.gov/gauge
+ s/cman4 . Map flooding with the Sea Level Rise app for Catch the King: h
+ ttps://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-BIDW-20271217@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271217T103100
+DTEND;TZID=America/New_York:20271217T123100
+SUMMARY:King tide near Bidwell Creek (Reeds Beach) (53% chance of flooding)
+DESCRIPTION:Predicted high tide 6.91 ft MLLW at 11:31 AM at NOAA tide sta
+ tion Bidwell Creek (Reeds Beach) (8536581). Predicted only: no water lev
+ el sensor here\, so the chance comes from the NOAA gauge at Cape May (fe
+ rry terminal). Check the National Weather Service water level forecast f
+ or Cape May (ferry terminal) before you go: https://water.noaa.gov/gauge
+ s/cman4 . Map flooding with the Sea Level Rise app for Catch the King: h
+ ttps://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-BIDW-20271218@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271218T112600
+DTEND;TZID=America/New_York:20271218T132600
+SUMMARY:Amplified tide near Bidwell Creek (Reeds Beach) (30% chance of fl
+ ooding)
+DESCRIPTION:Predicted high tide 6.62 ft MLLW at 12:26 PM at NOAA tide sta
+ tion Bidwell Creek (Reeds Beach) (8536581). Predicted only: no water lev
+ el sensor here\, so the chance comes from the NOAA gauge at Cape May (fe
+ rry terminal). Check the National Weather Service water level forecast f
+ or Cape May (ferry terminal) before you go: https://water.noaa.gov/gauge
+ s/cman4 . Map flooding with the Sea Level Rise app for Catch the King: h
+ ttps://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

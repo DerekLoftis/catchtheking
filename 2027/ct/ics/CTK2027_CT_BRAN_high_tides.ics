@@ -1,0 +1,656 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//VIMS CCRM//Connecticut Tidal Flooding Calendar 2027//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:2027 high tides (CT) - Branford
+X-WR-TIMEZONE:America/New_York
+REFRESH-INTERVAL;VALUE=DURATION:P7D
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:ctk2027-ct-BRAN-20270121@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270121T083900
+DTEND;TZID=America/New_York:20270121T103900
+SUMMARY:Highest tides of the month near Branford (10% chance of flooding)
+DESCRIPTION:Predicted high tide 6.69 ft MLLW at 9:39 AM at NOAA tide stat
+ ion Branford (8465233). Predicted only: no water level sensor here\, so 
+ the chance comes from the NOAA gauge at New Haven. Check the National We
+ ather Service water level forecast for New Haven before you go: https://
+ water.noaa.gov/gauges/nwhc3 . Map flooding with the Sea Level Rise app f
+ or Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ct-BRAN-20270122@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270122T093300
+DTEND;TZID=America/New_York:20270122T113300
+SUMMARY:Highest tides of the month near Branford (15% chance of flooding)
+DESCRIPTION:Predicted high tide 6.82 ft MLLW at 10:33 AM at NOAA tide sta
+ tion Branford (8465233). Predicted only: no water level sensor here\, so
+  the chance comes from the NOAA gauge at New Haven. Check the National W
+ eather Service water level forecast for New Haven before you go: https:/
+ /water.noaa.gov/gauges/nwhc3 . Map flooding with the Sea Level Rise app 
+ for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ct-BRAN-20270123@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270123T102500
+DTEND;TZID=America/New_York:20270123T122500
+SUMMARY:Highest tides of the month near Branford (15% chance of flooding)
+DESCRIPTION:Predicted high tide 6.82 ft MLLW at 11:25 AM at NOAA tide sta
+ tion Branford (8465233). Predicted only: no water level sensor here\, so
+  the chance comes from the NOAA gauge at New Haven. Check the National W
+ eather Service water level forecast for New Haven before you go: https:/
+ /water.noaa.gov/gauges/nwhc3 . Map flooding with the Sea Level Rise app 
+ for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ct-BRAN-20270219@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270219T082700
+DTEND;TZID=America/New_York:20270219T102700
+SUMMARY:Highest tides of the month near Branford (7% chance of flooding)
+DESCRIPTION:Predicted high tide 6.54 ft MLLW at 9:27 AM at NOAA tide stat
+ ion Branford (8465233). Predicted only: no water level sensor here\, so 
+ the chance comes from the NOAA gauge at New Haven. Check the National We
+ ather Service water level forecast for New Haven before you go: https://
+ water.noaa.gov/gauges/nwhc3 . Map flooding with the Sea Level Rise app f
+ or Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ct-BRAN-20270220@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270220T091900
+DTEND;TZID=America/New_York:20270220T111900
+SUMMARY:Highest tides of the month near Branford (10% chance of flooding)
+DESCRIPTION:Predicted high tide 6.68 ft MLLW at 10:19 AM at NOAA tide sta
+ tion Branford (8465233). Predicted only: no water level sensor here\, so
+  the chance comes from the NOAA gauge at New Haven. Check the National W
+ eather Service water level forecast for New Haven before you go: https:/
+ /water.noaa.gov/gauges/nwhc3 . Map flooding with the Sea Level Rise app 
+ for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ct-BRAN-20270221@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270221T100900
+DTEND;TZID=America/New_York:20270221T120900
+SUMMARY:Highest tides of the month near Branford (10% chance of flooding)
+DESCRIPTION:Predicted high tide 6.68 ft MLLW at 11:09 AM at NOAA tide sta
+ tion Branford (8465233). Predicted only: no water level sensor here\, so
+  the chance comes from the NOAA gauge at New Haven. Check the National W
+ eather Service water level forecast for New Haven before you go: https:/
+ /water.noaa.gov/gauges/nwhc3 . Map flooding with the Sea Level Rise app 
+ for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ct-BRAN-20270323@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270322T231100
+DTEND;TZID=America/New_York:20270323T011100
+SUMMARY:Highest tides of the month near Branford (16% chance of flooding)
+DESCRIPTION:Predicted high tide 6.84 ft MLLW at 12:11 AM at NOAA tide sta
+ tion Branford (8465233). Predicted only: no water level sensor here\, so
+  the chance comes from the NOAA gauge at New Haven. Check the National W
+ eather Service water level forecast for New Haven before you go: https:/
+ /water.noaa.gov/gauges/nwhc3 . Map flooding with the Sea Level Rise app 
+ for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ct-BRAN-20270324@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270323T235500
+DTEND;TZID=America/New_York:20270324T015500
+SUMMARY:Highest tides of the month near Branford (14% chance of flooding)
+DESCRIPTION:Predicted high tide 6.79 ft MLLW at 12:55 AM at NOAA tide sta
+ tion Branford (8465233). Predicted only: no water level sensor here\, so
+  the chance comes from the NOAA gauge at New Haven. Check the National W
+ eather Service water level forecast for New Haven before you go: https:/
+ /water.noaa.gov/gauges/nwhc3 . Map flooding with the Sea Level Rise app 
+ for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ct-BRAN-20270325@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270325T003900
+DTEND;TZID=America/New_York:20270325T023900
+SUMMARY:Highest tides of the month near Branford (8% chance of flooding)
+DESCRIPTION:Predicted high tide 6.61 ft MLLW at 1:39 AM at NOAA tide stat
+ ion Branford (8465233). Predicted only: no water level sensor here\, so 
+ the chance comes from the NOAA gauge at New Haven. Check the National We
+ ather Service water level forecast for New Haven before you go: https://
+ water.noaa.gov/gauges/nwhc3 . Map flooding with the Sea Level Rise app f
+ or Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ct-BRAN-20270418@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270418T211700
+DTEND;TZID=America/New_York:20270418T231700
+SUMMARY:Highest tides of the month near Branford (12% chance of flooding)
+DESCRIPTION:Predicted high tide 6.75 ft MLLW at 10:17 PM at NOAA tide sta
+ tion Branford (8465233). Predicted only: no water level sensor here\, so
+  the chance comes from the NOAA gauge at New Haven. Check the National W
+ eather Service water level forecast for New Haven before you go: https:/
+ /water.noaa.gov/gauges/nwhc3 . Map flooding with the Sea Level Rise app 
+ for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ct-BRAN-20270419@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270419T220300
+DTEND;TZID=America/New_York:20270420T000300
+SUMMARY:Highest tides of the month near Branford (18% chance of flooding)
+DESCRIPTION:Predicted high tide 6.89 ft MLLW at 11:03 PM at NOAA tide sta
+ tion Branford (8465233). Predicted only: no water level sensor here\, so
+  the chance comes from the NOAA gauge at New Haven. Check the National W
+ eather Service water level forecast for New Haven before you go: https:/
+ /water.noaa.gov/gauges/nwhc3 . Map flooding with the Sea Level Rise app 
+ for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ct-BRAN-20270420@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270420T224600
+DTEND;TZID=America/New_York:20270421T004600
+SUMMARY:Highest tides of the month near Branford (18% chance of flooding)
+DESCRIPTION:Predicted high tide 6.89 ft MLLW at 11:46 PM at NOAA tide sta
+ tion Branford (8465233). Predicted only: no water level sensor here\, so
+  the chance comes from the NOAA gauge at New Haven. Check the National W
+ eather Service water level forecast for New Haven before you go: https:/
+ /water.noaa.gov/gauges/nwhc3 . Map flooding with the Sea Level Rise app 
+ for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ct-BRAN-20270517@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270517T205400
+DTEND;TZID=America/New_York:20270517T225400
+SUMMARY:Highest tides of the month near Branford (13% chance of flooding)
+DESCRIPTION:Predicted high tide 6.78 ft MLLW at 9:54 PM at NOAA tide stat
+ ion Branford (8465233). Predicted only: no water level sensor here\, so 
+ the chance comes from the NOAA gauge at New Haven. Check the National We
+ ather Service water level forecast for New Haven before you go: https://
+ water.noaa.gov/gauges/nwhc3 . Map flooding with the Sea Level Rise app f
+ or Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ct-BRAN-20270518@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270518T214000
+DTEND;TZID=America/New_York:20270518T234000
+SUMMARY:Highest tides of the month near Branford (14% chance of flooding)
+DESCRIPTION:Predicted high tide 6.80 ft MLLW at 10:40 PM at NOAA tide sta
+ tion Branford (8465233). Predicted only: no water level sensor here\, so
+  the chance comes from the NOAA gauge at New Haven. Check the National W
+ eather Service water level forecast for New Haven before you go: https:/
+ /water.noaa.gov/gauges/nwhc3 . Map flooding with the Sea Level Rise app 
+ for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ct-BRAN-20270519@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270519T222300
+DTEND;TZID=America/New_York:20270520T002300
+SUMMARY:Highest tides of the month near Branford (11% chance of flooding)
+DESCRIPTION:Predicted high tide 6.73 ft MLLW at 11:23 PM at NOAA tide sta
+ tion Branford (8465233). Predicted only: no water level sensor here\, so
+  the chance comes from the NOAA gauge at New Haven. Check the National W
+ eather Service water level forecast for New Haven before you go: https:/
+ /water.noaa.gov/gauges/nwhc3 . Map flooding with the Sea Level Rise app 
+ for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ct-BRAN-20270606@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270605T232700
+DTEND;TZID=America/New_York:20270606T012700
+SUMMARY:Highest tides of the month near Branford (27% chance of flooding)
+DESCRIPTION:Predicted high tide 7.04 ft MLLW at 12:27 AM at NOAA tide sta
+ tion Branford (8465233). Predicted only: no water level sensor here\, so
+  the chance comes from the NOAA gauge at New Haven. Check the National W
+ eather Service water level forecast for New Haven before you go: https:/
+ /water.noaa.gov/gauges/nwhc3 . Map flooding with the Sea Level Rise app 
+ for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ct-BRAN-20270607@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270607T002100
+DTEND;TZID=America/New_York:20270607T022100
+SUMMARY:Highest tides of the month near Branford (23% chance of flooding)
+DESCRIPTION:Predicted high tide 6.98 ft MLLW at 1:21 AM at NOAA tide stat
+ ion Branford (8465233). Predicted only: no water level sensor here\, so 
+ the chance comes from the NOAA gauge at New Haven. Check the National We
+ ather Service water level forecast for New Haven before you go: https://
+ water.noaa.gov/gauges/nwhc3 . Map flooding with the Sea Level Rise app f
+ or Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ct-BRAN-20270608@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270608T011700
+DTEND;TZID=America/New_York:20270608T031700
+SUMMARY:Highest tides of the month near Branford (15% chance of flooding)
+DESCRIPTION:Predicted high tide 6.83 ft MLLW at 2:17 AM at NOAA tide stat
+ ion Branford (8465233). Predicted only: no water level sensor here\, so 
+ the chance comes from the NOAA gauge at New Haven. Check the National We
+ ather Service water level forecast for New Haven before you go: https://
+ water.noaa.gov/gauges/nwhc3 . Map flooding with the Sea Level Rise app f
+ or Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ct-BRAN-20270703@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270703T221900
+DTEND;TZID=America/New_York:20270704T001900
+SUMMARY:Amplified tide near Branford (32% chance of flooding)
+DESCRIPTION:Predicted high tide 7.10 ft MLLW at 11:19 PM at NOAA tide sta
+ tion Branford (8465233). Predicted only: no water level sensor here\, so
+  the chance comes from the NOAA gauge at New Haven. Check the National W
+ eather Service water level forecast for New Haven before you go: https:/
+ /water.noaa.gov/gauges/nwhc3 . Map flooding with the Sea Level Rise app 
+ for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ct-BRAN-20270705@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270704T231300
+DTEND;TZID=America/New_York:20270705T011300
+SUMMARY:Amplified tide near Branford (39% chance of flooding)
+DESCRIPTION:Predicted high tide 7.16 ft MLLW at 12:13 AM at NOAA tide sta
+ tion Branford (8465233). Predicted only: no water level sensor here\, so
+  the chance comes from the NOAA gauge at New Haven. Check the National W
+ eather Service water level forecast for New Haven before you go: https:/
+ /water.noaa.gov/gauges/nwhc3 . Map flooding with the Sea Level Rise app 
+ for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ct-BRAN-20270706@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270706T000700
+DTEND;TZID=America/New_York:20270706T020700
+SUMMARY:Amplified tide near Branford (33% chance of flooding)
+DESCRIPTION:Predicted high tide 7.10 ft MLLW at 1:07 AM at NOAA tide stat
+ ion Branford (8465233). Predicted only: no water level sensor here\, so 
+ the chance comes from the NOAA gauge at New Haven. Check the National We
+ ather Service water level forecast for New Haven before you go: https://
+ water.noaa.gov/gauges/nwhc3 . Map flooding with the Sea Level Rise app f
+ or Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ct-BRAN-20270707@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270707T010200
+DTEND;TZID=America/New_York:20270707T030200
+SUMMARY:Highest tides of the month near Branford (20% chance of flooding)
+DESCRIPTION:Predicted high tide 6.94 ft MLLW at 2:02 AM at NOAA tide stat
+ ion Branford (8465233). Predicted only: no water level sensor here\, so 
+ the chance comes from the NOAA gauge at New Haven. Check the National We
+ ather Service water level forecast for New Haven before you go: https://
+ water.noaa.gov/gauges/nwhc3 . Map flooding with the Sea Level Rise app f
+ or Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ct-BRAN-20270801@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270801T220400
+DTEND;TZID=America/New_York:20270802T000400
+SUMMARY:Amplified tide near Branford (37% chance of flooding)
+DESCRIPTION:Predicted high tide 7.13 ft MLLW at 11:04 PM at NOAA tide sta
+ tion Branford (8465233). Predicted only: no water level sensor here\, so
+  the chance comes from the NOAA gauge at New Haven. Check the National W
+ eather Service water level forecast for New Haven before you go: https:/
+ /water.noaa.gov/gauges/nwhc3 . Map flooding with the Sea Level Rise app 
+ for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ct-BRAN-20270802@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270802T225700
+DTEND;TZID=America/New_York:20270803T005700
+SUMMARY:Amplified tide near Branford (44% chance of flooding)
+DESCRIPTION:Predicted high tide 7.20 ft MLLW at 11:57 PM at NOAA tide sta
+ tion Branford (8465233). Predicted only: no water level sensor here\, so
+  the chance comes from the NOAA gauge at New Haven. Check the National W
+ eather Service water level forecast for New Haven before you go: https:/
+ /water.noaa.gov/gauges/nwhc3 . Map flooding with the Sea Level Rise app 
+ for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ct-BRAN-20270804@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270804T122200
+DTEND;TZID=America/New_York:20270804T142200
+SUMMARY:Amplified tide near Branford (36% chance of flooding)
+DESCRIPTION:Predicted high tide 6.99 ft MLLW at 1:22 PM at NOAA tide stat
+ ion Branford (8465233). Predicted only: no water level sensor here\, so 
+ the chance comes from the NOAA gauge at New Haven. Check the National We
+ ather Service water level forecast for New Haven before you go: https://
+ water.noaa.gov/gauges/nwhc3 . Map flooding with the Sea Level Rise app f
+ or Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ct-BRAN-20270805@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270805T131300
+DTEND;TZID=America/New_York:20270805T151300
+SUMMARY:Amplified tide near Branford (29% chance of flooding)
+DESCRIPTION:Predicted high tide 7.05 ft MLLW at 2:13 PM at NOAA tide stat
+ ion Branford (8465233). Predicted only: no water level sensor here\, so 
+ the chance comes from the NOAA gauge at New Haven. Check the National We
+ ather Service water level forecast for New Haven before you go: https://
+ water.noaa.gov/gauges/nwhc3 . Map flooding with the Sea Level Rise app f
+ or Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ct-BRAN-20270806@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270806T140500
+DTEND;TZID=America/New_York:20270806T160500
+SUMMARY:Highest tides of the month near Branford (25% chance of flooding)
+DESCRIPTION:Predicted high tide 7.00 ft MLLW at 3:05 PM at NOAA tide stat
+ ion Branford (8465233). Predicted only: no water level sensor here\, so 
+ the chance comes from the NOAA gauge at New Haven. Check the National We
+ ather Service water level forecast for New Haven before you go: https://
+ water.noaa.gov/gauges/nwhc3 . Map flooding with the Sea Level Rise app f
+ or Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ct-BRAN-20270830@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270830T214900
+DTEND;TZID=America/New_York:20270830T234900
+SUMMARY:Amplified tide near Branford (29% chance of flooding)
+DESCRIPTION:Predicted high tide 7.07 ft MLLW at 10:49 PM at NOAA tide sta
+ tion Branford (8465233). Predicted only: no water level sensor here\, so
+  the chance comes from the NOAA gauge at New Haven. Check the National W
+ eather Service water level forecast for New Haven before you go: https:/
+ /water.noaa.gov/gauges/nwhc3 . Map flooding with the Sea Level Rise app 
+ for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ct-BRAN-20270831@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270831T224000
+DTEND;TZID=America/New_York:20270901T004000
+SUMMARY:Amplified tide near Branford (34% chance of flooding)
+DESCRIPTION:Predicted high tide 7.11 ft MLLW at 11:40 PM at NOAA tide sta
+ tion Branford (8465233). Predicted only: no water level sensor here\, so
+  the chance comes from the NOAA gauge at New Haven. Check the National W
+ eather Service water level forecast for New Haven before you go: https:/
+ /water.noaa.gov/gauges/nwhc3 . Map flooding with the Sea Level Rise app 
+ for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ct-BRAN-20270901@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270901T110800
+DTEND;TZID=America/New_York:20270901T130800
+SUMMARY:Amplified tide near Branford (41% chance of flooding)
+DESCRIPTION:Predicted high tide 7.18 ft MLLW at 12:08 PM at NOAA tide sta
+ tion Branford (8465233). Predicted only: no water level sensor here\, so
+  the chance comes from the NOAA gauge at New Haven. Check the National W
+ eather Service water level forecast for New Haven before you go: https:/
+ /water.noaa.gov/gauges/nwhc3 . Map flooding with the Sea Level Rise app 
+ for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ct-BRAN-20270902@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270902T115600
+DTEND;TZID=America/New_York:20270902T135600
+SUMMARY:King tide near Branford (52% chance of flooding)
+DESCRIPTION:Predicted high tide 7.28 ft MLLW at 12:56 PM at NOAA tide sta
+ tion Branford (8465233). Predicted only: no water level sensor here\, so
+  the chance comes from the NOAA gauge at New Haven. Check the National W
+ eather Service water level forecast for New Haven before you go: https:/
+ /water.noaa.gov/gauges/nwhc3 . Map flooding with the Sea Level Rise app 
+ for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ct-BRAN-20270903@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270903T124500
+DTEND;TZID=America/New_York:20270903T144500
+SUMMARY:Amplified tide near Branford (47% chance of flooding)
+DESCRIPTION:Predicted high tide 7.24 ft MLLW at 1:45 PM at NOAA tide stat
+ ion Branford (8465233). Predicted only: no water level sensor here\, so 
+ the chance comes from the NOAA gauge at New Haven. Check the National We
+ ather Service water level forecast for New Haven before you go: https://
+ water.noaa.gov/gauges/nwhc3 . Map flooding with the Sea Level Rise app f
+ or Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ct-BRAN-20270929@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270929T095700
+DTEND;TZID=America/New_York:20270929T115700
+SUMMARY:Amplified tide near Branford (43% chance of flooding)
+DESCRIPTION:Predicted high tide 7.19 ft MLLW at 10:57 AM at NOAA tide sta
+ tion Branford (8465233). Predicted only: no water level sensor here\, so
+  the chance comes from the NOAA gauge at New Haven. Check the National W
+ eather Service water level forecast for New Haven before you go: https:/
+ /water.noaa.gov/gauges/nwhc3 . Map flooding with the Sea Level Rise app 
+ for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ct-BRAN-20270930@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270930T104400
+DTEND;TZID=America/New_York:20270930T124400
+SUMMARY:King tide near Branford (60% chance of flooding)
+DESCRIPTION:Predicted high tide 7.36 ft MLLW at 11:44 AM at NOAA tide sta
+ tion Branford (8465233). Predicted only: no water level sensor here\, so
+  the chance comes from the NOAA gauge at New Haven. Check the National W
+ eather Service water level forecast for New Haven before you go: https:/
+ /water.noaa.gov/gauges/nwhc3 . Map flooding with the Sea Level Rise app 
+ for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ct-BRAN-20271001@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271001T113000
+DTEND;TZID=America/New_York:20271001T133000
+SUMMARY:King tide near Branford (58% chance of flooding)
+DESCRIPTION:Predicted high tide 7.34 ft MLLW at 12:30 PM at NOAA tide sta
+ tion Branford (8465233). Predicted only: no water level sensor here\, so
+  the chance comes from the NOAA gauge at New Haven. Check the National W
+ eather Service water level forecast for New Haven before you go: https:/
+ /water.noaa.gov/gauges/nwhc3 . Map flooding with the Sea Level Rise app 
+ for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ct-BRAN-20271002@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271002T121600
+DTEND;TZID=America/New_York:20271002T141600
+SUMMARY:Amplified tide near Branford (41% chance of flooding)
+DESCRIPTION:Predicted high tide 7.18 ft MLLW at 1:16 PM at NOAA tide stat
+ ion Branford (8465233). Predicted only: no water level sensor here\, so 
+ the chance comes from the NOAA gauge at New Haven. Check the National We
+ ather Service water level forecast for New Haven before you go: https://
+ water.noaa.gov/gauges/nwhc3 . Map flooding with the Sea Level Rise app f
+ or Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ct-BRAN-20271028@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271028T093600
+DTEND;TZID=America/New_York:20271028T113600
+SUMMARY:Amplified tide near Branford (40% chance of flooding)
+DESCRIPTION:Predicted high tide 7.17 ft MLLW at 10:36 AM at NOAA tide sta
+ tion Branford (8465233). Predicted only: no water level sensor here\, so
+  the chance comes from the NOAA gauge at New Haven. Check the National W
+ eather Service water level forecast for New Haven before you go: https:/
+ /water.noaa.gov/gauges/nwhc3 . Map flooding with the Sea Level Rise app 
+ for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ct-BRAN-20271029@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271029T102100
+DTEND;TZID=America/New_York:20271029T122100
+SUMMARY:Amplified tide near Branford (45% chance of flooding)
+DESCRIPTION:Predicted high tide 7.21 ft MLLW at 11:21 AM at NOAA tide sta
+ tion Branford (8465233). Predicted only: no water level sensor here\, so
+  the chance comes from the NOAA gauge at New Haven. Check the National W
+ eather Service water level forecast for New Haven before you go: https:/
+ /water.noaa.gov/gauges/nwhc3 . Map flooding with the Sea Level Rise app 
+ for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ct-BRAN-20271030@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271030T110600
+DTEND;TZID=America/New_York:20271030T130600
+SUMMARY:Amplified tide near Branford (34% chance of flooding)
+DESCRIPTION:Predicted high tide 7.11 ft MLLW at 12:06 PM at NOAA tide sta
+ tion Branford (8465233). Predicted only: no water level sensor here\, so
+  the chance comes from the NOAA gauge at New Haven. Check the National W
+ eather Service water level forecast for New Haven before you go: https:/
+ /water.noaa.gov/gauges/nwhc3 . Map flooding with the Sea Level Rise app 
+ for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ct-BRAN-20271125@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271125T072900
+DTEND;TZID=America/New_York:20271125T092900
+SUMMARY:Highest tides of the month near Branford (12% chance of flooding)
+DESCRIPTION:Predicted high tide 6.75 ft MLLW at 8:29 AM at NOAA tide stat
+ ion Branford (8465233). Predicted only: no water level sensor here\, so 
+ the chance comes from the NOAA gauge at New Haven. Check the National We
+ ather Service water level forecast for New Haven before you go: https://
+ water.noaa.gov/gauges/nwhc3 . Map flooding with the Sea Level Rise app f
+ or Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ct-BRAN-20271126@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271126T081700
+DTEND;TZID=America/New_York:20271126T101700
+SUMMARY:Highest tides of the month near Branford (15% chance of flooding)
+DESCRIPTION:Predicted high tide 6.83 ft MLLW at 9:17 AM at NOAA tide stat
+ ion Branford (8465233). Predicted only: no water level sensor here\, so 
+ the chance comes from the NOAA gauge at New Haven. Check the National We
+ ather Service water level forecast for New Haven before you go: https://
+ water.noaa.gov/gauges/nwhc3 . Map flooding with the Sea Level Rise app f
+ or Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ct-BRAN-20271127@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271127T090200
+DTEND;TZID=America/New_York:20271127T110200
+SUMMARY:Highest tides of the month near Branford (14% chance of flooding)
+DESCRIPTION:Predicted high tide 6.79 ft MLLW at 10:02 AM at NOAA tide sta
+ tion Branford (8465233). Predicted only: no water level sensor here\, so
+  the chance comes from the NOAA gauge at New Haven. Check the National W
+ eather Service water level forecast for New Haven before you go: https:/
+ /water.noaa.gov/gauges/nwhc3 . Map flooding with the Sea Level Rise app 
+ for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ct-BRAN-20271213@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271213T091500
+DTEND;TZID=America/New_York:20271213T111500
+SUMMARY:Highest tides of the month near Branford (9% chance of flooding)
+DESCRIPTION:Predicted high tide 6.63 ft MLLW at 10:15 AM at NOAA tide sta
+ tion Branford (8465233). Predicted only: no water level sensor here\, so
+  the chance comes from the NOAA gauge at New Haven. Check the National W
+ eather Service water level forecast for New Haven before you go: https:/
+ /water.noaa.gov/gauges/nwhc3 . Map flooding with the Sea Level Rise app 
+ for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ct-BRAN-20271214@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271214T100300
+DTEND;TZID=America/New_York:20271214T120300
+SUMMARY:Highest tides of the month near Branford (11% chance of flooding)
+DESCRIPTION:Predicted high tide 6.71 ft MLLW at 11:03 AM at NOAA tide sta
+ tion Branford (8465233). Predicted only: no water level sensor here\, so
+  the chance comes from the NOAA gauge at New Haven. Check the National W
+ eather Service water level forecast for New Haven before you go: https:/
+ /water.noaa.gov/gauges/nwhc3 . Map flooding with the Sea Level Rise app 
+ for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ct-BRAN-20271215@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271215T105300
+DTEND;TZID=America/New_York:20271215T125300
+SUMMARY:Highest tides of the month near Branford (11% chance of flooding)
+DESCRIPTION:Predicted high tide 6.70 ft MLLW at 11:53 AM at NOAA tide sta
+ tion Branford (8465233). Predicted only: no water level sensor here\, so
+  the chance comes from the NOAA gauge at New Haven. Check the National W
+ eather Service water level forecast for New Haven before you go: https:/
+ /water.noaa.gov/gauges/nwhc3 . Map flooding with the Sea Level Rise app 
+ for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

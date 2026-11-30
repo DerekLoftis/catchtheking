@@ -1,0 +1,894 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//VIMS CCRM//Connecticut Tidal Flooding Calendar 2027//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:2027 high tides (CT) - Stamford
+X-WR-TIMEZONE:America/New_York
+REFRESH-INTERVAL;VALUE=DURATION:P7D
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:ctk2027-ct-STAM-20270121@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270121T085100
+DTEND;TZID=America/New_York:20270121T105100
+SUMMARY:Amplified tide near Stamford (30% chance of flooding)
+DESCRIPTION:Predicted high tide 8.48 ft MLLW at 9:51 AM at NOAA tide stat
+ ion Stamford (8469198). Predicted only: no water level sensor here\, so 
+ the chance comes from the NOAA gauge at Bridgeport. Check the National W
+ eather Service water level forecast for Bridgeport before you go: https:
+ //water.noaa.gov/gauges/brhc3 . Map flooding with the Sea Level Rise app
+  for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ct-STAM-20270122@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270122T094700
+DTEND;TZID=America/New_York:20270122T114700
+SUMMARY:Amplified tide near Stamford (41% chance of flooding)
+DESCRIPTION:Predicted high tide 8.63 ft MLLW at 10:47 AM at NOAA tide sta
+ tion Stamford (8469198). Predicted only: no water level sensor here\, so
+  the chance comes from the NOAA gauge at Bridgeport. Check the National 
+ Weather Service water level forecast for Bridgeport before you go: https
+ ://water.noaa.gov/gauges/brhc3 . Map flooding with the Sea Level Rise ap
+ p for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ct-STAM-20270123@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270123T104100
+DTEND;TZID=America/New_York:20270123T124100
+SUMMARY:Amplified tide near Stamford (41% chance of flooding)
+DESCRIPTION:Predicted high tide 8.63 ft MLLW at 11:41 AM at NOAA tide sta
+ tion Stamford (8469198). Predicted only: no water level sensor here\, so
+  the chance comes from the NOAA gauge at Bridgeport. Check the National 
+ Weather Service water level forecast for Bridgeport before you go: https
+ ://water.noaa.gov/gauges/brhc3 . Map flooding with the Sea Level Rise ap
+ p for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ct-STAM-20270124@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270124T113300
+DTEND;TZID=America/New_York:20270124T133300
+SUMMARY:Amplified tide near Stamford (29% chance of flooding)
+DESCRIPTION:Predicted high tide 8.46 ft MLLW at 12:33 PM at NOAA tide sta
+ tion Stamford (8469198). Predicted only: no water level sensor here\, so
+  the chance comes from the NOAA gauge at Bridgeport. Check the National 
+ Weather Service water level forecast for Bridgeport before you go: https
+ ://water.noaa.gov/gauges/brhc3 . Map flooding with the Sea Level Rise ap
+ p for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ct-STAM-20270221@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270221T225200
+DTEND;TZID=America/New_York:20270222T005200
+SUMMARY:Amplified tide near Stamford (40% chance of flooding)
+DESCRIPTION:Predicted high tide 8.61 ft MLLW at 11:52 PM at NOAA tide sta
+ tion Stamford (8469198). Predicted only: no water level sensor here\, so
+  the chance comes from the NOAA gauge at Bridgeport. Check the National 
+ Weather Service water level forecast for Bridgeport before you go: https
+ ://water.noaa.gov/gauges/brhc3 . Map flooding with the Sea Level Rise ap
+ p for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ct-STAM-20270222@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270222T111500
+DTEND;TZID=America/New_York:20270222T131500
+SUMMARY:Highest tides of the month near Stamford (21% chance of flooding)
+DESCRIPTION:Predicted high tide 8.30 ft MLLW at 12:15 PM at NOAA tide sta
+ tion Stamford (8469198). Predicted only: no water level sensor here\, so
+  the chance comes from the NOAA gauge at Bridgeport. Check the National 
+ Weather Service water level forecast for Bridgeport before you go: https
+ ://water.noaa.gov/gauges/brhc3 . Map flooding with the Sea Level Rise ap
+ p for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ct-STAM-20270223@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270222T233900
+DTEND;TZID=America/New_York:20270223T013900
+SUMMARY:Amplified tide near Stamford (40% chance of flooding)
+DESCRIPTION:Predicted high tide 8.62 ft MLLW at 12:39 AM at NOAA tide sta
+ tion Stamford (8469198). Predicted only: no water level sensor here\, so
+  the chance comes from the NOAA gauge at Bridgeport. Check the National 
+ Weather Service water level forecast for Bridgeport before you go: https
+ ://water.noaa.gov/gauges/brhc3 . Map flooding with the Sea Level Rise ap
+ p for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ct-STAM-20270321@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270321T224200
+DTEND;TZID=America/New_York:20270322T004200
+SUMMARY:Amplified tide near Stamford (38% chance of flooding)
+DESCRIPTION:Predicted high tide 8.59 ft MLLW at 11:42 PM at NOAA tide sta
+ tion Stamford (8469198). Predicted only: no water level sensor here\, so
+  the chance comes from the NOAA gauge at Bridgeport. Check the National 
+ Weather Service water level forecast for Bridgeport before you go: https
+ ://water.noaa.gov/gauges/brhc3 . Map flooding with the Sea Level Rise ap
+ p for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ct-STAM-20270323@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270322T232700
+DTEND;TZID=America/New_York:20270323T012700
+SUMMARY:Amplified tide near Stamford (46% chance of flooding)
+DESCRIPTION:Predicted high tide 8.70 ft MLLW at 12:27 AM at NOAA tide sta
+ tion Stamford (8469198). Predicted only: no water level sensor here\, so
+  the chance comes from the NOAA gauge at Bridgeport. Check the National 
+ Weather Service water level forecast for Bridgeport before you go: https
+ ://water.noaa.gov/gauges/brhc3 . Map flooding with the Sea Level Rise ap
+ p for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ct-STAM-20270324@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270324T001100
+DTEND;TZID=America/New_York:20270324T021100
+SUMMARY:Amplified tide near Stamford (40% chance of flooding)
+DESCRIPTION:Predicted high tide 8.62 ft MLLW at 1:11 AM at NOAA tide stat
+ ion Stamford (8469198). Predicted only: no water level sensor here\, so 
+ the chance comes from the NOAA gauge at Bridgeport. Check the National W
+ eather Service water level forecast for Bridgeport before you go: https:
+ //water.noaa.gov/gauges/brhc3 . Map flooding with the Sea Level Rise app
+  for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ct-STAM-20270325@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270325T005300
+DTEND;TZID=America/New_York:20270325T025300
+SUMMARY:Highest tides of the month near Stamford (25% chance of flooding)
+DESCRIPTION:Predicted high tide 8.37 ft MLLW at 1:53 AM at NOAA tide stat
+ ion Stamford (8469198). Predicted only: no water level sensor here\, so 
+ the chance comes from the NOAA gauge at Bridgeport. Check the National W
+ eather Service water level forecast for Bridgeport before you go: https:
+ //water.noaa.gov/gauges/brhc3 . Map flooding with the Sea Level Rise app
+  for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ct-STAM-20270408@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270407T233400
+DTEND;TZID=America/New_York:20270408T013400
+SUMMARY:Highest tides of the month near Stamford (25% chance of flooding)
+DESCRIPTION:Predicted high tide 8.38 ft MLLW at 12:34 AM at NOAA tide sta
+ tion Stamford (8469198). Predicted only: no water level sensor here\, so
+  the chance comes from the NOAA gauge at Bridgeport. Check the National 
+ Weather Service water level forecast for Bridgeport before you go: https
+ ://water.noaa.gov/gauges/brhc3 . Map flooding with the Sea Level Rise ap
+ p for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ct-STAM-20270409@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270409T001600
+DTEND;TZID=America/New_York:20270409T021600
+SUMMARY:Amplified tide near Stamford (29% chance of flooding)
+DESCRIPTION:Predicted high tide 8.46 ft MLLW at 1:16 AM at NOAA tide stat
+ ion Stamford (8469198). Predicted only: no water level sensor here\, so 
+ the chance comes from the NOAA gauge at Bridgeport. Check the National W
+ eather Service water level forecast for Bridgeport before you go: https:
+ //water.noaa.gov/gauges/brhc3 . Map flooding with the Sea Level Rise app
+  for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ct-STAM-20270410@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270410T010200
+DTEND;TZID=America/New_York:20270410T030200
+SUMMARY:Highest tides of the month near Stamford (27% chance of flooding)
+DESCRIPTION:Predicted high tide 8.40 ft MLLW at 2:02 AM at NOAA tide stat
+ ion Stamford (8469198). Predicted only: no water level sensor here\, so 
+ the chance comes from the NOAA gauge at Bridgeport. Check the National W
+ eather Service water level forecast for Bridgeport before you go: https:
+ //water.noaa.gov/gauges/brhc3 . Map flooding with the Sea Level Rise app
+  for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ct-STAM-20270419@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270419T221800
+DTEND;TZID=America/New_York:20270420T001800
+SUMMARY:Amplified tide near Stamford (37% chance of flooding)
+DESCRIPTION:Predicted high tide 8.56 ft MLLW at 11:18 PM at NOAA tide sta
+ tion Stamford (8469198). Predicted only: no water level sensor here\, so
+  the chance comes from the NOAA gauge at Bridgeport. Check the National 
+ Weather Service water level forecast for Bridgeport before you go: https
+ ://water.noaa.gov/gauges/brhc3 . Map flooding with the Sea Level Rise ap
+ p for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ct-STAM-20270421@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270420T230100
+DTEND;TZID=America/New_York:20270421T010100
+SUMMARY:Amplified tide near Stamford (38% chance of flooding)
+DESCRIPTION:Predicted high tide 8.57 ft MLLW at 12:01 AM at NOAA tide sta
+ tion Stamford (8469198). Predicted only: no water level sensor here\, so
+  the chance comes from the NOAA gauge at Bridgeport. Check the National 
+ Weather Service water level forecast for Bridgeport before you go: https
+ ://water.noaa.gov/gauges/brhc3 . Map flooding with the Sea Level Rise ap
+ p for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ct-STAM-20270505@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270505T222300
+DTEND;TZID=America/New_York:20270506T002300
+SUMMARY:Amplified tide near Stamford (34% chance of flooding)
+DESCRIPTION:Predicted high tide 8.54 ft MLLW at 11:23 PM at NOAA tide sta
+ tion Stamford (8469198). Predicted only: no water level sensor here\, so
+  the chance comes from the NOAA gauge at Bridgeport. Check the National 
+ Weather Service water level forecast for Bridgeport before you go: https
+ ://water.noaa.gov/gauges/brhc3 . Map flooding with the Sea Level Rise ap
+ p for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ct-STAM-20270507@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270506T230800
+DTEND;TZID=America/New_York:20270507T010800
+SUMMARY:Amplified tide near Stamford (49% chance of flooding)
+DESCRIPTION:Predicted high tide 8.73 ft MLLW at 12:08 AM at NOAA tide sta
+ tion Stamford (8469198). Predicted only: no water level sensor here\, so
+  the chance comes from the NOAA gauge at Bridgeport. Check the National 
+ Weather Service water level forecast for Bridgeport before you go: https
+ ://water.noaa.gov/gauges/brhc3 . Map flooding with the Sea Level Rise ap
+ p for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ct-STAM-20270508@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270507T235500
+DTEND;TZID=America/New_York:20270508T015500
+SUMMARY:King tide near Stamford (52% chance of flooding)
+DESCRIPTION:Predicted high tide 8.78 ft MLLW at 12:55 AM at NOAA tide sta
+ tion Stamford (8469198). Predicted only: no water level sensor here\, so
+  the chance comes from the NOAA gauge at Bridgeport. Check the National 
+ Weather Service water level forecast for Bridgeport before you go: https
+ ://water.noaa.gov/gauges/brhc3 . Map flooding with the Sea Level Rise ap
+ p for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ct-STAM-20270509@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270509T004500
+DTEND;TZID=America/New_York:20270509T024500
+SUMMARY:Amplified tide near Stamford (44% chance of flooding)
+DESCRIPTION:Predicted high tide 8.67 ft MLLW at 1:45 AM at NOAA tide stat
+ ion Stamford (8469198). Predicted only: no water level sensor here\, so 
+ the chance comes from the NOAA gauge at Bridgeport. Check the National W
+ eather Service water level forecast for Bridgeport before you go: https:
+ //water.noaa.gov/gauges/brhc3 . Map flooding with the Sea Level Rise app
+  for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ct-STAM-20270603@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270603T215600
+DTEND;TZID=America/New_York:20270603T235600
+SUMMARY:Amplified tide near Stamford (48% chance of flooding)
+DESCRIPTION:Predicted high tide 8.73 ft MLLW at 10:56 PM at NOAA tide sta
+ tion Stamford (8469198). Predicted only: no water level sensor here\, so
+  the chance comes from the NOAA gauge at Bridgeport. Check the National 
+ Weather Service water level forecast for Bridgeport before you go: https
+ ://water.noaa.gov/gauges/brhc3 . Map flooding with the Sea Level Rise ap
+ p for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ct-STAM-20270604@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270604T224700
+DTEND;TZID=America/New_York:20270605T004700
+SUMMARY:King tide near Stamford (63% chance of flooding)
+DESCRIPTION:Predicted high tide 8.91 ft MLLW at 11:47 PM at NOAA tide sta
+ tion Stamford (8469198). Predicted only: no water level sensor here\, so
+  the chance comes from the NOAA gauge at Bridgeport. Check the National 
+ Weather Service water level forecast for Bridgeport before you go: https
+ ://water.noaa.gov/gauges/brhc3 . Map flooding with the Sea Level Rise ap
+ p for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ct-STAM-20270606@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270605T233900
+DTEND;TZID=America/New_York:20270606T013900
+SUMMARY:King tide near Stamford (66% chance of flooding)
+DESCRIPTION:Predicted high tide 8.95 ft MLLW at 12:39 AM at NOAA tide sta
+ tion Stamford (8469198). Predicted only: no water level sensor here\, so
+  the chance comes from the NOAA gauge at Bridgeport. Check the National 
+ Weather Service water level forecast for Bridgeport before you go: https
+ ://water.noaa.gov/gauges/brhc3 . Map flooding with the Sea Level Rise ap
+ p for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ct-STAM-20270607@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270607T003200
+DTEND;TZID=America/New_York:20270607T023200
+SUMMARY:King tide near Stamford (57% chance of flooding)
+DESCRIPTION:Predicted high tide 8.84 ft MLLW at 1:32 AM at NOAA tide stat
+ ion Stamford (8469198). Predicted only: no water level sensor here\, so 
+ the chance comes from the NOAA gauge at Bridgeport. Check the National W
+ eather Service water level forecast for Bridgeport before you go: https:
+ //water.noaa.gov/gauges/brhc3 . Map flooding with the Sea Level Rise app
+  for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ct-STAM-20270608@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270608T012700
+DTEND;TZID=America/New_York:20270608T032700
+SUMMARY:Amplified tide near Stamford (38% chance of flooding)
+DESCRIPTION:Predicted high tide 8.57 ft MLLW at 2:27 AM at NOAA tide stat
+ ion Stamford (8469198). Predicted only: no water level sensor here\, so 
+ the chance comes from the NOAA gauge at Bridgeport. Check the National W
+ eather Service water level forecast for Bridgeport before you go: https:
+ //water.noaa.gov/gauges/brhc3 . Map flooding with the Sea Level Rise app
+  for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ct-STAM-20270701@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270701T204000
+DTEND;TZID=America/New_York:20270701T224000
+SUMMARY:Amplified tide near Stamford (29% chance of flooding)
+DESCRIPTION:Predicted high tide 8.45 ft MLLW at 9:40 PM at NOAA tide stat
+ ion Stamford (8469198). Predicted only: no water level sensor here\, so 
+ the chance comes from the NOAA gauge at Bridgeport. Check the National W
+ eather Service water level forecast for Bridgeport before you go: https:
+ //water.noaa.gov/gauges/brhc3 . Map flooding with the Sea Level Rise app
+  for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ct-STAM-20270702@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270702T213500
+DTEND;TZID=America/New_York:20270702T233500
+SUMMARY:King tide near Stamford (50% chance of flooding)
+DESCRIPTION:Predicted high tide 8.75 ft MLLW at 10:35 PM at NOAA tide sta
+ tion Stamford (8469198). Predicted only: no water level sensor here\, so
+  the chance comes from the NOAA gauge at Bridgeport. Check the National 
+ Weather Service water level forecast for Bridgeport before you go: https
+ ://water.noaa.gov/gauges/brhc3 . Map flooding with the Sea Level Rise ap
+ p for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ct-STAM-20270703@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270703T223000
+DTEND;TZID=America/New_York:20270704T003000
+SUMMARY:King tide near Stamford (66% chance of flooding)
+DESCRIPTION:Predicted high tide 8.95 ft MLLW at 11:30 PM at NOAA tide sta
+ tion Stamford (8469198). Predicted only: no water level sensor here\, so
+  the chance comes from the NOAA gauge at Bridgeport. Check the National 
+ Weather Service water level forecast for Bridgeport before you go: https
+ ://water.noaa.gov/gauges/brhc3 . Map flooding with the Sea Level Rise ap
+ p for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ct-STAM-20270705@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270704T232500
+DTEND;TZID=America/New_York:20270705T012500
+SUMMARY:King tide near Stamford (71% chance of flooding)
+DESCRIPTION:Predicted high tide 9.01 ft MLLW at 12:25 AM at NOAA tide sta
+ tion Stamford (8469198). Predicted only: no water level sensor here\, so
+  the chance comes from the NOAA gauge at Bridgeport. Check the National 
+ Weather Service water level forecast for Bridgeport before you go: https
+ ://water.noaa.gov/gauges/brhc3 . Map flooding with the Sea Level Rise ap
+ p for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ct-STAM-20270706@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270706T002000
+DTEND;TZID=America/New_York:20270706T022000
+SUMMARY:King tide near Stamford (63% chance of flooding)
+DESCRIPTION:Predicted high tide 8.92 ft MLLW at 1:20 AM at NOAA tide stat
+ ion Stamford (8469198). Predicted only: no water level sensor here\, so 
+ the chance comes from the NOAA gauge at Bridgeport. Check the National W
+ eather Service water level forecast for Bridgeport before you go: https:
+ //water.noaa.gov/gauges/brhc3 . Map flooding with the Sea Level Rise app
+  for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ct-STAM-20270707@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270707T134900
+DTEND;TZID=America/New_York:20270707T154900
+SUMMARY:Amplified tide near Stamford (44% chance of flooding)
+DESCRIPTION:Predicted high tide 8.60 ft MLLW at 2:49 PM at NOAA tide stat
+ ion Stamford (8469198). Predicted only: no water level sensor here\, so 
+ the chance comes from the NOAA gauge at Bridgeport. Check the National W
+ eather Service water level forecast for Bridgeport before you go: https:
+ //water.noaa.gov/gauges/brhc3 . Map flooding with the Sea Level Rise app
+  for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ct-STAM-20270708@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270708T144300
+DTEND;TZID=America/New_York:20270708T164300
+SUMMARY:Amplified tide near Stamford (34% chance of flooding)
+DESCRIPTION:Predicted high tide 8.53 ft MLLW at 3:43 PM at NOAA tide stat
+ ion Stamford (8469198). Predicted only: no water level sensor here\, so 
+ the chance comes from the NOAA gauge at Bridgeport. Check the National W
+ eather Service water level forecast for Bridgeport before you go: https:
+ //water.noaa.gov/gauges/brhc3 . Map flooding with the Sea Level Rise app
+  for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ct-STAM-20270731@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270731T212000
+DTEND;TZID=America/New_York:20270731T232000
+SUMMARY:Amplified tide near Stamford (43% chance of flooding)
+DESCRIPTION:Predicted high tide 8.66 ft MLLW at 10:20 PM at NOAA tide sta
+ tion Stamford (8469198). Predicted only: no water level sensor here\, so
+  the chance comes from the NOAA gauge at Bridgeport. Check the National 
+ Weather Service water level forecast for Bridgeport before you go: https
+ ://water.noaa.gov/gauges/brhc3 . Map flooding with the Sea Level Rise ap
+ p for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ct-STAM-20270801@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270801T221700
+DTEND;TZID=America/New_York:20270802T001700
+SUMMARY:King tide near Stamford (61% chance of flooding)
+DESCRIPTION:Predicted high tide 8.89 ft MLLW at 11:17 PM at NOAA tide sta
+ tion Stamford (8469198). Predicted only: no water level sensor here\, so
+  the chance comes from the NOAA gauge at Bridgeport. Check the National 
+ Weather Service water level forecast for Bridgeport before you go: https
+ ://water.noaa.gov/gauges/brhc3 . Map flooding with the Sea Level Rise ap
+ p for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ct-STAM-20270803@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270802T231200
+DTEND;TZID=America/New_York:20270803T011200
+SUMMARY:King tide near Stamford (69% chance of flooding)
+DESCRIPTION:Predicted high tide 8.98 ft MLLW at 12:12 AM at NOAA tide sta
+ tion Stamford (8469198). Predicted only: no water level sensor here\, so
+  the chance comes from the NOAA gauge at Bridgeport. Check the National 
+ Weather Service water level forecast for Bridgeport before you go: https
+ ://water.noaa.gov/gauges/brhc3 . Map flooding with the Sea Level Rise ap
+ p for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ct-STAM-20270804@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270804T123500
+DTEND;TZID=America/New_York:20270804T143500
+SUMMARY:King tide near Stamford (68% chance of flooding)
+DESCRIPTION:Predicted high tide 8.97 ft MLLW at 1:35 PM at NOAA tide stat
+ ion Stamford (8469198). Predicted only: no water level sensor here\, so 
+ the chance comes from the NOAA gauge at Bridgeport. Check the National W
+ eather Service water level forecast for Bridgeport before you go: https:
+ //water.noaa.gov/gauges/brhc3 . Map flooding with the Sea Level Rise app
+  for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ct-STAM-20270805@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270805T132500
+DTEND;TZID=America/New_York:20270805T152500
+SUMMARY:King tide near Stamford (66% chance of flooding)
+DESCRIPTION:Predicted high tide 8.96 ft MLLW at 2:25 PM at NOAA tide stat
+ ion Stamford (8469198). Predicted only: no water level sensor here\, so 
+ the chance comes from the NOAA gauge at Bridgeport. Check the National W
+ eather Service water level forecast for Bridgeport before you go: https:
+ //water.noaa.gov/gauges/brhc3 . Map flooding with the Sea Level Rise app
+  for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ct-STAM-20270806@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270806T141600
+DTEND;TZID=America/New_York:20270806T161600
+SUMMARY:King tide near Stamford (51% chance of flooding)
+DESCRIPTION:Predicted high tide 8.76 ft MLLW at 3:16 PM at NOAA tide stat
+ ion Stamford (8469198). Predicted only: no water level sensor here\, so 
+ the chance comes from the NOAA gauge at Bridgeport. Check the National W
+ eather Service water level forecast for Bridgeport before you go: https:
+ //water.noaa.gov/gauges/brhc3 . Map flooding with the Sea Level Rise app
+  for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ct-STAM-20270829@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270829T210800
+DTEND;TZID=America/New_York:20270829T230800
+SUMMARY:Amplified tide near Stamford (29% chance of flooding)
+DESCRIPTION:Predicted high tide 8.47 ft MLLW at 10:08 PM at NOAA tide sta
+ tion Stamford (8469198). Predicted only: no water level sensor here\, so
+  the chance comes from the NOAA gauge at Bridgeport. Check the National 
+ Weather Service water level forecast for Bridgeport before you go: https
+ ://water.noaa.gov/gauges/brhc3 . Map flooding with the Sea Level Rise ap
+ p for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ct-STAM-20270830@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270830T220400
+DTEND;TZID=America/New_York:20270831T000400
+SUMMARY:Amplified tide near Stamford (48% chance of flooding)
+DESCRIPTION:Predicted high tide 8.72 ft MLLW at 11:04 PM at NOAA tide sta
+ tion Stamford (8469198). Predicted only: no water level sensor here\, so
+  the chance comes from the NOAA gauge at Bridgeport. Check the National 
+ Weather Service water level forecast for Bridgeport before you go: https
+ ://water.noaa.gov/gauges/brhc3 . Map flooding with the Sea Level Rise ap
+ p for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ct-STAM-20270831@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270831T103200
+DTEND;TZID=America/New_York:20270831T123200
+SUMMARY:King tide near Stamford (57% chance of flooding)
+DESCRIPTION:Predicted high tide 8.81 ft MLLW at 11:32 AM at NOAA tide sta
+ tion Stamford (8469198). Predicted only: no water level sensor here\, so
+  the chance comes from the NOAA gauge at Bridgeport. Check the National 
+ Weather Service water level forecast for Bridgeport before you go: https
+ ://water.noaa.gov/gauges/brhc3 . Map flooding with the Sea Level Rise ap
+ p for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ct-STAM-20270901@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270901T112200
+DTEND;TZID=America/New_York:20270901T132200
+SUMMARY:King tide near Stamford (77% chance of flooding)
+DESCRIPTION:Predicted high tide 9.12 ft MLLW at 12:22 PM at NOAA tide sta
+ tion Stamford (8469198). Predicted only: no water level sensor here\, so
+  the chance comes from the NOAA gauge at Bridgeport. Check the National 
+ Weather Service water level forecast for Bridgeport before you go: https
+ ://water.noaa.gov/gauges/brhc3 . Map flooding with the Sea Level Rise ap
+ p for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ct-STAM-20270902@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270902T121000
+DTEND;TZID=America/New_York:20270902T141000
+SUMMARY:King tide near Stamford (81% chance of flooding)
+DESCRIPTION:Predicted high tide 9.21 ft MLLW at 1:10 PM at NOAA tide stat
+ ion Stamford (8469198). Predicted only: no water level sensor here\, so 
+ the chance comes from the NOAA gauge at Bridgeport. Check the National W
+ eather Service water level forecast for Bridgeport before you go: https:
+ //water.noaa.gov/gauges/brhc3 . Map flooding with the Sea Level Rise app
+  for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ct-STAM-20270903@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270903T125800
+DTEND;TZID=America/New_York:20270903T145800
+SUMMARY:King tide near Stamford (74% chance of flooding)
+DESCRIPTION:Predicted high tide 9.07 ft MLLW at 1:58 PM at NOAA tide stat
+ ion Stamford (8469198). Predicted only: no water level sensor here\, so 
+ the chance comes from the NOAA gauge at Bridgeport. Check the National W
+ eather Service water level forecast for Bridgeport before you go: https:
+ //water.noaa.gov/gauges/brhc3 . Map flooding with the Sea Level Rise app
+  for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ct-STAM-20270904@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270904T134600
+DTEND;TZID=America/New_York:20270904T154600
+SUMMARY:Amplified tide near Stamford (49% chance of flooding)
+DESCRIPTION:Predicted high tide 8.73 ft MLLW at 2:46 PM at NOAA tide stat
+ ion Stamford (8469198). Predicted only: no water level sensor here\, so 
+ the chance comes from the NOAA gauge at Bridgeport. Check the National W
+ eather Service water level forecast for Bridgeport before you go: https:
+ //water.noaa.gov/gauges/brhc3 . Map flooding with the Sea Level Rise app
+  for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ct-STAM-20270928@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270928T092200
+DTEND;TZID=America/New_York:20270928T112200
+SUMMARY:Amplified tide near Stamford (39% chance of flooding)
+DESCRIPTION:Predicted high tide 8.61 ft MLLW at 10:22 AM at NOAA tide sta
+ tion Stamford (8469198). Predicted only: no water level sensor here\, so
+  the chance comes from the NOAA gauge at Bridgeport. Check the National 
+ Weather Service water level forecast for Bridgeport before you go: https
+ ://water.noaa.gov/gauges/brhc3 . Map flooding with the Sea Level Rise ap
+ p for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ct-STAM-20270929@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270929T101100
+DTEND;TZID=America/New_York:20270929T121100
+SUMMARY:King tide near Stamford (70% chance of flooding)
+DESCRIPTION:Predicted high tide 8.99 ft MLLW at 11:11 AM at NOAA tide sta
+ tion Stamford (8469198). Predicted only: no water level sensor here\, so
+  the chance comes from the NOAA gauge at Bridgeport. Check the National 
+ Weather Service water level forecast for Bridgeport before you go: https
+ ://water.noaa.gov/gauges/brhc3 . Map flooding with the Sea Level Rise ap
+ p for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ct-STAM-20270930@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270930T105800
+DTEND;TZID=America/New_York:20270930T125800
+SUMMARY:King tide near Stamford (79% chance of flooding)
+DESCRIPTION:Predicted high tide 9.17 ft MLLW at 11:58 AM at NOAA tide sta
+ tion Stamford (8469198). Predicted only: no water level sensor here\, so
+  the chance comes from the NOAA gauge at Bridgeport. Check the National 
+ Weather Service water level forecast for Bridgeport before you go: https
+ ://water.noaa.gov/gauges/brhc3 . Map flooding with the Sea Level Rise ap
+ p for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ct-STAM-20271001@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271001T114400
+DTEND;TZID=America/New_York:20271001T134400
+SUMMARY:King tide near Stamford (78% chance of flooding)
+DESCRIPTION:Predicted high tide 9.13 ft MLLW at 12:44 PM at NOAA tide sta
+ tion Stamford (8469198). Predicted only: no water level sensor here\, so
+  the chance comes from the NOAA gauge at Bridgeport. Check the National 
+ Weather Service water level forecast for Bridgeport before you go: https
+ ://water.noaa.gov/gauges/brhc3 . Map flooding with the Sea Level Rise ap
+ p for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ct-STAM-20271002@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271002T123000
+DTEND;TZID=America/New_York:20271002T143000
+SUMMARY:King tide near Stamford (62% chance of flooding)
+DESCRIPTION:Predicted high tide 8.90 ft MLLW at 1:30 PM at NOAA tide stat
+ ion Stamford (8469198). Predicted only: no water level sensor here\, so 
+ the chance comes from the NOAA gauge at Bridgeport. Check the National W
+ eather Service water level forecast for Bridgeport before you go: https:
+ //water.noaa.gov/gauges/brhc3 . Map flooding with the Sea Level Rise app
+  for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ct-STAM-20271003@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271003T131500
+DTEND;TZID=America/New_York:20271003T151500
+SUMMARY:Amplified tide near Stamford (32% chance of flooding)
+DESCRIPTION:Predicted high tide 8.50 ft MLLW at 2:15 PM at NOAA tide stat
+ ion Stamford (8469198). Predicted only: no water level sensor here\, so 
+ the chance comes from the NOAA gauge at Bridgeport. Check the National W
+ eather Service water level forecast for Bridgeport before you go: https:
+ //water.noaa.gov/gauges/brhc3 . Map flooding with the Sea Level Rise app
+  for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ct-STAM-20271027@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271027T090200
+DTEND;TZID=America/New_York:20271027T110200
+SUMMARY:Amplified tide near Stamford (39% chance of flooding)
+DESCRIPTION:Predicted high tide 8.60 ft MLLW at 10:02 AM at NOAA tide sta
+ tion Stamford (8469198). Predicted only: no water level sensor here\, so
+  the chance comes from the NOAA gauge at Bridgeport. Check the National 
+ Weather Service water level forecast for Bridgeport before you go: https
+ ://water.noaa.gov/gauges/brhc3 . Map flooding with the Sea Level Rise ap
+ p for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ct-STAM-20271028@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271028T095000
+DTEND;TZID=America/New_York:20271028T115000
+SUMMARY:King tide near Stamford (56% chance of flooding)
+DESCRIPTION:Predicted high tide 8.82 ft MLLW at 10:50 AM at NOAA tide sta
+ tion Stamford (8469198). Predicted only: no water level sensor here\, so
+  the chance comes from the NOAA gauge at Bridgeport. Check the National 
+ Weather Service water level forecast for Bridgeport before you go: https
+ ://water.noaa.gov/gauges/brhc3 . Map flooding with the Sea Level Rise ap
+ p for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ct-STAM-20271029@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271029T103500
+DTEND;TZID=America/New_York:20271029T123500
+SUMMARY:King tide near Stamford (60% chance of flooding)
+DESCRIPTION:Predicted high tide 8.88 ft MLLW at 11:35 AM at NOAA tide sta
+ tion Stamford (8469198). Predicted only: no water level sensor here\, so
+  the chance comes from the NOAA gauge at Bridgeport. Check the National 
+ Weather Service water level forecast for Bridgeport before you go: https
+ ://water.noaa.gov/gauges/brhc3 . Map flooding with the Sea Level Rise ap
+ p for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ct-STAM-20271030@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271030T112000
+DTEND;TZID=America/New_York:20271030T132000
+SUMMARY:King tide near Stamford (51% chance of flooding)
+DESCRIPTION:Predicted high tide 8.76 ft MLLW at 12:20 PM at NOAA tide sta
+ tion Stamford (8469198). Predicted only: no water level sensor here\, so
+  the chance comes from the NOAA gauge at Bridgeport. Check the National 
+ Weather Service water level forecast for Bridgeport before you go: https
+ ://water.noaa.gov/gauges/brhc3 . Map flooding with the Sea Level Rise ap
+ p for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ct-STAM-20271031@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271031T120400
+DTEND;TZID=America/New_York:20271031T140400
+SUMMARY:Amplified tide near Stamford (32% chance of flooding)
+DESCRIPTION:Predicted high tide 8.50 ft MLLW at 1:04 PM at NOAA tide stat
+ ion Stamford (8469198). Predicted only: no water level sensor here\, so 
+ the chance comes from the NOAA gauge at Bridgeport. Check the National W
+ eather Service water level forecast for Bridgeport before you go: https:
+ //water.noaa.gov/gauges/brhc3 . Map flooding with the Sea Level Rise app
+  for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ct-STAM-20271114@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271114T094600
+DTEND;TZID=America/New_York:20271114T114600
+SUMMARY:Highest tides of the month near Stamford (28% chance of flooding)
+DESCRIPTION:Predicted high tide 8.45 ft MLLW at 10:46 AM at NOAA tide sta
+ tion Stamford (8469198). Predicted only: no water level sensor here\, so
+  the chance comes from the NOAA gauge at Bridgeport. Check the National 
+ Weather Service water level forecast for Bridgeport before you go: https
+ ://water.noaa.gov/gauges/brhc3 . Map flooding with the Sea Level Rise ap
+ p for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ct-STAM-20271115@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271115T103100
+DTEND;TZID=America/New_York:20271115T123100
+SUMMARY:Amplified tide near Stamford (33% chance of flooding)
+DESCRIPTION:Predicted high tide 8.52 ft MLLW at 11:31 AM at NOAA tide sta
+ tion Stamford (8469198). Predicted only: no water level sensor here\, so
+  the chance comes from the NOAA gauge at Bridgeport. Check the National 
+ Weather Service water level forecast for Bridgeport before you go: https
+ ://water.noaa.gov/gauges/brhc3 . Map flooding with the Sea Level Rise ap
+ p for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ct-STAM-20271116@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271116T111800
+DTEND;TZID=America/New_York:20271116T131800
+SUMMARY:Amplified tide near Stamford (29% chance of flooding)
+DESCRIPTION:Predicted high tide 8.47 ft MLLW at 12:18 PM at NOAA tide sta
+ tion Stamford (8469198). Predicted only: no water level sensor here\, so
+  the chance comes from the NOAA gauge at Bridgeport. Check the National 
+ Weather Service water level forecast for Bridgeport before you go: https
+ ://water.noaa.gov/gauges/brhc3 . Map flooding with the Sea Level Rise ap
+ p for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ct-STAM-20271213@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271213T092400
+DTEND;TZID=America/New_York:20271213T112400
+SUMMARY:Highest tides of the month near Stamford (27% chance of flooding)
+DESCRIPTION:Predicted high tide 8.42 ft MLLW at 10:24 AM at NOAA tide sta
+ tion Stamford (8469198). Predicted only: no water level sensor here\, so
+  the chance comes from the NOAA gauge at Bridgeport. Check the National 
+ Weather Service water level forecast for Bridgeport before you go: https
+ ://water.noaa.gov/gauges/brhc3 . Map flooding with the Sea Level Rise ap
+ p for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ct-STAM-20271214@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271214T101300
+DTEND;TZID=America/New_York:20271214T121300
+SUMMARY:Amplified tide near Stamford (34% chance of flooding)
+DESCRIPTION:Predicted high tide 8.54 ft MLLW at 11:13 AM at NOAA tide sta
+ tion Stamford (8469198). Predicted only: no water level sensor here\, so
+  the chance comes from the NOAA gauge at Bridgeport. Check the National 
+ Weather Service water level forecast for Bridgeport before you go: https
+ ://water.noaa.gov/gauges/brhc3 . Map flooding with the Sea Level Rise ap
+ p for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ct-STAM-20271215@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271215T110400
+DTEND;TZID=America/New_York:20271215T130400
+SUMMARY:Amplified tide near Stamford (32% chance of flooding)
+DESCRIPTION:Predicted high tide 8.51 ft MLLW at 12:04 PM at NOAA tide sta
+ tion Stamford (8469198). Predicted only: no water level sensor here\, so
+  the chance comes from the NOAA gauge at Bridgeport. Check the National 
+ Weather Service water level forecast for Bridgeport before you go: https
+ ://water.noaa.gov/gauges/brhc3 . Map flooding with the Sea Level Rise ap
+ p for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

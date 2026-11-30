@@ -1,0 +1,1467 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//VIMS CCRM//Delaware Tidal Flooding Calendar 2027//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:2027 high tides (DE) - Rosedale Beach (Indian River, Millsbo
+ ro)
+X-WR-TIMEZONE:America/New_York
+REFRESH-INTERVAL;VALUE=DURATION:P7D
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:ctk2027-de-ROSE-20270121@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270121T070800
+DTEND;TZID=America/New_York:20270121T090800
+SUMMARY:Highest tides of the month near Rosedale Beach (Indian River\, Mi
+ llsboro) (15% chance of flooding)
+DESCRIPTION:Predicted high tide 3.17 ft MLLW at 8:08 AM at NOAA tide stat
+ ion Rosedale Beach (Indian River\, Millsboro) (8558814). Predicted only:
+  no water level sensor here\, so the chance comes from the NOAA gauge at
+  Ocean City Inlet\, MD. Check the National Weather Service water level f
+ orecast for Ocean City Inlet\, MD before you go: https://water.noaa.gov/
+ gauges/ocim2 . Map flooding with the Sea Level Rise app for Catch the Ki
+ ng: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-de-ROSE-20270122@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270122T080100
+DTEND;TZID=America/New_York:20270122T100100
+SUMMARY:Highest tides of the month near Rosedale Beach (Indian River\, Mi
+ llsboro) (17% chance of flooding)
+DESCRIPTION:Predicted high tide 3.22 ft MLLW at 9:01 AM at NOAA tide stat
+ ion Rosedale Beach (Indian River\, Millsboro) (8558814). Predicted only:
+  no water level sensor here\, so the chance comes from the NOAA gauge at
+  Ocean City Inlet\, MD. Check the National Weather Service water level f
+ orecast for Ocean City Inlet\, MD before you go: https://water.noaa.gov/
+ gauges/ocim2 . Map flooding with the Sea Level Rise app for Catch the Ki
+ ng: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-de-ROSE-20270123@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270123T085100
+DTEND;TZID=America/New_York:20270123T105100
+SUMMARY:Highest tides of the month near Rosedale Beach (Indian River\, Mi
+ llsboro) (16% chance of flooding)
+DESCRIPTION:Predicted high tide 3.19 ft MLLW at 9:51 AM at NOAA tide stat
+ ion Rosedale Beach (Indian River\, Millsboro) (8558814). Predicted only:
+  no water level sensor here\, so the chance comes from the NOAA gauge at
+  Ocean City Inlet\, MD. Check the National Weather Service water level f
+ orecast for Ocean City Inlet\, MD before you go: https://water.noaa.gov/
+ gauges/ocim2 . Map flooding with the Sea Level Rise app for Catch the Ki
+ ng: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-de-ROSE-20270219@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270219T065000
+DTEND;TZID=America/New_York:20270219T085000
+SUMMARY:Highest tides of the month near Rosedale Beach (Indian River\, Mi
+ llsboro) (13% chance of flooding)
+DESCRIPTION:Predicted high tide 3.10 ft MLLW at 7:50 AM at NOAA tide stat
+ ion Rosedale Beach (Indian River\, Millsboro) (8558814). Predicted only:
+  no water level sensor here\, so the chance comes from the NOAA gauge at
+  Ocean City Inlet\, MD. Check the National Weather Service water level f
+ orecast for Ocean City Inlet\, MD before you go: https://water.noaa.gov/
+ gauges/ocim2 . Map flooding with the Sea Level Rise app for Catch the Ki
+ ng: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-de-ROSE-20270220@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270220T074100
+DTEND;TZID=America/New_York:20270220T094100
+SUMMARY:Highest tides of the month near Rosedale Beach (Indian River\, Mi
+ llsboro) (13% chance of flooding)
+DESCRIPTION:Predicted high tide 3.12 ft MLLW at 8:41 AM at NOAA tide stat
+ ion Rosedale Beach (Indian River\, Millsboro) (8558814). Predicted only:
+  no water level sensor here\, so the chance comes from the NOAA gauge at
+  Ocean City Inlet\, MD. Check the National Weather Service water level f
+ orecast for Ocean City Inlet\, MD before you go: https://water.noaa.gov/
+ gauges/ocim2 . Map flooding with the Sea Level Rise app for Catch the Ki
+ ng: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-de-ROSE-20270221@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270221T082900
+DTEND;TZID=America/New_York:20270221T102900
+SUMMARY:Highest tides of the month near Rosedale Beach (Indian River\, Mi
+ llsboro) (12% chance of flooding)
+DESCRIPTION:Predicted high tide 3.08 ft MLLW at 9:29 AM at NOAA tide stat
+ ion Rosedale Beach (Indian River\, Millsboro) (8558814). Predicted only:
+  no water level sensor here\, so the chance comes from the NOAA gauge at
+  Ocean City Inlet\, MD. Check the National Weather Service water level f
+ orecast for Ocean City Inlet\, MD before you go: https://water.noaa.gov/
+ gauges/ocim2 . Map flooding with the Sea Level Rise app for Catch the Ki
+ ng: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-de-ROSE-20270322@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270322T212500
+DTEND;TZID=America/New_York:20270322T232500
+SUMMARY:Highest tides of the month near Rosedale Beach (Indian River\, Mi
+ llsboro) (15% chance of flooding)
+DESCRIPTION:Predicted high tide 3.17 ft MLLW at 10:25 PM at NOAA tide sta
+ tion Rosedale Beach (Indian River\, Millsboro) (8558814). Predicted only
+ : no water level sensor here\, so the chance comes from the NOAA gauge a
+ t Ocean City Inlet\, MD. Check the National Weather Service water level 
+ forecast for Ocean City Inlet\, MD before you go: https://water.noaa.gov
+ /gauges/ocim2 . Map flooding with the Sea Level Rise app for Catch the K
+ ing: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-de-ROSE-20270323@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270323T221000
+DTEND;TZID=America/New_York:20270324T001000
+SUMMARY:Highest tides of the month near Rosedale Beach (Indian River\, Mi
+ llsboro) (16% chance of flooding)
+DESCRIPTION:Predicted high tide 3.21 ft MLLW at 11:10 PM at NOAA tide sta
+ tion Rosedale Beach (Indian River\, Millsboro) (8558814). Predicted only
+ : no water level sensor here\, so the chance comes from the NOAA gauge a
+ t Ocean City Inlet\, MD. Check the National Weather Service water level 
+ forecast for Ocean City Inlet\, MD before you go: https://water.noaa.gov
+ /gauges/ocim2 . Map flooding with the Sea Level Rise app for Catch the K
+ ing: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-de-ROSE-20270324@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270324T225400
+DTEND;TZID=America/New_York:20270325T005400
+SUMMARY:Highest tides of the month near Rosedale Beach (Indian River\, Mi
+ llsboro) (15% chance of flooding)
+DESCRIPTION:Predicted high tide 3.17 ft MLLW at 11:54 PM at NOAA tide sta
+ tion Rosedale Beach (Indian River\, Millsboro) (8558814). Predicted only
+ : no water level sensor here\, so the chance comes from the NOAA gauge a
+ t Ocean City Inlet\, MD. Check the National Weather Service water level 
+ forecast for Ocean City Inlet\, MD before you go: https://water.noaa.gov
+ /gauges/ocim2 . Map flooding with the Sea Level Rise app for Catch the K
+ ing: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-de-ROSE-20270419@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270419T201400
+DTEND;TZID=America/New_York:20270419T221400
+SUMMARY:Highest tides of the month near Rosedale Beach (Indian River\, Mi
+ llsboro) (23% chance of flooding)
+DESCRIPTION:Predicted high tide 3.35 ft MLLW at 9:14 PM at NOAA tide stat
+ ion Rosedale Beach (Indian River\, Millsboro) (8558814). Predicted only:
+  no water level sensor here\, so the chance comes from the NOAA gauge at
+  Ocean City Inlet\, MD. Check the National Weather Service water level f
+ orecast for Ocean City Inlet\, MD before you go: https://water.noaa.gov/
+ gauges/ocim2 . Map flooding with the Sea Level Rise app for Catch the Ki
+ ng: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-de-ROSE-20270420@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270420T210000
+DTEND;TZID=America/New_York:20270420T230000
+SUMMARY:Amplified tide near Rosedale Beach (Indian River\, Millsboro) (28
+ % chance of flooding)
+DESCRIPTION:Predicted high tide 3.40 ft MLLW at 10:00 PM at NOAA tide sta
+ tion Rosedale Beach (Indian River\, Millsboro) (8558814). Predicted only
+ : no water level sensor here\, so the chance comes from the NOAA gauge a
+ t Ocean City Inlet\, MD. Check the National Weather Service water level 
+ forecast for Ocean City Inlet\, MD before you go: https://water.noaa.gov
+ /gauges/ocim2 . Map flooding with the Sea Level Rise app for Catch the K
+ ing: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-de-ROSE-20270421@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270421T214400
+DTEND;TZID=America/New_York:20270421T234400
+SUMMARY:Highest tides of the month near Rosedale Beach (Indian River\, Mi
+ llsboro) (27% chance of flooding)
+DESCRIPTION:Predicted high tide 3.40 ft MLLW at 10:44 PM at NOAA tide sta
+ tion Rosedale Beach (Indian River\, Millsboro) (8558814). Predicted only
+ : no water level sensor here\, so the chance comes from the NOAA gauge a
+ t Ocean City Inlet\, MD. Check the National Weather Service water level 
+ forecast for Ocean City Inlet\, MD before you go: https://water.noaa.gov
+ /gauges/ocim2 . Map flooding with the Sea Level Rise app for Catch the K
+ ing: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-de-ROSE-20270505@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270505T204300
+DTEND;TZID=America/New_York:20270505T224300
+SUMMARY:Amplified tide near Rosedale Beach (Indian River\, Millsboro) (29
+ % chance of flooding)
+DESCRIPTION:Predicted high tide 3.41 ft MLLW at 9:43 PM at NOAA tide stat
+ ion Rosedale Beach (Indian River\, Millsboro) (8558814). Predicted only:
+  no water level sensor here\, so the chance comes from the NOAA gauge at
+  Ocean City Inlet\, MD. Check the National Weather Service water level f
+ orecast for Ocean City Inlet\, MD before you go: https://water.noaa.gov/
+ gauges/ocim2 . Map flooding with the Sea Level Rise app for Catch the Ki
+ ng: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-de-ROSE-20270506@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270506T212800
+DTEND;TZID=America/New_York:20270506T232800
+SUMMARY:Amplified tide near Rosedale Beach (Indian River\, Millsboro) (37
+ % chance of flooding)
+DESCRIPTION:Predicted high tide 3.51 ft MLLW at 10:28 PM at NOAA tide sta
+ tion Rosedale Beach (Indian River\, Millsboro) (8558814). Predicted only
+ : no water level sensor here\, so the chance comes from the NOAA gauge a
+ t Ocean City Inlet\, MD. Check the National Weather Service water level 
+ forecast for Ocean City Inlet\, MD before you go: https://water.noaa.gov
+ /gauges/ocim2 . Map flooding with the Sea Level Rise app for Catch the K
+ ing: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-de-ROSE-20270507@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270507T221400
+DTEND;TZID=America/New_York:20270508T001400
+SUMMARY:Amplified tide near Rosedale Beach (Indian River\, Millsboro) (44
+ % chance of flooding)
+DESCRIPTION:Predicted high tide 3.56 ft MLLW at 11:14 PM at NOAA tide sta
+ tion Rosedale Beach (Indian River\, Millsboro) (8558814). Predicted only
+ : no water level sensor here\, so the chance comes from the NOAA gauge a
+ t Ocean City Inlet\, MD. Check the National Weather Service water level 
+ forecast for Ocean City Inlet\, MD before you go: https://water.noaa.gov
+ /gauges/ocim2 . Map flooding with the Sea Level Rise app for Catch the K
+ ing: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-de-ROSE-20270509@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270508T230300
+DTEND;TZID=America/New_York:20270509T010300
+SUMMARY:Amplified tide near Rosedale Beach (Indian River\, Millsboro) (43
+ % chance of flooding)
+DESCRIPTION:Predicted high tide 3.55 ft MLLW at 12:03 AM at NOAA tide sta
+ tion Rosedale Beach (Indian River\, Millsboro) (8558814). Predicted only
+ : no water level sensor here\, so the chance comes from the NOAA gauge a
+ t Ocean City Inlet\, MD. Check the National Weather Service water level 
+ forecast for Ocean City Inlet\, MD before you go: https://water.noaa.gov
+ /gauges/ocim2 . Map flooding with the Sea Level Rise app for Catch the K
+ ing: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-de-ROSE-20270510@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270509T235600
+DTEND;TZID=America/New_York:20270510T015600
+SUMMARY:Amplified tide near Rosedale Beach (Indian River\, Millsboro) (35
+ % chance of flooding)
+DESCRIPTION:Predicted high tide 3.48 ft MLLW at 12:56 AM at NOAA tide sta
+ tion Rosedale Beach (Indian River\, Millsboro) (8558814). Predicted only
+ : no water level sensor here\, so the chance comes from the NOAA gauge a
+ t Ocean City Inlet\, MD. Check the National Weather Service water level 
+ forecast for Ocean City Inlet\, MD before you go: https://water.noaa.gov
+ /gauges/ocim2 . Map flooding with the Sea Level Rise app for Catch the K
+ ing: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-de-ROSE-20270518@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270518T195100
+DTEND;TZID=America/New_York:20270518T215100
+SUMMARY:Amplified tide near Rosedale Beach (Indian River\, Millsboro) (30
+ % chance of flooding)
+DESCRIPTION:Predicted high tide 3.43 ft MLLW at 8:51 PM at NOAA tide stat
+ ion Rosedale Beach (Indian River\, Millsboro) (8558814). Predicted only:
+  no water level sensor here\, so the chance comes from the NOAA gauge at
+  Ocean City Inlet\, MD. Check the National Weather Service water level f
+ orecast for Ocean City Inlet\, MD before you go: https://water.noaa.gov/
+ gauges/ocim2 . Map flooding with the Sea Level Rise app for Catch the Ki
+ ng: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-de-ROSE-20270519@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270519T203600
+DTEND;TZID=America/New_York:20270519T223600
+SUMMARY:Amplified tide near Rosedale Beach (Indian River\, Millsboro) (32
+ % chance of flooding)
+DESCRIPTION:Predicted high tide 3.44 ft MLLW at 9:36 PM at NOAA tide stat
+ ion Rosedale Beach (Indian River\, Millsboro) (8558814). Predicted only:
+  no water level sensor here\, so the chance comes from the NOAA gauge at
+  Ocean City Inlet\, MD. Check the National Weather Service water level f
+ orecast for Ocean City Inlet\, MD before you go: https://water.noaa.gov/
+ gauges/ocim2 . Map flooding with the Sea Level Rise app for Catch the Ki
+ ng: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-de-ROSE-20270520@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270520T212000
+DTEND;TZID=America/New_York:20270520T232000
+SUMMARY:Amplified tide near Rosedale Beach (Indian River\, Millsboro) (29
+ % chance of flooding)
+DESCRIPTION:Predicted high tide 3.41 ft MLLW at 10:20 PM at NOAA tide sta
+ tion Rosedale Beach (Indian River\, Millsboro) (8558814). Predicted only
+ : no water level sensor here\, so the chance comes from the NOAA gauge a
+ t Ocean City Inlet\, MD. Check the National Weather Service water level 
+ forecast for Ocean City Inlet\, MD before you go: https://water.noaa.gov
+ /gauges/ocim2 . Map flooding with the Sea Level Rise app for Catch the K
+ ing: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-de-ROSE-20270602@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270602T192900
+DTEND;TZID=America/New_York:20270602T212900
+SUMMARY:Amplified tide near Rosedale Beach (Indian River\, Millsboro) (29
+ % chance of flooding)
+DESCRIPTION:Predicted high tide 3.41 ft MLLW at 8:29 PM at NOAA tide stat
+ ion Rosedale Beach (Indian River\, Millsboro) (8558814). Predicted only:
+  no water level sensor here\, so the chance comes from the NOAA gauge at
+  Ocean City Inlet\, MD. Check the National Weather Service water level f
+ orecast for Ocean City Inlet\, MD before you go: https://water.noaa.gov/
+ gauges/ocim2 . Map flooding with the Sea Level Rise app for Catch the Ki
+ ng: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-de-ROSE-20270603@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270603T201800
+DTEND;TZID=America/New_York:20270603T221800
+SUMMARY:Amplified tide near Rosedale Beach (Indian River\, Millsboro) (43
+ % chance of flooding)
+DESCRIPTION:Predicted high tide 3.55 ft MLLW at 9:18 PM at NOAA tide stat
+ ion Rosedale Beach (Indian River\, Millsboro) (8558814). Predicted only:
+  no water level sensor here\, so the chance comes from the NOAA gauge at
+  Ocean City Inlet\, MD. Check the National Weather Service water level f
+ orecast for Ocean City Inlet\, MD before you go: https://water.noaa.gov/
+ gauges/ocim2 . Map flooding with the Sea Level Rise app for Catch the Ki
+ ng: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-de-ROSE-20270604@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270604T210900
+DTEND;TZID=America/New_York:20270604T230900
+SUMMARY:Amplified tide near Rosedale Beach (Indian River\, Millsboro) (53
+ % chance of flooding)
+DESCRIPTION:Predicted high tide 3.65 ft MLLW at 10:09 PM at NOAA tide sta
+ tion Rosedale Beach (Indian River\, Millsboro) (8558814). Predicted only
+ : no water level sensor here\, so the chance comes from the NOAA gauge a
+ t Ocean City Inlet\, MD. Check the National Weather Service water level 
+ forecast for Ocean City Inlet\, MD before you go: https://water.noaa.gov
+ /gauges/ocim2 . Map flooding with the Sea Level Rise app for Catch the K
+ ing: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-de-ROSE-20270605@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270605T215900
+DTEND;TZID=America/New_York:20270605T235900
+SUMMARY:King tide near Rosedale Beach (Indian River\, Millsboro) (58% cha
+ nce of flooding)
+DESCRIPTION:Predicted high tide 3.69 ft MLLW at 10:59 PM at NOAA tide sta
+ tion Rosedale Beach (Indian River\, Millsboro) (8558814). Predicted only
+ : no water level sensor here\, so the chance comes from the NOAA gauge a
+ t Ocean City Inlet\, MD. Check the National Weather Service water level 
+ forecast for Ocean City Inlet\, MD before you go: https://water.noaa.gov
+ /gauges/ocim2 . Map flooding with the Sea Level Rise app for Catch the K
+ ing: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-de-ROSE-20270606@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270606T225000
+DTEND;TZID=America/New_York:20270607T005000
+SUMMARY:King tide near Rosedale Beach (Indian River\, Millsboro) (54% cha
+ nce of flooding)
+DESCRIPTION:Predicted high tide 3.65 ft MLLW at 11:50 PM at NOAA tide sta
+ tion Rosedale Beach (Indian River\, Millsboro) (8558814). Predicted only
+ : no water level sensor here\, so the chance comes from the NOAA gauge a
+ t Ocean City Inlet\, MD. Check the National Weather Service water level 
+ forecast for Ocean City Inlet\, MD before you go: https://water.noaa.gov
+ /gauges/ocim2 . Map flooding with the Sea Level Rise app for Catch the K
+ ing: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-de-ROSE-20270608@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270607T234300
+DTEND;TZID=America/New_York:20270608T014300
+SUMMARY:Amplified tide near Rosedale Beach (Indian River\, Millsboro) (44
+ % chance of flooding)
+DESCRIPTION:Predicted high tide 3.56 ft MLLW at 12:43 AM at NOAA tide sta
+ tion Rosedale Beach (Indian River\, Millsboro) (8558814). Predicted only
+ : no water level sensor here\, so the chance comes from the NOAA gauge a
+ t Ocean City Inlet\, MD. Check the National Weather Service water level 
+ forecast for Ocean City Inlet\, MD before you go: https://water.noaa.gov
+ /gauges/ocim2 . Map flooding with the Sea Level Rise app for Catch the K
+ ing: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-de-ROSE-20270609@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270609T003900
+DTEND;TZID=America/New_York:20270609T023900
+SUMMARY:Amplified tide near Rosedale Beach (Indian River\, Millsboro) (30
+ % chance of flooding)
+DESCRIPTION:Predicted high tide 3.43 ft MLLW at 1:39 AM at NOAA tide stat
+ ion Rosedale Beach (Indian River\, Millsboro) (8558814). Predicted only:
+  no water level sensor here\, so the chance comes from the NOAA gauge at
+  Ocean City Inlet\, MD. Check the National Weather Service water level f
+ orecast for Ocean City Inlet\, MD before you go: https://water.noaa.gov/
+ gauges/ocim2 . Map flooding with the Sea Level Rise app for Catch the Ki
+ ng: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-de-ROSE-20270701@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270701T190400
+DTEND;TZID=America/New_York:20270701T210400
+SUMMARY:Amplified tide near Rosedale Beach (Indian River\, Millsboro) (34
+ % chance of flooding)
+DESCRIPTION:Predicted high tide 3.48 ft MLLW at 8:04 PM at NOAA tide stat
+ ion Rosedale Beach (Indian River\, Millsboro) (8558814). Predicted only:
+  no water level sensor here\, so the chance comes from the NOAA gauge at
+  Ocean City Inlet\, MD. Check the National Weather Service water level f
+ orecast for Ocean City Inlet\, MD before you go: https://water.noaa.gov/
+ gauges/ocim2 . Map flooding with the Sea Level Rise app for Catch the Ki
+ ng: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-de-ROSE-20270702@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270702T195700
+DTEND;TZID=America/New_York:20270702T215700
+SUMMARY:Amplified tide near Rosedale Beach (Indian River\, Millsboro) (50
+ % chance of flooding)
+DESCRIPTION:Predicted high tide 3.62 ft MLLW at 8:57 PM at NOAA tide stat
+ ion Rosedale Beach (Indian River\, Millsboro) (8558814). Predicted only:
+  no water level sensor here\, so the chance comes from the NOAA gauge at
+  Ocean City Inlet\, MD. Check the National Weather Service water level f
+ orecast for Ocean City Inlet\, MD before you go: https://water.noaa.gov/
+ gauges/ocim2 . Map flooding with the Sea Level Rise app for Catch the Ki
+ ng: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-de-ROSE-20270703@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270703T205100
+DTEND;TZID=America/New_York:20270703T225100
+SUMMARY:King tide near Rosedale Beach (Indian River\, Millsboro) (59% cha
+ nce of flooding)
+DESCRIPTION:Predicted high tide 3.71 ft MLLW at 9:51 PM at NOAA tide stat
+ ion Rosedale Beach (Indian River\, Millsboro) (8558814). Predicted only:
+  no water level sensor here\, so the chance comes from the NOAA gauge at
+  Ocean City Inlet\, MD. Check the National Weather Service water level f
+ orecast for Ocean City Inlet\, MD before you go: https://water.noaa.gov/
+ gauges/ocim2 . Map flooding with the Sea Level Rise app for Catch the Ki
+ ng: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-de-ROSE-20270704@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270704T214300
+DTEND;TZID=America/New_York:20270704T234300
+SUMMARY:King tide near Rosedale Beach (Indian River\, Millsboro) (62% cha
+ nce of flooding)
+DESCRIPTION:Predicted high tide 3.73 ft MLLW at 10:43 PM at NOAA tide sta
+ tion Rosedale Beach (Indian River\, Millsboro) (8558814). Predicted only
+ : no water level sensor here\, so the chance comes from the NOAA gauge a
+ t Ocean City Inlet\, MD. Check the National Weather Service water level 
+ forecast for Ocean City Inlet\, MD before you go: https://water.noaa.gov
+ /gauges/ocim2 . Map flooding with the Sea Level Rise app for Catch the K
+ ing: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-de-ROSE-20270705@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270705T223400
+DTEND;TZID=America/New_York:20270706T003400
+SUMMARY:King tide near Rosedale Beach (Indian River\, Millsboro) (58% cha
+ nce of flooding)
+DESCRIPTION:Predicted high tide 3.69 ft MLLW at 11:34 PM at NOAA tide sta
+ tion Rosedale Beach (Indian River\, Millsboro) (8558814). Predicted only
+ : no water level sensor here\, so the chance comes from the NOAA gauge a
+ t Ocean City Inlet\, MD. Check the National Weather Service water level 
+ forecast for Ocean City Inlet\, MD before you go: https://water.noaa.gov
+ /gauges/ocim2 . Map flooding with the Sea Level Rise app for Catch the K
+ ing: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-de-ROSE-20270707@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270706T232500
+DTEND;TZID=America/New_York:20270707T012500
+SUMMARY:Amplified tide near Rosedale Beach (Indian River\, Millsboro) (45
+ % chance of flooding)
+DESCRIPTION:Predicted high tide 3.57 ft MLLW at 12:25 AM at NOAA tide sta
+ tion Rosedale Beach (Indian River\, Millsboro) (8558814). Predicted only
+ : no water level sensor here\, so the chance comes from the NOAA gauge a
+ t Ocean City Inlet\, MD. Check the National Weather Service water level 
+ forecast for Ocean City Inlet\, MD before you go: https://water.noaa.gov
+ /gauges/ocim2 . Map flooding with the Sea Level Rise app for Catch the K
+ ing: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-de-ROSE-20270708@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270708T001700
+DTEND;TZID=America/New_York:20270708T021700
+SUMMARY:Amplified tide near Rosedale Beach (Indian River\, Millsboro) (28
+ % chance of flooding)
+DESCRIPTION:Predicted high tide 3.40 ft MLLW at 1:17 AM at NOAA tide stat
+ ion Rosedale Beach (Indian River\, Millsboro) (8558814). Predicted only:
+  no water level sensor here\, so the chance comes from the NOAA gauge at
+  Ocean City Inlet\, MD. Check the National Weather Service water level f
+ orecast for Ocean City Inlet\, MD before you go: https://water.noaa.gov/
+ gauges/ocim2 . Map flooding with the Sea Level Rise app for Catch the Ki
+ ng: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-de-ROSE-20270729@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270729T174600
+DTEND;TZID=America/New_York:20270729T194600
+SUMMARY:Amplified tide near Rosedale Beach (Indian River\, Millsboro) (28
+ % chance of flooding)
+DESCRIPTION:Predicted high tide 3.40 ft MLLW at 6:46 PM at NOAA tide stat
+ ion Rosedale Beach (Indian River\, Millsboro) (8558814). Predicted only:
+  no water level sensor here\, so the chance comes from the NOAA gauge at
+  Ocean City Inlet\, MD. Check the National Weather Service water level f
+ orecast for Ocean City Inlet\, MD before you go: https://water.noaa.gov/
+ gauges/ocim2 . Map flooding with the Sea Level Rise app for Catch the Ki
+ ng: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-de-ROSE-20270730@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270730T184300
+DTEND;TZID=America/New_York:20270730T204300
+SUMMARY:Amplified tide near Rosedale Beach (Indian River\, Millsboro) (44
+ % chance of flooding)
+DESCRIPTION:Predicted high tide 3.56 ft MLLW at 7:43 PM at NOAA tide stat
+ ion Rosedale Beach (Indian River\, Millsboro) (8558814). Predicted only:
+  no water level sensor here\, so the chance comes from the NOAA gauge at
+  Ocean City Inlet\, MD. Check the National Weather Service water level f
+ orecast for Ocean City Inlet\, MD before you go: https://water.noaa.gov/
+ gauges/ocim2 . Map flooding with the Sea Level Rise app for Catch the Ki
+ ng: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-de-ROSE-20270731@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270731T193800
+DTEND;TZID=America/New_York:20270731T213800
+SUMMARY:King tide near Rosedale Beach (Indian River\, Millsboro) (58% cha
+ nce of flooding)
+DESCRIPTION:Predicted high tide 3.69 ft MLLW at 8:38 PM at NOAA tide stat
+ ion Rosedale Beach (Indian River\, Millsboro) (8558814). Predicted only:
+  no water level sensor here\, so the chance comes from the NOAA gauge at
+  Ocean City Inlet\, MD. Check the National Weather Service water level f
+ orecast for Ocean City Inlet\, MD before you go: https://water.noaa.gov/
+ gauges/ocim2 . Map flooding with the Sea Level Rise app for Catch the Ki
+ ng: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-de-ROSE-20270801@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270801T203200
+DTEND;TZID=America/New_York:20270801T223200
+SUMMARY:King tide near Rosedale Beach (Indian River\, Millsboro) (65% cha
+ nce of flooding)
+DESCRIPTION:Predicted high tide 3.76 ft MLLW at 9:32 PM at NOAA tide stat
+ ion Rosedale Beach (Indian River\, Millsboro) (8558814). Predicted only:
+  no water level sensor here\, so the chance comes from the NOAA gauge at
+  Ocean City Inlet\, MD. Check the National Weather Service water level f
+ orecast for Ocean City Inlet\, MD before you go: https://water.noaa.gov/
+ gauges/ocim2 . Map flooding with the Sea Level Rise app for Catch the Ki
+ ng: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-de-ROSE-20270802@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270802T212400
+DTEND;TZID=America/New_York:20270802T232400
+SUMMARY:King tide near Rosedale Beach (Indian River\, Millsboro) (65% cha
+ nce of flooding)
+DESCRIPTION:Predicted high tide 3.76 ft MLLW at 10:24 PM at NOAA tide sta
+ tion Rosedale Beach (Indian River\, Millsboro) (8558814). Predicted only
+ : no water level sensor here\, so the chance comes from the NOAA gauge a
+ t Ocean City Inlet\, MD. Check the National Weather Service water level 
+ forecast for Ocean City Inlet\, MD before you go: https://water.noaa.gov
+ /gauges/ocim2 . Map flooding with the Sea Level Rise app for Catch the K
+ ing: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-de-ROSE-20270803@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270803T221300
+DTEND;TZID=America/New_York:20270804T001300
+SUMMARY:King tide near Rosedale Beach (Indian River\, Millsboro) (58% cha
+ nce of flooding)
+DESCRIPTION:Predicted high tide 3.69 ft MLLW at 11:13 PM at NOAA tide sta
+ tion Rosedale Beach (Indian River\, Millsboro) (8558814). Predicted only
+ : no water level sensor here\, so the chance comes from the NOAA gauge a
+ t Ocean City Inlet\, MD. Check the National Weather Service water level 
+ forecast for Ocean City Inlet\, MD before you go: https://water.noaa.gov
+ /gauges/ocim2 . Map flooding with the Sea Level Rise app for Catch the K
+ ing: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-de-ROSE-20270805@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270804T230200
+DTEND;TZID=America/New_York:20270805T010200
+SUMMARY:Amplified tide near Rosedale Beach (Indian River\, Millsboro) (42
+ % chance of flooding)
+DESCRIPTION:Predicted high tide 3.55 ft MLLW at 12:02 AM at NOAA tide sta
+ tion Rosedale Beach (Indian River\, Millsboro) (8558814). Predicted only
+ : no water level sensor here\, so the chance comes from the NOAA gauge a
+ t Ocean City Inlet\, MD. Check the National Weather Service water level 
+ forecast for Ocean City Inlet\, MD before you go: https://water.noaa.gov
+ /gauges/ocim2 . Map flooding with the Sea Level Rise app for Catch the K
+ ing: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-de-ROSE-20270827@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270827T172600
+DTEND;TZID=America/New_York:20270827T192600
+SUMMARY:Amplified tide near Rosedale Beach (Indian River\, Millsboro) (37
+ % chance of flooding)
+DESCRIPTION:Predicted high tide 3.51 ft MLLW at 6:26 PM at NOAA tide stat
+ ion Rosedale Beach (Indian River\, Millsboro) (8558814). Predicted only:
+  no water level sensor here\, so the chance comes from the NOAA gauge at
+  Ocean City Inlet\, MD. Check the National Weather Service water level f
+ orecast for Ocean City Inlet\, MD before you go: https://water.noaa.gov/
+ gauges/ocim2 . Map flooding with the Sea Level Rise app for Catch the Ki
+ ng: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-de-ROSE-20270828@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270828T182400
+DTEND;TZID=America/New_York:20270828T202400
+SUMMARY:Amplified tide near Rosedale Beach (Indian River\, Millsboro) (52
+ % chance of flooding)
+DESCRIPTION:Predicted high tide 3.64 ft MLLW at 7:24 PM at NOAA tide stat
+ ion Rosedale Beach (Indian River\, Millsboro) (8558814). Predicted only:
+  no water level sensor here\, so the chance comes from the NOAA gauge at
+  Ocean City Inlet\, MD. Check the National Weather Service water level f
+ orecast for Ocean City Inlet\, MD before you go: https://water.noaa.gov/
+ gauges/ocim2 . Map flooding with the Sea Level Rise app for Catch the Ki
+ ng: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-de-ROSE-20270829@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270829T191900
+DTEND;TZID=America/New_York:20270829T211900
+SUMMARY:King tide near Rosedale Beach (Indian River\, Millsboro) (62% cha
+ nce of flooding)
+DESCRIPTION:Predicted high tide 3.73 ft MLLW at 8:19 PM at NOAA tide stat
+ ion Rosedale Beach (Indian River\, Millsboro) (8558814). Predicted only:
+  no water level sensor here\, so the chance comes from the NOAA gauge at
+  Ocean City Inlet\, MD. Check the National Weather Service water level f
+ orecast for Ocean City Inlet\, MD before you go: https://water.noaa.gov/
+ gauges/ocim2 . Map flooding with the Sea Level Rise app for Catch the Ki
+ ng: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-de-ROSE-20270830@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270830T201100
+DTEND;TZID=America/New_York:20270830T221100
+SUMMARY:King tide near Rosedale Beach (Indian River\, Millsboro) (66% cha
+ nce of flooding)
+DESCRIPTION:Predicted high tide 3.76 ft MLLW at 9:11 PM at NOAA tide stat
+ ion Rosedale Beach (Indian River\, Millsboro) (8558814). Predicted only:
+  no water level sensor here\, so the chance comes from the NOAA gauge at
+  Ocean City Inlet\, MD. Check the National Weather Service water level f
+ orecast for Ocean City Inlet\, MD before you go: https://water.noaa.gov/
+ gauges/ocim2 . Map flooding with the Sea Level Rise app for Catch the Ki
+ ng: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-de-ROSE-20270831@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270831T210100
+DTEND;TZID=America/New_York:20270831T230100
+SUMMARY:King tide near Rosedale Beach (Indian River\, Millsboro) (62% cha
+ nce of flooding)
+DESCRIPTION:Predicted high tide 3.73 ft MLLW at 10:01 PM at NOAA tide sta
+ tion Rosedale Beach (Indian River\, Millsboro) (8558814). Predicted only
+ : no water level sensor here\, so the chance comes from the NOAA gauge a
+ t Ocean City Inlet\, MD. Check the National Weather Service water level 
+ forecast for Ocean City Inlet\, MD before you go: https://water.noaa.gov
+ /gauges/ocim2 . Map flooding with the Sea Level Rise app for Catch the K
+ ing: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-de-ROSE-20270901@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270901T214900
+DTEND;TZID=America/New_York:20270901T234900
+SUMMARY:Amplified tide near Rosedale Beach (Indian River\, Millsboro) (51
+ % chance of flooding)
+DESCRIPTION:Predicted high tide 3.63 ft MLLW at 10:49 PM at NOAA tide sta
+ tion Rosedale Beach (Indian River\, Millsboro) (8558814). Predicted only
+ : no water level sensor here\, so the chance comes from the NOAA gauge a
+ t Ocean City Inlet\, MD. Check the National Weather Service water level 
+ forecast for Ocean City Inlet\, MD before you go: https://water.noaa.gov
+ /gauges/ocim2 . Map flooding with the Sea Level Rise app for Catch the K
+ ing: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-de-ROSE-20270902@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270902T101200
+DTEND;TZID=America/New_York:20270902T121200
+SUMMARY:Amplified tide near Rosedale Beach (Indian River\, Millsboro) (45
+ % chance of flooding)
+DESCRIPTION:Predicted high tide 3.57 ft MLLW at 11:12 AM at NOAA tide sta
+ tion Rosedale Beach (Indian River\, Millsboro) (8558814). Predicted only
+ : no water level sensor here\, so the chance comes from the NOAA gauge a
+ t Ocean City Inlet\, MD. Check the National Weather Service water level 
+ forecast for Ocean City Inlet\, MD before you go: https://water.noaa.gov
+ /gauges/ocim2 . Map flooding with the Sea Level Rise app for Catch the K
+ ing: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-de-ROSE-20270903@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270903T110100
+DTEND;TZID=America/New_York:20270903T130100
+SUMMARY:Amplified tide near Rosedale Beach (Indian River\, Millsboro) (49
+ % chance of flooding)
+DESCRIPTION:Predicted high tide 3.61 ft MLLW at 12:01 PM at NOAA tide sta
+ tion Rosedale Beach (Indian River\, Millsboro) (8558814). Predicted only
+ : no water level sensor here\, so the chance comes from the NOAA gauge a
+ t Ocean City Inlet\, MD. Check the National Weather Service water level 
+ forecast for Ocean City Inlet\, MD before you go: https://water.noaa.gov
+ /gauges/ocim2 . Map flooding with the Sea Level Rise app for Catch the K
+ ing: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-de-ROSE-20270904@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270904T115000
+DTEND;TZID=America/New_York:20270904T135000
+SUMMARY:Amplified tide near Rosedale Beach (Indian River\, Millsboro) (46
+ % chance of flooding)
+DESCRIPTION:Predicted high tide 3.58 ft MLLW at 12:50 PM at NOAA tide sta
+ tion Rosedale Beach (Indian River\, Millsboro) (8558814). Predicted only
+ : no water level sensor here\, so the chance comes from the NOAA gauge a
+ t Ocean City Inlet\, MD. Check the National Weather Service water level 
+ forecast for Ocean City Inlet\, MD before you go: https://water.noaa.gov
+ /gauges/ocim2 . Map flooding with the Sea Level Rise app for Catch the K
+ ing: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-de-ROSE-20270905@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270905T124200
+DTEND;TZID=America/New_York:20270905T144200
+SUMMARY:Amplified tide near Rosedale Beach (Indian River\, Millsboro) (37
+ % chance of flooding)
+DESCRIPTION:Predicted high tide 3.51 ft MLLW at 1:42 PM at NOAA tide stat
+ ion Rosedale Beach (Indian River\, Millsboro) (8558814). Predicted only:
+  no water level sensor here\, so the chance comes from the NOAA gauge at
+  Ocean City Inlet\, MD. Check the National Weather Service water level f
+ orecast for Ocean City Inlet\, MD before you go: https://water.noaa.gov/
+ gauges/ocim2 . Map flooding with the Sea Level Rise app for Catch the Ki
+ ng: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-de-ROSE-20270906@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270906T133500
+DTEND;TZID=America/New_York:20270906T153500
+SUMMARY:Amplified tide near Rosedale Beach (Indian River\, Millsboro) (30
+ % chance of flooding)
+DESCRIPTION:Predicted high tide 3.42 ft MLLW at 2:35 PM at NOAA tide stat
+ ion Rosedale Beach (Indian River\, Millsboro) (8558814). Predicted only:
+  no water level sensor here\, so the chance comes from the NOAA gauge at
+  Ocean City Inlet\, MD. Check the National Weather Service water level f
+ orecast for Ocean City Inlet\, MD before you go: https://water.noaa.gov/
+ gauges/ocim2 . Map flooding with the Sea Level Rise app for Catch the Ki
+ ng: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-de-ROSE-20270919@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270919T111100
+DTEND;TZID=America/New_York:20270919T131100
+SUMMARY:Amplified tide near Rosedale Beach (Indian River\, Millsboro) (30
+ % chance of flooding)
+DESCRIPTION:Predicted high tide 3.42 ft MLLW at 12:11 PM at NOAA tide sta
+ tion Rosedale Beach (Indian River\, Millsboro) (8558814). Predicted only
+ : no water level sensor here\, so the chance comes from the NOAA gauge a
+ t Ocean City Inlet\, MD. Check the National Weather Service water level 
+ forecast for Ocean City Inlet\, MD before you go: https://water.noaa.gov
+ /gauges/ocim2 . Map flooding with the Sea Level Rise app for Catch the K
+ ing: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-de-ROSE-20270920@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270920T115400
+DTEND;TZID=America/New_York:20270920T135400
+SUMMARY:Amplified tide near Rosedale Beach (Indian River\, Millsboro) (32
+ % chance of flooding)
+DESCRIPTION:Predicted high tide 3.45 ft MLLW at 12:54 PM at NOAA tide sta
+ tion Rosedale Beach (Indian River\, Millsboro) (8558814). Predicted only
+ : no water level sensor here\, so the chance comes from the NOAA gauge a
+ t Ocean City Inlet\, MD. Check the National Weather Service water level 
+ forecast for Ocean City Inlet\, MD before you go: https://water.noaa.gov
+ /gauges/ocim2 . Map flooding with the Sea Level Rise app for Catch the K
+ ing: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-de-ROSE-20270921@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270921T124500
+DTEND;TZID=America/New_York:20270921T144500
+SUMMARY:Amplified tide near Rosedale Beach (Indian River\, Millsboro) (32
+ % chance of flooding)
+DESCRIPTION:Predicted high tide 3.45 ft MLLW at 1:45 PM at NOAA tide stat
+ ion Rosedale Beach (Indian River\, Millsboro) (8558814). Predicted only:
+  no water level sensor here\, so the chance comes from the NOAA gauge at
+  Ocean City Inlet\, MD. Check the National Weather Service water level f
+ orecast for Ocean City Inlet\, MD before you go: https://water.noaa.gov/
+ gauges/ocim2 . Map flooding with the Sea Level Rise app for Catch the Ki
+ ng: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-de-ROSE-20270922@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270922T134500
+DTEND;TZID=America/New_York:20270922T154500
+SUMMARY:Amplified tide near Rosedale Beach (Indian River\, Millsboro) (31
+ % chance of flooding)
+DESCRIPTION:Predicted high tide 3.43 ft MLLW at 2:45 PM at NOAA tide stat
+ ion Rosedale Beach (Indian River\, Millsboro) (8558814). Predicted only:
+  no water level sensor here\, so the chance comes from the NOAA gauge at
+  Ocean City Inlet\, MD. Check the National Weather Service water level f
+ orecast for Ocean City Inlet\, MD before you go: https://water.noaa.gov/
+ gauges/ocim2 . Map flooding with the Sea Level Rise app for Catch the Ki
+ ng: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-de-ROSE-20270923@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270923T145200
+DTEND;TZID=America/New_York:20270923T165200
+SUMMARY:Amplified tide near Rosedale Beach (Indian River\, Millsboro) (30
+ % chance of flooding)
+DESCRIPTION:Predicted high tide 3.43 ft MLLW at 3:52 PM at NOAA tide stat
+ ion Rosedale Beach (Indian River\, Millsboro) (8558814). Predicted only:
+  no water level sensor here\, so the chance comes from the NOAA gauge at
+  Ocean City Inlet\, MD. Check the National Weather Service water level f
+ orecast for Ocean City Inlet\, MD before you go: https://water.noaa.gov/
+ gauges/ocim2 . Map flooding with the Sea Level Rise app for Catch the Ki
+ ng: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-de-ROSE-20270924@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270924T160200
+DTEND;TZID=America/New_York:20270924T180200
+SUMMARY:Amplified tide near Rosedale Beach (Indian River\, Millsboro) (32
+ % chance of flooding)
+DESCRIPTION:Predicted high tide 3.45 ft MLLW at 5:02 PM at NOAA tide stat
+ ion Rosedale Beach (Indian River\, Millsboro) (8558814). Predicted only:
+  no water level sensor here\, so the chance comes from the NOAA gauge at
+  Ocean City Inlet\, MD. Check the National Weather Service water level f
+ orecast for Ocean City Inlet\, MD before you go: https://water.noaa.gov/
+ gauges/ocim2 . Map flooding with the Sea Level Rise app for Catch the Ki
+ ng: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-de-ROSE-20270925@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270925T170700
+DTEND;TZID=America/New_York:20270925T190700
+SUMMARY:Amplified tide near Rosedale Beach (Indian River\, Millsboro) (39
+ % chance of flooding)
+DESCRIPTION:Predicted high tide 3.52 ft MLLW at 6:07 PM at NOAA tide stat
+ ion Rosedale Beach (Indian River\, Millsboro) (8558814). Predicted only:
+  no water level sensor here\, so the chance comes from the NOAA gauge at
+  Ocean City Inlet\, MD. Check the National Weather Service water level f
+ orecast for Ocean City Inlet\, MD before you go: https://water.noaa.gov/
+ gauges/ocim2 . Map flooding with the Sea Level Rise app for Catch the Ki
+ ng: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-de-ROSE-20270926@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270926T180500
+DTEND;TZID=America/New_York:20270926T200500
+SUMMARY:Amplified tide near Rosedale Beach (Indian River\, Millsboro) (47
+ % chance of flooding)
+DESCRIPTION:Predicted high tide 3.59 ft MLLW at 7:05 PM at NOAA tide stat
+ ion Rosedale Beach (Indian River\, Millsboro) (8558814). Predicted only:
+  no water level sensor here\, so the chance comes from the NOAA gauge at
+  Ocean City Inlet\, MD. Check the National Weather Service water level f
+ orecast for Ocean City Inlet\, MD before you go: https://water.noaa.gov/
+ gauges/ocim2 . Map flooding with the Sea Level Rise app for Catch the Ki
+ ng: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-de-ROSE-20270927@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270927T185700
+DTEND;TZID=America/New_York:20270927T205700
+SUMMARY:Amplified tide near Rosedale Beach (Indian River\, Millsboro) (51
+ % chance of flooding)
+DESCRIPTION:Predicted high tide 3.63 ft MLLW at 7:57 PM at NOAA tide stat
+ ion Rosedale Beach (Indian River\, Millsboro) (8558814). Predicted only:
+  no water level sensor here\, so the chance comes from the NOAA gauge at
+  Ocean City Inlet\, MD. Check the National Weather Service water level f
+ orecast for Ocean City Inlet\, MD before you go: https://water.noaa.gov/
+ gauges/ocim2 . Map flooding with the Sea Level Rise app for Catch the Ki
+ ng: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-de-ROSE-20270928@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270928T194700
+DTEND;TZID=America/New_York:20270928T214700
+SUMMARY:Amplified tide near Rosedale Beach (Indian River\, Millsboro) (49
+ % chance of flooding)
+DESCRIPTION:Predicted high tide 3.61 ft MLLW at 8:47 PM at NOAA tide stat
+ ion Rosedale Beach (Indian River\, Millsboro) (8558814). Predicted only:
+  no water level sensor here\, so the chance comes from the NOAA gauge at
+  Ocean City Inlet\, MD. Check the National Weather Service water level f
+ orecast for Ocean City Inlet\, MD before you go: https://water.noaa.gov/
+ gauges/ocim2 . Map flooding with the Sea Level Rise app for Catch the Ki
+ ng: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-de-ROSE-20270929@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270929T081100
+DTEND;TZID=America/New_York:20270929T101100
+SUMMARY:Amplified tide near Rosedale Beach (Indian River\, Millsboro) (48
+ % chance of flooding)
+DESCRIPTION:Predicted high tide 3.60 ft MLLW at 9:11 AM at NOAA tide stat
+ ion Rosedale Beach (Indian River\, Millsboro) (8558814). Predicted only:
+  no water level sensor here\, so the chance comes from the NOAA gauge at
+  Ocean City Inlet\, MD. Check the National Weather Service water level f
+ orecast for Ocean City Inlet\, MD before you go: https://water.noaa.gov/
+ gauges/ocim2 . Map flooding with the Sea Level Rise app for Catch the Ki
+ ng: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-de-ROSE-20270930@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270930T090000
+DTEND;TZID=America/New_York:20270930T110000
+SUMMARY:King tide near Rosedale Beach (Indian River\, Millsboro) (62% cha
+ nce of flooding)
+DESCRIPTION:Predicted high tide 3.73 ft MLLW at 10:00 AM at NOAA tide sta
+ tion Rosedale Beach (Indian River\, Millsboro) (8558814). Predicted only
+ : no water level sensor here\, so the chance comes from the NOAA gauge a
+ t Ocean City Inlet\, MD. Check the National Weather Service water level 
+ forecast for Ocean City Inlet\, MD before you go: https://water.noaa.gov
+ /gauges/ocim2 . Map flooding with the Sea Level Rise app for Catch the K
+ ing: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-de-ROSE-20271001@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271001T094700
+DTEND;TZID=America/New_York:20271001T114700
+SUMMARY:King tide near Rosedale Beach (Indian River\, Millsboro) (68% cha
+ nce of flooding)
+DESCRIPTION:Predicted high tide 3.78 ft MLLW at 10:47 AM at NOAA tide sta
+ tion Rosedale Beach (Indian River\, Millsboro) (8558814). Predicted only
+ : no water level sensor here\, so the chance comes from the NOAA gauge a
+ t Ocean City Inlet\, MD. Check the National Weather Service water level 
+ forecast for Ocean City Inlet\, MD before you go: https://water.noaa.gov
+ /gauges/ocim2 . Map flooding with the Sea Level Rise app for Catch the K
+ ing: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-de-ROSE-20271002@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271002T103300
+DTEND;TZID=America/New_York:20271002T123300
+SUMMARY:King tide near Rosedale Beach (Indian River\, Millsboro) (65% cha
+ nce of flooding)
+DESCRIPTION:Predicted high tide 3.75 ft MLLW at 11:33 AM at NOAA tide sta
+ tion Rosedale Beach (Indian River\, Millsboro) (8558814). Predicted only
+ : no water level sensor here\, so the chance comes from the NOAA gauge a
+ t Ocean City Inlet\, MD. Check the National Weather Service water level 
+ forecast for Ocean City Inlet\, MD before you go: https://water.noaa.gov
+ /gauges/ocim2 . Map flooding with the Sea Level Rise app for Catch the K
+ ing: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-de-ROSE-20271003@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271003T112000
+DTEND;TZID=America/New_York:20271003T132000
+SUMMARY:King tide near Rosedale Beach (Indian River\, Millsboro) (56% cha
+ nce of flooding)
+DESCRIPTION:Predicted high tide 3.67 ft MLLW at 12:20 PM at NOAA tide sta
+ tion Rosedale Beach (Indian River\, Millsboro) (8558814). Predicted only
+ : no water level sensor here\, so the chance comes from the NOAA gauge a
+ t Ocean City Inlet\, MD. Check the National Weather Service water level 
+ forecast for Ocean City Inlet\, MD before you go: https://water.noaa.gov
+ /gauges/ocim2 . Map flooding with the Sea Level Rise app for Catch the K
+ ing: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-de-ROSE-20271004@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271004T120900
+DTEND;TZID=America/New_York:20271004T140900
+SUMMARY:Amplified tide near Rosedale Beach (Indian River\, Millsboro) (41
+ % chance of flooding)
+DESCRIPTION:Predicted high tide 3.54 ft MLLW at 1:09 PM at NOAA tide stat
+ ion Rosedale Beach (Indian River\, Millsboro) (8558814). Predicted only:
+  no water level sensor here\, so the chance comes from the NOAA gauge at
+  Ocean City Inlet\, MD. Check the National Weather Service water level f
+ orecast for Ocean City Inlet\, MD before you go: https://water.noaa.gov/
+ gauges/ocim2 . Map flooding with the Sea Level Rise app for Catch the Ki
+ ng: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-de-ROSE-20271005@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271005T130100
+DTEND;TZID=America/New_York:20271005T150100
+SUMMARY:Amplified tide near Rosedale Beach (Indian River\, Millsboro) (28
+ % chance of flooding)
+DESCRIPTION:Predicted high tide 3.40 ft MLLW at 2:01 PM at NOAA tide stat
+ ion Rosedale Beach (Indian River\, Millsboro) (8558814). Predicted only:
+  no water level sensor here\, so the chance comes from the NOAA gauge at
+  Ocean City Inlet\, MD. Check the National Weather Service water level f
+ orecast for Ocean City Inlet\, MD before you go: https://water.noaa.gov/
+ gauges/ocim2 . Map flooding with the Sea Level Rise app for Catch the Ki
+ ng: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-de-ROSE-20271015@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271015T085300
+DTEND;TZID=America/New_York:20271015T105300
+SUMMARY:Amplified tide near Rosedale Beach (Indian River\, Millsboro) (31
+ % chance of flooding)
+DESCRIPTION:Predicted high tide 3.43 ft MLLW at 9:53 AM at NOAA tide stat
+ ion Rosedale Beach (Indian River\, Millsboro) (8558814). Predicted only:
+  no water level sensor here\, so the chance comes from the NOAA gauge at
+  Ocean City Inlet\, MD. Check the National Weather Service water level f
+ orecast for Ocean City Inlet\, MD before you go: https://water.noaa.gov/
+ gauges/ocim2 . Map flooding with the Sea Level Rise app for Catch the Ki
+ ng: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-de-ROSE-20271016@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271016T093100
+DTEND;TZID=America/New_York:20271016T113100
+SUMMARY:Amplified tide near Rosedale Beach (Indian River\, Millsboro) (37
+ % chance of flooding)
+DESCRIPTION:Predicted high tide 3.52 ft MLLW at 10:31 AM at NOAA tide sta
+ tion Rosedale Beach (Indian River\, Millsboro) (8558814). Predicted only
+ : no water level sensor here\, so the chance comes from the NOAA gauge a
+ t Ocean City Inlet\, MD. Check the National Weather Service water level 
+ forecast for Ocean City Inlet\, MD before you go: https://water.noaa.gov
+ /gauges/ocim2 . Map flooding with the Sea Level Rise app for Catch the K
+ ing: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-de-ROSE-20271017@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271017T101000
+DTEND;TZID=America/New_York:20271017T121000
+SUMMARY:Amplified tide near Rosedale Beach (Indian River\, Millsboro) (44
+ % chance of flooding)
+DESCRIPTION:Predicted high tide 3.56 ft MLLW at 11:10 AM at NOAA tide sta
+ tion Rosedale Beach (Indian River\, Millsboro) (8558814). Predicted only
+ : no water level sensor here\, so the chance comes from the NOAA gauge a
+ t Ocean City Inlet\, MD. Check the National Weather Service water level 
+ forecast for Ocean City Inlet\, MD before you go: https://water.noaa.gov
+ /gauges/ocim2 . Map flooding with the Sea Level Rise app for Catch the K
+ ing: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-de-ROSE-20271018@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271018T105100
+DTEND;TZID=America/New_York:20271018T125100
+SUMMARY:Amplified tide near Rosedale Beach (Indian River\, Millsboro) (46
+ % chance of flooding)
+DESCRIPTION:Predicted high tide 3.58 ft MLLW at 11:51 AM at NOAA tide sta
+ tion Rosedale Beach (Indian River\, Millsboro) (8558814). Predicted only
+ : no water level sensor here\, so the chance comes from the NOAA gauge a
+ t Ocean City Inlet\, MD. Check the National Weather Service water level 
+ forecast for Ocean City Inlet\, MD before you go: https://water.noaa.gov
+ /gauges/ocim2 . Map flooding with the Sea Level Rise app for Catch the K
+ ing: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-de-ROSE-20271019@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271019T113800
+DTEND;TZID=America/New_York:20271019T133800
+SUMMARY:Amplified tide near Rosedale Beach (Indian River\, Millsboro) (43
+ % chance of flooding)
+DESCRIPTION:Predicted high tide 3.56 ft MLLW at 12:38 PM at NOAA tide sta
+ tion Rosedale Beach (Indian River\, Millsboro) (8558814). Predicted only
+ : no water level sensor here\, so the chance comes from the NOAA gauge a
+ t Ocean City Inlet\, MD. Check the National Weather Service water level 
+ forecast for Ocean City Inlet\, MD before you go: https://water.noaa.gov
+ /gauges/ocim2 . Map flooding with the Sea Level Rise app for Catch the K
+ ing: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-de-ROSE-20271020@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271020T123200
+DTEND;TZID=America/New_York:20271020T143200
+SUMMARY:Amplified tide near Rosedale Beach (Indian River\, Millsboro) (37
+ % chance of flooding)
+DESCRIPTION:Predicted high tide 3.50 ft MLLW at 1:32 PM at NOAA tide stat
+ ion Rosedale Beach (Indian River\, Millsboro) (8558814). Predicted only:
+  no water level sensor here\, so the chance comes from the NOAA gauge at
+  Ocean City Inlet\, MD. Check the National Weather Service water level f
+ orecast for Ocean City Inlet\, MD before you go: https://water.noaa.gov/
+ gauges/ocim2 . Map flooding with the Sea Level Rise app for Catch the Ki
+ ng: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-de-ROSE-20271021@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271021T133300
+DTEND;TZID=America/New_York:20271021T153300
+SUMMARY:Amplified tide near Rosedale Beach (Indian River\, Millsboro) (32
+ % chance of flooding)
+DESCRIPTION:Predicted high tide 3.44 ft MLLW at 2:33 PM at NOAA tide stat
+ ion Rosedale Beach (Indian River\, Millsboro) (8558814). Predicted only:
+  no water level sensor here\, so the chance comes from the NOAA gauge at
+  Ocean City Inlet\, MD. Check the National Weather Service water level f
+ orecast for Ocean City Inlet\, MD before you go: https://water.noaa.gov/
+ gauges/ocim2 . Map flooding with the Sea Level Rise app for Catch the Ki
+ ng: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-de-ROSE-20271027@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271027T070000
+DTEND;TZID=America/New_York:20271027T090000
+SUMMARY:Amplified tide near Rosedale Beach (Indian River\, Millsboro) (36
+ % chance of flooding)
+DESCRIPTION:Predicted high tide 3.49 ft MLLW at 8:00 AM at NOAA tide stat
+ ion Rosedale Beach (Indian River\, Millsboro) (8558814). Predicted only:
+  no water level sensor here\, so the chance comes from the NOAA gauge at
+  Ocean City Inlet\, MD. Check the National Weather Service water level f
+ orecast for Ocean City Inlet\, MD before you go: https://water.noaa.gov/
+ gauges/ocim2 . Map flooding with the Sea Level Rise app for Catch the Ki
+ ng: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-de-ROSE-20271028@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271028T074900
+DTEND;TZID=America/New_York:20271028T094900
+SUMMARY:Amplified tide near Rosedale Beach (Indian River\, Millsboro) (52
+ % chance of flooding)
+DESCRIPTION:Predicted high tide 3.64 ft MLLW at 8:49 AM at NOAA tide stat
+ ion Rosedale Beach (Indian River\, Millsboro) (8558814). Predicted only:
+  no water level sensor here\, so the chance comes from the NOAA gauge at
+  Ocean City Inlet\, MD. Check the National Weather Service water level f
+ orecast for Ocean City Inlet\, MD before you go: https://water.noaa.gov/
+ gauges/ocim2 . Map flooding with the Sea Level Rise app for Catch the Ki
+ ng: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-de-ROSE-20271029@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271029T083700
+DTEND;TZID=America/New_York:20271029T103700
+SUMMARY:King tide near Rosedale Beach (Indian River\, Millsboro) (59% cha
+ nce of flooding)
+DESCRIPTION:Predicted high tide 3.70 ft MLLW at 9:37 AM at NOAA tide stat
+ ion Rosedale Beach (Indian River\, Millsboro) (8558814). Predicted only:
+  no water level sensor here\, so the chance comes from the NOAA gauge at
+  Ocean City Inlet\, MD. Check the National Weather Service water level f
+ orecast for Ocean City Inlet\, MD before you go: https://water.noaa.gov/
+ gauges/ocim2 . Map flooding with the Sea Level Rise app for Catch the Ki
+ ng: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-de-ROSE-20271030@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271030T092300
+DTEND;TZID=America/New_York:20271030T112300
+SUMMARY:King tide near Rosedale Beach (Indian River\, Millsboro) (59% cha
+ nce of flooding)
+DESCRIPTION:Predicted high tide 3.70 ft MLLW at 10:23 AM at NOAA tide sta
+ tion Rosedale Beach (Indian River\, Millsboro) (8558814). Predicted only
+ : no water level sensor here\, so the chance comes from the NOAA gauge a
+ t Ocean City Inlet\, MD. Check the National Weather Service water level 
+ forecast for Ocean City Inlet\, MD before you go: https://water.noaa.gov
+ /gauges/ocim2 . Map flooding with the Sea Level Rise app for Catch the K
+ ing: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-de-ROSE-20271031@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271031T100800
+DTEND;TZID=America/New_York:20271031T120800
+SUMMARY:Amplified tide near Rosedale Beach (Indian River\, Millsboro) (51
+ % chance of flooding)
+DESCRIPTION:Predicted high tide 3.63 ft MLLW at 11:08 AM at NOAA tide sta
+ tion Rosedale Beach (Indian River\, Millsboro) (8558814). Predicted only
+ : no water level sensor here\, so the chance comes from the NOAA gauge a
+ t Ocean City Inlet\, MD. Check the National Weather Service water level 
+ forecast for Ocean City Inlet\, MD before you go: https://water.noaa.gov
+ /gauges/ocim2 . Map flooding with the Sea Level Rise app for Catch the K
+ ing: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-de-ROSE-20271101@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271101T105300
+DTEND;TZID=America/New_York:20271101T125300
+SUMMARY:Amplified tide near Rosedale Beach (Indian River\, Millsboro) (37
+ % chance of flooding)
+DESCRIPTION:Predicted high tide 3.51 ft MLLW at 11:53 AM at NOAA tide sta
+ tion Rosedale Beach (Indian River\, Millsboro) (8558814). Predicted only
+ : no water level sensor here\, so the chance comes from the NOAA gauge a
+ t Ocean City Inlet\, MD. Check the National Weather Service water level 
+ forecast for Ocean City Inlet\, MD before you go: https://water.noaa.gov
+ /gauges/ocim2 . Map flooding with the Sea Level Rise app for Catch the K
+ ing: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-de-ROSE-20271114@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271114T080700
+DTEND;TZID=America/New_York:20271114T100700
+SUMMARY:Amplified tide near Rosedale Beach (Indian River\, Millsboro) (34
+ % chance of flooding)
+DESCRIPTION:Predicted high tide 3.48 ft MLLW at 9:07 AM at NOAA tide stat
+ ion Rosedale Beach (Indian River\, Millsboro) (8558814). Predicted only:
+  no water level sensor here\, so the chance comes from the NOAA gauge at
+  Ocean City Inlet\, MD. Check the National Weather Service water level f
+ orecast for Ocean City Inlet\, MD before you go: https://water.noaa.gov/
+ gauges/ocim2 . Map flooding with the Sea Level Rise app for Catch the Ki
+ ng: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-de-ROSE-20271115@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271115T085100
+DTEND;TZID=America/New_York:20271115T105100
+SUMMARY:Amplified tide near Rosedale Beach (Indian River\, Millsboro) (39
+ % chance of flooding)
+DESCRIPTION:Predicted high tide 3.52 ft MLLW at 9:51 AM at NOAA tide stat
+ ion Rosedale Beach (Indian River\, Millsboro) (8558814). Predicted only:
+  no water level sensor here\, so the chance comes from the NOAA gauge at
+  Ocean City Inlet\, MD. Check the National Weather Service water level f
+ orecast for Ocean City Inlet\, MD before you go: https://water.noaa.gov/
+ gauges/ocim2 . Map flooding with the Sea Level Rise app for Catch the Ki
+ ng: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-de-ROSE-20271116@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271116T093700
+DTEND;TZID=America/New_York:20271116T113700
+SUMMARY:Amplified tide near Rosedale Beach (Indian River\, Millsboro) (39
+ % chance of flooding)
+DESCRIPTION:Predicted high tide 3.52 ft MLLW at 10:37 AM at NOAA tide sta
+ tion Rosedale Beach (Indian River\, Millsboro) (8558814). Predicted only
+ : no water level sensor here\, so the chance comes from the NOAA gauge a
+ t Ocean City Inlet\, MD. Check the National Weather Service water level 
+ forecast for Ocean City Inlet\, MD before you go: https://water.noaa.gov
+ /gauges/ocim2 . Map flooding with the Sea Level Rise app for Catch the K
+ ing: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-de-ROSE-20271117@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271117T102700
+DTEND;TZID=America/New_York:20271117T122700
+SUMMARY:Amplified tide near Rosedale Beach (Indian River\, Millsboro) (33
+ % chance of flooding)
+DESCRIPTION:Predicted high tide 3.47 ft MLLW at 11:27 AM at NOAA tide sta
+ tion Rosedale Beach (Indian River\, Millsboro) (8558814). Predicted only
+ : no water level sensor here\, so the chance comes from the NOAA gauge a
+ t Ocean City Inlet\, MD. Check the National Weather Service water level 
+ forecast for Ocean City Inlet\, MD before you go: https://water.noaa.gov
+ /gauges/ocim2 . Map flooding with the Sea Level Rise app for Catch the K
+ ing: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-de-ROSE-20271127@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271127T071600
+DTEND;TZID=America/New_York:20271127T091600
+SUMMARY:Amplified tide near Rosedale Beach (Indian River\, Millsboro) (29
+ % chance of flooding)
+DESCRIPTION:Predicted high tide 3.41 ft MLLW at 8:16 AM at NOAA tide stat
+ ion Rosedale Beach (Indian River\, Millsboro) (8558814). Predicted only:
+  no water level sensor here\, so the chance comes from the NOAA gauge at
+  Ocean City Inlet\, MD. Check the National Weather Service water level f
+ orecast for Ocean City Inlet\, MD before you go: https://water.noaa.gov/
+ gauges/ocim2 . Map flooding with the Sea Level Rise app for Catch the Ki
+ ng: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-de-ROSE-20271213@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271213T074700
+DTEND;TZID=America/New_York:20271213T094700
+SUMMARY:Highest tides of the month near Rosedale Beach (Indian River\, Mi
+ llsboro) (20% chance of flooding)
+DESCRIPTION:Predicted high tide 3.30 ft MLLW at 8:47 AM at NOAA tide stat
+ ion Rosedale Beach (Indian River\, Millsboro) (8558814). Predicted only:
+  no water level sensor here\, so the chance comes from the NOAA gauge at
+  Ocean City Inlet\, MD. Check the National Weather Service water level f
+ orecast for Ocean City Inlet\, MD before you go: https://water.noaa.gov/
+ gauges/ocim2 . Map flooding with the Sea Level Rise app for Catch the Ki
+ ng: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-de-ROSE-20271214@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271214T083500
+DTEND;TZID=America/New_York:20271214T103500
+SUMMARY:Highest tides of the month near Rosedale Beach (Indian River\, Mi
+ llsboro) (23% chance of flooding)
+DESCRIPTION:Predicted high tide 3.35 ft MLLW at 9:35 AM at NOAA tide stat
+ ion Rosedale Beach (Indian River\, Millsboro) (8558814). Predicted only:
+  no water level sensor here\, so the chance comes from the NOAA gauge at
+  Ocean City Inlet\, MD. Check the National Weather Service water level f
+ orecast for Ocean City Inlet\, MD before you go: https://water.noaa.gov/
+ gauges/ocim2 . Map flooding with the Sea Level Rise app for Catch the Ki
+ ng: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-de-ROSE-20271215@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271215T092400
+DTEND;TZID=America/New_York:20271215T112400
+SUMMARY:Highest tides of the month near Rosedale Beach (Indian River\, Mi
+ llsboro) (23% chance of flooding)
+DESCRIPTION:Predicted high tide 3.35 ft MLLW at 10:24 AM at NOAA tide sta
+ tion Rosedale Beach (Indian River\, Millsboro) (8558814). Predicted only
+ : no water level sensor here\, so the chance comes from the NOAA gauge a
+ t Ocean City Inlet\, MD. Check the National Weather Service water level 
+ forecast for Ocean City Inlet\, MD before you go: https://water.noaa.gov
+ /gauges/ocim2 . Map flooding with the Sea Level Rise app for Catch the K
+ ing: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

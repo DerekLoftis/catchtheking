@@ -1,0 +1,1046 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//VIMS CCRM//Delaware Tidal Flooding Calendar 2027//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:2027 high tides (DE) - Slaughter Beach (Mispillion River)
+X-WR-TIMEZONE:America/New_York
+REFRESH-INTERVAL;VALUE=DURATION:P7D
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:ctk2027-de-MISP-20270121@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270121T063600
+DTEND;TZID=America/New_York:20270121T083600
+SUMMARY:Highest tides of the month near Slaughter Beach (Mispillion River
+ ) (25% chance of flooding)
+DESCRIPTION:Predicted high tide 5.61 ft MLLW at 7:36 AM at NOAA tide stat
+ ion Slaughter Beach (Mispillion River) (8556198). Predicted only: no wat
+ er level sensor here\, so the chance comes from the NOAA gauge at Lewes.
+  Check the National Weather Service water level forecast for Lewes befor
+ e you go: https://water.noaa.gov/gauges/lwsd1 . Map flooding with the Se
+ a Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-de-MISP-20270122@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270122T073100
+DTEND;TZID=America/New_York:20270122T093100
+SUMMARY:Amplified tide near Slaughter Beach (Mispillion River) (33% chanc
+ e of flooding)
+DESCRIPTION:Predicted high tide 5.76 ft MLLW at 8:31 AM at NOAA tide stat
+ ion Slaughter Beach (Mispillion River) (8556198). Predicted only: no wat
+ er level sensor here\, so the chance comes from the NOAA gauge at Lewes.
+  Check the National Weather Service water level forecast for Lewes befor
+ e you go: https://water.noaa.gov/gauges/lwsd1 . Map flooding with the Se
+ a Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-de-MISP-20270123@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270123T082300
+DTEND;TZID=America/New_York:20270123T102300
+SUMMARY:Amplified tide near Slaughter Beach (Mispillion River) (33% chanc
+ e of flooding)
+DESCRIPTION:Predicted high tide 5.76 ft MLLW at 9:23 AM at NOAA tide stat
+ ion Slaughter Beach (Mispillion River) (8556198). Predicted only: no wat
+ er level sensor here\, so the chance comes from the NOAA gauge at Lewes.
+  Check the National Weather Service water level forecast for Lewes befor
+ e you go: https://water.noaa.gov/gauges/lwsd1 . Map flooding with the Se
+ a Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-de-MISP-20270219@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270219T062400
+DTEND;TZID=America/New_York:20270219T082400
+SUMMARY:Highest tides of the month near Slaughter Beach (Mispillion River
+ ) (17% chance of flooding)
+DESCRIPTION:Predicted high tide 5.45 ft MLLW at 7:24 AM at NOAA tide stat
+ ion Slaughter Beach (Mispillion River) (8556198). Predicted only: no wat
+ er level sensor here\, so the chance comes from the NOAA gauge at Lewes.
+  Check the National Weather Service water level forecast for Lewes befor
+ e you go: https://water.noaa.gov/gauges/lwsd1 . Map flooding with the Se
+ a Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-de-MISP-20270220@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270220T071700
+DTEND;TZID=America/New_York:20270220T091700
+SUMMARY:Highest tides of the month near Slaughter Beach (Mispillion River
+ ) (21% chance of flooding)
+DESCRIPTION:Predicted high tide 5.56 ft MLLW at 8:17 AM at NOAA tide stat
+ ion Slaughter Beach (Mispillion River) (8556198). Predicted only: no wat
+ er level sensor here\, so the chance comes from the NOAA gauge at Lewes.
+  Check the National Weather Service water level forecast for Lewes befor
+ e you go: https://water.noaa.gov/gauges/lwsd1 . Map flooding with the Se
+ a Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-de-MISP-20270221@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270221T080600
+DTEND;TZID=America/New_York:20270221T100600
+SUMMARY:Highest tides of the month near Slaughter Beach (Mispillion River
+ ) (20% chance of flooding)
+DESCRIPTION:Predicted high tide 5.52 ft MLLW at 9:06 AM at NOAA tide stat
+ ion Slaughter Beach (Mispillion River) (8556198). Predicted only: no wat
+ er level sensor here\, so the chance comes from the NOAA gauge at Lewes.
+  Check the National Weather Service water level forecast for Lewes befor
+ e you go: https://water.noaa.gov/gauges/lwsd1 . Map flooding with the Se
+ a Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-de-MISP-20270322@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270322T210800
+DTEND;TZID=America/New_York:20270322T230800
+SUMMARY:Highest tides of the month near Slaughter Beach (Mispillion River
+ ) (16% chance of flooding)
+DESCRIPTION:Predicted high tide 5.44 ft MLLW at 10:08 PM at NOAA tide sta
+ tion Slaughter Beach (Mispillion River) (8556198). Predicted only: no wa
+ ter level sensor here\, so the chance comes from the NOAA gauge at Lewes
+ . Check the National Weather Service water level forecast for Lewes befo
+ re you go: https://water.noaa.gov/gauges/lwsd1 . Map flooding with the S
+ ea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-de-MISP-20270323@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270323T215100
+DTEND;TZID=America/New_York:20270323T235100
+SUMMARY:Highest tides of the month near Slaughter Beach (Mispillion River
+ ) (19% chance of flooding)
+DESCRIPTION:Predicted high tide 5.50 ft MLLW at 10:51 PM at NOAA tide sta
+ tion Slaughter Beach (Mispillion River) (8556198). Predicted only: no wa
+ ter level sensor here\, so the chance comes from the NOAA gauge at Lewes
+ . Check the National Weather Service water level forecast for Lewes befo
+ re you go: https://water.noaa.gov/gauges/lwsd1 . Map flooding with the S
+ ea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-de-MISP-20270324@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270324T223300
+DTEND;TZID=America/New_York:20270325T003300
+SUMMARY:Highest tides of the month near Slaughter Beach (Mispillion River
+ ) (16% chance of flooding)
+DESCRIPTION:Predicted high tide 5.42 ft MLLW at 11:33 PM at NOAA tide sta
+ tion Slaughter Beach (Mispillion River) (8556198). Predicted only: no wa
+ ter level sensor here\, so the chance comes from the NOAA gauge at Lewes
+ . Check the National Weather Service water level forecast for Lewes befo
+ re you go: https://water.noaa.gov/gauges/lwsd1 . Map flooding with the S
+ ea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-de-MISP-20270419@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270419T200100
+DTEND;TZID=America/New_York:20270419T220100
+SUMMARY:Highest tides of the month near Slaughter Beach (Mispillion River
+ ) (23% chance of flooding)
+DESCRIPTION:Predicted high tide 5.59 ft MLLW at 9:01 PM at NOAA tide stat
+ ion Slaughter Beach (Mispillion River) (8556198). Predicted only: no wat
+ er level sensor here\, so the chance comes from the NOAA gauge at Lewes.
+  Check the National Weather Service water level forecast for Lewes befor
+ e you go: https://water.noaa.gov/gauges/lwsd1 . Map flooding with the Se
+ a Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-de-MISP-20270420@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270420T204400
+DTEND;TZID=America/New_York:20270420T224400
+SUMMARY:Amplified tide near Slaughter Beach (Mispillion River) (30% chanc
+ e of flooding)
+DESCRIPTION:Predicted high tide 5.71 ft MLLW at 9:44 PM at NOAA tide stat
+ ion Slaughter Beach (Mispillion River) (8556198). Predicted only: no wat
+ er level sensor here\, so the chance comes from the NOAA gauge at Lewes.
+  Check the National Weather Service water level forecast for Lewes befor
+ e you go: https://water.noaa.gov/gauges/lwsd1 . Map flooding with the Se
+ a Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-de-MISP-20270421@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270421T212600
+DTEND;TZID=America/New_York:20270421T232600
+SUMMARY:Amplified tide near Slaughter Beach (Mispillion River) (30% chanc
+ e of flooding)
+DESCRIPTION:Predicted high tide 5.70 ft MLLW at 10:26 PM at NOAA tide sta
+ tion Slaughter Beach (Mispillion River) (8556198). Predicted only: no wa
+ ter level sensor here\, so the chance comes from the NOAA gauge at Lewes
+ . Check the National Weather Service water level forecast for Lewes befo
+ re you go: https://water.noaa.gov/gauges/lwsd1 . Map flooding with the S
+ ea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-de-MISP-20270506@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270506T205200
+DTEND;TZID=America/New_York:20270506T225200
+SUMMARY:Amplified tide near Slaughter Beach (Mispillion River) (39% chanc
+ e of flooding)
+DESCRIPTION:Predicted high tide 5.85 ft MLLW at 9:52 PM at NOAA tide stat
+ ion Slaughter Beach (Mispillion River) (8556198). Predicted only: no wat
+ er level sensor here\, so the chance comes from the NOAA gauge at Lewes.
+  Check the National Weather Service water level forecast for Lewes befor
+ e you go: https://water.noaa.gov/gauges/lwsd1 . Map flooding with the Se
+ a Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-de-MISP-20270507@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270507T213800
+DTEND;TZID=America/New_York:20270507T233800
+SUMMARY:Amplified tide near Slaughter Beach (Mispillion River) (48% chanc
+ e of flooding)
+DESCRIPTION:Predicted high tide 5.96 ft MLLW at 10:38 PM at NOAA tide sta
+ tion Slaughter Beach (Mispillion River) (8556198). Predicted only: no wa
+ ter level sensor here\, so the chance comes from the NOAA gauge at Lewes
+ . Check the National Weather Service water level forecast for Lewes befo
+ re you go: https://water.noaa.gov/gauges/lwsd1 . Map flooding with the S
+ ea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-de-MISP-20270508@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270508T222600
+DTEND;TZID=America/New_York:20270509T002600
+SUMMARY:Amplified tide near Slaughter Beach (Mispillion River) (47% chanc
+ e of flooding)
+DESCRIPTION:Predicted high tide 5.95 ft MLLW at 11:26 PM at NOAA tide sta
+ tion Slaughter Beach (Mispillion River) (8556198). Predicted only: no wa
+ ter level sensor here\, so the chance comes from the NOAA gauge at Lewes
+ . Check the National Weather Service water level forecast for Lewes befo
+ re you go: https://water.noaa.gov/gauges/lwsd1 . Map flooding with the S
+ ea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-de-MISP-20270510@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270509T231900
+DTEND;TZID=America/New_York:20270510T011900
+SUMMARY:Amplified tide near Slaughter Beach (Mispillion River) (38% chanc
+ e of flooding)
+DESCRIPTION:Predicted high tide 5.83 ft MLLW at 12:19 AM at NOAA tide sta
+ tion Slaughter Beach (Mispillion River) (8556198). Predicted only: no wa
+ ter level sensor here\, so the chance comes from the NOAA gauge at Lewes
+ . Check the National Weather Service water level forecast for Lewes befo
+ re you go: https://water.noaa.gov/gauges/lwsd1 . Map flooding with the S
+ ea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-de-MISP-20270603@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270603T194100
+DTEND;TZID=America/New_York:20270603T214100
+SUMMARY:Amplified tide near Slaughter Beach (Mispillion River) (41% chanc
+ e of flooding)
+DESCRIPTION:Predicted high tide 5.87 ft MLLW at 8:41 PM at NOAA tide stat
+ ion Slaughter Beach (Mispillion River) (8556198). Predicted only: no wat
+ er level sensor here\, so the chance comes from the NOAA gauge at Lewes.
+  Check the National Weather Service water level forecast for Lewes befor
+ e you go: https://water.noaa.gov/gauges/lwsd1 . Map flooding with the Se
+ a Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-de-MISP-20270604@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270604T203100
+DTEND;TZID=America/New_York:20270604T223100
+SUMMARY:King tide near Slaughter Beach (Mispillion River) (60% chance of 
+ flooding)
+DESCRIPTION:Predicted high tide 6.08 ft MLLW at 9:31 PM at NOAA tide stat
+ ion Slaughter Beach (Mispillion River) (8556198). Predicted only: no wat
+ er level sensor here\, so the chance comes from the NOAA gauge at Lewes.
+  Check the National Weather Service water level forecast for Lewes befor
+ e you go: https://water.noaa.gov/gauges/lwsd1 . Map flooding with the Se
+ a Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-de-MISP-20270605@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270605T212300
+DTEND;TZID=America/New_York:20270605T232300
+SUMMARY:King tide near Slaughter Beach (Mispillion River) (68% chance of 
+ flooding)
+DESCRIPTION:Predicted high tide 6.18 ft MLLW at 10:23 PM at NOAA tide sta
+ tion Slaughter Beach (Mispillion River) (8556198). Predicted only: no wa
+ ter level sensor here\, so the chance comes from the NOAA gauge at Lewes
+ . Check the National Weather Service water level forecast for Lewes befo
+ re you go: https://water.noaa.gov/gauges/lwsd1 . Map flooding with the S
+ ea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-de-MISP-20270606@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270606T221500
+DTEND;TZID=America/New_York:20270607T001500
+SUMMARY:King tide near Slaughter Beach (Mispillion River) (65% chance of 
+ flooding)
+DESCRIPTION:Predicted high tide 6.16 ft MLLW at 11:15 PM at NOAA tide sta
+ tion Slaughter Beach (Mispillion River) (8556198). Predicted only: no wa
+ ter level sensor here\, so the chance comes from the NOAA gauge at Lewes
+ . Check the National Weather Service water level forecast for Lewes befo
+ re you go: https://water.noaa.gov/gauges/lwsd1 . Map flooding with the S
+ ea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-de-MISP-20270608@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270607T230900
+DTEND;TZID=America/New_York:20270608T010900
+SUMMARY:King tide near Slaughter Beach (Mispillion River) (53% chance of 
+ flooding)
+DESCRIPTION:Predicted high tide 6.00 ft MLLW at 12:09 AM at NOAA tide sta
+ tion Slaughter Beach (Mispillion River) (8556198). Predicted only: no wa
+ ter level sensor here\, so the chance comes from the NOAA gauge at Lewes
+ . Check the National Weather Service water level forecast for Lewes befo
+ re you go: https://water.noaa.gov/gauges/lwsd1 . Map flooding with the S
+ ea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-de-MISP-20270609@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270609T000500
+DTEND;TZID=America/New_York:20270609T020500
+SUMMARY:Amplified tide near Slaughter Beach (Mispillion River) (33% chanc
+ e of flooding)
+DESCRIPTION:Predicted high tide 5.75 ft MLLW at 1:05 AM at NOAA tide stat
+ ion Slaughter Beach (Mispillion River) (8556198). Predicted only: no wat
+ er level sensor here\, so the chance comes from the NOAA gauge at Lewes.
+  Check the National Weather Service water level forecast for Lewes befor
+ e you go: https://water.noaa.gov/gauges/lwsd1 . Map flooding with the Se
+ a Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-de-MISP-20270702@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270702T192000
+DTEND;TZID=America/New_York:20270702T212000
+SUMMARY:Amplified tide near Slaughter Beach (Mispillion River) (50% chanc
+ e of flooding)
+DESCRIPTION:Predicted high tide 5.98 ft MLLW at 8:20 PM at NOAA tide stat
+ ion Slaughter Beach (Mispillion River) (8556198). Predicted only: no wat
+ er level sensor here\, so the chance comes from the NOAA gauge at Lewes.
+  Check the National Weather Service water level forecast for Lewes befor
+ e you go: https://water.noaa.gov/gauges/lwsd1 . Map flooding with the Se
+ a Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-de-MISP-20270703@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270703T201500
+DTEND;TZID=America/New_York:20270703T221500
+SUMMARY:King tide near Slaughter Beach (Mispillion River) (68% chance of 
+ flooding)
+DESCRIPTION:Predicted high tide 6.19 ft MLLW at 9:15 PM at NOAA tide stat
+ ion Slaughter Beach (Mispillion River) (8556198). Predicted only: no wat
+ er level sensor here\, so the chance comes from the NOAA gauge at Lewes.
+  Check the National Weather Service water level forecast for Lewes befor
+ e you go: https://water.noaa.gov/gauges/lwsd1 . Map flooding with the Se
+ a Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-de-MISP-20270704@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270704T210900
+DTEND;TZID=America/New_York:20270704T230900
+SUMMARY:King tide near Slaughter Beach (Mispillion River) (74% chance of 
+ flooding)
+DESCRIPTION:Predicted high tide 6.29 ft MLLW at 10:09 PM at NOAA tide sta
+ tion Slaughter Beach (Mispillion River) (8556198). Predicted only: no wa
+ ter level sensor here\, so the chance comes from the NOAA gauge at Lewes
+ . Check the National Weather Service water level forecast for Lewes befo
+ re you go: https://water.noaa.gov/gauges/lwsd1 . Map flooding with the S
+ ea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-de-MISP-20270705@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270705T220200
+DTEND;TZID=America/New_York:20270706T000200
+SUMMARY:King tide near Slaughter Beach (Mispillion River) (72% chance of 
+ flooding)
+DESCRIPTION:Predicted high tide 6.24 ft MLLW at 11:02 PM at NOAA tide sta
+ tion Slaughter Beach (Mispillion River) (8556198). Predicted only: no wa
+ ter level sensor here\, so the chance comes from the NOAA gauge at Lewes
+ . Check the National Weather Service water level forecast for Lewes befo
+ re you go: https://water.noaa.gov/gauges/lwsd1 . Map flooding with the S
+ ea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-de-MISP-20270706@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270706T225500
+DTEND;TZID=America/New_York:20270707T005500
+SUMMARY:King tide near Slaughter Beach (Mispillion River) (56% chance of 
+ flooding)
+DESCRIPTION:Predicted high tide 6.05 ft MLLW at 11:55 PM at NOAA tide sta
+ tion Slaughter Beach (Mispillion River) (8556198). Predicted only: no wa
+ ter level sensor here\, so the chance comes from the NOAA gauge at Lewes
+ . Check the National Weather Service water level forecast for Lewes befo
+ re you go: https://water.noaa.gov/gauges/lwsd1 . Map flooding with the S
+ ea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-de-MISP-20270708@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270707T234900
+DTEND;TZID=America/New_York:20270708T014900
+SUMMARY:Amplified tide near Slaughter Beach (Mispillion River) (31% chanc
+ e of flooding)
+DESCRIPTION:Predicted high tide 5.73 ft MLLW at 12:49 AM at NOAA tide sta
+ tion Slaughter Beach (Mispillion River) (8556198). Predicted only: no wa
+ ter level sensor here\, so the chance comes from the NOAA gauge at Lewes
+ . Check the National Weather Service water level forecast for Lewes befo
+ re you go: https://water.noaa.gov/gauges/lwsd1 . Map flooding with the S
+ ea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-de-MISP-20270730@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270730T180500
+DTEND;TZID=America/New_York:20270730T200500
+SUMMARY:Amplified tide near Slaughter Beach (Mispillion River) (35% chanc
+ e of flooding)
+DESCRIPTION:Predicted high tide 5.79 ft MLLW at 7:05 PM at NOAA tide stat
+ ion Slaughter Beach (Mispillion River) (8556198). Predicted only: no wat
+ er level sensor here\, so the chance comes from the NOAA gauge at Lewes.
+  Check the National Weather Service water level forecast for Lewes befor
+ e you go: https://water.noaa.gov/gauges/lwsd1 . Map flooding with the Se
+ a Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-de-MISP-20270731@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270731T190300
+DTEND;TZID=America/New_York:20270731T210300
+SUMMARY:King tide near Slaughter Beach (Mispillion River) (57% chance of 
+ flooding)
+DESCRIPTION:Predicted high tide 6.06 ft MLLW at 8:03 PM at NOAA tide stat
+ ion Slaughter Beach (Mispillion River) (8556198). Predicted only: no wat
+ er level sensor here\, so the chance comes from the NOAA gauge at Lewes.
+  Check the National Weather Service water level forecast for Lewes befor
+ e you go: https://water.noaa.gov/gauges/lwsd1 . Map flooding with the Se
+ a Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-de-MISP-20270801@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270801T200000
+DTEND;TZID=America/New_York:20270801T220000
+SUMMARY:King tide near Slaughter Beach (Mispillion River) (72% chance of 
+ flooding)
+DESCRIPTION:Predicted high tide 6.25 ft MLLW at 9:00 PM at NOAA tide stat
+ ion Slaughter Beach (Mispillion River) (8556198). Predicted only: no wat
+ er level sensor here\, so the chance comes from the NOAA gauge at Lewes.
+  Check the National Weather Service water level forecast for Lewes befor
+ e you go: https://water.noaa.gov/gauges/lwsd1 . Map flooding with the Se
+ a Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-de-MISP-20270802@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270802T205400
+DTEND;TZID=America/New_York:20270802T225400
+SUMMARY:King tide near Slaughter Beach (Mispillion River) (76% chance of 
+ flooding)
+DESCRIPTION:Predicted high tide 6.31 ft MLLW at 9:54 PM at NOAA tide stat
+ ion Slaughter Beach (Mispillion River) (8556198). Predicted only: no wat
+ er level sensor here\, so the chance comes from the NOAA gauge at Lewes.
+  Check the National Weather Service water level forecast for Lewes befor
+ e you go: https://water.noaa.gov/gauges/lwsd1 . Map flooding with the Se
+ a Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-de-MISP-20270803@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270803T214600
+DTEND;TZID=America/New_York:20270803T234600
+SUMMARY:King tide near Slaughter Beach (Mispillion River) (70% chance of 
+ flooding)
+DESCRIPTION:Predicted high tide 6.22 ft MLLW at 10:46 PM at NOAA tide sta
+ tion Slaughter Beach (Mispillion River) (8556198). Predicted only: no wa
+ ter level sensor here\, so the chance comes from the NOAA gauge at Lewes
+ . Check the National Weather Service water level forecast for Lewes befo
+ re you go: https://water.noaa.gov/gauges/lwsd1 . Map flooding with the S
+ ea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-de-MISP-20270804@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270804T223600
+DTEND;TZID=America/New_York:20270805T003600
+SUMMARY:Amplified tide near Slaughter Beach (Mispillion River) (49% chanc
+ e of flooding)
+DESCRIPTION:Predicted high tide 5.97 ft MLLW at 11:36 PM at NOAA tide sta
+ tion Slaughter Beach (Mispillion River) (8556198). Predicted only: no wa
+ ter level sensor here\, so the chance comes from the NOAA gauge at Lewes
+ . Check the National Weather Service water level forecast for Lewes befo
+ re you go: https://water.noaa.gov/gauges/lwsd1 . Map flooding with the S
+ ea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-de-MISP-20270828@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270828T175000
+DTEND;TZID=America/New_York:20270828T195000
+SUMMARY:Amplified tide near Slaughter Beach (Mispillion River) (39% chanc
+ e of flooding)
+DESCRIPTION:Predicted high tide 5.84 ft MLLW at 6:50 PM at NOAA tide stat
+ ion Slaughter Beach (Mispillion River) (8556198). Predicted only: no wat
+ er level sensor here\, so the chance comes from the NOAA gauge at Lewes.
+  Check the National Weather Service water level forecast for Lewes befor
+ e you go: https://water.noaa.gov/gauges/lwsd1 . Map flooding with the Se
+ a Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-de-MISP-20270829@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270829T184800
+DTEND;TZID=America/New_York:20270829T204800
+SUMMARY:King tide near Slaughter Beach (Mispillion River) (57% chance of 
+ flooding)
+DESCRIPTION:Predicted high tide 6.05 ft MLLW at 7:48 PM at NOAA tide stat
+ ion Slaughter Beach (Mispillion River) (8556198). Predicted only: no wat
+ er level sensor here\, so the chance comes from the NOAA gauge at Lewes.
+  Check the National Weather Service water level forecast for Lewes befor
+ e you go: https://water.noaa.gov/gauges/lwsd1 . Map flooding with the Se
+ a Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-de-MISP-20270830@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270830T194400
+DTEND;TZID=America/New_York:20270830T214400
+SUMMARY:King tide near Slaughter Beach (Mispillion River) (67% chance of 
+ flooding)
+DESCRIPTION:Predicted high tide 6.18 ft MLLW at 8:44 PM at NOAA tide stat
+ ion Slaughter Beach (Mispillion River) (8556198). Predicted only: no wat
+ er level sensor here\, so the chance comes from the NOAA gauge at Lewes.
+  Check the National Weather Service water level forecast for Lewes befor
+ e you go: https://water.noaa.gov/gauges/lwsd1 . Map flooding with the Se
+ a Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-de-MISP-20270831@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270831T203600
+DTEND;TZID=America/New_York:20270831T223600
+SUMMARY:King tide near Slaughter Beach (Mispillion River) (67% chance of 
+ flooding)
+DESCRIPTION:Predicted high tide 6.17 ft MLLW at 9:36 PM at NOAA tide stat
+ ion Slaughter Beach (Mispillion River) (8556198). Predicted only: no wat
+ er level sensor here\, so the chance comes from the NOAA gauge at Lewes.
+  Check the National Weather Service water level forecast for Lewes befor
+ e you go: https://water.noaa.gov/gauges/lwsd1 . Map flooding with the Se
+ a Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-de-MISP-20270901@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270901T212500
+DTEND;TZID=America/New_York:20270901T232500
+SUMMARY:King tide near Slaughter Beach (Mispillion River) (54% chance of 
+ flooding)
+DESCRIPTION:Predicted high tide 6.02 ft MLLW at 10:25 PM at NOAA tide sta
+ tion Slaughter Beach (Mispillion River) (8556198). Predicted only: no wa
+ ter level sensor here\, so the chance comes from the NOAA gauge at Lewes
+ . Check the National Weather Service water level forecast for Lewes befo
+ re you go: https://water.noaa.gov/gauges/lwsd1 . Map flooding with the S
+ ea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-de-MISP-20270902@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270902T095100
+DTEND;TZID=America/New_York:20270902T115100
+SUMMARY:Amplified tide near Slaughter Beach (Mispillion River) (43% chanc
+ e of flooding)
+DESCRIPTION:Predicted high tide 5.90 ft MLLW at 10:51 AM at NOAA tide sta
+ tion Slaughter Beach (Mispillion River) (8556198). Predicted only: no wa
+ ter level sensor here\, so the chance comes from the NOAA gauge at Lewes
+ . Check the National Weather Service water level forecast for Lewes befo
+ re you go: https://water.noaa.gov/gauges/lwsd1 . Map flooding with the S
+ ea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-de-MISP-20270903@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270903T104000
+DTEND;TZID=America/New_York:20270903T124000
+SUMMARY:Amplified tide near Slaughter Beach (Mispillion River) (48% chanc
+ e of flooding)
+DESCRIPTION:Predicted high tide 5.95 ft MLLW at 11:40 AM at NOAA tide sta
+ tion Slaughter Beach (Mispillion River) (8556198). Predicted only: no wa
+ ter level sensor here\, so the chance comes from the NOAA gauge at Lewes
+ . Check the National Weather Service water level forecast for Lewes befo
+ re you go: https://water.noaa.gov/gauges/lwsd1 . Map flooding with the S
+ ea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-de-MISP-20270904@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270904T112900
+DTEND;TZID=America/New_York:20270904T132900
+SUMMARY:Amplified tide near Slaughter Beach (Mispillion River) (41% chanc
+ e of flooding)
+DESCRIPTION:Predicted high tide 5.87 ft MLLW at 12:29 PM at NOAA tide sta
+ tion Slaughter Beach (Mispillion River) (8556198). Predicted only: no wa
+ ter level sensor here\, so the chance comes from the NOAA gauge at Lewes
+ . Check the National Weather Service water level forecast for Lewes befo
+ re you go: https://water.noaa.gov/gauges/lwsd1 . Map flooding with the S
+ ea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-de-MISP-20270926@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270926T173500
+DTEND;TZID=America/New_York:20270926T193500
+SUMMARY:Amplified tide near Slaughter Beach (Mispillion River) (30% chanc
+ e of flooding)
+DESCRIPTION:Predicted high tide 5.71 ft MLLW at 6:35 PM at NOAA tide stat
+ ion Slaughter Beach (Mispillion River) (8556198). Predicted only: no wat
+ er level sensor here\, so the chance comes from the NOAA gauge at Lewes.
+  Check the National Weather Service water level forecast for Lewes befor
+ e you go: https://water.noaa.gov/gauges/lwsd1 . Map flooding with the Se
+ a Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-de-MISP-20270927@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270927T183200
+DTEND;TZID=America/New_York:20270927T203200
+SUMMARY:Amplified tide near Slaughter Beach (Mispillion River) (38% chanc
+ e of flooding)
+DESCRIPTION:Predicted high tide 5.83 ft MLLW at 7:32 PM at NOAA tide stat
+ ion Slaughter Beach (Mispillion River) (8556198). Predicted only: no wat
+ er level sensor here\, so the chance comes from the NOAA gauge at Lewes.
+  Check the National Weather Service water level forecast for Lewes befor
+ e you go: https://water.noaa.gov/gauges/lwsd1 . Map flooding with the Se
+ a Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-de-MISP-20270928@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270928T192500
+DTEND;TZID=America/New_York:20270928T212500
+SUMMARY:Amplified tide near Slaughter Beach (Mispillion River) (40% chanc
+ e of flooding)
+DESCRIPTION:Predicted high tide 5.85 ft MLLW at 8:25 PM at NOAA tide stat
+ ion Slaughter Beach (Mispillion River) (8556198). Predicted only: no wat
+ er level sensor here\, so the chance comes from the NOAA gauge at Lewes.
+  Check the National Weather Service water level forecast for Lewes befor
+ e you go: https://water.noaa.gov/gauges/lwsd1 . Map flooding with the Se
+ a Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-de-MISP-20270929@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270929T075200
+DTEND;TZID=America/New_York:20270929T095200
+SUMMARY:Amplified tide near Slaughter Beach (Mispillion River) (40% chanc
+ e of flooding)
+DESCRIPTION:Predicted high tide 5.85 ft MLLW at 8:52 AM at NOAA tide stat
+ ion Slaughter Beach (Mispillion River) (8556198). Predicted only: no wat
+ er level sensor here\, so the chance comes from the NOAA gauge at Lewes.
+  Check the National Weather Service water level forecast for Lewes befor
+ e you go: https://water.noaa.gov/gauges/lwsd1 . Map flooding with the Se
+ a Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-de-MISP-20270930@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270930T084000
+DTEND;TZID=America/New_York:20270930T104000
+SUMMARY:King tide near Slaughter Beach (Mispillion River) (62% chance of 
+ flooding)
+DESCRIPTION:Predicted high tide 6.11 ft MLLW at 9:40 AM at NOAA tide stat
+ ion Slaughter Beach (Mispillion River) (8556198). Predicted only: no wat
+ er level sensor here\, so the chance comes from the NOAA gauge at Lewes.
+  Check the National Weather Service water level forecast for Lewes befor
+ e you go: https://water.noaa.gov/gauges/lwsd1 . Map flooding with the Se
+ a Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-de-MISP-20271001@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271001T092600
+DTEND;TZID=America/New_York:20271001T112600
+SUMMARY:King tide near Slaughter Beach (Mispillion River) (70% chance of 
+ flooding)
+DESCRIPTION:Predicted high tide 6.22 ft MLLW at 10:26 AM at NOAA tide sta
+ tion Slaughter Beach (Mispillion River) (8556198). Predicted only: no wa
+ ter level sensor here\, so the chance comes from the NOAA gauge at Lewes
+ . Check the National Weather Service water level forecast for Lewes befo
+ re you go: https://water.noaa.gov/gauges/lwsd1 . Map flooding with the S
+ ea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-de-MISP-20271002@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271002T101200
+DTEND;TZID=America/New_York:20271002T121200
+SUMMARY:King tide near Slaughter Beach (Mispillion River) (67% chance of 
+ flooding)
+DESCRIPTION:Predicted high tide 6.17 ft MLLW at 11:12 AM at NOAA tide sta
+ tion Slaughter Beach (Mispillion River) (8556198). Predicted only: no wa
+ ter level sensor here\, so the chance comes from the NOAA gauge at Lewes
+ . Check the National Weather Service water level forecast for Lewes befo
+ re you go: https://water.noaa.gov/gauges/lwsd1 . Map flooding with the S
+ ea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-de-MISP-20271003@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271003T105800
+DTEND;TZID=America/New_York:20271003T125800
+SUMMARY:Amplified tide near Slaughter Beach (Mispillion River) (51% chanc
+ e of flooding)
+DESCRIPTION:Predicted high tide 5.99 ft MLLW at 11:58 AM at NOAA tide sta
+ tion Slaughter Beach (Mispillion River) (8556198). Predicted only: no wa
+ ter level sensor here\, so the chance comes from the NOAA gauge at Lewes
+ . Check the National Weather Service water level forecast for Lewes befo
+ re you go: https://water.noaa.gov/gauges/lwsd1 . Map flooding with the S
+ ea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-de-MISP-20271004@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271004T114600
+DTEND;TZID=America/New_York:20271004T134600
+SUMMARY:Amplified tide near Slaughter Beach (Mispillion River) (31% chanc
+ e of flooding)
+DESCRIPTION:Predicted high tide 5.72 ft MLLW at 12:46 PM at NOAA tide sta
+ tion Slaughter Beach (Mispillion River) (8556198). Predicted only: no wa
+ ter level sensor here\, so the chance comes from the NOAA gauge at Lewes
+ . Check the National Weather Service water level forecast for Lewes befo
+ re you go: https://water.noaa.gov/gauges/lwsd1 . Map flooding with the S
+ ea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-de-MISP-20271017@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271017T093600
+DTEND;TZID=America/New_York:20271017T113600
+SUMMARY:Amplified tide near Slaughter Beach (Mispillion River) (36% chanc
+ e of flooding)
+DESCRIPTION:Predicted high tide 5.80 ft MLLW at 10:36 AM at NOAA tide sta
+ tion Slaughter Beach (Mispillion River) (8556198). Predicted only: no wa
+ ter level sensor here\, so the chance comes from the NOAA gauge at Lewes
+ . Check the National Weather Service water level forecast for Lewes befo
+ re you go: https://water.noaa.gov/gauges/lwsd1 . Map flooding with the S
+ ea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-de-MISP-20271018@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271018T101800
+DTEND;TZID=America/New_York:20271018T121800
+SUMMARY:Amplified tide near Slaughter Beach (Mispillion River) (38% chanc
+ e of flooding)
+DESCRIPTION:Predicted high tide 5.82 ft MLLW at 11:18 AM at NOAA tide sta
+ tion Slaughter Beach (Mispillion River) (8556198). Predicted only: no wa
+ ter level sensor here\, so the chance comes from the NOAA gauge at Lewes
+ . Check the National Weather Service water level forecast for Lewes befo
+ re you go: https://water.noaa.gov/gauges/lwsd1 . Map flooding with the S
+ ea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-de-MISP-20271019@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271019T110400
+DTEND;TZID=America/New_York:20271019T130400
+SUMMARY:Amplified tide near Slaughter Beach (Mispillion River) (34% chanc
+ e of flooding)
+DESCRIPTION:Predicted high tide 5.78 ft MLLW at 12:04 PM at NOAA tide sta
+ tion Slaughter Beach (Mispillion River) (8556198). Predicted only: no wa
+ ter level sensor here\, so the chance comes from the NOAA gauge at Lewes
+ . Check the National Weather Service water level forecast for Lewes befo
+ re you go: https://water.noaa.gov/gauges/lwsd1 . Map flooding with the S
+ ea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-de-MISP-20271028@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271028T073200
+DTEND;TZID=America/New_York:20271028T093200
+SUMMARY:Amplified tide near Slaughter Beach (Mispillion River) (49% chanc
+ e of flooding)
+DESCRIPTION:Predicted high tide 5.96 ft MLLW at 8:32 AM at NOAA tide stat
+ ion Slaughter Beach (Mispillion River) (8556198). Predicted only: no wat
+ er level sensor here\, so the chance comes from the NOAA gauge at Lewes.
+  Check the National Weather Service water level forecast for Lewes befor
+ e you go: https://water.noaa.gov/gauges/lwsd1 . Map flooding with the Se
+ a Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-de-MISP-20271029@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271029T081900
+DTEND;TZID=America/New_York:20271029T101900
+SUMMARY:King tide near Slaughter Beach (Mispillion River) (63% chance of 
+ flooding)
+DESCRIPTION:Predicted high tide 6.12 ft MLLW at 9:19 AM at NOAA tide stat
+ ion Slaughter Beach (Mispillion River) (8556198). Predicted only: no wat
+ er level sensor here\, so the chance comes from the NOAA gauge at Lewes.
+  Check the National Weather Service water level forecast for Lewes befor
+ e you go: https://water.noaa.gov/gauges/lwsd1 . Map flooding with the Se
+ a Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-de-MISP-20271030@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271030T090300
+DTEND;TZID=America/New_York:20271030T110300
+SUMMARY:King tide near Slaughter Beach (Mispillion River) (64% chance of 
+ flooding)
+DESCRIPTION:Predicted high tide 6.14 ft MLLW at 10:03 AM at NOAA tide sta
+ tion Slaughter Beach (Mispillion River) (8556198). Predicted only: no wa
+ ter level sensor here\, so the chance comes from the NOAA gauge at Lewes
+ . Check the National Weather Service water level forecast for Lewes befo
+ re you go: https://water.noaa.gov/gauges/lwsd1 . Map flooding with the S
+ ea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-de-MISP-20271031@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271031T094700
+DTEND;TZID=America/New_York:20271031T114700
+SUMMARY:King tide near Slaughter Beach (Mispillion River) (54% chance of 
+ flooding)
+DESCRIPTION:Predicted high tide 6.02 ft MLLW at 10:47 AM at NOAA tide sta
+ tion Slaughter Beach (Mispillion River) (8556198). Predicted only: no wa
+ ter level sensor here\, so the chance comes from the NOAA gauge at Lewes
+ . Check the National Weather Service water level forecast for Lewes befo
+ re you go: https://water.noaa.gov/gauges/lwsd1 . Map flooding with the S
+ ea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-de-MISP-20271101@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271101T103000
+DTEND;TZID=America/New_York:20271101T123000
+SUMMARY:Amplified tide near Slaughter Beach (Mispillion River) (37% chanc
+ e of flooding)
+DESCRIPTION:Predicted high tide 5.80 ft MLLW at 11:30 AM at NOAA tide sta
+ tion Slaughter Beach (Mispillion River) (8556198). Predicted only: no wa
+ ter level sensor here\, so the chance comes from the NOAA gauge at Lewes
+ . Check the National Weather Service water level forecast for Lewes befo
+ re you go: https://water.noaa.gov/gauges/lwsd1 . Map flooding with the S
+ ea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-de-MISP-20271114@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271114T073100
+DTEND;TZID=America/New_York:20271114T093100
+SUMMARY:Amplified tide near Slaughter Beach (Mispillion River) (34% chanc
+ e of flooding)
+DESCRIPTION:Predicted high tide 5.77 ft MLLW at 8:31 AM at NOAA tide stat
+ ion Slaughter Beach (Mispillion River) (8556198). Predicted only: no wat
+ er level sensor here\, so the chance comes from the NOAA gauge at Lewes.
+  Check the National Weather Service water level forecast for Lewes befor
+ e you go: https://water.noaa.gov/gauges/lwsd1 . Map flooding with the Se
+ a Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-de-MISP-20271115@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271115T081500
+DTEND;TZID=America/New_York:20271115T101500
+SUMMARY:Amplified tide near Slaughter Beach (Mispillion River) (41% chanc
+ e of flooding)
+DESCRIPTION:Predicted high tide 5.88 ft MLLW at 9:15 AM at NOAA tide stat
+ ion Slaughter Beach (Mispillion River) (8556198). Predicted only: no wat
+ er level sensor here\, so the chance comes from the NOAA gauge at Lewes.
+  Check the National Weather Service water level forecast for Lewes befor
+ e you go: https://water.noaa.gov/gauges/lwsd1 . Map flooding with the Se
+ a Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-de-MISP-20271116@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271116T090100
+DTEND;TZID=America/New_York:20271116T110100
+SUMMARY:Amplified tide near Slaughter Beach (Mispillion River) (42% chanc
+ e of flooding)
+DESCRIPTION:Predicted high tide 5.89 ft MLLW at 10:01 AM at NOAA tide sta
+ tion Slaughter Beach (Mispillion River) (8556198). Predicted only: no wa
+ ter level sensor here\, so the chance comes from the NOAA gauge at Lewes
+ . Check the National Weather Service water level forecast for Lewes befo
+ re you go: https://water.noaa.gov/gauges/lwsd1 . Map flooding with the S
+ ea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-de-MISP-20271117@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271117T095000
+DTEND;TZID=America/New_York:20271117T115000
+SUMMARY:Amplified tide near Slaughter Beach (Mispillion River) (36% chanc
+ e of flooding)
+DESCRIPTION:Predicted high tide 5.80 ft MLLW at 10:50 AM at NOAA tide sta
+ tion Slaughter Beach (Mispillion River) (8556198). Predicted only: no wa
+ ter level sensor here\, so the chance comes from the NOAA gauge at Lewes
+ . Check the National Weather Service water level forecast for Lewes befo
+ re you go: https://water.noaa.gov/gauges/lwsd1 . Map flooding with the S
+ ea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-de-MISP-20271127@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271127T070100
+DTEND;TZID=America/New_York:20271127T090100
+SUMMARY:Amplified tide near Slaughter Beach (Mispillion River) (33% chanc
+ e of flooding)
+DESCRIPTION:Predicted high tide 5.75 ft MLLW at 8:01 AM at NOAA tide stat
+ ion Slaughter Beach (Mispillion River) (8556198). Predicted only: no wat
+ er level sensor here\, so the chance comes from the NOAA gauge at Lewes.
+  Check the National Weather Service water level forecast for Lewes befor
+ e you go: https://water.noaa.gov/gauges/lwsd1 . Map flooding with the Se
+ a Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-de-MISP-20271128@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271128T074400
+DTEND;TZID=America/New_York:20271128T094400
+SUMMARY:Amplified tide near Slaughter Beach (Mispillion River) (31% chanc
+ e of flooding)
+DESCRIPTION:Predicted high tide 5.72 ft MLLW at 8:44 AM at NOAA tide stat
+ ion Slaughter Beach (Mispillion River) (8556198). Predicted only: no wat
+ er level sensor here\, so the chance comes from the NOAA gauge at Lewes.
+  Check the National Weather Service water level forecast for Lewes befor
+ e you go: https://water.noaa.gov/gauges/lwsd1 . Map flooding with the Se
+ a Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-de-MISP-20271214@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271214T075800
+DTEND;TZID=America/New_York:20271214T095800
+SUMMARY:Amplified tide near Slaughter Beach (Mispillion River) (35% chanc
+ e of flooding)
+DESCRIPTION:Predicted high tide 5.78 ft MLLW at 8:58 AM at NOAA tide stat
+ ion Slaughter Beach (Mispillion River) (8556198). Predicted only: no wat
+ er level sensor here\, so the chance comes from the NOAA gauge at Lewes.
+  Check the National Weather Service water level forecast for Lewes befor
+ e you go: https://water.noaa.gov/gauges/lwsd1 . Map flooding with the Se
+ a Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-de-MISP-20271215@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271215T084800
+DTEND;TZID=America/New_York:20271215T104800
+SUMMARY:Amplified tide near Slaughter Beach (Mispillion River) (37% chanc
+ e of flooding)
+DESCRIPTION:Predicted high tide 5.80 ft MLLW at 9:48 AM at NOAA tide stat
+ ion Slaughter Beach (Mispillion River) (8556198). Predicted only: no wat
+ er level sensor here\, so the chance comes from the NOAA gauge at Lewes.
+  Check the National Weather Service water level forecast for Lewes befor
+ e you go: https://water.noaa.gov/gauges/lwsd1 . Map flooding with the Se
+ a Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-de-MISP-20271216@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271216T093900
+DTEND;TZID=America/New_York:20271216T113900
+SUMMARY:Highest tides of the month near Slaughter Beach (Mispillion River
+ ) (29% chance of flooding)
+DESCRIPTION:Predicted high tide 5.70 ft MLLW at 10:39 AM at NOAA tide sta
+ tion Slaughter Beach (Mispillion River) (8556198). Predicted only: no wa
+ ter level sensor here\, so the chance comes from the NOAA gauge at Lewes
+ . Check the National Weather Service water level forecast for Lewes befo
+ re you go: https://water.noaa.gov/gauges/lwsd1 . Map flooding with the S
+ ea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR
