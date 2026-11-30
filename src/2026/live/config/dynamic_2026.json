@@ -229,7 +229,7 @@
  },
  "BFT": {
   "king_ft": 3.85,
-  "amp_ft": 3.7,
+  "amp_ft": 3.6,
   "flood_level_ft": 4.5,
   "nws_action_ft": 4.5,
   "level_source": "NWS action",
@@ -244,11 +244,12 @@
   "lat": 34.71733,
   "lon": -76.67066,
   "nwps": "BFTN7",
-  "nws_name": "Atlantic Coast at Beaufort Marine Lab (in MLLW)"
+  "nws_name": "Atlantic Coast at Beaufort Marine Lab (in MLLW)",
+  "amp_rule": "King - 0.25 ft"
  },
  "DUCK": {
   "king_ft": 4.4,
-  "amp_ft": 4.2,
+  "amp_ft": 4.15,
   "flood_level_ft": 5.0,
   "nws_action_ft": 5.0,
   "level_source": "NWS action",
@@ -263,11 +264,12 @@
   "lat": 36.1833,
   "lon": -75.7467,
   "nwps": "DUKN7",
-  "nws_name": "Atlantic Coast at Duck (in MLLW)"
+  "nws_name": "Atlantic Coast at Duck (in MLLW)",
+  "amp_rule": "King - 0.25 ft"
  },
  "ORIN": {
   "king_ft": 1.35,
-  "amp_ft": 1.2,
+  "amp_ft": 1.1,
   "flood_level_ft": 2.0,
   "nws_action_ft": 2.5,
   "level_source": "local level (see model.py)",
@@ -282,11 +284,12 @@
   "lat": 35.795696,
   "lon": -75.548195,
   "nwps": "ORIN7",
-  "nws_name": "Pamlico Sound at Oregon Inlet Marina (in MLLW)"
+  "nws_name": "Pamlico Sound at Oregon Inlet Marina (in MLLW)",
+  "amp_rule": "King - 0.25 ft"
  },
  "HATT": {
   "king_ft": 0.8,
-  "amp_ft": 0.6,
+  "amp_ft": 0.55,
   "flood_level_ft": 1.4,
   "nws_action_ft": 2.0,
   "level_source": "local level (see model.py)",
@@ -301,11 +304,12 @@
   "lat": 35.2086,
   "lon": -75.7042,
   "nwps": "HCGN7",
-  "nws_name": "Pamlico Sound at Coast Guard Hatteras (in MLLW)"
+  "nws_name": "Pamlico Sound at Coast Guard Hatteras (in MLLW)",
+  "amp_rule": "King - 0.25 ft"
  },
  "WRBB": {
   "king_ft": 4.85,
-  "amp_ft": 4.65,
+  "amp_ft": 4.6,
   "flood_level_ft": 5.5,
   "nws_action_ft": 5.5,
   "level_source": "NWS action",
@@ -320,11 +324,12 @@
   "lat": 34.213306,
   "lon": -77.7867,
   "nwps": "JMPN7",
-  "nws_name": "Atlantic Coast at Johnnie Mercers Pier at Wrightsville Beach (MLLW)"
+  "nws_name": "Atlantic Coast at Johnnie Mercers Pier at Wrightsville Beach (MLLW)",
+  "amp_rule": "King - 0.25 ft"
  },
  "WILM": {
   "king_ft": 5.1,
-  "amp_ft": 4.9,
+  "amp_ft": 4.85,
   "flood_level_ft": 5.7,
   "nws_action_ft": 5.0,
   "level_source": "local level (see model.py)",
@@ -339,6 +344,7 @@
   "lat": 34.2267,
   "lon": -77.9533,
   "nwps": "WLON7",
-  "nws_name": "Cape Fear River at Wilmington (IN MLLW)"
+  "nws_name": "Cape Fear River at Wilmington (IN MLLW)",
+  "amp_rule": "King - 0.25 ft"
  }
 }
