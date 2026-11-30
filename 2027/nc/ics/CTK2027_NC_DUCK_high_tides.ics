@@ -1,0 +1,782 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//VIMS CCRM//North Carolina Tidal Flooding Calendar 2027//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:2027 high tides (NC) - Duck
+X-WR-TIMEZONE:America/New_York
+REFRESH-INTERVAL;VALUE=DURATION:P7D
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:ctk2027-nc-DUCK-20270121@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270121T050100
+DTEND;TZID=America/New_York:20270121T070100
+SUMMARY:Highest tides of the month near Duck (21% chance of flooding)
+DESCRIPTION:Predicted high tide 3.99 ft MLLW at 6:01 AM at NOAA gauge Duc
+ k (8651370). Water there has been running about 0.56 ft above prediction
+ s. Flood level used 5.0 ft MLLW. Check the National Weather Service wate
+ r level forecast for Duck before you go: https://water.noaa.gov/gauges/d
+ ukn7 . Map flooding with the Sea Level Rise app for Catch the King: http
+ s://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nc-DUCK-20270122@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270122T055500
+DTEND;TZID=America/New_York:20270122T075500
+SUMMARY:Highest tides of the month near Duck (25% chance of flooding)
+DESCRIPTION:Predicted high tide 4.08 ft MLLW at 6:55 AM at NOAA gauge Duc
+ k (8651370). Water there has been running about 0.56 ft above prediction
+ s. Flood level used 5.0 ft MLLW. Check the National Weather Service wate
+ r level forecast for Duck before you go: https://water.noaa.gov/gauges/d
+ ukn7 . Map flooding with the Sea Level Rise app for Catch the King: http
+ s://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nc-DUCK-20270123@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270123T064500
+DTEND;TZID=America/New_York:20270123T084500
+SUMMARY:Highest tides of the month near Duck (24% chance of flooding)
+DESCRIPTION:Predicted high tide 4.06 ft MLLW at 7:45 AM at NOAA gauge Duc
+ k (8651370). Water there has been running about 0.56 ft above prediction
+ s. Flood level used 5.0 ft MLLW. Check the National Weather Service wate
+ r level forecast for Duck before you go: https://water.noaa.gov/gauges/d
+ ukn7 . Map flooding with the Sea Level Rise app for Catch the King: http
+ s://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nc-DUCK-20270219@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270219T044900
+DTEND;TZID=America/New_York:20270219T064900
+SUMMARY:Highest tides of the month near Duck (14% chance of flooding)
+DESCRIPTION:Predicted high tide 3.80 ft MLLW at 5:49 AM at NOAA gauge Duc
+ k (8651370). Water there has been running about 0.56 ft above prediction
+ s. Flood level used 5.0 ft MLLW. Check the National Weather Service wate
+ r level forecast for Duck before you go: https://water.noaa.gov/gauges/d
+ ukn7 . Map flooding with the Sea Level Rise app for Catch the King: http
+ s://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nc-DUCK-20270220@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270220T054100
+DTEND;TZID=America/New_York:20270220T074100
+SUMMARY:Highest tides of the month near Duck (17% chance of flooding)
+DESCRIPTION:Predicted high tide 3.88 ft MLLW at 6:41 AM at NOAA gauge Duc
+ k (8651370). Water there has been running about 0.56 ft above prediction
+ s. Flood level used 5.0 ft MLLW. Check the National Weather Service wate
+ r level forecast for Duck before you go: https://water.noaa.gov/gauges/d
+ ukn7 . Map flooding with the Sea Level Rise app for Catch the King: http
+ s://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nc-DUCK-20270221@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270221T062800
+DTEND;TZID=America/New_York:20270221T082800
+SUMMARY:Highest tides of the month near Duck (15% chance of flooding)
+DESCRIPTION:Predicted high tide 3.84 ft MLLW at 7:28 AM at NOAA gauge Duc
+ k (8651370). Water there has been running about 0.56 ft above prediction
+ s. Flood level used 5.0 ft MLLW. Check the National Weather Service wate
+ r level forecast for Duck before you go: https://water.noaa.gov/gauges/d
+ ukn7 . Map flooding with the Sea Level Rise app for Catch the King: http
+ s://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nc-DUCK-20270322@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270322T193100
+DTEND;TZID=America/New_York:20270322T213100
+SUMMARY:Highest tides of the month near Duck (20% chance of flooding)
+DESCRIPTION:Predicted high tide 3.96 ft MLLW at 8:31 PM at NOAA gauge Duc
+ k (8651370). Water there has been running about 0.56 ft above prediction
+ s. Flood level used 5.0 ft MLLW. Check the National Weather Service wate
+ r level forecast for Duck before you go: https://water.noaa.gov/gauges/d
+ ukn7 . Map flooding with the Sea Level Rise app for Catch the King: http
+ s://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nc-DUCK-20270323@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270323T201400
+DTEND;TZID=America/New_York:20270323T221400
+SUMMARY:Highest tides of the month near Duck (20% chance of flooding)
+DESCRIPTION:Predicted high tide 3.97 ft MLLW at 9:14 PM at NOAA gauge Duc
+ k (8651370). Water there has been running about 0.56 ft above prediction
+ s. Flood level used 5.0 ft MLLW. Check the National Weather Service wate
+ r level forecast for Duck before you go: https://water.noaa.gov/gauges/d
+ ukn7 . Map flooding with the Sea Level Rise app for Catch the King: http
+ s://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nc-DUCK-20270324@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270324T205700
+DTEND;TZID=America/New_York:20270324T225700
+SUMMARY:Highest tides of the month near Duck (16% chance of flooding)
+DESCRIPTION:Predicted high tide 3.86 ft MLLW at 9:57 PM at NOAA gauge Duc
+ k (8651370). Water there has been running about 0.56 ft above prediction
+ s. Flood level used 5.0 ft MLLW. Check the National Weather Service wate
+ r level forecast for Duck before you go: https://water.noaa.gov/gauges/d
+ ukn7 . Map flooding with the Sea Level Rise app for Catch the King: http
+ s://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nc-DUCK-20270419@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270419T182600
+DTEND;TZID=America/New_York:20270419T202600
+SUMMARY:Highest tides of the month near Duck (22% chance of flooding)
+DESCRIPTION:Predicted high tide 4.03 ft MLLW at 7:26 PM at NOAA gauge Duc
+ k (8651370). Water there has been running about 0.56 ft above prediction
+ s. Flood level used 5.0 ft MLLW. Check the National Weather Service wate
+ r level forecast for Duck before you go: https://water.noaa.gov/gauges/d
+ ukn7 . Map flooding with the Sea Level Rise app for Catch the King: http
+ s://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nc-DUCK-20270420@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270420T190800
+DTEND;TZID=America/New_York:20270420T210800
+SUMMARY:Highest tides of the month near Duck (25% chance of flooding)
+DESCRIPTION:Predicted high tide 4.08 ft MLLW at 8:08 PM at NOAA gauge Duc
+ k (8651370). Water there has been running about 0.56 ft above prediction
+ s. Flood level used 5.0 ft MLLW. Check the National Weather Service wate
+ r level forecast for Duck before you go: https://water.noaa.gov/gauges/d
+ ukn7 . Map flooding with the Sea Level Rise app for Catch the King: http
+ s://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nc-DUCK-20270421@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270421T194800
+DTEND;TZID=America/New_York:20270421T214800
+SUMMARY:Highest tides of the month near Duck (22% chance of flooding)
+DESCRIPTION:Predicted high tide 4.03 ft MLLW at 8:48 PM at NOAA gauge Duc
+ k (8651370). Water there has been running about 0.56 ft above prediction
+ s. Flood level used 5.0 ft MLLW. Check the National Weather Service wate
+ r level forecast for Duck before you go: https://water.noaa.gov/gauges/d
+ ukn7 . Map flooding with the Sea Level Rise app for Catch the King: http
+ s://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nc-DUCK-20270506@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270506T191400
+DTEND;TZID=America/New_York:20270506T211400
+SUMMARY:Highest tides of the month near Duck (30% chance of flooding)
+DESCRIPTION:Predicted high tide 4.18 ft MLLW at 8:14 PM at NOAA gauge Duc
+ k (8651370). Water there has been running about 0.56 ft above prediction
+ s. Flood level used 5.0 ft MLLW. Check the National Weather Service wate
+ r level forecast for Duck before you go: https://water.noaa.gov/gauges/d
+ ukn7 . Map flooding with the Sea Level Rise app for Catch the King: http
+ s://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nc-DUCK-20270507@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270507T195900
+DTEND;TZID=America/New_York:20270507T215900
+SUMMARY:Highest tides of the month near Duck (33% chance of flooding)
+DESCRIPTION:Predicted high tide 4.22 ft MLLW at 8:59 PM at NOAA gauge Duc
+ k (8651370). Water there has been running about 0.56 ft above prediction
+ s. Flood level used 5.0 ft MLLW. Check the National Weather Service wate
+ r level forecast for Duck before you go: https://water.noaa.gov/gauges/d
+ ukn7 . Map flooding with the Sea Level Rise app for Catch the King: http
+ s://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nc-DUCK-20270508@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270508T204900
+DTEND;TZID=America/New_York:20270508T224900
+SUMMARY:Highest tides of the month near Duck (29% chance of flooding)
+DESCRIPTION:Predicted high tide 4.16 ft MLLW at 9:49 PM at NOAA gauge Duc
+ k (8651370). Water there has been running about 0.56 ft above prediction
+ s. Flood level used 5.0 ft MLLW. Check the National Weather Service wate
+ r level forecast for Duck before you go: https://water.noaa.gov/gauges/d
+ ukn7 . Map flooding with the Sea Level Rise app for Catch the King: http
+ s://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nc-DUCK-20270604@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270604T185400
+DTEND;TZID=America/New_York:20270604T205400
+SUMMARY:Amplified tide near Duck (38% chance of flooding)
+DESCRIPTION:Predicted high tide 4.29 ft MLLW at 7:54 PM at NOAA gauge Duc
+ k (8651370). Water there has been running about 0.56 ft above prediction
+ s. Flood level used 5.0 ft MLLW. Check the National Weather Service wate
+ r level forecast for Duck before you go: https://water.noaa.gov/gauges/d
+ ukn7 . Map flooding with the Sea Level Rise app for Catch the King: http
+ s://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nc-DUCK-20270605@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270605T194400
+DTEND;TZID=America/New_York:20270605T214400
+SUMMARY:Amplified tide near Duck (40% chance of flooding)
+DESCRIPTION:Predicted high tide 4.32 ft MLLW at 8:44 PM at NOAA gauge Duc
+ k (8651370). Water there has been running about 0.56 ft above prediction
+ s. Flood level used 5.0 ft MLLW. Check the National Weather Service wate
+ r level forecast for Duck before you go: https://water.noaa.gov/gauges/d
+ ukn7 . Map flooding with the Sea Level Rise app for Catch the King: http
+ s://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nc-DUCK-20270606@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270606T203700
+DTEND;TZID=America/New_York:20270606T223700
+SUMMARY:Amplified tide near Duck (35% chance of flooding)
+DESCRIPTION:Predicted high tide 4.25 ft MLLW at 9:37 PM at NOAA gauge Duc
+ k (8651370). Water there has been running about 0.56 ft above prediction
+ s. Flood level used 5.0 ft MLLW. Check the National Weather Service wate
+ r level forecast for Duck before you go: https://water.noaa.gov/gauges/d
+ ukn7 . Map flooding with the Sea Level Rise app for Catch the King: http
+ s://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nc-DUCK-20270703@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270703T183800
+DTEND;TZID=America/New_York:20270703T203800
+SUMMARY:Amplified tide near Duck (42% chance of flooding)
+DESCRIPTION:Predicted high tide 4.34 ft MLLW at 7:38 PM at NOAA gauge Duc
+ k (8651370). Water there has been running about 0.56 ft above prediction
+ s. Flood level used 5.0 ft MLLW. Check the National Weather Service wate
+ r level forecast for Duck before you go: https://water.noaa.gov/gauges/d
+ ukn7 . Map flooding with the Sea Level Rise app for Catch the King: http
+ s://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nc-DUCK-20270704@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270704T193100
+DTEND;TZID=America/New_York:20270704T213100
+SUMMARY:Amplified tide near Duck (44% chance of flooding)
+DESCRIPTION:Predicted high tide 4.38 ft MLLW at 8:31 PM at NOAA gauge Duc
+ k (8651370). Water there has been running about 0.56 ft above prediction
+ s. Flood level used 5.0 ft MLLW. Check the National Weather Service wate
+ r level forecast for Duck before you go: https://water.noaa.gov/gauges/d
+ ukn7 . Map flooding with the Sea Level Rise app for Catch the King: http
+ s://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nc-DUCK-20270705@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270705T202300
+DTEND;TZID=America/New_York:20270705T222300
+SUMMARY:Amplified tide near Duck (39% chance of flooding)
+DESCRIPTION:Predicted high tide 4.31 ft MLLW at 9:23 PM at NOAA gauge Duc
+ k (8651370). Water there has been running about 0.56 ft above prediction
+ s. Flood level used 5.0 ft MLLW. Check the National Weather Service wate
+ r level forecast for Duck before you go: https://water.noaa.gov/gauges/d
+ ukn7 . Map flooding with the Sea Level Rise app for Catch the King: http
+ s://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nc-DUCK-20270731@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270731T172600
+DTEND;TZID=America/New_York:20270731T192600
+SUMMARY:Amplified tide near Duck (38% chance of flooding)
+DESCRIPTION:Predicted high tide 4.28 ft MLLW at 6:26 PM at NOAA gauge Duc
+ k (8651370). Water there has been running about 0.56 ft above prediction
+ s. Flood level used 5.0 ft MLLW. Check the National Weather Service wate
+ r level forecast for Duck before you go: https://water.noaa.gov/gauges/d
+ ukn7 . Map flooding with the Sea Level Rise app for Catch the King: http
+ s://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nc-DUCK-20270801@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270801T182300
+DTEND;TZID=America/New_York:20270801T202300
+SUMMARY:Amplified tide near Duck (46% chance of flooding)
+DESCRIPTION:Predicted high tide 4.41 ft MLLW at 7:23 PM at NOAA gauge Duc
+ k (8651370). Water there has been running about 0.56 ft above prediction
+ s. Flood level used 5.0 ft MLLW. Check the National Weather Service wate
+ r level forecast for Duck before you go: https://water.noaa.gov/gauges/d
+ ukn7 . Map flooding with the Sea Level Rise app for Catch the King: http
+ s://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nc-DUCK-20270802@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270802T191500
+DTEND;TZID=America/New_York:20270802T211500
+SUMMARY:Amplified tide near Duck (49% chance of flooding)
+DESCRIPTION:Predicted high tide 4.44 ft MLLW at 8:15 PM at NOAA gauge Duc
+ k (8651370). Water there has been running about 0.56 ft above prediction
+ s. Flood level used 5.0 ft MLLW. Check the National Weather Service wate
+ r level forecast for Duck before you go: https://water.noaa.gov/gauges/d
+ ukn7 . Map flooding with the Sea Level Rise app for Catch the King: http
+ s://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nc-DUCK-20270803@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270803T200500
+DTEND;TZID=America/New_York:20270803T220500
+SUMMARY:Amplified tide near Duck (42% chance of flooding)
+DESCRIPTION:Predicted high tide 4.34 ft MLLW at 9:05 PM at NOAA gauge Duc
+ k (8651370). Water there has been running about 0.56 ft above prediction
+ s. Flood level used 5.0 ft MLLW. Check the National Weather Service wate
+ r level forecast for Duck before you go: https://water.noaa.gov/gauges/d
+ ukn7 . Map flooding with the Sea Level Rise app for Catch the King: http
+ s://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nc-DUCK-20270829@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270829T171000
+DTEND;TZID=America/New_York:20270829T191000
+SUMMARY:Amplified tide near Duck (42% chance of flooding)
+DESCRIPTION:Predicted high tide 4.34 ft MLLW at 6:10 PM at NOAA gauge Duc
+ k (8651370). Water there has been running about 0.56 ft above prediction
+ s. Flood level used 5.0 ft MLLW. Check the National Weather Service wate
+ r level forecast for Duck before you go: https://water.noaa.gov/gauges/d
+ ukn7 . Map flooding with the Sea Level Rise app for Catch the King: http
+ s://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nc-DUCK-20270830@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270830T180600
+DTEND;TZID=America/New_York:20270830T200600
+SUMMARY:Amplified tide near Duck (47% chance of flooding)
+DESCRIPTION:Predicted high tide 4.42 ft MLLW at 7:06 PM at NOAA gauge Duc
+ k (8651370). Water there has been running about 0.56 ft above prediction
+ s. Flood level used 5.0 ft MLLW. Check the National Weather Service wate
+ r level forecast for Duck before you go: https://water.noaa.gov/gauges/d
+ ukn7 . Map flooding with the Sea Level Rise app for Catch the King: http
+ s://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nc-DUCK-20270831@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270831T185700
+DTEND;TZID=America/New_York:20270831T205700
+SUMMARY:Amplified tide near Duck (46% chance of flooding)
+DESCRIPTION:Predicted high tide 4.41 ft MLLW at 7:57 PM at NOAA gauge Duc
+ k (8651370). Water there has been running about 0.56 ft above prediction
+ s. Flood level used 5.0 ft MLLW. Check the National Weather Service wate
+ r level forecast for Duck before you go: https://water.noaa.gov/gauges/d
+ ukn7 . Map flooding with the Sea Level Rise app for Catch the King: http
+ s://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nc-DUCK-20270901@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270901T072600
+DTEND;TZID=America/New_York:20270901T092600
+SUMMARY:Amplified tide near Duck (41% chance of flooding)
+DESCRIPTION:Predicted high tide 4.33 ft MLLW at 8:26 AM at NOAA gauge Duc
+ k (8651370). Water there has been running about 0.56 ft above prediction
+ s. Flood level used 5.0 ft MLLW. Check the National Weather Service wate
+ r level forecast for Duck before you go: https://water.noaa.gov/gauges/d
+ ukn7 . Map flooding with the Sea Level Rise app for Catch the King: http
+ s://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nc-DUCK-20270902@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270902T081500
+DTEND;TZID=America/New_York:20270902T101500
+SUMMARY:King tide near Duck (51% chance of flooding)
+DESCRIPTION:Predicted high tide 4.47 ft MLLW at 9:15 AM at NOAA gauge Duc
+ k (8651370). Water there has been running about 0.56 ft above prediction
+ s. Flood level used 5.0 ft MLLW. Check the National Weather Service wate
+ r level forecast for Duck before you go: https://water.noaa.gov/gauges/d
+ ukn7 . Map flooding with the Sea Level Rise app for Catch the King: http
+ s://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nc-DUCK-20270903@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270903T090500
+DTEND;TZID=America/New_York:20270903T110500
+SUMMARY:King tide near Duck (52% chance of flooding)
+DESCRIPTION:Predicted high tide 4.48 ft MLLW at 10:05 AM at NOAA gauge Du
+ ck (8651370). Water there has been running about 0.56 ft above predictio
+ ns. Flood level used 5.0 ft MLLW. Check the National Weather Service wat
+ er level forecast for Duck before you go: https://water.noaa.gov/gauges/
+ dukn7 . Map flooding with the Sea Level Rise app for Catch the King: htt
+ ps://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nc-DUCK-20270904@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270904T095500
+DTEND;TZID=America/New_York:20270904T115500
+SUMMARY:Amplified tide near Duck (45% chance of flooding)
+DESCRIPTION:Predicted high tide 4.39 ft MLLW at 10:55 AM at NOAA gauge Du
+ ck (8651370). Water there has been running about 0.56 ft above predictio
+ ns. Flood level used 5.0 ft MLLW. Check the National Weather Service wat
+ er level forecast for Duck before you go: https://water.noaa.gov/gauges/
+ dukn7 . Map flooding with the Sea Level Rise app for Catch the King: htt
+ ps://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nc-DUCK-20270928@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270928T174700
+DTEND;TZID=America/New_York:20270928T194700
+SUMMARY:Highest tides of the month near Duck (33% chance of flooding)
+DESCRIPTION:Predicted high tide 4.22 ft MLLW at 6:47 PM at NOAA gauge Duc
+ k (8651370). Water there has been running about 0.56 ft above prediction
+ s. Flood level used 5.0 ft MLLW. Check the National Weather Service wate
+ r level forecast for Duck before you go: https://water.noaa.gov/gauges/d
+ ukn7 . Map flooding with the Sea Level Rise app for Catch the King: http
+ s://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nc-DUCK-20270929@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270929T061800
+DTEND;TZID=America/New_York:20270929T081800
+SUMMARY:King tide near Duck (51% chance of flooding)
+DESCRIPTION:Predicted high tide 4.48 ft MLLW at 7:18 AM at NOAA gauge Duc
+ k (8651370). Water there has been running about 0.56 ft above prediction
+ s. Flood level used 5.0 ft MLLW. Check the National Weather Service wate
+ r level forecast for Duck before you go: https://water.noaa.gov/gauges/d
+ ukn7 . Map flooding with the Sea Level Rise app for Catch the King: http
+ s://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nc-DUCK-20270930@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270930T070500
+DTEND;TZID=America/New_York:20270930T090500
+SUMMARY:King tide near Duck (66% chance of flooding)
+DESCRIPTION:Predicted high tide 4.67 ft MLLW at 8:05 AM at NOAA gauge Duc
+ k (8651370). Water there has been running about 0.56 ft above prediction
+ s. Flood level used 5.0 ft MLLW. Check the National Weather Service wate
+ r level forecast for Duck before you go: https://water.noaa.gov/gauges/d
+ ukn7 . Map flooding with the Sea Level Rise app for Catch the King: http
+ s://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nc-DUCK-20271001@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271001T075100
+DTEND;TZID=America/New_York:20271001T095100
+SUMMARY:King tide near Duck (70% chance of flooding)
+DESCRIPTION:Predicted high tide 4.73 ft MLLW at 8:51 AM at NOAA gauge Duc
+ k (8651370). Water there has been running about 0.56 ft above prediction
+ s. Flood level used 5.0 ft MLLW. Check the National Weather Service wate
+ r level forecast for Duck before you go: https://water.noaa.gov/gauges/d
+ ukn7 . Map flooding with the Sea Level Rise app for Catch the King: http
+ s://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nc-DUCK-20271002@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271002T083700
+DTEND;TZID=America/New_York:20271002T103700
+SUMMARY:King tide near Duck (64% chance of flooding)
+DESCRIPTION:Predicted high tide 4.65 ft MLLW at 9:37 AM at NOAA gauge Duc
+ k (8651370). Water there has been running about 0.56 ft above prediction
+ s. Flood level used 5.0 ft MLLW. Check the National Weather Service wate
+ r level forecast for Duck before you go: https://water.noaa.gov/gauges/d
+ ukn7 . Map flooding with the Sea Level Rise app for Catch the King: http
+ s://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nc-DUCK-20271003@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271003T092400
+DTEND;TZID=America/New_York:20271003T112400
+SUMMARY:King tide near Duck (50% chance of flooding)
+DESCRIPTION:Predicted high tide 4.46 ft MLLW at 10:24 AM at NOAA gauge Du
+ ck (8651370). Water there has been running about 0.56 ft above predictio
+ ns. Flood level used 5.0 ft MLLW. Check the National Weather Service wat
+ er level forecast for Duck before you go: https://water.noaa.gov/gauges/
+ dukn7 . Map flooding with the Sea Level Rise app for Catch the King: htt
+ ps://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nc-DUCK-20271016@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271016T072000
+DTEND;TZID=America/New_York:20271016T092000
+SUMMARY:Amplified tide near Duck (39% chance of flooding)
+DESCRIPTION:Predicted high tide 4.30 ft MLLW at 8:20 AM at NOAA gauge Duc
+ k (8651370). Water there has been running about 0.56 ft above prediction
+ s. Flood level used 5.0 ft MLLW. Check the National Weather Service wate
+ r level forecast for Duck before you go: https://water.noaa.gov/gauges/d
+ ukn7 . Map flooding with the Sea Level Rise app for Catch the King: http
+ s://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nc-DUCK-20271017@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271017T075900
+DTEND;TZID=America/New_York:20271017T095900
+SUMMARY:Amplified tide near Duck (43% chance of flooding)
+DESCRIPTION:Predicted high tide 4.36 ft MLLW at 8:59 AM at NOAA gauge Duc
+ k (8651370). Water there has been running about 0.56 ft above prediction
+ s. Flood level used 5.0 ft MLLW. Check the National Weather Service wate
+ r level forecast for Duck before you go: https://water.noaa.gov/gauges/d
+ ukn7 . Map flooding with the Sea Level Rise app for Catch the King: http
+ s://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nc-DUCK-20271018@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271018T084100
+DTEND;TZID=America/New_York:20271018T104100
+SUMMARY:Amplified tide near Duck (43% chance of flooding)
+DESCRIPTION:Predicted high tide 4.36 ft MLLW at 9:41 AM at NOAA gauge Duc
+ k (8651370). Water there has been running about 0.56 ft above prediction
+ s. Flood level used 5.0 ft MLLW. Check the National Weather Service wate
+ r level forecast for Duck before you go: https://water.noaa.gov/gauges/d
+ ukn7 . Map flooding with the Sea Level Rise app for Catch the King: http
+ s://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nc-DUCK-20271019@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271019T092900
+DTEND;TZID=America/New_York:20271019T112900
+SUMMARY:Amplified tide near Duck (39% chance of flooding)
+DESCRIPTION:Predicted high tide 4.30 ft MLLW at 10:29 AM at NOAA gauge Du
+ ck (8651370). Water there has been running about 0.56 ft above predictio
+ ns. Flood level used 5.0 ft MLLW. Check the National Weather Service wat
+ er level forecast for Duck before you go: https://water.noaa.gov/gauges/
+ dukn7 . Map flooding with the Sea Level Rise app for Catch the King: htt
+ ps://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nc-DUCK-20271027@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271027T051000
+DTEND;TZID=America/New_York:20271027T071000
+SUMMARY:Amplified tide near Duck (40% chance of flooding)
+DESCRIPTION:Predicted high tide 4.32 ft MLLW at 6:10 AM at NOAA gauge Duc
+ k (8651370). Water there has been running about 0.56 ft above prediction
+ s. Flood level used 5.0 ft MLLW. Check the National Weather Service wate
+ r level forecast for Duck before you go: https://water.noaa.gov/gauges/d
+ ukn7 . Map flooding with the Sea Level Rise app for Catch the King: http
+ s://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nc-DUCK-20271028@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271028T055900
+DTEND;TZID=America/New_York:20271028T075900
+SUMMARY:King tide near Duck (55% chance of flooding)
+DESCRIPTION:Predicted high tide 4.53 ft MLLW at 6:59 AM at NOAA gauge Duc
+ k (8651370). Water there has been running about 0.56 ft above prediction
+ s. Flood level used 5.0 ft MLLW. Check the National Weather Service wate
+ r level forecast for Duck before you go: https://water.noaa.gov/gauges/d
+ ukn7 . Map flooding with the Sea Level Rise app for Catch the King: http
+ s://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nc-DUCK-20271029@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271029T064500
+DTEND;TZID=America/New_York:20271029T084500
+SUMMARY:King tide near Duck (62% chance of flooding)
+DESCRIPTION:Predicted high tide 4.62 ft MLLW at 7:45 AM at NOAA gauge Duc
+ k (8651370). Water there has been running about 0.56 ft above prediction
+ s. Flood level used 5.0 ft MLLW. Check the National Weather Service wate
+ r level forecast for Duck before you go: https://water.noaa.gov/gauges/d
+ ukn7 . Map flooding with the Sea Level Rise app for Catch the King: http
+ s://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nc-DUCK-20271030@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271030T072800
+DTEND;TZID=America/New_York:20271030T092800
+SUMMARY:King tide near Duck (60% chance of flooding)
+DESCRIPTION:Predicted high tide 4.59 ft MLLW at 8:28 AM at NOAA gauge Duc
+ k (8651370). Water there has been running about 0.56 ft above prediction
+ s. Flood level used 5.0 ft MLLW. Check the National Weather Service wate
+ r level forecast for Duck before you go: https://water.noaa.gov/gauges/d
+ ukn7 . Map flooding with the Sea Level Rise app for Catch the King: http
+ s://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nc-DUCK-20271031@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271031T081100
+DTEND;TZID=America/New_York:20271031T101100
+SUMMARY:King tide near Duck (50% chance of flooding)
+DESCRIPTION:Predicted high tide 4.46 ft MLLW at 9:11 AM at NOAA gauge Duc
+ k (8651370). Water there has been running about 0.56 ft above prediction
+ s. Flood level used 5.0 ft MLLW. Check the National Weather Service wate
+ r level forecast for Duck before you go: https://water.noaa.gov/gauges/d
+ ukn7 . Map flooding with the Sea Level Rise app for Catch the King: http
+ s://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nc-DUCK-20271114@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271114T055400
+DTEND;TZID=America/New_York:20271114T075400
+SUMMARY:Amplified tide near Duck (40% chance of flooding)
+DESCRIPTION:Predicted high tide 4.31 ft MLLW at 6:54 AM at NOAA gauge Duc
+ k (8651370). Water there has been running about 0.56 ft above prediction
+ s. Flood level used 5.0 ft MLLW. Check the National Weather Service wate
+ r level forecast for Duck before you go: https://water.noaa.gov/gauges/d
+ ukn7 . Map flooding with the Sea Level Rise app for Catch the King: http
+ s://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nc-DUCK-20271115@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271115T063800
+DTEND;TZID=America/New_York:20271115T083800
+SUMMARY:Amplified tide near Duck (44% chance of flooding)
+DESCRIPTION:Predicted high tide 4.37 ft MLLW at 7:38 AM at NOAA gauge Duc
+ k (8651370). Water there has been running about 0.56 ft above prediction
+ s. Flood level used 5.0 ft MLLW. Check the National Weather Service wate
+ r level forecast for Duck before you go: https://water.noaa.gov/gauges/d
+ ukn7 . Map flooding with the Sea Level Rise app for Catch the King: http
+ s://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nc-DUCK-20271116@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271116T072400
+DTEND;TZID=America/New_York:20271116T092400
+SUMMARY:Amplified tide near Duck (42% chance of flooding)
+DESCRIPTION:Predicted high tide 4.35 ft MLLW at 8:24 AM at NOAA gauge Duc
+ k (8651370). Water there has been running about 0.56 ft above prediction
+ s. Flood level used 5.0 ft MLLW. Check the National Weather Service wate
+ r level forecast for Duck before you go: https://water.noaa.gov/gauges/d
+ ukn7 . Map flooding with the Sea Level Rise app for Catch the King: http
+ s://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nc-DUCK-20271117@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271117T081400
+DTEND;TZID=America/New_York:20271117T101400
+SUMMARY:Amplified tide near Duck (35% chance of flooding)
+DESCRIPTION:Predicted high tide 4.26 ft MLLW at 9:14 AM at NOAA gauge Duc
+ k (8651370). Water there has been running about 0.56 ft above prediction
+ s. Flood level used 5.0 ft MLLW. Check the National Weather Service wate
+ r level forecast for Duck before you go: https://water.noaa.gov/gauges/d
+ ukn7 . Map flooding with the Sea Level Rise app for Catch the King: http
+ s://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nc-DUCK-20271213@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271213T053400
+DTEND;TZID=America/New_York:20271213T073400
+SUMMARY:Highest tides of the month near Duck (27% chance of flooding)
+DESCRIPTION:Predicted high tide 4.12 ft MLLW at 6:34 AM at NOAA gauge Duc
+ k (8651370). Water there has been running about 0.56 ft above prediction
+ s. Flood level used 5.0 ft MLLW. Check the National Weather Service wate
+ r level forecast for Duck before you go: https://water.noaa.gov/gauges/d
+ ukn7 . Map flooding with the Sea Level Rise app for Catch the King: http
+ s://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nc-DUCK-20271214@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271214T062200
+DTEND;TZID=America/New_York:20271214T082200
+SUMMARY:Highest tides of the month near Duck (32% chance of flooding)
+DESCRIPTION:Predicted high tide 4.21 ft MLLW at 7:22 AM at NOAA gauge Duc
+ k (8651370). Water there has been running about 0.56 ft above prediction
+ s. Flood level used 5.0 ft MLLW. Check the National Weather Service wate
+ r level forecast for Duck before you go: https://water.noaa.gov/gauges/d
+ ukn7 . Map flooding with the Sea Level Rise app for Catch the King: http
+ s://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nc-DUCK-20271215@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271215T071000
+DTEND;TZID=America/New_York:20271215T091000
+SUMMARY:Highest tides of the month near Duck (31% chance of flooding)
+DESCRIPTION:Predicted high tide 4.20 ft MLLW at 8:10 AM at NOAA gauge Duc
+ k (8651370). Water there has been running about 0.56 ft above prediction
+ s. Flood level used 5.0 ft MLLW. Check the National Weather Service wate
+ r level forecast for Duck before you go: https://water.noaa.gov/gauges/d
+ ukn7 . Map flooding with the Sea Level Rise app for Catch the King: http
+ s://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,698 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//VIMS CCRM//North Carolina Tidal Flooding Calendar 2027//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:2027 high tides (NC) - Wilmington
+X-WR-TIMEZONE:America/New_York
+REFRESH-INTERVAL;VALUE=DURATION:P7D
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:ctk2027-nc-WILM-20270121@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270121T072400
+DTEND;TZID=America/New_York:20270121T092400
+SUMMARY:Highest tides of the month near Wilmington (7% chance of flooding)
+DESCRIPTION:Predicted high tide 4.73 ft MLLW at 8:24 AM at NOAA gauge Wil
+ mington (8658120). Water there has been running about 0.51 ft above pred
+ ictions. Flood level used 5.9 ft MLLW. Check the National Weather Servic
+ e water level forecast for Wilmington before you go: https://water.noaa.
+ gov/gauges/wlon7 . Map flooding with the Sea Level Rise app for Catch th
+ e King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nc-WILM-20270122@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270122T081900
+DTEND;TZID=America/New_York:20270122T101900
+SUMMARY:Highest tides of the month near Wilmington (9% chance of flooding)
+DESCRIPTION:Predicted high tide 4.82 ft MLLW at 9:19 AM at NOAA gauge Wil
+ mington (8658120). Water there has been running about 0.51 ft above pred
+ ictions. Flood level used 5.9 ft MLLW. Check the National Weather Servic
+ e water level forecast for Wilmington before you go: https://water.noaa.
+ gov/gauges/wlon7 . Map flooding with the Sea Level Rise app for Catch th
+ e King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nc-WILM-20270123@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270123T091000
+DTEND;TZID=America/New_York:20270123T111000
+SUMMARY:Highest tides of the month near Wilmington (8% chance of flooding)
+DESCRIPTION:Predicted high tide 4.80 ft MLLW at 10:10 AM at NOAA gauge Wi
+ lmington (8658120). Water there has been running about 0.51 ft above pre
+ dictions. Flood level used 5.9 ft MLLW. Check the National Weather Servi
+ ce water level forecast for Wilmington before you go: https://water.noaa
+ .gov/gauges/wlon7 . Map flooding with the Sea Level Rise app for Catch t
+ he King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nc-WILM-20270220@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270220T075900
+DTEND;TZID=America/New_York:20270220T095900
+SUMMARY:Highest tides of the month near Wilmington (6% chance of flooding)
+DESCRIPTION:Predicted high tide 4.73 ft MLLW at 8:59 AM at NOAA gauge Wil
+ mington (8658120). Water there has been running about 0.51 ft above pred
+ ictions. Flood level used 5.9 ft MLLW. Check the National Weather Servic
+ e water level forecast for Wilmington before you go: https://water.noaa.
+ gov/gauges/wlon7 . Map flooding with the Sea Level Rise app for Catch th
+ e King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nc-WILM-20270221@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270221T084700
+DTEND;TZID=America/New_York:20270221T104700
+SUMMARY:Highest tides of the month near Wilmington (6% chance of flooding)
+DESCRIPTION:Predicted high tide 4.70 ft MLLW at 9:47 AM at NOAA gauge Wil
+ mington (8658120). Water there has been running about 0.51 ft above pred
+ ictions. Flood level used 5.9 ft MLLW. Check the National Weather Servic
+ e water level forecast for Wilmington before you go: https://water.noaa.
+ gov/gauges/wlon7 . Map flooding with the Sea Level Rise app for Catch th
+ e King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nc-WILM-20270222@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270222T093200
+DTEND;TZID=America/New_York:20270222T113200
+SUMMARY:Highest tides of the month near Wilmington (6% chance of flooding)
+DESCRIPTION:Predicted high tide 4.59 ft MLLW at 10:32 AM at NOAA gauge Wi
+ lmington (8658120). Water there has been running about 0.51 ft above pre
+ dictions. Flood level used 5.9 ft MLLW. Check the National Weather Servi
+ ce water level forecast for Wilmington before you go: https://water.noaa
+ .gov/gauges/wlon7 . Map flooding with the Sea Level Rise app for Catch t
+ he King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nc-WILM-20270321@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270321T205600
+DTEND;TZID=America/New_York:20270321T225600
+SUMMARY:Highest tides of the month near Wilmington (15% chance of flooding)
+DESCRIPTION:Predicted high tide 4.97 ft MLLW at 9:56 PM at NOAA gauge Wil
+ mington (8658120). Water there has been running about 0.51 ft above pred
+ ictions. Flood level used 5.9 ft MLLW. Check the National Weather Servic
+ e water level forecast for Wilmington before you go: https://water.noaa.
+ gov/gauges/wlon7 . Map flooding with the Sea Level Rise app for Catch th
+ e King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nc-WILM-20270322@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270322T214300
+DTEND;TZID=America/New_York:20270322T234300
+SUMMARY:Highest tides of the month near Wilmington (20% chance of flooding)
+DESCRIPTION:Predicted high tide 5.06 ft MLLW at 10:43 PM at NOAA gauge Wi
+ lmington (8658120). Water there has been running about 0.51 ft above pre
+ dictions. Flood level used 5.9 ft MLLW. Check the National Weather Servi
+ ce water level forecast for Wilmington before you go: https://water.noaa
+ .gov/gauges/wlon7 . Map flooding with the Sea Level Rise app for Catch t
+ he King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nc-WILM-20270323@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270323T222900
+DTEND;TZID=America/New_York:20270324T002900
+SUMMARY:Highest tides of the month near Wilmington (19% chance of flooding)
+DESCRIPTION:Predicted high tide 5.04 ft MLLW at 11:29 PM at NOAA gauge Wi
+ lmington (8658120). Water there has been running about 0.51 ft above pre
+ dictions. Flood level used 5.9 ft MLLW. Check the National Weather Servi
+ ce water level forecast for Wilmington before you go: https://water.noaa
+ .gov/gauges/wlon7 . Map flooding with the Sea Level Rise app for Catch t
+ he King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nc-WILM-20270419@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270419T203300
+DTEND;TZID=America/New_York:20270419T223300
+SUMMARY:Amplified tide near Wilmington (38% chance of flooding)
+DESCRIPTION:Predicted high tide 5.28 ft MLLW at 9:33 PM at NOAA gauge Wil
+ mington (8658120). Water there has been running about 0.51 ft above pred
+ ictions. Flood level used 5.9 ft MLLW. Check the National Weather Servic
+ e water level forecast for Wilmington before you go: https://water.noaa.
+ gov/gauges/wlon7 . Map flooding with the Sea Level Rise app for Catch th
+ e King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nc-WILM-20270420@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270420T211800
+DTEND;TZID=America/New_York:20270420T231800
+SUMMARY:Amplified tide near Wilmington (40% chance of flooding)
+DESCRIPTION:Predicted high tide 5.30 ft MLLW at 10:18 PM at NOAA gauge Wi
+ lmington (8658120). Water there has been running about 0.51 ft above pre
+ dictions. Flood level used 5.9 ft MLLW. Check the National Weather Servi
+ ce water level forecast for Wilmington before you go: https://water.noaa
+ .gov/gauges/wlon7 . Map flooding with the Sea Level Rise app for Catch t
+ he King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nc-WILM-20270421@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270421T220100
+DTEND;TZID=America/New_York:20270422T000100
+SUMMARY:Highest tides of the month near Wilmington (33% chance of flooding)
+DESCRIPTION:Predicted high tide 5.23 ft MLLW at 11:01 PM at NOAA gauge Wi
+ lmington (8658120). Water there has been running about 0.51 ft above pre
+ dictions. Flood level used 5.9 ft MLLW. Check the National Weather Servi
+ ce water level forecast for Wilmington before you go: https://water.noaa
+ .gov/gauges/wlon7 . Map flooding with the Sea Level Rise app for Catch t
+ he King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nc-WILM-20270517@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270517T192200
+DTEND;TZID=America/New_York:20270517T212200
+SUMMARY:Amplified tide near Wilmington (35% chance of flooding)
+DESCRIPTION:Predicted high tide 5.26 ft MLLW at 8:22 PM at NOAA gauge Wil
+ mington (8658120). Water there has been running about 0.51 ft above pred
+ ictions. Flood level used 5.9 ft MLLW. Check the National Weather Servic
+ e water level forecast for Wilmington before you go: https://water.noaa.
+ gov/gauges/wlon7 . Map flooding with the Sea Level Rise app for Catch th
+ e King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nc-WILM-20270518@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270518T200900
+DTEND;TZID=America/New_York:20270518T220900
+SUMMARY:Amplified tide near Wilmington (41% chance of flooding)
+DESCRIPTION:Predicted high tide 5.31 ft MLLW at 9:09 PM at NOAA gauge Wil
+ mington (8658120). Water there has been running about 0.51 ft above pred
+ ictions. Flood level used 5.9 ft MLLW. Check the National Weather Servic
+ e water level forecast for Wilmington before you go: https://water.noaa.
+ gov/gauges/wlon7 . Map flooding with the Sea Level Rise app for Catch th
+ e King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nc-WILM-20270519@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270519T205300
+DTEND;TZID=America/New_York:20270519T225300
+SUMMARY:Amplified tide near Wilmington (38% chance of flooding)
+DESCRIPTION:Predicted high tide 5.28 ft MLLW at 9:53 PM at NOAA gauge Wil
+ mington (8658120). Water there has been running about 0.51 ft above pred
+ ictions. Flood level used 5.9 ft MLLW. Check the National Weather Servic
+ e water level forecast for Wilmington before you go: https://water.noaa.
+ gov/gauges/wlon7 . Map flooding with the Sea Level Rise app for Catch th
+ e King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nc-WILM-20270604@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270604T210900
+DTEND;TZID=America/New_York:20270604T230900
+SUMMARY:Highest tides of the month near Wilmington (34% chance of flooding)
+DESCRIPTION:Predicted high tide 5.23 ft MLLW at 10:09 PM at NOAA gauge Wi
+ lmington (8658120). Water there has been running about 0.51 ft above pre
+ dictions. Flood level used 5.9 ft MLLW. Check the National Weather Servi
+ ce water level forecast for Wilmington before you go: https://water.noaa
+ .gov/gauges/wlon7 . Map flooding with the Sea Level Rise app for Catch t
+ he King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nc-WILM-20270605@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270605T220100
+DTEND;TZID=America/New_York:20270606T000100
+SUMMARY:Highest tides of the month near Wilmington (34% chance of flooding)
+DESCRIPTION:Predicted high tide 5.24 ft MLLW at 11:01 PM at NOAA gauge Wi
+ lmington (8658120). Water there has been running about 0.51 ft above pre
+ dictions. Flood level used 5.9 ft MLLW. Check the National Weather Servi
+ ce water level forecast for Wilmington before you go: https://water.noaa
+ .gov/gauges/wlon7 . Map flooding with the Sea Level Rise app for Catch t
+ he King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nc-WILM-20270606@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270606T225900
+DTEND;TZID=America/New_York:20270607T005900
+SUMMARY:Highest tides of the month near Wilmington (29% chance of flooding)
+DESCRIPTION:Predicted high tide 5.18 ft MLLW at 11:59 PM at NOAA gauge Wi
+ lmington (8658120). Water there has been running about 0.51 ft above pre
+ dictions. Flood level used 5.9 ft MLLW. Check the National Weather Servi
+ ce water level forecast for Wilmington before you go: https://water.noaa
+ .gov/gauges/wlon7 . Map flooding with the Sea Level Rise app for Catch t
+ he King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nc-WILM-20270703@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270703T205900
+DTEND;TZID=America/New_York:20270703T225900
+SUMMARY:Highest tides of the month near Wilmington (34% chance of flooding)
+DESCRIPTION:Predicted high tide 5.24 ft MLLW at 9:59 PM at NOAA gauge Wil
+ mington (8658120). Water there has been running about 0.51 ft above pred
+ ictions. Flood level used 5.9 ft MLLW. Check the National Weather Servic
+ e water level forecast for Wilmington before you go: https://water.noaa.
+ gov/gauges/wlon7 . Map flooding with the Sea Level Rise app for Catch th
+ e King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nc-WILM-20270704@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270704T215500
+DTEND;TZID=America/New_York:20270704T235500
+SUMMARY:Amplified tide near Wilmington (36% chance of flooding)
+DESCRIPTION:Predicted high tide 5.26 ft MLLW at 10:55 PM at NOAA gauge Wi
+ lmington (8658120). Water there has been running about 0.51 ft above pre
+ dictions. Flood level used 5.9 ft MLLW. Check the National Weather Servi
+ ce water level forecast for Wilmington before you go: https://water.noaa
+ .gov/gauges/wlon7 . Map flooding with the Sea Level Rise app for Catch t
+ he King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nc-WILM-20270705@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270705T225100
+DTEND;TZID=America/New_York:20270706T005100
+SUMMARY:Highest tides of the month near Wilmington (32% chance of flooding)
+DESCRIPTION:Predicted high tide 5.21 ft MLLW at 11:51 PM at NOAA gauge Wi
+ lmington (8658120). Water there has been running about 0.51 ft above pre
+ dictions. Flood level used 5.9 ft MLLW. Check the National Weather Servi
+ ce water level forecast for Wilmington before you go: https://water.noaa
+ .gov/gauges/wlon7 . Map flooding with the Sea Level Rise app for Catch t
+ he King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nc-WILM-20270801@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270801T204500
+DTEND;TZID=America/New_York:20270801T224500
+SUMMARY:Amplified tide near Wilmington (40% chance of flooding)
+DESCRIPTION:Predicted high tide 5.31 ft MLLW at 9:45 PM at NOAA gauge Wil
+ mington (8658120). Water there has been running about 0.51 ft above pred
+ ictions. Flood level used 5.9 ft MLLW. Check the National Weather Servic
+ e water level forecast for Wilmington before you go: https://water.noaa.
+ gov/gauges/wlon7 . Map flooding with the Sea Level Rise app for Catch th
+ e King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nc-WILM-20270802@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270802T213800
+DTEND;TZID=America/New_York:20270802T233800
+SUMMARY:Amplified tide near Wilmington (42% chance of flooding)
+DESCRIPTION:Predicted high tide 5.33 ft MLLW at 10:38 PM at NOAA gauge Wi
+ lmington (8658120). Water there has been running about 0.51 ft above pre
+ dictions. Flood level used 5.9 ft MLLW. Check the National Weather Servi
+ ce water level forecast for Wilmington before you go: https://water.noaa
+ .gov/gauges/wlon7 . Map flooding with the Sea Level Rise app for Catch t
+ he King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nc-WILM-20270803@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270803T223000
+DTEND;TZID=America/New_York:20270804T003000
+SUMMARY:Amplified tide near Wilmington (36% chance of flooding)
+DESCRIPTION:Predicted high tide 5.26 ft MLLW at 11:30 PM at NOAA gauge Wi
+ lmington (8658120). Water there has been running about 0.51 ft above pre
+ dictions. Flood level used 5.9 ft MLLW. Check the National Weather Servi
+ ce water level forecast for Wilmington before you go: https://water.noaa
+ .gov/gauges/wlon7 . Map flooding with the Sea Level Rise app for Catch t
+ he King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nc-WILM-20270829@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270829T193200
+DTEND;TZID=America/New_York:20270829T213200
+SUMMARY:Amplified tide near Wilmington (40% chance of flooding)
+DESCRIPTION:Predicted high tide 5.31 ft MLLW at 8:32 PM at NOAA gauge Wil
+ mington (8658120). Water there has been running about 0.51 ft above pred
+ ictions. Flood level used 5.9 ft MLLW. Check the National Weather Servic
+ e water level forecast for Wilmington before you go: https://water.noaa.
+ gov/gauges/wlon7 . Map flooding with the Sea Level Rise app for Catch th
+ e King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nc-WILM-20270830@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270830T202600
+DTEND;TZID=America/New_York:20270830T222600
+SUMMARY:Amplified tide near Wilmington (48% chance of flooding)
+DESCRIPTION:Predicted high tide 5.39 ft MLLW at 9:26 PM at NOAA gauge Wil
+ mington (8658120). Water there has been running about 0.51 ft above pred
+ ictions. Flood level used 5.9 ft MLLW. Check the National Weather Servic
+ e water level forecast for Wilmington before you go: https://water.noaa.
+ gov/gauges/wlon7 . Map flooding with the Sea Level Rise app for Catch th
+ e King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nc-WILM-20270831@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270831T211500
+DTEND;TZID=America/New_York:20270831T231500
+SUMMARY:Amplified tide near Wilmington (47% chance of flooding)
+DESCRIPTION:Predicted high tide 5.38 ft MLLW at 10:15 PM at NOAA gauge Wi
+ lmington (8658120). Water there has been running about 0.51 ft above pre
+ dictions. Flood level used 5.9 ft MLLW. Check the National Weather Servi
+ ce water level forecast for Wilmington before you go: https://water.noaa
+ .gov/gauges/wlon7 . Map flooding with the Sea Level Rise app for Catch t
+ he King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nc-WILM-20270901@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270901T094100
+DTEND;TZID=America/New_York:20270901T114100
+SUMMARY:Amplified tide near Wilmington (37% chance of flooding)
+DESCRIPTION:Predicted high tide 5.17 ft MLLW at 10:41 AM at NOAA gauge Wi
+ lmington (8658120). Water there has been running about 0.51 ft above pre
+ dictions. Flood level used 5.9 ft MLLW. Check the National Weather Servi
+ ce water level forecast for Wilmington before you go: https://water.noaa
+ .gov/gauges/wlon7 . Map flooding with the Sea Level Rise app for Catch t
+ he King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nc-WILM-20270902@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270902T103400
+DTEND;TZID=America/New_York:20270902T123400
+SUMMARY:Amplified tide near Wilmington (36% chance of flooding)
+DESCRIPTION:Predicted high tide 5.26 ft MLLW at 11:34 AM at NOAA gauge Wi
+ lmington (8658120). Water there has been running about 0.51 ft above pre
+ dictions. Flood level used 5.9 ft MLLW. Check the National Weather Servi
+ ce water level forecast for Wilmington before you go: https://water.noaa
+ .gov/gauges/wlon7 . Map flooding with the Sea Level Rise app for Catch t
+ he King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nc-WILM-20270903@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270903T112600
+DTEND;TZID=America/New_York:20270903T132600
+SUMMARY:Amplified tide near Wilmington (38% chance of flooding)
+DESCRIPTION:Predicted high tide 5.28 ft MLLW at 12:26 PM at NOAA gauge Wi
+ lmington (8658120). Water there has been running about 0.51 ft above pre
+ dictions. Flood level used 5.9 ft MLLW. Check the National Weather Servi
+ ce water level forecast for Wilmington before you go: https://water.noaa
+ .gov/gauges/wlon7 . Map flooding with the Sea Level Rise app for Catch t
+ he King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nc-WILM-20270927@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270927T191000
+DTEND;TZID=America/New_York:20270927T211000
+SUMMARY:Amplified tide near Wilmington (40% chance of flooding)
+DESCRIPTION:Predicted high tide 5.30 ft MLLW at 8:10 PM at NOAA gauge Wil
+ mington (8658120). Water there has been running about 0.51 ft above pred
+ ictions. Flood level used 5.9 ft MLLW. Check the National Weather Servic
+ e water level forecast for Wilmington before you go: https://water.noaa.
+ gov/gauges/wlon7 . Map flooding with the Sea Level Rise app for Catch th
+ e King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nc-WILM-20270928@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270928T073500
+DTEND;TZID=America/New_York:20270928T093500
+SUMMARY:Amplified tide near Wilmington (43% chance of flooding)
+DESCRIPTION:Predicted high tide 5.20 ft MLLW at 8:35 AM at NOAA gauge Wil
+ mington (8658120). Water there has been running about 0.51 ft above pred
+ ictions. Flood level used 5.9 ft MLLW. Check the National Weather Servic
+ e water level forecast for Wilmington before you go: https://water.noaa.
+ gov/gauges/wlon7 . Map flooding with the Sea Level Rise app for Catch th
+ e King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nc-WILM-20270929@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270929T082800
+DTEND;TZID=America/New_York:20270929T102800
+SUMMARY:King tide near Wilmington (52% chance of flooding)
+DESCRIPTION:Predicted high tide 5.42 ft MLLW at 9:28 AM at NOAA gauge Wil
+ mington (8658120). Water there has been running about 0.51 ft above pred
+ ictions. Flood level used 5.9 ft MLLW. Check the National Weather Servic
+ e water level forecast for Wilmington before you go: https://water.noaa.
+ gov/gauges/wlon7 . Map flooding with the Sea Level Rise app for Catch th
+ e King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nc-WILM-20270930@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270930T091900
+DTEND;TZID=America/New_York:20270930T111900
+SUMMARY:King tide near Wilmington (64% chance of flooding)
+DESCRIPTION:Predicted high tide 5.55 ft MLLW at 10:19 AM at NOAA gauge Wi
+ lmington (8658120). Water there has been running about 0.51 ft above pre
+ dictions. Flood level used 5.9 ft MLLW. Check the National Weather Servi
+ ce water level forecast for Wilmington before you go: https://water.noaa
+ .gov/gauges/wlon7 . Map flooding with the Sea Level Rise app for Catch t
+ he King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nc-WILM-20271001@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271001T100700
+DTEND;TZID=America/New_York:20271001T120700
+SUMMARY:King tide near Wilmington (66% chance of flooding)
+DESCRIPTION:Predicted high tide 5.57 ft MLLW at 11:07 AM at NOAA gauge Wi
+ lmington (8658120). Water there has been running about 0.51 ft above pre
+ dictions. Flood level used 5.9 ft MLLW. Check the National Weather Servi
+ ce water level forecast for Wilmington before you go: https://water.noaa
+ .gov/gauges/wlon7 . Map flooding with the Sea Level Rise app for Catch t
+ he King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nc-WILM-20271002@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271002T105600
+DTEND;TZID=America/New_York:20271002T125600
+SUMMARY:King tide near Wilmington (58% chance of flooding)
+DESCRIPTION:Predicted high tide 5.49 ft MLLW at 11:56 AM at NOAA gauge Wi
+ lmington (8658120). Water there has been running about 0.51 ft above pre
+ dictions. Flood level used 5.9 ft MLLW. Check the National Weather Servi
+ ce water level forecast for Wilmington before you go: https://water.noaa
+ .gov/gauges/wlon7 . Map flooding with the Sea Level Rise app for Catch t
+ he King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nc-WILM-20271003@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271003T114500
+DTEND;TZID=America/New_York:20271003T134500
+SUMMARY:Amplified tide near Wilmington (43% chance of flooding)
+DESCRIPTION:Predicted high tide 5.34 ft MLLW at 12:45 PM at NOAA gauge Wi
+ lmington (8658120). Water there has been running about 0.51 ft above pre
+ dictions. Flood level used 5.9 ft MLLW. Check the National Weather Servi
+ ce water level forecast for Wilmington before you go: https://water.noaa
+ .gov/gauges/wlon7 . Map flooding with the Sea Level Rise app for Catch t
+ he King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nc-WILM-20271027@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271027T071700
+DTEND;TZID=America/New_York:20271027T091700
+SUMMARY:Amplified tide near Wilmington (46% chance of flooding)
+DESCRIPTION:Predicted high tide 5.37 ft MLLW at 8:17 AM at NOAA gauge Wil
+ mington (8658120). Water there has been running about 0.51 ft above pred
+ ictions. Flood level used 5.9 ft MLLW. Check the National Weather Servic
+ e water level forecast for Wilmington before you go: https://water.noaa.
+ gov/gauges/wlon7 . Map flooding with the Sea Level Rise app for Catch th
+ e King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nc-WILM-20271028@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271028T080900
+DTEND;TZID=America/New_York:20271028T100900
+SUMMARY:King tide near Wilmington (62% chance of flooding)
+DESCRIPTION:Predicted high tide 5.53 ft MLLW at 9:09 AM at NOAA gauge Wil
+ mington (8658120). Water there has been running about 0.51 ft above pred
+ ictions. Flood level used 5.9 ft MLLW. Check the National Weather Servic
+ e water level forecast for Wilmington before you go: https://water.noaa.
+ gov/gauges/wlon7 . Map flooding with the Sea Level Rise app for Catch th
+ e King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nc-WILM-20271029@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271029T085600
+DTEND;TZID=America/New_York:20271029T105600
+SUMMARY:King tide near Wilmington (68% chance of flooding)
+DESCRIPTION:Predicted high tide 5.59 ft MLLW at 9:56 AM at NOAA gauge Wil
+ mington (8658120). Water there has been running about 0.51 ft above pred
+ ictions. Flood level used 5.9 ft MLLW. Check the National Weather Servic
+ e water level forecast for Wilmington before you go: https://water.noaa.
+ gov/gauges/wlon7 . Map flooding with the Sea Level Rise app for Catch th
+ e King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nc-WILM-20271030@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271030T094200
+DTEND;TZID=America/New_York:20271030T114200
+SUMMARY:King tide near Wilmington (62% chance of flooding)
+DESCRIPTION:Predicted high tide 5.53 ft MLLW at 10:42 AM at NOAA gauge Wi
+ lmington (8658120). Water there has been running about 0.51 ft above pre
+ dictions. Flood level used 5.9 ft MLLW. Check the National Weather Servi
+ ce water level forecast for Wilmington before you go: https://water.noaa
+ .gov/gauges/wlon7 . Map flooding with the Sea Level Rise app for Catch t
+ he King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nc-WILM-20271031@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271031T102800
+DTEND;TZID=America/New_York:20271031T122800
+SUMMARY:Amplified tide near Wilmington (48% chance of flooding)
+DESCRIPTION:Predicted high tide 5.38 ft MLLW at 11:28 AM at NOAA gauge Wi
+ lmington (8658120). Water there has been running about 0.51 ft above pre
+ dictions. Flood level used 5.9 ft MLLW. Check the National Weather Servi
+ ce water level forecast for Wilmington before you go: https://water.noaa
+ .gov/gauges/wlon7 . Map flooding with the Sea Level Rise app for Catch t
+ he King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nc-WILM-20271125@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271125T055800
+DTEND;TZID=America/New_York:20271125T075800
+SUMMARY:Highest tides of the month near Wilmington (29% chance of flooding)
+DESCRIPTION:Predicted high tide 5.18 ft MLLW at 6:58 AM at NOAA gauge Wil
+ mington (8658120). Water there has been running about 0.51 ft above pred
+ ictions. Flood level used 5.9 ft MLLW. Check the National Weather Servic
+ e water level forecast for Wilmington before you go: https://water.noaa.
+ gov/gauges/wlon7 . Map flooding with the Sea Level Rise app for Catch th
+ e King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nc-WILM-20271126@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271126T064800
+DTEND;TZID=America/New_York:20271126T084800
+SUMMARY:Amplified tide near Wilmington (36% chance of flooding)
+DESCRIPTION:Predicted high tide 5.26 ft MLLW at 7:48 AM at NOAA gauge Wil
+ mington (8658120). Water there has been running about 0.51 ft above pred
+ ictions. Flood level used 5.9 ft MLLW. Check the National Weather Servic
+ e water level forecast for Wilmington before you go: https://water.noaa.
+ gov/gauges/wlon7 . Map flooding with the Sea Level Rise app for Catch th
+ e King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nc-WILM-20271127@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271127T073500
+DTEND;TZID=America/New_York:20271127T093500
+SUMMARY:Amplified tide near Wilmington (35% chance of flooding)
+DESCRIPTION:Predicted high tide 5.26 ft MLLW at 8:35 AM at NOAA gauge Wil
+ mington (8658120). Water there has been running about 0.51 ft above pred
+ ictions. Flood level used 5.9 ft MLLW. Check the National Weather Servic
+ e water level forecast for Wilmington before you go: https://water.noaa.
+ gov/gauges/wlon7 . Map flooding with the Sea Level Rise app for Catch th
+ e King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nc-WILM-20271213@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271213T074900
+DTEND;TZID=America/New_York:20271213T094900
+SUMMARY:Highest tides of the month near Wilmington (9% chance of flooding)
+DESCRIPTION:Predicted high tide 4.85 ft MLLW at 8:49 AM at NOAA gauge Wil
+ mington (8658120). Water there has been running about 0.51 ft above pred
+ ictions. Flood level used 5.9 ft MLLW. Check the National Weather Servic
+ e water level forecast for Wilmington before you go: https://water.noaa.
+ gov/gauges/wlon7 . Map flooding with the Sea Level Rise app for Catch th
+ e King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nc-WILM-20271214@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271214T083700
+DTEND;TZID=America/New_York:20271214T103700
+SUMMARY:Highest tides of the month near Wilmington (11% chance of flooding)
+DESCRIPTION:Predicted high tide 4.90 ft MLLW at 9:37 AM at NOAA gauge Wil
+ mington (8658120). Water there has been running about 0.51 ft above pred
+ ictions. Flood level used 5.9 ft MLLW. Check the National Weather Servic
+ e water level forecast for Wilmington before you go: https://water.noaa.
+ gov/gauges/wlon7 . Map flooding with the Sea Level Rise app for Catch th
+ e King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nc-WILM-20271215@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271215T092900
+DTEND;TZID=America/New_York:20271215T112900
+SUMMARY:Highest tides of the month near Wilmington (11% chance of flooding)
+DESCRIPTION:Predicted high tide 4.89 ft MLLW at 10:29 AM at NOAA gauge Wi
+ lmington (8658120). Water there has been running about 0.51 ft above pre
+ dictions. Flood level used 5.9 ft MLLW. Check the National Weather Servi
+ ce water level forecast for Wilmington before you go: https://water.noaa
+ .gov/gauges/wlon7 . Map flooding with the Sea Level Rise app for Catch t
+ he King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR
