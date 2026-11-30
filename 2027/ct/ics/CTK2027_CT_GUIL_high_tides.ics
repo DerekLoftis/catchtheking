@@ -1,0 +1,683 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//VIMS CCRM//Connecticut Tidal Flooding Calendar 2027//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:2027 high tides (CT) - Guilford Harbor
+X-WR-TIMEZONE:America/New_York
+REFRESH-INTERVAL;VALUE=DURATION:P7D
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:ctk2027-ct-GUIL-20270121@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270121T083300
+DTEND;TZID=America/New_York:20270121T103300
+SUMMARY:Highest tides of the month near Guilford Harbor (10% chance of fl
+ ooding)
+DESCRIPTION:Predicted high tide 5.92 ft MLLW at 9:33 AM at NOAA tide stat
+ ion Guilford Harbor (8464445). Predicted only: no water level sensor her
+ e\, so the chance comes from the NOAA gauge at New Haven. Check the Nati
+ onal Weather Service water level forecast for New Haven before you go: h
+ ttps://water.noaa.gov/gauges/nwhc3 . Map flooding with the Sea Level Ris
+ e app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ct-GUIL-20270122@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270122T092700
+DTEND;TZID=America/New_York:20270122T112700
+SUMMARY:Highest tides of the month near Guilford Harbor (15% chance of fl
+ ooding)
+DESCRIPTION:Predicted high tide 6.04 ft MLLW at 10:27 AM at NOAA tide sta
+ tion Guilford Harbor (8464445). Predicted only: no water level sensor he
+ re\, so the chance comes from the NOAA gauge at New Haven. Check the Nat
+ ional Weather Service water level forecast for New Haven before you go: 
+ https://water.noaa.gov/gauges/nwhc3 . Map flooding with the Sea Level Ri
+ se app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ct-GUIL-20270123@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270123T101900
+DTEND;TZID=America/New_York:20270123T121900
+SUMMARY:Highest tides of the month near Guilford Harbor (15% chance of fl
+ ooding)
+DESCRIPTION:Predicted high tide 6.03 ft MLLW at 11:19 AM at NOAA tide sta
+ tion Guilford Harbor (8464445). Predicted only: no water level sensor he
+ re\, so the chance comes from the NOAA gauge at New Haven. Check the Nat
+ ional Weather Service water level forecast for New Haven before you go: 
+ https://water.noaa.gov/gauges/nwhc3 . Map flooding with the Sea Level Ri
+ se app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ct-GUIL-20270219@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270219T082100
+DTEND;TZID=America/New_York:20270219T102100
+SUMMARY:Highest tides of the month near Guilford Harbor (7% chance of flo
+ oding)
+DESCRIPTION:Predicted high tide 5.79 ft MLLW at 9:21 AM at NOAA tide stat
+ ion Guilford Harbor (8464445). Predicted only: no water level sensor her
+ e\, so the chance comes from the NOAA gauge at New Haven. Check the Nati
+ onal Weather Service water level forecast for New Haven before you go: h
+ ttps://water.noaa.gov/gauges/nwhc3 . Map flooding with the Sea Level Ris
+ e app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ct-GUIL-20270220@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270220T091300
+DTEND;TZID=America/New_York:20270220T111300
+SUMMARY:Highest tides of the month near Guilford Harbor (10% chance of fl
+ ooding)
+DESCRIPTION:Predicted high tide 5.91 ft MLLW at 10:13 AM at NOAA tide sta
+ tion Guilford Harbor (8464445). Predicted only: no water level sensor he
+ re\, so the chance comes from the NOAA gauge at New Haven. Check the Nat
+ ional Weather Service water level forecast for New Haven before you go: 
+ https://water.noaa.gov/gauges/nwhc3 . Map flooding with the Sea Level Ri
+ se app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ct-GUIL-20270221@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270221T100300
+DTEND;TZID=America/New_York:20270221T120300
+SUMMARY:Highest tides of the month near Guilford Harbor (10% chance of fl
+ ooding)
+DESCRIPTION:Predicted high tide 5.91 ft MLLW at 11:03 AM at NOAA tide sta
+ tion Guilford Harbor (8464445). Predicted only: no water level sensor he
+ re\, so the chance comes from the NOAA gauge at New Haven. Check the Nat
+ ional Weather Service water level forecast for New Haven before you go: 
+ https://water.noaa.gov/gauges/nwhc3 . Map flooding with the Sea Level Ri
+ se app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ct-GUIL-20270323@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270322T230500
+DTEND;TZID=America/New_York:20270323T010500
+SUMMARY:Highest tides of the month near Guilford Harbor (16% chance of fl
+ ooding)
+DESCRIPTION:Predicted high tide 6.05 ft MLLW at 12:05 AM at NOAA tide sta
+ tion Guilford Harbor (8464445). Predicted only: no water level sensor he
+ re\, so the chance comes from the NOAA gauge at New Haven. Check the Nat
+ ional Weather Service water level forecast for New Haven before you go: 
+ https://water.noaa.gov/gauges/nwhc3 . Map flooding with the Sea Level Ri
+ se app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ct-GUIL-20270324@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270323T234900
+DTEND;TZID=America/New_York:20270324T014900
+SUMMARY:Highest tides of the month near Guilford Harbor (14% chance of fl
+ ooding)
+DESCRIPTION:Predicted high tide 6.01 ft MLLW at 12:49 AM at NOAA tide sta
+ tion Guilford Harbor (8464445). Predicted only: no water level sensor he
+ re\, so the chance comes from the NOAA gauge at New Haven. Check the Nat
+ ional Weather Service water level forecast for New Haven before you go: 
+ https://water.noaa.gov/gauges/nwhc3 . Map flooding with the Sea Level Ri
+ se app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ct-GUIL-20270325@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270325T003300
+DTEND;TZID=America/New_York:20270325T023300
+SUMMARY:Highest tides of the month near Guilford Harbor (8% chance of flo
+ oding)
+DESCRIPTION:Predicted high tide 5.85 ft MLLW at 1:33 AM at NOAA tide stat
+ ion Guilford Harbor (8464445). Predicted only: no water level sensor her
+ e\, so the chance comes from the NOAA gauge at New Haven. Check the Nati
+ onal Weather Service water level forecast for New Haven before you go: h
+ ttps://water.noaa.gov/gauges/nwhc3 . Map flooding with the Sea Level Ris
+ e app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ct-GUIL-20270418@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270418T211100
+DTEND;TZID=America/New_York:20270418T231100
+SUMMARY:Highest tides of the month near Guilford Harbor (12% chance of fl
+ ooding)
+DESCRIPTION:Predicted high tide 5.98 ft MLLW at 10:11 PM at NOAA tide sta
+ tion Guilford Harbor (8464445). Predicted only: no water level sensor he
+ re\, so the chance comes from the NOAA gauge at New Haven. Check the Nat
+ ional Weather Service water level forecast for New Haven before you go: 
+ https://water.noaa.gov/gauges/nwhc3 . Map flooding with the Sea Level Ri
+ se app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ct-GUIL-20270419@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270419T215700
+DTEND;TZID=America/New_York:20270419T235700
+SUMMARY:Highest tides of the month near Guilford Harbor (18% chance of fl
+ ooding)
+DESCRIPTION:Predicted high tide 6.10 ft MLLW at 10:57 PM at NOAA tide sta
+ tion Guilford Harbor (8464445). Predicted only: no water level sensor he
+ re\, so the chance comes from the NOAA gauge at New Haven. Check the Nat
+ ional Weather Service water level forecast for New Haven before you go: 
+ https://water.noaa.gov/gauges/nwhc3 . Map flooding with the Sea Level Ri
+ se app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ct-GUIL-20270420@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270420T224000
+DTEND;TZID=America/New_York:20270421T004000
+SUMMARY:Highest tides of the month near Guilford Harbor (18% chance of fl
+ ooding)
+DESCRIPTION:Predicted high tide 6.10 ft MLLW at 11:40 PM at NOAA tide sta
+ tion Guilford Harbor (8464445). Predicted only: no water level sensor he
+ re\, so the chance comes from the NOAA gauge at New Haven. Check the Nat
+ ional Weather Service water level forecast for New Haven before you go: 
+ https://water.noaa.gov/gauges/nwhc3 . Map flooding with the Sea Level Ri
+ se app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ct-GUIL-20270517@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270517T204800
+DTEND;TZID=America/New_York:20270517T224800
+SUMMARY:Highest tides of the month near Guilford Harbor (13% chance of fl
+ ooding)
+DESCRIPTION:Predicted high tide 6.00 ft MLLW at 9:48 PM at NOAA tide stat
+ ion Guilford Harbor (8464445). Predicted only: no water level sensor her
+ e\, so the chance comes from the NOAA gauge at New Haven. Check the Nati
+ onal Weather Service water level forecast for New Haven before you go: h
+ ttps://water.noaa.gov/gauges/nwhc3 . Map flooding with the Sea Level Ris
+ e app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ct-GUIL-20270518@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270518T213400
+DTEND;TZID=America/New_York:20270518T233400
+SUMMARY:Highest tides of the month near Guilford Harbor (14% chance of fl
+ ooding)
+DESCRIPTION:Predicted high tide 6.02 ft MLLW at 10:34 PM at NOAA tide sta
+ tion Guilford Harbor (8464445). Predicted only: no water level sensor he
+ re\, so the chance comes from the NOAA gauge at New Haven. Check the Nat
+ ional Weather Service water level forecast for New Haven before you go: 
+ https://water.noaa.gov/gauges/nwhc3 . Map flooding with the Sea Level Ri
+ se app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ct-GUIL-20270519@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270519T221700
+DTEND;TZID=America/New_York:20270520T001700
+SUMMARY:Highest tides of the month near Guilford Harbor (11% chance of fl
+ ooding)
+DESCRIPTION:Predicted high tide 5.96 ft MLLW at 11:17 PM at NOAA tide sta
+ tion Guilford Harbor (8464445). Predicted only: no water level sensor he
+ re\, so the chance comes from the NOAA gauge at New Haven. Check the Nat
+ ional Weather Service water level forecast for New Haven before you go: 
+ https://water.noaa.gov/gauges/nwhc3 . Map flooding with the Sea Level Ri
+ se app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ct-GUIL-20270606@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270605T232100
+DTEND;TZID=America/New_York:20270606T012100
+SUMMARY:Highest tides of the month near Guilford Harbor (27% chance of fl
+ ooding)
+DESCRIPTION:Predicted high tide 6.23 ft MLLW at 12:21 AM at NOAA tide sta
+ tion Guilford Harbor (8464445). Predicted only: no water level sensor he
+ re\, so the chance comes from the NOAA gauge at New Haven. Check the Nat
+ ional Weather Service water level forecast for New Haven before you go: 
+ https://water.noaa.gov/gauges/nwhc3 . Map flooding with the Sea Level Ri
+ se app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ct-GUIL-20270607@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270607T001500
+DTEND;TZID=America/New_York:20270607T021500
+SUMMARY:Highest tides of the month near Guilford Harbor (23% chance of fl
+ ooding)
+DESCRIPTION:Predicted high tide 6.17 ft MLLW at 1:15 AM at NOAA tide stat
+ ion Guilford Harbor (8464445). Predicted only: no water level sensor her
+ e\, so the chance comes from the NOAA gauge at New Haven. Check the Nati
+ onal Weather Service water level forecast for New Haven before you go: h
+ ttps://water.noaa.gov/gauges/nwhc3 . Map flooding with the Sea Level Ris
+ e app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ct-GUIL-20270608@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270608T011100
+DTEND;TZID=America/New_York:20270608T031100
+SUMMARY:Highest tides of the month near Guilford Harbor (15% chance of fl
+ ooding)
+DESCRIPTION:Predicted high tide 6.04 ft MLLW at 2:11 AM at NOAA tide stat
+ ion Guilford Harbor (8464445). Predicted only: no water level sensor her
+ e\, so the chance comes from the NOAA gauge at New Haven. Check the Nati
+ onal Weather Service water level forecast for New Haven before you go: h
+ ttps://water.noaa.gov/gauges/nwhc3 . Map flooding with the Sea Level Ris
+ e app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ct-GUIL-20270703@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270703T221300
+DTEND;TZID=America/New_York:20270704T001300
+SUMMARY:Amplified tide near Guilford Harbor (32% chance of flooding)
+DESCRIPTION:Predicted high tide 6.28 ft MLLW at 11:13 PM at NOAA tide sta
+ tion Guilford Harbor (8464445). Predicted only: no water level sensor he
+ re\, so the chance comes from the NOAA gauge at New Haven. Check the Nat
+ ional Weather Service water level forecast for New Haven before you go: 
+ https://water.noaa.gov/gauges/nwhc3 . Map flooding with the Sea Level Ri
+ se app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ct-GUIL-20270705@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270704T230700
+DTEND;TZID=America/New_York:20270705T010700
+SUMMARY:Amplified tide near Guilford Harbor (38% chance of flooding)
+DESCRIPTION:Predicted high tide 6.33 ft MLLW at 12:07 AM at NOAA tide sta
+ tion Guilford Harbor (8464445). Predicted only: no water level sensor he
+ re\, so the chance comes from the NOAA gauge at New Haven. Check the Nat
+ ional Weather Service water level forecast for New Haven before you go: 
+ https://water.noaa.gov/gauges/nwhc3 . Map flooding with the Sea Level Ri
+ se app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ct-GUIL-20270706@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270706T000100
+DTEND;TZID=America/New_York:20270706T020100
+SUMMARY:Amplified tide near Guilford Harbor (33% chance of flooding)
+DESCRIPTION:Predicted high tide 6.29 ft MLLW at 1:01 AM at NOAA tide stat
+ ion Guilford Harbor (8464445). Predicted only: no water level sensor her
+ e\, so the chance comes from the NOAA gauge at New Haven. Check the Nati
+ onal Weather Service water level forecast for New Haven before you go: h
+ ttps://water.noaa.gov/gauges/nwhc3 . Map flooding with the Sea Level Ris
+ e app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ct-GUIL-20270707@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270707T005600
+DTEND;TZID=America/New_York:20270707T025600
+SUMMARY:Highest tides of the month near Guilford Harbor (20% chance of fl
+ ooding)
+DESCRIPTION:Predicted high tide 6.14 ft MLLW at 1:56 AM at NOAA tide stat
+ ion Guilford Harbor (8464445). Predicted only: no water level sensor her
+ e\, so the chance comes from the NOAA gauge at New Haven. Check the Nati
+ onal Weather Service water level forecast for New Haven before you go: h
+ ttps://water.noaa.gov/gauges/nwhc3 . Map flooding with the Sea Level Ris
+ e app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ct-GUIL-20270801@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270801T215800
+DTEND;TZID=America/New_York:20270801T235800
+SUMMARY:Amplified tide near Guilford Harbor (37% chance of flooding)
+DESCRIPTION:Predicted high tide 6.31 ft MLLW at 10:58 PM at NOAA tide sta
+ tion Guilford Harbor (8464445). Predicted only: no water level sensor he
+ re\, so the chance comes from the NOAA gauge at New Haven. Check the Nat
+ ional Weather Service water level forecast for New Haven before you go: 
+ https://water.noaa.gov/gauges/nwhc3 . Map flooding with the Sea Level Ri
+ se app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ct-GUIL-20270802@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270802T225100
+DTEND;TZID=America/New_York:20270803T005100
+SUMMARY:Amplified tide near Guilford Harbor (44% chance of flooding)
+DESCRIPTION:Predicted high tide 6.37 ft MLLW at 11:51 PM at NOAA tide sta
+ tion Guilford Harbor (8464445). Predicted only: no water level sensor he
+ re\, so the chance comes from the NOAA gauge at New Haven. Check the Nat
+ ional Weather Service water level forecast for New Haven before you go: 
+ https://water.noaa.gov/gauges/nwhc3 . Map flooding with the Sea Level Ri
+ se app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ct-GUIL-20270804@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270804T121600
+DTEND;TZID=America/New_York:20270804T141600
+SUMMARY:Amplified tide near Guilford Harbor (36% chance of flooding)
+DESCRIPTION:Predicted high tide 6.18 ft MLLW at 1:16 PM at NOAA tide stat
+ ion Guilford Harbor (8464445). Predicted only: no water level sensor her
+ e\, so the chance comes from the NOAA gauge at New Haven. Check the Nati
+ onal Weather Service water level forecast for New Haven before you go: h
+ ttps://water.noaa.gov/gauges/nwhc3 . Map flooding with the Sea Level Ris
+ e app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ct-GUIL-20270805@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270805T130700
+DTEND;TZID=America/New_York:20270805T150700
+SUMMARY:Highest tides of the month near Guilford Harbor (29% chance of fl
+ ooding)
+DESCRIPTION:Predicted high tide 6.24 ft MLLW at 2:07 PM at NOAA tide stat
+ ion Guilford Harbor (8464445). Predicted only: no water level sensor her
+ e\, so the chance comes from the NOAA gauge at New Haven. Check the Nati
+ onal Weather Service water level forecast for New Haven before you go: h
+ ttps://water.noaa.gov/gauges/nwhc3 . Map flooding with the Sea Level Ris
+ e app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ct-GUIL-20270806@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270806T135900
+DTEND;TZID=America/New_York:20270806T155900
+SUMMARY:Highest tides of the month near Guilford Harbor (25% chance of fl
+ ooding)
+DESCRIPTION:Predicted high tide 6.20 ft MLLW at 2:59 PM at NOAA tide stat
+ ion Guilford Harbor (8464445). Predicted only: no water level sensor her
+ e\, so the chance comes from the NOAA gauge at New Haven. Check the Nati
+ onal Weather Service water level forecast for New Haven before you go: h
+ ttps://water.noaa.gov/gauges/nwhc3 . Map flooding with the Sea Level Ris
+ e app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ct-GUIL-20270830@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270830T214300
+DTEND;TZID=America/New_York:20270830T234300
+SUMMARY:Amplified tide near Guilford Harbor (29% chance of flooding)
+DESCRIPTION:Predicted high tide 6.26 ft MLLW at 10:43 PM at NOAA tide sta
+ tion Guilford Harbor (8464445). Predicted only: no water level sensor he
+ re\, so the chance comes from the NOAA gauge at New Haven. Check the Nat
+ ional Weather Service water level forecast for New Haven before you go: 
+ https://water.noaa.gov/gauges/nwhc3 . Map flooding with the Sea Level Ri
+ se app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ct-GUIL-20270831@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270831T223400
+DTEND;TZID=America/New_York:20270901T003400
+SUMMARY:Amplified tide near Guilford Harbor (34% chance of flooding)
+DESCRIPTION:Predicted high tide 6.29 ft MLLW at 11:34 PM at NOAA tide sta
+ tion Guilford Harbor (8464445). Predicted only: no water level sensor he
+ re\, so the chance comes from the NOAA gauge at New Haven. Check the Nat
+ ional Weather Service water level forecast for New Haven before you go: 
+ https://water.noaa.gov/gauges/nwhc3 . Map flooding with the Sea Level Ri
+ se app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ct-GUIL-20270901@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270901T110200
+DTEND;TZID=America/New_York:20270901T130200
+SUMMARY:Amplified tide near Guilford Harbor (41% chance of flooding)
+DESCRIPTION:Predicted high tide 6.35 ft MLLW at 12:02 PM at NOAA tide sta
+ tion Guilford Harbor (8464445). Predicted only: no water level sensor he
+ re\, so the chance comes from the NOAA gauge at New Haven. Check the Nat
+ ional Weather Service water level forecast for New Haven before you go: 
+ https://water.noaa.gov/gauges/nwhc3 . Map flooding with the Sea Level Ri
+ se app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ct-GUIL-20270902@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270902T115000
+DTEND;TZID=America/New_York:20270902T135000
+SUMMARY:Amplified tide near Guilford Harbor (52% chance of flooding)
+DESCRIPTION:Predicted high tide 6.45 ft MLLW at 12:50 PM at NOAA tide sta
+ tion Guilford Harbor (8464445). Predicted only: no water level sensor he
+ re\, so the chance comes from the NOAA gauge at New Haven. Check the Nat
+ ional Weather Service water level forecast for New Haven before you go: 
+ https://water.noaa.gov/gauges/nwhc3 . Map flooding with the Sea Level Ri
+ se app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ct-GUIL-20270903@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270903T123900
+DTEND;TZID=America/New_York:20270903T143900
+SUMMARY:Amplified tide near Guilford Harbor (47% chance of flooding)
+DESCRIPTION:Predicted high tide 6.41 ft MLLW at 1:39 PM at NOAA tide stat
+ ion Guilford Harbor (8464445). Predicted only: no water level sensor her
+ e\, so the chance comes from the NOAA gauge at New Haven. Check the Nati
+ onal Weather Service water level forecast for New Haven before you go: h
+ ttps://water.noaa.gov/gauges/nwhc3 . Map flooding with the Sea Level Ris
+ e app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ct-GUIL-20270929@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270929T095100
+DTEND;TZID=America/New_York:20270929T115100
+SUMMARY:Amplified tide near Guilford Harbor (43% chance of flooding)
+DESCRIPTION:Predicted high tide 6.37 ft MLLW at 10:51 AM at NOAA tide sta
+ tion Guilford Harbor (8464445). Predicted only: no water level sensor he
+ re\, so the chance comes from the NOAA gauge at New Haven. Check the Nat
+ ional Weather Service water level forecast for New Haven before you go: 
+ https://water.noaa.gov/gauges/nwhc3 . Map flooding with the Sea Level Ri
+ se app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ct-GUIL-20270930@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270930T103800
+DTEND;TZID=America/New_York:20270930T123800
+SUMMARY:King tide near Guilford Harbor (60% chance of flooding)
+DESCRIPTION:Predicted high tide 6.51 ft MLLW at 11:38 AM at NOAA tide sta
+ tion Guilford Harbor (8464445). Predicted only: no water level sensor he
+ re\, so the chance comes from the NOAA gauge at New Haven. Check the Nat
+ ional Weather Service water level forecast for New Haven before you go: 
+ https://water.noaa.gov/gauges/nwhc3 . Map flooding with the Sea Level Ri
+ se app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ct-GUIL-20271001@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271001T112400
+DTEND;TZID=America/New_York:20271001T132400
+SUMMARY:King tide near Guilford Harbor (58% chance of flooding)
+DESCRIPTION:Predicted high tide 6.50 ft MLLW at 12:24 PM at NOAA tide sta
+ tion Guilford Harbor (8464445). Predicted only: no water level sensor he
+ re\, so the chance comes from the NOAA gauge at New Haven. Check the Nat
+ ional Weather Service water level forecast for New Haven before you go: 
+ https://water.noaa.gov/gauges/nwhc3 . Map flooding with the Sea Level Ri
+ se app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ct-GUIL-20271002@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271002T121000
+DTEND;TZID=America/New_York:20271002T141000
+SUMMARY:Amplified tide near Guilford Harbor (41% chance of flooding)
+DESCRIPTION:Predicted high tide 6.35 ft MLLW at 1:10 PM at NOAA tide stat
+ ion Guilford Harbor (8464445). Predicted only: no water level sensor her
+ e\, so the chance comes from the NOAA gauge at New Haven. Check the Nati
+ onal Weather Service water level forecast for New Haven before you go: h
+ ttps://water.noaa.gov/gauges/nwhc3 . Map flooding with the Sea Level Ris
+ e app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ct-GUIL-20271028@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271028T093000
+DTEND;TZID=America/New_York:20271028T113000
+SUMMARY:Amplified tide near Guilford Harbor (40% chance of flooding)
+DESCRIPTION:Predicted high tide 6.34 ft MLLW at 10:30 AM at NOAA tide sta
+ tion Guilford Harbor (8464445). Predicted only: no water level sensor he
+ re\, so the chance comes from the NOAA gauge at New Haven. Check the Nat
+ ional Weather Service water level forecast for New Haven before you go: 
+ https://water.noaa.gov/gauges/nwhc3 . Map flooding with the Sea Level Ri
+ se app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ct-GUIL-20271029@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271029T101500
+DTEND;TZID=America/New_York:20271029T121500
+SUMMARY:Amplified tide near Guilford Harbor (45% chance of flooding)
+DESCRIPTION:Predicted high tide 6.38 ft MLLW at 11:15 AM at NOAA tide sta
+ tion Guilford Harbor (8464445). Predicted only: no water level sensor he
+ re\, so the chance comes from the NOAA gauge at New Haven. Check the Nat
+ ional Weather Service water level forecast for New Haven before you go: 
+ https://water.noaa.gov/gauges/nwhc3 . Map flooding with the Sea Level Ri
+ se app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ct-GUIL-20271030@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271030T110000
+DTEND;TZID=America/New_York:20271030T130000
+SUMMARY:Amplified tide near Guilford Harbor (33% chance of flooding)
+DESCRIPTION:Predicted high tide 6.29 ft MLLW at 12:00 PM at NOAA tide sta
+ tion Guilford Harbor (8464445). Predicted only: no water level sensor he
+ re\, so the chance comes from the NOAA gauge at New Haven. Check the Nat
+ ional Weather Service water level forecast for New Haven before you go: 
+ https://water.noaa.gov/gauges/nwhc3 . Map flooding with the Sea Level Ri
+ se app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ct-GUIL-20271125@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271125T072300
+DTEND;TZID=America/New_York:20271125T092300
+SUMMARY:Highest tides of the month near Guilford Harbor (12% chance of fl
+ ooding)
+DESCRIPTION:Predicted high tide 5.97 ft MLLW at 8:23 AM at NOAA tide stat
+ ion Guilford Harbor (8464445). Predicted only: no water level sensor her
+ e\, so the chance comes from the NOAA gauge at New Haven. Check the Nati
+ onal Weather Service water level forecast for New Haven before you go: h
+ ttps://water.noaa.gov/gauges/nwhc3 . Map flooding with the Sea Level Ris
+ e app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ct-GUIL-20271126@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271126T081100
+DTEND;TZID=America/New_York:20271126T101100
+SUMMARY:Highest tides of the month near Guilford Harbor (15% chance of fl
+ ooding)
+DESCRIPTION:Predicted high tide 6.04 ft MLLW at 9:11 AM at NOAA tide stat
+ ion Guilford Harbor (8464445). Predicted only: no water level sensor her
+ e\, so the chance comes from the NOAA gauge at New Haven. Check the Nati
+ onal Weather Service water level forecast for New Haven before you go: h
+ ttps://water.noaa.gov/gauges/nwhc3 . Map flooding with the Sea Level Ris
+ e app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ct-GUIL-20271127@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271127T085600
+DTEND;TZID=America/New_York:20271127T105600
+SUMMARY:Highest tides of the month near Guilford Harbor (14% chance of fl
+ ooding)
+DESCRIPTION:Predicted high tide 6.01 ft MLLW at 9:56 AM at NOAA tide stat
+ ion Guilford Harbor (8464445). Predicted only: no water level sensor her
+ e\, so the chance comes from the NOAA gauge at New Haven. Check the Nati
+ onal Weather Service water level forecast for New Haven before you go: h
+ ttps://water.noaa.gov/gauges/nwhc3 . Map flooding with the Sea Level Ris
+ e app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ct-GUIL-20271213@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271213T090900
+DTEND;TZID=America/New_York:20271213T110900
+SUMMARY:Highest tides of the month near Guilford Harbor (9% chance of flo
+ oding)
+DESCRIPTION:Predicted high tide 5.87 ft MLLW at 10:09 AM at NOAA tide sta
+ tion Guilford Harbor (8464445). Predicted only: no water level sensor he
+ re\, so the chance comes from the NOAA gauge at New Haven. Check the Nat
+ ional Weather Service water level forecast for New Haven before you go: 
+ https://water.noaa.gov/gauges/nwhc3 . Map flooding with the Sea Level Ri
+ se app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ct-GUIL-20271214@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271214T095700
+DTEND;TZID=America/New_York:20271214T115700
+SUMMARY:Highest tides of the month near Guilford Harbor (11% chance of fl
+ ooding)
+DESCRIPTION:Predicted high tide 5.94 ft MLLW at 10:57 AM at NOAA tide sta
+ tion Guilford Harbor (8464445). Predicted only: no water level sensor he
+ re\, so the chance comes from the NOAA gauge at New Haven. Check the Nat
+ ional Weather Service water level forecast for New Haven before you go: 
+ https://water.noaa.gov/gauges/nwhc3 . Map flooding with the Sea Level Ri
+ se app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ct-GUIL-20271215@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271215T104700
+DTEND;TZID=America/New_York:20271215T124700
+SUMMARY:Highest tides of the month near Guilford Harbor (11% chance of fl
+ ooding)
+DESCRIPTION:Predicted high tide 5.93 ft MLLW at 11:47 AM at NOAA tide sta
+ tion Guilford Harbor (8464445). Predicted only: no water level sensor he
+ re\, so the chance comes from the NOAA gauge at New Haven. Check the Nat
+ ional Weather Service water level forecast for New Haven before you go: 
+ https://water.noaa.gov/gauges/nwhc3 . Map flooding with the Sea Level Ri
+ se app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,701 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//VIMS CCRM//New Jersey Tidal Flooding Calendar 2027//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:2027 high tides (NJ) - Salem
+X-WR-TIMEZONE:America/New_York
+REFRESH-INTERVAL;VALUE=DURATION:P7D
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:ctk2027-nj-SALM-20270122@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270122T102700
+DTEND;TZID=America/New_York:20270122T122700
+SUMMARY:Highest tides of the month near Salem (4% chance of flooding)
+DESCRIPTION:Predicted high tide 4.40 ft MLLW at 11:27 AM at NOAA tide sta
+ tion Salem (8537979). Predicted only: no water level sensor here\, so th
+ e chance comes from the NOAA gauge at Marcus Hook (Wilmington area). Che
+ ck the National Weather Service water level forecast for Marcus Hook (Wi
+ lmington area) before you go: https://water.noaa.gov/gauges/mrcp1 . Map 
+ flooding with the Sea Level Rise app for Catch the King: https://www.vim
+ s.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-SALM-20270123@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270123T112000
+DTEND;TZID=America/New_York:20270123T132000
+SUMMARY:Highest tides of the month near Salem (5% chance of flooding)
+DESCRIPTION:Predicted high tide 4.42 ft MLLW at 12:20 PM at NOAA tide sta
+ tion Salem (8537979). Predicted only: no water level sensor here\, so th
+ e chance comes from the NOAA gauge at Marcus Hook (Wilmington area). Che
+ ck the National Weather Service water level forecast for Marcus Hook (Wi
+ lmington area) before you go: https://water.noaa.gov/gauges/mrcp1 . Map 
+ flooding with the Sea Level Rise app for Catch the King: https://www.vim
+ s.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-SALM-20270124@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270124T121200
+DTEND;TZID=America/New_York:20270124T141200
+SUMMARY:Highest tides of the month near Salem (4% chance of flooding)
+DESCRIPTION:Predicted high tide 4.38 ft MLLW at 1:12 PM at NOAA tide stat
+ ion Salem (8537979). Predicted only: no water level sensor here\, so the
+  chance comes from the NOAA gauge at Marcus Hook (Wilmington area). Chec
+ k the National Weather Service water level forecast for Marcus Hook (Wil
+ mington area) before you go: https://water.noaa.gov/gauges/mrcp1 . Map f
+ looding with the Sea Level Rise app for Catch the King: https://www.vims
+ .edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-SALM-20270220@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270220T101300
+DTEND;TZID=America/New_York:20270220T121300
+SUMMARY:Highest tides of the month near Salem (5% chance of flooding)
+DESCRIPTION:Predicted high tide 4.42 ft MLLW at 11:13 AM at NOAA tide sta
+ tion Salem (8537979). Predicted only: no water level sensor here\, so th
+ e chance comes from the NOAA gauge at Marcus Hook (Wilmington area). Che
+ ck the National Weather Service water level forecast for Marcus Hook (Wi
+ lmington area) before you go: https://water.noaa.gov/gauges/mrcp1 . Map 
+ flooding with the Sea Level Rise app for Catch the King: https://www.vim
+ s.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-SALM-20270221@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270221T110300
+DTEND;TZID=America/New_York:20270221T130300
+SUMMARY:Highest tides of the month near Salem (5% chance of flooding)
+DESCRIPTION:Predicted high tide 4.44 ft MLLW at 12:03 PM at NOAA tide sta
+ tion Salem (8537979). Predicted only: no water level sensor here\, so th
+ e chance comes from the NOAA gauge at Marcus Hook (Wilmington area). Che
+ ck the National Weather Service water level forecast for Marcus Hook (Wi
+ lmington area) before you go: https://water.noaa.gov/gauges/mrcp1 . Map 
+ flooding with the Sea Level Rise app for Catch the King: https://www.vim
+ s.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-SALM-20270222@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270222T115100
+DTEND;TZID=America/New_York:20270222T135100
+SUMMARY:Highest tides of the month near Salem (4% chance of flooding)
+DESCRIPTION:Predicted high tide 4.38 ft MLLW at 12:51 PM at NOAA tide sta
+ tion Salem (8537979). Predicted only: no water level sensor here\, so th
+ e chance comes from the NOAA gauge at Marcus Hook (Wilmington area). Che
+ ck the National Weather Service water level forecast for Marcus Hook (Wi
+ lmington area) before you go: https://water.noaa.gov/gauges/mrcp1 . Map 
+ flooding with the Sea Level Rise app for Catch the King: https://www.vim
+ s.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-SALM-20270323@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270323T000500
+DTEND;TZID=America/New_York:20270323T020500
+SUMMARY:Highest tides of the month near Salem (10% chance of flooding)
+DESCRIPTION:Predicted high tide 4.60 ft MLLW at 1:05 AM at NOAA tide stat
+ ion Salem (8537979). Predicted only: no water level sensor here\, so the
+  chance comes from the NOAA gauge at Marcus Hook (Wilmington area). Chec
+ k the National Weather Service water level forecast for Marcus Hook (Wil
+ mington area) before you go: https://water.noaa.gov/gauges/mrcp1 . Map f
+ looding with the Sea Level Rise app for Catch the King: https://www.vims
+ .edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-SALM-20270324@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270324T004900
+DTEND;TZID=America/New_York:20270324T024900
+SUMMARY:Highest tides of the month near Salem (11% chance of flooding)
+DESCRIPTION:Predicted high tide 4.62 ft MLLW at 1:49 AM at NOAA tide stat
+ ion Salem (8537979). Predicted only: no water level sensor here\, so the
+  chance comes from the NOAA gauge at Marcus Hook (Wilmington area). Chec
+ k the National Weather Service water level forecast for Marcus Hook (Wil
+ mington area) before you go: https://water.noaa.gov/gauges/mrcp1 . Map f
+ looding with the Sea Level Rise app for Catch the King: https://www.vims
+ .edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-SALM-20270325@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270325T013200
+DTEND;TZID=America/New_York:20270325T033200
+SUMMARY:Highest tides of the month near Salem (9% chance of flooding)
+DESCRIPTION:Predicted high tide 4.57 ft MLLW at 2:32 AM at NOAA tide stat
+ ion Salem (8537979). Predicted only: no water level sensor here\, so the
+  chance comes from the NOAA gauge at Marcus Hook (Wilmington area). Chec
+ k the National Weather Service water level forecast for Marcus Hook (Wil
+ mington area) before you go: https://water.noaa.gov/gauges/mrcp1 . Map f
+ looding with the Sea Level Rise app for Catch the King: https://www.vims
+ .edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-SALM-20270421@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270420T234000
+DTEND;TZID=America/New_York:20270421T014000
+SUMMARY:Highest tides of the month near Salem (29% chance of flooding)
+DESCRIPTION:Predicted high tide 4.86 ft MLLW at 12:40 AM at NOAA tide sta
+ tion Salem (8537979). Predicted only: no water level sensor here\, so th
+ e chance comes from the NOAA gauge at Marcus Hook (Wilmington area). Che
+ ck the National Weather Service water level forecast for Marcus Hook (Wi
+ lmington area) before you go: https://water.noaa.gov/gauges/mrcp1 . Map 
+ flooding with the Sea Level Rise app for Catch the King: https://www.vim
+ s.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-SALM-20270422@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270422T002200
+DTEND;TZID=America/New_York:20270422T022200
+SUMMARY:Highest tides of the month near Salem (25% chance of flooding)
+DESCRIPTION:Predicted high tide 4.82 ft MLLW at 1:22 AM at NOAA tide stat
+ ion Salem (8537979). Predicted only: no water level sensor here\, so the
+  chance comes from the NOAA gauge at Marcus Hook (Wilmington area). Chec
+ k the National Weather Service water level forecast for Marcus Hook (Wil
+ mington area) before you go: https://water.noaa.gov/gauges/mrcp1 . Map f
+ looding with the Sea Level Rise app for Catch the King: https://www.vims
+ .edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-SALM-20270423@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270423T010200
+DTEND;TZID=America/New_York:20270423T030200
+SUMMARY:Highest tides of the month near Salem (17% chance of flooding)
+DESCRIPTION:Predicted high tide 4.73 ft MLLW at 2:02 AM at NOAA tide stat
+ ion Salem (8537979). Predicted only: no water level sensor here\, so the
+  chance comes from the NOAA gauge at Marcus Hook (Wilmington area). Chec
+ k the National Weather Service water level forecast for Marcus Hook (Wil
+ mington area) before you go: https://water.noaa.gov/gauges/mrcp1 . Map f
+ looding with the Sea Level Rise app for Catch the King: https://www.vims
+ .edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-SALM-20270516@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270516T205800
+DTEND;TZID=America/New_York:20270516T225800
+SUMMARY:Highest tides of the month near Salem (17% chance of flooding)
+DESCRIPTION:Predicted high tide 4.73 ft MLLW at 9:58 PM at NOAA tide stat
+ ion Salem (8537979). Predicted only: no water level sensor here\, so the
+  chance comes from the NOAA gauge at Marcus Hook (Wilmington area). Chec
+ k the National Weather Service water level forecast for Marcus Hook (Wil
+ mington area) before you go: https://water.noaa.gov/gauges/mrcp1 . Map f
+ looding with the Sea Level Rise app for Catch the King: https://www.vims
+ .edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-SALM-20270517@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270517T214700
+DTEND;TZID=America/New_York:20270517T234700
+SUMMARY:Highest tides of the month near Salem (29% chance of flooding)
+DESCRIPTION:Predicted high tide 4.86 ft MLLW at 10:47 PM at NOAA tide sta
+ tion Salem (8537979). Predicted only: no water level sensor here\, so th
+ e chance comes from the NOAA gauge at Marcus Hook (Wilmington area). Che
+ ck the National Weather Service water level forecast for Marcus Hook (Wi
+ lmington area) before you go: https://water.noaa.gov/gauges/mrcp1 . Map 
+ flooding with the Sea Level Rise app for Catch the King: https://www.vim
+ s.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-SALM-20270518@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270518T223300
+DTEND;TZID=America/New_York:20270519T003300
+SUMMARY:Amplified tide near Salem (35% chance of flooding)
+DESCRIPTION:Predicted high tide 4.92 ft MLLW at 11:33 PM at NOAA tide sta
+ tion Salem (8537979). Predicted only: no water level sensor here\, so th
+ e chance comes from the NOAA gauge at Marcus Hook (Wilmington area). Che
+ ck the National Weather Service water level forecast for Marcus Hook (Wi
+ lmington area) before you go: https://water.noaa.gov/gauges/mrcp1 . Map 
+ flooding with the Sea Level Rise app for Catch the King: https://www.vim
+ s.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-SALM-20270520@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270519T231600
+DTEND;TZID=America/New_York:20270520T011600
+SUMMARY:Amplified tide near Salem (33% chance of flooding)
+DESCRIPTION:Predicted high tide 4.90 ft MLLW at 12:16 AM at NOAA tide sta
+ tion Salem (8537979). Predicted only: no water level sensor here\, so th
+ e chance comes from the NOAA gauge at Marcus Hook (Wilmington area). Che
+ ck the National Weather Service water level forecast for Marcus Hook (Wi
+ lmington area) before you go: https://water.noaa.gov/gauges/mrcp1 . Map 
+ flooding with the Sea Level Rise app for Catch the King: https://www.vim
+ s.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-SALM-20270605@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270604T232600
+DTEND;TZID=America/New_York:20270605T012600
+SUMMARY:Amplified tide near Salem (36% chance of flooding)
+DESCRIPTION:Predicted high tide 4.92 ft MLLW at 12:26 AM at NOAA tide sta
+ tion Salem (8537979). Predicted only: no water level sensor here\, so th
+ e chance comes from the NOAA gauge at Marcus Hook (Wilmington area). Che
+ ck the National Weather Service water level forecast for Marcus Hook (Wi
+ lmington area) before you go: https://water.noaa.gov/gauges/mrcp1 . Map 
+ flooding with the Sea Level Rise app for Catch the King: https://www.vim
+ s.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-SALM-20270606@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270606T001600
+DTEND;TZID=America/New_York:20270606T021600
+SUMMARY:Amplified tide near Salem (38% chance of flooding)
+DESCRIPTION:Predicted high tide 4.95 ft MLLW at 1:16 AM at NOAA tide stat
+ ion Salem (8537979). Predicted only: no water level sensor here\, so the
+  chance comes from the NOAA gauge at Marcus Hook (Wilmington area). Chec
+ k the National Weather Service water level forecast for Marcus Hook (Wil
+ mington area) before you go: https://water.noaa.gov/gauges/mrcp1 . Map f
+ looding with the Sea Level Rise app for Catch the King: https://www.vims
+ .edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-SALM-20270607@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270607T010800
+DTEND;TZID=America/New_York:20270607T030800
+SUMMARY:Amplified tide near Salem (35% chance of flooding)
+DESCRIPTION:Predicted high tide 4.92 ft MLLW at 2:08 AM at NOAA tide stat
+ ion Salem (8537979). Predicted only: no water level sensor here\, so the
+  chance comes from the NOAA gauge at Marcus Hook (Wilmington area). Chec
+ k the National Weather Service water level forecast for Marcus Hook (Wil
+ mington area) before you go: https://water.noaa.gov/gauges/mrcp1 . Map f
+ looding with the Sea Level Rise app for Catch the King: https://www.vims
+ .edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-SALM-20270704@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270703T231100
+DTEND;TZID=America/New_York:20270704T011100
+SUMMARY:Amplified tide near Salem (44% chance of flooding)
+DESCRIPTION:Predicted high tide 4.98 ft MLLW at 12:11 AM at NOAA tide sta
+ tion Salem (8537979). Predicted only: no water level sensor here\, so th
+ e chance comes from the NOAA gauge at Marcus Hook (Wilmington area). Che
+ ck the National Weather Service water level forecast for Marcus Hook (Wi
+ lmington area) before you go: https://water.noaa.gov/gauges/mrcp1 . Map 
+ flooding with the Sea Level Rise app for Catch the King: https://www.vim
+ s.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-SALM-20270705@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270705T000400
+DTEND;TZID=America/New_York:20270705T020400
+SUMMARY:Amplified tide near Salem (48% chance of flooding)
+DESCRIPTION:Predicted high tide 5.02 ft MLLW at 1:04 AM at NOAA tide stat
+ ion Salem (8537979). Predicted only: no water level sensor here\, so the
+  chance comes from the NOAA gauge at Marcus Hook (Wilmington area). Chec
+ k the National Weather Service water level forecast for Marcus Hook (Wil
+ mington area) before you go: https://water.noaa.gov/gauges/mrcp1 . Map f
+ looding with the Sea Level Rise app for Catch the King: https://www.vims
+ .edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-SALM-20270706@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270706T005800
+DTEND;TZID=America/New_York:20270706T025800
+SUMMARY:Amplified tide near Salem (45% chance of flooding)
+DESCRIPTION:Predicted high tide 5.00 ft MLLW at 1:58 AM at NOAA tide stat
+ ion Salem (8537979). Predicted only: no water level sensor here\, so the
+  chance comes from the NOAA gauge at Marcus Hook (Wilmington area). Chec
+ k the National Weather Service water level forecast for Marcus Hook (Wil
+ mington area) before you go: https://water.noaa.gov/gauges/mrcp1 . Map f
+ looding with the Sea Level Rise app for Catch the King: https://www.vims
+ .edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-SALM-20270707@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270707T015200
+DTEND;TZID=America/New_York:20270707T035200
+SUMMARY:Amplified tide near Salem (36% chance of flooding)
+DESCRIPTION:Predicted high tide 4.92 ft MLLW at 2:52 AM at NOAA tide stat
+ ion Salem (8537979). Predicted only: no water level sensor here\, so the
+  chance comes from the NOAA gauge at Marcus Hook (Wilmington area). Chec
+ k the National Weather Service water level forecast for Marcus Hook (Wil
+ mington area) before you go: https://water.noaa.gov/gauges/mrcp1 . Map f
+ looding with the Sea Level Rise app for Catch the King: https://www.vims
+ .edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-SALM-20270731@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270731T220100
+DTEND;TZID=America/New_York:20270801T000100
+SUMMARY:Amplified tide near Salem (35% chance of flooding)
+DESCRIPTION:Predicted high tide 4.92 ft MLLW at 11:01 PM at NOAA tide sta
+ tion Salem (8537979). Predicted only: no water level sensor here\, so th
+ e chance comes from the NOAA gauge at Marcus Hook (Wilmington area). Che
+ ck the National Weather Service water level forecast for Marcus Hook (Wi
+ lmington area) before you go: https://water.noaa.gov/gauges/mrcp1 . Map 
+ flooding with the Sea Level Rise app for Catch the King: https://www.vim
+ s.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-SALM-20270801@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270801T225700
+DTEND;TZID=America/New_York:20270802T005700
+SUMMARY:Amplified tide near Salem (49% chance of flooding)
+DESCRIPTION:Predicted high tide 5.03 ft MLLW at 11:57 PM at NOAA tide sta
+ tion Salem (8537979). Predicted only: no water level sensor here\, so th
+ e chance comes from the NOAA gauge at Marcus Hook (Wilmington area). Che
+ ck the National Weather Service water level forecast for Marcus Hook (Wi
+ lmington area) before you go: https://water.noaa.gov/gauges/mrcp1 . Map 
+ flooding with the Sea Level Rise app for Catch the King: https://www.vim
+ s.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-SALM-20270803@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270802T235100
+DTEND;TZID=America/New_York:20270803T015100
+SUMMARY:King tide near Salem (57% chance of flooding)
+DESCRIPTION:Predicted high tide 5.08 ft MLLW at 12:51 AM at NOAA tide sta
+ tion Salem (8537979). Predicted only: no water level sensor here\, so th
+ e chance comes from the NOAA gauge at Marcus Hook (Wilmington area). Che
+ ck the National Weather Service water level forecast for Marcus Hook (Wi
+ lmington area) before you go: https://water.noaa.gov/gauges/mrcp1 . Map 
+ flooding with the Sea Level Rise app for Catch the King: https://www.vim
+ s.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-SALM-20270804@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270804T004300
+DTEND;TZID=America/New_York:20270804T024300
+SUMMARY:King tide near Salem (55% chance of flooding)
+DESCRIPTION:Predicted high tide 5.05 ft MLLW at 1:43 AM at NOAA tide stat
+ ion Salem (8537979). Predicted only: no water level sensor here\, so the
+  chance comes from the NOAA gauge at Marcus Hook (Wilmington area). Chec
+ k the National Weather Service water level forecast for Marcus Hook (Wil
+ mington area) before you go: https://water.noaa.gov/gauges/mrcp1 . Map f
+ looding with the Sea Level Rise app for Catch the King: https://www.vims
+ .edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-SALM-20270805@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270805T013400
+DTEND;TZID=America/New_York:20270805T033400
+SUMMARY:Amplified tide near Salem (39% chance of flooding)
+DESCRIPTION:Predicted high tide 4.95 ft MLLW at 2:34 AM at NOAA tide stat
+ ion Salem (8537979). Predicted only: no water level sensor here\, so the
+  chance comes from the NOAA gauge at Marcus Hook (Wilmington area). Chec
+ k the National Weather Service water level forecast for Marcus Hook (Wil
+ mington area) before you go: https://water.noaa.gov/gauges/mrcp1 . Map f
+ looding with the Sea Level Rise app for Catch the King: https://www.vims
+ .edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-SALM-20270829@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270829T214700
+DTEND;TZID=America/New_York:20270829T234700
+SUMMARY:Amplified tide near Salem (37% chance of flooding)
+DESCRIPTION:Predicted high tide 4.93 ft MLLW at 10:47 PM at NOAA tide sta
+ tion Salem (8537979). Predicted only: no water level sensor here\, so th
+ e chance comes from the NOAA gauge at Marcus Hook (Wilmington area). Che
+ ck the National Weather Service water level forecast for Marcus Hook (Wi
+ lmington area) before you go: https://water.noaa.gov/gauges/mrcp1 . Map 
+ flooding with the Sea Level Rise app for Catch the King: https://www.vim
+ s.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-SALM-20270830@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270830T224200
+DTEND;TZID=America/New_York:20270831T004200
+SUMMARY:Amplified tide near Salem (51% chance of flooding)
+DESCRIPTION:Predicted high tide 5.04 ft MLLW at 11:42 PM at NOAA tide sta
+ tion Salem (8537979). Predicted only: no water level sensor here\, so th
+ e chance comes from the NOAA gauge at Marcus Hook (Wilmington area). Che
+ ck the National Weather Service water level forecast for Marcus Hook (Wi
+ lmington area) before you go: https://water.noaa.gov/gauges/mrcp1 . Map 
+ flooding with the Sea Level Rise app for Catch the King: https://www.vim
+ s.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-SALM-20270901@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270831T233300
+DTEND;TZID=America/New_York:20270901T013300
+SUMMARY:King tide near Salem (56% chance of flooding)
+DESCRIPTION:Predicted high tide 5.07 ft MLLW at 12:33 AM at NOAA tide sta
+ tion Salem (8537979). Predicted only: no water level sensor here\, so th
+ e chance comes from the NOAA gauge at Marcus Hook (Wilmington area). Che
+ ck the National Weather Service water level forecast for Marcus Hook (Wi
+ lmington area) before you go: https://water.noaa.gov/gauges/mrcp1 . Map 
+ flooding with the Sea Level Rise app for Catch the King: https://www.vim
+ s.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-SALM-20270902@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270902T125100
+DTEND;TZID=America/New_York:20270902T145100
+SUMMARY:Amplified tide near Salem (47% chance of flooding)
+DESCRIPTION:Predicted high tide 4.87 ft MLLW at 1:51 PM at NOAA tide stat
+ ion Salem (8537979). Predicted only: no water level sensor here\, so the
+  chance comes from the NOAA gauge at Marcus Hook (Wilmington area). Chec
+ k the National Weather Service water level forecast for Marcus Hook (Wil
+ mington area) before you go: https://water.noaa.gov/gauges/mrcp1 . Map f
+ looding with the Sea Level Rise app for Catch the King: https://www.vims
+ .edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-SALM-20270903@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270903T134000
+DTEND;TZID=America/New_York:20270903T154000
+SUMMARY:Highest tides of the month near Salem (33% chance of flooding)
+DESCRIPTION:Predicted high tide 4.89 ft MLLW at 2:40 PM at NOAA tide stat
+ ion Salem (8537979). Predicted only: no water level sensor here\, so the
+  chance comes from the NOAA gauge at Marcus Hook (Wilmington area). Chec
+ k the National Weather Service water level forecast for Marcus Hook (Wil
+ mington area) before you go: https://water.noaa.gov/gauges/mrcp1 . Map f
+ looding with the Sea Level Rise app for Catch the King: https://www.vims
+ .edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-SALM-20270928@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270928T222300
+DTEND;TZID=America/New_York:20270929T002300
+SUMMARY:Amplified tide near Salem (34% chance of flooding)
+DESCRIPTION:Predicted high tide 4.91 ft MLLW at 11:23 PM at NOAA tide sta
+ tion Salem (8537979). Predicted only: no water level sensor here\, so th
+ e chance comes from the NOAA gauge at Marcus Hook (Wilmington area). Che
+ ck the National Weather Service water level forecast for Marcus Hook (Wi
+ lmington area) before you go: https://water.noaa.gov/gauges/mrcp1 . Map 
+ flooding with the Sea Level Rise app for Catch the King: https://www.vim
+ s.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-SALM-20270930@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270930T113900
+DTEND;TZID=America/New_York:20270930T133900
+SUMMARY:Amplified tide near Salem (43% chance of flooding)
+DESCRIPTION:Predicted high tide 4.97 ft MLLW at 12:39 PM at NOAA tide sta
+ tion Salem (8537979). Predicted only: no water level sensor here\, so th
+ e chance comes from the NOAA gauge at Marcus Hook (Wilmington area). Che
+ ck the National Weather Service water level forecast for Marcus Hook (Wi
+ lmington area) before you go: https://water.noaa.gov/gauges/mrcp1 . Map 
+ flooding with the Sea Level Rise app for Catch the King: https://www.vim
+ s.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-SALM-20271001@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271001T122600
+DTEND;TZID=America/New_York:20271001T142600
+SUMMARY:Amplified tide near Salem (46% chance of flooding)
+DESCRIPTION:Predicted high tide 5.01 ft MLLW at 1:26 PM at NOAA tide stat
+ ion Salem (8537979). Predicted only: no water level sensor here\, so the
+  chance comes from the NOAA gauge at Marcus Hook (Wilmington area). Chec
+ k the National Weather Service water level forecast for Marcus Hook (Wil
+ mington area) before you go: https://water.noaa.gov/gauges/mrcp1 . Map f
+ looding with the Sea Level Rise app for Catch the King: https://www.vims
+ .edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-SALM-20271002@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271002T131100
+DTEND;TZID=America/New_York:20271002T151100
+SUMMARY:Amplified tide near Salem (42% chance of flooding)
+DESCRIPTION:Predicted high tide 4.96 ft MLLW at 2:11 PM at NOAA tide stat
+ ion Salem (8537979). Predicted only: no water level sensor here\, so the
+  chance comes from the NOAA gauge at Marcus Hook (Wilmington area). Chec
+ k the National Weather Service water level forecast for Marcus Hook (Wil
+ mington area) before you go: https://water.noaa.gov/gauges/mrcp1 . Map f
+ looding with the Sea Level Rise app for Catch the King: https://www.vims
+ .edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-SALM-20271003@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271003T135600
+DTEND;TZID=America/New_York:20271003T155600
+SUMMARY:Highest tides of the month near Salem (29% chance of flooding)
+DESCRIPTION:Predicted high tide 4.86 ft MLLW at 2:56 PM at NOAA tide stat
+ ion Salem (8537979). Predicted only: no water level sensor here\, so the
+  chance comes from the NOAA gauge at Marcus Hook (Wilmington area). Chec
+ k the National Weather Service water level forecast for Marcus Hook (Wil
+ mington area) before you go: https://water.noaa.gov/gauges/mrcp1 . Map f
+ looding with the Sea Level Rise app for Catch the King: https://www.vims
+ .edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-SALM-20271029@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271029T111700
+DTEND;TZID=America/New_York:20271029T131700
+SUMMARY:Amplified tide near Salem (35% chance of flooding)
+DESCRIPTION:Predicted high tide 4.92 ft MLLW at 12:17 PM at NOAA tide sta
+ tion Salem (8537979). Predicted only: no water level sensor here\, so th
+ e chance comes from the NOAA gauge at Marcus Hook (Wilmington area). Che
+ ck the National Weather Service water level forecast for Marcus Hook (Wi
+ lmington area) before you go: https://water.noaa.gov/gauges/mrcp1 . Map 
+ flooding with the Sea Level Rise app for Catch the King: https://www.vim
+ s.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-SALM-20271126@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271126T091000
+DTEND;TZID=America/New_York:20271126T111000
+SUMMARY:Highest tides of the month near Salem (11% chance of flooding)
+DESCRIPTION:Predicted high tide 4.62 ft MLLW at 10:10 AM at NOAA tide sta
+ tion Salem (8537979). Predicted only: no water level sensor here\, so th
+ e chance comes from the NOAA gauge at Marcus Hook (Wilmington area). Che
+ ck the National Weather Service water level forecast for Marcus Hook (Wi
+ lmington area) before you go: https://water.noaa.gov/gauges/mrcp1 . Map 
+ flooding with the Sea Level Rise app for Catch the King: https://www.vim
+ s.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-SALM-20271127@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271127T095500
+DTEND;TZID=America/New_York:20271127T115500
+SUMMARY:Highest tides of the month near Salem (12% chance of flooding)
+DESCRIPTION:Predicted high tide 4.63 ft MLLW at 10:55 AM at NOAA tide sta
+ tion Salem (8537979). Predicted only: no water level sensor here\, so th
+ e chance comes from the NOAA gauge at Marcus Hook (Wilmington area). Che
+ ck the National Weather Service water level forecast for Marcus Hook (Wi
+ lmington area) before you go: https://water.noaa.gov/gauges/mrcp1 . Map 
+ flooding with the Sea Level Rise app for Catch the King: https://www.vim
+ s.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-SALM-20271128@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271128T103900
+DTEND;TZID=America/New_York:20271128T123900
+SUMMARY:Highest tides of the month near Salem (9% chance of flooding)
+DESCRIPTION:Predicted high tide 4.57 ft MLLW at 11:39 AM at NOAA tide sta
+ tion Salem (8537979). Predicted only: no water level sensor here\, so th
+ e chance comes from the NOAA gauge at Marcus Hook (Wilmington area). Che
+ ck the National Weather Service water level forecast for Marcus Hook (Wi
+ lmington area) before you go: https://water.noaa.gov/gauges/mrcp1 . Map 
+ flooding with the Sea Level Rise app for Catch the King: https://www.vim
+ s.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-SALM-20271214@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271214T105200
+DTEND;TZID=America/New_York:20271214T125200
+SUMMARY:Highest tides of the month near Salem (4% chance of flooding)
+DESCRIPTION:Predicted high tide 4.38 ft MLLW at 11:52 AM at NOAA tide sta
+ tion Salem (8537979). Predicted only: no water level sensor here\, so th
+ e chance comes from the NOAA gauge at Marcus Hook (Wilmington area). Che
+ ck the National Weather Service water level forecast for Marcus Hook (Wi
+ lmington area) before you go: https://water.noaa.gov/gauges/mrcp1 . Map 
+ flooding with the Sea Level Rise app for Catch the King: https://www.vim
+ s.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-SALM-20271215@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271215T114200
+DTEND;TZID=America/New_York:20271215T134200
+SUMMARY:Highest tides of the month near Salem (4% chance of flooding)
+DESCRIPTION:Predicted high tide 4.38 ft MLLW at 12:42 PM at NOAA tide sta
+ tion Salem (8537979). Predicted only: no water level sensor here\, so th
+ e chance comes from the NOAA gauge at Marcus Hook (Wilmington area). Che
+ ck the National Weather Service water level forecast for Marcus Hook (Wi
+ lmington area) before you go: https://water.noaa.gov/gauges/mrcp1 . Map 
+ flooding with the Sea Level Rise app for Catch the King: https://www.vim
+ s.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-SALM-20271216@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271216T123400
+DTEND;TZID=America/New_York:20271216T143400
+SUMMARY:Highest tides of the month near Salem (4% chance of flooding)
+DESCRIPTION:Predicted high tide 4.34 ft MLLW at 1:34 PM at NOAA tide stat
+ ion Salem (8537979). Predicted only: no water level sensor here\, so the
+  chance comes from the NOAA gauge at Marcus Hook (Wilmington area). Chec
+ k the National Weather Service water level forecast for Marcus Hook (Wil
+ mington area) before you go: https://water.noaa.gov/gauges/mrcp1 . Map f
+ looding with the Sea Level Rise app for Catch the King: https://www.vims
+ .edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

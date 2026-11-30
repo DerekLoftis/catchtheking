@@ -1,0 +1,670 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//VIMS CCRM//Connecticut Tidal Flooding Calendar 2027//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:2027 high tides (CT) - Madison
+X-WR-TIMEZONE:America/New_York
+REFRESH-INTERVAL;VALUE=DURATION:P7D
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:ctk2027-ct-MADI-20270121@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270121T082300
+DTEND;TZID=America/New_York:20270121T102300
+SUMMARY:Highest tides of the month near Madison (10% chance of flooding)
+DESCRIPTION:Predicted high tide 5.61 ft MLLW at 9:23 AM at NOAA tide stat
+ ion Madison (8464041). Predicted only: no water level sensor here\, so t
+ he chance comes from the NOAA gauge at New Haven. Check the National Wea
+ ther Service water level forecast for New Haven before you go: https://w
+ ater.noaa.gov/gauges/nwhc3 . Map flooding with the Sea Level Rise app fo
+ r Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ct-MADI-20270122@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270122T091700
+DTEND;TZID=America/New_York:20270122T111700
+SUMMARY:Highest tides of the month near Madison (15% chance of flooding)
+DESCRIPTION:Predicted high tide 5.72 ft MLLW at 10:17 AM at NOAA tide sta
+ tion Madison (8464041). Predicted only: no water level sensor here\, so 
+ the chance comes from the NOAA gauge at New Haven. Check the National We
+ ather Service water level forecast for New Haven before you go: https://
+ water.noaa.gov/gauges/nwhc3 . Map flooding with the Sea Level Rise app f
+ or Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ct-MADI-20270123@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270123T100900
+DTEND;TZID=America/New_York:20270123T120900
+SUMMARY:Highest tides of the month near Madison (15% chance of flooding)
+DESCRIPTION:Predicted high tide 5.72 ft MLLW at 11:09 AM at NOAA tide sta
+ tion Madison (8464041). Predicted only: no water level sensor here\, so 
+ the chance comes from the NOAA gauge at New Haven. Check the National We
+ ather Service water level forecast for New Haven before you go: https://
+ water.noaa.gov/gauges/nwhc3 . Map flooding with the Sea Level Rise app f
+ or Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ct-MADI-20270219@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270219T081100
+DTEND;TZID=America/New_York:20270219T101100
+SUMMARY:Highest tides of the month near Madison (7% chance of flooding)
+DESCRIPTION:Predicted high tide 5.49 ft MLLW at 9:11 AM at NOAA tide stat
+ ion Madison (8464041). Predicted only: no water level sensor here\, so t
+ he chance comes from the NOAA gauge at New Haven. Check the National Wea
+ ther Service water level forecast for New Haven before you go: https://w
+ ater.noaa.gov/gauges/nwhc3 . Map flooding with the Sea Level Rise app fo
+ r Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ct-MADI-20270220@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270220T090300
+DTEND;TZID=America/New_York:20270220T110300
+SUMMARY:Highest tides of the month near Madison (10% chance of flooding)
+DESCRIPTION:Predicted high tide 5.60 ft MLLW at 10:03 AM at NOAA tide sta
+ tion Madison (8464041). Predicted only: no water level sensor here\, so 
+ the chance comes from the NOAA gauge at New Haven. Check the National We
+ ather Service water level forecast for New Haven before you go: https://
+ water.noaa.gov/gauges/nwhc3 . Map flooding with the Sea Level Rise app f
+ or Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ct-MADI-20270221@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270221T095300
+DTEND;TZID=America/New_York:20270221T115300
+SUMMARY:Highest tides of the month near Madison (10% chance of flooding)
+DESCRIPTION:Predicted high tide 5.60 ft MLLW at 10:53 AM at NOAA tide sta
+ tion Madison (8464041). Predicted only: no water level sensor here\, so 
+ the chance comes from the NOAA gauge at New Haven. Check the National We
+ ather Service water level forecast for New Haven before you go: https://
+ water.noaa.gov/gauges/nwhc3 . Map flooding with the Sea Level Rise app f
+ or Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ct-MADI-20270320@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270320T085700
+DTEND;TZID=America/New_York:20270320T105700
+SUMMARY:Highest tides of the month near Madison (6% chance of flooding)
+DESCRIPTION:Predicted high tide 5.36 ft MLLW at 9:57 AM at NOAA tide stat
+ ion Madison (8464041). Predicted only: no water level sensor here\, so t
+ he chance comes from the NOAA gauge at New Haven. Check the National Wea
+ ther Service water level forecast for New Haven before you go: https://w
+ ater.noaa.gov/gauges/nwhc3 . Map flooding with the Sea Level Rise app fo
+ r Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ct-MADI-20270321@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270321T221000
+DTEND;TZID=America/New_York:20270322T001000
+SUMMARY:Highest tides of the month near Madison (11% chance of flooding)
+DESCRIPTION:Predicted high tide 5.65 ft MLLW at 11:10 PM at NOAA tide sta
+ tion Madison (8464041). Predicted only: no water level sensor here\, so 
+ the chance comes from the NOAA gauge at New Haven. Check the National We
+ ather Service water level forecast for New Haven before you go: https://
+ water.noaa.gov/gauges/nwhc3 . Map flooding with the Sea Level Rise app f
+ or Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ct-MADI-20270322@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270322T225500
+DTEND;TZID=America/New_York:20270323T005500
+SUMMARY:Highest tides of the month near Madison (16% chance of flooding)
+DESCRIPTION:Predicted high tide 5.74 ft MLLW at 11:55 PM at NOAA tide sta
+ tion Madison (8464041). Predicted only: no water level sensor here\, so 
+ the chance comes from the NOAA gauge at New Haven. Check the National We
+ ather Service water level forecast for New Haven before you go: https://
+ water.noaa.gov/gauges/nwhc3 . Map flooding with the Sea Level Rise app f
+ or Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ct-MADI-20270418@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270418T210100
+DTEND;TZID=America/New_York:20270418T230100
+SUMMARY:Highest tides of the month near Madison (12% chance of flooding)
+DESCRIPTION:Predicted high tide 5.67 ft MLLW at 10:01 PM at NOAA tide sta
+ tion Madison (8464041). Predicted only: no water level sensor here\, so 
+ the chance comes from the NOAA gauge at New Haven. Check the National We
+ ather Service water level forecast for New Haven before you go: https://
+ water.noaa.gov/gauges/nwhc3 . Map flooding with the Sea Level Rise app f
+ or Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ct-MADI-20270419@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270419T214700
+DTEND;TZID=America/New_York:20270419T234700
+SUMMARY:Highest tides of the month near Madison (18% chance of flooding)
+DESCRIPTION:Predicted high tide 5.78 ft MLLW at 10:47 PM at NOAA tide sta
+ tion Madison (8464041). Predicted only: no water level sensor here\, so 
+ the chance comes from the NOAA gauge at New Haven. Check the National We
+ ather Service water level forecast for New Haven before you go: https://
+ water.noaa.gov/gauges/nwhc3 . Map flooding with the Sea Level Rise app f
+ or Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ct-MADI-20270420@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270420T223000
+DTEND;TZID=America/New_York:20270421T003000
+SUMMARY:Highest tides of the month near Madison (18% chance of flooding)
+DESCRIPTION:Predicted high tide 5.78 ft MLLW at 11:30 PM at NOAA tide sta
+ tion Madison (8464041). Predicted only: no water level sensor here\, so 
+ the chance comes from the NOAA gauge at New Haven. Check the National We
+ ather Service water level forecast for New Haven before you go: https://
+ water.noaa.gov/gauges/nwhc3 . Map flooding with the Sea Level Rise app f
+ or Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ct-MADI-20270517@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270517T203800
+DTEND;TZID=America/New_York:20270517T223800
+SUMMARY:Highest tides of the month near Madison (13% chance of flooding)
+DESCRIPTION:Predicted high tide 5.69 ft MLLW at 9:38 PM at NOAA tide stat
+ ion Madison (8464041). Predicted only: no water level sensor here\, so t
+ he chance comes from the NOAA gauge at New Haven. Check the National Wea
+ ther Service water level forecast for New Haven before you go: https://w
+ ater.noaa.gov/gauges/nwhc3 . Map flooding with the Sea Level Rise app fo
+ r Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ct-MADI-20270518@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270518T212400
+DTEND;TZID=America/New_York:20270518T232400
+SUMMARY:Highest tides of the month near Madison (14% chance of flooding)
+DESCRIPTION:Predicted high tide 5.71 ft MLLW at 10:24 PM at NOAA tide sta
+ tion Madison (8464041). Predicted only: no water level sensor here\, so 
+ the chance comes from the NOAA gauge at New Haven. Check the National We
+ ather Service water level forecast for New Haven before you go: https://
+ water.noaa.gov/gauges/nwhc3 . Map flooding with the Sea Level Rise app f
+ or Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ct-MADI-20270519@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270519T220700
+DTEND;TZID=America/New_York:20270520T000700
+SUMMARY:Highest tides of the month near Madison (11% chance of flooding)
+DESCRIPTION:Predicted high tide 5.64 ft MLLW at 11:07 PM at NOAA tide sta
+ tion Madison (8464041). Predicted only: no water level sensor here\, so 
+ the chance comes from the NOAA gauge at New Haven. Check the National We
+ ather Service water level forecast for New Haven before you go: https://
+ water.noaa.gov/gauges/nwhc3 . Map flooding with the Sea Level Rise app f
+ or Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ct-MADI-20270606@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270605T231100
+DTEND;TZID=America/New_York:20270606T011100
+SUMMARY:Amplified tide near Madison (27% chance of flooding)
+DESCRIPTION:Predicted high tide 5.91 ft MLLW at 12:11 AM at NOAA tide sta
+ tion Madison (8464041). Predicted only: no water level sensor here\, so 
+ the chance comes from the NOAA gauge at New Haven. Check the National We
+ ather Service water level forecast for New Haven before you go: https://
+ water.noaa.gov/gauges/nwhc3 . Map flooding with the Sea Level Rise app f
+ or Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ct-MADI-20270607@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270607T000500
+DTEND;TZID=America/New_York:20270607T020500
+SUMMARY:Highest tides of the month near Madison (23% chance of flooding)
+DESCRIPTION:Predicted high tide 5.85 ft MLLW at 1:05 AM at NOAA tide stat
+ ion Madison (8464041). Predicted only: no water level sensor here\, so t
+ he chance comes from the NOAA gauge at New Haven. Check the National Wea
+ ther Service water level forecast for New Haven before you go: https://w
+ ater.noaa.gov/gauges/nwhc3 . Map flooding with the Sea Level Rise app fo
+ r Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ct-MADI-20270608@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270608T010100
+DTEND;TZID=America/New_York:20270608T030100
+SUMMARY:Highest tides of the month near Madison (15% chance of flooding)
+DESCRIPTION:Predicted high tide 5.73 ft MLLW at 2:01 AM at NOAA tide stat
+ ion Madison (8464041). Predicted only: no water level sensor here\, so t
+ he chance comes from the NOAA gauge at New Haven. Check the National Wea
+ ther Service water level forecast for New Haven before you go: https://w
+ ater.noaa.gov/gauges/nwhc3 . Map flooding with the Sea Level Rise app fo
+ r Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ct-MADI-20270702@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270702T210900
+DTEND;TZID=America/New_York:20270702T230900
+SUMMARY:Highest tides of the month near Madison (21% chance of flooding)
+DESCRIPTION:Predicted high tide 5.83 ft MLLW at 10:09 PM at NOAA tide sta
+ tion Madison (8464041). Predicted only: no water level sensor here\, so 
+ the chance comes from the NOAA gauge at New Haven. Check the National We
+ ather Service water level forecast for New Haven before you go: https://
+ water.noaa.gov/gauges/nwhc3 . Map flooding with the Sea Level Rise app f
+ or Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ct-MADI-20270703@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270703T220300
+DTEND;TZID=America/New_York:20270704T000300
+SUMMARY:Amplified tide near Madison (32% chance of flooding)
+DESCRIPTION:Predicted high tide 5.96 ft MLLW at 11:03 PM at NOAA tide sta
+ tion Madison (8464041). Predicted only: no water level sensor here\, so 
+ the chance comes from the NOAA gauge at New Haven. Check the National We
+ ather Service water level forecast for New Haven before you go: https://
+ water.noaa.gov/gauges/nwhc3 . Map flooding with the Sea Level Rise app f
+ or Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ct-MADI-20270704@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270704T225700
+DTEND;TZID=America/New_York:20270705T005700
+SUMMARY:Amplified tide near Madison (38% chance of flooding)
+DESCRIPTION:Predicted high tide 6.00 ft MLLW at 11:57 PM at NOAA tide sta
+ tion Madison (8464041). Predicted only: no water level sensor here\, so 
+ the chance comes from the NOAA gauge at New Haven. Check the National We
+ ather Service water level forecast for New Haven before you go: https://
+ water.noaa.gov/gauges/nwhc3 . Map flooding with the Sea Level Rise app f
+ or Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ct-MADI-20270706@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270705T235100
+DTEND;TZID=America/New_York:20270706T015100
+SUMMARY:Amplified tide near Madison (33% chance of flooding)
+DESCRIPTION:Predicted high tide 5.96 ft MLLW at 12:51 AM at NOAA tide sta
+ tion Madison (8464041). Predicted only: no water level sensor here\, so 
+ the chance comes from the NOAA gauge at New Haven. Check the National We
+ ather Service water level forecast for New Haven before you go: https://
+ water.noaa.gov/gauges/nwhc3 . Map flooding with the Sea Level Rise app f
+ or Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ct-MADI-20270801@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270801T214800
+DTEND;TZID=America/New_York:20270801T234800
+SUMMARY:Amplified tide near Madison (36% chance of flooding)
+DESCRIPTION:Predicted high tide 5.99 ft MLLW at 10:48 PM at NOAA tide sta
+ tion Madison (8464041). Predicted only: no water level sensor here\, so 
+ the chance comes from the NOAA gauge at New Haven. Check the National We
+ ather Service water level forecast for New Haven before you go: https://
+ water.noaa.gov/gauges/nwhc3 . Map flooding with the Sea Level Rise app f
+ or Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ct-MADI-20270802@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270802T224100
+DTEND;TZID=America/New_York:20270803T004100
+SUMMARY:Amplified tide near Madison (44% chance of flooding)
+DESCRIPTION:Predicted high tide 6.04 ft MLLW at 11:41 PM at NOAA tide sta
+ tion Madison (8464041). Predicted only: no water level sensor here\, so 
+ the chance comes from the NOAA gauge at New Haven. Check the National We
+ ather Service water level forecast for New Haven before you go: https://
+ water.noaa.gov/gauges/nwhc3 . Map flooding with the Sea Level Rise app f
+ or Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ct-MADI-20270804@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270804T120600
+DTEND;TZID=America/New_York:20270804T140600
+SUMMARY:Amplified tide near Madison (36% chance of flooding)
+DESCRIPTION:Predicted high tide 5.86 ft MLLW at 1:06 PM at NOAA tide stat
+ ion Madison (8464041). Predicted only: no water level sensor here\, so t
+ he chance comes from the NOAA gauge at New Haven. Check the National Wea
+ ther Service water level forecast for New Haven before you go: https://w
+ ater.noaa.gov/gauges/nwhc3 . Map flooding with the Sea Level Rise app fo
+ r Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ct-MADI-20270805@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270805T125700
+DTEND;TZID=America/New_York:20270805T145700
+SUMMARY:Amplified tide near Madison (29% chance of flooding)
+DESCRIPTION:Predicted high tide 5.92 ft MLLW at 1:57 PM at NOAA tide stat
+ ion Madison (8464041). Predicted only: no water level sensor here\, so t
+ he chance comes from the NOAA gauge at New Haven. Check the National Wea
+ ther Service water level forecast for New Haven before you go: https://w
+ ater.noaa.gov/gauges/nwhc3 . Map flooding with the Sea Level Rise app fo
+ r Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ct-MADI-20270806@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270806T134900
+DTEND;TZID=America/New_York:20270806T154900
+SUMMARY:Highest tides of the month near Madison (25% chance of flooding)
+DESCRIPTION:Predicted high tide 5.87 ft MLLW at 2:49 PM at NOAA tide stat
+ ion Madison (8464041). Predicted only: no water level sensor here\, so t
+ he chance comes from the NOAA gauge at New Haven. Check the National Wea
+ ther Service water level forecast for New Haven before you go: https://w
+ ater.noaa.gov/gauges/nwhc3 . Map flooding with the Sea Level Rise app fo
+ r Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ct-MADI-20270830@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270830T213300
+DTEND;TZID=America/New_York:20270830T233300
+SUMMARY:Amplified tide near Madison (29% chance of flooding)
+DESCRIPTION:Predicted high tide 5.93 ft MLLW at 10:33 PM at NOAA tide sta
+ tion Madison (8464041). Predicted only: no water level sensor here\, so 
+ the chance comes from the NOAA gauge at New Haven. Check the National We
+ ather Service water level forecast for New Haven before you go: https://
+ water.noaa.gov/gauges/nwhc3 . Map flooding with the Sea Level Rise app f
+ or Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ct-MADI-20270831@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270831T222400
+DTEND;TZID=America/New_York:20270901T002400
+SUMMARY:Amplified tide near Madison (34% chance of flooding)
+DESCRIPTION:Predicted high tide 5.97 ft MLLW at 11:24 PM at NOAA tide sta
+ tion Madison (8464041). Predicted only: no water level sensor here\, so 
+ the chance comes from the NOAA gauge at New Haven. Check the National We
+ ather Service water level forecast for New Haven before you go: https://
+ water.noaa.gov/gauges/nwhc3 . Map flooding with the Sea Level Rise app f
+ or Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ct-MADI-20270901@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270901T105200
+DTEND;TZID=America/New_York:20270901T125200
+SUMMARY:Amplified tide near Madison (41% chance of flooding)
+DESCRIPTION:Predicted high tide 6.02 ft MLLW at 11:52 AM at NOAA tide sta
+ tion Madison (8464041). Predicted only: no water level sensor here\, so 
+ the chance comes from the NOAA gauge at New Haven. Check the National We
+ ather Service water level forecast for New Haven before you go: https://
+ water.noaa.gov/gauges/nwhc3 . Map flooding with the Sea Level Rise app f
+ or Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ct-MADI-20270902@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270902T114000
+DTEND;TZID=America/New_York:20270902T134000
+SUMMARY:King tide near Madison (52% chance of flooding)
+DESCRIPTION:Predicted high tide 6.11 ft MLLW at 12:40 PM at NOAA tide sta
+ tion Madison (8464041). Predicted only: no water level sensor here\, so 
+ the chance comes from the NOAA gauge at New Haven. Check the National We
+ ather Service water level forecast for New Haven before you go: https://
+ water.noaa.gov/gauges/nwhc3 . Map flooding with the Sea Level Rise app f
+ or Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ct-MADI-20270903@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270903T122900
+DTEND;TZID=America/New_York:20270903T142900
+SUMMARY:Amplified tide near Madison (47% chance of flooding)
+DESCRIPTION:Predicted high tide 6.07 ft MLLW at 1:29 PM at NOAA tide stat
+ ion Madison (8464041). Predicted only: no water level sensor here\, so t
+ he chance comes from the NOAA gauge at New Haven. Check the National Wea
+ ther Service water level forecast for New Haven before you go: https://w
+ ater.noaa.gov/gauges/nwhc3 . Map flooding with the Sea Level Rise app fo
+ r Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ct-MADI-20270904@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270904T131800
+DTEND;TZID=America/New_York:20270904T151800
+SUMMARY:Amplified tide near Madison (28% chance of flooding)
+DESCRIPTION:Predicted high tide 5.92 ft MLLW at 2:18 PM at NOAA tide stat
+ ion Madison (8464041). Predicted only: no water level sensor here\, so t
+ he chance comes from the NOAA gauge at New Haven. Check the National Wea
+ ther Service water level forecast for New Haven before you go: https://w
+ ater.noaa.gov/gauges/nwhc3 . Map flooding with the Sea Level Rise app fo
+ r Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ct-MADI-20270929@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270929T094100
+DTEND;TZID=America/New_York:20270929T114100
+SUMMARY:Amplified tide near Madison (43% chance of flooding)
+DESCRIPTION:Predicted high tide 6.03 ft MLLW at 10:41 AM at NOAA tide sta
+ tion Madison (8464041). Predicted only: no water level sensor here\, so 
+ the chance comes from the NOAA gauge at New Haven. Check the National We
+ ather Service water level forecast for New Haven before you go: https://
+ water.noaa.gov/gauges/nwhc3 . Map flooding with the Sea Level Rise app f
+ or Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ct-MADI-20270930@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270930T102800
+DTEND;TZID=America/New_York:20270930T122800
+SUMMARY:King tide near Madison (60% chance of flooding)
+DESCRIPTION:Predicted high tide 6.17 ft MLLW at 11:28 AM at NOAA tide sta
+ tion Madison (8464041). Predicted only: no water level sensor here\, so 
+ the chance comes from the NOAA gauge at New Haven. Check the National We
+ ather Service water level forecast for New Haven before you go: https://
+ water.noaa.gov/gauges/nwhc3 . Map flooding with the Sea Level Rise app f
+ or Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ct-MADI-20271001@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271001T111400
+DTEND;TZID=America/New_York:20271001T131400
+SUMMARY:King tide near Madison (58% chance of flooding)
+DESCRIPTION:Predicted high tide 6.16 ft MLLW at 12:14 PM at NOAA tide sta
+ tion Madison (8464041). Predicted only: no water level sensor here\, so 
+ the chance comes from the NOAA gauge at New Haven. Check the National We
+ ather Service water level forecast for New Haven before you go: https://
+ water.noaa.gov/gauges/nwhc3 . Map flooding with the Sea Level Rise app f
+ or Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ct-MADI-20271002@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271002T120000
+DTEND;TZID=America/New_York:20271002T140000
+SUMMARY:Amplified tide near Madison (41% chance of flooding)
+DESCRIPTION:Predicted high tide 6.02 ft MLLW at 1:00 PM at NOAA tide stat
+ ion Madison (8464041). Predicted only: no water level sensor here\, so t
+ he chance comes from the NOAA gauge at New Haven. Check the National Wea
+ ther Service water level forecast for New Haven before you go: https://w
+ ater.noaa.gov/gauges/nwhc3 . Map flooding with the Sea Level Rise app fo
+ r Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ct-MADI-20271028@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271028T092000
+DTEND;TZID=America/New_York:20271028T112000
+SUMMARY:Amplified tide near Madison (40% chance of flooding)
+DESCRIPTION:Predicted high tide 6.02 ft MLLW at 10:20 AM at NOAA tide sta
+ tion Madison (8464041). Predicted only: no water level sensor here\, so 
+ the chance comes from the NOAA gauge at New Haven. Check the National We
+ ather Service water level forecast for New Haven before you go: https://
+ water.noaa.gov/gauges/nwhc3 . Map flooding with the Sea Level Rise app f
+ or Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ct-MADI-20271029@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271029T100500
+DTEND;TZID=America/New_York:20271029T120500
+SUMMARY:Amplified tide near Madison (45% chance of flooding)
+DESCRIPTION:Predicted high tide 6.05 ft MLLW at 11:05 AM at NOAA tide sta
+ tion Madison (8464041). Predicted only: no water level sensor here\, so 
+ the chance comes from the NOAA gauge at New Haven. Check the National We
+ ather Service water level forecast for New Haven before you go: https://
+ water.noaa.gov/gauges/nwhc3 . Map flooding with the Sea Level Rise app f
+ or Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ct-MADI-20271030@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271030T105000
+DTEND;TZID=America/New_York:20271030T125000
+SUMMARY:Amplified tide near Madison (33% chance of flooding)
+DESCRIPTION:Predicted high tide 5.96 ft MLLW at 11:50 AM at NOAA tide sta
+ tion Madison (8464041). Predicted only: no water level sensor here\, so 
+ the chance comes from the NOAA gauge at New Haven. Check the National We
+ ather Service water level forecast for New Haven before you go: https://
+ water.noaa.gov/gauges/nwhc3 . Map flooding with the Sea Level Rise app f
+ or Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ct-MADI-20271125@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271125T071300
+DTEND;TZID=America/New_York:20271125T091300
+SUMMARY:Highest tides of the month near Madison (12% chance of flooding)
+DESCRIPTION:Predicted high tide 5.66 ft MLLW at 8:13 AM at NOAA tide stat
+ ion Madison (8464041). Predicted only: no water level sensor here\, so t
+ he chance comes from the NOAA gauge at New Haven. Check the National Wea
+ ther Service water level forecast for New Haven before you go: https://w
+ ater.noaa.gov/gauges/nwhc3 . Map flooding with the Sea Level Rise app fo
+ r Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ct-MADI-20271126@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271126T080100
+DTEND;TZID=America/New_York:20271126T100100
+SUMMARY:Highest tides of the month near Madison (15% chance of flooding)
+DESCRIPTION:Predicted high tide 5.73 ft MLLW at 9:01 AM at NOAA tide stat
+ ion Madison (8464041). Predicted only: no water level sensor here\, so t
+ he chance comes from the NOAA gauge at New Haven. Check the National Wea
+ ther Service water level forecast for New Haven before you go: https://w
+ ater.noaa.gov/gauges/nwhc3 . Map flooding with the Sea Level Rise app fo
+ r Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ct-MADI-20271127@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271127T084600
+DTEND;TZID=America/New_York:20271127T104600
+SUMMARY:Highest tides of the month near Madison (14% chance of flooding)
+DESCRIPTION:Predicted high tide 5.70 ft MLLW at 9:46 AM at NOAA tide stat
+ ion Madison (8464041). Predicted only: no water level sensor here\, so t
+ he chance comes from the NOAA gauge at New Haven. Check the National Wea
+ ther Service water level forecast for New Haven before you go: https://w
+ ater.noaa.gov/gauges/nwhc3 . Map flooding with the Sea Level Rise app fo
+ r Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ct-MADI-20271213@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271213T085900
+DTEND;TZID=America/New_York:20271213T105900
+SUMMARY:Highest tides of the month near Madison (9% chance of flooding)
+DESCRIPTION:Predicted high tide 5.56 ft MLLW at 9:59 AM at NOAA tide stat
+ ion Madison (8464041). Predicted only: no water level sensor here\, so t
+ he chance comes from the NOAA gauge at New Haven. Check the National Wea
+ ther Service water level forecast for New Haven before you go: https://w
+ ater.noaa.gov/gauges/nwhc3 . Map flooding with the Sea Level Rise app fo
+ r Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ct-MADI-20271214@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271214T094700
+DTEND;TZID=America/New_York:20271214T114700
+SUMMARY:Highest tides of the month near Madison (11% chance of flooding)
+DESCRIPTION:Predicted high tide 5.63 ft MLLW at 10:47 AM at NOAA tide sta
+ tion Madison (8464041). Predicted only: no water level sensor here\, so 
+ the chance comes from the NOAA gauge at New Haven. Check the National We
+ ather Service water level forecast for New Haven before you go: https://
+ water.noaa.gov/gauges/nwhc3 . Map flooding with the Sea Level Rise app f
+ or Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ct-MADI-20271215@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271215T103700
+DTEND;TZID=America/New_York:20271215T123700
+SUMMARY:Highest tides of the month near Madison (11% chance of flooding)
+DESCRIPTION:Predicted high tide 5.62 ft MLLW at 11:37 AM at NOAA tide sta
+ tion Madison (8464041). Predicted only: no water level sensor here\, so 
+ the chance comes from the NOAA gauge at New Haven. Check the National We
+ ather Service water level forecast for New Haven before you go: https://
+ water.noaa.gov/gauges/nwhc3 . Map flooding with the Sea Level Rise app f
+ or Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

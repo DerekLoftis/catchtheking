@@ -1,0 +1,810 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//VIMS CCRM//New Jersey Tidal Flooding Calendar 2027//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:2027 high tides (NJ) - Wildwood Crest (Sunset Lake)
+X-WR-TIMEZONE:America/New_York
+REFRESH-INTERVAL;VALUE=DURATION:P7D
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:ctk2027-nj-WWSL-20270121@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270121T055300
+DTEND;TZID=America/New_York:20270121T075300
+SUMMARY:Highest tides of the month near Wildwood Crest (Sunset Lake) (11%
+  chance of flooding)
+DESCRIPTION:Predicted high tide 5.51 ft MLLW at 6:53 AM at NOAA tide stat
+ ion Wildwood Crest (Sunset Lake) (8535838). Predicted only: no water lev
+ el sensor here\, so the chance comes from the NOAA gauge at Cape May (fe
+ rry terminal). Check the National Weather Service water level forecast f
+ or Cape May (ferry terminal) before you go: https://water.noaa.gov/gauge
+ s/cman4 . Map flooding with the Sea Level Rise app for Catch the King: h
+ ttps://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-WWSL-20270122@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270122T064700
+DTEND;TZID=America/New_York:20270122T084700
+SUMMARY:Highest tides of the month near Wildwood Crest (Sunset Lake) (17%
+  chance of flooding)
+DESCRIPTION:Predicted high tide 5.67 ft MLLW at 7:47 AM at NOAA tide stat
+ ion Wildwood Crest (Sunset Lake) (8535838). Predicted only: no water lev
+ el sensor here\, so the chance comes from the NOAA gauge at Cape May (fe
+ rry terminal). Check the National Weather Service water level forecast f
+ or Cape May (ferry terminal) before you go: https://water.noaa.gov/gauge
+ s/cman4 . Map flooding with the Sea Level Rise app for Catch the King: h
+ ttps://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-WWSL-20270123@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270123T073800
+DTEND;TZID=America/New_York:20270123T093800
+SUMMARY:Highest tides of the month near Wildwood Crest (Sunset Lake) (17%
+  chance of flooding)
+DESCRIPTION:Predicted high tide 5.67 ft MLLW at 8:38 AM at NOAA tide stat
+ ion Wildwood Crest (Sunset Lake) (8535838). Predicted only: no water lev
+ el sensor here\, so the chance comes from the NOAA gauge at Cape May (fe
+ rry terminal). Check the National Weather Service water level forecast f
+ or Cape May (ferry terminal) before you go: https://water.noaa.gov/gauge
+ s/cman4 . Map flooding with the Sea Level Rise app for Catch the King: h
+ ttps://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-WWSL-20270219@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270219T054000
+DTEND;TZID=America/New_York:20270219T074000
+SUMMARY:Highest tides of the month near Wildwood Crest (Sunset Lake) (7% 
+ chance of flooding)
+DESCRIPTION:Predicted high tide 5.30 ft MLLW at 6:40 AM at NOAA tide stat
+ ion Wildwood Crest (Sunset Lake) (8535838). Predicted only: no water lev
+ el sensor here\, so the chance comes from the NOAA gauge at Cape May (fe
+ rry terminal). Check the National Weather Service water level forecast f
+ or Cape May (ferry terminal) before you go: https://water.noaa.gov/gauge
+ s/cman4 . Map flooding with the Sea Level Rise app for Catch the King: h
+ ttps://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-WWSL-20270220@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270220T063300
+DTEND;TZID=America/New_York:20270220T083300
+SUMMARY:Highest tides of the month near Wildwood Crest (Sunset Lake) (9% 
+ chance of flooding)
+DESCRIPTION:Predicted high tide 5.42 ft MLLW at 7:33 AM at NOAA tide stat
+ ion Wildwood Crest (Sunset Lake) (8535838). Predicted only: no water lev
+ el sensor here\, so the chance comes from the NOAA gauge at Cape May (fe
+ rry terminal). Check the National Weather Service water level forecast f
+ or Cape May (ferry terminal) before you go: https://water.noaa.gov/gauge
+ s/cman4 . Map flooding with the Sea Level Rise app for Catch the King: h
+ ttps://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-WWSL-20270221@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270221T072100
+DTEND;TZID=America/New_York:20270221T092100
+SUMMARY:Highest tides of the month near Wildwood Crest (Sunset Lake) (9% 
+ chance of flooding)
+DESCRIPTION:Predicted high tide 5.39 ft MLLW at 8:21 AM at NOAA tide stat
+ ion Wildwood Crest (Sunset Lake) (8535838). Predicted only: no water lev
+ el sensor here\, so the chance comes from the NOAA gauge at Cape May (fe
+ rry terminal). Check the National Weather Service water level forecast f
+ or Cape May (ferry terminal) before you go: https://water.noaa.gov/gauge
+ s/cman4 . Map flooding with the Sea Level Rise app for Catch the King: h
+ ttps://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-WWSL-20270322@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270322T202500
+DTEND;TZID=America/New_York:20270322T222500
+SUMMARY:Highest tides of the month near Wildwood Crest (Sunset Lake) (6% 
+ chance of flooding)
+DESCRIPTION:Predicted high tide 5.29 ft MLLW at 9:25 PM at NOAA tide stat
+ ion Wildwood Crest (Sunset Lake) (8535838). Predicted only: no water lev
+ el sensor here\, so the chance comes from the NOAA gauge at Cape May (fe
+ rry terminal). Check the National Weather Service water level forecast f
+ or Cape May (ferry terminal) before you go: https://water.noaa.gov/gauge
+ s/cman4 . Map flooding with the Sea Level Rise app for Catch the King: h
+ ttps://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-WWSL-20270323@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270323T210700
+DTEND;TZID=America/New_York:20270323T230700
+SUMMARY:Highest tides of the month near Wildwood Crest (Sunset Lake) (7% 
+ chance of flooding)
+DESCRIPTION:Predicted high tide 5.32 ft MLLW at 10:07 PM at NOAA tide sta
+ tion Wildwood Crest (Sunset Lake) (8535838). Predicted only: no water le
+ vel sensor here\, so the chance comes from the NOAA gauge at Cape May (f
+ erry terminal). Check the National Weather Service water level forecast 
+ for Cape May (ferry terminal) before you go: https://water.noaa.gov/gaug
+ es/cman4 . Map flooding with the Sea Level Rise app for Catch the King: 
+ https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-WWSL-20270324@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270324T214800
+DTEND;TZID=America/New_York:20270324T234800
+SUMMARY:Highest tides of the month near Wildwood Crest (Sunset Lake) (5% 
+ chance of flooding)
+DESCRIPTION:Predicted high tide 5.20 ft MLLW at 10:48 PM at NOAA tide sta
+ tion Wildwood Crest (Sunset Lake) (8535838). Predicted only: no water le
+ vel sensor here\, so the chance comes from the NOAA gauge at Cape May (f
+ erry terminal). Check the National Weather Service water level forecast 
+ for Cape May (ferry terminal) before you go: https://water.noaa.gov/gaug
+ es/cman4 . Map flooding with the Sea Level Rise app for Catch the King: 
+ https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-WWSL-20270419@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270419T191600
+DTEND;TZID=America/New_York:20270419T211600
+SUMMARY:Highest tides of the month near Wildwood Crest (Sunset Lake) (9% 
+ chance of flooding)
+DESCRIPTION:Predicted high tide 5.42 ft MLLW at 8:16 PM at NOAA tide stat
+ ion Wildwood Crest (Sunset Lake) (8535838). Predicted only: no water lev
+ el sensor here\, so the chance comes from the NOAA gauge at Cape May (fe
+ rry terminal). Check the National Weather Service water level forecast f
+ or Cape May (ferry terminal) before you go: https://water.noaa.gov/gauge
+ s/cman4 . Map flooding with the Sea Level Rise app for Catch the King: h
+ ttps://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-WWSL-20270420@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270420T195900
+DTEND;TZID=America/New_York:20270420T215900
+SUMMARY:Highest tides of the month near Wildwood Crest (Sunset Lake) (12%
+  chance of flooding)
+DESCRIPTION:Predicted high tide 5.53 ft MLLW at 8:59 PM at NOAA tide stat
+ ion Wildwood Crest (Sunset Lake) (8535838). Predicted only: no water lev
+ el sensor here\, so the chance comes from the NOAA gauge at Cape May (fe
+ rry terminal). Check the National Weather Service water level forecast f
+ or Cape May (ferry terminal) before you go: https://water.noaa.gov/gauge
+ s/cman4 . Map flooding with the Sea Level Rise app for Catch the King: h
+ ttps://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-WWSL-20270421@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270421T204000
+DTEND;TZID=America/New_York:20270421T224000
+SUMMARY:Highest tides of the month near Wildwood Crest (Sunset Lake) (11%
+  chance of flooding)
+DESCRIPTION:Predicted high tide 5.51 ft MLLW at 9:40 PM at NOAA tide stat
+ ion Wildwood Crest (Sunset Lake) (8535838). Predicted only: no water lev
+ el sensor here\, so the chance comes from the NOAA gauge at Cape May (fe
+ rry terminal). Check the National Weather Service water level forecast f
+ or Cape May (ferry terminal) before you go: https://water.noaa.gov/gauge
+ s/cman4 . Map flooding with the Sea Level Rise app for Catch the King: h
+ ttps://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-WWSL-20270506@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270506T200700
+DTEND;TZID=America/New_York:20270506T220700
+SUMMARY:Highest tides of the month near Wildwood Crest (Sunset Lake) (17%
+  chance of flooding)
+DESCRIPTION:Predicted high tide 5.69 ft MLLW at 9:07 PM at NOAA tide stat
+ ion Wildwood Crest (Sunset Lake) (8535838). Predicted only: no water lev
+ el sensor here\, so the chance comes from the NOAA gauge at Cape May (fe
+ rry terminal). Check the National Weather Service water level forecast f
+ or Cape May (ferry terminal) before you go: https://water.noaa.gov/gauge
+ s/cman4 . Map flooding with the Sea Level Rise app for Catch the King: h
+ ttps://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-WWSL-20270507@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270507T205200
+DTEND;TZID=America/New_York:20270507T225200
+SUMMARY:Highest tides of the month near Wildwood Crest (Sunset Lake) (24%
+  chance of flooding)
+DESCRIPTION:Predicted high tide 5.81 ft MLLW at 9:52 PM at NOAA tide stat
+ ion Wildwood Crest (Sunset Lake) (8535838). Predicted only: no water lev
+ el sensor here\, so the chance comes from the NOAA gauge at Cape May (fe
+ rry terminal). Check the National Weather Service water level forecast f
+ or Cape May (ferry terminal) before you go: https://water.noaa.gov/gauge
+ s/cman4 . Map flooding with the Sea Level Rise app for Catch the King: h
+ ttps://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-WWSL-20270508@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270508T213900
+DTEND;TZID=America/New_York:20270508T233900
+SUMMARY:Highest tides of the month near Wildwood Crest (Sunset Lake) (24%
+  chance of flooding)
+DESCRIPTION:Predicted high tide 5.79 ft MLLW at 10:39 PM at NOAA tide sta
+ tion Wildwood Crest (Sunset Lake) (8535838). Predicted only: no water le
+ vel sensor here\, so the chance comes from the NOAA gauge at Cape May (f
+ erry terminal). Check the National Weather Service water level forecast 
+ for Cape May (ferry terminal) before you go: https://water.noaa.gov/gaug
+ es/cman4 . Map flooding with the Sea Level Rise app for Catch the King: 
+ https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-WWSL-20270604@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270604T194700
+DTEND;TZID=America/New_York:20270604T214700
+SUMMARY:Amplified tide near Wildwood Crest (Sunset Lake) (36% chance of f
+ looding)
+DESCRIPTION:Predicted high tide 5.99 ft MLLW at 8:47 PM at NOAA tide stat
+ ion Wildwood Crest (Sunset Lake) (8535838). Predicted only: no water lev
+ el sensor here\, so the chance comes from the NOAA gauge at Cape May (fe
+ rry terminal). Check the National Weather Service water level forecast f
+ or Cape May (ferry terminal) before you go: https://water.noaa.gov/gauge
+ s/cman4 . Map flooding with the Sea Level Rise app for Catch the King: h
+ ttps://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-WWSL-20270605@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270605T203800
+DTEND;TZID=America/New_York:20270605T223800
+SUMMARY:Amplified tide near Wildwood Crest (Sunset Lake) (46% chance of f
+ looding)
+DESCRIPTION:Predicted high tide 6.11 ft MLLW at 9:38 PM at NOAA tide stat
+ ion Wildwood Crest (Sunset Lake) (8535838). Predicted only: no water lev
+ el sensor here\, so the chance comes from the NOAA gauge at Cape May (fe
+ rry terminal). Check the National Weather Service water level forecast f
+ or Cape May (ferry terminal) before you go: https://water.noaa.gov/gauge
+ s/cman4 . Map flooding with the Sea Level Rise app for Catch the King: h
+ ttps://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-WWSL-20270606@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270606T212900
+DTEND;TZID=America/New_York:20270606T232900
+SUMMARY:Amplified tide near Wildwood Crest (Sunset Lake) (44% chance of f
+ looding)
+DESCRIPTION:Predicted high tide 6.07 ft MLLW at 10:29 PM at NOAA tide sta
+ tion Wildwood Crest (Sunset Lake) (8535838). Predicted only: no water le
+ vel sensor here\, so the chance comes from the NOAA gauge at Cape May (f
+ erry terminal). Check the National Weather Service water level forecast 
+ for Cape May (ferry terminal) before you go: https://water.noaa.gov/gaug
+ es/cman4 . Map flooding with the Sea Level Rise app for Catch the King: 
+ https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-WWSL-20270607@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270607T222300
+DTEND;TZID=America/New_York:20270608T002300
+SUMMARY:Amplified tide near Wildwood Crest (Sunset Lake) (29% chance of f
+ looding)
+DESCRIPTION:Predicted high tide 5.90 ft MLLW at 11:23 PM at NOAA tide sta
+ tion Wildwood Crest (Sunset Lake) (8535838). Predicted only: no water le
+ vel sensor here\, so the chance comes from the NOAA gauge at Cape May (f
+ erry terminal). Check the National Weather Service water level forecast 
+ for Cape May (ferry terminal) before you go: https://water.noaa.gov/gaug
+ es/cman4 . Map flooding with the Sea Level Rise app for Catch the King: 
+ https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-WWSL-20270702@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270702T183600
+DTEND;TZID=America/New_York:20270702T203600
+SUMMARY:Amplified tide near Wildwood Crest (Sunset Lake) (29% chance of f
+ looding)
+DESCRIPTION:Predicted high tide 5.89 ft MLLW at 7:36 PM at NOAA tide stat
+ ion Wildwood Crest (Sunset Lake) (8535838). Predicted only: no water lev
+ el sensor here\, so the chance comes from the NOAA gauge at Cape May (fe
+ rry terminal). Check the National Weather Service water level forecast f
+ or Cape May (ferry terminal) before you go: https://water.noaa.gov/gauge
+ s/cman4 . Map flooding with the Sea Level Rise app for Catch the King: h
+ ttps://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-WWSL-20270703@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270703T193200
+DTEND;TZID=America/New_York:20270703T213200
+SUMMARY:Amplified tide near Wildwood Crest (Sunset Lake) (48% chance of f
+ looding)
+DESCRIPTION:Predicted high tide 6.13 ft MLLW at 8:32 PM at NOAA tide stat
+ ion Wildwood Crest (Sunset Lake) (8535838). Predicted only: no water lev
+ el sensor here\, so the chance comes from the NOAA gauge at Cape May (fe
+ rry terminal). Check the National Weather Service water level forecast f
+ or Cape May (ferry terminal) before you go: https://water.noaa.gov/gauge
+ s/cman4 . Map flooding with the Sea Level Rise app for Catch the King: h
+ ttps://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-WWSL-20270704@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270704T202500
+DTEND;TZID=America/New_York:20270704T222500
+SUMMARY:King tide near Wildwood Crest (Sunset Lake) (58% chance of floodi
+ ng)
+DESCRIPTION:Predicted high tide 6.24 ft MLLW at 9:25 PM at NOAA tide stat
+ ion Wildwood Crest (Sunset Lake) (8535838). Predicted only: no water lev
+ el sensor here\, so the chance comes from the NOAA gauge at Cape May (fe
+ rry terminal). Check the National Weather Service water level forecast f
+ or Cape May (ferry terminal) before you go: https://water.noaa.gov/gauge
+ s/cman4 . Map flooding with the Sea Level Rise app for Catch the King: h
+ ttps://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-WWSL-20270705@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270705T211700
+DTEND;TZID=America/New_York:20270705T231700
+SUMMARY:King tide near Wildwood Crest (Sunset Lake) (53% chance of floodi
+ ng)
+DESCRIPTION:Predicted high tide 6.19 ft MLLW at 10:17 PM at NOAA tide sta
+ tion Wildwood Crest (Sunset Lake) (8535838). Predicted only: no water le
+ vel sensor here\, so the chance comes from the NOAA gauge at Cape May (f
+ erry terminal). Check the National Weather Service water level forecast 
+ for Cape May (ferry terminal) before you go: https://water.noaa.gov/gaug
+ es/cman4 . Map flooding with the Sea Level Rise app for Catch the King: 
+ https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-WWSL-20270706@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270706T220900
+DTEND;TZID=America/New_York:20270707T000900
+SUMMARY:Amplified tide near Wildwood Crest (Sunset Lake) (34% chance of f
+ looding)
+DESCRIPTION:Predicted high tide 5.96 ft MLLW at 11:09 PM at NOAA tide sta
+ tion Wildwood Crest (Sunset Lake) (8535838). Predicted only: no water le
+ vel sensor here\, so the chance comes from the NOAA gauge at Cape May (f
+ erry terminal). Check the National Weather Service water level forecast 
+ for Cape May (ferry terminal) before you go: https://water.noaa.gov/gaug
+ es/cman4 . Map flooding with the Sea Level Rise app for Catch the King: 
+ https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-WWSL-20270731@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270731T182000
+DTEND;TZID=America/New_York:20270731T202000
+SUMMARY:Amplified tide near Wildwood Crest (Sunset Lake) (33% chance of f
+ looding)
+DESCRIPTION:Predicted high tide 5.95 ft MLLW at 7:20 PM at NOAA tide stat
+ ion Wildwood Crest (Sunset Lake) (8535838). Predicted only: no water lev
+ el sensor here\, so the chance comes from the NOAA gauge at Cape May (fe
+ rry terminal). Check the National Weather Service water level forecast f
+ or Cape May (ferry terminal) before you go: https://water.noaa.gov/gauge
+ s/cman4 . Map flooding with the Sea Level Rise app for Catch the King: h
+ ttps://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-WWSL-20270801@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270801T191700
+DTEND;TZID=America/New_York:20270801T211700
+SUMMARY:King tide near Wildwood Crest (Sunset Lake) (51% chance of floodi
+ ng)
+DESCRIPTION:Predicted high tide 6.17 ft MLLW at 8:17 PM at NOAA tide stat
+ ion Wildwood Crest (Sunset Lake) (8535838). Predicted only: no water lev
+ el sensor here\, so the chance comes from the NOAA gauge at Cape May (fe
+ rry terminal). Check the National Weather Service water level forecast f
+ or Cape May (ferry terminal) before you go: https://water.noaa.gov/gauge
+ s/cman4 . Map flooding with the Sea Level Rise app for Catch the King: h
+ ttps://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-WWSL-20270802@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270802T201000
+DTEND;TZID=America/New_York:20270802T221000
+SUMMARY:King tide near Wildwood Crest (Sunset Lake) (59% chance of floodi
+ ng)
+DESCRIPTION:Predicted high tide 6.25 ft MLLW at 9:10 PM at NOAA tide stat
+ ion Wildwood Crest (Sunset Lake) (8535838). Predicted only: no water lev
+ el sensor here\, so the chance comes from the NOAA gauge at Cape May (fe
+ rry terminal). Check the National Weather Service water level forecast f
+ or Cape May (ferry terminal) before you go: https://water.noaa.gov/gauge
+ s/cman4 . Map flooding with the Sea Level Rise app for Catch the King: h
+ ttps://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-WWSL-20270803@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270803T210000
+DTEND;TZID=America/New_York:20270803T230000
+SUMMARY:King tide near Wildwood Crest (Sunset Lake) (49% chance of floodi
+ ng)
+DESCRIPTION:Predicted high tide 6.15 ft MLLW at 10:00 PM at NOAA tide sta
+ tion Wildwood Crest (Sunset Lake) (8535838). Predicted only: no water le
+ vel sensor here\, so the chance comes from the NOAA gauge at Cape May (f
+ erry terminal). Check the National Weather Service water level forecast 
+ for Cape May (ferry terminal) before you go: https://water.noaa.gov/gaug
+ es/cman4 . Map flooding with the Sea Level Rise app for Catch the King: 
+ https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-WWSL-20270804@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270804T214900
+DTEND;TZID=America/New_York:20270804T234900
+SUMMARY:Amplified tide near Wildwood Crest (Sunset Lake) (29% chance of f
+ looding)
+DESCRIPTION:Predicted high tide 5.88 ft MLLW at 10:49 PM at NOAA tide sta
+ tion Wildwood Crest (Sunset Lake) (8535838). Predicted only: no water le
+ vel sensor here\, so the chance comes from the NOAA gauge at Cape May (f
+ erry terminal). Check the National Weather Service water level forecast 
+ for Cape May (ferry terminal) before you go: https://water.noaa.gov/gaug
+ es/cman4 . Map flooding with the Sea Level Rise app for Catch the King: 
+ https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-WWSL-20270829@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270829T180500
+DTEND;TZID=America/New_York:20270829T200500
+SUMMARY:Amplified tide near Wildwood Crest (Sunset Lake) (30% chance of f
+ looding)
+DESCRIPTION:Predicted high tide 5.92 ft MLLW at 7:05 PM at NOAA tide stat
+ ion Wildwood Crest (Sunset Lake) (8535838). Predicted only: no water lev
+ el sensor here\, so the chance comes from the NOAA gauge at Cape May (fe
+ rry terminal). Check the National Weather Service water level forecast f
+ or Cape May (ferry terminal) before you go: https://water.noaa.gov/gauge
+ s/cman4 . Map flooding with the Sea Level Rise app for Catch the King: h
+ ttps://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-WWSL-20270830@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270830T190000
+DTEND;TZID=America/New_York:20270830T210000
+SUMMARY:Amplified tide near Wildwood Crest (Sunset Lake) (43% chance of f
+ looding)
+DESCRIPTION:Predicted high tide 6.07 ft MLLW at 8:00 PM at NOAA tide stat
+ ion Wildwood Crest (Sunset Lake) (8535838). Predicted only: no water lev
+ el sensor here\, so the chance comes from the NOAA gauge at Cape May (fe
+ rry terminal). Check the National Weather Service water level forecast f
+ or Cape May (ferry terminal) before you go: https://water.noaa.gov/gauge
+ s/cman4 . Map flooding with the Sea Level Rise app for Catch the King: h
+ ttps://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-WWSL-20270831@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270831T195100
+DTEND;TZID=America/New_York:20270831T215100
+SUMMARY:Amplified tide near Wildwood Crest (Sunset Lake) (44% chance of f
+ looding)
+DESCRIPTION:Predicted high tide 6.08 ft MLLW at 8:51 PM at NOAA tide stat
+ ion Wildwood Crest (Sunset Lake) (8535838). Predicted only: no water lev
+ el sensor here\, so the chance comes from the NOAA gauge at Cape May (fe
+ rry terminal). Check the National Weather Service water level forecast f
+ or Cape May (ferry terminal) before you go: https://water.noaa.gov/gauge
+ s/cman4 . Map flooding with the Sea Level Rise app for Catch the King: h
+ ttps://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-WWSL-20270901@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270901T204000
+DTEND;TZID=America/New_York:20270901T224000
+SUMMARY:Amplified tide near Wildwood Crest (Sunset Lake) (32% chance of f
+ looding)
+DESCRIPTION:Predicted high tide 5.93 ft MLLW at 9:40 PM at NOAA tide stat
+ ion Wildwood Crest (Sunset Lake) (8535838). Predicted only: no water lev
+ el sensor here\, so the chance comes from the NOAA gauge at Cape May (fe
+ rry terminal). Check the National Weather Service water level forecast f
+ or Cape May (ferry terminal) before you go: https://water.noaa.gov/gauge
+ s/cman4 . Map flooding with the Sea Level Rise app for Catch the King: h
+ ttps://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-WWSL-20270902@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270902T090800
+DTEND;TZID=America/New_York:20270902T110800
+SUMMARY:Highest tides of the month near Wildwood Crest (Sunset Lake) (25%
+  chance of flooding)
+DESCRIPTION:Predicted high tide 5.83 ft MLLW at 10:08 AM at NOAA tide sta
+ tion Wildwood Crest (Sunset Lake) (8535838). Predicted only: no water le
+ vel sensor here\, so the chance comes from the NOAA gauge at Cape May (f
+ erry terminal). Check the National Weather Service water level forecast 
+ for Cape May (ferry terminal) before you go: https://water.noaa.gov/gaug
+ es/cman4 . Map flooding with the Sea Level Rise app for Catch the King: 
+ https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-WWSL-20270903@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270903T095500
+DTEND;TZID=America/New_York:20270903T115500
+SUMMARY:Highest tides of the month near Wildwood Crest (Sunset Lake) (24%
+  chance of flooding)
+DESCRIPTION:Predicted high tide 5.82 ft MLLW at 10:55 AM at NOAA tide sta
+ tion Wildwood Crest (Sunset Lake) (8535838). Predicted only: no water le
+ vel sensor here\, so the chance comes from the NOAA gauge at Cape May (f
+ erry terminal). Check the National Weather Service water level forecast 
+ for Cape May (ferry terminal) before you go: https://water.noaa.gov/gaug
+ es/cman4 . Map flooding with the Sea Level Rise app for Catch the King: 
+ https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-WWSL-20270930@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270930T075700
+DTEND;TZID=America/New_York:20270930T095700
+SUMMARY:Amplified tide near Wildwood Crest (Sunset Lake) (39% chance of f
+ looding)
+DESCRIPTION:Predicted high tide 6.02 ft MLLW at 8:57 AM at NOAA tide stat
+ ion Wildwood Crest (Sunset Lake) (8535838). Predicted only: no water lev
+ el sensor here\, so the chance comes from the NOAA gauge at Cape May (fe
+ rry terminal). Check the National Weather Service water level forecast f
+ or Cape May (ferry terminal) before you go: https://water.noaa.gov/gauge
+ s/cman4 . Map flooding with the Sea Level Rise app for Catch the King: h
+ ttps://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-WWSL-20271001@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271001T084200
+DTEND;TZID=America/New_York:20271001T104200
+SUMMARY:Amplified tide near Wildwood Crest (Sunset Lake) (45% chance of f
+ looding)
+DESCRIPTION:Predicted high tide 6.10 ft MLLW at 9:42 AM at NOAA tide stat
+ ion Wildwood Crest (Sunset Lake) (8535838). Predicted only: no water lev
+ el sensor here\, so the chance comes from the NOAA gauge at Cape May (fe
+ rry terminal). Check the National Weather Service water level forecast f
+ or Cape May (ferry terminal) before you go: https://water.noaa.gov/gauge
+ s/cman4 . Map flooding with the Sea Level Rise app for Catch the King: h
+ ttps://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-WWSL-20271002@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271002T092600
+DTEND;TZID=America/New_York:20271002T112600
+SUMMARY:Amplified tide near Wildwood Crest (Sunset Lake) (37% chance of f
+ looding)
+DESCRIPTION:Predicted high tide 6.01 ft MLLW at 10:26 AM at NOAA tide sta
+ tion Wildwood Crest (Sunset Lake) (8535838). Predicted only: no water le
+ vel sensor here\, so the chance comes from the NOAA gauge at Cape May (f
+ erry terminal). Check the National Weather Service water level forecast 
+ for Cape May (ferry terminal) before you go: https://water.noaa.gov/gaug
+ es/cman4 . Map flooding with the Sea Level Rise app for Catch the King: 
+ https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-WWSL-20271003@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271003T101100
+DTEND;TZID=America/New_York:20271003T121100
+SUMMARY:Highest tides of the month near Wildwood Crest (Sunset Lake) (23%
+  chance of flooding)
+DESCRIPTION:Predicted high tide 5.78 ft MLLW at 11:11 AM at NOAA tide sta
+ tion Wildwood Crest (Sunset Lake) (8535838). Predicted only: no water le
+ vel sensor here\, so the chance comes from the NOAA gauge at Cape May (f
+ erry terminal). Check the National Weather Service water level forecast 
+ for Cape May (ferry terminal) before you go: https://water.noaa.gov/gaug
+ es/cman4 . Map flooding with the Sea Level Rise app for Catch the King: 
+ https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-WWSL-20271028@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271028T064800
+DTEND;TZID=America/New_York:20271028T084800
+SUMMARY:Amplified tide near Wildwood Crest (Sunset Lake) (26% chance of f
+ looding)
+DESCRIPTION:Predicted high tide 5.86 ft MLLW at 7:48 AM at NOAA tide stat
+ ion Wildwood Crest (Sunset Lake) (8535838). Predicted only: no water lev
+ el sensor here\, so the chance comes from the NOAA gauge at Cape May (fe
+ rry terminal). Check the National Weather Service water level forecast f
+ or Cape May (ferry terminal) before you go: https://water.noaa.gov/gauge
+ s/cman4 . Map flooding with the Sea Level Rise app for Catch the King: h
+ ttps://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-WWSL-20271029@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271029T073400
+DTEND;TZID=America/New_York:20271029T093400
+SUMMARY:Amplified tide near Wildwood Crest (Sunset Lake) (37% chance of f
+ looding)
+DESCRIPTION:Predicted high tide 6.00 ft MLLW at 8:34 AM at NOAA tide stat
+ ion Wildwood Crest (Sunset Lake) (8535838). Predicted only: no water lev
+ el sensor here\, so the chance comes from the NOAA gauge at Cape May (fe
+ rry terminal). Check the National Weather Service water level forecast f
+ or Cape May (ferry terminal) before you go: https://water.noaa.gov/gauge
+ s/cman4 . Map flooding with the Sea Level Rise app for Catch the King: h
+ ttps://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-WWSL-20271030@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271030T081800
+DTEND;TZID=America/New_York:20271030T101800
+SUMMARY:Amplified tide near Wildwood Crest (Sunset Lake) (37% chance of f
+ looding)
+DESCRIPTION:Predicted high tide 6.00 ft MLLW at 9:18 AM at NOAA tide stat
+ ion Wildwood Crest (Sunset Lake) (8535838). Predicted only: no water lev
+ el sensor here\, so the chance comes from the NOAA gauge at Cape May (fe
+ rry terminal). Check the National Weather Service water level forecast f
+ or Cape May (ferry terminal) before you go: https://water.noaa.gov/gauge
+ s/cman4 . Map flooding with the Sea Level Rise app for Catch the King: h
+ ttps://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-WWSL-20271031@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271031T090100
+DTEND;TZID=America/New_York:20271031T110100
+SUMMARY:Amplified tide near Wildwood Crest (Sunset Lake) (27% chance of f
+ looding)
+DESCRIPTION:Predicted high tide 5.87 ft MLLW at 10:01 AM at NOAA tide sta
+ tion Wildwood Crest (Sunset Lake) (8535838). Predicted only: no water le
+ vel sensor here\, so the chance comes from the NOAA gauge at Cape May (f
+ erry terminal). Check the National Weather Service water level forecast 
+ for Cape May (ferry terminal) before you go: https://water.noaa.gov/gaug
+ es/cman4 . Map flooding with the Sea Level Rise app for Catch the King: 
+ https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-WWSL-20271115@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271115T072800
+DTEND;TZID=America/New_York:20271115T092800
+SUMMARY:Highest tides of the month near Wildwood Crest (Sunset Lake) (21%
+  chance of flooding)
+DESCRIPTION:Predicted high tide 5.75 ft MLLW at 8:28 AM at NOAA tide stat
+ ion Wildwood Crest (Sunset Lake) (8535838). Predicted only: no water lev
+ el sensor here\, so the chance comes from the NOAA gauge at Cape May (fe
+ rry terminal). Check the National Weather Service water level forecast f
+ or Cape May (ferry terminal) before you go: https://water.noaa.gov/gauge
+ s/cman4 . Map flooding with the Sea Level Rise app for Catch the King: h
+ ttps://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-WWSL-20271116@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271116T081300
+DTEND;TZID=America/New_York:20271116T101300
+SUMMARY:Highest tides of the month near Wildwood Crest (Sunset Lake) (22%
+  chance of flooding)
+DESCRIPTION:Predicted high tide 5.77 ft MLLW at 9:13 AM at NOAA tide stat
+ ion Wildwood Crest (Sunset Lake) (8535838). Predicted only: no water lev
+ el sensor here\, so the chance comes from the NOAA gauge at Cape May (fe
+ rry terminal). Check the National Weather Service water level forecast f
+ or Cape May (ferry terminal) before you go: https://water.noaa.gov/gauge
+ s/cman4 . Map flooding with the Sea Level Rise app for Catch the King: h
+ ttps://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-WWSL-20271117@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271117T090200
+DTEND;TZID=America/New_York:20271117T110200
+SUMMARY:Highest tides of the month near Wildwood Crest (Sunset Lake) (17%
+  chance of flooding)
+DESCRIPTION:Predicted high tide 5.67 ft MLLW at 10:02 AM at NOAA tide sta
+ tion Wildwood Crest (Sunset Lake) (8535838). Predicted only: no water le
+ vel sensor here\, so the chance comes from the NOAA gauge at Cape May (f
+ erry terminal). Check the National Weather Service water level forecast 
+ for Cape May (ferry terminal) before you go: https://water.noaa.gov/gaug
+ es/cman4 . Map flooding with the Sea Level Rise app for Catch the King: 
+ https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-WWSL-20271214@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271214T071400
+DTEND;TZID=America/New_York:20271214T091400
+SUMMARY:Highest tides of the month near Wildwood Crest (Sunset Lake) (18%
+  chance of flooding)
+DESCRIPTION:Predicted high tide 5.71 ft MLLW at 8:14 AM at NOAA tide stat
+ ion Wildwood Crest (Sunset Lake) (8535838). Predicted only: no water lev
+ el sensor here\, so the chance comes from the NOAA gauge at Cape May (fe
+ rry terminal). Check the National Weather Service water level forecast f
+ or Cape May (ferry terminal) before you go: https://water.noaa.gov/gauge
+ s/cman4 . Map flooding with the Sea Level Rise app for Catch the King: h
+ ttps://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-WWSL-20271215@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271215T080200
+DTEND;TZID=America/New_York:20271215T100200
+SUMMARY:Highest tides of the month near Wildwood Crest (Sunset Lake) (20%
+  chance of flooding)
+DESCRIPTION:Predicted high tide 5.74 ft MLLW at 9:02 AM at NOAA tide stat
+ ion Wildwood Crest (Sunset Lake) (8535838). Predicted only: no water lev
+ el sensor here\, so the chance comes from the NOAA gauge at Cape May (fe
+ rry terminal). Check the National Weather Service water level forecast f
+ or Cape May (ferry terminal) before you go: https://water.noaa.gov/gauge
+ s/cman4 . Map flooding with the Sea Level Rise app for Catch the King: h
+ ttps://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-WWSL-20271216@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271216T085200
+DTEND;TZID=America/New_York:20271216T105200
+SUMMARY:Highest tides of the month near Wildwood Crest (Sunset Lake) (15%
+  chance of flooding)
+DESCRIPTION:Predicted high tide 5.62 ft MLLW at 9:52 AM at NOAA tide stat
+ ion Wildwood Crest (Sunset Lake) (8535838). Predicted only: no water lev
+ el sensor here\, so the chance comes from the NOAA gauge at Cape May (fe
+ rry terminal). Check the National Weather Service water level forecast f
+ or Cape May (ferry terminal) before you go: https://water.noaa.gov/gauge
+ s/cman4 . Map flooding with the Sea Level Rise app for Catch the King: h
+ ttps://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

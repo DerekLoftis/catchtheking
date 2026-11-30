@@ -1,0 +1,731 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//VIMS CCRM//New Jersey Tidal Flooding Calendar 2027//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:2027 high tides (NJ) - Hackensack
+X-WR-TIMEZONE:America/New_York
+REFRESH-INTERVAL;VALUE=DURATION:P7D
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:ctk2027-nj-HACK-20270121@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270121T065000
+DTEND;TZID=America/New_York:20270121T085000
+SUMMARY:Highest tides of the month near Hackensack (14% chance of flooding)
+DESCRIPTION:Predicted high tide 7.34 ft MLLW at 7:50 AM at NOAA tide stat
+ ion Hackensack (8530278). Predicted only: no water level sensor here\, s
+ o the chance comes from the NOAA gauge at The Battery (New York Harbor).
+  Check the National Weather Service water level forecast for The Battery
+  (New York Harbor) before you go: https://water.noaa.gov/gauges/batn6 . 
+ Map flooding with the Sea Level Rise app for Catch the King: https://www
+ .vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-HACK-20270122@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270122T074200
+DTEND;TZID=America/New_York:20270122T094200
+SUMMARY:Highest tides of the month near Hackensack (19% chance of flooding)
+DESCRIPTION:Predicted high tide 7.54 ft MLLW at 8:42 AM at NOAA tide stat
+ ion Hackensack (8530278). Predicted only: no water level sensor here\, s
+ o the chance comes from the NOAA gauge at The Battery (New York Harbor).
+  Check the National Weather Service water level forecast for The Battery
+  (New York Harbor) before you go: https://water.noaa.gov/gauges/batn6 . 
+ Map flooding with the Sea Level Rise app for Catch the King: https://www
+ .vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-HACK-20270123@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270123T083400
+DTEND;TZID=America/New_York:20270123T103400
+SUMMARY:Highest tides of the month near Hackensack (19% chance of flooding)
+DESCRIPTION:Predicted high tide 7.53 ft MLLW at 9:34 AM at NOAA tide stat
+ ion Hackensack (8530278). Predicted only: no water level sensor here\, s
+ o the chance comes from the NOAA gauge at The Battery (New York Harbor).
+  Check the National Weather Service water level forecast for The Battery
+  (New York Harbor) before you go: https://water.noaa.gov/gauges/batn6 . 
+ Map flooding with the Sea Level Rise app for Catch the King: https://www
+ .vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-HACK-20270220@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270220T072900
+DTEND;TZID=America/New_York:20270220T092900
+SUMMARY:Highest tides of the month near Hackensack (14% chance of flooding)
+DESCRIPTION:Predicted high tide 7.31 ft MLLW at 8:29 AM at NOAA tide stat
+ ion Hackensack (8530278). Predicted only: no water level sensor here\, s
+ o the chance comes from the NOAA gauge at The Battery (New York Harbor).
+  Check the National Weather Service water level forecast for The Battery
+  (New York Harbor) before you go: https://water.noaa.gov/gauges/batn6 . 
+ Map flooding with the Sea Level Rise app for Catch the King: https://www
+ .vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-HACK-20270221@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270221T081700
+DTEND;TZID=America/New_York:20270221T101700
+SUMMARY:Highest tides of the month near Hackensack (14% chance of flooding)
+DESCRIPTION:Predicted high tide 7.31 ft MLLW at 9:17 AM at NOAA tide stat
+ ion Hackensack (8530278). Predicted only: no water level sensor here\, s
+ o the chance comes from the NOAA gauge at The Battery (New York Harbor).
+  Check the National Weather Service water level forecast for The Battery
+  (New York Harbor) before you go: https://water.noaa.gov/gauges/batn6 . 
+ Map flooding with the Sea Level Rise app for Catch the King: https://www
+ .vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-HACK-20270222@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270222T090500
+DTEND;TZID=America/New_York:20270222T110500
+SUMMARY:Highest tides of the month near Hackensack (9% chance of flooding)
+DESCRIPTION:Predicted high tide 7.10 ft MLLW at 10:05 AM at NOAA tide sta
+ tion Hackensack (8530278). Predicted only: no water level sensor here\, 
+ so the chance comes from the NOAA gauge at The Battery (New York Harbor)
+ . Check the National Weather Service water level forecast for The Batter
+ y (New York Harbor) before you go: https://water.noaa.gov/gauges/batn6 .
+  Map flooding with the Sea Level Rise app for Catch the King: https://ww
+ w.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-HACK-20270321@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270321T203800
+DTEND;TZID=America/New_York:20270321T223800
+SUMMARY:Highest tides of the month near Hackensack (14% chance of flooding)
+DESCRIPTION:Predicted high tide 7.31 ft MLLW at 9:38 PM at NOAA tide stat
+ ion Hackensack (8530278). Predicted only: no water level sensor here\, s
+ o the chance comes from the NOAA gauge at The Battery (New York Harbor).
+  Check the National Weather Service water level forecast for The Battery
+  (New York Harbor) before you go: https://water.noaa.gov/gauges/batn6 . 
+ Map flooding with the Sea Level Rise app for Catch the King: https://www
+ .vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-HACK-20270322@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270322T212200
+DTEND;TZID=America/New_York:20270322T232200
+SUMMARY:Highest tides of the month near Hackensack (16% chance of flooding)
+DESCRIPTION:Predicted high tide 7.43 ft MLLW at 10:22 PM at NOAA tide sta
+ tion Hackensack (8530278). Predicted only: no water level sensor here\, 
+ so the chance comes from the NOAA gauge at The Battery (New York Harbor)
+ . Check the National Weather Service water level forecast for The Batter
+ y (New York Harbor) before you go: https://water.noaa.gov/gauges/batn6 .
+  Map flooding with the Sea Level Rise app for Catch the King: https://ww
+ w.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-HACK-20270323@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270323T220600
+DTEND;TZID=America/New_York:20270324T000600
+SUMMARY:Highest tides of the month near Hackensack (14% chance of flooding)
+DESCRIPTION:Predicted high tide 7.34 ft MLLW at 11:06 PM at NOAA tide sta
+ tion Hackensack (8530278). Predicted only: no water level sensor here\, 
+ so the chance comes from the NOAA gauge at The Battery (New York Harbor)
+ . Check the National Weather Service water level forecast for The Batter
+ y (New York Harbor) before you go: https://water.noaa.gov/gauges/batn6 .
+  Map flooding with the Sea Level Rise app for Catch the King: https://ww
+ w.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-HACK-20270419@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270419T201400
+DTEND;TZID=America/New_York:20270419T221400
+SUMMARY:Highest tides of the month near Hackensack (20% chance of flooding)
+DESCRIPTION:Predicted high tide 7.57 ft MLLW at 9:14 PM at NOAA tide stat
+ ion Hackensack (8530278). Predicted only: no water level sensor here\, s
+ o the chance comes from the NOAA gauge at The Battery (New York Harbor).
+  Check the National Weather Service water level forecast for The Battery
+  (New York Harbor) before you go: https://water.noaa.gov/gauges/batn6 . 
+ Map flooding with the Sea Level Rise app for Catch the King: https://www
+ .vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-HACK-20270420@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270420T205600
+DTEND;TZID=America/New_York:20270420T225600
+SUMMARY:Highest tides of the month near Hackensack (22% chance of flooding)
+DESCRIPTION:Predicted high tide 7.61 ft MLLW at 9:56 PM at NOAA tide stat
+ ion Hackensack (8530278). Predicted only: no water level sensor here\, s
+ o the chance comes from the NOAA gauge at The Battery (New York Harbor).
+  Check the National Weather Service water level forecast for The Battery
+  (New York Harbor) before you go: https://water.noaa.gov/gauges/batn6 . 
+ Map flooding with the Sea Level Rise app for Catch the King: https://www
+ .vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-HACK-20270421@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270421T213700
+DTEND;TZID=America/New_York:20270421T233700
+SUMMARY:Highest tides of the month near Hackensack (17% chance of flooding)
+DESCRIPTION:Predicted high tide 7.47 ft MLLW at 10:37 PM at NOAA tide sta
+ tion Hackensack (8530278). Predicted only: no water level sensor here\, 
+ so the chance comes from the NOAA gauge at The Battery (New York Harbor)
+ . Check the National Weather Service water level forecast for The Batter
+ y (New York Harbor) before you go: https://water.noaa.gov/gauges/batn6 .
+  Map flooding with the Sea Level Rise app for Catch the King: https://ww
+ w.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-HACK-20270506@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270506T205300
+DTEND;TZID=America/New_York:20270506T225300
+SUMMARY:Highest tides of the month near Hackensack (26% chance of flooding)
+DESCRIPTION:Predicted high tide 7.70 ft MLLW at 9:53 PM at NOAA tide stat
+ ion Hackensack (8530278). Predicted only: no water level sensor here\, s
+ o the chance comes from the NOAA gauge at The Battery (New York Harbor).
+  Check the National Weather Service water level forecast for The Battery
+  (New York Harbor) before you go: https://water.noaa.gov/gauges/batn6 . 
+ Map flooding with the Sea Level Rise app for Catch the King: https://www
+ .vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-HACK-20270507@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270507T213600
+DTEND;TZID=America/New_York:20270507T233600
+SUMMARY:Highest tides of the month near Hackensack (28% chance of flooding)
+DESCRIPTION:Predicted high tide 7.75 ft MLLW at 10:36 PM at NOAA tide sta
+ tion Hackensack (8530278). Predicted only: no water level sensor here\, 
+ so the chance comes from the NOAA gauge at The Battery (New York Harbor)
+ . Check the National Weather Service water level forecast for The Batter
+ y (New York Harbor) before you go: https://water.noaa.gov/gauges/batn6 .
+  Map flooding with the Sea Level Rise app for Catch the King: https://ww
+ w.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-HACK-20270508@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270508T222600
+DTEND;TZID=America/New_York:20270509T002600
+SUMMARY:Highest tides of the month near Hackensack (22% chance of flooding)
+DESCRIPTION:Predicted high tide 7.62 ft MLLW at 11:26 PM at NOAA tide sta
+ tion Hackensack (8530278). Predicted only: no water level sensor here\, 
+ so the chance comes from the NOAA gauge at The Battery (New York Harbor)
+ . Check the National Weather Service water level forecast for The Batter
+ y (New York Harbor) before you go: https://water.noaa.gov/gauges/batn6 .
+  Map flooding with the Sea Level Rise app for Catch the King: https://ww
+ w.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-HACK-20270604@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270604T203400
+DTEND;TZID=America/New_York:20270604T223400
+SUMMARY:Amplified tide near Hackensack (44% chance of flooding)
+DESCRIPTION:Predicted high tide 8.01 ft MLLW at 9:34 PM at NOAA tide stat
+ ion Hackensack (8530278). Predicted only: no water level sensor here\, s
+ o the chance comes from the NOAA gauge at The Battery (New York Harbor).
+  Check the National Weather Service water level forecast for The Battery
+  (New York Harbor) before you go: https://water.noaa.gov/gauges/batn6 . 
+ Map flooding with the Sea Level Rise app for Catch the King: https://www
+ .vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-HACK-20270605@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270605T212500
+DTEND;TZID=America/New_York:20270605T232500
+SUMMARY:Amplified tide near Hackensack (46% chance of flooding)
+DESCRIPTION:Predicted high tide 8.04 ft MLLW at 10:25 PM at NOAA tide sta
+ tion Hackensack (8530278). Predicted only: no water level sensor here\, 
+ so the chance comes from the NOAA gauge at The Battery (New York Harbor)
+ . Check the National Weather Service water level forecast for The Batter
+ y (New York Harbor) before you go: https://water.noaa.gov/gauges/batn6 .
+  Map flooding with the Sea Level Rise app for Catch the King: https://ww
+ w.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-HACK-20270606@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270606T222000
+DTEND;TZID=America/New_York:20270607T002000
+SUMMARY:Amplified tide near Hackensack (36% chance of flooding)
+DESCRIPTION:Predicted high tide 7.90 ft MLLW at 11:20 PM at NOAA tide sta
+ tion Hackensack (8530278). Predicted only: no water level sensor here\, 
+ so the chance comes from the NOAA gauge at The Battery (New York Harbor)
+ . Check the National Weather Service water level forecast for The Batter
+ y (New York Harbor) before you go: https://water.noaa.gov/gauges/batn6 .
+  Map flooding with the Sea Level Rise app for Catch the King: https://ww
+ w.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-HACK-20270702@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270702T192900
+DTEND;TZID=America/New_York:20270702T212900
+SUMMARY:Amplified tide near Hackensack (37% chance of flooding)
+DESCRIPTION:Predicted high tide 7.91 ft MLLW at 8:29 PM at NOAA tide stat
+ ion Hackensack (8530278). Predicted only: no water level sensor here\, s
+ o the chance comes from the NOAA gauge at The Battery (New York Harbor).
+  Check the National Weather Service water level forecast for The Battery
+  (New York Harbor) before you go: https://water.noaa.gov/gauges/batn6 . 
+ Map flooding with the Sea Level Rise app for Catch the King: https://www
+ .vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-HACK-20270703@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270703T202200
+DTEND;TZID=America/New_York:20270703T222200
+SUMMARY:King tide near Hackensack (55% chance of flooding)
+DESCRIPTION:Predicted high tide 8.15 ft MLLW at 9:22 PM at NOAA tide stat
+ ion Hackensack (8530278). Predicted only: no water level sensor here\, s
+ o the chance comes from the NOAA gauge at The Battery (New York Harbor).
+  Check the National Weather Service water level forecast for The Battery
+  (New York Harbor) before you go: https://water.noaa.gov/gauges/batn6 . 
+ Map flooding with the Sea Level Rise app for Catch the King: https://www
+ .vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-HACK-20270704@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270704T211500
+DTEND;TZID=America/New_York:20270704T231500
+SUMMARY:King tide near Hackensack (59% chance of flooding)
+DESCRIPTION:Predicted high tide 8.20 ft MLLW at 10:15 PM at NOAA tide sta
+ tion Hackensack (8530278). Predicted only: no water level sensor here\, 
+ so the chance comes from the NOAA gauge at The Battery (New York Harbor)
+ . Check the National Weather Service water level forecast for The Batter
+ y (New York Harbor) before you go: https://water.noaa.gov/gauges/batn6 .
+  Map flooding with the Sea Level Rise app for Catch the King: https://ww
+ w.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-HACK-20270705@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270705T221000
+DTEND;TZID=America/New_York:20270706T001000
+SUMMARY:Amplified tide near Hackensack (48% chance of flooding)
+DESCRIPTION:Predicted high tide 8.07 ft MLLW at 11:10 PM at NOAA tide sta
+ tion Hackensack (8530278). Predicted only: no water level sensor here\, 
+ so the chance comes from the NOAA gauge at The Battery (New York Harbor)
+ . Check the National Weather Service water level forecast for The Batter
+ y (New York Harbor) before you go: https://water.noaa.gov/gauges/batn6 .
+  Map flooding with the Sea Level Rise app for Catch the King: https://ww
+ w.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-HACK-20270731@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270731T191700
+DTEND;TZID=America/New_York:20270731T211700
+SUMMARY:Amplified tide near Hackensack (38% chance of flooding)
+DESCRIPTION:Predicted high tide 7.92 ft MLLW at 8:17 PM at NOAA tide stat
+ ion Hackensack (8530278). Predicted only: no water level sensor here\, s
+ o the chance comes from the NOAA gauge at The Battery (New York Harbor).
+  Check the National Weather Service water level forecast for The Battery
+  (New York Harbor) before you go: https://water.noaa.gov/gauges/batn6 . 
+ Map flooding with the Sea Level Rise app for Catch the King: https://www
+ .vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-HACK-20270801@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270801T201100
+DTEND;TZID=America/New_York:20270801T221100
+SUMMARY:King tide near Hackensack (58% chance of flooding)
+DESCRIPTION:Predicted high tide 8.19 ft MLLW at 9:11 PM at NOAA tide stat
+ ion Hackensack (8530278). Predicted only: no water level sensor here\, s
+ o the chance comes from the NOAA gauge at The Battery (New York Harbor).
+  Check the National Weather Service water level forecast for The Battery
+  (New York Harbor) before you go: https://water.noaa.gov/gauges/batn6 . 
+ Map flooding with the Sea Level Rise app for Catch the King: https://www
+ .vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-HACK-20270802@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270802T210300
+DTEND;TZID=America/New_York:20270802T230300
+SUMMARY:King tide near Hackensack (63% chance of flooding)
+DESCRIPTION:Predicted high tide 8.27 ft MLLW at 10:03 PM at NOAA tide sta
+ tion Hackensack (8530278). Predicted only: no water level sensor here\, 
+ so the chance comes from the NOAA gauge at The Battery (New York Harbor)
+ . Check the National Weather Service water level forecast for The Batter
+ y (New York Harbor) before you go: https://water.noaa.gov/gauges/batn6 .
+  Map flooding with the Sea Level Rise app for Catch the King: https://ww
+ w.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-HACK-20270803@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270803T215500
+DTEND;TZID=America/New_York:20270803T235500
+SUMMARY:King tide near Hackensack (53% chance of flooding)
+DESCRIPTION:Predicted high tide 8.13 ft MLLW at 10:55 PM at NOAA tide sta
+ tion Hackensack (8530278). Predicted only: no water level sensor here\, 
+ so the chance comes from the NOAA gauge at The Battery (New York Harbor)
+ . Check the National Weather Service water level forecast for The Batter
+ y (New York Harbor) before you go: https://water.noaa.gov/gauges/batn6 .
+  Map flooding with the Sea Level Rise app for Catch the King: https://ww
+ w.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-HACK-20270804@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270804T224800
+DTEND;TZID=America/New_York:20270805T004800
+SUMMARY:Amplified tide near Hackensack (31% chance of flooding)
+DESCRIPTION:Predicted high tide 7.81 ft MLLW at 11:48 PM at NOAA tide sta
+ tion Hackensack (8530278). Predicted only: no water level sensor here\, 
+ so the chance comes from the NOAA gauge at The Battery (New York Harbor)
+ . Check the National Weather Service water level forecast for The Batter
+ y (New York Harbor) before you go: https://water.noaa.gov/gauges/batn6 .
+  Map flooding with the Sea Level Rise app for Catch the King: https://ww
+ w.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-HACK-20270829@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270829T190400
+DTEND;TZID=America/New_York:20270829T210400
+SUMMARY:Amplified tide near Hackensack (33% chance of flooding)
+DESCRIPTION:Predicted high tide 7.85 ft MLLW at 8:04 PM at NOAA tide stat
+ ion Hackensack (8530278). Predicted only: no water level sensor here\, s
+ o the chance comes from the NOAA gauge at The Battery (New York Harbor).
+  Check the National Weather Service water level forecast for The Battery
+  (New York Harbor) before you go: https://water.noaa.gov/gauges/batn6 . 
+ Map flooding with the Sea Level Rise app for Catch the King: https://www
+ .vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-HACK-20270830@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270830T195600
+DTEND;TZID=America/New_York:20270830T215600
+SUMMARY:Amplified tide near Hackensack (51% chance of flooding)
+DESCRIPTION:Predicted high tide 8.10 ft MLLW at 8:56 PM at NOAA tide stat
+ ion Hackensack (8530278). Predicted only: no water level sensor here\, s
+ o the chance comes from the NOAA gauge at The Battery (New York Harbor).
+  Check the National Weather Service water level forecast for The Battery
+  (New York Harbor) before you go: https://water.noaa.gov/gauges/batn6 . 
+ Map flooding with the Sea Level Rise app for Catch the King: https://www
+ .vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-HACK-20270831@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270831T204600
+DTEND;TZID=America/New_York:20270831T224600
+SUMMARY:King tide near Hackensack (55% chance of flooding)
+DESCRIPTION:Predicted high tide 8.15 ft MLLW at 9:46 PM at NOAA tide stat
+ ion Hackensack (8530278). Predicted only: no water level sensor here\, s
+ o the chance comes from the NOAA gauge at The Battery (New York Harbor).
+  Check the National Weather Service water level forecast for The Battery
+  (New York Harbor) before you go: https://water.noaa.gov/gauges/batn6 . 
+ Map flooding with the Sea Level Rise app for Catch the King: https://www
+ .vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-HACK-20270901@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270901T091900
+DTEND;TZID=America/New_York:20270901T111900
+SUMMARY:Amplified tide near Hackensack (42% chance of flooding)
+DESCRIPTION:Predicted high tide 7.91 ft MLLW at 10:19 AM at NOAA tide sta
+ tion Hackensack (8530278). Predicted only: no water level sensor here\, 
+ so the chance comes from the NOAA gauge at The Battery (New York Harbor)
+ . Check the National Weather Service water level forecast for The Batter
+ y (New York Harbor) before you go: https://water.noaa.gov/gauges/batn6 .
+  Map flooding with the Sea Level Rise app for Catch the King: https://ww
+ w.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-HACK-20270902@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270902T100800
+DTEND;TZID=America/New_York:20270902T120800
+SUMMARY:Amplified tide near Hackensack (43% chance of flooding)
+DESCRIPTION:Predicted high tide 8.00 ft MLLW at 11:08 AM at NOAA tide sta
+ tion Hackensack (8530278). Predicted only: no water level sensor here\, 
+ so the chance comes from the NOAA gauge at The Battery (New York Harbor)
+ . Check the National Weather Service water level forecast for The Batter
+ y (New York Harbor) before you go: https://water.noaa.gov/gauges/batn6 .
+  Map flooding with the Sea Level Rise app for Catch the King: https://ww
+ w.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-HACK-20270903@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270903T105900
+DTEND;TZID=America/New_York:20270903T125900
+SUMMARY:Amplified tide near Hackensack (36% chance of flooding)
+DESCRIPTION:Predicted high tide 7.90 ft MLLW at 11:59 AM at NOAA tide sta
+ tion Hackensack (8530278). Predicted only: no water level sensor here\, 
+ so the chance comes from the NOAA gauge at The Battery (New York Harbor)
+ . Check the National Weather Service water level forecast for The Batter
+ y (New York Harbor) before you go: https://water.noaa.gov/gauges/batn6 .
+  Map flooding with the Sea Level Rise app for Catch the King: https://ww
+ w.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-HACK-20270928@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270928T193900
+DTEND;TZID=America/New_York:20270928T213900
+SUMMARY:Highest tides of the month near Hackensack (28% chance of flooding)
+DESCRIPTION:Predicted high tide 7.73 ft MLLW at 8:39 PM at NOAA tide stat
+ ion Hackensack (8530278). Predicted only: no water level sensor here\, s
+ o the chance comes from the NOAA gauge at The Battery (New York Harbor).
+  Check the National Weather Service water level forecast for The Battery
+  (New York Harbor) before you go: https://water.noaa.gov/gauges/batn6 . 
+ Map flooding with the Sea Level Rise app for Catch the King: https://www
+ .vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-HACK-20270929@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270929T081000
+DTEND;TZID=America/New_York:20270929T101000
+SUMMARY:Amplified tide near Hackensack (44% chance of flooding)
+DESCRIPTION:Predicted high tide 8.02 ft MLLW at 9:10 AM at NOAA tide stat
+ ion Hackensack (8530278). Predicted only: no water level sensor here\, s
+ o the chance comes from the NOAA gauge at The Battery (New York Harbor).
+  Check the National Weather Service water level forecast for The Battery
+  (New York Harbor) before you go: https://water.noaa.gov/gauges/batn6 . 
+ Map flooding with the Sea Level Rise app for Catch the King: https://www
+ .vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-HACK-20270930@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270930T085500
+DTEND;TZID=America/New_York:20270930T105500
+SUMMARY:King tide near Hackensack (61% chance of flooding)
+DESCRIPTION:Predicted high tide 8.22 ft MLLW at 9:55 AM at NOAA tide stat
+ ion Hackensack (8530278). Predicted only: no water level sensor here\, s
+ o the chance comes from the NOAA gauge at The Battery (New York Harbor).
+  Check the National Weather Service water level forecast for The Battery
+  (New York Harbor) before you go: https://water.noaa.gov/gauges/batn6 . 
+ Map flooding with the Sea Level Rise app for Catch the King: https://www
+ .vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-HACK-20271001@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271001T094100
+DTEND;TZID=America/New_York:20271001T114100
+SUMMARY:King tide near Hackensack (58% chance of flooding)
+DESCRIPTION:Predicted high tide 8.19 ft MLLW at 10:41 AM at NOAA tide sta
+ tion Hackensack (8530278). Predicted only: no water level sensor here\, 
+ so the chance comes from the NOAA gauge at The Battery (New York Harbor)
+ . Check the National Weather Service water level forecast for The Batter
+ y (New York Harbor) before you go: https://water.noaa.gov/gauges/batn6 .
+  Map flooding with the Sea Level Rise app for Catch the King: https://ww
+ w.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-HACK-20271002@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271002T102700
+DTEND;TZID=America/New_York:20271002T122700
+SUMMARY:Amplified tide near Hackensack (40% chance of flooding)
+DESCRIPTION:Predicted high tide 7.96 ft MLLW at 11:27 AM at NOAA tide sta
+ tion Hackensack (8530278). Predicted only: no water level sensor here\, 
+ so the chance comes from the NOAA gauge at The Battery (New York Harbor)
+ . Check the National Weather Service water level forecast for The Batter
+ y (New York Harbor) before you go: https://water.noaa.gov/gauges/batn6 .
+  Map flooding with the Sea Level Rise app for Catch the King: https://ww
+ w.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-HACK-20271028@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271028T074800
+DTEND;TZID=America/New_York:20271028T094800
+SUMMARY:Amplified tide near Hackensack (42% chance of flooding)
+DESCRIPTION:Predicted high tide 7.98 ft MLLW at 8:48 AM at NOAA tide stat
+ ion Hackensack (8530278). Predicted only: no water level sensor here\, s
+ o the chance comes from the NOAA gauge at The Battery (New York Harbor).
+  Check the National Weather Service water level forecast for The Battery
+  (New York Harbor) before you go: https://water.noaa.gov/gauges/batn6 . 
+ Map flooding with the Sea Level Rise app for Catch the King: https://www
+ .vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-HACK-20271029@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271029T083200
+DTEND;TZID=America/New_York:20271029T103200
+SUMMARY:Amplified tide near Hackensack (49% chance of flooding)
+DESCRIPTION:Predicted high tide 8.08 ft MLLW at 9:32 AM at NOAA tide stat
+ ion Hackensack (8530278). Predicted only: no water level sensor here\, s
+ o the chance comes from the NOAA gauge at The Battery (New York Harbor).
+  Check the National Weather Service water level forecast for The Battery
+  (New York Harbor) before you go: https://water.noaa.gov/gauges/batn6 . 
+ Map flooding with the Sea Level Rise app for Catch the King: https://www
+ .vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-HACK-20271030@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271030T091500
+DTEND;TZID=America/New_York:20271030T111500
+SUMMARY:Amplified tide near Hackensack (41% chance of flooding)
+DESCRIPTION:Predicted high tide 7.97 ft MLLW at 10:15 AM at NOAA tide sta
+ tion Hackensack (8530278). Predicted only: no water level sensor here\, 
+ so the chance comes from the NOAA gauge at The Battery (New York Harbor)
+ . Check the National Weather Service water level forecast for The Batter
+ y (New York Harbor) before you go: https://water.noaa.gov/gauges/batn6 .
+  Map flooding with the Sea Level Rise app for Catch the King: https://ww
+ w.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-HACK-20271114@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271114T073300
+DTEND;TZID=America/New_York:20271114T093300
+SUMMARY:Highest tides of the month near Hackensack (19% chance of flooding)
+DESCRIPTION:Predicted high tide 7.52 ft MLLW at 8:33 AM at NOAA tide stat
+ ion Hackensack (8530278). Predicted only: no water level sensor here\, s
+ o the chance comes from the NOAA gauge at The Battery (New York Harbor).
+  Check the National Weather Service water level forecast for The Battery
+  (New York Harbor) before you go: https://water.noaa.gov/gauges/batn6 . 
+ Map flooding with the Sea Level Rise app for Catch the King: https://www
+ .vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-HACK-20271115@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271115T081200
+DTEND;TZID=America/New_York:20271115T101200
+SUMMARY:Highest tides of the month near Hackensack (22% chance of flooding)
+DESCRIPTION:Predicted high tide 7.61 ft MLLW at 9:12 AM at NOAA tide stat
+ ion Hackensack (8530278). Predicted only: no water level sensor here\, s
+ o the chance comes from the NOAA gauge at The Battery (New York Harbor).
+  Check the National Weather Service water level forecast for The Battery
+  (New York Harbor) before you go: https://water.noaa.gov/gauges/batn6 . 
+ Map flooding with the Sea Level Rise app for Catch the King: https://www
+ .vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-HACK-20271116@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271116T085600
+DTEND;TZID=America/New_York:20271116T105600
+SUMMARY:Highest tides of the month near Hackensack (20% chance of flooding)
+DESCRIPTION:Predicted high tide 7.54 ft MLLW at 9:56 AM at NOAA tide stat
+ ion Hackensack (8530278). Predicted only: no water level sensor here\, s
+ o the chance comes from the NOAA gauge at The Battery (New York Harbor).
+  Check the National Weather Service water level forecast for The Battery
+  (New York Harbor) before you go: https://water.noaa.gov/gauges/batn6 . 
+ Map flooding with the Sea Level Rise app for Catch the King: https://www
+ .vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-HACK-20271213@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271213T071500
+DTEND;TZID=America/New_York:20271213T091500
+SUMMARY:Highest tides of the month near Hackensack (15% chance of flooding)
+DESCRIPTION:Predicted high tide 7.39 ft MLLW at 8:15 AM at NOAA tide stat
+ ion Hackensack (8530278). Predicted only: no water level sensor here\, s
+ o the chance comes from the NOAA gauge at The Battery (New York Harbor).
+  Check the National Weather Service water level forecast for The Battery
+  (New York Harbor) before you go: https://water.noaa.gov/gauges/batn6 . 
+ Map flooding with the Sea Level Rise app for Catch the King: https://www
+ .vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-HACK-20271214@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271214T080100
+DTEND;TZID=America/New_York:20271214T100100
+SUMMARY:Highest tides of the month near Hackensack (19% chance of flooding)
+DESCRIPTION:Predicted high tide 7.53 ft MLLW at 9:01 AM at NOAA tide stat
+ ion Hackensack (8530278). Predicted only: no water level sensor here\, s
+ o the chance comes from the NOAA gauge at The Battery (New York Harbor).
+  Check the National Weather Service water level forecast for The Battery
+  (New York Harbor) before you go: https://water.noaa.gov/gauges/batn6 . 
+ Map flooding with the Sea Level Rise app for Catch the King: https://www
+ .vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-HACK-20271215@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271215T085100
+DTEND;TZID=America/New_York:20271215T105100
+SUMMARY:Highest tides of the month near Hackensack (18% chance of flooding)
+DESCRIPTION:Predicted high tide 7.50 ft MLLW at 9:51 AM at NOAA tide stat
+ ion Hackensack (8530278). Predicted only: no water level sensor here\, s
+ o the chance comes from the NOAA gauge at The Battery (New York Harbor).
+  Check the National Weather Service water level forecast for The Battery
+  (New York Harbor) before you go: https://water.noaa.gov/gauges/batn6 . 
+ Map flooding with the Sea Level Rise app for Catch the King: https://www
+ .vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

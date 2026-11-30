@@ -1,0 +1,743 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//VIMS CCRM//New Jersey Tidal Flooding Calendar 2027//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:2027 high tides (NJ) - Bivalve (Maurice River)
+X-WR-TIMEZONE:America/New_York
+REFRESH-INTERVAL;VALUE=DURATION:P7D
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:ctk2027-nj-BIVL-20270121@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270121T064800
+DTEND;TZID=America/New_York:20270121T084800
+SUMMARY:Highest tides of the month near Bivalve (Maurice River) (9% chanc
+ e of flooding)
+DESCRIPTION:Predicted high tide 6.58 ft MLLW at 7:48 AM at NOAA tide stat
+ ion Bivalve (Maurice River) (8535055). Predicted only: no water level se
+ nsor here\, so the chance comes from the NOAA gauge at Cape May (ferry t
+ erminal). Check the National Weather Service water level forecast for Ca
+ pe May (ferry terminal) before you go: https://water.noaa.gov/gauges/cma
+ n4 . Map flooding with the Sea Level Rise app for Catch the King: https:
+ //www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-BIVL-20270122@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270122T074400
+DTEND;TZID=America/New_York:20270122T094400
+SUMMARY:Highest tides of the month near Bivalve (Maurice River) (14% chan
+ ce of flooding)
+DESCRIPTION:Predicted high tide 6.71 ft MLLW at 8:44 AM at NOAA tide stat
+ ion Bivalve (Maurice River) (8535055). Predicted only: no water level se
+ nsor here\, so the chance comes from the NOAA gauge at Cape May (ferry t
+ erminal). Check the National Weather Service water level forecast for Ca
+ pe May (ferry terminal) before you go: https://water.noaa.gov/gauges/cma
+ n4 . Map flooding with the Sea Level Rise app for Catch the King: https:
+ //www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-BIVL-20270123@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270123T083700
+DTEND;TZID=America/New_York:20270123T103700
+SUMMARY:Highest tides of the month near Bivalve (Maurice River) (14% chan
+ ce of flooding)
+DESCRIPTION:Predicted high tide 6.71 ft MLLW at 9:37 AM at NOAA tide stat
+ ion Bivalve (Maurice River) (8535055). Predicted only: no water level se
+ nsor here\, so the chance comes from the NOAA gauge at Cape May (ferry t
+ erminal). Check the National Weather Service water level forecast for Ca
+ pe May (ferry terminal) before you go: https://water.noaa.gov/gauges/cma
+ n4 . Map flooding with the Sea Level Rise app for Catch the King: https:
+ //www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-BIVL-20270219@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270219T063600
+DTEND;TZID=America/New_York:20270219T083600
+SUMMARY:Highest tides of the month near Bivalve (Maurice River) (6% chanc
+ e of flooding)
+DESCRIPTION:Predicted high tide 6.42 ft MLLW at 7:36 AM at NOAA tide stat
+ ion Bivalve (Maurice River) (8535055). Predicted only: no water level se
+ nsor here\, so the chance comes from the NOAA gauge at Cape May (ferry t
+ erminal). Check the National Weather Service water level forecast for Ca
+ pe May (ferry terminal) before you go: https://water.noaa.gov/gauges/cma
+ n4 . Map flooding with the Sea Level Rise app for Catch the King: https:
+ //www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-BIVL-20270220@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270220T072900
+DTEND;TZID=America/New_York:20270220T092900
+SUMMARY:Highest tides of the month near Bivalve (Maurice River) (8% chanc
+ e of flooding)
+DESCRIPTION:Predicted high tide 6.53 ft MLLW at 8:29 AM at NOAA tide stat
+ ion Bivalve (Maurice River) (8535055). Predicted only: no water level se
+ nsor here\, so the chance comes from the NOAA gauge at Cape May (ferry t
+ erminal). Check the National Weather Service water level forecast for Ca
+ pe May (ferry terminal) before you go: https://water.noaa.gov/gauges/cma
+ n4 . Map flooding with the Sea Level Rise app for Catch the King: https:
+ //www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-BIVL-20270221@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270221T081900
+DTEND;TZID=America/New_York:20270221T101900
+SUMMARY:Highest tides of the month near Bivalve (Maurice River) (7% chanc
+ e of flooding)
+DESCRIPTION:Predicted high tide 6.51 ft MLLW at 9:19 AM at NOAA tide stat
+ ion Bivalve (Maurice River) (8535055). Predicted only: no water level se
+ nsor here\, so the chance comes from the NOAA gauge at Cape May (ferry t
+ erminal). Check the National Weather Service water level forecast for Ca
+ pe May (ferry terminal) before you go: https://water.noaa.gov/gauges/cma
+ n4 . Map flooding with the Sea Level Rise app for Catch the King: https:
+ //www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-BIVL-20270322@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270322T212000
+DTEND;TZID=America/New_York:20270322T232000
+SUMMARY:Highest tides of the month near Bivalve (Maurice River) (8% chanc
+ e of flooding)
+DESCRIPTION:Predicted high tide 6.54 ft MLLW at 10:20 PM at NOAA tide sta
+ tion Bivalve (Maurice River) (8535055). Predicted only: no water level s
+ ensor here\, so the chance comes from the NOAA gauge at Cape May (ferry 
+ terminal). Check the National Weather Service water level forecast for C
+ ape May (ferry terminal) before you go: https://water.noaa.gov/gauges/cm
+ an4 . Map flooding with the Sea Level Rise app for Catch the King: https
+ ://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-BIVL-20270323@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270323T220300
+DTEND;TZID=America/New_York:20270324T000300
+SUMMARY:Highest tides of the month near Bivalve (Maurice River) (9% chanc
+ e of flooding)
+DESCRIPTION:Predicted high tide 6.56 ft MLLW at 11:03 PM at NOAA tide sta
+ tion Bivalve (Maurice River) (8535055). Predicted only: no water level s
+ ensor here\, so the chance comes from the NOAA gauge at Cape May (ferry 
+ terminal). Check the National Weather Service water level forecast for C
+ ape May (ferry terminal) before you go: https://water.noaa.gov/gauges/cm
+ an4 . Map flooding with the Sea Level Rise app for Catch the King: https
+ ://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-BIVL-20270324@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270324T224500
+DTEND;TZID=America/New_York:20270325T004500
+SUMMARY:Highest tides of the month near Bivalve (Maurice River) (6% chanc
+ e of flooding)
+DESCRIPTION:Predicted high tide 6.46 ft MLLW at 11:45 PM at NOAA tide sta
+ tion Bivalve (Maurice River) (8535055). Predicted only: no water level s
+ ensor here\, so the chance comes from the NOAA gauge at Cape May (ferry 
+ terminal). Check the National Weather Service water level forecast for C
+ ape May (ferry terminal) before you go: https://water.noaa.gov/gauges/cm
+ an4 . Map flooding with the Sea Level Rise app for Catch the King: https
+ ://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-BIVL-20270419@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270419T201000
+DTEND;TZID=America/New_York:20270419T221000
+SUMMARY:Highest tides of the month near Bivalve (Maurice River) (12% chan
+ ce of flooding)
+DESCRIPTION:Predicted high tide 6.69 ft MLLW at 9:10 PM at NOAA tide stat
+ ion Bivalve (Maurice River) (8535055). Predicted only: no water level se
+ nsor here\, so the chance comes from the NOAA gauge at Cape May (ferry t
+ erminal). Check the National Weather Service water level forecast for Ca
+ pe May (ferry terminal) before you go: https://water.noaa.gov/gauges/cma
+ n4 . Map flooding with the Sea Level Rise app for Catch the King: https:
+ //www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-BIVL-20270420@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270420T205300
+DTEND;TZID=America/New_York:20270420T225300
+SUMMARY:Highest tides of the month near Bivalve (Maurice River) (15% chan
+ ce of flooding)
+DESCRIPTION:Predicted high tide 6.76 ft MLLW at 9:53 PM at NOAA tide stat
+ ion Bivalve (Maurice River) (8535055). Predicted only: no water level se
+ nsor here\, so the chance comes from the NOAA gauge at Cape May (ferry t
+ erminal). Check the National Weather Service water level forecast for Ca
+ pe May (ferry terminal) before you go: https://water.noaa.gov/gauges/cma
+ n4 . Map flooding with the Sea Level Rise app for Catch the King: https:
+ //www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-BIVL-20270421@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270421T213500
+DTEND;TZID=America/New_York:20270421T233500
+SUMMARY:Highest tides of the month near Bivalve (Maurice River) (14% chan
+ ce of flooding)
+DESCRIPTION:Predicted high tide 6.71 ft MLLW at 10:35 PM at NOAA tide sta
+ tion Bivalve (Maurice River) (8535055). Predicted only: no water level s
+ ensor here\, so the chance comes from the NOAA gauge at Cape May (ferry 
+ terminal). Check the National Weather Service water level forecast for C
+ ape May (ferry terminal) before you go: https://water.noaa.gov/gauges/cm
+ an4 . Map flooding with the Sea Level Rise app for Catch the King: https
+ ://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-BIVL-20270506@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270506T210400
+DTEND;TZID=America/New_York:20270506T230400
+SUMMARY:Highest tides of the month near Bivalve (Maurice River) (18% chan
+ ce of flooding)
+DESCRIPTION:Predicted high tide 6.82 ft MLLW at 10:04 PM at NOAA tide sta
+ tion Bivalve (Maurice River) (8535055). Predicted only: no water level s
+ ensor here\, so the chance comes from the NOAA gauge at Cape May (ferry 
+ terminal). Check the National Weather Service water level forecast for C
+ ape May (ferry terminal) before you go: https://water.noaa.gov/gauges/cm
+ an4 . Map flooding with the Sea Level Rise app for Catch the King: https
+ ://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-BIVL-20270507@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270507T215000
+DTEND;TZID=America/New_York:20270507T235000
+SUMMARY:Highest tides of the month near Bivalve (Maurice River) (25% chan
+ ce of flooding)
+DESCRIPTION:Predicted high tide 6.92 ft MLLW at 10:50 PM at NOAA tide sta
+ tion Bivalve (Maurice River) (8535055). Predicted only: no water level s
+ ensor here\, so the chance comes from the NOAA gauge at Cape May (ferry 
+ terminal). Check the National Weather Service water level forecast for C
+ ape May (ferry terminal) before you go: https://water.noaa.gov/gauges/cm
+ an4 . Map flooding with the Sea Level Rise app for Catch the King: https
+ ://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-BIVL-20270508@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270508T223900
+DTEND;TZID=America/New_York:20270509T003900
+SUMMARY:Highest tides of the month near Bivalve (Maurice River) (24% chan
+ ce of flooding)
+DESCRIPTION:Predicted high tide 6.90 ft MLLW at 11:39 PM at NOAA tide sta
+ tion Bivalve (Maurice River) (8535055). Predicted only: no water level s
+ ensor here\, so the chance comes from the NOAA gauge at Cape May (ferry 
+ terminal). Check the National Weather Service water level forecast for C
+ ape May (ferry terminal) before you go: https://water.noaa.gov/gauges/cm
+ an4 . Map flooding with the Sea Level Rise app for Catch the King: https
+ ://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-BIVL-20270604@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270604T204300
+DTEND;TZID=America/New_York:20270604T224300
+SUMMARY:Amplified tide near Bivalve (Maurice River) (33% chance of floodi
+ ng)
+DESCRIPTION:Predicted high tide 7.04 ft MLLW at 9:43 PM at NOAA tide stat
+ ion Bivalve (Maurice River) (8535055). Predicted only: no water level se
+ nsor here\, so the chance comes from the NOAA gauge at Cape May (ferry t
+ erminal). Check the National Weather Service water level forecast for Ca
+ pe May (ferry terminal) before you go: https://water.noaa.gov/gauges/cma
+ n4 . Map flooding with the Sea Level Rise app for Catch the King: https:
+ //www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-BIVL-20270605@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270605T213500
+DTEND;TZID=America/New_York:20270605T233500
+SUMMARY:Amplified tide near Bivalve (Maurice River) (41% chance of floodi
+ ng)
+DESCRIPTION:Predicted high tide 7.12 ft MLLW at 10:35 PM at NOAA tide sta
+ tion Bivalve (Maurice River) (8535055). Predicted only: no water level s
+ ensor here\, so the chance comes from the NOAA gauge at Cape May (ferry 
+ terminal). Check the National Weather Service water level forecast for C
+ ape May (ferry terminal) before you go: https://water.noaa.gov/gauges/cm
+ an4 . Map flooding with the Sea Level Rise app for Catch the King: https
+ ://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-BIVL-20270606@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270606T222800
+DTEND;TZID=America/New_York:20270607T002800
+SUMMARY:Amplified tide near Bivalve (Maurice River) (37% chance of floodi
+ ng)
+DESCRIPTION:Predicted high tide 7.08 ft MLLW at 11:28 PM at NOAA tide sta
+ tion Bivalve (Maurice River) (8535055). Predicted only: no water level s
+ ensor here\, so the chance comes from the NOAA gauge at Cape May (ferry 
+ terminal). Check the National Weather Service water level forecast for C
+ ape May (ferry terminal) before you go: https://water.noaa.gov/gauges/cm
+ an4 . Map flooding with the Sea Level Rise app for Catch the King: https
+ ://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-BIVL-20270702@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270702T193200
+DTEND;TZID=America/New_York:20270702T213200
+SUMMARY:Amplified tide near Bivalve (Maurice River) (29% chance of floodi
+ ng)
+DESCRIPTION:Predicted high tide 6.97 ft MLLW at 8:32 PM at NOAA tide stat
+ ion Bivalve (Maurice River) (8535055). Predicted only: no water level se
+ nsor here\, so the chance comes from the NOAA gauge at Cape May (ferry t
+ erminal). Check the National Weather Service water level forecast for Ca
+ pe May (ferry terminal) before you go: https://water.noaa.gov/gauges/cma
+ n4 . Map flooding with the Sea Level Rise app for Catch the King: https:
+ //www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-BIVL-20270703@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270703T202700
+DTEND;TZID=America/New_York:20270703T222700
+SUMMARY:Amplified tide near Bivalve (Maurice River) (44% chance of floodi
+ ng)
+DESCRIPTION:Predicted high tide 7.15 ft MLLW at 9:27 PM at NOAA tide stat
+ ion Bivalve (Maurice River) (8535055). Predicted only: no water level se
+ nsor here\, so the chance comes from the NOAA gauge at Cape May (ferry t
+ erminal). Check the National Weather Service water level forecast for Ca
+ pe May (ferry terminal) before you go: https://water.noaa.gov/gauges/cma
+ n4 . Map flooding with the Sea Level Rise app for Catch the King: https:
+ //www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-BIVL-20270704@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270704T212100
+DTEND;TZID=America/New_York:20270704T232100
+SUMMARY:King tide near Bivalve (Maurice River) (52% chance of flooding)
+DESCRIPTION:Predicted high tide 7.22 ft MLLW at 10:21 PM at NOAA tide sta
+ tion Bivalve (Maurice River) (8535055). Predicted only: no water level s
+ ensor here\, so the chance comes from the NOAA gauge at Cape May (ferry 
+ terminal). Check the National Weather Service water level forecast for C
+ ape May (ferry terminal) before you go: https://water.noaa.gov/gauges/cm
+ an4 . Map flooding with the Sea Level Rise app for Catch the King: https
+ ://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-BIVL-20270705@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270705T221500
+DTEND;TZID=America/New_York:20270706T001500
+SUMMARY:Amplified tide near Bivalve (Maurice River) (46% chance of floodi
+ ng)
+DESCRIPTION:Predicted high tide 7.16 ft MLLW at 11:15 PM at NOAA tide sta
+ tion Bivalve (Maurice River) (8535055). Predicted only: no water level s
+ ensor here\, so the chance comes from the NOAA gauge at Cape May (ferry 
+ terminal). Check the National Weather Service water level forecast for C
+ ape May (ferry terminal) before you go: https://water.noaa.gov/gauges/cm
+ an4 . Map flooding with the Sea Level Rise app for Catch the King: https
+ ://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-BIVL-20270707@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270706T230900
+DTEND;TZID=America/New_York:20270707T010900
+SUMMARY:Amplified tide near Bivalve (Maurice River) (29% chance of floodi
+ ng)
+DESCRIPTION:Predicted high tide 6.98 ft MLLW at 12:09 AM at NOAA tide sta
+ tion Bivalve (Maurice River) (8535055). Predicted only: no water level s
+ ensor here\, so the chance comes from the NOAA gauge at Cape May (ferry 
+ terminal). Check the National Weather Service water level forecast for C
+ ape May (ferry terminal) before you go: https://water.noaa.gov/gauges/cm
+ an4 . Map flooding with the Sea Level Rise app for Catch the King: https
+ ://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-BIVL-20270731@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270731T191600
+DTEND;TZID=America/New_York:20270731T211600
+SUMMARY:Amplified tide near Bivalve (Maurice River) (33% chance of floodi
+ ng)
+DESCRIPTION:Predicted high tide 7.04 ft MLLW at 8:16 PM at NOAA tide stat
+ ion Bivalve (Maurice River) (8535055). Predicted only: no water level se
+ nsor here\, so the chance comes from the NOAA gauge at Cape May (ferry t
+ erminal). Check the National Weather Service water level forecast for Ca
+ pe May (ferry terminal) before you go: https://water.noaa.gov/gauges/cma
+ n4 . Map flooding with the Sea Level Rise app for Catch the King: https:
+ //www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-BIVL-20270801@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270801T201200
+DTEND;TZID=America/New_York:20270801T221200
+SUMMARY:King tide near Bivalve (Maurice River) (51% chance of flooding)
+DESCRIPTION:Predicted high tide 7.21 ft MLLW at 9:12 PM at NOAA tide stat
+ ion Bivalve (Maurice River) (8535055). Predicted only: no water level se
+ nsor here\, so the chance comes from the NOAA gauge at Cape May (ferry t
+ erminal). Check the National Weather Service water level forecast for Ca
+ pe May (ferry terminal) before you go: https://water.noaa.gov/gauges/cma
+ n4 . Map flooding with the Sea Level Rise app for Catch the King: https:
+ //www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-BIVL-20270802@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270802T210600
+DTEND;TZID=America/New_York:20270802T230600
+SUMMARY:King tide near Bivalve (Maurice River) (57% chance of flooding)
+DESCRIPTION:Predicted high tide 7.26 ft MLLW at 10:06 PM at NOAA tide sta
+ tion Bivalve (Maurice River) (8535055). Predicted only: no water level s
+ ensor here\, so the chance comes from the NOAA gauge at Cape May (ferry 
+ terminal). Check the National Weather Service water level forecast for C
+ ape May (ferry terminal) before you go: https://water.noaa.gov/gauges/cm
+ an4 . Map flooding with the Sea Level Rise app for Catch the King: https
+ ://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-BIVL-20270803@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270803T215900
+DTEND;TZID=America/New_York:20270803T235900
+SUMMARY:Amplified tide near Bivalve (Maurice River) (46% chance of floodi
+ ng)
+DESCRIPTION:Predicted high tide 7.17 ft MLLW at 10:59 PM at NOAA tide sta
+ tion Bivalve (Maurice River) (8535055). Predicted only: no water level s
+ ensor here\, so the chance comes from the NOAA gauge at Cape May (ferry 
+ terminal). Check the National Weather Service water level forecast for C
+ ape May (ferry terminal) before you go: https://water.noaa.gov/gauges/cm
+ an4 . Map flooding with the Sea Level Rise app for Catch the King: https
+ ://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-BIVL-20270829@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270829T190100
+DTEND;TZID=America/New_York:20270829T210100
+SUMMARY:Amplified tide near Bivalve (Maurice River) (33% chance of floodi
+ ng)
+DESCRIPTION:Predicted high tide 7.04 ft MLLW at 8:01 PM at NOAA tide stat
+ ion Bivalve (Maurice River) (8535055). Predicted only: no water level se
+ nsor here\, so the chance comes from the NOAA gauge at Cape May (ferry t
+ erminal). Check the National Weather Service water level forecast for Ca
+ pe May (ferry terminal) before you go: https://water.noaa.gov/gauges/cma
+ n4 . Map flooding with the Sea Level Rise app for Catch the King: https:
+ //www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-BIVL-20270830@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270830T195600
+DTEND;TZID=America/New_York:20270830T215600
+SUMMARY:Amplified tide near Bivalve (Maurice River) (47% chance of floodi
+ ng)
+DESCRIPTION:Predicted high tide 7.17 ft MLLW at 8:56 PM at NOAA tide stat
+ ion Bivalve (Maurice River) (8535055). Predicted only: no water level se
+ nsor here\, so the chance comes from the NOAA gauge at Cape May (ferry t
+ erminal). Check the National Weather Service water level forecast for Ca
+ pe May (ferry terminal) before you go: https://water.noaa.gov/gauges/cma
+ n4 . Map flooding with the Sea Level Rise app for Catch the King: https:
+ //www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-BIVL-20270831@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270831T204800
+DTEND;TZID=America/New_York:20270831T224800
+SUMMARY:Amplified tide near Bivalve (Maurice River) (46% chance of floodi
+ ng)
+DESCRIPTION:Predicted high tide 7.17 ft MLLW at 9:48 PM at NOAA tide stat
+ ion Bivalve (Maurice River) (8535055). Predicted only: no water level se
+ nsor here\, so the chance comes from the NOAA gauge at Cape May (ferry t
+ erminal). Check the National Weather Service water level forecast for Ca
+ pe May (ferry terminal) before you go: https://water.noaa.gov/gauges/cma
+ n4 . Map flooding with the Sea Level Rise app for Catch the King: https:
+ //www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-BIVL-20270901@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270901T213800
+DTEND;TZID=America/New_York:20270901T233800
+SUMMARY:Amplified tide near Bivalve (Maurice River) (33% chance of floodi
+ ng)
+DESCRIPTION:Predicted high tide 7.03 ft MLLW at 10:38 PM at NOAA tide sta
+ tion Bivalve (Maurice River) (8535055). Predicted only: no water level s
+ ensor here\, so the chance comes from the NOAA gauge at Cape May (ferry 
+ terminal). Check the National Weather Service water level forecast for C
+ ape May (ferry terminal) before you go: https://water.noaa.gov/gauges/cm
+ an4 . Map flooding with the Sea Level Rise app for Catch the King: https
+ ://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-BIVL-20270928@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270928T193700
+DTEND;TZID=America/New_York:20270928T213700
+SUMMARY:Highest tides of the month near Bivalve (Maurice River) (24% chan
+ ce of flooding)
+DESCRIPTION:Predicted high tide 6.90 ft MLLW at 8:37 PM at NOAA tide stat
+ ion Bivalve (Maurice River) (8535055). Predicted only: no water level se
+ nsor here\, so the chance comes from the NOAA gauge at Cape May (ferry t
+ erminal). Check the National Weather Service water level forecast for Ca
+ pe May (ferry terminal) before you go: https://water.noaa.gov/gauges/cma
+ n4 . Map flooding with the Sea Level Rise app for Catch the King: https:
+ //www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-BIVL-20270929@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270929T080500
+DTEND;TZID=America/New_York:20270929T100500
+SUMMARY:Highest tides of the month near Bivalve (Maurice River) (25% chan
+ ce of flooding)
+DESCRIPTION:Predicted high tide 6.92 ft MLLW at 9:05 AM at NOAA tide stat
+ ion Bivalve (Maurice River) (8535055). Predicted only: no water level se
+ nsor here\, so the chance comes from the NOAA gauge at Cape May (ferry t
+ erminal). Check the National Weather Service water level forecast for Ca
+ pe May (ferry terminal) before you go: https://water.noaa.gov/gauges/cma
+ n4 . Map flooding with the Sea Level Rise app for Catch the King: https:
+ //www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-BIVL-20270930@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270930T085300
+DTEND;TZID=America/New_York:20270930T105300
+SUMMARY:Amplified tide near Bivalve (Maurice River) (42% chance of floodi
+ ng)
+DESCRIPTION:Predicted high tide 7.12 ft MLLW at 9:53 AM at NOAA tide stat
+ ion Bivalve (Maurice River) (8535055). Predicted only: no water level se
+ nsor here\, so the chance comes from the NOAA gauge at Cape May (ferry t
+ erminal). Check the National Weather Service water level forecast for Ca
+ pe May (ferry terminal) before you go: https://water.noaa.gov/gauges/cma
+ n4 . Map flooding with the Sea Level Rise app for Catch the King: https:
+ //www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-BIVL-20271001@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271001T093900
+DTEND;TZID=America/New_York:20271001T113900
+SUMMARY:Amplified tide near Bivalve (Maurice River) (48% chance of floodi
+ ng)
+DESCRIPTION:Predicted high tide 7.18 ft MLLW at 10:39 AM at NOAA tide sta
+ tion Bivalve (Maurice River) (8535055). Predicted only: no water level s
+ ensor here\, so the chance comes from the NOAA gauge at Cape May (ferry 
+ terminal). Check the National Weather Service water level forecast for C
+ ape May (ferry terminal) before you go: https://water.noaa.gov/gauges/cm
+ an4 . Map flooding with the Sea Level Rise app for Catch the King: https
+ ://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-BIVL-20271002@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271002T102500
+DTEND;TZID=America/New_York:20271002T122500
+SUMMARY:Amplified tide near Bivalve (Maurice River) (40% chance of floodi
+ ng)
+DESCRIPTION:Predicted high tide 7.10 ft MLLW at 11:25 AM at NOAA tide sta
+ tion Bivalve (Maurice River) (8535055). Predicted only: no water level s
+ ensor here\, so the chance comes from the NOAA gauge at Cape May (ferry 
+ terminal). Check the National Weather Service water level forecast for C
+ ape May (ferry terminal) before you go: https://water.noaa.gov/gauges/cm
+ an4 . Map flooding with the Sea Level Rise app for Catch the King: https
+ ://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-BIVL-20271028@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271028T074300
+DTEND;TZID=America/New_York:20271028T094300
+SUMMARY:Amplified tide near Bivalve (Maurice River) (30% chance of floodi
+ ng)
+DESCRIPTION:Predicted high tide 7.00 ft MLLW at 8:43 AM at NOAA tide stat
+ ion Bivalve (Maurice River) (8535055). Predicted only: no water level se
+ nsor here\, so the chance comes from the NOAA gauge at Cape May (ferry t
+ erminal). Check the National Weather Service water level forecast for Ca
+ pe May (ferry terminal) before you go: https://water.noaa.gov/gauges/cma
+ n4 . Map flooding with the Sea Level Rise app for Catch the King: https:
+ //www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-BIVL-20271029@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271029T082900
+DTEND;TZID=America/New_York:20271029T102900
+SUMMARY:Amplified tide near Bivalve (Maurice River) (40% chance of floodi
+ ng)
+DESCRIPTION:Predicted high tide 7.11 ft MLLW at 9:29 AM at NOAA tide stat
+ ion Bivalve (Maurice River) (8535055). Predicted only: no water level se
+ nsor here\, so the chance comes from the NOAA gauge at Cape May (ferry t
+ erminal). Check the National Weather Service water level forecast for Ca
+ pe May (ferry terminal) before you go: https://water.noaa.gov/gauges/cma
+ n4 . Map flooding with the Sea Level Rise app for Catch the King: https:
+ //www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-BIVL-20271030@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271030T091400
+DTEND;TZID=America/New_York:20271030T111400
+SUMMARY:Amplified tide near Bivalve (Maurice River) (37% chance of floodi
+ ng)
+DESCRIPTION:Predicted high tide 7.08 ft MLLW at 10:14 AM at NOAA tide sta
+ tion Bivalve (Maurice River) (8535055). Predicted only: no water level s
+ ensor here\, so the chance comes from the NOAA gauge at Cape May (ferry 
+ terminal). Check the National Weather Service water level forecast for C
+ ape May (ferry terminal) before you go: https://water.noaa.gov/gauges/cm
+ an4 . Map flooding with the Sea Level Rise app for Catch the King: https
+ ://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-BIVL-20271115@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271115T082600
+DTEND;TZID=America/New_York:20271115T102600
+SUMMARY:Highest tides of the month near Bivalve (Maurice River) (16% chan
+ ce of flooding)
+DESCRIPTION:Predicted high tide 6.79 ft MLLW at 9:26 AM at NOAA tide stat
+ ion Bivalve (Maurice River) (8535055). Predicted only: no water level se
+ nsor here\, so the chance comes from the NOAA gauge at Cape May (ferry t
+ erminal). Check the National Weather Service water level forecast for Ca
+ pe May (ferry terminal) before you go: https://water.noaa.gov/gauges/cma
+ n4 . Map flooding with the Sea Level Rise app for Catch the King: https:
+ //www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-BIVL-20271116@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271116T091200
+DTEND;TZID=America/New_York:20271116T111200
+SUMMARY:Highest tides of the month near Bivalve (Maurice River) (17% chan
+ ce of flooding)
+DESCRIPTION:Predicted high tide 6.80 ft MLLW at 10:12 AM at NOAA tide sta
+ tion Bivalve (Maurice River) (8535055). Predicted only: no water level s
+ ensor here\, so the chance comes from the NOAA gauge at Cape May (ferry 
+ terminal). Check the National Weather Service water level forecast for C
+ ape May (ferry terminal) before you go: https://water.noaa.gov/gauges/cm
+ an4 . Map flooding with the Sea Level Rise app for Catch the King: https
+ ://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-BIVL-20271117@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271117T100200
+DTEND;TZID=America/New_York:20271117T120200
+SUMMARY:Highest tides of the month near Bivalve (Maurice River) (15% chan
+ ce of flooding)
+DESCRIPTION:Predicted high tide 6.73 ft MLLW at 11:02 AM at NOAA tide sta
+ tion Bivalve (Maurice River) (8535055). Predicted only: no water level s
+ ensor here\, so the chance comes from the NOAA gauge at Cape May (ferry 
+ terminal). Check the National Weather Service water level forecast for C
+ ape May (ferry terminal) before you go: https://water.noaa.gov/gauges/cm
+ an4 . Map flooding with the Sea Level Rise app for Catch the King: https
+ ://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-BIVL-20271214@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271214T081000
+DTEND;TZID=America/New_York:20271214T101000
+SUMMARY:Highest tides of the month near Bivalve (Maurice River) (13% chan
+ ce of flooding)
+DESCRIPTION:Predicted high tide 6.71 ft MLLW at 9:10 AM at NOAA tide stat
+ ion Bivalve (Maurice River) (8535055). Predicted only: no water level se
+ nsor here\, so the chance comes from the NOAA gauge at Cape May (ferry t
+ erminal). Check the National Weather Service water level forecast for Ca
+ pe May (ferry terminal) before you go: https://water.noaa.gov/gauges/cma
+ n4 . Map flooding with the Sea Level Rise app for Catch the King: https:
+ //www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-BIVL-20271215@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271215T090100
+DTEND;TZID=America/New_York:20271215T110100
+SUMMARY:Highest tides of the month near Bivalve (Maurice River) (14% chan
+ ce of flooding)
+DESCRIPTION:Predicted high tide 6.73 ft MLLW at 10:01 AM at NOAA tide sta
+ tion Bivalve (Maurice River) (8535055). Predicted only: no water level s
+ ensor here\, so the chance comes from the NOAA gauge at Cape May (ferry 
+ terminal). Check the National Weather Service water level forecast for C
+ ape May (ferry terminal) before you go: https://water.noaa.gov/gauges/cm
+ an4 . Map flooding with the Sea Level Rise app for Catch the King: https
+ ://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-BIVL-20271216@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271216T095200
+DTEND;TZID=America/New_York:20271216T115200
+SUMMARY:Highest tides of the month near Bivalve (Maurice River) (11% chan
+ ce of flooding)
+DESCRIPTION:Predicted high tide 6.65 ft MLLW at 10:52 AM at NOAA tide sta
+ tion Bivalve (Maurice River) (8535055). Predicted only: no water level s
+ ensor here\, so the chance comes from the NOAA gauge at Cape May (ferry 
+ terminal). Check the National Weather Service water level forecast for C
+ ape May (ferry terminal) before you go: https://water.noaa.gov/gauges/cm
+ an4 . Map flooding with the Sea Level Rise app for Catch the King: https
+ ://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

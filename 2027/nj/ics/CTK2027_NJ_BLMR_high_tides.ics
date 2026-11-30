@@ -1,0 +1,698 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//VIMS CCRM//New Jersey Tidal Flooding Calendar 2027//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:2027 high tides (NJ) - Belmar
+X-WR-TIMEZONE:America/New_York
+REFRESH-INTERVAL;VALUE=DURATION:P7D
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:ctk2027-nj-BLMR-20270121@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270121T044600
+DTEND;TZID=America/New_York:20270121T064600
+SUMMARY:Highest tides of the month near Belmar (12% chance of flooding)
+DESCRIPTION:Predicted high tide 5.34 ft MLLW at 5:46 AM at NOAA tide stat
+ ion Belmar (8532337). Predicted only: no water level sensor here\, so th
+ e chance comes from the NOAA gauge at Sandy Hook. Check the National Wea
+ ther Service water level forecast for Sandy Hook before you go: https://
+ water.noaa.gov/gauges/sdhn4 . Map flooding with the Sea Level Rise app f
+ or Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-BLMR-20270122@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270122T053900
+DTEND;TZID=America/New_York:20270122T073900
+SUMMARY:Highest tides of the month near Belmar (17% chance of flooding)
+DESCRIPTION:Predicted high tide 5.50 ft MLLW at 6:39 AM at NOAA tide stat
+ ion Belmar (8532337). Predicted only: no water level sensor here\, so th
+ e chance comes from the NOAA gauge at Sandy Hook. Check the National Wea
+ ther Service water level forecast for Sandy Hook before you go: https://
+ water.noaa.gov/gauges/sdhn4 . Map flooding with the Sea Level Rise app f
+ or Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-BLMR-20270123@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270123T062900
+DTEND;TZID=America/New_York:20270123T082900
+SUMMARY:Highest tides of the month near Belmar (17% chance of flooding)
+DESCRIPTION:Predicted high tide 5.50 ft MLLW at 7:29 AM at NOAA tide stat
+ ion Belmar (8532337). Predicted only: no water level sensor here\, so th
+ e chance comes from the NOAA gauge at Sandy Hook. Check the National Wea
+ ther Service water level forecast for Sandy Hook before you go: https://
+ water.noaa.gov/gauges/sdhn4 . Map flooding with the Sea Level Rise app f
+ or Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-BLMR-20270220@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270220T052300
+DTEND;TZID=America/New_York:20270220T072300
+SUMMARY:Highest tides of the month near Belmar (11% chance of flooding)
+DESCRIPTION:Predicted high tide 5.30 ft MLLW at 6:23 AM at NOAA tide stat
+ ion Belmar (8532337). Predicted only: no water level sensor here\, so th
+ e chance comes from the NOAA gauge at Sandy Hook. Check the National Wea
+ ther Service water level forecast for Sandy Hook before you go: https://
+ water.noaa.gov/gauges/sdhn4 . Map flooding with the Sea Level Rise app f
+ or Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-BLMR-20270221@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270221T061100
+DTEND;TZID=America/New_York:20270221T081100
+SUMMARY:Highest tides of the month near Belmar (11% chance of flooding)
+DESCRIPTION:Predicted high tide 5.31 ft MLLW at 7:11 AM at NOAA tide stat
+ ion Belmar (8532337). Predicted only: no water level sensor here\, so th
+ e chance comes from the NOAA gauge at Sandy Hook. Check the National Wea
+ ther Service water level forecast for Sandy Hook before you go: https://
+ water.noaa.gov/gauges/sdhn4 . Map flooding with the Sea Level Rise app f
+ or Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-BLMR-20270222@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270222T065800
+DTEND;TZID=America/New_York:20270222T085800
+SUMMARY:Highest tides of the month near Belmar (7% chance of flooding)
+DESCRIPTION:Predicted high tide 5.15 ft MLLW at 7:58 AM at NOAA tide stat
+ ion Belmar (8532337). Predicted only: no water level sensor here\, so th
+ e chance comes from the NOAA gauge at Sandy Hook. Check the National Wea
+ ther Service water level forecast for Sandy Hook before you go: https://
+ water.noaa.gov/gauges/sdhn4 . Map flooding with the Sea Level Rise app f
+ or Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-BLMR-20270321@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270321T183200
+DTEND;TZID=America/New_York:20270321T203200
+SUMMARY:Highest tides of the month near Belmar (10% chance of flooding)
+DESCRIPTION:Predicted high tide 5.28 ft MLLW at 7:32 PM at NOAA tide stat
+ ion Belmar (8532337). Predicted only: no water level sensor here\, so th
+ e chance comes from the NOAA gauge at Sandy Hook. Check the National Wea
+ ther Service water level forecast for Sandy Hook before you go: https://
+ water.noaa.gov/gauges/sdhn4 . Map flooding with the Sea Level Rise app f
+ or Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-BLMR-20270322@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270322T191700
+DTEND;TZID=America/New_York:20270322T211700
+SUMMARY:Highest tides of the month near Belmar (13% chance of flooding)
+DESCRIPTION:Predicted high tide 5.38 ft MLLW at 8:17 PM at NOAA tide stat
+ ion Belmar (8532337). Predicted only: no water level sensor here\, so th
+ e chance comes from the NOAA gauge at Sandy Hook. Check the National Wea
+ ther Service water level forecast for Sandy Hook before you go: https://
+ water.noaa.gov/gauges/sdhn4 . Map flooding with the Sea Level Rise app f
+ or Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-BLMR-20270323@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270323T200000
+DTEND;TZID=America/New_York:20270323T220000
+SUMMARY:Highest tides of the month near Belmar (11% chance of flooding)
+DESCRIPTION:Predicted high tide 5.33 ft MLLW at 9:00 PM at NOAA tide stat
+ ion Belmar (8532337). Predicted only: no water level sensor here\, so th
+ e chance comes from the NOAA gauge at Sandy Hook. Check the National Wea
+ ther Service water level forecast for Sandy Hook before you go: https://
+ water.noaa.gov/gauges/sdhn4 . Map flooding with the Sea Level Rise app f
+ or Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-BLMR-20270419@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270419T180800
+DTEND;TZID=America/New_York:20270419T200800
+SUMMARY:Highest tides of the month near Belmar (17% chance of flooding)
+DESCRIPTION:Predicted high tide 5.49 ft MLLW at 7:08 PM at NOAA tide stat
+ ion Belmar (8532337). Predicted only: no water level sensor here\, so th
+ e chance comes from the NOAA gauge at Sandy Hook. Check the National Wea
+ ther Service water level forecast for Sandy Hook before you go: https://
+ water.noaa.gov/gauges/sdhn4 . Map flooding with the Sea Level Rise app f
+ or Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-BLMR-20270420@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270420T185000
+DTEND;TZID=America/New_York:20270420T205000
+SUMMARY:Highest tides of the month near Belmar (19% chance of flooding)
+DESCRIPTION:Predicted high tide 5.54 ft MLLW at 7:50 PM at NOAA tide stat
+ ion Belmar (8532337). Predicted only: no water level sensor here\, so th
+ e chance comes from the NOAA gauge at Sandy Hook. Check the National Wea
+ ther Service water level forecast for Sandy Hook before you go: https://
+ water.noaa.gov/gauges/sdhn4 . Map flooding with the Sea Level Rise app f
+ or Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-BLMR-20270421@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270421T193100
+DTEND;TZID=America/New_York:20270421T213100
+SUMMARY:Highest tides of the month near Belmar (15% chance of flooding)
+DESCRIPTION:Predicted high tide 5.45 ft MLLW at 8:31 PM at NOAA tide stat
+ ion Belmar (8532337). Predicted only: no water level sensor here\, so th
+ e chance comes from the NOAA gauge at Sandy Hook. Check the National Wea
+ ther Service water level forecast for Sandy Hook before you go: https://
+ water.noaa.gov/gauges/sdhn4 . Map flooding with the Sea Level Rise app f
+ or Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-BLMR-20270506@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270506T185600
+DTEND;TZID=America/New_York:20270506T205600
+SUMMARY:Highest tides of the month near Belmar (24% chance of flooding)
+DESCRIPTION:Predicted high tide 5.63 ft MLLW at 7:56 PM at NOAA tide stat
+ ion Belmar (8532337). Predicted only: no water level sensor here\, so th
+ e chance comes from the NOAA gauge at Sandy Hook. Check the National Wea
+ ther Service water level forecast for Sandy Hook before you go: https://
+ water.noaa.gov/gauges/sdhn4 . Map flooding with the Sea Level Rise app f
+ or Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-BLMR-20270507@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270507T194100
+DTEND;TZID=America/New_York:20270507T214100
+SUMMARY:Highest tides of the month near Belmar (27% chance of flooding)
+DESCRIPTION:Predicted high tide 5.67 ft MLLW at 8:41 PM at NOAA tide stat
+ ion Belmar (8532337). Predicted only: no water level sensor here\, so th
+ e chance comes from the NOAA gauge at Sandy Hook. Check the National Wea
+ ther Service water level forecast for Sandy Hook before you go: https://
+ water.noaa.gov/gauges/sdhn4 . Map flooding with the Sea Level Rise app f
+ or Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-BLMR-20270508@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270508T203000
+DTEND;TZID=America/New_York:20270508T223000
+SUMMARY:Highest tides of the month near Belmar (21% chance of flooding)
+DESCRIPTION:Predicted high tide 5.59 ft MLLW at 9:30 PM at NOAA tide stat
+ ion Belmar (8532337). Predicted only: no water level sensor here\, so th
+ e chance comes from the NOAA gauge at Sandy Hook. Check the National Wea
+ ther Service water level forecast for Sandy Hook before you go: https://
+ water.noaa.gov/gauges/sdhn4 . Map flooding with the Sea Level Rise app f
+ or Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-BLMR-20270603@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270603T174900
+DTEND;TZID=America/New_York:20270603T194900
+SUMMARY:Amplified tide near Belmar (29% chance of flooding)
+DESCRIPTION:Predicted high tide 5.71 ft MLLW at 6:49 PM at NOAA tide stat
+ ion Belmar (8532337). Predicted only: no water level sensor here\, so th
+ e chance comes from the NOAA gauge at Sandy Hook. Check the National Wea
+ ther Service water level forecast for Sandy Hook before you go: https://
+ water.noaa.gov/gauges/sdhn4 . Map flooding with the Sea Level Rise app f
+ or Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-BLMR-20270604@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270604T183700
+DTEND;TZID=America/New_York:20270604T203700
+SUMMARY:Amplified tide near Belmar (43% chance of flooding)
+DESCRIPTION:Predicted high tide 5.88 ft MLLW at 7:37 PM at NOAA tide stat
+ ion Belmar (8532337). Predicted only: no water level sensor here\, so th
+ e chance comes from the NOAA gauge at Sandy Hook. Check the National Wea
+ ther Service water level forecast for Sandy Hook before you go: https://
+ water.noaa.gov/gauges/sdhn4 . Map flooding with the Sea Level Rise app f
+ or Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-BLMR-20270605@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270605T192700
+DTEND;TZID=America/New_York:20270605T212700
+SUMMARY:Amplified tide near Belmar (48% chance of flooding)
+DESCRIPTION:Predicted high tide 5.92 ft MLLW at 8:27 PM at NOAA tide stat
+ ion Belmar (8532337). Predicted only: no water level sensor here\, so th
+ e chance comes from the NOAA gauge at Sandy Hook. Check the National Wea
+ ther Service water level forecast for Sandy Hook before you go: https://
+ water.noaa.gov/gauges/sdhn4 . Map flooding with the Sea Level Rise app f
+ or Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-BLMR-20270606@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270606T202100
+DTEND;TZID=America/New_York:20270606T222100
+SUMMARY:Amplified tide near Belmar (39% chance of flooding)
+DESCRIPTION:Predicted high tide 5.83 ft MLLW at 9:21 PM at NOAA tide stat
+ ion Belmar (8532337). Predicted only: no water level sensor here\, so th
+ e chance comes from the NOAA gauge at Sandy Hook. Check the National Wea
+ ther Service water level forecast for Sandy Hook before you go: https://
+ water.noaa.gov/gauges/sdhn4 . Map flooding with the Sea Level Rise app f
+ or Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-BLMR-20270702@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270702T173000
+DTEND;TZID=America/New_York:20270702T193000
+SUMMARY:Amplified tide near Belmar (34% chance of flooding)
+DESCRIPTION:Predicted high tide 5.78 ft MLLW at 6:30 PM at NOAA tide stat
+ ion Belmar (8532337). Predicted only: no water level sensor here\, so th
+ e chance comes from the NOAA gauge at Sandy Hook. Check the National Wea
+ ther Service water level forecast for Sandy Hook before you go: https://
+ water.noaa.gov/gauges/sdhn4 . Map flooding with the Sea Level Rise app f
+ or Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-BLMR-20270703@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270703T182300
+DTEND;TZID=America/New_York:20270703T202300
+SUMMARY:King tide near Belmar (53% chance of flooding)
+DESCRIPTION:Predicted high tide 5.97 ft MLLW at 7:23 PM at NOAA tide stat
+ ion Belmar (8532337). Predicted only: no water level sensor here\, so th
+ e chance comes from the NOAA gauge at Sandy Hook. Check the National Wea
+ ther Service water level forecast for Sandy Hook before you go: https://
+ water.noaa.gov/gauges/sdhn4 . Map flooding with the Sea Level Rise app f
+ or Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-BLMR-20270704@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270704T191500
+DTEND;TZID=America/New_York:20270704T211500
+SUMMARY:King tide near Belmar (60% chance of flooding)
+DESCRIPTION:Predicted high tide 6.03 ft MLLW at 8:15 PM at NOAA tide stat
+ ion Belmar (8532337). Predicted only: no water level sensor here\, so th
+ e chance comes from the NOAA gauge at Sandy Hook. Check the National Wea
+ ther Service water level forecast for Sandy Hook before you go: https://
+ water.noaa.gov/gauges/sdhn4 . Map flooding with the Sea Level Rise app f
+ or Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-BLMR-20270705@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270705T200800
+DTEND;TZID=America/New_York:20270705T220800
+SUMMARY:King tide near Belmar (52% chance of flooding)
+DESCRIPTION:Predicted high tide 5.95 ft MLLW at 9:08 PM at NOAA tide stat
+ ion Belmar (8532337). Predicted only: no water level sensor here\, so th
+ e chance comes from the NOAA gauge at Sandy Hook. Check the National Wea
+ ther Service water level forecast for Sandy Hook before you go: https://
+ water.noaa.gov/gauges/sdhn4 . Map flooding with the Sea Level Rise app f
+ or Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-BLMR-20270706@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270706T210300
+DTEND;TZID=America/New_York:20270706T230300
+SUMMARY:Amplified tide near Belmar (32% chance of flooding)
+DESCRIPTION:Predicted high tide 5.75 ft MLLW at 10:03 PM at NOAA tide sta
+ tion Belmar (8532337). Predicted only: no water level sensor here\, so t
+ he chance comes from the NOAA gauge at Sandy Hook. Check the National We
+ ather Service water level forecast for Sandy Hook before you go: https:/
+ /water.noaa.gov/gauges/sdhn4 . Map flooding with the Sea Level Rise app 
+ for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-BLMR-20270731@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270731T171400
+DTEND;TZID=America/New_York:20270731T191400
+SUMMARY:Amplified tide near Belmar (33% chance of flooding)
+DESCRIPTION:Predicted high tide 5.76 ft MLLW at 6:14 PM at NOAA tide stat
+ ion Belmar (8532337). Predicted only: no water level sensor here\, so th
+ e chance comes from the NOAA gauge at Sandy Hook. Check the National Wea
+ ther Service water level forecast for Sandy Hook before you go: https://
+ water.noaa.gov/gauges/sdhn4 . Map flooding with the Sea Level Rise app f
+ or Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-BLMR-20270801@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270801T180900
+DTEND;TZID=America/New_York:20270801T200900
+SUMMARY:King tide near Belmar (54% chance of flooding)
+DESCRIPTION:Predicted high tide 5.97 ft MLLW at 7:09 PM at NOAA tide stat
+ ion Belmar (8532337). Predicted only: no water level sensor here\, so th
+ e chance comes from the NOAA gauge at Sandy Hook. Check the National Wea
+ ther Service water level forecast for Sandy Hook before you go: https://
+ water.noaa.gov/gauges/sdhn4 . Map flooding with the Sea Level Rise app f
+ or Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-BLMR-20270802@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270802T190000
+DTEND;TZID=America/New_York:20270802T210000
+SUMMARY:King tide near Belmar (62% chance of flooding)
+DESCRIPTION:Predicted high tide 6.04 ft MLLW at 8:00 PM at NOAA tide stat
+ ion Belmar (8532337). Predicted only: no water level sensor here\, so th
+ e chance comes from the NOAA gauge at Sandy Hook. Check the National Wea
+ ther Service water level forecast for Sandy Hook before you go: https://
+ water.noaa.gov/gauges/sdhn4 . Map flooding with the Sea Level Rise app f
+ or Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-BLMR-20270803@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270803T195100
+DTEND;TZID=America/New_York:20270803T215100
+SUMMARY:King tide near Belmar (52% chance of flooding)
+DESCRIPTION:Predicted high tide 5.96 ft MLLW at 8:51 PM at NOAA tide stat
+ ion Belmar (8532337). Predicted only: no water level sensor here\, so th
+ e chance comes from the NOAA gauge at Sandy Hook. Check the National Wea
+ ther Service water level forecast for Sandy Hook before you go: https://
+ water.noaa.gov/gauges/sdhn4 . Map flooding with the Sea Level Rise app f
+ or Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-BLMR-20270804@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270804T204300
+DTEND;TZID=America/New_York:20270804T224300
+SUMMARY:Amplified tide near Belmar (30% chance of flooding)
+DESCRIPTION:Predicted high tide 5.73 ft MLLW at 9:43 PM at NOAA tide stat
+ ion Belmar (8532337). Predicted only: no water level sensor here\, so th
+ e chance comes from the NOAA gauge at Sandy Hook. Check the National Wea
+ ther Service water level forecast for Sandy Hook before you go: https://
+ water.noaa.gov/gauges/sdhn4 . Map flooding with the Sea Level Rise app f
+ or Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-BLMR-20270830@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270830T175200
+DTEND;TZID=America/New_York:20270830T195200
+SUMMARY:Amplified tide near Belmar (43% chance of flooding)
+DESCRIPTION:Predicted high tide 5.88 ft MLLW at 6:52 PM at NOAA tide stat
+ ion Belmar (8532337). Predicted only: no water level sensor here\, so th
+ e chance comes from the NOAA gauge at Sandy Hook. Check the National Wea
+ ther Service water level forecast for Sandy Hook before you go: https://
+ water.noaa.gov/gauges/sdhn4 . Map flooding with the Sea Level Rise app f
+ or Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-BLMR-20270831@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270831T184200
+DTEND;TZID=America/New_York:20270831T204200
+SUMMARY:Amplified tide near Belmar (49% chance of flooding)
+DESCRIPTION:Predicted high tide 5.93 ft MLLW at 7:42 PM at NOAA tide stat
+ ion Belmar (8532337). Predicted only: no water level sensor here\, so th
+ e chance comes from the NOAA gauge at Sandy Hook. Check the National Wea
+ ther Service water level forecast for Sandy Hook before you go: https://
+ water.noaa.gov/gauges/sdhn4 . Map flooding with the Sea Level Rise app f
+ or Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-BLMR-20270901@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270901T071400
+DTEND;TZID=America/New_York:20270901T091400
+SUMMARY:Amplified tide near Belmar (38% chance of flooding)
+DESCRIPTION:Predicted high tide 5.75 ft MLLW at 8:14 AM at NOAA tide stat
+ ion Belmar (8532337). Predicted only: no water level sensor here\, so th
+ e chance comes from the NOAA gauge at Sandy Hook. Check the National Wea
+ ther Service water level forecast for Sandy Hook before you go: https://
+ water.noaa.gov/gauges/sdhn4 . Map flooding with the Sea Level Rise app f
+ or Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-BLMR-20270902@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270902T080300
+DTEND;TZID=America/New_York:20270902T100300
+SUMMARY:Amplified tide near Belmar (38% chance of flooding)
+DESCRIPTION:Predicted high tide 5.82 ft MLLW at 9:03 AM at NOAA tide stat
+ ion Belmar (8532337). Predicted only: no water level sensor here\, so th
+ e chance comes from the NOAA gauge at Sandy Hook. Check the National Wea
+ ther Service water level forecast for Sandy Hook before you go: https://
+ water.noaa.gov/gauges/sdhn4 . Map flooding with the Sea Level Rise app f
+ or Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-BLMR-20270903@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270903T085200
+DTEND;TZID=America/New_York:20270903T105200
+SUMMARY:Amplified tide near Belmar (31% chance of flooding)
+DESCRIPTION:Predicted high tide 5.74 ft MLLW at 9:52 AM at NOAA tide stat
+ ion Belmar (8532337). Predicted only: no water level sensor here\, so th
+ e chance comes from the NOAA gauge at Sandy Hook. Check the National Wea
+ ther Service water level forecast for Sandy Hook before you go: https://
+ water.noaa.gov/gauges/sdhn4 . Map flooding with the Sea Level Rise app f
+ or Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-BLMR-20270928@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270928T173300
+DTEND;TZID=America/New_York:20270928T193300
+SUMMARY:Highest tides of the month near Belmar (22% chance of flooding)
+DESCRIPTION:Predicted high tide 5.60 ft MLLW at 6:33 PM at NOAA tide stat
+ ion Belmar (8532337). Predicted only: no water level sensor here\, so th
+ e chance comes from the NOAA gauge at Sandy Hook. Check the National Wea
+ ther Service water level forecast for Sandy Hook before you go: https://
+ water.noaa.gov/gauges/sdhn4 . Map flooding with the Sea Level Rise app f
+ or Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-BLMR-20270929@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270929T060400
+DTEND;TZID=America/New_York:20270929T080400
+SUMMARY:Amplified tide near Belmar (37% chance of flooding)
+DESCRIPTION:Predicted high tide 5.81 ft MLLW at 7:04 AM at NOAA tide stat
+ ion Belmar (8532337). Predicted only: no water level sensor here\, so th
+ e chance comes from the NOAA gauge at Sandy Hook. Check the National Wea
+ ther Service water level forecast for Sandy Hook before you go: https://
+ water.noaa.gov/gauges/sdhn4 . Map flooding with the Sea Level Rise app f
+ or Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-BLMR-20270930@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270930T065000
+DTEND;TZID=America/New_York:20270930T085000
+SUMMARY:King tide near Belmar (54% chance of flooding)
+DESCRIPTION:Predicted high tide 5.98 ft MLLW at 7:50 AM at NOAA tide stat
+ ion Belmar (8532337). Predicted only: no water level sensor here\, so th
+ e chance comes from the NOAA gauge at Sandy Hook. Check the National Wea
+ ther Service water level forecast for Sandy Hook before you go: https://
+ water.noaa.gov/gauges/sdhn4 . Map flooding with the Sea Level Rise app f
+ or Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-BLMR-20271001@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271001T073600
+DTEND;TZID=America/New_York:20271001T093600
+SUMMARY:King tide near Belmar (53% chance of flooding)
+DESCRIPTION:Predicted high tide 5.97 ft MLLW at 8:36 AM at NOAA tide stat
+ ion Belmar (8532337). Predicted only: no water level sensor here\, so th
+ e chance comes from the NOAA gauge at Sandy Hook. Check the National Wea
+ ther Service water level forecast for Sandy Hook before you go: https://
+ water.noaa.gov/gauges/sdhn4 . Map flooding with the Sea Level Rise app f
+ or Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-BLMR-20271002@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271002T082100
+DTEND;TZID=America/New_York:20271002T102100
+SUMMARY:Amplified tide near Belmar (36% chance of flooding)
+DESCRIPTION:Predicted high tide 5.80 ft MLLW at 9:21 AM at NOAA tide stat
+ ion Belmar (8532337). Predicted only: no water level sensor here\, so th
+ e chance comes from the NOAA gauge at Sandy Hook. Check the National Wea
+ ther Service water level forecast for Sandy Hook before you go: https://
+ water.noaa.gov/gauges/sdhn4 . Map flooding with the Sea Level Rise app f
+ or Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-BLMR-20271028@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271028T054200
+DTEND;TZID=America/New_York:20271028T074200
+SUMMARY:Amplified tide near Belmar (36% chance of flooding)
+DESCRIPTION:Predicted high tide 5.80 ft MLLW at 6:42 AM at NOAA tide stat
+ ion Belmar (8532337). Predicted only: no water level sensor here\, so th
+ e chance comes from the NOAA gauge at Sandy Hook. Check the National Wea
+ ther Service water level forecast for Sandy Hook before you go: https://
+ water.noaa.gov/gauges/sdhn4 . Map flooding with the Sea Level Rise app f
+ or Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-BLMR-20271029@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271029T062700
+DTEND;TZID=America/New_York:20271029T082700
+SUMMARY:Amplified tide near Belmar (44% chance of flooding)
+DESCRIPTION:Predicted high tide 5.89 ft MLLW at 7:27 AM at NOAA tide stat
+ ion Belmar (8532337). Predicted only: no water level sensor here\, so th
+ e chance comes from the NOAA gauge at Sandy Hook. Check the National Wea
+ ther Service water level forecast for Sandy Hook before you go: https://
+ water.noaa.gov/gauges/sdhn4 . Map flooding with the Sea Level Rise app f
+ or Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-BLMR-20271030@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271030T071000
+DTEND;TZID=America/New_York:20271030T091000
+SUMMARY:Amplified tide near Belmar (38% chance of flooding)
+DESCRIPTION:Predicted high tide 5.82 ft MLLW at 8:10 AM at NOAA tide stat
+ ion Belmar (8532337). Predicted only: no water level sensor here\, so th
+ e chance comes from the NOAA gauge at Sandy Hook. Check the National Wea
+ ther Service water level forecast for Sandy Hook before you go: https://
+ water.noaa.gov/gauges/sdhn4 . Map flooding with the Sea Level Rise app f
+ or Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-BLMR-20271114@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271114T053500
+DTEND;TZID=America/New_York:20271114T073500
+SUMMARY:Highest tides of the month near Belmar (16% chance of flooding)
+DESCRIPTION:Predicted high tide 5.48 ft MLLW at 6:35 AM at NOAA tide stat
+ ion Belmar (8532337). Predicted only: no water level sensor here\, so th
+ e chance comes from the NOAA gauge at Sandy Hook. Check the National Wea
+ ther Service water level forecast for Sandy Hook before you go: https://
+ water.noaa.gov/gauges/sdhn4 . Map flooding with the Sea Level Rise app f
+ or Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-BLMR-20271115@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271115T061600
+DTEND;TZID=America/New_York:20271115T081600
+SUMMARY:Highest tides of the month near Belmar (19% chance of flooding)
+DESCRIPTION:Predicted high tide 5.55 ft MLLW at 7:16 AM at NOAA tide stat
+ ion Belmar (8532337). Predicted only: no water level sensor here\, so th
+ e chance comes from the NOAA gauge at Sandy Hook. Check the National Wea
+ ther Service water level forecast for Sandy Hook before you go: https://
+ water.noaa.gov/gauges/sdhn4 . Map flooding with the Sea Level Rise app f
+ or Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-BLMR-20271116@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271116T070100
+DTEND;TZID=America/New_York:20271116T090100
+SUMMARY:Highest tides of the month near Belmar (17% chance of flooding)
+DESCRIPTION:Predicted high tide 5.51 ft MLLW at 8:01 AM at NOAA tide stat
+ ion Belmar (8532337). Predicted only: no water level sensor here\, so th
+ e chance comes from the NOAA gauge at Sandy Hook. Check the National Wea
+ ther Service water level forecast for Sandy Hook before you go: https://
+ water.noaa.gov/gauges/sdhn4 . Map flooding with the Sea Level Rise app f
+ or Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-BLMR-20271213@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271213T051600
+DTEND;TZID=America/New_York:20271213T071600
+SUMMARY:Highest tides of the month near Belmar (13% chance of flooding)
+DESCRIPTION:Predicted high tide 5.40 ft MLLW at 6:16 AM at NOAA tide stat
+ ion Belmar (8532337). Predicted only: no water level sensor here\, so th
+ e chance comes from the NOAA gauge at Sandy Hook. Check the National Wea
+ ther Service water level forecast for Sandy Hook before you go: https://
+ water.noaa.gov/gauges/sdhn4 . Map flooding with the Sea Level Rise app f
+ or Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-BLMR-20271214@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271214T060300
+DTEND;TZID=America/New_York:20271214T080300
+SUMMARY:Highest tides of the month near Belmar (17% chance of flooding)
+DESCRIPTION:Predicted high tide 5.51 ft MLLW at 7:03 AM at NOAA tide stat
+ ion Belmar (8532337). Predicted only: no water level sensor here\, so th
+ e chance comes from the NOAA gauge at Sandy Hook. Check the National Wea
+ ther Service water level forecast for Sandy Hook before you go: https://
+ water.noaa.gov/gauges/sdhn4 . Map flooding with the Sea Level Rise app f
+ or Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-BLMR-20271215@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271215T065200
+DTEND;TZID=America/New_York:20271215T085200
+SUMMARY:Highest tides of the month near Belmar (17% chance of flooding)
+DESCRIPTION:Predicted high tide 5.49 ft MLLW at 7:52 AM at NOAA tide stat
+ ion Belmar (8532337). Predicted only: no water level sensor here\, so th
+ e chance comes from the NOAA gauge at Sandy Hook. Check the National Wea
+ ther Service water level forecast for Sandy Hook before you go: https://
+ water.noaa.gov/gauges/sdhn4 . Map flooding with the Sea Level Rise app f
+ or Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

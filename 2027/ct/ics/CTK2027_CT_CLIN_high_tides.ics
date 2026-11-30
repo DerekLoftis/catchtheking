@@ -1,0 +1,667 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//VIMS CCRM//Connecticut Tidal Flooding Calendar 2027//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:2027 high tides (CT) - Clinton Harbor
+X-WR-TIMEZONE:America/New_York
+REFRESH-INTERVAL;VALUE=DURATION:P7D
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:ctk2027-ct-CLIN-20270121@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270121T084200
+DTEND;TZID=America/New_York:20270121T104200
+SUMMARY:Highest tides of the month near Clinton Harbor (13% chance of flo
+ oding)
+DESCRIPTION:Predicted high tide 5.55 ft MLLW at 9:42 AM at NOAA tide stat
+ ion Clinton Harbor (8463701). Predicted only: no water level sensor here
+ \, so the chance comes from the NOAA gauge at New Haven. Check the Natio
+ nal Weather Service water level forecast for New Haven before you go: ht
+ tps://water.noaa.gov/gauges/nwhc3 . Map flooding with the Sea Level Rise
+  app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ct-CLIN-20270122@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270122T093500
+DTEND;TZID=America/New_York:20270122T113500
+SUMMARY:Highest tides of the month near Clinton Harbor (15% chance of flo
+ oding)
+DESCRIPTION:Predicted high tide 5.58 ft MLLW at 10:35 AM at NOAA tide sta
+ tion Clinton Harbor (8463701). Predicted only: no water level sensor her
+ e\, so the chance comes from the NOAA gauge at New Haven. Check the Nati
+ onal Weather Service water level forecast for New Haven before you go: h
+ ttps://water.noaa.gov/gauges/nwhc3 . Map flooding with the Sea Level Ris
+ e app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ct-CLIN-20270123@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270123T102600
+DTEND;TZID=America/New_York:20270123T122600
+SUMMARY:Highest tides of the month near Clinton Harbor (12% chance of flo
+ oding)
+DESCRIPTION:Predicted high tide 5.51 ft MLLW at 11:26 AM at NOAA tide sta
+ tion Clinton Harbor (8463701). Predicted only: no water level sensor her
+ e\, so the chance comes from the NOAA gauge at New Haven. Check the Nati
+ onal Weather Service water level forecast for New Haven before you go: h
+ ttps://water.noaa.gov/gauges/nwhc3 . Map flooding with the Sea Level Ris
+ e app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ct-CLIN-20270219@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270219T082800
+DTEND;TZID=America/New_York:20270219T102800
+SUMMARY:Highest tides of the month near Clinton Harbor (7% chance of floo
+ ding)
+DESCRIPTION:Predicted high tide 5.36 ft MLLW at 9:28 AM at NOAA tide stat
+ ion Clinton Harbor (8463701). Predicted only: no water level sensor here
+ \, so the chance comes from the NOAA gauge at New Haven. Check the Natio
+ nal Weather Service water level forecast for New Haven before you go: ht
+ tps://water.noaa.gov/gauges/nwhc3 . Map flooding with the Sea Level Rise
+  app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ct-CLIN-20270220@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270220T092000
+DTEND;TZID=America/New_York:20270220T112000
+SUMMARY:Highest tides of the month near Clinton Harbor (8% chance of floo
+ ding)
+DESCRIPTION:Predicted high tide 5.38 ft MLLW at 10:20 AM at NOAA tide sta
+ tion Clinton Harbor (8463701). Predicted only: no water level sensor her
+ e\, so the chance comes from the NOAA gauge at New Haven. Check the Nati
+ onal Weather Service water level forecast for New Haven before you go: h
+ ttps://water.noaa.gov/gauges/nwhc3 . Map flooding with the Sea Level Ris
+ e app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ct-CLIN-20270221@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270221T101000
+DTEND;TZID=America/New_York:20270221T121000
+SUMMARY:Highest tides of the month near Clinton Harbor (9% chance of floo
+ ding)
+DESCRIPTION:Predicted high tide 5.32 ft MLLW at 11:10 AM at NOAA tide sta
+ tion Clinton Harbor (8463701). Predicted only: no water level sensor her
+ e\, so the chance comes from the NOAA gauge at New Haven. Check the Nati
+ onal Weather Service water level forecast for New Haven before you go: h
+ ttps://water.noaa.gov/gauges/nwhc3 . Map flooding with the Sea Level Ris
+ e app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ct-CLIN-20270323@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270322T230900
+DTEND;TZID=America/New_York:20270323T010900
+SUMMARY:Highest tides of the month near Clinton Harbor (13% chance of flo
+ oding)
+DESCRIPTION:Predicted high tide 5.52 ft MLLW at 12:09 AM at NOAA tide sta
+ tion Clinton Harbor (8463701). Predicted only: no water level sensor her
+ e\, so the chance comes from the NOAA gauge at New Haven. Check the Nati
+ onal Weather Service water level forecast for New Haven before you go: h
+ ttps://water.noaa.gov/gauges/nwhc3 . Map flooding with the Sea Level Ris
+ e app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ct-CLIN-20270324@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270323T235400
+DTEND;TZID=America/New_York:20270324T015400
+SUMMARY:Highest tides of the month near Clinton Harbor (10% chance of flo
+ oding)
+DESCRIPTION:Predicted high tide 5.47 ft MLLW at 12:54 AM at NOAA tide sta
+ tion Clinton Harbor (8463701). Predicted only: no water level sensor her
+ e\, so the chance comes from the NOAA gauge at New Haven. Check the Nati
+ onal Weather Service water level forecast for New Haven before you go: h
+ ttps://water.noaa.gov/gauges/nwhc3 . Map flooding with the Sea Level Ris
+ e app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ct-CLIN-20270325@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270325T003800
+DTEND;TZID=America/New_York:20270325T023800
+SUMMARY:Highest tides of the month near Clinton Harbor (7% chance of floo
+ ding)
+DESCRIPTION:Predicted high tide 5.33 ft MLLW at 1:38 AM at NOAA tide stat
+ ion Clinton Harbor (8463701). Predicted only: no water level sensor here
+ \, so the chance comes from the NOAA gauge at New Haven. Check the Natio
+ nal Weather Service water level forecast for New Haven before you go: ht
+ tps://water.noaa.gov/gauges/nwhc3 . Map flooding with the Sea Level Rise
+  app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ct-CLIN-20270418@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270418T211300
+DTEND;TZID=America/New_York:20270418T231300
+SUMMARY:Highest tides of the month near Clinton Harbor (11% chance of flo
+ oding)
+DESCRIPTION:Predicted high tide 5.49 ft MLLW at 10:13 PM at NOAA tide sta
+ tion Clinton Harbor (8463701). Predicted only: no water level sensor her
+ e\, so the chance comes from the NOAA gauge at New Haven. Check the Nati
+ onal Weather Service water level forecast for New Haven before you go: h
+ ttps://water.noaa.gov/gauges/nwhc3 . Map flooding with the Sea Level Ris
+ e app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ct-CLIN-20270419@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270419T215900
+DTEND;TZID=America/New_York:20270419T235900
+SUMMARY:Highest tides of the month near Clinton Harbor (13% chance of flo
+ oding)
+DESCRIPTION:Predicted high tide 5.54 ft MLLW at 10:59 PM at NOAA tide sta
+ tion Clinton Harbor (8463701). Predicted only: no water level sensor her
+ e\, so the chance comes from the NOAA gauge at New Haven. Check the Nati
+ onal Weather Service water level forecast for New Haven before you go: h
+ ttps://water.noaa.gov/gauges/nwhc3 . Map flooding with the Sea Level Ris
+ e app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ct-CLIN-20270420@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270420T224300
+DTEND;TZID=America/New_York:20270421T004300
+SUMMARY:Highest tides of the month near Clinton Harbor (12% chance of flo
+ oding)
+DESCRIPTION:Predicted high tide 5.50 ft MLLW at 11:43 PM at NOAA tide sta
+ tion Clinton Harbor (8463701). Predicted only: no water level sensor her
+ e\, so the chance comes from the NOAA gauge at New Haven. Check the Nati
+ onal Weather Service water level forecast for New Haven before you go: h
+ ttps://water.noaa.gov/gauges/nwhc3 . Map flooding with the Sea Level Ris
+ e app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ct-CLIN-20270507@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270506T230000
+DTEND;TZID=America/New_York:20270507T010000
+SUMMARY:Highest tides of the month near Clinton Harbor (17% chance of flo
+ oding)
+DESCRIPTION:Predicted high tide 5.61 ft MLLW at 12:00 AM at NOAA tide sta
+ tion Clinton Harbor (8463701). Predicted only: no water level sensor her
+ e\, so the chance comes from the NOAA gauge at New Haven. Check the Nati
+ onal Weather Service water level forecast for New Haven before you go: h
+ ttps://water.noaa.gov/gauges/nwhc3 . Map flooding with the Sea Level Ris
+ e app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ct-CLIN-20270508@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270507T234700
+DTEND;TZID=America/New_York:20270508T014700
+SUMMARY:Highest tides of the month near Clinton Harbor (20% chance of flo
+ oding)
+DESCRIPTION:Predicted high tide 5.66 ft MLLW at 12:47 AM at NOAA tide sta
+ tion Clinton Harbor (8463701). Predicted only: no water level sensor her
+ e\, so the chance comes from the NOAA gauge at New Haven. Check the Nati
+ onal Weather Service water level forecast for New Haven before you go: h
+ ttps://water.noaa.gov/gauges/nwhc3 . Map flooding with the Sea Level Ris
+ e app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ct-CLIN-20270509@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270509T003800
+DTEND;TZID=America/New_York:20270509T023800
+SUMMARY:Highest tides of the month near Clinton Harbor (19% chance of flo
+ oding)
+DESCRIPTION:Predicted high tide 5.64 ft MLLW at 1:38 AM at NOAA tide stat
+ ion Clinton Harbor (8463701). Predicted only: no water level sensor here
+ \, so the chance comes from the NOAA gauge at New Haven. Check the Natio
+ nal Weather Service water level forecast for New Haven before you go: ht
+ tps://water.noaa.gov/gauges/nwhc3 . Map flooding with the Sea Level Rise
+  app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ct-CLIN-20270604@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270604T223900
+DTEND;TZID=America/New_York:20270605T003900
+SUMMARY:Amplified tide near Clinton Harbor (31% chance of flooding)
+DESCRIPTION:Predicted high tide 5.80 ft MLLW at 11:39 PM at NOAA tide sta
+ tion Clinton Harbor (8463701). Predicted only: no water level sensor her
+ e\, so the chance comes from the NOAA gauge at New Haven. Check the Nati
+ onal Weather Service water level forecast for New Haven before you go: h
+ ttps://water.noaa.gov/gauges/nwhc3 . Map flooding with the Sea Level Ris
+ e app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ct-CLIN-20270606@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270605T233000
+DTEND;TZID=America/New_York:20270606T013000
+SUMMARY:Amplified tide near Clinton Harbor (35% chance of flooding)
+DESCRIPTION:Predicted high tide 5.84 ft MLLW at 12:30 AM at NOAA tide sta
+ tion Clinton Harbor (8463701). Predicted only: no water level sensor her
+ e\, so the chance comes from the NOAA gauge at New Haven. Check the Nati
+ onal Weather Service water level forecast for New Haven before you go: h
+ ttps://water.noaa.gov/gauges/nwhc3 . Map flooding with the Sea Level Ris
+ e app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ct-CLIN-20270607@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270607T002400
+DTEND;TZID=America/New_York:20270607T022400
+SUMMARY:Amplified tide near Clinton Harbor (29% chance of flooding)
+DESCRIPTION:Predicted high tide 5.78 ft MLLW at 1:24 AM at NOAA tide stat
+ ion Clinton Harbor (8463701). Predicted only: no water level sensor here
+ \, so the chance comes from the NOAA gauge at New Haven. Check the Natio
+ nal Weather Service water level forecast for New Haven before you go: ht
+ tps://water.noaa.gov/gauges/nwhc3 . Map flooding with the Sea Level Rise
+  app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ct-CLIN-20270608@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270608T011800
+DTEND;TZID=America/New_York:20270608T031800
+SUMMARY:Highest tides of the month near Clinton Harbor (18% chance of flo
+ oding)
+DESCRIPTION:Predicted high tide 5.62 ft MLLW at 2:18 AM at NOAA tide stat
+ ion Clinton Harbor (8463701). Predicted only: no water level sensor here
+ \, so the chance comes from the NOAA gauge at New Haven. Check the Natio
+ nal Weather Service water level forecast for New Haven before you go: ht
+ tps://water.noaa.gov/gauges/nwhc3 . Map flooding with the Sea Level Rise
+  app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ct-CLIN-20270702@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270702T213100
+DTEND;TZID=America/New_York:20270702T233100
+SUMMARY:Amplified tide near Clinton Harbor (29% chance of flooding)
+DESCRIPTION:Predicted high tide 5.78 ft MLLW at 10:31 PM at NOAA tide sta
+ tion Clinton Harbor (8463701). Predicted only: no water level sensor her
+ e\, so the chance comes from the NOAA gauge at New Haven. Check the Nati
+ onal Weather Service water level forecast for New Haven before you go: h
+ ttps://water.noaa.gov/gauges/nwhc3 . Map flooding with the Sea Level Ris
+ e app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ct-CLIN-20270703@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270703T222300
+DTEND;TZID=America/New_York:20270704T002300
+SUMMARY:Amplified tide near Clinton Harbor (43% chance of flooding)
+DESCRIPTION:Predicted high tide 5.88 ft MLLW at 11:23 PM at NOAA tide sta
+ tion Clinton Harbor (8463701). Predicted only: no water level sensor her
+ e\, so the chance comes from the NOAA gauge at New Haven. Check the Nati
+ onal Weather Service water level forecast for New Haven before you go: h
+ ttps://water.noaa.gov/gauges/nwhc3 . Map flooding with the Sea Level Ris
+ e app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ct-CLIN-20270705@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270704T231500
+DTEND;TZID=America/New_York:20270705T011500
+SUMMARY:Amplified tide near Clinton Harbor (44% chance of flooding)
+DESCRIPTION:Predicted high tide 5.89 ft MLLW at 12:15 AM at NOAA tide sta
+ tion Clinton Harbor (8463701). Predicted only: no water level sensor her
+ e\, so the chance comes from the NOAA gauge at New Haven. Check the Nati
+ onal Weather Service water level forecast for New Haven before you go: h
+ ttps://water.noaa.gov/gauges/nwhc3 . Map flooding with the Sea Level Ris
+ e app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ct-CLIN-20270706@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270706T000900
+DTEND;TZID=America/New_York:20270706T020900
+SUMMARY:Amplified tide near Clinton Harbor (31% chance of flooding)
+DESCRIPTION:Predicted high tide 5.81 ft MLLW at 1:09 AM at NOAA tide stat
+ ion Clinton Harbor (8463701). Predicted only: no water level sensor here
+ \, so the chance comes from the NOAA gauge at New Haven. Check the Natio
+ nal Weather Service water level forecast for New Haven before you go: ht
+ tps://water.noaa.gov/gauges/nwhc3 . Map flooding with the Sea Level Rise
+  app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ct-CLIN-20270707@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270707T133700
+DTEND;TZID=America/New_York:20270707T153700
+SUMMARY:Highest tides of the month near Clinton Harbor (18% chance of flo
+ oding)
+DESCRIPTION:Predicted high tide 5.56 ft MLLW at 2:37 PM at NOAA tide stat
+ ion Clinton Harbor (8463701). Predicted only: no water level sensor here
+ \, so the chance comes from the NOAA gauge at New Haven. Check the Natio
+ nal Weather Service water level forecast for New Haven before you go: ht
+ tps://water.noaa.gov/gauges/nwhc3 . Map flooding with the Sea Level Rise
+  app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ct-CLIN-20270731@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270731T211400
+DTEND;TZID=America/New_York:20270731T231400
+SUMMARY:Amplified tide near Clinton Harbor (27% chance of flooding)
+DESCRIPTION:Predicted high tide 5.76 ft MLLW at 10:14 PM at NOAA tide sta
+ tion Clinton Harbor (8463701). Predicted only: no water level sensor her
+ e\, so the chance comes from the NOAA gauge at New Haven. Check the Nati
+ onal Weather Service water level forecast for New Haven before you go: h
+ ttps://water.noaa.gov/gauges/nwhc3 . Map flooding with the Sea Level Ris
+ e app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ct-CLIN-20270801@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270801T220800
+DTEND;TZID=America/New_York:20270802T000800
+SUMMARY:Amplified tide near Clinton Harbor (37% chance of flooding)
+DESCRIPTION:Predicted high tide 5.85 ft MLLW at 11:08 PM at NOAA tide sta
+ tion Clinton Harbor (8463701). Predicted only: no water level sensor her
+ e\, so the chance comes from the NOAA gauge at New Haven. Check the Nati
+ onal Weather Service water level forecast for New Haven before you go: h
+ ttps://water.noaa.gov/gauges/nwhc3 . Map flooding with the Sea Level Ris
+ e app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ct-CLIN-20270803@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270802T230000
+DTEND;TZID=America/New_York:20270803T010000
+SUMMARY:Amplified tide near Clinton Harbor (36% chance of flooding)
+DESCRIPTION:Predicted high tide 5.84 ft MLLW at 12:00 AM at NOAA tide sta
+ tion Clinton Harbor (8463701). Predicted only: no water level sensor her
+ e\, so the chance comes from the NOAA gauge at New Haven. Check the Nati
+ onal Weather Service water level forecast for New Haven before you go: h
+ ttps://water.noaa.gov/gauges/nwhc3 . Map flooding with the Sea Level Ris
+ e app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ct-CLIN-20270804@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270804T122200
+DTEND;TZID=America/New_York:20270804T142200
+SUMMARY:Highest tides of the month near Clinton Harbor (26% chance of flo
+ oding)
+DESCRIPTION:Predicted high tide 5.74 ft MLLW at 1:22 PM at NOAA tide stat
+ ion Clinton Harbor (8463701). Predicted only: no water level sensor here
+ \, so the chance comes from the NOAA gauge at New Haven. Check the Natio
+ nal Weather Service water level forecast for New Haven before you go: ht
+ tps://water.noaa.gov/gauges/nwhc3 . Map flooding with the Sea Level Rise
+  app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ct-CLIN-20270805@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270805T131200
+DTEND;TZID=America/New_York:20270805T151200
+SUMMARY:Amplified tide near Clinton Harbor (30% chance of flooding)
+DESCRIPTION:Predicted high tide 5.80 ft MLLW at 2:12 PM at NOAA tide stat
+ ion Clinton Harbor (8463701). Predicted only: no water level sensor here
+ \, so the chance comes from the NOAA gauge at New Haven. Check the Natio
+ nal Weather Service water level forecast for New Haven before you go: ht
+ tps://water.noaa.gov/gauges/nwhc3 . Map flooding with the Sea Level Rise
+  app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ct-CLIN-20270901@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270901T110800
+DTEND;TZID=America/New_York:20270901T130800
+SUMMARY:Amplified tide near Clinton Harbor (38% chance of flooding)
+DESCRIPTION:Predicted high tide 5.85 ft MLLW at 12:08 PM at NOAA tide sta
+ tion Clinton Harbor (8463701). Predicted only: no water level sensor her
+ e\, so the chance comes from the NOAA gauge at New Haven. Check the Nati
+ onal Weather Service water level forecast for New Haven before you go: h
+ ttps://water.noaa.gov/gauges/nwhc3 . Map flooding with the Sea Level Ris
+ e app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ct-CLIN-20270902@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270902T115600
+DTEND;TZID=America/New_York:20270902T135600
+SUMMARY:Amplified tide near Clinton Harbor (46% chance of flooding)
+DESCRIPTION:Predicted high tide 5.92 ft MLLW at 12:56 PM at NOAA tide sta
+ tion Clinton Harbor (8463701). Predicted only: no water level sensor her
+ e\, so the chance comes from the NOAA gauge at New Haven. Check the Nati
+ onal Weather Service water level forecast for New Haven before you go: h
+ ttps://water.noaa.gov/gauges/nwhc3 . Map flooding with the Sea Level Ris
+ e app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ct-CLIN-20270903@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270903T124300
+DTEND;TZID=America/New_York:20270903T144300
+SUMMARY:Amplified tide near Clinton Harbor (39% chance of flooding)
+DESCRIPTION:Predicted high tide 5.86 ft MLLW at 1:43 PM at NOAA tide stat
+ ion Clinton Harbor (8463701). Predicted only: no water level sensor here
+ \, so the chance comes from the NOAA gauge at New Haven. Check the Natio
+ nal Weather Service water level forecast for New Haven before you go: ht
+ tps://water.noaa.gov/gauges/nwhc3 . Map flooding with the Sea Level Rise
+  app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ct-CLIN-20270929@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270929T095600
+DTEND;TZID=America/New_York:20270929T115600
+SUMMARY:Amplified tide near Clinton Harbor (38% chance of flooding)
+DESCRIPTION:Predicted high tide 5.85 ft MLLW at 10:56 AM at NOAA tide sta
+ tion Clinton Harbor (8463701). Predicted only: no water level sensor her
+ e\, so the chance comes from the NOAA gauge at New Haven. Check the Nati
+ onal Weather Service water level forecast for New Haven before you go: h
+ ttps://water.noaa.gov/gauges/nwhc3 . Map flooding with the Sea Level Ris
+ e app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ct-CLIN-20270930@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270930T104300
+DTEND;TZID=America/New_York:20270930T124300
+SUMMARY:Amplified tide near Clinton Harbor (48% chance of flooding)
+DESCRIPTION:Predicted high tide 5.93 ft MLLW at 11:43 AM at NOAA tide sta
+ tion Clinton Harbor (8463701). Predicted only: no water level sensor her
+ e\, so the chance comes from the NOAA gauge at New Haven. Check the Nati
+ onal Weather Service water level forecast for New Haven before you go: h
+ ttps://water.noaa.gov/gauges/nwhc3 . Map flooding with the Sea Level Ris
+ e app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ct-CLIN-20271001@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271001T112900
+DTEND;TZID=America/New_York:20271001T132900
+SUMMARY:Amplified tide near Clinton Harbor (43% chance of flooding)
+DESCRIPTION:Predicted high tide 5.89 ft MLLW at 12:29 PM at NOAA tide sta
+ tion Clinton Harbor (8463701). Predicted only: no water level sensor her
+ e\, so the chance comes from the NOAA gauge at New Haven. Check the Nati
+ onal Weather Service water level forecast for New Haven before you go: h
+ ttps://water.noaa.gov/gauges/nwhc3 . Map flooding with the Sea Level Ris
+ e app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ct-CLIN-20271027@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271027T084500
+DTEND;TZID=America/New_York:20271027T104500
+SUMMARY:Highest tides of the month near Clinton Harbor (23% chance of flo
+ oding)
+DESCRIPTION:Predicted high tide 5.71 ft MLLW at 9:45 AM at NOAA tide stat
+ ion Clinton Harbor (8463701). Predicted only: no water level sensor here
+ \, so the chance comes from the NOAA gauge at New Haven. Check the Natio
+ nal Weather Service water level forecast for New Haven before you go: ht
+ tps://water.noaa.gov/gauges/nwhc3 . Map flooding with the Sea Level Rise
+  app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ct-CLIN-20271028@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271028T093300
+DTEND;TZID=America/New_York:20271028T113300
+SUMMARY:Amplified tide near Clinton Harbor (30% chance of flooding)
+DESCRIPTION:Predicted high tide 5.80 ft MLLW at 10:33 AM at NOAA tide sta
+ tion Clinton Harbor (8463701). Predicted only: no water level sensor her
+ e\, so the chance comes from the NOAA gauge at New Haven. Check the Nati
+ onal Weather Service water level forecast for New Haven before you go: h
+ ttps://water.noaa.gov/gauges/nwhc3 . Map flooding with the Sea Level Ris
+ e app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ct-CLIN-20271029@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271029T101900
+DTEND;TZID=America/New_York:20271029T121900
+SUMMARY:Amplified tide near Clinton Harbor (29% chance of flooding)
+DESCRIPTION:Predicted high tide 5.78 ft MLLW at 11:19 AM at NOAA tide sta
+ tion Clinton Harbor (8463701). Predicted only: no water level sensor her
+ e\, so the chance comes from the NOAA gauge at New Haven. Check the Nati
+ onal Weather Service water level forecast for New Haven before you go: h
+ ttps://water.noaa.gov/gauges/nwhc3 . Map flooding with the Sea Level Ris
+ e app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ct-CLIN-20271124@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271124T063100
+DTEND;TZID=America/New_York:20271124T083100
+SUMMARY:Highest tides of the month near Clinton Harbor (10% chance of flo
+ oding)
+DESCRIPTION:Predicted high tide 5.47 ft MLLW at 7:31 AM at NOAA tide stat
+ ion Clinton Harbor (8463701). Predicted only: no water level sensor here
+ \, so the chance comes from the NOAA gauge at New Haven. Check the Natio
+ nal Weather Service water level forecast for New Haven before you go: ht
+ tps://water.noaa.gov/gauges/nwhc3 . Map flooding with the Sea Level Rise
+  app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ct-CLIN-20271125@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271125T072300
+DTEND;TZID=America/New_York:20271125T092300
+SUMMARY:Highest tides of the month near Clinton Harbor (13% chance of flo
+ oding)
+DESCRIPTION:Predicted high tide 5.52 ft MLLW at 8:23 AM at NOAA tide stat
+ ion Clinton Harbor (8463701). Predicted only: no water level sensor here
+ \, so the chance comes from the NOAA gauge at New Haven. Check the Natio
+ nal Weather Service water level forecast for New Haven before you go: ht
+ tps://water.noaa.gov/gauges/nwhc3 . Map flooding with the Sea Level Rise
+  app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ct-CLIN-20271126@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271126T081100
+DTEND;TZID=America/New_York:20271126T101100
+SUMMARY:Highest tides of the month near Clinton Harbor (12% chance of flo
+ oding)
+DESCRIPTION:Predicted high tide 5.51 ft MLLW at 9:11 AM at NOAA tide stat
+ ion Clinton Harbor (8463701). Predicted only: no water level sensor here
+ \, so the chance comes from the NOAA gauge at New Haven. Check the Natio
+ nal Weather Service water level forecast for New Haven before you go: ht
+ tps://water.noaa.gov/gauges/nwhc3 . Map flooding with the Sea Level Rise
+  app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ct-CLIN-20271213@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271213T091700
+DTEND;TZID=America/New_York:20271213T111700
+SUMMARY:Highest tides of the month near Clinton Harbor (9% chance of floo
+ ding)
+DESCRIPTION:Predicted high tide 5.44 ft MLLW at 10:17 AM at NOAA tide sta
+ tion Clinton Harbor (8463701). Predicted only: no water level sensor her
+ e\, so the chance comes from the NOAA gauge at New Haven. Check the Nati
+ onal Weather Service water level forecast for New Haven before you go: h
+ ttps://water.noaa.gov/gauges/nwhc3 . Map flooding with the Sea Level Ris
+ e app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ct-CLIN-20271214@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271214T100500
+DTEND;TZID=America/New_York:20271214T120500
+SUMMARY:Highest tides of the month near Clinton Harbor (12% chance of flo
+ oding)
+DESCRIPTION:Predicted high tide 5.51 ft MLLW at 11:05 AM at NOAA tide sta
+ tion Clinton Harbor (8463701). Predicted only: no water level sensor her
+ e\, so the chance comes from the NOAA gauge at New Haven. Check the Nati
+ onal Weather Service water level forecast for New Haven before you go: h
+ ttps://water.noaa.gov/gauges/nwhc3 . Map flooding with the Sea Level Ris
+ e app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ct-CLIN-20271215@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271215T105600
+DTEND;TZID=America/New_York:20271215T125600
+SUMMARY:Highest tides of the month near Clinton Harbor (11% chance of flo
+ oding)
+DESCRIPTION:Predicted high tide 5.49 ft MLLW at 11:56 AM at NOAA tide sta
+ tion Clinton Harbor (8463701). Predicted only: no water level sensor her
+ e\, so the chance comes from the NOAA gauge at New Haven. Check the Nati
+ onal Weather Service water level forecast for New Haven before you go: h
+ ttps://water.noaa.gov/gauges/nwhc3 . Map flooding with the Sea Level Ris
+ e app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

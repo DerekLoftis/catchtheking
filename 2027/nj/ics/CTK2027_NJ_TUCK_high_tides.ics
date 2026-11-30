@@ -1,0 +1,740 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//VIMS CCRM//New Jersey Tidal Flooding Calendar 2027//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:2027 high tides (NJ) - Tuckerton
+X-WR-TIMEZONE:America/New_York
+REFRESH-INTERVAL;VALUE=DURATION:P7D
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:ctk2027-nj-TUCK-20270121@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270121T070600
+DTEND;TZID=America/New_York:20270121T090600
+SUMMARY:Highest tides of the month near Tuckerton (14% chance of flooding)
+DESCRIPTION:Predicted high tide 2.53 ft MLLW at 8:06 AM at NOAA tide stat
+ ion Tuckerton (8534080). Predicted only: no water level sensor here\, so
+  the chance comes from the NOAA gauge at Atlantic City. Check the Nation
+ al Weather Service water level forecast for Atlantic City before you go:
+  https://water.noaa.gov/gauges/acyn4 . Map flooding with the Sea Level R
+ ise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-TUCK-20270122@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270122T075900
+DTEND;TZID=America/New_York:20270122T095900
+SUMMARY:Highest tides of the month near Tuckerton (20% chance of flooding)
+DESCRIPTION:Predicted high tide 2.60 ft MLLW at 8:59 AM at NOAA tide stat
+ ion Tuckerton (8534080). Predicted only: no water level sensor here\, so
+  the chance comes from the NOAA gauge at Atlantic City. Check the Nation
+ al Weather Service water level forecast for Atlantic City before you go:
+  https://water.noaa.gov/gauges/acyn4 . Map flooding with the Sea Level R
+ ise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-TUCK-20270123@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270123T084900
+DTEND;TZID=America/New_York:20270123T104900
+SUMMARY:Highest tides of the month near Tuckerton (20% chance of flooding)
+DESCRIPTION:Predicted high tide 2.60 ft MLLW at 9:49 AM at NOAA tide stat
+ ion Tuckerton (8534080). Predicted only: no water level sensor here\, so
+  the chance comes from the NOAA gauge at Atlantic City. Check the Nation
+ al Weather Service water level forecast for Atlantic City before you go:
+  https://water.noaa.gov/gauges/acyn4 . Map flooding with the Sea Level R
+ ise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-TUCK-20270220@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270220T074300
+DTEND;TZID=America/New_York:20270220T094300
+SUMMARY:Highest tides of the month near Tuckerton (13% chance of flooding)
+DESCRIPTION:Predicted high tide 2.51 ft MLLW at 8:43 AM at NOAA tide stat
+ ion Tuckerton (8534080). Predicted only: no water level sensor here\, so
+  the chance comes from the NOAA gauge at Atlantic City. Check the Nation
+ al Weather Service water level forecast for Atlantic City before you go:
+  https://water.noaa.gov/gauges/acyn4 . Map flooding with the Sea Level R
+ ise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-TUCK-20270221@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270221T083100
+DTEND;TZID=America/New_York:20270221T103100
+SUMMARY:Highest tides of the month near Tuckerton (13% chance of flooding)
+DESCRIPTION:Predicted high tide 2.51 ft MLLW at 9:31 AM at NOAA tide stat
+ ion Tuckerton (8534080). Predicted only: no water level sensor here\, so
+  the chance comes from the NOAA gauge at Atlantic City. Check the Nation
+ al Weather Service water level forecast for Atlantic City before you go:
+  https://water.noaa.gov/gauges/acyn4 . Map flooding with the Sea Level R
+ ise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-TUCK-20270222@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270222T091800
+DTEND;TZID=America/New_York:20270222T111800
+SUMMARY:Highest tides of the month near Tuckerton (9% chance of flooding)
+DESCRIPTION:Predicted high tide 2.44 ft MLLW at 10:18 AM at NOAA tide sta
+ tion Tuckerton (8534080). Predicted only: no water level sensor here\, s
+ o the chance comes from the NOAA gauge at Atlantic City. Check the Natio
+ nal Weather Service water level forecast for Atlantic City before you go
+ : https://water.noaa.gov/gauges/acyn4 . Map flooding with the Sea Level 
+ Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-TUCK-20270321@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270321T082400
+DTEND;TZID=America/New_York:20270321T102400
+SUMMARY:Highest tides of the month near Tuckerton (12% chance of flooding)
+DESCRIPTION:Predicted high tide 2.42 ft MLLW at 9:24 AM at NOAA tide stat
+ ion Tuckerton (8534080). Predicted only: no water level sensor here\, so
+  the chance comes from the NOAA gauge at Atlantic City. Check the Nation
+ al Weather Service water level forecast for Atlantic City before you go:
+  https://water.noaa.gov/gauges/acyn4 . Map flooding with the Sea Level R
+ ise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-TUCK-20270322@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270322T091000
+DTEND;TZID=America/New_York:20270322T111000
+SUMMARY:Highest tides of the month near Tuckerton (15% chance of flooding)
+DESCRIPTION:Predicted high tide 2.41 ft MLLW at 10:10 AM at NOAA tide sta
+ tion Tuckerton (8534080). Predicted only: no water level sensor here\, s
+ o the chance comes from the NOAA gauge at Atlantic City. Check the Natio
+ nal Weather Service water level forecast for Atlantic City before you go
+ : https://water.noaa.gov/gauges/acyn4 . Map flooding with the Sea Level 
+ Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-TUCK-20270323@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270323T222000
+DTEND;TZID=America/New_York:20270324T002000
+SUMMARY:Highest tides of the month near Tuckerton (14% chance of flooding)
+DESCRIPTION:Predicted high tide 2.52 ft MLLW at 11:20 PM at NOAA tide sta
+ tion Tuckerton (8534080). Predicted only: no water level sensor here\, s
+ o the chance comes from the NOAA gauge at Atlantic City. Check the Natio
+ nal Weather Service water level forecast for Atlantic City before you go
+ : https://water.noaa.gov/gauges/acyn4 . Map flooding with the Sea Level 
+ Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-TUCK-20270419@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270419T202800
+DTEND;TZID=America/New_York:20270419T222800
+SUMMARY:Highest tides of the month near Tuckerton (20% chance of flooding)
+DESCRIPTION:Predicted high tide 2.60 ft MLLW at 9:28 PM at NOAA tide stat
+ ion Tuckerton (8534080). Predicted only: no water level sensor here\, so
+  the chance comes from the NOAA gauge at Atlantic City. Check the Nation
+ al Weather Service water level forecast for Atlantic City before you go:
+  https://water.noaa.gov/gauges/acyn4 . Map flooding with the Sea Level R
+ ise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-TUCK-20270420@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270420T211000
+DTEND;TZID=America/New_York:20270420T231000
+SUMMARY:Highest tides of the month near Tuckerton (23% chance of flooding)
+DESCRIPTION:Predicted high tide 2.62 ft MLLW at 10:10 PM at NOAA tide sta
+ tion Tuckerton (8534080). Predicted only: no water level sensor here\, s
+ o the chance comes from the NOAA gauge at Atlantic City. Check the Natio
+ nal Weather Service water level forecast for Atlantic City before you go
+ : https://water.noaa.gov/gauges/acyn4 . Map flooding with the Sea Level 
+ Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-TUCK-20270421@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270421T215100
+DTEND;TZID=America/New_York:20270421T235100
+SUMMARY:Highest tides of the month near Tuckerton (17% chance of flooding)
+DESCRIPTION:Predicted high tide 2.58 ft MLLW at 10:51 PM at NOAA tide sta
+ tion Tuckerton (8534080). Predicted only: no water level sensor here\, s
+ o the chance comes from the NOAA gauge at Atlantic City. Check the Natio
+ nal Weather Service water level forecast for Atlantic City before you go
+ : https://water.noaa.gov/gauges/acyn4 . Map flooding with the Sea Level 
+ Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-TUCK-20270506@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270506T211600
+DTEND;TZID=America/New_York:20270506T231600
+SUMMARY:Amplified tide near Tuckerton (27% chance of flooding)
+DESCRIPTION:Predicted high tide 2.67 ft MLLW at 10:16 PM at NOAA tide sta
+ tion Tuckerton (8534080). Predicted only: no water level sensor here\, s
+ o the chance comes from the NOAA gauge at Atlantic City. Check the Natio
+ nal Weather Service water level forecast for Atlantic City before you go
+ : https://water.noaa.gov/gauges/acyn4 . Map flooding with the Sea Level 
+ Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-TUCK-20270507@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270507T220100
+DTEND;TZID=America/New_York:20270508T000100
+SUMMARY:Amplified tide near Tuckerton (30% chance of flooding)
+DESCRIPTION:Predicted high tide 2.69 ft MLLW at 11:01 PM at NOAA tide sta
+ tion Tuckerton (8534080). Predicted only: no water level sensor here\, s
+ o the chance comes from the NOAA gauge at Atlantic City. Check the Natio
+ nal Weather Service water level forecast for Atlantic City before you go
+ : https://water.noaa.gov/gauges/acyn4 . Map flooding with the Sea Level 
+ Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-TUCK-20270508@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270508T225000
+DTEND;TZID=America/New_York:20270509T005000
+SUMMARY:Amplified tide near Tuckerton (25% chance of flooding)
+DESCRIPTION:Predicted high tide 2.65 ft MLLW at 11:50 PM at NOAA tide sta
+ tion Tuckerton (8534080). Predicted only: no water level sensor here\, s
+ o the chance comes from the NOAA gauge at Atlantic City. Check the Natio
+ nal Weather Service water level forecast for Atlantic City before you go
+ : https://water.noaa.gov/gauges/acyn4 . Map flooding with the Sea Level 
+ Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-TUCK-20270603@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270603T200900
+DTEND;TZID=America/New_York:20270603T220900
+SUMMARY:Amplified tide near Tuckerton (33% chance of flooding)
+DESCRIPTION:Predicted high tide 2.70 ft MLLW at 9:09 PM at NOAA tide stat
+ ion Tuckerton (8534080). Predicted only: no water level sensor here\, so
+  the chance comes from the NOAA gauge at Atlantic City. Check the Nation
+ al Weather Service water level forecast for Atlantic City before you go:
+  https://water.noaa.gov/gauges/acyn4 . Map flooding with the Sea Level R
+ ise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-TUCK-20270604@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270604T205700
+DTEND;TZID=America/New_York:20270604T225700
+SUMMARY:Amplified tide near Tuckerton (47% chance of flooding)
+DESCRIPTION:Predicted high tide 2.78 ft MLLW at 9:57 PM at NOAA tide stat
+ ion Tuckerton (8534080). Predicted only: no water level sensor here\, so
+  the chance comes from the NOAA gauge at Atlantic City. Check the Nation
+ al Weather Service water level forecast for Atlantic City before you go:
+  https://water.noaa.gov/gauges/acyn4 . Map flooding with the Sea Level R
+ ise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-TUCK-20270605@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270605T214700
+DTEND;TZID=America/New_York:20270605T234700
+SUMMARY:King tide near Tuckerton (52% chance of flooding)
+DESCRIPTION:Predicted high tide 2.80 ft MLLW at 10:47 PM at NOAA tide sta
+ tion Tuckerton (8534080). Predicted only: no water level sensor here\, s
+ o the chance comes from the NOAA gauge at Atlantic City. Check the Natio
+ nal Weather Service water level forecast for Atlantic City before you go
+ : https://water.noaa.gov/gauges/acyn4 . Map flooding with the Sea Level 
+ Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-TUCK-20270606@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270606T224100
+DTEND;TZID=America/New_York:20270607T004100
+SUMMARY:Amplified tide near Tuckerton (43% chance of flooding)
+DESCRIPTION:Predicted high tide 2.76 ft MLLW at 11:41 PM at NOAA tide sta
+ tion Tuckerton (8534080). Predicted only: no water level sensor here\, s
+ o the chance comes from the NOAA gauge at Atlantic City. Check the Natio
+ nal Weather Service water level forecast for Atlantic City before you go
+ : https://water.noaa.gov/gauges/acyn4 . Map flooding with the Sea Level 
+ Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-TUCK-20270608@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270607T233700
+DTEND;TZID=America/New_York:20270608T013700
+SUMMARY:Amplified tide near Tuckerton (29% chance of flooding)
+DESCRIPTION:Predicted high tide 2.68 ft MLLW at 12:37 AM at NOAA tide sta
+ tion Tuckerton (8534080). Predicted only: no water level sensor here\, s
+ o the chance comes from the NOAA gauge at Atlantic City. Check the Natio
+ nal Weather Service water level forecast for Atlantic City before you go
+ : https://water.noaa.gov/gauges/acyn4 . Map flooding with the Sea Level 
+ Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-TUCK-20270702@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270702T195000
+DTEND;TZID=America/New_York:20270702T215000
+SUMMARY:Amplified tide near Tuckerton (37% chance of flooding)
+DESCRIPTION:Predicted high tide 2.73 ft MLLW at 8:50 PM at NOAA tide stat
+ ion Tuckerton (8534080). Predicted only: no water level sensor here\, so
+  the chance comes from the NOAA gauge at Atlantic City. Check the Nation
+ al Weather Service water level forecast for Atlantic City before you go:
+  https://water.noaa.gov/gauges/acyn4 . Map flooding with the Sea Level R
+ ise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-TUCK-20270703@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270703T204300
+DTEND;TZID=America/New_York:20270703T224300
+SUMMARY:King tide near Tuckerton (55% chance of flooding)
+DESCRIPTION:Predicted high tide 2.83 ft MLLW at 9:43 PM at NOAA tide stat
+ ion Tuckerton (8534080). Predicted only: no water level sensor here\, so
+  the chance comes from the NOAA gauge at Atlantic City. Check the Nation
+ al Weather Service water level forecast for Atlantic City before you go:
+  https://water.noaa.gov/gauges/acyn4 . Map flooding with the Sea Level R
+ ise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-TUCK-20270704@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270704T213500
+DTEND;TZID=America/New_York:20270704T233500
+SUMMARY:King tide near Tuckerton (62% chance of flooding)
+DESCRIPTION:Predicted high tide 2.86 ft MLLW at 10:35 PM at NOAA tide sta
+ tion Tuckerton (8534080). Predicted only: no water level sensor here\, s
+ o the chance comes from the NOAA gauge at Atlantic City. Check the Natio
+ nal Weather Service water level forecast for Atlantic City before you go
+ : https://water.noaa.gov/gauges/acyn4 . Map flooding with the Sea Level 
+ Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-TUCK-20270705@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270705T222800
+DTEND;TZID=America/New_York:20270706T002800
+SUMMARY:King tide near Tuckerton (54% chance of flooding)
+DESCRIPTION:Predicted high tide 2.82 ft MLLW at 11:28 PM at NOAA tide sta
+ tion Tuckerton (8534080). Predicted only: no water level sensor here\, s
+ o the chance comes from the NOAA gauge at Atlantic City. Check the Natio
+ nal Weather Service water level forecast for Atlantic City before you go
+ : https://water.noaa.gov/gauges/acyn4 . Map flooding with the Sea Level 
+ Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-TUCK-20270707@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270706T232300
+DTEND;TZID=America/New_York:20270707T012300
+SUMMARY:Amplified tide near Tuckerton (35% chance of flooding)
+DESCRIPTION:Predicted high tide 2.73 ft MLLW at 12:23 AM at NOAA tide sta
+ tion Tuckerton (8534080). Predicted only: no water level sensor here\, s
+ o the chance comes from the NOAA gauge at Atlantic City. Check the Natio
+ nal Weather Service water level forecast for Atlantic City before you go
+ : https://water.noaa.gov/gauges/acyn4 . Map flooding with the Sea Level 
+ Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-TUCK-20270731@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270731T193400
+DTEND;TZID=America/New_York:20270731T213400
+SUMMARY:Amplified tide near Tuckerton (36% chance of flooding)
+DESCRIPTION:Predicted high tide 2.73 ft MLLW at 8:34 PM at NOAA tide stat
+ ion Tuckerton (8534080). Predicted only: no water level sensor here\, so
+  the chance comes from the NOAA gauge at Atlantic City. Check the Nation
+ al Weather Service water level forecast for Atlantic City before you go:
+  https://water.noaa.gov/gauges/acyn4 . Map flooding with the Sea Level R
+ ise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-TUCK-20270801@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270801T202900
+DTEND;TZID=America/New_York:20270801T222900
+SUMMARY:King tide near Tuckerton (55% chance of flooding)
+DESCRIPTION:Predicted high tide 2.83 ft MLLW at 9:29 PM at NOAA tide stat
+ ion Tuckerton (8534080). Predicted only: no water level sensor here\, so
+  the chance comes from the NOAA gauge at Atlantic City. Check the Nation
+ al Weather Service water level forecast for Atlantic City before you go:
+  https://water.noaa.gov/gauges/acyn4 . Map flooding with the Sea Level R
+ ise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-TUCK-20270802@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270802T212000
+DTEND;TZID=America/New_York:20270802T232000
+SUMMARY:King tide near Tuckerton (63% chance of flooding)
+DESCRIPTION:Predicted high tide 2.86 ft MLLW at 10:20 PM at NOAA tide sta
+ tion Tuckerton (8534080). Predicted only: no water level sensor here\, s
+ o the chance comes from the NOAA gauge at Atlantic City. Check the Natio
+ nal Weather Service water level forecast for Atlantic City before you go
+ : https://water.noaa.gov/gauges/acyn4 . Map flooding with the Sea Level 
+ Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-TUCK-20270803@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270803T221100
+DTEND;TZID=America/New_York:20270804T001100
+SUMMARY:King tide near Tuckerton (54% chance of flooding)
+DESCRIPTION:Predicted high tide 2.82 ft MLLW at 11:11 PM at NOAA tide sta
+ tion Tuckerton (8534080). Predicted only: no water level sensor here\, s
+ o the chance comes from the NOAA gauge at Atlantic City. Check the Natio
+ nal Weather Service water level forecast for Atlantic City before you go
+ : https://water.noaa.gov/gauges/acyn4 . Map flooding with the Sea Level 
+ Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-TUCK-20270805@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270805T114100
+DTEND;TZID=America/New_York:20270805T134100
+SUMMARY:Amplified tide near Tuckerton (33% chance of flooding)
+DESCRIPTION:Predicted high tide 2.60 ft MLLW at 12:41 PM at NOAA tide sta
+ tion Tuckerton (8534080). Predicted only: no water level sensor here\, s
+ o the chance comes from the NOAA gauge at Atlantic City. Check the Natio
+ nal Weather Service water level forecast for Atlantic City before you go
+ : https://water.noaa.gov/gauges/acyn4 . Map flooding with the Sea Level 
+ Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-TUCK-20270829@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270829T191900
+DTEND;TZID=America/New_York:20270829T211900
+SUMMARY:Amplified tide near Tuckerton (31% chance of flooding)
+DESCRIPTION:Predicted high tide 2.69 ft MLLW at 8:19 PM at NOAA tide stat
+ ion Tuckerton (8534080). Predicted only: no water level sensor here\, so
+  the chance comes from the NOAA gauge at Atlantic City. Check the Nation
+ al Weather Service water level forecast for Atlantic City before you go:
+  https://water.noaa.gov/gauges/acyn4 . Map flooding with the Sea Level R
+ ise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-TUCK-20270830@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270830T201200
+DTEND;TZID=America/New_York:20270830T221200
+SUMMARY:Amplified tide near Tuckerton (47% chance of flooding)
+DESCRIPTION:Predicted high tide 2.78 ft MLLW at 9:12 PM at NOAA tide stat
+ ion Tuckerton (8534080). Predicted only: no water level sensor here\, so
+  the chance comes from the NOAA gauge at Atlantic City. Check the Nation
+ al Weather Service water level forecast for Atlantic City before you go:
+  https://water.noaa.gov/gauges/acyn4 . Map flooding with the Sea Level R
+ ise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-TUCK-20270831@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270831T210200
+DTEND;TZID=America/New_York:20270831T230200
+SUMMARY:King tide near Tuckerton (52% chance of flooding)
+DESCRIPTION:Predicted high tide 2.81 ft MLLW at 10:02 PM at NOAA tide sta
+ tion Tuckerton (8534080). Predicted only: no water level sensor here\, s
+ o the chance comes from the NOAA gauge at Atlantic City. Check the Natio
+ nal Weather Service water level forecast for Atlantic City before you go
+ : https://water.noaa.gov/gauges/acyn4 . Map flooding with the Sea Level 
+ Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-TUCK-20270901@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270901T093400
+DTEND;TZID=America/New_York:20270901T113400
+SUMMARY:Amplified tide near Tuckerton (41% chance of flooding)
+DESCRIPTION:Predicted high tide 2.72 ft MLLW at 10:34 AM at NOAA tide sta
+ tion Tuckerton (8534080). Predicted only: no water level sensor here\, s
+ o the chance comes from the NOAA gauge at Atlantic City. Check the Natio
+ nal Weather Service water level forecast for Atlantic City before you go
+ : https://water.noaa.gov/gauges/acyn4 . Map flooding with the Sea Level 
+ Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-TUCK-20270902@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270902T102300
+DTEND;TZID=America/New_York:20270902T122300
+SUMMARY:Amplified tide near Tuckerton (41% chance of flooding)
+DESCRIPTION:Predicted high tide 2.76 ft MLLW at 11:23 AM at NOAA tide sta
+ tion Tuckerton (8534080). Predicted only: no water level sensor here\, s
+ o the chance comes from the NOAA gauge at Atlantic City. Check the Natio
+ nal Weather Service water level forecast for Atlantic City before you go
+ : https://water.noaa.gov/gauges/acyn4 . Map flooding with the Sea Level 
+ Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-TUCK-20270903@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270903T111200
+DTEND;TZID=America/New_York:20270903T131200
+SUMMARY:Amplified tide near Tuckerton (34% chance of flooding)
+DESCRIPTION:Predicted high tide 2.72 ft MLLW at 12:12 PM at NOAA tide sta
+ tion Tuckerton (8534080). Predicted only: no water level sensor here\, s
+ o the chance comes from the NOAA gauge at Atlantic City. Check the Natio
+ nal Weather Service water level forecast for Atlantic City before you go
+ : https://water.noaa.gov/gauges/acyn4 . Map flooding with the Sea Level 
+ Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-TUCK-20270928@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270928T073500
+DTEND;TZID=America/New_York:20270928T093500
+SUMMARY:Amplified tide near Tuckerton (25% chance of flooding)
+DESCRIPTION:Predicted high tide 2.60 ft MLLW at 8:35 AM at NOAA tide stat
+ ion Tuckerton (8534080). Predicted only: no water level sensor here\, so
+  the chance comes from the NOAA gauge at Atlantic City. Check the Nation
+ al Weather Service water level forecast for Atlantic City before you go:
+  https://water.noaa.gov/gauges/acyn4 . Map flooding with the Sea Level R
+ ise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-TUCK-20270929@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270929T082400
+DTEND;TZID=America/New_York:20270929T102400
+SUMMARY:Amplified tide near Tuckerton (40% chance of flooding)
+DESCRIPTION:Predicted high tide 2.75 ft MLLW at 9:24 AM at NOAA tide stat
+ ion Tuckerton (8534080). Predicted only: no water level sensor here\, so
+  the chance comes from the NOAA gauge at Atlantic City. Check the Nation
+ al Weather Service water level forecast for Atlantic City before you go:
+  https://water.noaa.gov/gauges/acyn4 . Map flooding with the Sea Level R
+ ise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-TUCK-20270930@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270930T091000
+DTEND;TZID=America/New_York:20270930T111000
+SUMMARY:King tide near Tuckerton (56% chance of flooding)
+DESCRIPTION:Predicted high tide 2.83 ft MLLW at 10:10 AM at NOAA tide sta
+ tion Tuckerton (8534080). Predicted only: no water level sensor here\, s
+ o the chance comes from the NOAA gauge at Atlantic City. Check the Natio
+ nal Weather Service water level forecast for Atlantic City before you go
+ : https://water.noaa.gov/gauges/acyn4 . Map flooding with the Sea Level 
+ Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-TUCK-20271001@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271001T095600
+DTEND;TZID=America/New_York:20271001T115600
+SUMMARY:King tide near Tuckerton (55% chance of flooding)
+DESCRIPTION:Predicted high tide 2.83 ft MLLW at 10:56 AM at NOAA tide sta
+ tion Tuckerton (8534080). Predicted only: no water level sensor here\, s
+ o the chance comes from the NOAA gauge at Atlantic City. Check the Natio
+ nal Weather Service water level forecast for Atlantic City before you go
+ : https://water.noaa.gov/gauges/acyn4 . Map flooding with the Sea Level 
+ Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-TUCK-20271002@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271002T104100
+DTEND;TZID=America/New_York:20271002T124100
+SUMMARY:Amplified tide near Tuckerton (40% chance of flooding)
+DESCRIPTION:Predicted high tide 2.75 ft MLLW at 11:41 AM at NOAA tide sta
+ tion Tuckerton (8534080). Predicted only: no water level sensor here\, s
+ o the chance comes from the NOAA gauge at Atlantic City. Check the Natio
+ nal Weather Service water level forecast for Atlantic City before you go
+ : https://water.noaa.gov/gauges/acyn4 . Map flooding with the Sea Level 
+ Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-TUCK-20271028@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271028T080200
+DTEND;TZID=America/New_York:20271028T100200
+SUMMARY:Amplified tide near Tuckerton (40% chance of flooding)
+DESCRIPTION:Predicted high tide 2.75 ft MLLW at 9:02 AM at NOAA tide stat
+ ion Tuckerton (8534080). Predicted only: no water level sensor here\, so
+  the chance comes from the NOAA gauge at Atlantic City. Check the Nation
+ al Weather Service water level forecast for Atlantic City before you go:
+  https://water.noaa.gov/gauges/acyn4 . Map flooding with the Sea Level R
+ ise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-TUCK-20271029@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271029T084700
+DTEND;TZID=America/New_York:20271029T104700
+SUMMARY:Amplified tide near Tuckerton (48% chance of flooding)
+DESCRIPTION:Predicted high tide 2.79 ft MLLW at 9:47 AM at NOAA tide stat
+ ion Tuckerton (8534080). Predicted only: no water level sensor here\, so
+  the chance comes from the NOAA gauge at Atlantic City. Check the Nation
+ al Weather Service water level forecast for Atlantic City before you go:
+  https://water.noaa.gov/gauges/acyn4 . Map flooding with the Sea Level R
+ ise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-TUCK-20271030@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271030T093000
+DTEND;TZID=America/New_York:20271030T113000
+SUMMARY:Amplified tide near Tuckerton (41% chance of flooding)
+DESCRIPTION:Predicted high tide 2.75 ft MLLW at 10:30 AM at NOAA tide sta
+ tion Tuckerton (8534080). Predicted only: no water level sensor here\, s
+ o the chance comes from the NOAA gauge at Atlantic City. Check the Natio
+ nal Weather Service water level forecast for Atlantic City before you go
+ : https://water.noaa.gov/gauges/acyn4 . Map flooding with the Sea Level 
+ Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-TUCK-20271031@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271031T101300
+DTEND;TZID=America/New_York:20271031T121300
+SUMMARY:Amplified tide near Tuckerton (27% chance of flooding)
+DESCRIPTION:Predicted high tide 2.66 ft MLLW at 11:13 AM at NOAA tide sta
+ tion Tuckerton (8534080). Predicted only: no water level sensor here\, s
+ o the chance comes from the NOAA gauge at Atlantic City. Check the Natio
+ nal Weather Service water level forecast for Atlantic City before you go
+ : https://water.noaa.gov/gauges/acyn4 . Map flooding with the Sea Level 
+ Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-TUCK-20271114@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271114T075500
+DTEND;TZID=America/New_York:20271114T095500
+SUMMARY:Highest tides of the month near Tuckerton (19% chance of flooding)
+DESCRIPTION:Predicted high tide 2.60 ft MLLW at 8:55 AM at NOAA tide stat
+ ion Tuckerton (8534080). Predicted only: no water level sensor here\, so
+  the chance comes from the NOAA gauge at Atlantic City. Check the Nation
+ al Weather Service water level forecast for Atlantic City before you go:
+  https://water.noaa.gov/gauges/acyn4 . Map flooding with the Sea Level R
+ ise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-TUCK-20271115@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271115T083600
+DTEND;TZID=America/New_York:20271115T103600
+SUMMARY:Highest tides of the month near Tuckerton (23% chance of flooding)
+DESCRIPTION:Predicted high tide 2.63 ft MLLW at 9:36 AM at NOAA tide stat
+ ion Tuckerton (8534080). Predicted only: no water level sensor here\, so
+  the chance comes from the NOAA gauge at Atlantic City. Check the Nation
+ al Weather Service water level forecast for Atlantic City before you go:
+  https://water.noaa.gov/gauges/acyn4 . Map flooding with the Sea Level R
+ ise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-TUCK-20271116@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271116T092100
+DTEND;TZID=America/New_York:20271116T112100
+SUMMARY:Highest tides of the month near Tuckerton (21% chance of flooding)
+DESCRIPTION:Predicted high tide 2.61 ft MLLW at 10:21 AM at NOAA tide sta
+ tion Tuckerton (8534080). Predicted only: no water level sensor here\, s
+ o the chance comes from the NOAA gauge at Atlantic City. Check the Natio
+ nal Weather Service water level forecast for Atlantic City before you go
+ : https://water.noaa.gov/gauges/acyn4 . Map flooding with the Sea Level 
+ Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-TUCK-20271213@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271213T073600
+DTEND;TZID=America/New_York:20271213T093600
+SUMMARY:Highest tides of the month near Tuckerton (16% chance of flooding)
+DESCRIPTION:Predicted high tide 2.56 ft MLLW at 8:36 AM at NOAA tide stat
+ ion Tuckerton (8534080). Predicted only: no water level sensor here\, so
+  the chance comes from the NOAA gauge at Atlantic City. Check the Nation
+ al Weather Service water level forecast for Atlantic City before you go:
+  https://water.noaa.gov/gauges/acyn4 . Map flooding with the Sea Level R
+ ise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-TUCK-20271214@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271214T082300
+DTEND;TZID=America/New_York:20271214T102300
+SUMMARY:Highest tides of the month near Tuckerton (21% chance of flooding)
+DESCRIPTION:Predicted high tide 2.61 ft MLLW at 9:23 AM at NOAA tide stat
+ ion Tuckerton (8534080). Predicted only: no water level sensor here\, so
+  the chance comes from the NOAA gauge at Atlantic City. Check the Nation
+ al Weather Service water level forecast for Atlantic City before you go:
+  https://water.noaa.gov/gauges/acyn4 . Map flooding with the Sea Level R
+ ise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-TUCK-20271215@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271215T091200
+DTEND;TZID=America/New_York:20271215T111200
+SUMMARY:Highest tides of the month near Tuckerton (20% chance of flooding)
+DESCRIPTION:Predicted high tide 2.60 ft MLLW at 10:12 AM at NOAA tide sta
+ tion Tuckerton (8534080). Predicted only: no water level sensor here\, s
+ o the chance comes from the NOAA gauge at Atlantic City. Check the Natio
+ nal Weather Service water level forecast for Atlantic City before you go
+ : https://water.noaa.gov/gauges/acyn4 . Map flooding with the Sea Level 
+ Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

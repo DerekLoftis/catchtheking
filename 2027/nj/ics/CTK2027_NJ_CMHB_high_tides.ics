@@ -1,0 +1,785 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//VIMS CCRM//New Jersey Tidal Flooding Calendar 2027//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:2027 high tides (NJ) - Cape May Harbor
+X-WR-TIMEZONE:America/New_York
+REFRESH-INTERVAL;VALUE=DURATION:P7D
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:ctk2027-nj-CMHB-20270121@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270121T053400
+DTEND;TZID=America/New_York:20270121T073400
+SUMMARY:Highest tides of the month near Cape May Harbor (11% chance of fl
+ ooding)
+DESCRIPTION:Predicted high tide 5.51 ft MLLW at 6:34 AM at NOAA tide stat
+ ion Cape May Harbor (8535901). Predicted only: no water level sensor her
+ e\, so the chance comes from the NOAA gauge at Cape May (ferry terminal)
+ . Check the National Weather Service water level forecast for Cape May (
+ ferry terminal) before you go: https://water.noaa.gov/gauges/cman4 . Map
+  flooding with the Sea Level Rise app for Catch the King: https://www.vi
+ ms.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-CMHB-20270122@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270122T062800
+DTEND;TZID=America/New_York:20270122T082800
+SUMMARY:Highest tides of the month near Cape May Harbor (17% chance of fl
+ ooding)
+DESCRIPTION:Predicted high tide 5.67 ft MLLW at 7:28 AM at NOAA tide stat
+ ion Cape May Harbor (8535901). Predicted only: no water level sensor her
+ e\, so the chance comes from the NOAA gauge at Cape May (ferry terminal)
+ . Check the National Weather Service water level forecast for Cape May (
+ ferry terminal) before you go: https://water.noaa.gov/gauges/cman4 . Map
+  flooding with the Sea Level Rise app for Catch the King: https://www.vi
+ ms.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-CMHB-20270123@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270123T071900
+DTEND;TZID=America/New_York:20270123T091900
+SUMMARY:Highest tides of the month near Cape May Harbor (17% chance of fl
+ ooding)
+DESCRIPTION:Predicted high tide 5.67 ft MLLW at 8:19 AM at NOAA tide stat
+ ion Cape May Harbor (8535901). Predicted only: no water level sensor her
+ e\, so the chance comes from the NOAA gauge at Cape May (ferry terminal)
+ . Check the National Weather Service water level forecast for Cape May (
+ ferry terminal) before you go: https://water.noaa.gov/gauges/cman4 . Map
+  flooding with the Sea Level Rise app for Catch the King: https://www.vi
+ ms.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-CMHB-20270219@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270219T052100
+DTEND;TZID=America/New_York:20270219T072100
+SUMMARY:Highest tides of the month near Cape May Harbor (7% chance of flo
+ oding)
+DESCRIPTION:Predicted high tide 5.30 ft MLLW at 6:21 AM at NOAA tide stat
+ ion Cape May Harbor (8535901). Predicted only: no water level sensor her
+ e\, so the chance comes from the NOAA gauge at Cape May (ferry terminal)
+ . Check the National Weather Service water level forecast for Cape May (
+ ferry terminal) before you go: https://water.noaa.gov/gauges/cman4 . Map
+  flooding with the Sea Level Rise app for Catch the King: https://www.vi
+ ms.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-CMHB-20270220@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270220T061400
+DTEND;TZID=America/New_York:20270220T081400
+SUMMARY:Highest tides of the month near Cape May Harbor (9% chance of flo
+ oding)
+DESCRIPTION:Predicted high tide 5.42 ft MLLW at 7:14 AM at NOAA tide stat
+ ion Cape May Harbor (8535901). Predicted only: no water level sensor her
+ e\, so the chance comes from the NOAA gauge at Cape May (ferry terminal)
+ . Check the National Weather Service water level forecast for Cape May (
+ ferry terminal) before you go: https://water.noaa.gov/gauges/cman4 . Map
+  flooding with the Sea Level Rise app for Catch the King: https://www.vi
+ ms.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-CMHB-20270221@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270221T070200
+DTEND;TZID=America/New_York:20270221T090200
+SUMMARY:Highest tides of the month near Cape May Harbor (9% chance of flo
+ oding)
+DESCRIPTION:Predicted high tide 5.39 ft MLLW at 8:02 AM at NOAA tide stat
+ ion Cape May Harbor (8535901). Predicted only: no water level sensor her
+ e\, so the chance comes from the NOAA gauge at Cape May (ferry terminal)
+ . Check the National Weather Service water level forecast for Cape May (
+ ferry terminal) before you go: https://water.noaa.gov/gauges/cman4 . Map
+  flooding with the Sea Level Rise app for Catch the King: https://www.vi
+ ms.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-CMHB-20270322@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270322T200600
+DTEND;TZID=America/New_York:20270322T220600
+SUMMARY:Highest tides of the month near Cape May Harbor (6% chance of flo
+ oding)
+DESCRIPTION:Predicted high tide 5.29 ft MLLW at 9:06 PM at NOAA tide stat
+ ion Cape May Harbor (8535901). Predicted only: no water level sensor her
+ e\, so the chance comes from the NOAA gauge at Cape May (ferry terminal)
+ . Check the National Weather Service water level forecast for Cape May (
+ ferry terminal) before you go: https://water.noaa.gov/gauges/cman4 . Map
+  flooding with the Sea Level Rise app for Catch the King: https://www.vi
+ ms.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-CMHB-20270323@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270323T204800
+DTEND;TZID=America/New_York:20270323T224800
+SUMMARY:Highest tides of the month near Cape May Harbor (7% chance of flo
+ oding)
+DESCRIPTION:Predicted high tide 5.32 ft MLLW at 9:48 PM at NOAA tide stat
+ ion Cape May Harbor (8535901). Predicted only: no water level sensor her
+ e\, so the chance comes from the NOAA gauge at Cape May (ferry terminal)
+ . Check the National Weather Service water level forecast for Cape May (
+ ferry terminal) before you go: https://water.noaa.gov/gauges/cman4 . Map
+  flooding with the Sea Level Rise app for Catch the King: https://www.vi
+ ms.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-CMHB-20270324@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270324T212900
+DTEND;TZID=America/New_York:20270324T232900
+SUMMARY:Highest tides of the month near Cape May Harbor (5% chance of flo
+ oding)
+DESCRIPTION:Predicted high tide 5.20 ft MLLW at 10:29 PM at NOAA tide sta
+ tion Cape May Harbor (8535901). Predicted only: no water level sensor he
+ re\, so the chance comes from the NOAA gauge at Cape May (ferry terminal
+ ). Check the National Weather Service water level forecast for Cape May 
+ (ferry terminal) before you go: https://water.noaa.gov/gauges/cman4 . Ma
+ p flooding with the Sea Level Rise app for Catch the King: https://www.v
+ ims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-CMHB-20270419@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270419T185700
+DTEND;TZID=America/New_York:20270419T205700
+SUMMARY:Highest tides of the month near Cape May Harbor (9% chance of flo
+ oding)
+DESCRIPTION:Predicted high tide 5.42 ft MLLW at 7:57 PM at NOAA tide stat
+ ion Cape May Harbor (8535901). Predicted only: no water level sensor her
+ e\, so the chance comes from the NOAA gauge at Cape May (ferry terminal)
+ . Check the National Weather Service water level forecast for Cape May (
+ ferry terminal) before you go: https://water.noaa.gov/gauges/cman4 . Map
+  flooding with the Sea Level Rise app for Catch the King: https://www.vi
+ ms.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-CMHB-20270420@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270420T194000
+DTEND;TZID=America/New_York:20270420T214000
+SUMMARY:Highest tides of the month near Cape May Harbor (12% chance of fl
+ ooding)
+DESCRIPTION:Predicted high tide 5.53 ft MLLW at 8:40 PM at NOAA tide stat
+ ion Cape May Harbor (8535901). Predicted only: no water level sensor her
+ e\, so the chance comes from the NOAA gauge at Cape May (ferry terminal)
+ . Check the National Weather Service water level forecast for Cape May (
+ ferry terminal) before you go: https://water.noaa.gov/gauges/cman4 . Map
+  flooding with the Sea Level Rise app for Catch the King: https://www.vi
+ ms.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-CMHB-20270421@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270421T202100
+DTEND;TZID=America/New_York:20270421T222100
+SUMMARY:Highest tides of the month near Cape May Harbor (11% chance of fl
+ ooding)
+DESCRIPTION:Predicted high tide 5.51 ft MLLW at 9:21 PM at NOAA tide stat
+ ion Cape May Harbor (8535901). Predicted only: no water level sensor her
+ e\, so the chance comes from the NOAA gauge at Cape May (ferry terminal)
+ . Check the National Weather Service water level forecast for Cape May (
+ ferry terminal) before you go: https://water.noaa.gov/gauges/cman4 . Map
+  flooding with the Sea Level Rise app for Catch the King: https://www.vi
+ ms.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-CMHB-20270506@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270506T194800
+DTEND;TZID=America/New_York:20270506T214800
+SUMMARY:Highest tides of the month near Cape May Harbor (17% chance of fl
+ ooding)
+DESCRIPTION:Predicted high tide 5.69 ft MLLW at 8:48 PM at NOAA tide stat
+ ion Cape May Harbor (8535901). Predicted only: no water level sensor her
+ e\, so the chance comes from the NOAA gauge at Cape May (ferry terminal)
+ . Check the National Weather Service water level forecast for Cape May (
+ ferry terminal) before you go: https://water.noaa.gov/gauges/cman4 . Map
+  flooding with the Sea Level Rise app for Catch the King: https://www.vi
+ ms.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-CMHB-20270507@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270507T203300
+DTEND;TZID=America/New_York:20270507T223300
+SUMMARY:Highest tides of the month near Cape May Harbor (24% chance of fl
+ ooding)
+DESCRIPTION:Predicted high tide 5.81 ft MLLW at 9:33 PM at NOAA tide stat
+ ion Cape May Harbor (8535901). Predicted only: no water level sensor her
+ e\, so the chance comes from the NOAA gauge at Cape May (ferry terminal)
+ . Check the National Weather Service water level forecast for Cape May (
+ ferry terminal) before you go: https://water.noaa.gov/gauges/cman4 . Map
+  flooding with the Sea Level Rise app for Catch the King: https://www.vi
+ ms.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-CMHB-20270508@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270508T212000
+DTEND;TZID=America/New_York:20270508T232000
+SUMMARY:Highest tides of the month near Cape May Harbor (24% chance of fl
+ ooding)
+DESCRIPTION:Predicted high tide 5.79 ft MLLW at 10:20 PM at NOAA tide sta
+ tion Cape May Harbor (8535901). Predicted only: no water level sensor he
+ re\, so the chance comes from the NOAA gauge at Cape May (ferry terminal
+ ). Check the National Weather Service water level forecast for Cape May 
+ (ferry terminal) before you go: https://water.noaa.gov/gauges/cman4 . Ma
+ p flooding with the Sea Level Rise app for Catch the King: https://www.v
+ ims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-CMHB-20270604@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270604T192800
+DTEND;TZID=America/New_York:20270604T212800
+SUMMARY:Amplified tide near Cape May Harbor (36% chance of flooding)
+DESCRIPTION:Predicted high tide 5.99 ft MLLW at 8:28 PM at NOAA tide stat
+ ion Cape May Harbor (8535901). Predicted only: no water level sensor her
+ e\, so the chance comes from the NOAA gauge at Cape May (ferry terminal)
+ . Check the National Weather Service water level forecast for Cape May (
+ ferry terminal) before you go: https://water.noaa.gov/gauges/cman4 . Map
+  flooding with the Sea Level Rise app for Catch the King: https://www.vi
+ ms.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-CMHB-20270605@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270605T201900
+DTEND;TZID=America/New_York:20270605T221900
+SUMMARY:Amplified tide near Cape May Harbor (46% chance of flooding)
+DESCRIPTION:Predicted high tide 6.11 ft MLLW at 9:19 PM at NOAA tide stat
+ ion Cape May Harbor (8535901). Predicted only: no water level sensor her
+ e\, so the chance comes from the NOAA gauge at Cape May (ferry terminal)
+ . Check the National Weather Service water level forecast for Cape May (
+ ferry terminal) before you go: https://water.noaa.gov/gauges/cman4 . Map
+  flooding with the Sea Level Rise app for Catch the King: https://www.vi
+ ms.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-CMHB-20270606@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270606T211000
+DTEND;TZID=America/New_York:20270606T231000
+SUMMARY:Amplified tide near Cape May Harbor (44% chance of flooding)
+DESCRIPTION:Predicted high tide 6.07 ft MLLW at 10:10 PM at NOAA tide sta
+ tion Cape May Harbor (8535901). Predicted only: no water level sensor he
+ re\, so the chance comes from the NOAA gauge at Cape May (ferry terminal
+ ). Check the National Weather Service water level forecast for Cape May 
+ (ferry terminal) before you go: https://water.noaa.gov/gauges/cman4 . Ma
+ p flooding with the Sea Level Rise app for Catch the King: https://www.v
+ ims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-CMHB-20270607@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270607T220400
+DTEND;TZID=America/New_York:20270608T000400
+SUMMARY:Amplified tide near Cape May Harbor (29% chance of flooding)
+DESCRIPTION:Predicted high tide 5.90 ft MLLW at 11:04 PM at NOAA tide sta
+ tion Cape May Harbor (8535901). Predicted only: no water level sensor he
+ re\, so the chance comes from the NOAA gauge at Cape May (ferry terminal
+ ). Check the National Weather Service water level forecast for Cape May 
+ (ferry terminal) before you go: https://water.noaa.gov/gauges/cman4 . Ma
+ p flooding with the Sea Level Rise app for Catch the King: https://www.v
+ ims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-CMHB-20270702@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270702T181700
+DTEND;TZID=America/New_York:20270702T201700
+SUMMARY:Amplified tide near Cape May Harbor (29% chance of flooding)
+DESCRIPTION:Predicted high tide 5.89 ft MLLW at 7:17 PM at NOAA tide stat
+ ion Cape May Harbor (8535901). Predicted only: no water level sensor her
+ e\, so the chance comes from the NOAA gauge at Cape May (ferry terminal)
+ . Check the National Weather Service water level forecast for Cape May (
+ ferry terminal) before you go: https://water.noaa.gov/gauges/cman4 . Map
+  flooding with the Sea Level Rise app for Catch the King: https://www.vi
+ ms.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-CMHB-20270703@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270703T191300
+DTEND;TZID=America/New_York:20270703T211300
+SUMMARY:Amplified tide near Cape May Harbor (48% chance of flooding)
+DESCRIPTION:Predicted high tide 6.13 ft MLLW at 8:13 PM at NOAA tide stat
+ ion Cape May Harbor (8535901). Predicted only: no water level sensor her
+ e\, so the chance comes from the NOAA gauge at Cape May (ferry terminal)
+ . Check the National Weather Service water level forecast for Cape May (
+ ferry terminal) before you go: https://water.noaa.gov/gauges/cman4 . Map
+  flooding with the Sea Level Rise app for Catch the King: https://www.vi
+ ms.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-CMHB-20270704@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270704T200600
+DTEND;TZID=America/New_York:20270704T220600
+SUMMARY:King tide near Cape May Harbor (58% chance of flooding)
+DESCRIPTION:Predicted high tide 6.24 ft MLLW at 9:06 PM at NOAA tide stat
+ ion Cape May Harbor (8535901). Predicted only: no water level sensor her
+ e\, so the chance comes from the NOAA gauge at Cape May (ferry terminal)
+ . Check the National Weather Service water level forecast for Cape May (
+ ferry terminal) before you go: https://water.noaa.gov/gauges/cman4 . Map
+  flooding with the Sea Level Rise app for Catch the King: https://www.vi
+ ms.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-CMHB-20270705@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270705T205800
+DTEND;TZID=America/New_York:20270705T225800
+SUMMARY:King tide near Cape May Harbor (53% chance of flooding)
+DESCRIPTION:Predicted high tide 6.19 ft MLLW at 9:58 PM at NOAA tide stat
+ ion Cape May Harbor (8535901). Predicted only: no water level sensor her
+ e\, so the chance comes from the NOAA gauge at Cape May (ferry terminal)
+ . Check the National Weather Service water level forecast for Cape May (
+ ferry terminal) before you go: https://water.noaa.gov/gauges/cman4 . Map
+  flooding with the Sea Level Rise app for Catch the King: https://www.vi
+ ms.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-CMHB-20270706@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270706T215000
+DTEND;TZID=America/New_York:20270706T235000
+SUMMARY:Amplified tide near Cape May Harbor (34% chance of flooding)
+DESCRIPTION:Predicted high tide 5.96 ft MLLW at 10:50 PM at NOAA tide sta
+ tion Cape May Harbor (8535901). Predicted only: no water level sensor he
+ re\, so the chance comes from the NOAA gauge at Cape May (ferry terminal
+ ). Check the National Weather Service water level forecast for Cape May 
+ (ferry terminal) before you go: https://water.noaa.gov/gauges/cman4 . Ma
+ p flooding with the Sea Level Rise app for Catch the King: https://www.v
+ ims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-CMHB-20270731@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270731T180100
+DTEND;TZID=America/New_York:20270731T200100
+SUMMARY:Amplified tide near Cape May Harbor (33% chance of flooding)
+DESCRIPTION:Predicted high tide 5.95 ft MLLW at 7:01 PM at NOAA tide stat
+ ion Cape May Harbor (8535901). Predicted only: no water level sensor her
+ e\, so the chance comes from the NOAA gauge at Cape May (ferry terminal)
+ . Check the National Weather Service water level forecast for Cape May (
+ ferry terminal) before you go: https://water.noaa.gov/gauges/cman4 . Map
+  flooding with the Sea Level Rise app for Catch the King: https://www.vi
+ ms.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-CMHB-20270801@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270801T185800
+DTEND;TZID=America/New_York:20270801T205800
+SUMMARY:King tide near Cape May Harbor (51% chance of flooding)
+DESCRIPTION:Predicted high tide 6.17 ft MLLW at 7:58 PM at NOAA tide stat
+ ion Cape May Harbor (8535901). Predicted only: no water level sensor her
+ e\, so the chance comes from the NOAA gauge at Cape May (ferry terminal)
+ . Check the National Weather Service water level forecast for Cape May (
+ ferry terminal) before you go: https://water.noaa.gov/gauges/cman4 . Map
+  flooding with the Sea Level Rise app for Catch the King: https://www.vi
+ ms.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-CMHB-20270802@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270802T195100
+DTEND;TZID=America/New_York:20270802T215100
+SUMMARY:King tide near Cape May Harbor (59% chance of flooding)
+DESCRIPTION:Predicted high tide 6.25 ft MLLW at 8:51 PM at NOAA tide stat
+ ion Cape May Harbor (8535901). Predicted only: no water level sensor her
+ e\, so the chance comes from the NOAA gauge at Cape May (ferry terminal)
+ . Check the National Weather Service water level forecast for Cape May (
+ ferry terminal) before you go: https://water.noaa.gov/gauges/cman4 . Map
+  flooding with the Sea Level Rise app for Catch the King: https://www.vi
+ ms.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-CMHB-20270803@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270803T204100
+DTEND;TZID=America/New_York:20270803T224100
+SUMMARY:King tide near Cape May Harbor (49% chance of flooding)
+DESCRIPTION:Predicted high tide 6.15 ft MLLW at 9:41 PM at NOAA tide stat
+ ion Cape May Harbor (8535901). Predicted only: no water level sensor her
+ e\, so the chance comes from the NOAA gauge at Cape May (ferry terminal)
+ . Check the National Weather Service water level forecast for Cape May (
+ ferry terminal) before you go: https://water.noaa.gov/gauges/cman4 . Map
+  flooding with the Sea Level Rise app for Catch the King: https://www.vi
+ ms.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-CMHB-20270804@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270804T213000
+DTEND;TZID=America/New_York:20270804T233000
+SUMMARY:Amplified tide near Cape May Harbor (29% chance of flooding)
+DESCRIPTION:Predicted high tide 5.88 ft MLLW at 10:30 PM at NOAA tide sta
+ tion Cape May Harbor (8535901). Predicted only: no water level sensor he
+ re\, so the chance comes from the NOAA gauge at Cape May (ferry terminal
+ ). Check the National Weather Service water level forecast for Cape May 
+ (ferry terminal) before you go: https://water.noaa.gov/gauges/cman4 . Ma
+ p flooding with the Sea Level Rise app for Catch the King: https://www.v
+ ims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-CMHB-20270829@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270829T174600
+DTEND;TZID=America/New_York:20270829T194600
+SUMMARY:Amplified tide near Cape May Harbor (30% chance of flooding)
+DESCRIPTION:Predicted high tide 5.92 ft MLLW at 6:46 PM at NOAA tide stat
+ ion Cape May Harbor (8535901). Predicted only: no water level sensor her
+ e\, so the chance comes from the NOAA gauge at Cape May (ferry terminal)
+ . Check the National Weather Service water level forecast for Cape May (
+ ferry terminal) before you go: https://water.noaa.gov/gauges/cman4 . Map
+  flooding with the Sea Level Rise app for Catch the King: https://www.vi
+ ms.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-CMHB-20270830@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270830T184100
+DTEND;TZID=America/New_York:20270830T204100
+SUMMARY:Amplified tide near Cape May Harbor (43% chance of flooding)
+DESCRIPTION:Predicted high tide 6.07 ft MLLW at 7:41 PM at NOAA tide stat
+ ion Cape May Harbor (8535901). Predicted only: no water level sensor her
+ e\, so the chance comes from the NOAA gauge at Cape May (ferry terminal)
+ . Check the National Weather Service water level forecast for Cape May (
+ ferry terminal) before you go: https://water.noaa.gov/gauges/cman4 . Map
+  flooding with the Sea Level Rise app for Catch the King: https://www.vi
+ ms.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-CMHB-20270831@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270831T193200
+DTEND;TZID=America/New_York:20270831T213200
+SUMMARY:Amplified tide near Cape May Harbor (44% chance of flooding)
+DESCRIPTION:Predicted high tide 6.08 ft MLLW at 8:32 PM at NOAA tide stat
+ ion Cape May Harbor (8535901). Predicted only: no water level sensor her
+ e\, so the chance comes from the NOAA gauge at Cape May (ferry terminal)
+ . Check the National Weather Service water level forecast for Cape May (
+ ferry terminal) before you go: https://water.noaa.gov/gauges/cman4 . Map
+  flooding with the Sea Level Rise app for Catch the King: https://www.vi
+ ms.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-CMHB-20270901@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270901T202100
+DTEND;TZID=America/New_York:20270901T222100
+SUMMARY:Amplified tide near Cape May Harbor (32% chance of flooding)
+DESCRIPTION:Predicted high tide 5.93 ft MLLW at 9:21 PM at NOAA tide stat
+ ion Cape May Harbor (8535901). Predicted only: no water level sensor her
+ e\, so the chance comes from the NOAA gauge at Cape May (ferry terminal)
+ . Check the National Weather Service water level forecast for Cape May (
+ ferry terminal) before you go: https://water.noaa.gov/gauges/cman4 . Map
+  flooding with the Sea Level Rise app for Catch the King: https://www.vi
+ ms.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-CMHB-20270902@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270902T084900
+DTEND;TZID=America/New_York:20270902T104900
+SUMMARY:Highest tides of the month near Cape May Harbor (25% chance of fl
+ ooding)
+DESCRIPTION:Predicted high tide 5.83 ft MLLW at 9:49 AM at NOAA tide stat
+ ion Cape May Harbor (8535901). Predicted only: no water level sensor her
+ e\, so the chance comes from the NOAA gauge at Cape May (ferry terminal)
+ . Check the National Weather Service water level forecast for Cape May (
+ ferry terminal) before you go: https://water.noaa.gov/gauges/cman4 . Map
+  flooding with the Sea Level Rise app for Catch the King: https://www.vi
+ ms.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-CMHB-20270903@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270903T093600
+DTEND;TZID=America/New_York:20270903T113600
+SUMMARY:Highest tides of the month near Cape May Harbor (24% chance of fl
+ ooding)
+DESCRIPTION:Predicted high tide 5.82 ft MLLW at 10:36 AM at NOAA tide sta
+ tion Cape May Harbor (8535901). Predicted only: no water level sensor he
+ re\, so the chance comes from the NOAA gauge at Cape May (ferry terminal
+ ). Check the National Weather Service water level forecast for Cape May 
+ (ferry terminal) before you go: https://water.noaa.gov/gauges/cman4 . Ma
+ p flooding with the Sea Level Rise app for Catch the King: https://www.v
+ ims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-CMHB-20270930@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270930T073800
+DTEND;TZID=America/New_York:20270930T093800
+SUMMARY:Amplified tide near Cape May Harbor (39% chance of flooding)
+DESCRIPTION:Predicted high tide 6.02 ft MLLW at 8:38 AM at NOAA tide stat
+ ion Cape May Harbor (8535901). Predicted only: no water level sensor her
+ e\, so the chance comes from the NOAA gauge at Cape May (ferry terminal)
+ . Check the National Weather Service water level forecast for Cape May (
+ ferry terminal) before you go: https://water.noaa.gov/gauges/cman4 . Map
+  flooding with the Sea Level Rise app for Catch the King: https://www.vi
+ ms.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-CMHB-20271001@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271001T082300
+DTEND;TZID=America/New_York:20271001T102300
+SUMMARY:Amplified tide near Cape May Harbor (45% chance of flooding)
+DESCRIPTION:Predicted high tide 6.10 ft MLLW at 9:23 AM at NOAA tide stat
+ ion Cape May Harbor (8535901). Predicted only: no water level sensor her
+ e\, so the chance comes from the NOAA gauge at Cape May (ferry terminal)
+ . Check the National Weather Service water level forecast for Cape May (
+ ferry terminal) before you go: https://water.noaa.gov/gauges/cman4 . Map
+  flooding with the Sea Level Rise app for Catch the King: https://www.vi
+ ms.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-CMHB-20271002@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271002T090700
+DTEND;TZID=America/New_York:20271002T110700
+SUMMARY:Amplified tide near Cape May Harbor (37% chance of flooding)
+DESCRIPTION:Predicted high tide 6.01 ft MLLW at 10:07 AM at NOAA tide sta
+ tion Cape May Harbor (8535901). Predicted only: no water level sensor he
+ re\, so the chance comes from the NOAA gauge at Cape May (ferry terminal
+ ). Check the National Weather Service water level forecast for Cape May 
+ (ferry terminal) before you go: https://water.noaa.gov/gauges/cman4 . Ma
+ p flooding with the Sea Level Rise app for Catch the King: https://www.v
+ ims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-CMHB-20271003@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271003T095200
+DTEND;TZID=America/New_York:20271003T115200
+SUMMARY:Highest tides of the month near Cape May Harbor (23% chance of fl
+ ooding)
+DESCRIPTION:Predicted high tide 5.78 ft MLLW at 10:52 AM at NOAA tide sta
+ tion Cape May Harbor (8535901). Predicted only: no water level sensor he
+ re\, so the chance comes from the NOAA gauge at Cape May (ferry terminal
+ ). Check the National Weather Service water level forecast for Cape May 
+ (ferry terminal) before you go: https://water.noaa.gov/gauges/cman4 . Ma
+ p flooding with the Sea Level Rise app for Catch the King: https://www.v
+ ims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-CMHB-20271028@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271028T062900
+DTEND;TZID=America/New_York:20271028T082900
+SUMMARY:Amplified tide near Cape May Harbor (26% chance of flooding)
+DESCRIPTION:Predicted high tide 5.86 ft MLLW at 7:29 AM at NOAA tide stat
+ ion Cape May Harbor (8535901). Predicted only: no water level sensor her
+ e\, so the chance comes from the NOAA gauge at Cape May (ferry terminal)
+ . Check the National Weather Service water level forecast for Cape May (
+ ferry terminal) before you go: https://water.noaa.gov/gauges/cman4 . Map
+  flooding with the Sea Level Rise app for Catch the King: https://www.vi
+ ms.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-CMHB-20271029@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271029T071500
+DTEND;TZID=America/New_York:20271029T091500
+SUMMARY:Amplified tide near Cape May Harbor (37% chance of flooding)
+DESCRIPTION:Predicted high tide 6.00 ft MLLW at 8:15 AM at NOAA tide stat
+ ion Cape May Harbor (8535901). Predicted only: no water level sensor her
+ e\, so the chance comes from the NOAA gauge at Cape May (ferry terminal)
+ . Check the National Weather Service water level forecast for Cape May (
+ ferry terminal) before you go: https://water.noaa.gov/gauges/cman4 . Map
+  flooding with the Sea Level Rise app for Catch the King: https://www.vi
+ ms.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-CMHB-20271030@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271030T075900
+DTEND;TZID=America/New_York:20271030T095900
+SUMMARY:Amplified tide near Cape May Harbor (37% chance of flooding)
+DESCRIPTION:Predicted high tide 6.00 ft MLLW at 8:59 AM at NOAA tide stat
+ ion Cape May Harbor (8535901). Predicted only: no water level sensor her
+ e\, so the chance comes from the NOAA gauge at Cape May (ferry terminal)
+ . Check the National Weather Service water level forecast for Cape May (
+ ferry terminal) before you go: https://water.noaa.gov/gauges/cman4 . Map
+  flooding with the Sea Level Rise app for Catch the King: https://www.vi
+ ms.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-CMHB-20271031@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271031T084200
+DTEND;TZID=America/New_York:20271031T104200
+SUMMARY:Amplified tide near Cape May Harbor (27% chance of flooding)
+DESCRIPTION:Predicted high tide 5.87 ft MLLW at 9:42 AM at NOAA tide stat
+ ion Cape May Harbor (8535901). Predicted only: no water level sensor her
+ e\, so the chance comes from the NOAA gauge at Cape May (ferry terminal)
+ . Check the National Weather Service water level forecast for Cape May (
+ ferry terminal) before you go: https://water.noaa.gov/gauges/cman4 . Map
+  flooding with the Sea Level Rise app for Catch the King: https://www.vi
+ ms.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-CMHB-20271115@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271115T070900
+DTEND;TZID=America/New_York:20271115T090900
+SUMMARY:Highest tides of the month near Cape May Harbor (21% chance of fl
+ ooding)
+DESCRIPTION:Predicted high tide 5.75 ft MLLW at 8:09 AM at NOAA tide stat
+ ion Cape May Harbor (8535901). Predicted only: no water level sensor her
+ e\, so the chance comes from the NOAA gauge at Cape May (ferry terminal)
+ . Check the National Weather Service water level forecast for Cape May (
+ ferry terminal) before you go: https://water.noaa.gov/gauges/cman4 . Map
+  flooding with the Sea Level Rise app for Catch the King: https://www.vi
+ ms.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-CMHB-20271116@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271116T075400
+DTEND;TZID=America/New_York:20271116T095400
+SUMMARY:Highest tides of the month near Cape May Harbor (22% chance of fl
+ ooding)
+DESCRIPTION:Predicted high tide 5.77 ft MLLW at 8:54 AM at NOAA tide stat
+ ion Cape May Harbor (8535901). Predicted only: no water level sensor her
+ e\, so the chance comes from the NOAA gauge at Cape May (ferry terminal)
+ . Check the National Weather Service water level forecast for Cape May (
+ ferry terminal) before you go: https://water.noaa.gov/gauges/cman4 . Map
+  flooding with the Sea Level Rise app for Catch the King: https://www.vi
+ ms.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-CMHB-20271117@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271117T084300
+DTEND;TZID=America/New_York:20271117T104300
+SUMMARY:Highest tides of the month near Cape May Harbor (17% chance of fl
+ ooding)
+DESCRIPTION:Predicted high tide 5.67 ft MLLW at 9:43 AM at NOAA tide stat
+ ion Cape May Harbor (8535901). Predicted only: no water level sensor her
+ e\, so the chance comes from the NOAA gauge at Cape May (ferry terminal)
+ . Check the National Weather Service water level forecast for Cape May (
+ ferry terminal) before you go: https://water.noaa.gov/gauges/cman4 . Map
+  flooding with the Sea Level Rise app for Catch the King: https://www.vi
+ ms.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-CMHB-20271214@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271214T065500
+DTEND;TZID=America/New_York:20271214T085500
+SUMMARY:Highest tides of the month near Cape May Harbor (18% chance of fl
+ ooding)
+DESCRIPTION:Predicted high tide 5.71 ft MLLW at 7:55 AM at NOAA tide stat
+ ion Cape May Harbor (8535901). Predicted only: no water level sensor her
+ e\, so the chance comes from the NOAA gauge at Cape May (ferry terminal)
+ . Check the National Weather Service water level forecast for Cape May (
+ ferry terminal) before you go: https://water.noaa.gov/gauges/cman4 . Map
+  flooding with the Sea Level Rise app for Catch the King: https://www.vi
+ ms.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-CMHB-20271215@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271215T074300
+DTEND;TZID=America/New_York:20271215T094300
+SUMMARY:Highest tides of the month near Cape May Harbor (20% chance of fl
+ ooding)
+DESCRIPTION:Predicted high tide 5.74 ft MLLW at 8:43 AM at NOAA tide stat
+ ion Cape May Harbor (8535901). Predicted only: no water level sensor her
+ e\, so the chance comes from the NOAA gauge at Cape May (ferry terminal)
+ . Check the National Weather Service water level forecast for Cape May (
+ ferry terminal) before you go: https://water.noaa.gov/gauges/cman4 . Map
+  flooding with the Sea Level Rise app for Catch the King: https://www.vi
+ ms.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-CMHB-20271216@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271216T083300
+DTEND;TZID=America/New_York:20271216T103300
+SUMMARY:Highest tides of the month near Cape May Harbor (15% chance of fl
+ ooding)
+DESCRIPTION:Predicted high tide 5.62 ft MLLW at 9:33 AM at NOAA tide stat
+ ion Cape May Harbor (8535901). Predicted only: no water level sensor her
+ e\, so the chance comes from the NOAA gauge at Cape May (ferry terminal)
+ . Check the National Weather Service water level forecast for Cape May (
+ ferry terminal) before you go: https://water.noaa.gov/gauges/cman4 . Map
+  flooding with the Sea Level Rise app for Catch the King: https://www.vi
+ ms.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

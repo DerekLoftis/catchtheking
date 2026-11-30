@@ -1,0 +1,670 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//VIMS CCRM//Connecticut Tidal Flooding Calendar 2027//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:2027 high tides (CT) - Bridgeport
+X-WR-TIMEZONE:America/New_York
+REFRESH-INTERVAL;VALUE=DURATION:P7D
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:ctk2027-ct-BRGP-20270121@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270121T084400
+DTEND;TZID=America/New_York:20270121T104400
+SUMMARY:Highest tides of the month near Bridgeport (11% chance of flooding)
+DESCRIPTION:Predicted high tide 7.69 ft MLLW at 9:44 AM at NOAA gauge Bri
+ dgeport (8467150). Water there has been running about 0.65 ft above pred
+ ictions. Flood level used 9.0 ft MLLW. Check the National Weather Servic
+ e water level forecast for Bridgeport before you go: https://water.noaa.
+ gov/gauges/brhc3 . Map flooding with the Sea Level Rise app for Catch th
+ e King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ct-BRGP-20270122@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270122T093800
+DTEND;TZID=America/New_York:20270122T113800
+SUMMARY:Highest tides of the month near Bridgeport (17% chance of flooding)
+DESCRIPTION:Predicted high tide 7.84 ft MLLW at 10:38 AM at NOAA gauge Br
+ idgeport (8467150). Water there has been running about 0.65 ft above pre
+ dictions. Flood level used 9.0 ft MLLW. Check the National Weather Servi
+ ce water level forecast for Bridgeport before you go: https://water.noaa
+ .gov/gauges/brhc3 . Map flooding with the Sea Level Rise app for Catch t
+ he King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ct-BRGP-20270123@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270123T103000
+DTEND;TZID=America/New_York:20270123T123000
+SUMMARY:Highest tides of the month near Bridgeport (16% chance of flooding)
+DESCRIPTION:Predicted high tide 7.83 ft MLLW at 11:30 AM at NOAA gauge Br
+ idgeport (8467150). Water there has been running about 0.65 ft above pre
+ dictions. Flood level used 9.0 ft MLLW. Check the National Weather Servi
+ ce water level forecast for Bridgeport before you go: https://water.noaa
+ .gov/gauges/brhc3 . Map flooding with the Sea Level Rise app for Catch t
+ he King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ct-BRGP-20270219@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270219T083200
+DTEND;TZID=America/New_York:20270219T103200
+SUMMARY:Highest tides of the month near Bridgeport (7% chance of flooding)
+DESCRIPTION:Predicted high tide 7.52 ft MLLW at 9:32 AM at NOAA gauge Bri
+ dgeport (8467150). Water there has been running about 0.65 ft above pred
+ ictions. Flood level used 9.0 ft MLLW. Check the National Weather Servic
+ e water level forecast for Bridgeport before you go: https://water.noaa.
+ gov/gauges/brhc3 . Map flooding with the Sea Level Rise app for Catch th
+ e King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ct-BRGP-20270220@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270220T092400
+DTEND;TZID=America/New_York:20270220T112400
+SUMMARY:Highest tides of the month near Bridgeport (11% chance of flooding)
+DESCRIPTION:Predicted high tide 7.68 ft MLLW at 10:24 AM at NOAA gauge Br
+ idgeport (8467150). Water there has been running about 0.65 ft above pre
+ dictions. Flood level used 9.0 ft MLLW. Check the National Weather Servi
+ ce water level forecast for Bridgeport before you go: https://water.noaa
+ .gov/gauges/brhc3 . Map flooding with the Sea Level Rise app for Catch t
+ he King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ct-BRGP-20270221@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270221T101400
+DTEND;TZID=America/New_York:20270221T121400
+SUMMARY:Highest tides of the month near Bridgeport (11% chance of flooding)
+DESCRIPTION:Predicted high tide 7.67 ft MLLW at 11:14 AM at NOAA gauge Br
+ idgeport (8467150). Water there has been running about 0.65 ft above pre
+ dictions. Flood level used 9.0 ft MLLW. Check the National Weather Servi
+ ce water level forecast for Bridgeport before you go: https://water.noaa
+ .gov/gauges/brhc3 . Map flooding with the Sea Level Rise app for Catch t
+ he King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ct-BRGP-20270323@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270322T231600
+DTEND;TZID=America/New_York:20270323T011600
+SUMMARY:Highest tides of the month near Bridgeport (18% chance of flooding)
+DESCRIPTION:Predicted high tide 7.86 ft MLLW at 12:16 AM at NOAA gauge Br
+ idgeport (8467150). Water there has been running about 0.65 ft above pre
+ dictions. Flood level used 9.0 ft MLLW. Check the National Weather Servi
+ ce water level forecast for Bridgeport before you go: https://water.noaa
+ .gov/gauges/brhc3 . Map flooding with the Sea Level Rise app for Catch t
+ he King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ct-BRGP-20270324@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270324T000000
+DTEND;TZID=America/New_York:20270324T020000
+SUMMARY:Highest tides of the month near Bridgeport (15% chance of flooding)
+DESCRIPTION:Predicted high tide 7.80 ft MLLW at 1:00 AM at NOAA gauge Bri
+ dgeport (8467150). Water there has been running about 0.65 ft above pred
+ ictions. Flood level used 9.0 ft MLLW. Check the National Weather Servic
+ e water level forecast for Bridgeport before you go: https://water.noaa.
+ gov/gauges/brhc3 . Map flooding with the Sea Level Rise app for Catch th
+ e King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ct-BRGP-20270325@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270325T004400
+DTEND;TZID=America/New_York:20270325T024400
+SUMMARY:Highest tides of the month near Bridgeport (9% chance of flooding)
+DESCRIPTION:Predicted high tide 7.59 ft MLLW at 1:44 AM at NOAA gauge Bri
+ dgeport (8467150). Water there has been running about 0.65 ft above pred
+ ictions. Flood level used 9.0 ft MLLW. Check the National Weather Servic
+ e water level forecast for Bridgeport before you go: https://water.noaa.
+ gov/gauges/brhc3 . Map flooding with the Sea Level Rise app for Catch th
+ e King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ct-BRGP-20270418@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270418T212200
+DTEND;TZID=America/New_York:20270418T232200
+SUMMARY:Highest tides of the month near Bridgeport (13% chance of flooding)
+DESCRIPTION:Predicted high tide 7.76 ft MLLW at 10:22 PM at NOAA gauge Br
+ idgeport (8467150). Water there has been running about 0.65 ft above pre
+ dictions. Flood level used 9.0 ft MLLW. Check the National Weather Servi
+ ce water level forecast for Bridgeport before you go: https://water.noaa
+ .gov/gauges/brhc3 . Map flooding with the Sea Level Rise app for Catch t
+ he King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ct-BRGP-20270419@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270419T220800
+DTEND;TZID=America/New_York:20270420T000800
+SUMMARY:Highest tides of the month near Bridgeport (21% chance of flooding)
+DESCRIPTION:Predicted high tide 7.92 ft MLLW at 11:08 PM at NOAA gauge Br
+ idgeport (8467150). Water there has been running about 0.65 ft above pre
+ dictions. Flood level used 9.0 ft MLLW. Check the National Weather Servi
+ ce water level forecast for Bridgeport before you go: https://water.noaa
+ .gov/gauges/brhc3 . Map flooding with the Sea Level Rise app for Catch t
+ he King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ct-BRGP-20270420@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270420T225100
+DTEND;TZID=America/New_York:20270421T005100
+SUMMARY:Highest tides of the month near Bridgeport (20% chance of flooding)
+DESCRIPTION:Predicted high tide 7.92 ft MLLW at 11:51 PM at NOAA gauge Br
+ idgeport (8467150). Water there has been running about 0.65 ft above pre
+ dictions. Flood level used 9.0 ft MLLW. Check the National Weather Servi
+ ce water level forecast for Bridgeport before you go: https://water.noaa
+ .gov/gauges/brhc3 . Map flooding with the Sea Level Rise app for Catch t
+ he King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ct-BRGP-20270507@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270506T230200
+DTEND;TZID=America/New_York:20270507T010200
+SUMMARY:Highest tides of the month near Bridgeport (18% chance of flooding)
+DESCRIPTION:Predicted high tide 7.87 ft MLLW at 12:02 AM at NOAA gauge Br
+ idgeport (8467150). Water there has been running about 0.65 ft above pre
+ dictions. Flood level used 9.0 ft MLLW. Check the National Weather Servi
+ ce water level forecast for Bridgeport before you go: https://water.noaa
+ .gov/gauges/brhc3 . Map flooding with the Sea Level Rise app for Catch t
+ he King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ct-BRGP-20270508@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270507T234900
+DTEND;TZID=America/New_York:20270508T014900
+SUMMARY:Highest tides of the month near Bridgeport (19% chance of flooding)
+DESCRIPTION:Predicted high tide 7.89 ft MLLW at 12:49 AM at NOAA gauge Br
+ idgeport (8467150). Water there has been running about 0.65 ft above pre
+ dictions. Flood level used 9.0 ft MLLW. Check the National Weather Servi
+ ce water level forecast for Bridgeport before you go: https://water.noaa
+ .gov/gauges/brhc3 . Map flooding with the Sea Level Rise app for Catch t
+ he King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ct-BRGP-20270509@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270509T003900
+DTEND;TZID=America/New_York:20270509T023900
+SUMMARY:Highest tides of the month near Bridgeport (15% chance of flooding)
+DESCRIPTION:Predicted high tide 7.80 ft MLLW at 1:39 AM at NOAA gauge Bri
+ dgeport (8467150). Water there has been running about 0.65 ft above pred
+ ictions. Flood level used 9.0 ft MLLW. Check the National Weather Servic
+ e water level forecast for Bridgeport before you go: https://water.noaa.
+ gov/gauges/brhc3 . Map flooding with the Sea Level Rise app for Catch th
+ e King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ct-BRGP-20270604@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270604T224100
+DTEND;TZID=America/New_York:20270605T004100
+SUMMARY:Amplified tide near Bridgeport (29% chance of flooding)
+DESCRIPTION:Predicted high tide 8.06 ft MLLW at 11:41 PM at NOAA gauge Br
+ idgeport (8467150). Water there has been running about 0.65 ft above pre
+ dictions. Flood level used 9.0 ft MLLW. Check the National Weather Servi
+ ce water level forecast for Bridgeport before you go: https://water.noaa
+ .gov/gauges/brhc3 . Map flooding with the Sea Level Rise app for Catch t
+ he King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ct-BRGP-20270606@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270605T233200
+DTEND;TZID=America/New_York:20270606T013200
+SUMMARY:Amplified tide near Bridgeport (31% chance of flooding)
+DESCRIPTION:Predicted high tide 8.09 ft MLLW at 12:32 AM at NOAA gauge Br
+ idgeport (8467150). Water there has been running about 0.65 ft above pre
+ dictions. Flood level used 9.0 ft MLLW. Check the National Weather Servi
+ ce water level forecast for Bridgeport before you go: https://water.noaa
+ .gov/gauges/brhc3 . Map flooding with the Sea Level Rise app for Catch t
+ he King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ct-BRGP-20270607@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270607T002600
+DTEND;TZID=America/New_York:20270607T022600
+SUMMARY:Highest tides of the month near Bridgeport (26% chance of flooding)
+DESCRIPTION:Predicted high tide 8.02 ft MLLW at 1:26 AM at NOAA gauge Bri
+ dgeport (8467150). Water there has been running about 0.65 ft above pred
+ ictions. Flood level used 9.0 ft MLLW. Check the National Weather Servic
+ e water level forecast for Bridgeport before you go: https://water.noaa.
+ gov/gauges/brhc3 . Map flooding with the Sea Level Rise app for Catch th
+ e King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ct-BRGP-20270608@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270608T012200
+DTEND;TZID=America/New_York:20270608T032200
+SUMMARY:Highest tides of the month near Bridgeport (17% chance of flooding)
+DESCRIPTION:Predicted high tide 7.85 ft MLLW at 2:22 AM at NOAA gauge Bri
+ dgeport (8467150). Water there has been running about 0.65 ft above pred
+ ictions. Flood level used 9.0 ft MLLW. Check the National Weather Servic
+ e water level forecast for Bridgeport before you go: https://water.noaa.
+ gov/gauges/brhc3 . Map flooding with the Sea Level Rise app for Catch th
+ e King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ct-BRGP-20270703@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270703T222400
+DTEND;TZID=America/New_York:20270704T002400
+SUMMARY:Amplified tide near Bridgeport (37% chance of flooding)
+DESCRIPTION:Predicted high tide 8.16 ft MLLW at 11:24 PM at NOAA gauge Br
+ idgeport (8467150). Water there has been running about 0.65 ft above pre
+ dictions. Flood level used 9.0 ft MLLW. Check the National Weather Servi
+ ce water level forecast for Bridgeport before you go: https://water.noaa
+ .gov/gauges/brhc3 . Map flooding with the Sea Level Rise app for Catch t
+ he King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ct-BRGP-20270705@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270704T231800
+DTEND;TZID=America/New_York:20270705T011800
+SUMMARY:Amplified tide near Bridgeport (43% chance of flooding)
+DESCRIPTION:Predicted high tide 8.23 ft MLLW at 12:18 AM at NOAA gauge Br
+ idgeport (8467150). Water there has been running about 0.65 ft above pre
+ dictions. Flood level used 9.0 ft MLLW. Check the National Weather Servi
+ ce water level forecast for Bridgeport before you go: https://water.noaa
+ .gov/gauges/brhc3 . Map flooding with the Sea Level Rise app for Catch t
+ he King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ct-BRGP-20270706@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270706T001200
+DTEND;TZID=America/New_York:20270706T021200
+SUMMARY:Amplified tide near Bridgeport (38% chance of flooding)
+DESCRIPTION:Predicted high tide 8.16 ft MLLW at 1:12 AM at NOAA gauge Bri
+ dgeport (8467150). Water there has been running about 0.65 ft above pred
+ ictions. Flood level used 9.0 ft MLLW. Check the National Weather Servic
+ e water level forecast for Bridgeport before you go: https://water.noaa.
+ gov/gauges/brhc3 . Map flooding with the Sea Level Rise app for Catch th
+ e King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ct-BRGP-20270707@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270707T010700
+DTEND;TZID=America/New_York:20270707T030700
+SUMMARY:Highest tides of the month near Bridgeport (23% chance of flooding)
+DESCRIPTION:Predicted high tide 7.97 ft MLLW at 2:07 AM at NOAA gauge Bri
+ dgeport (8467150). Water there has been running about 0.65 ft above pred
+ ictions. Flood level used 9.0 ft MLLW. Check the National Weather Servic
+ e water level forecast for Bridgeport before you go: https://water.noaa.
+ gov/gauges/brhc3 . Map flooding with the Sea Level Rise app for Catch th
+ e King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ct-BRGP-20270801@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270801T220900
+DTEND;TZID=America/New_York:20270802T000900
+SUMMARY:Amplified tide near Bridgeport (41% chance of flooding)
+DESCRIPTION:Predicted high tide 8.20 ft MLLW at 11:09 PM at NOAA gauge Br
+ idgeport (8467150). Water there has been running about 0.65 ft above pre
+ dictions. Flood level used 9.0 ft MLLW. Check the National Weather Servi
+ ce water level forecast for Bridgeport before you go: https://water.noaa
+ .gov/gauges/brhc3 . Map flooding with the Sea Level Rise app for Catch t
+ he King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ct-BRGP-20270803@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270802T230200
+DTEND;TZID=America/New_York:20270803T010200
+SUMMARY:Amplified tide near Bridgeport (48% chance of flooding)
+DESCRIPTION:Predicted high tide 8.28 ft MLLW at 12:02 AM at NOAA gauge Br
+ idgeport (8467150). Water there has been running about 0.65 ft above pre
+ dictions. Flood level used 9.0 ft MLLW. Check the National Weather Servi
+ ce water level forecast for Bridgeport before you go: https://water.noaa
+ .gov/gauges/brhc3 . Map flooding with the Sea Level Rise app for Catch t
+ he King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ct-BRGP-20270804@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270803T235500
+DTEND;TZID=America/New_York:20270804T015500
+SUMMARY:Amplified tide near Bridgeport (41% chance of flooding)
+DESCRIPTION:Predicted high tide 8.20 ft MLLW at 12:55 AM at NOAA gauge Br
+ idgeport (8467150). Water there has been running about 0.65 ft above pre
+ dictions. Flood level used 9.0 ft MLLW. Check the National Weather Servi
+ ce water level forecast for Bridgeport before you go: https://water.noaa
+ .gov/gauges/brhc3 . Map flooding with the Sea Level Rise app for Catch t
+ he King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ct-BRGP-20270805@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270805T131800
+DTEND;TZID=America/New_York:20270805T151800
+SUMMARY:Amplified tide near Bridgeport (32% chance of flooding)
+DESCRIPTION:Predicted high tide 8.11 ft MLLW at 2:18 PM at NOAA gauge Bri
+ dgeport (8467150). Water there has been running about 0.65 ft above pred
+ ictions. Flood level used 9.0 ft MLLW. Check the National Weather Servic
+ e water level forecast for Bridgeport before you go: https://water.noaa.
+ gov/gauges/brhc3 . Map flooding with the Sea Level Rise app for Catch th
+ e King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ct-BRGP-20270830@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270830T215400
+DTEND;TZID=America/New_York:20270830T235400
+SUMMARY:Amplified tide near Bridgeport (34% chance of flooding)
+DESCRIPTION:Predicted high tide 8.13 ft MLLW at 10:54 PM at NOAA gauge Br
+ idgeport (8467150). Water there has been running about 0.65 ft above pre
+ dictions. Flood level used 9.0 ft MLLW. Check the National Weather Servi
+ ce water level forecast for Bridgeport before you go: https://water.noaa
+ .gov/gauges/brhc3 . Map flooding with the Sea Level Rise app for Catch t
+ he King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ct-BRGP-20270831@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270831T224500
+DTEND;TZID=America/New_York:20270901T004500
+SUMMARY:Amplified tide near Bridgeport (39% chance of flooding)
+DESCRIPTION:Predicted high tide 8.18 ft MLLW at 11:45 PM at NOAA gauge Br
+ idgeport (8467150). Water there has been running about 0.65 ft above pre
+ dictions. Flood level used 9.0 ft MLLW. Check the National Weather Servi
+ ce water level forecast for Bridgeport before you go: https://water.noaa
+ .gov/gauges/brhc3 . Map flooding with the Sea Level Rise app for Catch t
+ he King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ct-BRGP-20270901@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270901T111300
+DTEND;TZID=America/New_York:20270901T131300
+SUMMARY:Amplified tide near Bridgeport (45% chance of flooding)
+DESCRIPTION:Predicted high tide 8.25 ft MLLW at 12:13 PM at NOAA gauge Br
+ idgeport (8467150). Water there has been running about 0.65 ft above pre
+ dictions. Flood level used 9.0 ft MLLW. Check the National Weather Servi
+ ce water level forecast for Bridgeport before you go: https://water.noaa
+ .gov/gauges/brhc3 . Map flooding with the Sea Level Rise app for Catch t
+ he King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ct-BRGP-20270902@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270902T120100
+DTEND;TZID=America/New_York:20270902T140100
+SUMMARY:King tide near Bridgeport (56% chance of flooding)
+DESCRIPTION:Predicted high tide 8.37 ft MLLW at 1:01 PM at NOAA gauge Bri
+ dgeport (8467150). Water there has been running about 0.65 ft above pred
+ ictions. Flood level used 9.0 ft MLLW. Check the National Weather Servic
+ e water level forecast for Bridgeport before you go: https://water.noaa.
+ gov/gauges/brhc3 . Map flooding with the Sea Level Rise app for Catch th
+ e King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ct-BRGP-20270903@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270903T125000
+DTEND;TZID=America/New_York:20270903T145000
+SUMMARY:King tide near Bridgeport (52% chance of flooding)
+DESCRIPTION:Predicted high tide 8.32 ft MLLW at 1:50 PM at NOAA gauge Bri
+ dgeport (8467150). Water there has been running about 0.65 ft above pred
+ ictions. Flood level used 9.0 ft MLLW. Check the National Weather Servic
+ e water level forecast for Bridgeport before you go: https://water.noaa.
+ gov/gauges/brhc3 . Map flooding with the Sea Level Rise app for Catch th
+ e King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ct-BRGP-20270904@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270904T133900
+DTEND;TZID=America/New_York:20270904T153900
+SUMMARY:Amplified tide near Bridgeport (32% chance of flooding)
+DESCRIPTION:Predicted high tide 8.10 ft MLLW at 2:39 PM at NOAA gauge Bri
+ dgeport (8467150). Water there has been running about 0.65 ft above pred
+ ictions. Flood level used 9.0 ft MLLW. Check the National Weather Servic
+ e water level forecast for Bridgeport before you go: https://water.noaa.
+ gov/gauges/brhc3 . Map flooding with the Sea Level Rise app for Catch th
+ e King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ct-BRGP-20270929@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270929T100200
+DTEND;TZID=America/New_York:20270929T120200
+SUMMARY:Amplified tide near Bridgeport (47% chance of flooding)
+DESCRIPTION:Predicted high tide 8.27 ft MLLW at 11:02 AM at NOAA gauge Br
+ idgeport (8467150). Water there has been running about 0.65 ft above pre
+ dictions. Flood level used 9.0 ft MLLW. Check the National Weather Servi
+ ce water level forecast for Bridgeport before you go: https://water.noaa
+ .gov/gauges/brhc3 . Map flooding with the Sea Level Rise app for Catch t
+ he King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ct-BRGP-20270930@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270930T104900
+DTEND;TZID=America/New_York:20270930T124900
+SUMMARY:King tide near Bridgeport (64% chance of flooding)
+DESCRIPTION:Predicted high tide 8.45 ft MLLW at 11:49 AM at NOAA gauge Br
+ idgeport (8467150). Water there has been running about 0.65 ft above pre
+ dictions. Flood level used 9.0 ft MLLW. Check the National Weather Servi
+ ce water level forecast for Bridgeport before you go: https://water.noaa
+ .gov/gauges/brhc3 . Map flooding with the Sea Level Rise app for Catch t
+ he King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ct-BRGP-20271001@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271001T113500
+DTEND;TZID=America/New_York:20271001T133500
+SUMMARY:King tide near Bridgeport (63% chance of flooding)
+DESCRIPTION:Predicted high tide 8.44 ft MLLW at 12:35 PM at NOAA gauge Br
+ idgeport (8467150). Water there has been running about 0.65 ft above pre
+ dictions. Flood level used 9.0 ft MLLW. Check the National Weather Servi
+ ce water level forecast for Bridgeport before you go: https://water.noaa
+ .gov/gauges/brhc3 . Map flooding with the Sea Level Rise app for Catch t
+ he King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ct-BRGP-20271002@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271002T122100
+DTEND;TZID=America/New_York:20271002T142100
+SUMMARY:Amplified tide near Bridgeport (45% chance of flooding)
+DESCRIPTION:Predicted high tide 8.25 ft MLLW at 1:21 PM at NOAA gauge Bri
+ dgeport (8467150). Water there has been running about 0.65 ft above pred
+ ictions. Flood level used 9.0 ft MLLW. Check the National Weather Servic
+ e water level forecast for Bridgeport before you go: https://water.noaa.
+ gov/gauges/brhc3 . Map flooding with the Sea Level Rise app for Catch th
+ e King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ct-BRGP-20271028@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271028T094100
+DTEND;TZID=America/New_York:20271028T114100
+SUMMARY:Amplified tide near Bridgeport (44% chance of flooding)
+DESCRIPTION:Predicted high tide 8.24 ft MLLW at 10:41 AM at NOAA gauge Br
+ idgeport (8467150). Water there has been running about 0.65 ft above pre
+ dictions. Flood level used 9.0 ft MLLW. Check the National Weather Servi
+ ce water level forecast for Bridgeport before you go: https://water.noaa
+ .gov/gauges/brhc3 . Map flooding with the Sea Level Rise app for Catch t
+ he King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ct-BRGP-20271029@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271029T102600
+DTEND;TZID=America/New_York:20271029T122600
+SUMMARY:Amplified tide near Bridgeport (49% chance of flooding)
+DESCRIPTION:Predicted high tide 8.29 ft MLLW at 11:26 AM at NOAA gauge Br
+ idgeport (8467150). Water there has been running about 0.65 ft above pre
+ dictions. Flood level used 9.0 ft MLLW. Check the National Weather Servi
+ ce water level forecast for Bridgeport before you go: https://water.noaa
+ .gov/gauges/brhc3 . Map flooding with the Sea Level Rise app for Catch t
+ he King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ct-BRGP-20271030@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271030T111100
+DTEND;TZID=America/New_York:20271030T131100
+SUMMARY:Amplified tide near Bridgeport (39% chance of flooding)
+DESCRIPTION:Predicted high tide 8.17 ft MLLW at 12:11 PM at NOAA gauge Br
+ idgeport (8467150). Water there has been running about 0.65 ft above pre
+ dictions. Flood level used 9.0 ft MLLW. Check the National Weather Servi
+ ce water level forecast for Bridgeport before you go: https://water.noaa
+ .gov/gauges/brhc3 . Map flooding with the Sea Level Rise app for Catch t
+ he King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ct-BRGP-20271125@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271125T073400
+DTEND;TZID=America/New_York:20271125T093400
+SUMMARY:Highest tides of the month near Bridgeport (13% chance of flooding)
+DESCRIPTION:Predicted high tide 7.76 ft MLLW at 8:34 AM at NOAA gauge Bri
+ dgeport (8467150). Water there has been running about 0.65 ft above pred
+ ictions. Flood level used 9.0 ft MLLW. Check the National Weather Servic
+ e water level forecast for Bridgeport before you go: https://water.noaa.
+ gov/gauges/brhc3 . Map flooding with the Sea Level Rise app for Catch th
+ e King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ct-BRGP-20271126@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271126T082200
+DTEND;TZID=America/New_York:20271126T102200
+SUMMARY:Highest tides of the month near Bridgeport (17% chance of flooding)
+DESCRIPTION:Predicted high tide 7.84 ft MLLW at 9:22 AM at NOAA gauge Bri
+ dgeport (8467150). Water there has been running about 0.65 ft above pred
+ ictions. Flood level used 9.0 ft MLLW. Check the National Weather Servic
+ e water level forecast for Bridgeport before you go: https://water.noaa.
+ gov/gauges/brhc3 . Map flooding with the Sea Level Rise app for Catch th
+ e King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ct-BRGP-20271127@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271127T090700
+DTEND;TZID=America/New_York:20271127T110700
+SUMMARY:Highest tides of the month near Bridgeport (15% chance of flooding)
+DESCRIPTION:Predicted high tide 7.81 ft MLLW at 10:07 AM at NOAA gauge Br
+ idgeport (8467150). Water there has been running about 0.65 ft above pre
+ dictions. Flood level used 9.0 ft MLLW. Check the National Weather Servi
+ ce water level forecast for Bridgeport before you go: https://water.noaa
+ .gov/gauges/brhc3 . Map flooding with the Sea Level Rise app for Catch t
+ he King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ct-BRGP-20271213@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271213T092000
+DTEND;TZID=America/New_York:20271213T112000
+SUMMARY:Highest tides of the month near Bridgeport (10% chance of flooding)
+DESCRIPTION:Predicted high tide 7.62 ft MLLW at 10:20 AM at NOAA gauge Br
+ idgeport (8467150). Water there has been running about 0.65 ft above pre
+ dictions. Flood level used 9.0 ft MLLW. Check the National Weather Servi
+ ce water level forecast for Bridgeport before you go: https://water.noaa
+ .gov/gauges/brhc3 . Map flooding with the Sea Level Rise app for Catch t
+ he King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ct-BRGP-20271214@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271214T100800
+DTEND;TZID=America/New_York:20271214T120800
+SUMMARY:Highest tides of the month near Bridgeport (12% chance of flooding)
+DESCRIPTION:Predicted high tide 7.71 ft MLLW at 11:08 AM at NOAA gauge Br
+ idgeport (8467150). Water there has been running about 0.65 ft above pre
+ dictions. Flood level used 9.0 ft MLLW. Check the National Weather Servi
+ ce water level forecast for Bridgeport before you go: https://water.noaa
+ .gov/gauges/brhc3 . Map flooding with the Sea Level Rise app for Catch t
+ he King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ct-BRGP-20271215@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271215T105800
+DTEND;TZID=America/New_York:20271215T125800
+SUMMARY:Highest tides of the month near Bridgeport (12% chance of flooding)
+DESCRIPTION:Predicted high tide 7.70 ft MLLW at 11:58 AM at NOAA gauge Br
+ idgeport (8467150). Water there has been running about 0.65 ft above pre
+ dictions. Flood level used 9.0 ft MLLW. Check the National Weather Servi
+ ce water level forecast for Bridgeport before you go: https://water.noaa
+ .gov/gauges/brhc3 . Map flooding with the Sea Level Rise app for Catch t
+ he King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

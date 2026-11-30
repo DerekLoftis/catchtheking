@@ -1,0 +1,712 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//VIMS CCRM//New Jersey Tidal Flooding Calendar 2027//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:2027 high tides (NJ) - Cape May (ferry terminal)
+X-WR-TIMEZONE:America/New_York
+REFRESH-INTERVAL;VALUE=DURATION:P7D
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:ctk2027-nj-CMAY-20270122@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270122T070300
+DTEND;TZID=America/New_York:20270122T090300
+SUMMARY:Highest tides of the month near Cape May (ferry terminal) (19% ch
+ ance of flooding)
+DESCRIPTION:Predicted high tide 6.02 ft MLLW at 8:03 AM at NOAA gauge Cap
+ e May (ferry terminal) (8536110). Water there has been running about 0.7
+ 4 ft above predictions. Flood level used 7.2 ft MLLW. Check the National
+  Weather Service water level forecast for Cape May (ferry terminal) befo
+ re you go: https://water.noaa.gov/gauges/cman4 . Map flooding with the S
+ ea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-CMAY-20270123@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270123T075500
+DTEND;TZID=America/New_York:20270123T095500
+SUMMARY:Highest tides of the month near Cape May (ferry terminal) (21% ch
+ ance of flooding)
+DESCRIPTION:Predicted high tide 6.04 ft MLLW at 8:55 AM at NOAA gauge Cap
+ e May (ferry terminal) (8536110). Water there has been running about 0.7
+ 4 ft above predictions. Flood level used 7.2 ft MLLW. Check the National
+  Weather Service water level forecast for Cape May (ferry terminal) befo
+ re you go: https://water.noaa.gov/gauges/cman4 . Map flooding with the S
+ ea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-CMAY-20270124@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270124T084400
+DTEND;TZID=America/New_York:20270124T104400
+SUMMARY:Highest tides of the month near Cape May (ferry terminal) (14% ch
+ ance of flooding)
+DESCRIPTION:Predicted high tide 5.89 ft MLLW at 9:44 AM at NOAA gauge Cap
+ e May (ferry terminal) (8536110). Water there has been running about 0.7
+ 4 ft above predictions. Flood level used 7.2 ft MLLW. Check the National
+  Weather Service water level forecast for Cape May (ferry terminal) befo
+ re you go: https://water.noaa.gov/gauges/cman4 . Map flooding with the S
+ ea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-CMAY-20270219@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270219T055600
+DTEND;TZID=America/New_York:20270219T075600
+SUMMARY:Highest tides of the month near Cape May (ferry terminal) (8% cha
+ nce of flooding)
+DESCRIPTION:Predicted high tide 5.70 ft MLLW at 6:56 AM at NOAA gauge Cap
+ e May (ferry terminal) (8536110). Water there has been running about 0.7
+ 4 ft above predictions. Flood level used 7.2 ft MLLW. Check the National
+  Weather Service water level forecast for Cape May (ferry terminal) befo
+ re you go: https://water.noaa.gov/gauges/cman4 . Map flooding with the S
+ ea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-CMAY-20270220@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270220T064800
+DTEND;TZID=America/New_York:20270220T084800
+SUMMARY:Highest tides of the month near Cape May (ferry terminal) (12% ch
+ ance of flooding)
+DESCRIPTION:Predicted high tide 5.84 ft MLLW at 7:48 AM at NOAA gauge Cap
+ e May (ferry terminal) (8536110). Water there has been running about 0.7
+ 4 ft above predictions. Flood level used 7.2 ft MLLW. Check the National
+  Weather Service water level forecast for Cape May (ferry terminal) befo
+ re you go: https://water.noaa.gov/gauges/cman4 . Map flooding with the S
+ ea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-CMAY-20270221@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270221T073700
+DTEND;TZID=America/New_York:20270221T093700
+SUMMARY:Highest tides of the month near Cape May (ferry terminal) (11% ch
+ ance of flooding)
+DESCRIPTION:Predicted high tide 5.83 ft MLLW at 8:37 AM at NOAA gauge Cap
+ e May (ferry terminal) (8536110). Water there has been running about 0.7
+ 4 ft above predictions. Flood level used 7.2 ft MLLW. Check the National
+  Weather Service water level forecast for Cape May (ferry terminal) befo
+ re you go: https://water.noaa.gov/gauges/cman4 . Map flooding with the S
+ ea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-CMAY-20270322@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270322T204000
+DTEND;TZID=America/New_York:20270322T224000
+SUMMARY:Highest tides of the month near Cape May (ferry terminal) (9% cha
+ nce of flooding)
+DESCRIPTION:Predicted high tide 5.72 ft MLLW at 9:40 PM at NOAA gauge Cap
+ e May (ferry terminal) (8536110). Water there has been running about 0.7
+ 4 ft above predictions. Flood level used 7.2 ft MLLW. Check the National
+  Weather Service water level forecast for Cape May (ferry terminal) befo
+ re you go: https://water.noaa.gov/gauges/cman4 . Map flooding with the S
+ ea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-CMAY-20270323@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270323T212300
+DTEND;TZID=America/New_York:20270323T232300
+SUMMARY:Highest tides of the month near Cape May (ferry terminal) (9% cha
+ nce of flooding)
+DESCRIPTION:Predicted high tide 5.76 ft MLLW at 10:23 PM at NOAA gauge Ca
+ pe May (ferry terminal) (8536110). Water there has been running about 0.
+ 74 ft above predictions. Flood level used 7.2 ft MLLW. Check the Nationa
+ l Weather Service water level forecast for Cape May (ferry terminal) bef
+ ore you go: https://water.noaa.gov/gauges/cman4 . Map flooding with the 
+ Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-CMAY-20270324@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270324T220500
+DTEND;TZID=America/New_York:20270325T000500
+SUMMARY:Highest tides of the month near Cape May (ferry terminal) (7% cha
+ nce of flooding)
+DESCRIPTION:Predicted high tide 5.66 ft MLLW at 11:05 PM at NOAA gauge Ca
+ pe May (ferry terminal) (8536110). Water there has been running about 0.
+ 74 ft above predictions. Flood level used 7.2 ft MLLW. Check the Nationa
+ l Weather Service water level forecast for Cape May (ferry terminal) bef
+ ore you go: https://water.noaa.gov/gauges/cman4 . Map flooding with the 
+ Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-CMAY-20270419@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270419T193300
+DTEND;TZID=America/New_York:20270419T213300
+SUMMARY:Highest tides of the month near Cape May (ferry terminal) (11% ch
+ ance of flooding)
+DESCRIPTION:Predicted high tide 5.80 ft MLLW at 8:33 PM at NOAA gauge Cap
+ e May (ferry terminal) (8536110). Water there has been running about 0.7
+ 4 ft above predictions. Flood level used 7.2 ft MLLW. Check the National
+  Weather Service water level forecast for Cape May (ferry terminal) befo
+ re you go: https://water.noaa.gov/gauges/cman4 . Map flooding with the S
+ ea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-CMAY-20270420@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270420T201600
+DTEND;TZID=America/New_York:20270420T221600
+SUMMARY:Highest tides of the month near Cape May (ferry terminal) (15% ch
+ ance of flooding)
+DESCRIPTION:Predicted high tide 5.92 ft MLLW at 9:16 PM at NOAA gauge Cap
+ e May (ferry terminal) (8536110). Water there has been running about 0.7
+ 4 ft above predictions. Flood level used 7.2 ft MLLW. Check the National
+  Weather Service water level forecast for Cape May (ferry terminal) befo
+ re you go: https://water.noaa.gov/gauges/cman4 . Map flooding with the S
+ ea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-CMAY-20270421@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270421T205700
+DTEND;TZID=America/New_York:20270421T225700
+SUMMARY:Highest tides of the month near Cape May (ferry terminal) (14% ch
+ ance of flooding)
+DESCRIPTION:Predicted high tide 5.89 ft MLLW at 9:57 PM at NOAA gauge Cap
+ e May (ferry terminal) (8536110). Water there has been running about 0.7
+ 4 ft above predictions. Flood level used 7.2 ft MLLW. Check the National
+  Weather Service water level forecast for Cape May (ferry terminal) befo
+ re you go: https://water.noaa.gov/gauges/cman4 . Map flooding with the S
+ ea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-CMAY-20270506@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270506T202700
+DTEND;TZID=America/New_York:20270506T222700
+SUMMARY:Highest tides of the month near Cape May (ferry terminal) (18% ch
+ ance of flooding)
+DESCRIPTION:Predicted high tide 6.01 ft MLLW at 9:27 PM at NOAA gauge Cap
+ e May (ferry terminal) (8536110). Water there has been running about 0.7
+ 4 ft above predictions. Flood level used 7.2 ft MLLW. Check the National
+  Weather Service water level forecast for Cape May (ferry terminal) befo
+ re you go: https://water.noaa.gov/gauges/cman4 . Map flooding with the S
+ ea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-CMAY-20270507@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270507T211300
+DTEND;TZID=America/New_York:20270507T231300
+SUMMARY:Highest tides of the month near Cape May (ferry terminal) (24% ch
+ ance of flooding)
+DESCRIPTION:Predicted high tide 6.10 ft MLLW at 10:13 PM at NOAA gauge Ca
+ pe May (ferry terminal) (8536110). Water there has been running about 0.
+ 74 ft above predictions. Flood level used 7.2 ft MLLW. Check the Nationa
+ l Weather Service water level forecast for Cape May (ferry terminal) bef
+ ore you go: https://water.noaa.gov/gauges/cman4 . Map flooding with the 
+ Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-CMAY-20270508@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270508T220100
+DTEND;TZID=America/New_York:20270509T000100
+SUMMARY:Highest tides of the month near Cape May (ferry terminal) (23% ch
+ ance of flooding)
+DESCRIPTION:Predicted high tide 6.08 ft MLLW at 11:01 PM at NOAA gauge Ca
+ pe May (ferry terminal) (8536110). Water there has been running about 0.
+ 74 ft above predictions. Flood level used 7.2 ft MLLW. Check the Nationa
+ l Weather Service water level forecast for Cape May (ferry terminal) bef
+ ore you go: https://water.noaa.gov/gauges/cman4 . Map flooding with the 
+ Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-CMAY-20270604@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270604T200600
+DTEND;TZID=America/New_York:20270604T220600
+SUMMARY:Amplified tide near Cape May (ferry terminal) (33% chance of floo
+ ding)
+DESCRIPTION:Predicted high tide 6.22 ft MLLW at 9:06 PM at NOAA gauge Cap
+ e May (ferry terminal) (8536110). Water there has been running about 0.7
+ 4 ft above predictions. Flood level used 7.2 ft MLLW. Check the National
+  Weather Service water level forecast for Cape May (ferry terminal) befo
+ re you go: https://water.noaa.gov/gauges/cman4 . Map flooding with the S
+ ea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-CMAY-20270605@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270605T205700
+DTEND;TZID=America/New_York:20270605T225700
+SUMMARY:Amplified tide near Cape May (ferry terminal) (43% chance of floo
+ ding)
+DESCRIPTION:Predicted high tide 6.32 ft MLLW at 9:57 PM at NOAA gauge Cap
+ e May (ferry terminal) (8536110). Water there has been running about 0.7
+ 4 ft above predictions. Flood level used 7.2 ft MLLW. Check the National
+  Weather Service water level forecast for Cape May (ferry terminal) befo
+ re you go: https://water.noaa.gov/gauges/cman4 . Map flooding with the S
+ ea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-CMAY-20270606@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270606T214900
+DTEND;TZID=America/New_York:20270606T234900
+SUMMARY:Amplified tide near Cape May (ferry terminal) (40% chance of floo
+ ding)
+DESCRIPTION:Predicted high tide 6.30 ft MLLW at 10:49 PM at NOAA gauge Ca
+ pe May (ferry terminal) (8536110). Water there has been running about 0.
+ 74 ft above predictions. Flood level used 7.2 ft MLLW. Check the Nationa
+ l Weather Service water level forecast for Cape May (ferry terminal) bef
+ ore you go: https://water.noaa.gov/gauges/cman4 . Map flooding with the 
+ Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-CMAY-20270607@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270607T224200
+DTEND;TZID=America/New_York:20270608T004200
+SUMMARY:Amplified tide near Cape May (ferry terminal) (28% chance of floo
+ ding)
+DESCRIPTION:Predicted high tide 6.15 ft MLLW at 11:42 PM at NOAA gauge Ca
+ pe May (ferry terminal) (8536110). Water there has been running about 0.
+ 74 ft above predictions. Flood level used 7.2 ft MLLW. Check the Nationa
+ l Weather Service water level forecast for Cape May (ferry terminal) bef
+ ore you go: https://water.noaa.gov/gauges/cman4 . Map flooding with the 
+ Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-CMAY-20270703@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270703T195000
+DTEND;TZID=America/New_York:20270703T215000
+SUMMARY:Amplified tide near Cape May (ferry terminal) (44% chance of floo
+ ding)
+DESCRIPTION:Predicted high tide 6.33 ft MLLW at 8:50 PM at NOAA gauge Cap
+ e May (ferry terminal) (8536110). Water there has been running about 0.7
+ 4 ft above predictions. Flood level used 7.2 ft MLLW. Check the National
+  Weather Service water level forecast for Cape May (ferry terminal) befo
+ re you go: https://water.noaa.gov/gauges/cman4 . Map flooding with the S
+ ea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-CMAY-20270704@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270704T204300
+DTEND;TZID=America/New_York:20270704T224300
+SUMMARY:King tide near Cape May (ferry terminal) (55% chance of flooding)
+DESCRIPTION:Predicted high tide 6.45 ft MLLW at 9:43 PM at NOAA gauge Cap
+ e May (ferry terminal) (8536110). Water there has been running about 0.7
+ 4 ft above predictions. Flood level used 7.2 ft MLLW. Check the National
+  Weather Service water level forecast for Cape May (ferry terminal) befo
+ re you go: https://water.noaa.gov/gauges/cman4 . Map flooding with the S
+ ea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-CMAY-20270705@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270705T213500
+DTEND;TZID=America/New_York:20270705T233500
+SUMMARY:King tide near Cape May (ferry terminal) (52% chance of flooding)
+DESCRIPTION:Predicted high tide 6.41 ft MLLW at 10:35 PM at NOAA gauge Ca
+ pe May (ferry terminal) (8536110). Water there has been running about 0.
+ 74 ft above predictions. Flood level used 7.2 ft MLLW. Check the Nationa
+ l Weather Service water level forecast for Cape May (ferry terminal) bef
+ ore you go: https://water.noaa.gov/gauges/cman4 . Map flooding with the 
+ Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-CMAY-20270706@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270706T222700
+DTEND;TZID=America/New_York:20270707T002700
+SUMMARY:Amplified tide near Cape May (ferry terminal) (34% chance of floo
+ ding)
+DESCRIPTION:Predicted high tide 6.24 ft MLLW at 11:27 PM at NOAA gauge Ca
+ pe May (ferry terminal) (8536110). Water there has been running about 0.
+ 74 ft above predictions. Flood level used 7.2 ft MLLW. Check the Nationa
+ l Weather Service water level forecast for Cape May (ferry terminal) bef
+ ore you go: https://water.noaa.gov/gauges/cman4 . Map flooding with the 
+ Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-CMAY-20270731@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270731T183800
+DTEND;TZID=America/New_York:20270731T203800
+SUMMARY:Amplified tide near Cape May (ferry terminal) (29% chance of floo
+ ding)
+DESCRIPTION:Predicted high tide 6.17 ft MLLW at 7:38 PM at NOAA gauge Cap
+ e May (ferry terminal) (8536110). Water there has been running about 0.7
+ 4 ft above predictions. Flood level used 7.2 ft MLLW. Check the National
+  Weather Service water level forecast for Cape May (ferry terminal) befo
+ re you go: https://water.noaa.gov/gauges/cman4 . Map flooding with the S
+ ea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-CMAY-20270801@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270801T193400
+DTEND;TZID=America/New_York:20270801T213400
+SUMMARY:Amplified tide near Cape May (ferry terminal) (49% chance of floo
+ ding)
+DESCRIPTION:Predicted high tide 6.39 ft MLLW at 8:34 PM at NOAA gauge Cap
+ e May (ferry terminal) (8536110). Water there has been running about 0.7
+ 4 ft above predictions. Flood level used 7.2 ft MLLW. Check the National
+  Weather Service water level forecast for Cape May (ferry terminal) befo
+ re you go: https://water.noaa.gov/gauges/cman4 . Map flooding with the S
+ ea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-CMAY-20270802@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270802T202700
+DTEND;TZID=America/New_York:20270802T222700
+SUMMARY:King tide near Cape May (ferry terminal) (59% chance of flooding)
+DESCRIPTION:Predicted high tide 6.49 ft MLLW at 9:27 PM at NOAA gauge Cap
+ e May (ferry terminal) (8536110). Water there has been running about 0.7
+ 4 ft above predictions. Flood level used 7.2 ft MLLW. Check the National
+  Weather Service water level forecast for Cape May (ferry terminal) befo
+ re you go: https://water.noaa.gov/gauges/cman4 . Map flooding with the S
+ ea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-CMAY-20270803@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270803T211800
+DTEND;TZID=America/New_York:20270803T231800
+SUMMARY:King tide near Cape May (ferry terminal) (52% chance of flooding)
+DESCRIPTION:Predicted high tide 6.42 ft MLLW at 10:18 PM at NOAA gauge Ca
+ pe May (ferry terminal) (8536110). Water there has been running about 0.
+ 74 ft above predictions. Flood level used 7.2 ft MLLW. Check the Nationa
+ l Weather Service water level forecast for Cape May (ferry terminal) bef
+ ore you go: https://water.noaa.gov/gauges/cman4 . Map flooding with the 
+ Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-CMAY-20270804@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270804T220800
+DTEND;TZID=America/New_York:20270805T000800
+SUMMARY:Amplified tide near Cape May (ferry terminal) (30% chance of floo
+ ding)
+DESCRIPTION:Predicted high tide 6.18 ft MLLW at 11:08 PM at NOAA gauge Ca
+ pe May (ferry terminal) (8536110). Water there has been running about 0.
+ 74 ft above predictions. Flood level used 7.2 ft MLLW. Check the Nationa
+ l Weather Service water level forecast for Cape May (ferry terminal) bef
+ ore you go: https://water.noaa.gov/gauges/cman4 . Map flooding with the 
+ Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-CMAY-20270829@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270829T182200
+DTEND;TZID=America/New_York:20270829T202200
+SUMMARY:Amplified tide near Cape May (ferry terminal) (29% chance of floo
+ ding)
+DESCRIPTION:Predicted high tide 6.17 ft MLLW at 7:22 PM at NOAA gauge Cap
+ e May (ferry terminal) (8536110). Water there has been running about 0.7
+ 4 ft above predictions. Flood level used 7.2 ft MLLW. Check the National
+  Weather Service water level forecast for Cape May (ferry terminal) befo
+ re you go: https://water.noaa.gov/gauges/cman4 . Map flooding with the S
+ ea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-CMAY-20270830@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270830T191700
+DTEND;TZID=America/New_York:20270830T211700
+SUMMARY:Amplified tide near Cape May (ferry terminal) (43% chance of floo
+ ding)
+DESCRIPTION:Predicted high tide 6.33 ft MLLW at 8:17 PM at NOAA gauge Cap
+ e May (ferry terminal) (8536110). Water there has been running about 0.7
+ 4 ft above predictions. Flood level used 7.2 ft MLLW. Check the National
+  Weather Service water level forecast for Cape May (ferry terminal) befo
+ re you go: https://water.noaa.gov/gauges/cman4 . Map flooding with the S
+ ea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-CMAY-20270831@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270831T200800
+DTEND;TZID=America/New_York:20270831T220800
+SUMMARY:Amplified tide near Cape May (ferry terminal) (46% chance of floo
+ ding)
+DESCRIPTION:Predicted high tide 6.36 ft MLLW at 9:08 PM at NOAA gauge Cap
+ e May (ferry terminal) (8536110). Water there has been running about 0.7
+ 4 ft above predictions. Flood level used 7.2 ft MLLW. Check the National
+  Weather Service water level forecast for Cape May (ferry terminal) befo
+ re you go: https://water.noaa.gov/gauges/cman4 . Map flooding with the S
+ ea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-CMAY-20270901@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270901T205700
+DTEND;TZID=America/New_York:20270901T225700
+SUMMARY:Amplified tide near Cape May (ferry terminal) (34% chance of floo
+ ding)
+DESCRIPTION:Predicted high tide 6.23 ft MLLW at 9:57 PM at NOAA gauge Cap
+ e May (ferry terminal) (8536110). Water there has been running about 0.7
+ 4 ft above predictions. Flood level used 7.2 ft MLLW. Check the National
+  Weather Service water level forecast for Cape May (ferry terminal) befo
+ re you go: https://water.noaa.gov/gauges/cman4 . Map flooding with the S
+ ea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-CMAY-20270902@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270902T092400
+DTEND;TZID=America/New_York:20270902T112400
+SUMMARY:Highest tides of the month near Cape May (ferry terminal) (22% ch
+ ance of flooding)
+DESCRIPTION:Predicted high tide 6.07 ft MLLW at 10:24 AM at NOAA gauge Ca
+ pe May (ferry terminal) (8536110). Water there has been running about 0.
+ 74 ft above predictions. Flood level used 7.2 ft MLLW. Check the Nationa
+ l Weather Service water level forecast for Cape May (ferry terminal) bef
+ ore you go: https://water.noaa.gov/gauges/cman4 . Map flooding with the 
+ Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-CMAY-20270903@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270903T101100
+DTEND;TZID=America/New_York:20270903T121100
+SUMMARY:Highest tides of the month near Cape May (ferry terminal) (24% ch
+ ance of flooding)
+DESCRIPTION:Predicted high tide 6.09 ft MLLW at 11:11 AM at NOAA gauge Ca
+ pe May (ferry terminal) (8536110). Water there has been running about 0.
+ 74 ft above predictions. Flood level used 7.2 ft MLLW. Check the Nationa
+ l Weather Service water level forecast for Cape May (ferry terminal) bef
+ ore you go: https://water.noaa.gov/gauges/cman4 . Map flooding with the 
+ Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-CMAY-20270930@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270930T081300
+DTEND;TZID=America/New_York:20270930T101300
+SUMMARY:Amplified tide near Cape May (ferry terminal) (36% chance of floo
+ ding)
+DESCRIPTION:Predicted high tide 6.25 ft MLLW at 9:13 AM at NOAA gauge Cap
+ e May (ferry terminal) (8536110). Water there has been running about 0.7
+ 4 ft above predictions. Flood level used 7.2 ft MLLW. Check the National
+  Weather Service water level forecast for Cape May (ferry terminal) befo
+ re you go: https://water.noaa.gov/gauges/cman4 . Map flooding with the S
+ ea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-CMAY-20271001@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271001T085900
+DTEND;TZID=America/New_York:20271001T105900
+SUMMARY:Amplified tide near Cape May (ferry terminal) (45% chance of floo
+ ding)
+DESCRIPTION:Predicted high tide 6.34 ft MLLW at 9:59 AM at NOAA gauge Cap
+ e May (ferry terminal) (8536110). Water there has been running about 0.7
+ 4 ft above predictions. Flood level used 7.2 ft MLLW. Check the National
+  Weather Service water level forecast for Cape May (ferry terminal) befo
+ re you go: https://water.noaa.gov/gauges/cman4 . Map flooding with the S
+ ea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-CMAY-20271002@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271002T094400
+DTEND;TZID=America/New_York:20271002T114400
+SUMMARY:Amplified tide near Cape May (ferry terminal) (38% chance of floo
+ ding)
+DESCRIPTION:Predicted high tide 6.28 ft MLLW at 10:44 AM at NOAA gauge Ca
+ pe May (ferry terminal) (8536110). Water there has been running about 0.
+ 74 ft above predictions. Flood level used 7.2 ft MLLW. Check the Nationa
+ l Weather Service water level forecast for Cape May (ferry terminal) bef
+ ore you go: https://water.noaa.gov/gauges/cman4 . Map flooding with the 
+ Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-CMAY-20271003@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271003T102900
+DTEND;TZID=America/New_York:20271003T122900
+SUMMARY:Highest tides of the month near Cape May (ferry terminal) (22% ch
+ ance of flooding)
+DESCRIPTION:Predicted high tide 6.08 ft MLLW at 11:29 AM at NOAA gauge Ca
+ pe May (ferry terminal) (8536110). Water there has been running about 0.
+ 74 ft above predictions. Flood level used 7.2 ft MLLW. Check the Nationa
+ l Weather Service water level forecast for Cape May (ferry terminal) bef
+ ore you go: https://water.noaa.gov/gauges/cman4 . Map flooding with the 
+ Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-CMAY-20271029@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271029T075100
+DTEND;TZID=America/New_York:20271029T095100
+SUMMARY:Amplified tide near Cape May (ferry terminal) (36% chance of floo
+ ding)
+DESCRIPTION:Predicted high tide 6.26 ft MLLW at 8:51 AM at NOAA gauge Cap
+ e May (ferry terminal) (8536110). Water there has been running about 0.7
+ 4 ft above predictions. Flood level used 7.2 ft MLLW. Check the National
+  Weather Service water level forecast for Cape May (ferry terminal) befo
+ re you go: https://water.noaa.gov/gauges/cman4 . Map flooding with the S
+ ea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-CMAY-20271030@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271030T083500
+DTEND;TZID=America/New_York:20271030T103500
+SUMMARY:Amplified tide near Cape May (ferry terminal) (36% chance of floo
+ ding)
+DESCRIPTION:Predicted high tide 6.26 ft MLLW at 9:35 AM at NOAA gauge Cap
+ e May (ferry terminal) (8536110). Water there has been running about 0.7
+ 4 ft above predictions. Flood level used 7.2 ft MLLW. Check the National
+  Weather Service water level forecast for Cape May (ferry terminal) befo
+ re you go: https://water.noaa.gov/gauges/cman4 . Map flooding with the S
+ ea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-CMAY-20271115@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271115T074900
+DTEND;TZID=America/New_York:20271115T094900
+SUMMARY:Highest tides of the month near Cape May (ferry terminal) (18% ch
+ ance of flooding)
+DESCRIPTION:Predicted high tide 6.00 ft MLLW at 8:49 AM at NOAA gauge Cap
+ e May (ferry terminal) (8536110). Water there has been running about 0.7
+ 4 ft above predictions. Flood level used 7.2 ft MLLW. Check the National
+  Weather Service water level forecast for Cape May (ferry terminal) befo
+ re you go: https://water.noaa.gov/gauges/cman4 . Map flooding with the S
+ ea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-CMAY-20271116@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271116T083600
+DTEND;TZID=America/New_York:20271116T103600
+SUMMARY:Highest tides of the month near Cape May (ferry terminal) (18% ch
+ ance of flooding)
+DESCRIPTION:Predicted high tide 6.00 ft MLLW at 9:36 AM at NOAA gauge Cap
+ e May (ferry terminal) (8536110). Water there has been running about 0.7
+ 4 ft above predictions. Flood level used 7.2 ft MLLW. Check the National
+  Weather Service water level forecast for Cape May (ferry terminal) befo
+ re you go: https://water.noaa.gov/gauges/cman4 . Map flooding with the S
+ ea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-CMAY-20271117@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271117T092500
+DTEND;TZID=America/New_York:20271117T112500
+SUMMARY:Highest tides of the month near Cape May (ferry terminal) (15% ch
+ ance of flooding)
+DESCRIPTION:Predicted high tide 5.92 ft MLLW at 10:25 AM at NOAA gauge Ca
+ pe May (ferry terminal) (8536110). Water there has been running about 0.
+ 74 ft above predictions. Flood level used 7.2 ft MLLW. Check the Nationa
+ l Weather Service water level forecast for Cape May (ferry terminal) bef
+ ore you go: https://water.noaa.gov/gauges/cman4 . Map flooding with the 
+ Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-CMAY-20271214@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271214T073300
+DTEND;TZID=America/New_York:20271214T093300
+SUMMARY:Highest tides of the month near Cape May (ferry terminal) (16% ch
+ ance of flooding)
+DESCRIPTION:Predicted high tide 5.97 ft MLLW at 8:33 AM at NOAA gauge Cap
+ e May (ferry terminal) (8536110). Water there has been running about 0.7
+ 4 ft above predictions. Flood level used 7.2 ft MLLW. Check the National
+  Weather Service water level forecast for Cape May (ferry terminal) befo
+ re you go: https://water.noaa.gov/gauges/cman4 . Map flooding with the S
+ ea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-CMAY-20271215@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271215T082200
+DTEND;TZID=America/New_York:20271215T102200
+SUMMARY:Highest tides of the month near Cape May (ferry terminal) (18% ch
+ ance of flooding)
+DESCRIPTION:Predicted high tide 6.00 ft MLLW at 9:22 AM at NOAA gauge Cap
+ e May (ferry terminal) (8536110). Water there has been running about 0.7
+ 4 ft above predictions. Flood level used 7.2 ft MLLW. Check the National
+  Weather Service water level forecast for Cape May (ferry terminal) befo
+ re you go: https://water.noaa.gov/gauges/cman4 . Map flooding with the S
+ ea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-CMAY-20271216@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271216T091300
+DTEND;TZID=America/New_York:20271216T111300
+SUMMARY:Highest tides of the month near Cape May (ferry terminal) (14% ch
+ ance of flooding)
+DESCRIPTION:Predicted high tide 5.91 ft MLLW at 10:13 AM at NOAA gauge Ca
+ pe May (ferry terminal) (8536110). Water there has been running about 0.
+ 74 ft above predictions. Flood level used 7.2 ft MLLW. Check the Nationa
+ l Weather Service water level forecast for Cape May (ferry terminal) bef
+ ore you go: https://water.noaa.gov/gauges/cman4 . Map flooding with the 
+ Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR
