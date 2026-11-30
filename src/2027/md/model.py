@@ -27,7 +27,7 @@ def P(e,need):  # need = T - pred - off
 #  - NWPS lists no action level: Tolchester Beach, Lewes, Delaware City
 #  - action is reached on most days: Annapolis (2.0 ft, observed daily high at/above it on 54% of 2019-2026 days)
 #  - predicted tides cannot reach action: Chesapeake City (action 5.0, highest 2019-2027 prediction 3.72)
-LEVEL_OVERRIDE={"TOLC":2.8,"CHCY":4.3,"ANNA":2.5,"LEWE":6.2,"DELC":7.5,"BALT":2.7}   # BALT: Derek 2026-11-29 chose local 2.7 over action 2.5 (107 King days)
+LEVEL_OVERRIDE={"TOLC":2.8,"CHCY":4.3,"ANNA":2.5,"LEWE":6.0,"DELC":7.5,"BALT":2.7}   # LEWE: 6.0 = NWS minor, same as the DE calendar (Derek 2026-11-30: one level everywhere Lewes appears). BALT: Derek 2026-11-29 chose local 2.7 over action 2.5 (107 King days)
 def level(st):
     if st in LEVEL_OVERRIDE: return LEVEL_OVERRIDE[st]
     a=m[st]["cats"]["action"]
