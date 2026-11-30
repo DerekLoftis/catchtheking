@@ -36,8 +36,8 @@ h1 span{color:var(--navy)}
 .intro p{margin:0 0 6px;max-width:70ch}
 .intro .links{display:flex;flex-wrap:wrap;gap:4px 16px;font-size:14px}
 .intro a{color:var(--navy)}
-.ctk{display:inline-flex;align-items:center;gap:6px;font-weight:700}
-.ctk img{width:20px}
+.ctk{display:inline;font-weight:700;white-space:nowrap}
+.ctk img{height:1.25em;width:auto;vertical-align:-0.28em;margin-right:3px}
 .day>span,.day>svg{position:relative;z-index:1}
 .day .bgi{position:absolute;z-index:0;left:50%;top:50%;width:84%;aspect-ratio:1;transform:translate(-50%,-50%);border-radius:50%;box-sizing:border-box;pointer-events:none}
 .day .bgi.full{background:var(--full);border:1.5px solid var(--moonline)}
@@ -142,10 +142,10 @@ svg text{fill:var(--muted);font-family:var(--body)}
 <div class="intro">
   <div>
     <p><b>Catch the King</b> is a king tide flood mapping event that invites community volunteers to use Wetlands Watch's "Sea Level Rise" mobile app to collect inundation data in their neighborhoods. Tide Captains with The Landings Association have brought it to Skidaway Island, Georgia. This calendar shows when the highest tides of 2027 are most likely to put water over low ground, so you can plan flood mapping all year.</p>
-    <div class="links"><a href="https://water.noaa.gov/gauges/fpkg1" target="_blank" rel="noopener">NWS | Fort Pulaski water level forecast</a><a href="https://tidesandcurrents.noaa.gov/stationhome.html?id=8670870" target="_blank" rel="noopener">NOAA | Fort Pulaski tide gauge</a><a href="https://www.vims.edu/kingtide/" target="_blank" rel="noopener">VIMS | Catch the King</a><a href="https://www.wetlandswatch.org/what-is-a-king-tide" target="_blank" rel="noopener">Wetlands Watch | What is a King Tide?</a></div>
+    <div class="links"><a href="https://water.noaa.gov/gauges/fpkg1" target="_blank" rel="noopener">NWS | Fort Pulaski Water Level Forecast</a><a href="https://tidesandcurrents.noaa.gov/stationhome.html?id=8670870" target="_blank" rel="noopener">NOAA | Fort Pulaski Tide Gauge</a><a href="https://www.vims.edu/kingtide/" target="_blank" rel="noopener">VIMS | Catch the King</a><a href="https://www.wetlandswatch.org/what-is-a-king-tide" target="_blank" rel="noopener">Wetlands Watch | What Is a King Tide?</a></div>
   </div>
   <div>
-    <p><b>Five local tide stations, one reference gauge.</b> The five stations around Skidaway Island are NOAA prediction stations with no water level sensor. Fort Pulaski, 8 to 14 miles away at the mouth of the Savannah River, is the nearest NOAA gauge that measures water levels and has National Weather Service flood levels. Each local station gets its own King and Amplified tide heights: the predicted tide there that goes with a tide at Fort Pulaski likely to reach the NWS action level (9.2 ft MLLW). Pick the station nearest you.</p>
+    <p><b>Five Local Tide Stations, One Reference Gauge.</b> The five stations around Skidaway Island are NOAA prediction stations with no water level sensor. Fort Pulaski, 8 to 14 miles away at the mouth of the Savannah River, is the nearest NOAA gauge that measures water levels and has National Weather Service flood levels. Each local station gets its own King and Amplified tide heights: the predicted tide there that goes with a tide at Fort Pulaski likely to reach the NWS action level (9.2 ft MLLW). Pick the station nearest you.</p>
     <div class="subs" id="subs"></div>
   </div>
 </div>
@@ -155,15 +155,15 @@ svg text{fill:var(--muted);font-family:var(--body)}
     <select id="stSel"></select>
   </label>
   <div class="seg" role="group" aria-label="Filter">
-    <button id="fDay" aria-pressed="false" type="button">Daylight high tides only</button>
-    <button id="fWe" aria-pressed="false" type="button">Weekends only</button>
+    <button id="fDay" aria-pressed="false" type="button">Daylight High Tides Only</button>
+    <button id="fWe" aria-pressed="false" type="button">Weekends Only</button>
   </div>
   <div class="seg" role="group" aria-label="Number shown on each day">
-    <button id="vPct" aria-pressed="true" type="button">Flood chance %</button>
-    <button id="vFt" aria-pressed="false" type="button">Peak tide (ft MLLW)</button>
+    <button id="vPct" aria-pressed="true" type="button">Flood Chance %</button>
+    <button id="vFt" aria-pressed="false" type="button">Peak Tide (ft MLLW)</button>
   </div>
   <div class="seg" role="group" aria-label="Tide curves">
-    <button id="vCurve" aria-pressed="false" type="button">Daily tide curves</button>
+    <button id="vCurve" aria-pressed="false" type="button">Daily Tide Curves</button>
   </div>
 </div>
 
@@ -175,7 +175,7 @@ svg text{fill:var(--muted);font-family:var(--body)}
   <aside>
     <div class="card" id="detail"></div>
     <div class="card">
-      <h4 style="margin-top:0">Tide stations</h4>
+      <h4 style="margin-top:0">Tide Stations</h4>
       <svg class="map" id="map" viewBox="-60 0 420 368" width="100%" role="img" aria-label="Map of the tide stations around Skidaway Island and Fort Pulaski"></svg>
     </div>
   </aside>
@@ -183,11 +183,11 @@ svg text{fill:var(--muted);font-family:var(--body)}
 
 <div class="cols">
   <div>
-    <h3>How to read a day</h3>
+    <h3>How to Read a Day</h3>
     <p class="note"><b>King tide</b> (dark blue): the predicted high tide is high enough that water is about as likely as not (roughly 50% or more) to reach the flood level. <b>Amplified tide</b> (light blue): about a 1 in 3 chance. Each station has its own two heights in feet above MLLW, rounded to the nearest 0.05 ft, listed in the table below. The flood level is the NWS <b>action</b> level at Fort Pulaski (9.2 ft MLLW), carried to each station. The chance adds how far water has been running above NOAA's predictions at Fort Pulaski (2024–2026 average, +0.60 ft) and that gauge's day-to-day weather spread (2019–2026). Because the heights follow real water levels, shaded days increase as sea level rises. A gold underline marks each month's three highest predicted tides.</p>
   </div>
   <div>
-    <h3>How good was this method?</h3>
+    <h3>How Good Was This Method?</h3>
     <p class="note">Hindcast 2019–2026 at Fort Pulaski, each year predicted without seeing itself: on King tide days water reached the action level <b>67%</b> of the time, on Amplified days <b>39%</b>, and on unshaded days <b>3%</b>. The five Skidaway stations have no sensor, so their chances assume the same weather-driven rise as at Fort Pulaski; local readings would let us check that. Wind and storms still decide many flood days, so check the <a href="https://water.noaa.gov/gauges/fpkg1" target="_blank" rel="noopener">NWS forecast for Fort Pulaski</a> before heading out.</p>
   </div>
   <div>
@@ -195,7 +195,7 @@ svg text{fill:var(--muted);font-family:var(--body)}
     <p class="note">Heights are feet above MLLW at that station. Tides run higher up the rivers than at the ocean, so the same height means different things at Isle of Hope and Fort Pulaski. Times are local (EST/EDT); high tide reaches the Skidaway stations 8 to 50 minutes after Fort Pulaski. Predictions from NOAA CO-OPS; flood levels from NOAA NWPS.</p>
   </div>
 </div>
-<section style="margin-top:22px"><h3 style="font-family:var(--display);font-size:20px;margin:0 0 6px;color:var(--navy)">Each station's King and Amplified tide heights (ft above MLLW)</h3>
+<section style="margin-top:22px"><h3 style="font-family:var(--display);font-size:20px;margin:0 0 6px;color:var(--navy)">Each station's King and Amplified Tide Heights (ft above MLLW)</h3>
 <div class="tablewrap"><table id="gtab"></table></div>
 <p class="note">A predicted high tide at or above the King height is shaded dark; at or above the Amplified height, light. "Flood level here" is the water level at that station that goes with 9.2 ft at Fort Pulaski. Vernon View, Isle of Hope and Romerly Marsh Creek are NOAA subordinate stations (Fort Pulaski tide times and heights with a fixed adjustment); Priest Landing and Little Wassaw Island have their own NOAA harmonic predictions. Calendar feeds are posted at derekloftis.github.io/catchtheking/2027/ga/ics/. Subscribe once and your calendar picks up any updates.</p></section>
 
@@ -229,7 +229,7 @@ function moonGlyph(ds){const e=D.moon[ds]||[]; let g=""; if(e.includes("full"))g
 function moonText(ds){const e=D.moon[ds]||[]; const m={full:"Full moon",new:"New moon",perigee:"Lunar perigee"}; let t=e.map(x=>m[x]).join(", "); if(e.includes("perigee")&&(e.includes("full")||e.includes("new")))t+=" (supermoon)"; return t}
 function build(){
   const sel=document.getElementById("stSel");
-  sel.innerHTML='<option value="VA">All six stations</option>'+D.stations.map(s=>'<option value="'+s.id+'">'+s.name+(s.observed?' (NOAA reference gauge)':'')+'</option>').join("");
+  sel.innerHTML='<option value="VA">All Six Stations</option>'+D.stations.map(s=>'<option value="'+s.id+'">'+s.name+(s.observed?' (NOAA reference gauge)':'')+'</option>').join("");
   sel.value=state.st;
   sel.onchange=()=>{state.st=sel.value;save();render()};
   for(const [id,k] of [["fDay","fDay"],["fWe","fWe"],["vCurve","curve"]]){const b=document.getElementById(id); b.onclick=()=>{state[k]=!state[k];b.setAttribute("aria-pressed",state[k]);render()}}
@@ -264,9 +264,9 @@ function render(){
       if(state.sel==i) cls+=" sel";
       if(ds===TODAY) cls+=" today";
       const me=D.moon[ds]||[]; const ctk=false;
-      if(ctk){cls+=" ctkday";inner='<img class="bgi crown" src="'+A.logos.crown+'" alt="">'+inner; title+=" · Catch the King 2027";}
+      if(ctk){cls+=" ctkday";inner='<img class="bgi crown" src="'+A.logos.crown+'" alt="">'+inner; title+=" | Catch the King 2027";}
       else if(me.length){const ph=me.includes("full")?"full":me.includes("new")?"new":""; const pg=me.includes("perigee");
-        inner='<i class="bgi '+(ph||"peri")+(ph&&pg?" super":"")+'"></i>'+inner; if(ph)cls+=" moon"; title+=" · "+moonText(ds);}
+        inner='<i class="bgi '+(ph||"peri")+(ph&&pg?" super":"")+'"></i>'+inner; if(ph)cls+=" moon"; title+=" | "+moonText(ds);}
       h+='<div class="'+cls+'" tabindex="0" role="button" data-i="'+i+'" title="'+title+'" aria-label="'+title+'">'+inner+'</div>';
     }
     h+='</div></div>';
@@ -302,24 +302,24 @@ function detail(){
   if(va){
     const rows=D.stations.map(s=>({s,r:rec(s.id,i)})).sort((a,b)=>b.r[F.p_action]-a.r[F.p_action]);
     const v=vaDay(i);
-    el.innerHTML='<h2>'+fmtDate(i)+'</h2><p class="note" style="margin:4px 0 0">King tide at <b>'+v.k+'</b> of '+NST+' stations'+(mt?' · '+mt:'')+'</p>'+
-     '<h4>Chance of reaching flood level</h4><div class="tablewrap"><table><thead><tr><th>Station</th><th>High tide</th><th>ft</th><th>Chance</th></tr></thead><tbody>'+
+    el.innerHTML='<h2>'+fmtDate(i)+'</h2><p class="note" style="margin:4px 0 0">King tide at <b>'+v.k+'</b> of '+NST+' stations'+(mt?' | '+mt:'')+'</p>'+
+     '<h4>Chance of Reaching Flood Level</h4><div class="tablewrap"><table><thead><tr><th>Station</th><th>High tide</th><th>ft</th><th>Chance</th></tr></thead><tbody>'+
      rows.map(({s,r})=>'<tr data-st="'+s.id+'"><td>'+s.name+'</td><td>'+t12(r[F.pred_time])+'</td><td>'+r[F.pred_max].toFixed(1)+'</td><td><span class="chip t'+r[F.tier]+'">'+r[F.p_action]+'%</span></td></tr>').join("")+
      '</tbody></table></div><p class="note">Tap a station to open its calendar.</p>';
     el.querySelectorAll("tr[data-st]").forEach(tr=>tr.onclick=()=>{state.st=tr.dataset.st;document.getElementById("stSel").value=state.st;save();render()});
   } else {
     const s=ST[state.st], r=rec(state.st,i); const lab=["Ordinary tide","Amplified tide","King tide"][r[F.tier]];
     const dayHigh=r[F.day_high]!=null && r[F.day_high_time]!=r[F.pred_time];
-    el.innerHTML='<h2>'+fmtDate(i)+'</h2><p class="note" style="margin:4px 0 8px">'+s.name+' · <span class="chip t'+r[F.tier]+'">'+lab+'</span>'+(mt?' · '+mt:'')+'</p>'+
-     '<div class="big">'+r[F.p_action]+'%</div><div class="note">chance water reaches '+lvlName(s)+' ('+s.action.toFixed(1)+' ft'+(s.observed?'':' here, which goes with '+s.nws_action.toFixed(1)+' ft at Fort Pulaski')+') · '+r[F.p_minor]+'% chance of NWS minor flooding ('+s.minor.toFixed(1)+' ft'+(s.observed?'':' here')+')</div>'+
+    el.innerHTML='<h2>'+fmtDate(i)+'</h2><p class="note" style="margin:4px 0 8px">'+s.name+' | <span class="chip t'+r[F.tier]+'">'+lab+'</span>'+(mt?' | '+mt:'')+'</p>'+
+     '<div class="big">'+r[F.p_action]+'%</div><div class="note">chance water reaches '+lvlName(s)+' ('+s.action.toFixed(1)+' ft'+(s.observed?'':' here, which goes with '+s.nws_action.toFixed(1)+' ft at Fort Pulaski')+') | '+r[F.p_minor]+'% chance of NWS minor flooding ('+s.minor.toFixed(1)+' ft'+(s.observed?'':' here')+')</div>'+
      gauge(s,r)+dayCurve(s,i)+
      '<dl><dt>Highest tide</dt><dd>'+r[F.pred_max].toFixed(2)+' ft at '+t12(r[F.pred_time])+'</dd>'+
      (dayHigh?'<dt>Best daylight tide</dt><dd>'+r[F.day_high].toFixed(2)+' ft at '+t12(r[F.day_high_time])+'</dd>':'')+
      '<dt>Running above prediction</dt><dd>+'+s.offset.toFixed(2)+' ft (Fort Pulaski, 2024–26 average)</dd>'+
      '<dt>Daylight</dt><dd>'+t12(r[F.sunrise])+' – '+t12(r[F.sunset])+'</dd>'+
      '<dt>King tide here</dt><dd>predicted ≥ '+s.king_ft.toFixed(2)+' ft</dd><dt>Amplified here</dt><dd>'+s.amp_ft.toFixed(2)+' ft up to '+s.king_ft.toFixed(2)+' ft</dd></dl>'+
-     (r[F.tier]>0||r[F.best_window]?'<p style="margin:8px 0 0"><a class="btn" target="_blank" rel="noopener" href="'+gcalDay(s,i)+'">Add this day to Google Calendar</a></p>':'')+
-     '<p class="note">Map from about an hour before to an hour after the high tide. <a href="'+s.fc+'" target="_blank" rel="noopener">NWS water level forecast for Fort Pulaski</a> · <a href="'+s.tw+'" target="_blank" rel="noopener">NOAA tide predictions for '+s.name+' ('+s.nos+')</a></p>';
+     (r[F.tier]>0||r[F.best_window]?'<p style="margin:8px 0 0"><a class="btn" target="_blank" rel="noopener" href="'+gcalDay(s,i)+'">Add This Day to Google Calendar</a></p>':'')+
+     '<p class="note">Map from about an hour before to an hour after the high tide. <a href="'+s.fc+'" target="_blank" rel="noopener">NWS water level forecast for Fort Pulaski</a> | <a href="'+s.tw+'" target="_blank" rel="noopener">NOAA tide predictions for '+s.name+' ('+s.nos+')</a></p>';
   }
 }
 function drawMap(){
@@ -354,14 +354,14 @@ function dayCurve(s,i){ // NOAA-style daily curve with high/low labels
   const x=m=>L+m/1440*(W-L-Rr), y=h=>T+(b-h)/(b-a)*(H-T-B); const r=rec(id,i);
   const hm=t=>{const [p,q]=t.split(":").map(Number);return p*60+q}; const sr=hm(r[F.sunrise]), ss=hm(r[F.sunset]);
   let d=""; for(let k=0;k<=96;k++){const m=k*15; d+=(k?"L":"M")+x(m).toFixed(1)+","+y(tideAt(id,i*1440+m)).toFixed(1)}
-  let out='<h4>Predicted tide this day</h4><svg viewBox="0 0 '+W+' '+H+'" width="100%" role="img" aria-label="Predicted tide curve for the day">'+
+  let out='<h4>Predicted Tide This Day</h4><svg viewBox="0 0 '+W+' '+H+'" width="100%" role="img" aria-label="Predicted tide curve for the day">'+
     '<rect x="'+L+'" y="'+T+'" width="'+(x(sr)-L)+'" height="'+(H-T-B)+'" fill="var(--chip)"/><rect x="'+x(ss)+'" y="'+T+'" width="'+(W-Rr-x(ss))+'" height="'+(H-T-B)+'" fill="var(--chip)"/>'+
     '<line x1="'+L+'" x2="'+(W-Rr)+'" y1="'+y(s.king_ft)+'" y2="'+y(s.king_ft)+'" stroke="var(--king)" stroke-dasharray="4 3"/><text x="'+(L+2)+'" y="'+(y(s.king_ft)-3)+'" font-size="9" text-anchor="start">King '+s.king_ft.toFixed(2)+'</text>'+
     '<line x1="'+L+'" x2="'+(W-Rr)+'" y1="'+y(s.amp_ft)+'" y2="'+y(s.amp_ft)+'" stroke="var(--amp)" stroke-dasharray="4 3"/>'+
     '<path d="'+d+'L'+x(1440)+','+(H-B)+'L'+x(0)+','+(H-B)+'Z" fill="var(--watch)" stroke="none"/><path d="'+d+'" fill="none" stroke="var(--navy)" stroke-width="2"/>';
   const e=EV[id]; for(let k=0;k<e.length;k+=2){const m=e[k]-i*1440; if(m<0||m>=1440)continue; const h=e[k+1]/100; const up=tideAt(id,e[k]-30)<h; const hh=Math.floor(m/60),mm=m%60;
     const xx=Math.min(Math.max(x(m),L+22),W-Rr-22);
-    out+='<circle cx="'+x(m)+'" cy="'+y(h)+'" r="2.5" fill="var(--navy)"/><text x="'+xx+'" y="'+(up?y(h)-5:y(h)+11)+'" font-size="9.5" text-anchor="middle" style="fill:var(--ink)">'+h.toFixed(1)+' ft · '+t12(String(hh).padStart(2,"0")+":"+String(mm).padStart(2,"0")).replace(" ","")+'</text>'}
+    out+='<circle cx="'+x(m)+'" cy="'+y(h)+'" r="2.5" fill="var(--navy)"/><text x="'+xx+'" y="'+(up?y(h)-5:y(h)+11)+'" font-size="9.5" text-anchor="middle" style="fill:var(--ink)">'+h.toFixed(1)+' ft | '+t12(String(hh).padStart(2,"0")+":"+String(mm).padStart(2,"0")).replace(" ","")+'</text>'}
   out+=[0,6,12,18,24].map(hh=>'<text x="'+x(hh*60)+'" y="'+(H-5)+'" font-size="9" text-anchor="'+(hh==0?"start":hh==24?"end":"middle")+'">'+(hh==0||hh==24?"12am":hh==12?"noon":hh>12?(hh-12)+"pm":hh+"am")+'</text>').join("");
   return out+'</svg>';
 }

@@ -39,3 +39,8 @@ Run by hand: `pip install numpy pandas; python src/2026/live/update.py --force` 
   `setup/daily.py S/data/raw S/data/daily.pkl`, `setup/thresholds.py S`, then `setup/dynamic_2026.py S config/dynamic_2026.json`.
   NC local levels (Wilmington 5.7, Oregon Inlet 2.0, Hatteras 1.4 ft) come from `setup/nc_override.py`.
 - Moon: `setup/moon_2026.py config/moon_2026.json` (pip install ephem).
+- Flood chance %: `setup/chance_2026.py S` (after `setup/fetch.py S/data/raw` and `setup/daily.py S/data/raw S/data/daily.pkl`)
+  writes `2026/<state>/data/chance.json`, the 2019–2025 weather-residual percentiles by month that the page uses to show each
+  day's chance of reaching the flood level (same method as the 2027 calendars; default number on days not yet graded).
+- Map: `setup/map_2026.py` copies the right-side map (basemap, water mask, nearest-gauge regions) from `2027/va/` and
+  `2027/nc/` into `2026/<state>/data/map.json`.

@@ -29,7 +29,7 @@ for p in pages:
         errors.append(f"missing page {p.relative_to(ROOT)}")
         continue
     t = p.read_text(encoding="utf-8")
-    if re.search(r"vims\.edu(/|%2F)kingtide(/|%2F)20\d\d", t):
+    if re.search(r"vims\.edu(/|%2F)kingtide(/|%2F)20\d\d(?!(/|%2F)archive)", t):
         errors.append(f"{p.relative_to(ROOT)}: still links to old vims.edu/kingtide/<year> feed path")
     for url in set(re.findall(re.escape(BASE_URL) + r"[^\"'\s<>)]+\.ics", t)):
         local = ROOT / url[len(BASE_URL):]

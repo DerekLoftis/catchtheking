@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>2026 North Carolina King Tides Calendar, graded live</title>
+<title>2026 North Carolina King Tides Calendar</title>
 <meta name="description" content="The 2026 North Carolina King Tides calendar, original and dynamic versions, graded every day against 6 NOAA tide gauges.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700&family=Source+Sans+3:wght@400;600;700&display=swap">
@@ -90,8 +90,7 @@ button:focus-visible,select:focus-visible,.day:focus-visible{outline:2px solid v
 .day svg.tc .pr{stroke:var(--pred);stroke-width:1.4}
 .day svg.tc .ob{stroke-width:1.6}
 .day.t2 svg.tc .pr{stroke:#9cc4ff}
-aside{position:sticky;top:10px;display:flex;flex-direction:column;gap:14px;min-width:0}
-@media (max-width:980px){aside{position:static}}
+aside{display:flex;flex-direction:column;gap:14px;min-width:0}
 .card{background:var(--paper);border:1px solid var(--line);border-radius:4px;padding:14px}
 .card h2{font-family:var(--display);font-size:22px;margin:0;line-height:1.1}
 .card h4{font-family:var(--display);font-size:15px;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin:12px 0 4px}
@@ -116,15 +115,27 @@ svg text{fill:var(--muted);font-family:var(--body)}
 footer{margin-top:26px;border-top:3px solid var(--navy);padding-top:10px}
 footer img{max-width:100%;height:auto;background:#fff;border-radius:4px;padding:6px}
 .loading{padding:40px;text-align:center;color:var(--muted)}
+.day .p{font-size:9px;line-height:1;position:relative;z-index:2;opacity:.95}
+.big{font-family:var(--display);font-size:46px;font-weight:700;line-height:1;color:var(--navy);margin-top:8px}
+.score .sub2 td:first-child{padding-left:16px;color:var(--muted)}
+/* right-side map, as on the 2027 calendars */
+.map{--land:#f4f2ee;--water:#e6eff5;--reg:rgba(95,104,112,.38);--regline:#4d5760;--regsel:#d6dadd}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .map{--land:#1e2a36;--water:#122030;--reg:rgba(150,160,170,.38);--regline:#aeb8c2;--regsel:#56606a}}
+:root[data-theme="dark"] .map{--land:#1e2a36;--water:#122030;--reg:rgba(150,160,170,.38);--regline:#aeb8c2;--regsel:#56606a}
+.map .reg{fill:var(--reg);stroke:var(--regline);stroke-width:1;stroke-dasharray:4 3;cursor:pointer}
+.map .reg.on{fill:var(--regsel);stroke:var(--tide);stroke-width:2;stroke-dasharray:5 3}
+.map .water{fill:var(--water)}
+.map text{paint-order:stroke;stroke:var(--paper);stroke-width:3px;stroke-linejoin:round;fill:var(--ink)}
+.map g{cursor:pointer}
 </style>
 </head>
 <body>
 <div class="wrap">
 <header>
   <div>
-    <h1>2026 North Carolina <span>King Tides</span> Calendar, graded live</h1>
+    <h1>2026 North Carolina <span>King Tides</span> Calendar</h1>
     <p class="sub">Every day of 2026 so far, graded against what the water actually did at the six NOAA tide gauges in North Carolina, with wind, rain and the Gulf Stream taken into account.</p>
-    <p class="crumbs"><a href="../../">All calendars</a> · <a href="../../" id="next">2027 calendars</a> · <a href="../CTK2026_live_scores.csv">Scores (CSV)</a> · <a href="../CTK2026_live_grading_by_day.csv">Every graded day (CSV)</a></p>
+    <p class="crumbs"><a href="../../">All Calendars</a> | <a href="../../2027/nc/" id="next">2027 North Carolina Calendar</a> | <a href="../CTK2026_live_scores.csv">Scores (CSV)</a> | <a href="../CTK2026_live_grading_by_day.csv">Every Graded Day (CSV)</a></p>
   </div>
   <img src="../../assets/CTK2027_king_cutout.png" alt="Catch the King">
 </header>
@@ -132,15 +143,19 @@ footer img{max-width:100%;height:auto;background:#fff;border-radius:4px;padding:
 <div id="banner"></div>
 <div class="controls">
   <div class="seg" role="group" aria-label="Calendar version">
-    <button id="vStatic" aria-pressed="true">Original 2026 calendar</button>
-    <button id="vDynamic" aria-pressed="false">Dynamic 2026 calendar (per gauge)</button>
+    <button id="vStatic" aria-pressed="true">Original 2026 Calendar</button>
+    <button id="vDynamic" aria-pressed="false">Dynamic 2026 Calendar (Per Gauge)</button>
   </div>
   <label for="gSel">Gauge <select id="gSel"></select></label>
-  <button class="tog" id="tObs" aria-pressed="true"><i style="background:linear-gradient(90deg,var(--obsp) 50%,var(--obsv) 50%)"></i>Observed water level</button>
-  <button class="tog" id="tPred" aria-pressed="false"><i style="background:var(--pred)"></i>Predicted tide</button>
-  <label for="ySel">Score against <select id="ySel">
-    <option value="fm">High water used in earlier gradings</option>
-    <option value="L">The gauge's flood level</option>
+  <div class="seg" role="group" aria-label="Number shown on days not yet graded">
+    <button id="vPct" aria-pressed="true" type="button">Flood Chance %</button>
+    <button id="vFt" aria-pressed="false" type="button">Peak Tide (ft MLLW)</button>
+  </div>
+  <button class="tog" id="tObs" aria-pressed="true"><i style="background:linear-gradient(90deg,var(--obsp) 50%,var(--obsv) 50%)"></i>Observed Water Level</button>
+  <button class="tog" id="tPred" aria-pressed="false"><i style="background:var(--pred)"></i>Predicted Tide</button>
+  <label for="ySel">Score Against <select id="ySel">
+    <option value="fm">High Water Used in Earlier Gradings</option>
+    <option value="L">The Gauge's Flood Level</option>
   </select></label>
 </div>
 <div class="main">
@@ -150,23 +165,26 @@ footer img{max-width:100%;height:auto;background:#fff;border-radius:4px;padding:
   </div>
   <aside>
     <div class="card" id="detail"></div>
-    <div class="card" id="score"></div>
+    <div class="card"><h4 style="margin-top:0">Nearest-Gauge Regions</h4>
+      <svg class="map" id="map" viewBox="0 0 300 372" width="100%" role="img" aria-label="Map of the tide gauges and their regions"></svg>
+      <p class="note" id="mapNote" style="margin:6px 0 0"></p></div>
+    <div class="card score" id="score"></div>
   </aside>
 </div>
 <div class="card" style="margin-top:20px">
-  <h2 id="poolTitle">Every gauge, January 1 to date</h2>
+  <h2 id="poolTitle">Every Gauge, January 1 to Date</h2>
   <p class="note" id="poolNote"></p>
   <div class="tablewrap"><table class="pool" id="pool"></table></div>
 </div>
 <div class="cols">
-  <div><h3>How each day is graded</h3><p class="note" id="howHigh"></p>
+  <div><h3>How Each Day Is Graded</h3><p class="note" id="howHigh"></p>
   <p class="note">A shaded day is a forecast that the tide will run high. Once a day has passed, its border shows how that went: <b style="color:var(--hit)">green</b> when the shaded day brought high water; <b style="color:var(--fa)">orange</b> when it didn't (a dashed orange border means the wind was blowing water away from the gauge, so the day is not counted against the calendar); and for high water on an unshaded day, <b style="color:var(--wind)">magenta</b> when sustained wind over 15 mph from a direction that piles water up at this gauge explains it, <b style="color:var(--rain)">cyan</b> for more than half an inch of rain over two days, and <b style="color:var(--tide)">red</b> when neither did, a miss the tide calendar itself should have caught. A <b style="color:#b38f00">yellow ring</b> marks a weak Gulf Stream day, when water tends to stack up along the coast.</p></div>
-  <div><h3>The two calendars</h3><p class="note" id="howCal"></p>
+  <div><h3>The Two Calendars</h3><p class="note" id="howCal"></p>
   <p class="note">The scores: CSI (critical success index) is hits ÷ (hits + misses + commissions), out of 100. "Weather-adjusted" drops the misses that wind or rain explain and the excused commissions; "+ Gulf Stream" also drops misses on weak Gulf Stream days.</p></div>
-  <div><h3>Data and updates</h3><p class="note">Water levels, tide predictions and wind come from NOAA CO-OPS (tidesandcurrents.noaa.gov), in feet above MLLW, local time. Rain is the nearest airport weather station (ASOS, via Iowa Environmental Mesonet), because NOAA tide gauges don't measure rain. Gauges without a working anemometer borrow wind from the nearest one. The Gulf Stream index is the Lake Worth Pier sea-level proxy for the Florida Current. The observed line is <b style="color:var(--obsp)">red while NOAA's data are preliminary</b> and turns <b style="color:var(--obsv)">green once NOAA verifies them</b>, usually within a month or two; days are regraded when that happens. The page updates every day at 12:30 pm Eastern and grades the day before.</p></div>
+  <div><h3>Data and Updates</h3><p class="note">Water levels, tide predictions and wind come from NOAA CO-OPS (tidesandcurrents.noaa.gov), in feet above MLLW, local time. Rain is the nearest airport weather station (ASOS, via Iowa Environmental Mesonet), because NOAA tide gauges don't measure rain. Gauges without a working anemometer borrow wind from the nearest one. The Gulf Stream index is the Lake Worth Pier sea-level proxy for the Florida Current. The observed line is <b style="color:var(--obsp)">red while NOAA's data are preliminary</b> and turns <b style="color:var(--obsv)">green once NOAA verifies them</b>, usually within a month or two; days are regraded when that happens. The page updates every day at 12:30 pm Eastern and grades the day before.</p></div>
 </div>
 <footer>
-  <p class="note">Catch the King is run by VIMS CCRM and Wetlands Watch with community partners. <a href="https://www.vims.edu/kingtide/">VIMS | Catch the King</a> · <a href="https://wetlandswatch.org/catchtheking">Wetlands Watch | Catch the King</a> · <a href="https://tidesandcurrents.noaa.gov/high-tide-flooding/monthly-outlook.html">NOAA high tide flooding outlook</a></p>
+  <p class="note">Catch the King is run by <a href="https://wetlandswatch.org/">Wetlands Watch</a> and the <a href="https://www.vims.edu/kingtide/">Virginia Institute of Marine Science (VIMS) Center for Coastal Resources Management (CCRM)</a> in collaboration with our invaluable community partners:</p>
   <img src="../../assets/CTK2027_community_partners_logos.png" alt="Catch the King community partners">
 </footer>
 </div>
@@ -181,16 +199,22 @@ const GRADE={H:["Hit","var(--hit)","The calendar shaded this day and the water r
  F:["Commission","var(--fa)","The calendar shaded this day but the water did not run high."],
  X:["Commission, excused","var(--fa)","Shaded but no high water, and the wind was blowing water away from the gauge (expected set-down of 0.2 ft or more), so it is not counted."],
  N:["Correct","var(--line)","Unshaded, and no high water."]};
-let D=null, F={}, days=[], CUR={}, TODAY="", st={ver:"static",g:null,obs:true,pred:false,yard:"fm",sel:null};
+let D=null, F={}, days=[], CUR={}, TODAY="", CH=null, MAP=null, st={ver:"static",g:null,obs:true,pred:false,yard:"fm",sel:null,val:"pct"};
 const iso=d=>d.toISOString().slice(0,10);
 function etToday(){return new Intl.DateTimeFormat("en-CA",{timeZone:"America/New_York",year:"numeric",month:"2-digit",day:"2-digit"}).format(new Date())}
-function save(){try{localStorage.setItem("ctk26"+STATE,JSON.stringify({ver:st.ver,g:st.g,obs:st.obs,pred:st.pred,yard:st.yard}))}catch(e){}}
+function save(){try{localStorage.setItem("ctk26"+STATE,JSON.stringify({ver:st.ver,g:st.g,obs:st.obs,pred:st.pred,yard:st.yard,val:st.val}))}catch(e){}}
 function restore(){try{const o=JSON.parse(localStorage.getItem("ctk26"+STATE)||"{}"); Object.assign(st,o)}catch(e){}}
 const R=(g,i)=>D.days[g][i];
 function tier(g,i){return st.ver=="static"?(D.static_tiers[iso(days[i])]||0):R(g,i)[F.dynamic]}
 function cls(g,i){return R(g,i)[F["c_"+(st.ver=="static"?"s":"d")+(st.yard=="L"?"L":"")]]}
 function gsOf(g,i){const r=R(g,i), c=cls(g,i); if(!c)return""; if(r[F.gs]==1)return" gsw"; if(r[F.gs]==-1&&(c=="F"||c=="X"))return" gss"; return""}
 function G(){return D.gauges.find(x=>x.id==st.g)}
+// chance (%) that the day's high water reaches the gauge's flood level, as on the 2027 calendars (data/chance.json)
+function chance(g,i){const c=CH&&CH.gauges[g], r=R(g,i); if(!c||r[F.pred_max]==null)return null;
+  const q=c.q[days[i].getUTCMonth()], need=c.flood_level-c.offset-r[F.pred_max];
+  if(need<=q[0])return 100; if(need>q[100])return 0; let k=0; while(q[k+1]<need)k++;
+  const f=(k+(q[k+1]>q[k]?(need-q[k])/(q[k+1]-q[k]):0))/100; return Math.round(100*(1-f))}
+const graded=(ds)=>ds<=D.graded_through;
 function t12(hm){if(!hm)return"—";let[h,m]=hm.split(":").map(Number);const ap=h>=12?"pm":"am";h=h%12||12;return h+":"+String(m).padStart(2,"0")+" "+ap}
 async function curves(g){if(!CUR[g]){const r=await fetch("data/curves_"+g+".json",{cache:"no-cache"}); CUR[g]=await r.json()} return CUR[g]}
 function monthRange(c,mo){let a=1e9,b=-1e9; const i0=days.findIndex(d=>d.getUTCMonth()==mo), n=days.filter(d=>d.getUTCMonth()==mo).length;
@@ -210,7 +234,7 @@ async function render(){
     const [a,b]=c?monthRange(c,mo):[0,1];
     let cnt={H:0,miss:0,F:0};
     for(let i=first;i<first+n;i++){const k=cls(st.g,i); if(k=="H")cnt.H++; else if("TGWR".includes(k)&&k)cnt.miss++; else if(k=="F")cnt.F++}
-    const sm=(cnt.H+cnt.miss+cnt.F)?cnt.H+" hit · "+cnt.miss+" miss · "+cnt.F+" comm.":"";
+    const sm=(cnt.H+cnt.miss+cnt.F)?cnt.H+" hit | "+cnt.miss+" miss | "+cnt.F+" comm.":"";
     h+='<div class="month"><h3>'+MON[mo]+'<small>'+sm+'</small></h3><div class="grid">'+["S","M","T","W","T","F","S"].map(x=>'<div class="dow">'+x+'</div>').join("");
     for(let k=0;k<days[first].getUTCDay();k++) h+='<div></div>';
     for(let i=first;i<first+n;i++){
@@ -221,18 +245,21 @@ async function render(){
       if(ds==TODAY) cl+=" today";
       if(st.sel==i) cl+=" sel";
       let inner='<span class="n">'+d.getUTCDate()+'</span>';
-      if(!c && r[F.obs_max]!=null && ds<=D.graded_through) inner+='<span class="o">'+r[F.obs_max].toFixed(1)+'</span>';
+      if(!c && r[F.obs_max]!=null && graded(ds)) inner+='<span class="o">'+r[F.obs_max].toFixed(1)+'</span>';
+      else if(!graded(ds)){ if(st.val=="ft"){if(r[F.pred_max]!=null) inner+='<span class="p">'+r[F.pred_max].toFixed(1)+'</span>'}
+        else {const p=chance(st.g,i); if(t>0&&p!=null) inner+='<span class="p">'+p+'%</span>'} }
       const mg=moonGlyph(ds); if(mg) inner+='<span class="mg">'+mg+'</span>';
       if(D.ctk.includes(ds)) inner+='<img class="crown" src="../../assets/CTK_crown_clean.png" alt="">';
       if(c) inner+=cellCurve(c,i,a,b);
-      const lab=MON[mo]+" "+d.getUTCDate()+": "+(["unshaded","Amplified","King tide"][t])+(k?", "+GRADE[k][0]:"")+(ds==TODAY?" (today)":"");
+      const pc=chance(st.g,i);
+      const lab=MON[mo]+" "+d.getUTCDate()+": "+(["unshaded","Amplified","King tide"][t])+(k?", "+GRADE[k][0]:(pc!=null?", "+pc+"% chance of reaching the flood level":""))+(ds==TODAY?" (today)":"");
       h+='<div class="'+cl+'" tabindex="0" role="button" data-i="'+i+'" title="'+lab+'" aria-label="'+lab+'">'+inner+'</div>';
     }
     h+='</div></div>';
   }
   y.innerHTML=h;
   y.querySelectorAll(".day").forEach(el=>{const f=()=>{st.sel=+el.dataset.i;render()}; el.onclick=f; el.onkeydown=e=>{if(e.key=="Enter"||e.key==" "){e.preventDefault();f()}}});
-  legend(); detail(c); score(); pool();
+  legend(); detail(c); drawMap(); score(); pool();
 }
 function legend(){
   const kl=STATE=="va"?(st.ver=="static"?"King tide (Sewells Point over 3.5 ft)":"King tide (about a 50% chance of reaching this gauge's flood level)"):(st.ver=="static"?"King Tide":"King tide (about a 50% chance of reaching this gauge's flood level)");
@@ -244,7 +271,7 @@ function legend(){
    '<span>'+b("var(--fa)")+'Commission</span><span><i class="sw" style="outline:3px dashed var(--fa);outline-offset:-3px;box-shadow:none"></i>Commission excused (offshore wind)</span>'+
    '<span><i class="sw" style="box-shadow:0 0 0 3px var(--gs)"></i>Weak Gulf Stream</span><span><i class="sw" style="box-shadow:0 0 0 3px var(--today)"></i>Today</span>'+
    '<span><i class="sw" style="height:3px;background:var(--obsp)"></i>Observed, preliminary</span><span><i class="sw" style="height:3px;background:var(--obsv)"></i>Observed, NOAA verified</span><span><i class="sw" style="height:3px;background:var(--pred)"></i>Predicted tide</span>'+
-   '<span>○ full · ● new · ◦ perigee · ☆★ supermoon</span>';
+   '<span>% = chance of reaching the flood level (days not yet graded)</span><span>○ full | ● new | ◦ perigee | ☆★ supermoon</span>';
 }
 function fmtDate(i){return days[i].toLocaleDateString("en-US",{weekday:"long",month:"long",day:"numeric",year:"numeric",timeZone:"UTC"})}
 function dayCurve(c,i,g){
@@ -257,7 +284,7 @@ function dayCurve(c,i,g){
   let a=Math.min(...vals)-0.2,b=Math.max(...vals,g.high_water)+0.3;
   const x=k=>L+k/47*(W-L-Rr), y=v=>T+(b-v)/(b-a)*(H-T-B);
   const pth=arr=>{let d="",pen=false;for(let k=0;k<48;k++){const v=arr[i*48+k]; if(v==null){pen=false;continue} d+=(pen?"L":"M")+x(k).toFixed(1)+","+y(v/100).toFixed(1); pen=true} return d};
-  let s='<h4>Water level this day (ft MLLW)</h4><svg viewBox="0 0 '+W+' '+H+'" width="100%" role="img" aria-label="Predicted and observed water level for the day">';
+  let s='<h4>Water Level This Day (ft MLLW)</h4><svg viewBox="0 0 '+W+' '+H+'" width="100%" role="img" aria-label="Predicted and observed water level for the day">';
   for(const [v,lab,col] of lines){ if(v>b||v<a)continue; const left=col=="var(--hit)"; s+='<line x1="'+L+'" x2="'+(W-Rr)+'" y1="'+y(v)+'" y2="'+y(v)+'" stroke="'+col+'" stroke-dasharray="4 3"/><text x="'+(left?L+2:W-Rr)+'" y="'+(y(v)-3)+'" font-size="9" text-anchor="'+(left?"start":"end")+'">'+lab+'</text>'}
   const step=(b-a)>3?1:0.5; for(let v=Math.ceil(a/step)*step;v<=b;v+=step) s+='<text x="'+(L-4)+'" y="'+(y(v)+3)+'" font-size="9" text-anchor="end">'+v.toFixed(1)+'</text>';
   s+='<path d="'+pth(c.pred)+'" fill="none" stroke="var(--pred)" stroke-width="1.8"/>';
@@ -272,13 +299,15 @@ function detail(c){
   const ds=iso(days[i]), r=R(g.id,i), k=cls(g.id,i), t=tier(g.id,i);
   const ts=D.static_tiers[ds]||0, td=r[F.dynamic];
   const tn=["Unshaded","Amplified","King tide"];
-  let h='<h2>'+fmtDate(i)+'</h2><p class="note" style="margin:4px 0 0">'+g.name+' (NOAA '+g.noaa+')'+(ds==TODAY?' · today':'')+'</p>';
+  let h='<h2>'+fmtDate(i)+'</h2><p class="note" style="margin:4px 0 0">'+g.name+' (NOAA '+g.noaa+')'+(ds==TODAY?' | today':'')+'</p>';
   if(k){const [lab,col,txt]=GRADE[k]; h+='<div class="verdict"><i style="'+(k=="X"?'outline:3px dashed '+col+';outline-offset:-3px':'box-shadow:inset 0 0 0 3px '+col)+(r[F.gs]==1?';box-shadow:0 0 0 3px var(--gs),inset 0 0 0 3px '+col:'')+'"></i>'+lab+'</div><p class="note" style="margin:0">'+txt+'</p>'}
-  else if(ds>D.graded_through) h+='<p class="note">'+(ds==TODAY?'Today is graded tomorrow at 12:30 pm.':'Not graded yet.')+'</p>';
+  else if(ds>D.graded_through){const p=chance(g.id,i); if(p!=null) h+='<div class="big">'+p+'%</div><p class="note" style="margin:0">chance the water reaches '+(g.level_source=="NWS action"?"the NWS action level":"the local flood level")+' ('+g.flood_level.toFixed(1)+' ft MLLW)</p>';
+    h+='<p class="note">'+(ds==TODAY?'Today is graded tomorrow at 12:30 pm.':'Not graded yet.')+'</p>'}
   else h+='<p class="note">No complete NOAA record for this day, so it is not graded.</p>';
   h+='<dl><dt>Original calendar</dt><dd>'+tn[ts]+'</dd><dt>Dynamic calendar</dt><dd>'+tn[td]+(r[F.pred_max]!=null?' (predicted '+r[F.pred_max].toFixed(2)+' ft; King '+g.king.toFixed(2)+', Amplified '+g.amp.toFixed(2)+')':'')+'</dd>'+
    '<dt>Predicted high</dt><dd>'+(r[F.pred_max]!=null?r[F.pred_max].toFixed(2)+' ft at '+t12(r[F.pred_t]):'—')+'</dd>'+
    '<dt>Observed high</dt><dd>'+(r[F.obs_max]!=null?r[F.obs_max].toFixed(2)+' ft at '+t12(r[F.obs_t])+' <span class="note">('+(r[F.q]=="v"?"NOAA verified":"preliminary")+')</span>':'—')+'</dd>'+
+   (chance(g.id,i)!=null?'<dt>Chance of flood level</dt><dd>'+chance(g.id,i)+'% (from the predicted tide)</dd>':'')+
    '<dt>High water at</dt><dd>'+(st.yard=="L"?g.flood_level.toFixed(2)+' ft (flood level)':g.high_water.toFixed(2)+' ft')+'</dd>';
   if(k) h+='<dt>Strongest wind</dt><dd>'+(r[F.wind_mph]!=null?r[F.wind_mph].toFixed(0)+' mph sustained':'—')+'</dd>'+
    '<dt>Wind effect</dt><dd>'+(r[F.wind_effect_ft]!=null?(r[F.wind_effect_ft]>=0?'+':'')+r[F.wind_effect_ft].toFixed(2)+' ft'+(r[F.wind_from]!=null?' (from '+r[F.wind_from]+'°)':''):'—')+'</dd>'+
@@ -291,12 +320,12 @@ function detail(c){
 const pct=v=>v==null?"—":v.toFixed(0);
 function score(){
   const g=G(), y=st.yard, s=D.stats[g.id]["static_"+y], d=D.stats[g.id]["dynamic_"+y];
-  const rows=[["Hits","hits"],["Misses","misses"],["· tide only","miss_tide"],["· wind","miss_wind"],["· rain","miss_rain"],["· weak Gulf Stream","miss_gulfstream"],["Commissions","commissions"],["· excused (offshore wind)","commissions_excused"],["Shaded days","shaded"],["High water days","high_water_days"]];
+  const rows=[["Hits","hits"],["Misses","misses"],["tide only","miss_tide",1],["wind","miss_wind",1],["rain","miss_rain",1],["weak Gulf Stream","miss_gulfstream",1],["Commissions","commissions"],["excused (offshore wind)","commissions_excused",1],["Shaded days","shaded"],["High water days","high_water_days"]];
   const sc=[["CSI","CSI_old"],["CSI, weather-adjusted","CSI_weather"],["CSI, + Gulf Stream","CSI_weather_GS"],["King days with high water","king_reached_pct","%"],["Amplified days with high water","amplified_reached_pct","%"],["Unshaded days with high water","unshaded_reached_pct","%"]];
   const bt=(a,b,hi)=>a==null||b==null||a==b?["",""]:((a>b)==hi?[' class="better"',""]:["",' class="better"']);
-  let h='<h2>'+g.name+' so far</h2><p class="note" style="margin:4px 0 0">'+s.days+' graded days, Jan 1 to '+new Date(D.graded_through+"T12:00Z").toLocaleDateString("en-US",{month:"short",day:"numeric",timeZone:"UTC"})+'</p><div class="tablewrap"><table><thead><tr><th></th><th>Original</th><th>Dynamic</th></tr></thead><tbody>';
+  let h='<h2>'+g.name+' So Far</h2><p class="note" style="margin:4px 0 0">'+s.days+' graded days, Jan 1 to '+new Date(D.graded_through+"T12:00Z").toLocaleDateString("en-US",{month:"short",day:"numeric",timeZone:"UTC"})+'</p><div class="tablewrap"><table><thead><tr><th></th><th>Original</th><th>Dynamic</th></tr></thead><tbody>';
   for(const [lab,k] of sc){const hi=k!="unshaded_reached_pct"; const [x,z]=bt(s[k],d[k],hi); h+='<tr><td>'+lab+'</td><td'+x+'>'+pct(s[k])+'</td><td'+z+'>'+pct(d[k])+'</td></tr>'}
-  for(const [lab,k] of rows) h+='<tr><td>'+lab+'</td><td>'+s[k]+'</td><td>'+d[k]+'</td></tr>';
+  for(const [lab,k,sub] of rows) h+='<tr'+(sub?' class="sub2"':'')+'><td>'+lab+'</td><td>'+s[k]+'</td><td>'+d[k]+'</td></tr>';
   h+='</tbody></table></div>';
   document.getElementById("score").innerHTML=h;
 }
@@ -314,10 +343,29 @@ function pool(){
   t.querySelectorAll("tr[data-g]").forEach(tr=>tr.onclick=()=>{st.g=tr.dataset.g;document.getElementById("gSel").value=st.g;save();render();window.scrollTo({top:document.querySelector(".controls").offsetTop-8,behavior:"smooth"})});
   document.getElementById("poolNote").textContent="CSI out of 100; higher is better, and the better of the two calendars is in green. "+(y=="fm"?"High water = the gauge's level from the earlier gradings (reached on about "+(STATE=="va"?"20":"27")+"% of days).":"High water = the gauge's flood level (NWS action level, or the local level shown in the day card).");
 }
+function drawMap(){
+  const svg=document.getElementById("map"), M=MAP; if(!M){svg.closest(".card").style.display="none";return}
+  svg.setAttribute("viewBox","0 0 "+M.W+" "+M.H);
+  const mer=y=>Math.asinh(Math.tan(y*Math.PI/180));
+  const X=v=>(v-M.LON0)/(M.LON1-M.LON0)*M.W, Y=v=>(mer(M.LAT1)-mer(v))/(mer(M.LAT1)-mer(M.LAT0))*M.H;
+  const i=st.sel??0, ds=iso(days[i]), gr=graded(ds);
+  let h='<rect class="water" x="0" y="0" width="'+M.W+'" height="'+M.H+'"/><image href="'+M.base+'" x="0" y="0" width="'+M.W+'" height="'+M.H+'" preserveAspectRatio="none"/>';
+  h+=D.gauges.map(g=>'<path class="reg'+(st.g==g.id?' on':'')+'" data-g="'+g.id+'" d="'+(M.regions[g.id]||"")+'"><title>'+g.name+' region</title></path>').join("");
+  h+='<image href="'+M.water+'" x="0" y="0" width="'+M.W+'" height="'+M.H+'" preserveAspectRatio="none" style="pointer-events:none"/>';
+  if(M.regions[st.g])h+='<path class="reg on" style="fill:none;pointer-events:none" d="'+M.regions[st.g]+'"/>';
+  h+=D.gauges.map(g=>{const t=tier(g.id,i), k=cls(g.id,i), r=R(g.id,i), on=st.g==g.id, L=M.labels[g.id]||[10,4,"start"];
+    const f=t==2?"var(--king)":t==1?"var(--amp)":"var(--paper)", ring=k?GRADE[k][1]:"var(--navy)";
+    const val=k?(r[F.obs_max]!=null?r[F.obs_max].toFixed(1)+' ft':''):(gr?'':(chance(g.id,i)!=null?chance(g.id,i)+'%':''));
+    return '<g data-g="'+g.id+'" tabindex="0" role="button" aria-label="'+g.name+(k?', '+GRADE[k][0]:'')+'"><circle cx="'+X(g.lon)+'" cy="'+Y(g.lat)+'" r="'+(on?8:6.5)+'" fill="'+f+'" stroke="'+(k&&k!="N"?ring:on?"var(--tide)":"var(--navy)")+'" stroke-width="'+(k&&k!="N"?3.5:on?3:1.5)+'"'+(k=="X"?' stroke-dasharray="3 2"':'')+'/><text x="'+(X(g.lon)+L[0])+'" y="'+(Y(g.lat)+L[1])+'" font-size="11" font-weight="'+(on?700:400)+'" text-anchor="'+L[2]+'">'+(M.names[g.id]||g.name)+(val?' '+val:'')+'</text></g>'}).join("");
+  svg.innerHTML=h;
+  svg.querySelectorAll("[data-g]").forEach(el=>{const f=()=>{st.g=el.dataset.g;document.getElementById("gSel").value=st.g;save();render()}; el.onclick=f; el.onkeydown=e=>{if(e.key=="Enter")f()}});
+  document.getElementById("mapNote").textContent=(gr?"Each gauge on "+MON[days[i].getUTCMonth()]+" "+days[i].getUTCDate()+": fill = the calendar's shading, ring = its grade, number = observed high (ft MLLW).":"Each gauge on "+MON[days[i].getUTCMonth()]+" "+days[i].getUTCDate()+": fill = the calendar's shading, number = chance of reaching the flood level.")+" Regions go to the nearest gauge along the water. Tap a gauge to open its calendar.";
+}
 function setVer(v){st.ver=v;document.getElementById("vStatic").setAttribute("aria-pressed",v=="static");document.getElementById("vDynamic").setAttribute("aria-pressed",v=="dynamic");save();render()}
 async function init(){
   restore(); TODAY=etToday();
   const r=await fetch("data/calendar.json",{cache:"no-cache"}); D=await r.json();
+  [CH,MAP]=await Promise.all(["data/chance.json","data/map.json"].map(u=>fetch(u).then(x=>x.ok?x.json():null).catch(()=>null)));
   D.fields.forEach((k,j)=>F[k]=j);
   for(let t=Date.UTC(2026,0,1);t<=Date.UTC(2026,11,31);t+=864e5) days.push(new Date(t));
   if(!D.gauges.some(g=>g.id==st.g)) st.g=D.gauges[0].id;
@@ -328,12 +376,14 @@ async function init(){
   const ys=document.getElementById("ySel"); ys.value=st.yard; ys.onchange=()=>{st.yard=ys.value;save();render()};
   document.getElementById("vStatic").onclick=()=>setVer("static"); document.getElementById("vDynamic").onclick=()=>setVer("dynamic");
   document.getElementById("vStatic").setAttribute("aria-pressed",st.ver=="static"); document.getElementById("vDynamic").setAttribute("aria-pressed",st.ver=="dynamic");
+  const setVal=v=>{st.val=v;document.getElementById("vPct").setAttribute("aria-pressed",v=="pct");document.getElementById("vFt").setAttribute("aria-pressed",v=="ft")};
+  setVal(st.val||"pct"); for(const [id,v] of [["vPct","pct"],["vFt","ft"]]) document.getElementById(id).onclick=()=>{setVal(v);save();render()};
   for(const [id,k] of [["tObs","obs"],["tPred","pred"]]){const b=document.getElementById(id); b.setAttribute("aria-pressed",st[k]); b.onclick=()=>{st[k]=!st[k];b.setAttribute("aria-pressed",st[k]);save();render()}}
   const up=new Date(D.updated_utc.replace("Z",":00Z"));
   document.getElementById("status").innerHTML='<span>Graded through <b>'+new Date(D.graded_through+"T12:00Z").toLocaleDateString("en-US",{month:"long",day:"numeric",year:"numeric",timeZone:"UTC"})+'</b></span><span>Last update '+up.toLocaleString("en-US",{timeZone:"America/New_York",month:"short",day:"numeric",hour:"numeric",minute:"2-digit"})+' ET</span><span>Updates daily at 12:30 pm ET</span>';
   if(TODAY>"2026-12-31") document.getElementById("banner").innerHTML='<p class="banner">2026 is over: these are the final scores. <a href="'+document.getElementById("next").getAttribute("href")+'">Open the 2027 calendar</a>.</p>';
   document.getElementById("howHigh").innerHTML=(STATE=="va"?"High water at each gauge is the level its daily peak reaches on about 20% of days, the same share of days the original calendar's 3.0 ft trigger is reached in predictions at Sewells Point. It is the yardstick used in every earlier grading of these calendars, so 2026 scores line up with 2019–2025. ":"High water at each gauge is the level its daily peak reaches on about 27% of days, the same share of days Beaufort's predicted tide reaches the original calendar's 3.8 ft trigger. It is the yardstick used in the earlier grading of the 2017–2025 calendars. ")+"Switch <b>Score against</b> to grade both calendars against each gauge's flood level instead.";
-  document.getElementById("howCal").innerHTML=(STATE=="va"?"<b>Original</b>: the published 2026 Virginia calendar, one shading for the whole state, set from predicted tides at Sewells Point (King over 3.5 ft, Amplified 3.0 to 3.5 ft) with Yorktown and Kiptopeke in mind. It is graded here at each of 12 NOAA gauges. ":"<b>Original</b>: the published 2026 North Carolina King Tides calendar, one shading for the state, keyed to Beaufort (Duke Marine Lab). It is graded here at each of the six NOAA gauges in North Carolina. ")+
+  document.getElementById("howCal").innerHTML=(STATE=="va"?"<b>Original</b>: the <a href=\"https://www.vims.edu/kingtide/2026/archive/ctk-2026-king-tide-calendar.pdf\" target=\"_blank\" rel=\"noopener\">published 2026 Virginia Tidal Flooding Calendar</a>, one shading for the whole state, set from predicted tides at Sewells Point (King over 3.5 ft, Amplified 3.0 to 3.5 ft) with Yorktown and Kiptopeke in mind. It is graded here at each of 12 NOAA gauges. ":"<b>Original</b>: the <a href=\"https://sunnydayflooding.com/wp-content/uploads/2025/11/2026_NC_King_Tide.pdf\" target=\"_blank\" rel=\"noopener\">published 2026 North Carolina King Tides calendar</a>, one shading for the state, keyed to Beaufort (Duke Marine Lab). It is graded here at each of the six NOAA gauges in North Carolina. ")+
    "<b>Dynamic</b>: each gauge gets its own shading from the rules behind the 2027 calendars, as they would have been set at the end of 2025: King when the predicted high plus the gauge's recent sea level offset has about a 50% chance of reaching the gauge's flood level, Amplified at about 1 in 3. The flood level is the NWS action level, except where a local level is used ("+D.gauges.filter(g=>g.level_source!="NWS action").map(g=>g.name+" "+g.flood_level.toFixed(1)+" ft").join(", ")+").";
   render();
 }
