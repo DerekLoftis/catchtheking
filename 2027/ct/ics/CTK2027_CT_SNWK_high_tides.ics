@@ -1,0 +1,847 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//VIMS CCRM//Connecticut Tidal Flooding Calendar 2027//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:2027 high tides (CT) - South Norwalk
+X-WR-TIMEZONE:America/New_York
+REFRESH-INTERVAL;VALUE=DURATION:P7D
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:ctk2027-ct-SNWK-20270121@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270121T085400
+DTEND;TZID=America/New_York:20270121T105400
+SUMMARY:Amplified tide near South Norwalk (32% chance of flooding)
+DESCRIPTION:Predicted high tide 8.39 ft MLLW at 9:54 AM at NOAA tide stat
+ ion South Norwalk (8468448). Predicted only: no water level sensor here\
+ , so the chance comes from the NOAA gauge at Bridgeport. Check the Natio
+ nal Weather Service water level forecast for Bridgeport before you go: h
+ ttps://water.noaa.gov/gauges/brhc3 . Map flooding with the Sea Level Ris
+ e app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ct-SNWK-20270122@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270122T094700
+DTEND;TZID=America/New_York:20270122T114700
+SUMMARY:Amplified tide near South Norwalk (42% chance of flooding)
+DESCRIPTION:Predicted high tide 8.51 ft MLLW at 10:47 AM at NOAA tide sta
+ tion South Norwalk (8468448). Predicted only: no water level sensor here
+ \, so the chance comes from the NOAA gauge at Bridgeport. Check the Nati
+ onal Weather Service water level forecast for Bridgeport before you go: 
+ https://water.noaa.gov/gauges/brhc3 . Map flooding with the Sea Level Ri
+ se app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ct-SNWK-20270123@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270123T103900
+DTEND;TZID=America/New_York:20270123T123900
+SUMMARY:Amplified tide near South Norwalk (40% chance of flooding)
+DESCRIPTION:Predicted high tide 8.49 ft MLLW at 11:39 AM at NOAA tide sta
+ tion South Norwalk (8468448). Predicted only: no water level sensor here
+ \, so the chance comes from the NOAA gauge at Bridgeport. Check the Nati
+ onal Weather Service water level forecast for Bridgeport before you go: 
+ https://water.noaa.gov/gauges/brhc3 . Map flooding with the Sea Level Ri
+ se app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ct-SNWK-20270221@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270221T102500
+DTEND;TZID=America/New_York:20270221T122500
+SUMMARY:Amplified tide near South Norwalk (33% chance of flooding)
+DESCRIPTION:Predicted high tide 8.28 ft MLLW at 11:25 AM at NOAA tide sta
+ tion South Norwalk (8468448). Predicted only: no water level sensor here
+ \, so the chance comes from the NOAA gauge at Bridgeport. Check the Nati
+ onal Weather Service water level forecast for Bridgeport before you go: 
+ https://water.noaa.gov/gauges/brhc3 . Map flooding with the Sea Level Ri
+ se app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ct-SNWK-20270222@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270222T111300
+DTEND;TZID=America/New_York:20270222T131300
+SUMMARY:Highest tides of the month near South Norwalk (17% chance of floo
+ ding)
+DESCRIPTION:Predicted high tide 8.11 ft MLLW at 12:13 PM at NOAA tide sta
+ tion South Norwalk (8468448). Predicted only: no water level sensor here
+ \, so the chance comes from the NOAA gauge at Bridgeport. Check the Nati
+ onal Weather Service water level forecast for Bridgeport before you go: 
+ https://water.noaa.gov/gauges/brhc3 . Map flooding with the Sea Level Ri
+ se app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ct-SNWK-20270223@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270222T233500
+DTEND;TZID=America/New_York:20270223T013500
+SUMMARY:Amplified tide near South Norwalk (33% chance of flooding)
+DESCRIPTION:Predicted high tide 8.40 ft MLLW at 12:35 AM at NOAA tide sta
+ tion South Norwalk (8468448). Predicted only: no water level sensor here
+ \, so the chance comes from the NOAA gauge at Bridgeport. Check the Nati
+ onal Weather Service water level forecast for Bridgeport before you go: 
+ https://water.noaa.gov/gauges/brhc3 . Map flooding with the Sea Level Ri
+ se app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ct-SNWK-20270321@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270321T224200
+DTEND;TZID=America/New_York:20270322T004200
+SUMMARY:Amplified tide near South Norwalk (34% chance of flooding)
+DESCRIPTION:Predicted high tide 8.41 ft MLLW at 11:42 PM at NOAA tide sta
+ tion South Norwalk (8468448). Predicted only: no water level sensor here
+ \, so the chance comes from the NOAA gauge at Bridgeport. Check the Nati
+ onal Weather Service water level forecast for Bridgeport before you go: 
+ https://water.noaa.gov/gauges/brhc3 . Map flooding with the Sea Level Ri
+ se app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ct-SNWK-20270323@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270322T232600
+DTEND;TZID=America/New_York:20270323T012600
+SUMMARY:Amplified tide near South Norwalk (39% chance of flooding)
+DESCRIPTION:Predicted high tide 8.47 ft MLLW at 12:26 AM at NOAA tide sta
+ tion South Norwalk (8468448). Predicted only: no water level sensor here
+ \, so the chance comes from the NOAA gauge at Bridgeport. Check the Nati
+ onal Weather Service water level forecast for Bridgeport before you go: 
+ https://water.noaa.gov/gauges/brhc3 . Map flooding with the Sea Level Ri
+ se app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ct-SNWK-20270324@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270324T000800
+DTEND;TZID=America/New_York:20270324T020800
+SUMMARY:Amplified tide near South Norwalk (30% chance of flooding)
+DESCRIPTION:Predicted high tide 8.36 ft MLLW at 1:08 AM at NOAA tide stat
+ ion South Norwalk (8468448). Predicted only: no water level sensor here\
+ , so the chance comes from the NOAA gauge at Bridgeport. Check the Natio
+ nal Weather Service water level forecast for Bridgeport before you go: h
+ ttps://water.noaa.gov/gauges/brhc3 . Map flooding with the Sea Level Ris
+ e app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ct-SNWK-20270325@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270325T005000
+DTEND;TZID=America/New_York:20270325T025000
+SUMMARY:Highest tides of the month near South Norwalk (18% chance of floo
+ ding)
+DESCRIPTION:Predicted high tide 8.12 ft MLLW at 1:50 AM at NOAA tide stat
+ ion South Norwalk (8468448). Predicted only: no water level sensor here\
+ , so the chance comes from the NOAA gauge at Bridgeport. Check the Natio
+ nal Weather Service water level forecast for Bridgeport before you go: h
+ ttps://water.noaa.gov/gauges/brhc3 . Map flooding with the Sea Level Ris
+ e app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ct-SNWK-20270417@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270417T204600
+DTEND;TZID=America/New_York:20270417T224600
+SUMMARY:Highest tides of the month near South Norwalk (18% chance of floo
+ ding)
+DESCRIPTION:Predicted high tide 8.13 ft MLLW at 9:46 PM at NOAA tide stat
+ ion South Norwalk (8468448). Predicted only: no water level sensor here\
+ , so the chance comes from the NOAA gauge at Bridgeport. Check the Natio
+ nal Weather Service water level forecast for Bridgeport before you go: h
+ ttps://water.noaa.gov/gauges/brhc3 . Map flooding with the Sea Level Ris
+ e app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ct-SNWK-20270418@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270418T213500
+DTEND;TZID=America/New_York:20270418T233500
+SUMMARY:Highest tides of the month near South Norwalk (28% chance of floo
+ ding)
+DESCRIPTION:Predicted high tide 8.33 ft MLLW at 10:35 PM at NOAA tide sta
+ tion South Norwalk (8468448). Predicted only: no water level sensor here
+ \, so the chance comes from the NOAA gauge at Bridgeport. Check the Nati
+ onal Weather Service water level forecast for Bridgeport before you go: 
+ https://water.noaa.gov/gauges/brhc3 . Map flooding with the Sea Level Ri
+ se app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ct-SNWK-20270419@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270419T221900
+DTEND;TZID=America/New_York:20270420T001900
+SUMMARY:Amplified tide near South Norwalk (32% chance of flooding)
+DESCRIPTION:Predicted high tide 8.39 ft MLLW at 11:19 PM at NOAA tide sta
+ tion South Norwalk (8468448). Predicted only: no water level sensor here
+ \, so the chance comes from the NOAA gauge at Bridgeport. Check the Nati
+ onal Weather Service water level forecast for Bridgeport before you go: 
+ https://water.noaa.gov/gauges/brhc3 . Map flooding with the Sea Level Ri
+ se app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ct-SNWK-20270507@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270506T230600
+DTEND;TZID=America/New_York:20270507T010600
+SUMMARY:Amplified tide near South Norwalk (40% chance of flooding)
+DESCRIPTION:Predicted high tide 8.49 ft MLLW at 12:06 AM at NOAA tide sta
+ tion South Norwalk (8468448). Predicted only: no water level sensor here
+ \, so the chance comes from the NOAA gauge at Bridgeport. Check the Nati
+ onal Weather Service water level forecast for Bridgeport before you go: 
+ https://water.noaa.gov/gauges/brhc3 . Map flooding with the Sea Level Ri
+ se app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ct-SNWK-20270508@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270507T235300
+DTEND;TZID=America/New_York:20270508T015300
+SUMMARY:Amplified tide near South Norwalk (49% chance of flooding)
+DESCRIPTION:Predicted high tide 8.59 ft MLLW at 12:53 AM at NOAA tide sta
+ tion South Norwalk (8468448). Predicted only: no water level sensor here
+ \, so the chance comes from the NOAA gauge at Bridgeport. Check the Nati
+ onal Weather Service water level forecast for Bridgeport before you go: 
+ https://water.noaa.gov/gauges/brhc3 . Map flooding with the Sea Level Ri
+ se app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ct-SNWK-20270509@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270509T004300
+DTEND;TZID=America/New_York:20270509T024300
+SUMMARY:Amplified tide near South Norwalk (44% chance of flooding)
+DESCRIPTION:Predicted high tide 8.55 ft MLLW at 1:43 AM at NOAA tide stat
+ ion South Norwalk (8468448). Predicted only: no water level sensor here\
+ , so the chance comes from the NOAA gauge at Bridgeport. Check the Natio
+ nal Weather Service water level forecast for Bridgeport before you go: h
+ ttps://water.noaa.gov/gauges/brhc3 . Map flooding with the Sea Level Ris
+ e app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ct-SNWK-20270510@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270510T013800
+DTEND;TZID=America/New_York:20270510T033800
+SUMMARY:Amplified tide near South Norwalk (31% chance of flooding)
+DESCRIPTION:Predicted high tide 8.37 ft MLLW at 2:38 AM at NOAA tide stat
+ ion South Norwalk (8468448). Predicted only: no water level sensor here\
+ , so the chance comes from the NOAA gauge at Bridgeport. Check the Natio
+ nal Weather Service water level forecast for Bridgeport before you go: h
+ ttps://water.noaa.gov/gauges/brhc3 . Map flooding with the Sea Level Ris
+ e app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ct-SNWK-20270603@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270603T215800
+DTEND;TZID=America/New_York:20270603T235800
+SUMMARY:Amplified tide near South Norwalk (42% chance of flooding)
+DESCRIPTION:Predicted high tide 8.51 ft MLLW at 10:58 PM at NOAA tide sta
+ tion South Norwalk (8468448). Predicted only: no water level sensor here
+ \, so the chance comes from the NOAA gauge at Bridgeport. Check the Nati
+ onal Weather Service water level forecast for Bridgeport before you go: 
+ https://water.noaa.gov/gauges/brhc3 . Map flooding with the Sea Level Ri
+ se app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ct-SNWK-20270604@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270604T224700
+DTEND;TZID=America/New_York:20270605T004700
+SUMMARY:King tide near South Norwalk (59% chance of flooding)
+DESCRIPTION:Predicted high tide 8.71 ft MLLW at 11:47 PM at NOAA tide sta
+ tion South Norwalk (8468448). Predicted only: no water level sensor here
+ \, so the chance comes from the NOAA gauge at Bridgeport. Check the Nati
+ onal Weather Service water level forecast for Bridgeport before you go: 
+ https://water.noaa.gov/gauges/brhc3 . Map flooding with the Sea Level Ri
+ se app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ct-SNWK-20270606@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270605T233800
+DTEND;TZID=America/New_York:20270606T013800
+SUMMARY:King tide near South Norwalk (64% chance of flooding)
+DESCRIPTION:Predicted high tide 8.78 ft MLLW at 12:38 AM at NOAA tide sta
+ tion South Norwalk (8468448). Predicted only: no water level sensor here
+ \, so the chance comes from the NOAA gauge at Bridgeport. Check the Nati
+ onal Weather Service water level forecast for Bridgeport before you go: 
+ https://water.noaa.gov/gauges/brhc3 . Map flooding with the Sea Level Ri
+ se app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ct-SNWK-20270607@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270607T003100
+DTEND;TZID=America/New_York:20270607T023100
+SUMMARY:King tide near South Norwalk (59% chance of flooding)
+DESCRIPTION:Predicted high tide 8.71 ft MLLW at 1:31 AM at NOAA tide stat
+ ion South Norwalk (8468448). Predicted only: no water level sensor here\
+ , so the chance comes from the NOAA gauge at Bridgeport. Check the Natio
+ nal Weather Service water level forecast for Bridgeport before you go: h
+ ttps://water.noaa.gov/gauges/brhc3 . Map flooding with the Sea Level Ris
+ e app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ct-SNWK-20270608@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270608T012600
+DTEND;TZID=America/New_York:20270608T032600
+SUMMARY:Amplified tide near South Norwalk (42% chance of flooding)
+DESCRIPTION:Predicted high tide 8.52 ft MLLW at 2:26 AM at NOAA tide stat
+ ion South Norwalk (8468448). Predicted only: no water level sensor here\
+ , so the chance comes from the NOAA gauge at Bridgeport. Check the Natio
+ nal Weather Service water level forecast for Bridgeport before you go: h
+ ttps://water.noaa.gov/gauges/brhc3 . Map flooding with the Sea Level Ris
+ e app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ct-SNWK-20270702@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270702T213800
+DTEND;TZID=America/New_York:20270702T233800
+SUMMARY:Amplified tide near South Norwalk (49% chance of flooding)
+DESCRIPTION:Predicted high tide 8.60 ft MLLW at 10:38 PM at NOAA tide sta
+ tion South Norwalk (8468448). Predicted only: no water level sensor here
+ \, so the chance comes from the NOAA gauge at Bridgeport. Check the Nati
+ onal Weather Service water level forecast for Bridgeport before you go: 
+ https://water.noaa.gov/gauges/brhc3 . Map flooding with the Sea Level Ri
+ se app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ct-SNWK-20270703@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270703T223100
+DTEND;TZID=America/New_York:20270704T003100
+SUMMARY:King tide near South Norwalk (65% chance of flooding)
+DESCRIPTION:Predicted high tide 8.79 ft MLLW at 11:31 PM at NOAA tide sta
+ tion South Norwalk (8468448). Predicted only: no water level sensor here
+ \, so the chance comes from the NOAA gauge at Bridgeport. Check the Nati
+ onal Weather Service water level forecast for Bridgeport before you go: 
+ https://water.noaa.gov/gauges/brhc3 . Map flooding with the Sea Level Ri
+ se app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ct-SNWK-20270705@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270704T232500
+DTEND;TZID=America/New_York:20270705T012500
+SUMMARY:King tide near South Norwalk (72% chance of flooding)
+DESCRIPTION:Predicted high tide 8.87 ft MLLW at 12:25 AM at NOAA tide sta
+ tion South Norwalk (8468448). Predicted only: no water level sensor here
+ \, so the chance comes from the NOAA gauge at Bridgeport. Check the Nati
+ onal Weather Service water level forecast for Bridgeport before you go: 
+ https://water.noaa.gov/gauges/brhc3 . Map flooding with the Sea Level Ri
+ se app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ct-SNWK-20270706@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270706T001800
+DTEND;TZID=America/New_York:20270706T021800
+SUMMARY:King tide near South Norwalk (65% chance of flooding)
+DESCRIPTION:Predicted high tide 8.80 ft MLLW at 1:18 AM at NOAA tide stat
+ ion South Norwalk (8468448). Predicted only: no water level sensor here\
+ , so the chance comes from the NOAA gauge at Bridgeport. Check the Natio
+ nal Weather Service water level forecast for Bridgeport before you go: h
+ ttps://water.noaa.gov/gauges/brhc3 . Map flooding with the Sea Level Ris
+ e app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ct-SNWK-20270707@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270707T134600
+DTEND;TZID=America/New_York:20270707T154600
+SUMMARY:Amplified tide near South Norwalk (49% chance of flooding)
+DESCRIPTION:Predicted high tide 8.52 ft MLLW at 2:46 PM at NOAA tide stat
+ ion South Norwalk (8468448). Predicted only: no water level sensor here\
+ , so the chance comes from the NOAA gauge at Bridgeport. Check the Natio
+ nal Weather Service water level forecast for Bridgeport before you go: h
+ ttps://water.noaa.gov/gauges/brhc3 . Map flooding with the Sea Level Ris
+ e app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ct-SNWK-20270708@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270708T144100
+DTEND;TZID=America/New_York:20270708T164100
+SUMMARY:Amplified tide near South Norwalk (41% chance of flooding)
+DESCRIPTION:Predicted high tide 8.51 ft MLLW at 3:41 PM at NOAA tide stat
+ ion South Norwalk (8468448). Predicted only: no water level sensor here\
+ , so the chance comes from the NOAA gauge at Bridgeport. Check the Natio
+ nal Weather Service water level forecast for Bridgeport before you go: h
+ ttps://water.noaa.gov/gauges/brhc3 . Map flooding with the Sea Level Ris
+ e app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ct-SNWK-20270709@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270709T153700
+DTEND;TZID=America/New_York:20270709T173700
+SUMMARY:Amplified tide near South Norwalk (31% chance of flooding)
+DESCRIPTION:Predicted high tide 8.38 ft MLLW at 4:37 PM at NOAA tide stat
+ ion South Norwalk (8468448). Predicted only: no water level sensor here\
+ , so the chance comes from the NOAA gauge at Bridgeport. Check the Natio
+ nal Weather Service water level forecast for Bridgeport before you go: h
+ ttps://water.noaa.gov/gauges/brhc3 . Map flooding with the Sea Level Ris
+ e app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ct-SNWK-20270731@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270731T212400
+DTEND;TZID=America/New_York:20270731T232400
+SUMMARY:Amplified tide near South Norwalk (47% chance of flooding)
+DESCRIPTION:Predicted high tide 8.58 ft MLLW at 10:24 PM at NOAA tide sta
+ tion South Norwalk (8468448). Predicted only: no water level sensor here
+ \, so the chance comes from the NOAA gauge at Bridgeport. Check the Nati
+ onal Weather Service water level forecast for Bridgeport before you go: 
+ https://water.noaa.gov/gauges/brhc3 . Map flooding with the Sea Level Ri
+ se app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ct-SNWK-20270801@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270801T221900
+DTEND;TZID=America/New_York:20270802T001900
+SUMMARY:King tide near South Norwalk (64% chance of flooding)
+DESCRIPTION:Predicted high tide 8.78 ft MLLW at 11:19 PM at NOAA tide sta
+ tion South Norwalk (8468448). Predicted only: no water level sensor here
+ \, so the chance comes from the NOAA gauge at Bridgeport. Check the Nati
+ onal Weather Service water level forecast for Bridgeport before you go: 
+ https://water.noaa.gov/gauges/brhc3 . Map flooding with the Sea Level Ri
+ se app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ct-SNWK-20270803@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270802T231100
+DTEND;TZID=America/New_York:20270803T011100
+SUMMARY:King tide near South Norwalk (71% chance of flooding)
+DESCRIPTION:Predicted high tide 8.86 ft MLLW at 12:11 AM at NOAA tide sta
+ tion South Norwalk (8468448). Predicted only: no water level sensor here
+ \, so the chance comes from the NOAA gauge at Bridgeport. Check the Nati
+ onal Weather Service water level forecast for Bridgeport before you go: 
+ https://water.noaa.gov/gauges/brhc3 . Map flooding with the Sea Level Ri
+ se app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ct-SNWK-20270804@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270804T123200
+DTEND;TZID=America/New_York:20270804T143200
+SUMMARY:King tide near South Norwalk (66% chance of flooding)
+DESCRIPTION:Predicted high tide 8.81 ft MLLW at 1:32 PM at NOAA tide stat
+ ion South Norwalk (8468448). Predicted only: no water level sensor here\
+ , so the chance comes from the NOAA gauge at Bridgeport. Check the Natio
+ nal Weather Service water level forecast for Bridgeport before you go: h
+ ttps://water.noaa.gov/gauges/brhc3 . Map flooding with the Sea Level Ris
+ e app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ct-SNWK-20270805@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270805T132200
+DTEND;TZID=America/New_York:20270805T152200
+SUMMARY:King tide near South Norwalk (67% chance of flooding)
+DESCRIPTION:Predicted high tide 8.83 ft MLLW at 2:22 PM at NOAA tide stat
+ ion South Norwalk (8468448). Predicted only: no water level sensor here\
+ , so the chance comes from the NOAA gauge at Bridgeport. Check the Natio
+ nal Weather Service water level forecast for Bridgeport before you go: h
+ ttps://water.noaa.gov/gauges/brhc3 . Map flooding with the Sea Level Ris
+ e app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ct-SNWK-20270806@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270806T141300
+DTEND;TZID=America/New_York:20270806T161300
+SUMMARY:King tide near South Norwalk (55% chance of flooding)
+DESCRIPTION:Predicted high tide 8.67 ft MLLW at 3:13 PM at NOAA tide stat
+ ion South Norwalk (8468448). Predicted only: no water level sensor here\
+ , so the chance comes from the NOAA gauge at Bridgeport. Check the Natio
+ nal Weather Service water level forecast for Bridgeport before you go: h
+ ttps://water.noaa.gov/gauges/brhc3 . Map flooding with the Sea Level Ris
+ e app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ct-SNWK-20270807@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270807T150600
+DTEND;TZID=America/New_York:20270807T170600
+SUMMARY:Amplified tide near South Norwalk (31% chance of flooding)
+DESCRIPTION:Predicted high tide 8.37 ft MLLW at 4:06 PM at NOAA tide stat
+ ion South Norwalk (8468448). Predicted only: no water level sensor here\
+ , so the chance comes from the NOAA gauge at Bridgeport. Check the Natio
+ nal Weather Service water level forecast for Bridgeport before you go: h
+ ttps://water.noaa.gov/gauges/brhc3 . Map flooding with the Sea Level Ris
+ e app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ct-SNWK-20270829@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270829T211200
+DTEND;TZID=America/New_York:20270829T231200
+SUMMARY:Amplified tide near South Norwalk (38% chance of flooding)
+DESCRIPTION:Predicted high tide 8.46 ft MLLW at 10:12 PM at NOAA tide sta
+ tion South Norwalk (8468448). Predicted only: no water level sensor here
+ \, so the chance comes from the NOAA gauge at Bridgeport. Check the Nati
+ onal Weather Service water level forecast for Bridgeport before you go: 
+ https://water.noaa.gov/gauges/brhc3 . Map flooding with the Sea Level Ri
+ se app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ct-SNWK-20270830@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270830T220600
+DTEND;TZID=America/New_York:20270831T000600
+SUMMARY:King tide near South Norwalk (52% chance of flooding)
+DESCRIPTION:Predicted high tide 8.65 ft MLLW at 11:06 PM at NOAA tide sta
+ tion South Norwalk (8468448). Predicted only: no water level sensor here
+ \, so the chance comes from the NOAA gauge at Bridgeport. Check the Nati
+ onal Weather Service water level forecast for Bridgeport before you go: 
+ https://water.noaa.gov/gauges/brhc3 . Map flooding with the Sea Level Ri
+ se app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ct-SNWK-20270831@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270831T103300
+DTEND;TZID=America/New_York:20270831T123300
+SUMMARY:King tide near South Norwalk (59% chance of flooding)
+DESCRIPTION:Predicted high tide 8.67 ft MLLW at 11:33 AM at NOAA tide sta
+ tion South Norwalk (8468448). Predicted only: no water level sensor here
+ \, so the chance comes from the NOAA gauge at Bridgeport. Check the Nati
+ onal Weather Service water level forecast for Bridgeport before you go: 
+ https://water.noaa.gov/gauges/brhc3 . Map flooding with the Sea Level Ri
+ se app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ct-SNWK-20270901@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270901T112100
+DTEND;TZID=America/New_York:20270901T132100
+SUMMARY:King tide near South Norwalk (75% chance of flooding)
+DESCRIPTION:Predicted high tide 8.93 ft MLLW at 12:21 PM at NOAA tide sta
+ tion South Norwalk (8468448). Predicted only: no water level sensor here
+ \, so the chance comes from the NOAA gauge at Bridgeport. Check the Nati
+ onal Weather Service water level forecast for Bridgeport before you go: 
+ https://water.noaa.gov/gauges/brhc3 . Map flooding with the Sea Level Ri
+ se app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ct-SNWK-20270902@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270902T120800
+DTEND;TZID=America/New_York:20270902T140800
+SUMMARY:King tide near South Norwalk (80% chance of flooding)
+DESCRIPTION:Predicted high tide 9.00 ft MLLW at 1:08 PM at NOAA tide stat
+ ion South Norwalk (8468448). Predicted only: no water level sensor here\
+ , so the chance comes from the NOAA gauge at Bridgeport. Check the Natio
+ nal Weather Service water level forecast for Bridgeport before you go: h
+ ttps://water.noaa.gov/gauges/brhc3 . Map flooding with the Sea Level Ris
+ e app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ct-SNWK-20270903@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270903T125500
+DTEND;TZID=America/New_York:20270903T145500
+SUMMARY:King tide near South Norwalk (72% chance of flooding)
+DESCRIPTION:Predicted high tide 8.88 ft MLLW at 1:55 PM at NOAA tide stat
+ ion South Norwalk (8468448). Predicted only: no water level sensor here\
+ , so the chance comes from the NOAA gauge at Bridgeport. Check the Natio
+ nal Weather Service water level forecast for Bridgeport before you go: h
+ ttps://water.noaa.gov/gauges/brhc3 . Map flooding with the Sea Level Ris
+ e app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ct-SNWK-20270904@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270904T134300
+DTEND;TZID=America/New_York:20270904T154300
+SUMMARY:Amplified tide near South Norwalk (47% chance of flooding)
+DESCRIPTION:Predicted high tide 8.58 ft MLLW at 2:43 PM at NOAA tide stat
+ ion South Norwalk (8468448). Predicted only: no water level sensor here\
+ , so the chance comes from the NOAA gauge at Bridgeport. Check the Natio
+ nal Weather Service water level forecast for Bridgeport before you go: h
+ ttps://water.noaa.gov/gauges/brhc3 . Map flooding with the Sea Level Ris
+ e app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ct-SNWK-20270928@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270928T092400
+DTEND;TZID=America/New_York:20270928T112400
+SUMMARY:Amplified tide near South Norwalk (46% chance of flooding)
+DESCRIPTION:Predicted high tide 8.56 ft MLLW at 10:24 AM at NOAA tide sta
+ tion South Norwalk (8468448). Predicted only: no water level sensor here
+ \, so the chance comes from the NOAA gauge at Bridgeport. Check the Nati
+ onal Weather Service water level forecast for Bridgeport before you go: 
+ https://water.noaa.gov/gauges/brhc3 . Map flooding with the Sea Level Ri
+ se app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ct-SNWK-20270929@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270929T101200
+DTEND;TZID=America/New_York:20270929T121200
+SUMMARY:King tide near South Norwalk (71% chance of flooding)
+DESCRIPTION:Predicted high tide 8.86 ft MLLW at 11:12 AM at NOAA tide sta
+ tion South Norwalk (8468448). Predicted only: no water level sensor here
+ \, so the chance comes from the NOAA gauge at Bridgeport. Check the Nati
+ onal Weather Service water level forecast for Bridgeport before you go: 
+ https://water.noaa.gov/gauges/brhc3 . Map flooding with the Sea Level Ri
+ se app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ct-SNWK-20270930@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270930T105800
+DTEND;TZID=America/New_York:20270930T125800
+SUMMARY:King tide near South Norwalk (78% chance of flooding)
+DESCRIPTION:Predicted high tide 8.97 ft MLLW at 11:58 AM at NOAA tide sta
+ tion South Norwalk (8468448). Predicted only: no water level sensor here
+ \, so the chance comes from the NOAA gauge at Bridgeport. Check the Nati
+ onal Weather Service water level forecast for Bridgeport before you go: 
+ https://water.noaa.gov/gauges/brhc3 . Map flooding with the Sea Level Ri
+ se app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ct-SNWK-20271001@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271001T114200
+DTEND;TZID=America/New_York:20271001T134200
+SUMMARY:King tide near South Norwalk (73% chance of flooding)
+DESCRIPTION:Predicted high tide 8.89 ft MLLW at 12:42 PM at NOAA tide sta
+ tion South Norwalk (8468448). Predicted only: no water level sensor here
+ \, so the chance comes from the NOAA gauge at Bridgeport. Check the Nati
+ onal Weather Service water level forecast for Bridgeport before you go: 
+ https://water.noaa.gov/gauges/brhc3 . Map flooding with the Sea Level Ri
+ se app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ct-SNWK-20271002@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271002T122700
+DTEND;TZID=America/New_York:20271002T142700
+SUMMARY:King tide near South Norwalk (52% chance of flooding)
+DESCRIPTION:Predicted high tide 8.65 ft MLLW at 1:27 PM at NOAA tide stat
+ ion South Norwalk (8468448). Predicted only: no water level sensor here\
+ , so the chance comes from the NOAA gauge at Bridgeport. Check the Natio
+ nal Weather Service water level forecast for Bridgeport before you go: h
+ ttps://water.noaa.gov/gauges/brhc3 . Map flooding with the Sea Level Ris
+ e app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ct-SNWK-20271027@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271027T090400
+DTEND;TZID=America/New_York:20271027T110400
+SUMMARY:Amplified tide near South Norwalk (47% chance of flooding)
+DESCRIPTION:Predicted high tide 8.57 ft MLLW at 10:04 AM at NOAA tide sta
+ tion South Norwalk (8468448). Predicted only: no water level sensor here
+ \, so the chance comes from the NOAA gauge at Bridgeport. Check the Nati
+ onal Weather Service water level forecast for Bridgeport before you go: 
+ https://water.noaa.gov/gauges/brhc3 . Map flooding with the Sea Level Ri
+ se app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ct-SNWK-20271028@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271028T095100
+DTEND;TZID=America/New_York:20271028T115100
+SUMMARY:King tide near South Norwalk (58% chance of flooding)
+DESCRIPTION:Predicted high tide 8.70 ft MLLW at 10:51 AM at NOAA tide sta
+ tion South Norwalk (8468448). Predicted only: no water level sensor here
+ \, so the chance comes from the NOAA gauge at Bridgeport. Check the Nati
+ onal Weather Service water level forecast for Bridgeport before you go: 
+ https://water.noaa.gov/gauges/brhc3 . Map flooding with the Sea Level Ri
+ se app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ct-SNWK-20271029@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271029T103600
+DTEND;TZID=America/New_York:20271029T123600
+SUMMARY:King tide near South Norwalk (53% chance of flooding)
+DESCRIPTION:Predicted high tide 8.66 ft MLLW at 11:36 AM at NOAA tide sta
+ tion South Norwalk (8468448). Predicted only: no water level sensor here
+ \, so the chance comes from the NOAA gauge at Bridgeport. Check the Nati
+ onal Weather Service water level forecast for Bridgeport before you go: 
+ https://water.noaa.gov/gauges/brhc3 . Map flooding with the Sea Level Ri
+ se app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ct-SNWK-20271030@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271030T111900
+DTEND;TZID=America/New_York:20271030T131900
+SUMMARY:Amplified tide near South Norwalk (40% chance of flooding)
+DESCRIPTION:Predicted high tide 8.48 ft MLLW at 12:19 PM at NOAA tide sta
+ tion South Norwalk (8468448). Predicted only: no water level sensor here
+ \, so the chance comes from the NOAA gauge at Bridgeport. Check the Nati
+ onal Weather Service water level forecast for Bridgeport before you go: 
+ https://water.noaa.gov/gauges/brhc3 . Map flooding with the Sea Level Ri
+ se app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ct-SNWK-20271114@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271114T094500
+DTEND;TZID=America/New_York:20271114T114500
+SUMMARY:Highest tides of the month near South Norwalk (21% chance of floo
+ ding)
+DESCRIPTION:Predicted high tide 8.18 ft MLLW at 10:45 AM at NOAA tide sta
+ tion South Norwalk (8468448). Predicted only: no water level sensor here
+ \, so the chance comes from the NOAA gauge at Bridgeport. Check the Nati
+ onal Weather Service water level forecast for Bridgeport before you go: 
+ https://water.noaa.gov/gauges/brhc3 . Map flooding with the Sea Level Ri
+ se app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ct-SNWK-20271115@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271115T102800
+DTEND;TZID=America/New_York:20271115T122800
+SUMMARY:Highest tides of the month near South Norwalk (26% chance of floo
+ ding)
+DESCRIPTION:Predicted high tide 8.29 ft MLLW at 11:28 AM at NOAA tide sta
+ tion South Norwalk (8468448). Predicted only: no water level sensor here
+ \, so the chance comes from the NOAA gauge at Bridgeport. Check the Nati
+ onal Weather Service water level forecast for Bridgeport before you go: 
+ https://water.noaa.gov/gauges/brhc3 . Map flooding with the Sea Level Ri
+ se app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ct-SNWK-20271116@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271116T111600
+DTEND;TZID=America/New_York:20271116T131600
+SUMMARY:Highest tides of the month near South Norwalk (27% chance of floo
+ ding)
+DESCRIPTION:Predicted high tide 8.29 ft MLLW at 12:16 PM at NOAA tide sta
+ tion South Norwalk (8468448). Predicted only: no water level sensor here
+ \, so the chance comes from the NOAA gauge at Bridgeport. Check the Nati
+ onal Weather Service water level forecast for Bridgeport before you go: 
+ https://water.noaa.gov/gauges/brhc3 . Map flooding with the Sea Level Ri
+ se app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ct-SNWK-20271214@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271214T101200
+DTEND;TZID=America/New_York:20271214T121200
+SUMMARY:Highest tides of the month near South Norwalk (28% chance of floo
+ ding)
+DESCRIPTION:Predicted high tide 8.33 ft MLLW at 11:12 AM at NOAA tide sta
+ tion South Norwalk (8468448). Predicted only: no water level sensor here
+ \, so the chance comes from the NOAA gauge at Bridgeport. Check the Nati
+ onal Weather Service water level forecast for Bridgeport before you go: 
+ https://water.noaa.gov/gauges/brhc3 . Map flooding with the Sea Level Ri
+ se app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ct-SNWK-20271215@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271215T110300
+DTEND;TZID=America/New_York:20271215T130300
+SUMMARY:Amplified tide near South Norwalk (29% chance of flooding)
+DESCRIPTION:Predicted high tide 8.35 ft MLLW at 12:03 PM at NOAA tide sta
+ tion South Norwalk (8468448). Predicted only: no water level sensor here
+ \, so the chance comes from the NOAA gauge at Bridgeport. Check the Nati
+ onal Weather Service water level forecast for Bridgeport before you go: 
+ https://water.noaa.gov/gauges/brhc3 . Map flooding with the Sea Level Ri
+ se app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ct-SNWK-20271216@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271216T115500
+DTEND;TZID=America/New_York:20271216T135500
+SUMMARY:Highest tides of the month near South Norwalk (23% chance of floo
+ ding)
+DESCRIPTION:Predicted high tide 8.23 ft MLLW at 12:55 PM at NOAA tide sta
+ tion South Norwalk (8468448). Predicted only: no water level sensor here
+ \, so the chance comes from the NOAA gauge at Bridgeport. Check the Nati
+ onal Weather Service water level forecast for Bridgeport before you go: 
+ https://water.noaa.gov/gauges/brhc3 . Map flooding with the Sea Level Ri
+ se app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

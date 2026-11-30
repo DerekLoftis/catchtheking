@@ -1,0 +1,810 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//VIMS CCRM//New York Tidal Flooding Calendar 2027//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:2027 high tides (NY) - Montauk
+X-WR-TIMEZONE:America/New_York
+REFRESH-INTERVAL;VALUE=DURATION:P7D
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:ctk2027-ny-MTK-20270121@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270121T063000
+DTEND;TZID=America/New_York:20270121T083000
+SUMMARY:Highest tides of the month near Montauk (25% chance of flooding)
+DESCRIPTION:Predicted high tide 2.83 ft MLLW at 7:30 AM at NOAA gauge Mon
+ tauk (8510560). Water there has been running about 0.61 ft above predict
+ ions. Flood level used 3.7 ft MLLW. Check the National Weather Service w
+ ater level forecast for Montauk before you go: https://water.noaa.gov/ga
+ uges/mtkn6 . Map flooding with the Sea Level Rise app for Catch the King
+ : https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ny-MTK-20270122@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270122T072100
+DTEND;TZID=America/New_York:20270122T092100
+SUMMARY:Amplified tide near Montauk (27% chance of flooding)
+DESCRIPTION:Predicted high tide 2.86 ft MLLW at 8:21 AM at NOAA gauge Mon
+ tauk (8510560). Water there has been running about 0.61 ft above predict
+ ions. Flood level used 3.7 ft MLLW. Check the National Weather Service w
+ ater level forecast for Montauk before you go: https://water.noaa.gov/ga
+ uges/mtkn6 . Map flooding with the Sea Level Rise app for Catch the King
+ : https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ny-MTK-20270123@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270123T081000
+DTEND;TZID=America/New_York:20270123T101000
+SUMMARY:Highest tides of the month near Montauk (22% chance of flooding)
+DESCRIPTION:Predicted high tide 2.79 ft MLLW at 9:10 AM at NOAA gauge Mon
+ tauk (8510560). Water there has been running about 0.61 ft above predict
+ ions. Flood level used 3.7 ft MLLW. Check the National Weather Service w
+ ater level forecast for Montauk before you go: https://water.noaa.gov/ga
+ uges/mtkn6 . Map flooding with the Sea Level Rise app for Catch the King
+ : https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ny-MTK-20270219@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270219T061500
+DTEND;TZID=America/New_York:20270219T081500
+SUMMARY:Highest tides of the month near Montauk (14% chance of flooding)
+DESCRIPTION:Predicted high tide 2.60 ft MLLW at 7:15 AM at NOAA gauge Mon
+ tauk (8510560). Water there has been running about 0.61 ft above predict
+ ions. Flood level used 3.7 ft MLLW. Check the National Weather Service w
+ ater level forecast for Montauk before you go: https://water.noaa.gov/ga
+ uges/mtkn6 . Map flooding with the Sea Level Rise app for Catch the King
+ : https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ny-MTK-20270220@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270220T070300
+DTEND;TZID=America/New_York:20270220T090300
+SUMMARY:Highest tides of the month near Montauk (14% chance of flooding)
+DESCRIPTION:Predicted high tide 2.61 ft MLLW at 8:03 AM at NOAA gauge Mon
+ tauk (8510560). Water there has been running about 0.61 ft above predict
+ ions. Flood level used 3.7 ft MLLW. Check the National Weather Service w
+ ater level forecast for Montauk before you go: https://water.noaa.gov/ga
+ uges/mtkn6 . Map flooding with the Sea Level Rise app for Catch the King
+ : https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ny-MTK-20270221@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270221T075100
+DTEND;TZID=America/New_York:20270221T095100
+SUMMARY:Highest tides of the month near Montauk (11% chance of flooding)
+DESCRIPTION:Predicted high tide 2.54 ft MLLW at 8:51 AM at NOAA gauge Mon
+ tauk (8510560). Water there has been running about 0.61 ft above predict
+ ions. Flood level used 3.7 ft MLLW. Check the National Weather Service w
+ ater level forecast for Montauk before you go: https://water.noaa.gov/ga
+ uges/mtkn6 . Map flooding with the Sea Level Rise app for Catch the King
+ : https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ny-MTK-20270321@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270321T200400
+DTEND;TZID=America/New_York:20270321T220400
+SUMMARY:Highest tides of the month near Montauk (12% chance of flooding)
+DESCRIPTION:Predicted high tide 2.56 ft MLLW at 9:04 PM at NOAA gauge Mon
+ tauk (8510560). Water there has been running about 0.61 ft above predict
+ ions. Flood level used 3.7 ft MLLW. Check the National Weather Service w
+ ater level forecast for Montauk before you go: https://water.noaa.gov/ga
+ uges/mtkn6 . Map flooding with the Sea Level Rise app for Catch the King
+ : https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ny-MTK-20270322@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270322T205100
+DTEND;TZID=America/New_York:20270322T225100
+SUMMARY:Highest tides of the month near Montauk (16% chance of flooding)
+DESCRIPTION:Predicted high tide 2.65 ft MLLW at 9:51 PM at NOAA gauge Mon
+ tauk (8510560). Water there has been running about 0.61 ft above predict
+ ions. Flood level used 3.7 ft MLLW. Check the National Weather Service w
+ ater level forecast for Montauk before you go: https://water.noaa.gov/ga
+ uges/mtkn6 . Map flooding with the Sea Level Rise app for Catch the King
+ : https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ny-MTK-20270323@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270323T213600
+DTEND;TZID=America/New_York:20270323T233600
+SUMMARY:Highest tides of the month near Montauk (16% chance of flooding)
+DESCRIPTION:Predicted high tide 2.65 ft MLLW at 10:36 PM at NOAA gauge Mo
+ ntauk (8510560). Water there has been running about 0.61 ft above predic
+ tions. Flood level used 3.7 ft MLLW. Check the National Weather Service 
+ water level forecast for Montauk before you go: https://water.noaa.gov/g
+ auges/mtkn6 . Map flooding with the Sea Level Rise app for Catch the Kin
+ g: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ny-MTK-20270419@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270419T194300
+DTEND;TZID=America/New_York:20270419T214300
+SUMMARY:Highest tides of the month near Montauk (18% chance of flooding)
+DESCRIPTION:Predicted high tide 2.70 ft MLLW at 8:43 PM at NOAA gauge Mon
+ tauk (8510560). Water there has been running about 0.61 ft above predict
+ ions. Flood level used 3.7 ft MLLW. Check the National Weather Service w
+ ater level forecast for Montauk before you go: https://water.noaa.gov/ga
+ uges/mtkn6 . Map flooding with the Sea Level Rise app for Catch the King
+ : https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ny-MTK-20270420@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270420T202700
+DTEND;TZID=America/New_York:20270420T222700
+SUMMARY:Highest tides of the month near Montauk (19% chance of flooding)
+DESCRIPTION:Predicted high tide 2.73 ft MLLW at 9:27 PM at NOAA gauge Mon
+ tauk (8510560). Water there has been running about 0.61 ft above predict
+ ions. Flood level used 3.7 ft MLLW. Check the National Weather Service w
+ ater level forecast for Montauk before you go: https://water.noaa.gov/ga
+ uges/mtkn6 . Map flooding with the Sea Level Rise app for Catch the King
+ : https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ny-MTK-20270421@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270421T211100
+DTEND;TZID=America/New_York:20270421T231100
+SUMMARY:Highest tides of the month near Montauk (17% chance of flooding)
+DESCRIPTION:Predicted high tide 2.69 ft MLLW at 10:11 PM at NOAA gauge Mo
+ ntauk (8510560). Water there has been running about 0.61 ft above predic
+ tions. Flood level used 3.7 ft MLLW. Check the National Weather Service 
+ water level forecast for Montauk before you go: https://water.noaa.gov/g
+ auges/mtkn6 . Map flooding with the Sea Level Rise app for Catch the Kin
+ g: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ny-MTK-20270506@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270506T204600
+DTEND;TZID=America/New_York:20270506T224600
+SUMMARY:Highest tides of the month near Montauk (25% chance of flooding)
+DESCRIPTION:Predicted high tide 2.83 ft MLLW at 9:46 PM at NOAA gauge Mon
+ tauk (8510560). Water there has been running about 0.61 ft above predict
+ ions. Flood level used 3.7 ft MLLW. Check the National Weather Service w
+ ater level forecast for Montauk before you go: https://water.noaa.gov/ga
+ uges/mtkn6 . Map flooding with the Sea Level Rise app for Catch the King
+ : https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ny-MTK-20270507@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270507T213300
+DTEND;TZID=America/New_York:20270507T233300
+SUMMARY:Highest tides of the month near Montauk (26% chance of flooding)
+DESCRIPTION:Predicted high tide 2.85 ft MLLW at 10:33 PM at NOAA gauge Mo
+ ntauk (8510560). Water there has been running about 0.61 ft above predic
+ tions. Flood level used 3.7 ft MLLW. Check the National Weather Service 
+ water level forecast for Montauk before you go: https://water.noaa.gov/g
+ auges/mtkn6 . Map flooding with the Sea Level Rise app for Catch the Kin
+ g: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ny-MTK-20270508@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270508T222400
+DTEND;TZID=America/New_York:20270509T002400
+SUMMARY:Highest tides of the month near Montauk (22% chance of flooding)
+DESCRIPTION:Predicted high tide 2.79 ft MLLW at 11:24 PM at NOAA gauge Mo
+ ntauk (8510560). Water there has been running about 0.61 ft above predic
+ tions. Flood level used 3.7 ft MLLW. Check the National Weather Service 
+ water level forecast for Montauk before you go: https://water.noaa.gov/g
+ auges/mtkn6 . Map flooding with the Sea Level Rise app for Catch the Kin
+ g: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ny-MTK-20270603@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270603T193700
+DTEND;TZID=America/New_York:20270603T213700
+SUMMARY:Amplified tide near Montauk (36% chance of flooding)
+DESCRIPTION:Predicted high tide 2.97 ft MLLW at 8:37 PM at NOAA gauge Mon
+ tauk (8510560). Water there has been running about 0.61 ft above predict
+ ions. Flood level used 3.7 ft MLLW. Check the National Weather Service w
+ ater level forecast for Montauk before you go: https://water.noaa.gov/ga
+ uges/mtkn6 . Map flooding with the Sea Level Rise app for Catch the King
+ : https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ny-MTK-20270604@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270604T202600
+DTEND;TZID=America/New_York:20270604T222600
+SUMMARY:Amplified tide near Montauk (44% chance of flooding)
+DESCRIPTION:Predicted high tide 3.05 ft MLLW at 9:26 PM at NOAA gauge Mon
+ tauk (8510560). Water there has been running about 0.61 ft above predict
+ ions. Flood level used 3.7 ft MLLW. Check the National Weather Service w
+ ater level forecast for Montauk before you go: https://water.noaa.gov/ga
+ uges/mtkn6 . Map flooding with the Sea Level Rise app for Catch the King
+ : https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ny-MTK-20270605@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270605T211700
+DTEND;TZID=America/New_York:20270605T231700
+SUMMARY:Amplified tide near Montauk (45% chance of flooding)
+DESCRIPTION:Predicted high tide 3.06 ft MLLW at 10:17 PM at NOAA gauge Mo
+ ntauk (8510560). Water there has been running about 0.61 ft above predic
+ tions. Flood level used 3.7 ft MLLW. Check the National Weather Service 
+ water level forecast for Montauk before you go: https://water.noaa.gov/g
+ auges/mtkn6 . Map flooding with the Sea Level Rise app for Catch the Kin
+ g: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ny-MTK-20270606@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270606T221000
+DTEND;TZID=America/New_York:20270607T001000
+SUMMARY:Amplified tide near Montauk (38% chance of flooding)
+DESCRIPTION:Predicted high tide 2.99 ft MLLW at 11:10 PM at NOAA gauge Mo
+ ntauk (8510560). Water there has been running about 0.61 ft above predic
+ tions. Flood level used 3.7 ft MLLW. Check the National Weather Service 
+ water level forecast for Montauk before you go: https://water.noaa.gov/g
+ auges/mtkn6 . Map flooding with the Sea Level Rise app for Catch the Kin
+ g: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ny-MTK-20270608@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270607T230500
+DTEND;TZID=America/New_York:20270608T010500
+SUMMARY:Amplified tide near Montauk (26% chance of flooding)
+DESCRIPTION:Predicted high tide 2.85 ft MLLW at 12:05 AM at NOAA gauge Mo
+ ntauk (8510560). Water there has been running about 0.61 ft above predic
+ tions. Flood level used 3.7 ft MLLW. Check the National Weather Service 
+ water level forecast for Montauk before you go: https://water.noaa.gov/g
+ auges/mtkn6 . Map flooding with the Sea Level Rise app for Catch the Kin
+ g: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ny-MTK-20270701@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270701T182800
+DTEND;TZID=America/New_York:20270701T202800
+SUMMARY:Amplified tide near Montauk (35% chance of flooding)
+DESCRIPTION:Predicted high tide 2.96 ft MLLW at 7:28 PM at NOAA gauge Mon
+ tauk (8510560). Water there has been running about 0.61 ft above predict
+ ions. Flood level used 3.7 ft MLLW. Check the National Weather Service w
+ ater level forecast for Montauk before you go: https://water.noaa.gov/ga
+ uges/mtkn6 . Map flooding with the Sea Level Rise app for Catch the King
+ : https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ny-MTK-20270702@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270702T191800
+DTEND;TZID=America/New_York:20270702T211800
+SUMMARY:Amplified tide near Montauk (50% chance of flooding)
+DESCRIPTION:Predicted high tide 3.10 ft MLLW at 8:18 PM at NOAA gauge Mon
+ tauk (8510560). Water there has been running about 0.61 ft above predict
+ ions. Flood level used 3.7 ft MLLW. Check the National Weather Service w
+ ater level forecast for Montauk before you go: https://water.noaa.gov/ga
+ uges/mtkn6 . Map flooding with the Sea Level Rise app for Catch the King
+ : https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ny-MTK-20270703@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270703T200900
+DTEND;TZID=America/New_York:20270703T220900
+SUMMARY:King tide near Montauk (59% chance of flooding)
+DESCRIPTION:Predicted high tide 3.17 ft MLLW at 9:09 PM at NOAA gauge Mon
+ tauk (8510560). Water there has been running about 0.61 ft above predict
+ ions. Flood level used 3.7 ft MLLW. Check the National Weather Service w
+ ater level forecast for Montauk before you go: https://water.noaa.gov/ga
+ uges/mtkn6 . Map flooding with the Sea Level Rise app for Catch the King
+ : https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ny-MTK-20270704@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270704T210100
+DTEND;TZID=America/New_York:20270704T230100
+SUMMARY:King tide near Montauk (59% chance of flooding)
+DESCRIPTION:Predicted high tide 3.17 ft MLLW at 10:01 PM at NOAA gauge Mo
+ ntauk (8510560). Water there has been running about 0.61 ft above predic
+ tions. Flood level used 3.7 ft MLLW. Check the National Weather Service 
+ water level forecast for Montauk before you go: https://water.noaa.gov/g
+ auges/mtkn6 . Map flooding with the Sea Level Rise app for Catch the Kin
+ g: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ny-MTK-20270705@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270705T215200
+DTEND;TZID=America/New_York:20270705T235200
+SUMMARY:Amplified tide near Montauk (49% chance of flooding)
+DESCRIPTION:Predicted high tide 3.08 ft MLLW at 10:52 PM at NOAA gauge Mo
+ ntauk (8510560). Water there has been running about 0.61 ft above predic
+ tions. Flood level used 3.7 ft MLLW. Check the National Weather Service 
+ water level forecast for Montauk before you go: https://water.noaa.gov/g
+ auges/mtkn6 . Map flooding with the Sea Level Rise app for Catch the Kin
+ g: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ny-MTK-20270706@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270706T224500
+DTEND;TZID=America/New_York:20270707T004500
+SUMMARY:Amplified tide near Montauk (31% chance of flooding)
+DESCRIPTION:Predicted high tide 2.91 ft MLLW at 11:45 PM at NOAA gauge Mo
+ ntauk (8510560). Water there has been running about 0.61 ft above predic
+ tions. Flood level used 3.7 ft MLLW. Check the National Weather Service 
+ water level forecast for Montauk before you go: https://water.noaa.gov/g
+ auges/mtkn6 . Map flooding with the Sea Level Rise app for Catch the Kin
+ g: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ny-MTK-20270730@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270730T180900
+DTEND;TZID=America/New_York:20270730T200900
+SUMMARY:Amplified tide near Montauk (37% chance of flooding)
+DESCRIPTION:Predicted high tide 2.98 ft MLLW at 7:09 PM at NOAA gauge Mon
+ tauk (8510560). Water there has been running about 0.61 ft above predict
+ ions. Flood level used 3.7 ft MLLW. Check the National Weather Service w
+ ater level forecast for Montauk before you go: https://water.noaa.gov/ga
+ uges/mtkn6 . Map flooding with the Sea Level Rise app for Catch the King
+ : https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ny-MTK-20270731@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270731T190100
+DTEND;TZID=America/New_York:20270731T210100
+SUMMARY:King tide near Montauk (51% chance of flooding)
+DESCRIPTION:Predicted high tide 3.10 ft MLLW at 8:01 PM at NOAA gauge Mon
+ tauk (8510560). Water there has been running about 0.61 ft above predict
+ ions. Flood level used 3.7 ft MLLW. Check the National Weather Service w
+ ater level forecast for Montauk before you go: https://water.noaa.gov/ga
+ uges/mtkn6 . Map flooding with the Sea Level Rise app for Catch the King
+ : https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ny-MTK-20270801@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270801T195200
+DTEND;TZID=America/New_York:20270801T215200
+SUMMARY:King tide near Montauk (58% chance of flooding)
+DESCRIPTION:Predicted high tide 3.16 ft MLLW at 8:52 PM at NOAA gauge Mon
+ tauk (8510560). Water there has been running about 0.61 ft above predict
+ ions. Flood level used 3.7 ft MLLW. Check the National Weather Service w
+ ater level forecast for Montauk before you go: https://water.noaa.gov/ga
+ uges/mtkn6 . Map flooding with the Sea Level Rise app for Catch the King
+ : https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ny-MTK-20270802@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270802T204200
+DTEND;TZID=America/New_York:20270802T224200
+SUMMARY:King tide near Montauk (55% chance of flooding)
+DESCRIPTION:Predicted high tide 3.14 ft MLLW at 9:42 PM at NOAA gauge Mon
+ tauk (8510560). Water there has been running about 0.61 ft above predict
+ ions. Flood level used 3.7 ft MLLW. Check the National Weather Service w
+ ater level forecast for Montauk before you go: https://water.noaa.gov/ga
+ uges/mtkn6 . Map flooding with the Sea Level Rise app for Catch the King
+ : https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ny-MTK-20270803@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270803T213200
+DTEND;TZID=America/New_York:20270803T233200
+SUMMARY:Amplified tide near Montauk (41% chance of flooding)
+DESCRIPTION:Predicted high tide 3.02 ft MLLW at 10:32 PM at NOAA gauge Mo
+ ntauk (8510560). Water there has been running about 0.61 ft above predic
+ tions. Flood level used 3.7 ft MLLW. Check the National Weather Service 
+ water level forecast for Montauk before you go: https://water.noaa.gov/g
+ auges/mtkn6 . Map flooding with the Sea Level Rise app for Catch the Kin
+ g: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ny-MTK-20270805@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270805T105600
+DTEND;TZID=America/New_York:20270805T125600
+SUMMARY:Amplified tide near Montauk (29% chance of flooding)
+DESCRIPTION:Predicted high tide 2.88 ft MLLW at 11:56 AM at NOAA gauge Mo
+ ntauk (8510560). Water there has been running about 0.61 ft above predic
+ tions. Flood level used 3.7 ft MLLW. Check the National Weather Service 
+ water level forecast for Montauk before you go: https://water.noaa.gov/g
+ auges/mtkn6 . Map flooding with the Sea Level Rise app for Catch the Kin
+ g: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ny-MTK-20270806@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270806T115200
+DTEND;TZID=America/New_York:20270806T135200
+SUMMARY:Amplified tide near Montauk (28% chance of flooding)
+DESCRIPTION:Predicted high tide 2.88 ft MLLW at 12:52 PM at NOAA gauge Mo
+ ntauk (8510560). Water there has been running about 0.61 ft above predic
+ tions. Flood level used 3.7 ft MLLW. Check the National Weather Service 
+ water level forecast for Montauk before you go: https://water.noaa.gov/g
+ auges/mtkn6 . Map flooding with the Sea Level Rise app for Catch the Kin
+ g: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ny-MTK-20270828@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270828T175300
+DTEND;TZID=America/New_York:20270828T195300
+SUMMARY:Amplified tide near Montauk (28% chance of flooding)
+DESCRIPTION:Predicted high tide 2.88 ft MLLW at 6:53 PM at NOAA gauge Mon
+ tauk (8510560). Water there has been running about 0.61 ft above predict
+ ions. Flood level used 3.7 ft MLLW. Check the National Weather Service w
+ ater level forecast for Montauk before you go: https://water.noaa.gov/ga
+ uges/mtkn6 . Map flooding with the Sea Level Rise app for Catch the King
+ : https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ny-MTK-20270829@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270829T184300
+DTEND;TZID=America/New_York:20270829T204300
+SUMMARY:Amplified tide near Montauk (35% chance of flooding)
+DESCRIPTION:Predicted high tide 2.96 ft MLLW at 7:43 PM at NOAA gauge Mon
+ tauk (8510560). Water there has been running about 0.61 ft above predict
+ ions. Flood level used 3.7 ft MLLW. Check the National Weather Service w
+ ater level forecast for Montauk before you go: https://water.noaa.gov/ga
+ uges/mtkn6 . Map flooding with the Sea Level Rise app for Catch the King
+ : https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ny-MTK-20270830@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270830T193200
+DTEND;TZID=America/New_York:20270830T213200
+SUMMARY:Amplified tide near Montauk (37% chance of flooding)
+DESCRIPTION:Predicted high tide 2.98 ft MLLW at 8:32 PM at NOAA gauge Mon
+ tauk (8510560). Water there has been running about 0.61 ft above predict
+ ions. Flood level used 3.7 ft MLLW. Check the National Weather Service w
+ ater level forecast for Montauk before you go: https://water.noaa.gov/ga
+ uges/mtkn6 . Map flooding with the Sea Level Rise app for Catch the King
+ : https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ny-MTK-20270831@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270831T075600
+DTEND;TZID=America/New_York:20270831T095600
+SUMMARY:Amplified tide near Montauk (33% chance of flooding)
+DESCRIPTION:Predicted high tide 2.79 ft MLLW at 8:56 AM at NOAA gauge Mon
+ tauk (8510560). Water there has been running about 0.61 ft above predict
+ ions. Flood level used 3.7 ft MLLW. Check the National Weather Service w
+ ater level forecast for Montauk before you go: https://water.noaa.gov/ga
+ uges/mtkn6 . Map flooding with the Sea Level Rise app for Catch the King
+ : https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ny-MTK-20270901@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270901T084700
+DTEND;TZID=America/New_York:20270901T104700
+SUMMARY:Amplified tide near Montauk (36% chance of flooding)
+DESCRIPTION:Predicted high tide 2.97 ft MLLW at 9:47 AM at NOAA gauge Mon
+ tauk (8510560). Water there has been running about 0.61 ft above predict
+ ions. Flood level used 3.7 ft MLLW. Check the National Weather Service w
+ ater level forecast for Montauk before you go: https://water.noaa.gov/ga
+ uges/mtkn6 . Map flooding with the Sea Level Rise app for Catch the King
+ : https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ny-MTK-20270902@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270902T093700
+DTEND;TZID=America/New_York:20270902T113700
+SUMMARY:Amplified tide near Montauk (45% chance of flooding)
+DESCRIPTION:Predicted high tide 3.05 ft MLLW at 10:37 AM at NOAA gauge Mo
+ ntauk (8510560). Water there has been running about 0.61 ft above predic
+ tions. Flood level used 3.7 ft MLLW. Check the National Weather Service 
+ water level forecast for Montauk before you go: https://water.noaa.gov/g
+ auges/mtkn6 . Map flooding with the Sea Level Rise app for Catch the Kin
+ g: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ny-MTK-20270903@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270903T102800
+DTEND;TZID=America/New_York:20270903T122800
+SUMMARY:Amplified tide near Montauk (43% chance of flooding)
+DESCRIPTION:Predicted high tide 3.04 ft MLLW at 11:28 AM at NOAA gauge Mo
+ ntauk (8510560). Water there has been running about 0.61 ft above predic
+ tions. Flood level used 3.7 ft MLLW. Check the National Weather Service 
+ water level forecast for Montauk before you go: https://water.noaa.gov/g
+ auges/mtkn6 . Map flooding with the Sea Level Rise app for Catch the Kin
+ g: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ny-MTK-20270904@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270904T112000
+DTEND;TZID=America/New_York:20270904T132000
+SUMMARY:Amplified tide near Montauk (34% chance of flooding)
+DESCRIPTION:Predicted high tide 2.94 ft MLLW at 12:20 PM at NOAA gauge Mo
+ ntauk (8510560). Water there has been running about 0.61 ft above predic
+ tions. Flood level used 3.7 ft MLLW. Check the National Weather Service 
+ water level forecast for Montauk before you go: https://water.noaa.gov/g
+ auges/mtkn6 . Map flooding with the Sea Level Rise app for Catch the Kin
+ g: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ny-MTK-20270929@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270929T073700
+DTEND;TZID=America/New_York:20270929T093700
+SUMMARY:Amplified tide near Montauk (36% chance of flooding)
+DESCRIPTION:Predicted high tide 2.98 ft MLLW at 8:37 AM at NOAA gauge Mon
+ tauk (8510560). Water there has been running about 0.61 ft above predict
+ ions. Flood level used 3.7 ft MLLW. Check the National Weather Service w
+ ater level forecast for Montauk before you go: https://water.noaa.gov/ga
+ uges/mtkn6 . Map flooding with the Sea Level Rise app for Catch the King
+ : https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ny-MTK-20270930@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270930T082500
+DTEND;TZID=America/New_York:20270930T102500
+SUMMARY:Amplified tide near Montauk (50% chance of flooding)
+DESCRIPTION:Predicted high tide 3.10 ft MLLW at 9:25 AM at NOAA gauge Mon
+ tauk (8510560). Water there has been running about 0.61 ft above predict
+ ions. Flood level used 3.7 ft MLLW. Check the National Weather Service w
+ ater level forecast for Montauk before you go: https://water.noaa.gov/ga
+ uges/mtkn6 . Map flooding with the Sea Level Rise app for Catch the King
+ : https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ny-MTK-20271001@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271001T091200
+DTEND;TZID=America/New_York:20271001T111200
+SUMMARY:King tide near Montauk (52% chance of flooding)
+DESCRIPTION:Predicted high tide 3.12 ft MLLW at 10:12 AM at NOAA gauge Mo
+ ntauk (8510560). Water there has been running about 0.61 ft above predic
+ tions. Flood level used 3.7 ft MLLW. Check the National Weather Service 
+ water level forecast for Montauk before you go: https://water.noaa.gov/g
+ auges/mtkn6 . Map flooding with the Sea Level Rise app for Catch the Kin
+ g: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ny-MTK-20271002@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271002T100000
+DTEND;TZID=America/New_York:20271002T120000
+SUMMARY:Amplified tide near Montauk (42% chance of flooding)
+DESCRIPTION:Predicted high tide 3.03 ft MLLW at 11:00 AM at NOAA gauge Mo
+ ntauk (8510560). Water there has been running about 0.61 ft above predic
+ tions. Flood level used 3.7 ft MLLW. Check the National Weather Service 
+ water level forecast for Montauk before you go: https://water.noaa.gov/g
+ auges/mtkn6 . Map flooding with the Sea Level Rise app for Catch the Kin
+ g: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ny-MTK-20271003@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271003T105000
+DTEND;TZID=America/New_York:20271003T125000
+SUMMARY:Amplified tide near Montauk (27% chance of flooding)
+DESCRIPTION:Predicted high tide 2.86 ft MLLW at 11:50 AM at NOAA gauge Mo
+ ntauk (8510560). Water there has been running about 0.61 ft above predic
+ tions. Flood level used 3.7 ft MLLW. Check the National Weather Service 
+ water level forecast for Montauk before you go: https://water.noaa.gov/g
+ auges/mtkn6 . Map flooding with the Sea Level Rise app for Catch the Kin
+ g: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ny-MTK-20271028@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271028T071800
+DTEND;TZID=America/New_York:20271028T091800
+SUMMARY:Amplified tide near Montauk (37% chance of flooding)
+DESCRIPTION:Predicted high tide 2.98 ft MLLW at 8:18 AM at NOAA gauge Mon
+ tauk (8510560). Water there has been running about 0.61 ft above predict
+ ions. Flood level used 3.7 ft MLLW. Check the National Weather Service w
+ ater level forecast for Montauk before you go: https://water.noaa.gov/ga
+ uges/mtkn6 . Map flooding with the Sea Level Rise app for Catch the King
+ : https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ny-MTK-20271029@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271029T080300
+DTEND;TZID=America/New_York:20271029T100300
+SUMMARY:Amplified tide near Montauk (42% chance of flooding)
+DESCRIPTION:Predicted high tide 3.03 ft MLLW at 9:03 AM at NOAA gauge Mon
+ tauk (8510560). Water there has been running about 0.61 ft above predict
+ ions. Flood level used 3.7 ft MLLW. Check the National Weather Service w
+ ater level forecast for Montauk before you go: https://water.noaa.gov/ga
+ uges/mtkn6 . Map flooding with the Sea Level Rise app for Catch the King
+ : https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ny-MTK-20271030@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271030T084900
+DTEND;TZID=America/New_York:20271030T104900
+SUMMARY:Amplified tide near Montauk (38% chance of flooding)
+DESCRIPTION:Predicted high tide 2.99 ft MLLW at 9:49 AM at NOAA gauge Mon
+ tauk (8510560). Water there has been running about 0.61 ft above predict
+ ions. Flood level used 3.7 ft MLLW. Check the National Weather Service w
+ ater level forecast for Montauk before you go: https://water.noaa.gov/ga
+ uges/mtkn6 . Map flooding with the Sea Level Rise app for Catch the King
+ : https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ny-MTK-20271031@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271031T093500
+DTEND;TZID=America/New_York:20271031T113500
+SUMMARY:Amplified tide near Montauk (28% chance of flooding)
+DESCRIPTION:Predicted high tide 2.87 ft MLLW at 10:35 AM at NOAA gauge Mo
+ ntauk (8510560). Water there has been running about 0.61 ft above predic
+ tions. Flood level used 3.7 ft MLLW. Check the National Weather Service 
+ water level forecast for Montauk before you go: https://water.noaa.gov/g
+ auges/mtkn6 . Map flooding with the Sea Level Rise app for Catch the Kin
+ g: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ny-MTK-20271114@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271114T072900
+DTEND;TZID=America/New_York:20271114T092900
+SUMMARY:Highest tides of the month near Montauk (24% chance of flooding)
+DESCRIPTION:Predicted high tide 2.81 ft MLLW at 8:29 AM at NOAA gauge Mon
+ tauk (8510560). Water there has been running about 0.61 ft above predict
+ ions. Flood level used 3.7 ft MLLW. Check the National Weather Service w
+ ater level forecast for Montauk before you go: https://water.noaa.gov/ga
+ uges/mtkn6 . Map flooding with the Sea Level Rise app for Catch the King
+ : https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ny-MTK-20271115@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271115T081100
+DTEND;TZID=America/New_York:20271115T101100
+SUMMARY:Highest tides of the month near Montauk (26% chance of flooding)
+DESCRIPTION:Predicted high tide 2.84 ft MLLW at 9:11 AM at NOAA gauge Mon
+ tauk (8510560). Water there has been running about 0.61 ft above predict
+ ions. Flood level used 3.7 ft MLLW. Check the National Weather Service w
+ ater level forecast for Montauk before you go: https://water.noaa.gov/ga
+ uges/mtkn6 . Map flooding with the Sea Level Rise app for Catch the King
+ : https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ny-MTK-20271116@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271116T085700
+DTEND;TZID=America/New_York:20271116T105700
+SUMMARY:Highest tides of the month near Montauk (23% chance of flooding)
+DESCRIPTION:Predicted high tide 2.81 ft MLLW at 9:57 AM at NOAA gauge Mon
+ tauk (8510560). Water there has been running about 0.61 ft above predict
+ ions. Flood level used 3.7 ft MLLW. Check the National Weather Service w
+ ater level forecast for Montauk before you go: https://water.noaa.gov/ga
+ uges/mtkn6 . Map flooding with the Sea Level Rise app for Catch the King
+ : https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ny-MTK-20271213@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271213T070700
+DTEND;TZID=America/New_York:20271213T090700
+SUMMARY:Highest tides of the month near Montauk (24% chance of flooding)
+DESCRIPTION:Predicted high tide 2.82 ft MLLW at 8:07 AM at NOAA gauge Mon
+ tauk (8510560). Water there has been running about 0.61 ft above predict
+ ions. Flood level used 3.7 ft MLLW. Check the National Weather Service w
+ ater level forecast for Montauk before you go: https://water.noaa.gov/ga
+ uges/mtkn6 . Map flooding with the Sea Level Rise app for Catch the King
+ : https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ny-MTK-20271214@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271214T075400
+DTEND;TZID=America/New_York:20271214T095400
+SUMMARY:Amplified tide near Montauk (28% chance of flooding)
+DESCRIPTION:Predicted high tide 2.87 ft MLLW at 8:54 AM at NOAA gauge Mon
+ tauk (8510560). Water there has been running about 0.61 ft above predict
+ ions. Flood level used 3.7 ft MLLW. Check the National Weather Service w
+ ater level forecast for Montauk before you go: https://water.noaa.gov/ga
+ uges/mtkn6 . Map flooding with the Sea Level Rise app for Catch the King
+ : https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ny-MTK-20271215@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271215T084200
+DTEND;TZID=America/New_York:20271215T104200
+SUMMARY:Highest tides of the month near Montauk (25% chance of flooding)
+DESCRIPTION:Predicted high tide 2.84 ft MLLW at 9:42 AM at NOAA gauge Mon
+ tauk (8510560). Water there has been running about 0.61 ft above predict
+ ions. Flood level used 3.7 ft MLLW. Check the National Weather Service w
+ ater level forecast for Montauk before you go: https://water.noaa.gov/ga
+ uges/mtkn6 . Map flooding with the Sea Level Rise app for Catch the King
+ : https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

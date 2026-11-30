@@ -1,0 +1,868 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//VIMS CCRM//New York Tidal Flooding Calendar 2027//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:2027 high tides (NY) - Moriches Bay
+X-WR-TIMEZONE:America/New_York
+REFRESH-INTERVAL;VALUE=DURATION:P7D
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:ctk2027-ny-MORI-20270121@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270121T062800
+DTEND;TZID=America/New_York:20270121T082800
+SUMMARY:Highest tides of the month near Moriches Bay (9% chance of floodi
+ ng)
+DESCRIPTION:Predicted high tide 2.32 ft MLLW at 7:28 AM at NOAA tide stat
+ ion Moriches Bay (8513388). Predicted only: no water level sensor here\,
+  so the chance comes from the NOAA gauge at Montauk. Check the National 
+ Weather Service water level forecast for Montauk before you go: https://
+ water.noaa.gov/gauges/mtkn6 . Map flooding with the Sea Level Rise app f
+ or Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ny-MORI-20270122@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270122T071900
+DTEND;TZID=America/New_York:20270122T091900
+SUMMARY:Highest tides of the month near Moriches Bay (10% chance of flood
+ ing)
+DESCRIPTION:Predicted high tide 2.35 ft MLLW at 8:19 AM at NOAA tide stat
+ ion Moriches Bay (8513388). Predicted only: no water level sensor here\,
+  so the chance comes from the NOAA gauge at Montauk. Check the National 
+ Weather Service water level forecast for Montauk before you go: https://
+ water.noaa.gov/gauges/mtkn6 . Map flooding with the Sea Level Rise app f
+ or Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ny-MORI-20270123@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270123T081000
+DTEND;TZID=America/New_York:20270123T101000
+SUMMARY:Highest tides of the month near Moriches Bay (9% chance of floodi
+ ng)
+DESCRIPTION:Predicted high tide 2.32 ft MLLW at 9:10 AM at NOAA tide stat
+ ion Moriches Bay (8513388). Predicted only: no water level sensor here\,
+  so the chance comes from the NOAA gauge at Montauk. Check the National 
+ Weather Service water level forecast for Montauk before you go: https://
+ water.noaa.gov/gauges/mtkn6 . Map flooding with the Sea Level Rise app f
+ or Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ny-MORI-20270219@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270219T061100
+DTEND;TZID=America/New_York:20270219T081100
+SUMMARY:Highest tides of the month near Moriches Bay (7% chance of floodi
+ ng)
+DESCRIPTION:Predicted high tide 2.25 ft MLLW at 7:11 AM at NOAA tide stat
+ ion Moriches Bay (8513388). Predicted only: no water level sensor here\,
+  so the chance comes from the NOAA gauge at Montauk. Check the National 
+ Weather Service water level forecast for Montauk before you go: https://
+ water.noaa.gov/gauges/mtkn6 . Map flooding with the Sea Level Rise app f
+ or Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ny-MORI-20270220@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270220T070000
+DTEND;TZID=America/New_York:20270220T090000
+SUMMARY:Highest tides of the month near Moriches Bay (8% chance of floodi
+ ng)
+DESCRIPTION:Predicted high tide 2.27 ft MLLW at 8:00 AM at NOAA tide stat
+ ion Moriches Bay (8513388). Predicted only: no water level sensor here\,
+  so the chance comes from the NOAA gauge at Montauk. Check the National 
+ Weather Service water level forecast for Montauk before you go: https://
+ water.noaa.gov/gauges/mtkn6 . Map flooding with the Sea Level Rise app f
+ or Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ny-MORI-20270221@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270221T074800
+DTEND;TZID=America/New_York:20270221T094800
+SUMMARY:Highest tides of the month near Moriches Bay (7% chance of floodi
+ ng)
+DESCRIPTION:Predicted high tide 2.23 ft MLLW at 8:48 AM at NOAA tide stat
+ ion Moriches Bay (8513388). Predicted only: no water level sensor here\,
+  so the chance comes from the NOAA gauge at Montauk. Check the National 
+ Weather Service water level forecast for Montauk before you go: https://
+ water.noaa.gov/gauges/mtkn6 . Map flooding with the Sea Level Rise app f
+ or Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ny-MORI-20270322@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270322T204800
+DTEND;TZID=America/New_York:20270322T224800
+SUMMARY:Highest tides of the month near Moriches Bay (10% chance of flood
+ ing)
+DESCRIPTION:Predicted high tide 2.34 ft MLLW at 9:48 PM at NOAA tide stat
+ ion Moriches Bay (8513388). Predicted only: no water level sensor here\,
+  so the chance comes from the NOAA gauge at Montauk. Check the National 
+ Weather Service water level forecast for Montauk before you go: https://
+ water.noaa.gov/gauges/mtkn6 . Map flooding with the Sea Level Rise app f
+ or Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ny-MORI-20270323@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270323T213400
+DTEND;TZID=America/New_York:20270323T233400
+SUMMARY:Highest tides of the month near Moriches Bay (11% chance of flood
+ ing)
+DESCRIPTION:Predicted high tide 2.37 ft MLLW at 10:34 PM at NOAA tide sta
+ tion Moriches Bay (8513388). Predicted only: no water level sensor here\
+ , so the chance comes from the NOAA gauge at Montauk. Check the National
+  Weather Service water level forecast for Montauk before you go: https:/
+ /water.noaa.gov/gauges/mtkn6 . Map flooding with the Sea Level Rise app 
+ for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ny-MORI-20270324@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270324T222000
+DTEND;TZID=America/New_York:20270325T002000
+SUMMARY:Highest tides of the month near Moriches Bay (10% chance of flood
+ ing)
+DESCRIPTION:Predicted high tide 2.35 ft MLLW at 11:20 PM at NOAA tide sta
+ tion Moriches Bay (8513388). Predicted only: no water level sensor here\
+ , so the chance comes from the NOAA gauge at Montauk. Check the National
+  Weather Service water level forecast for Montauk before you go: https:/
+ /water.noaa.gov/gauges/mtkn6 . Map flooding with the Sea Level Rise app 
+ for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ny-MORI-20270420@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270420T202200
+DTEND;TZID=America/New_York:20270420T222200
+SUMMARY:Highest tides of the month near Moriches Bay (20% chance of flood
+ ing)
+DESCRIPTION:Predicted high tide 2.51 ft MLLW at 9:22 PM at NOAA tide stat
+ ion Moriches Bay (8513388). Predicted only: no water level sensor here\,
+  so the chance comes from the NOAA gauge at Montauk. Check the National 
+ Weather Service water level forecast for Montauk before you go: https://
+ water.noaa.gov/gauges/mtkn6 . Map flooding with the Sea Level Rise app f
+ or Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ny-MORI-20270421@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270421T210600
+DTEND;TZID=America/New_York:20270421T230600
+SUMMARY:Highest tides of the month near Moriches Bay (20% chance of flood
+ ing)
+DESCRIPTION:Predicted high tide 2.51 ft MLLW at 10:06 PM at NOAA tide sta
+ tion Moriches Bay (8513388). Predicted only: no water level sensor here\
+ , so the chance comes from the NOAA gauge at Montauk. Check the National
+  Weather Service water level forecast for Montauk before you go: https:/
+ /water.noaa.gov/gauges/mtkn6 . Map flooding with the Sea Level Rise app 
+ for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ny-MORI-20270422@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270422T215000
+DTEND;TZID=America/New_York:20270422T235000
+SUMMARY:Highest tides of the month near Moriches Bay (18% chance of flood
+ ing)
+DESCRIPTION:Predicted high tide 2.48 ft MLLW at 10:50 PM at NOAA tide sta
+ tion Moriches Bay (8513388). Predicted only: no water level sensor here\
+ , so the chance comes from the NOAA gauge at Montauk. Check the National
+  Weather Service water level forecast for Montauk before you go: https:/
+ /water.noaa.gov/gauges/mtkn6 . Map flooding with the Sea Level Rise app 
+ for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ny-MORI-20270505@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270505T200100
+DTEND;TZID=America/New_York:20270505T220100
+SUMMARY:Amplified tide near Moriches Bay (27% chance of flooding)
+DESCRIPTION:Predicted high tide 2.60 ft MLLW at 9:01 PM at NOAA tide stat
+ ion Moriches Bay (8513388). Predicted only: no water level sensor here\,
+  so the chance comes from the NOAA gauge at Montauk. Check the National 
+ Weather Service water level forecast for Montauk before you go: https://
+ water.noaa.gov/gauges/mtkn6 . Map flooding with the Sea Level Rise app f
+ or Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ny-MORI-20270506@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270506T204700
+DTEND;TZID=America/New_York:20270506T224700
+SUMMARY:Amplified tide near Moriches Bay (38% chance of flooding)
+DESCRIPTION:Predicted high tide 2.68 ft MLLW at 9:47 PM at NOAA tide stat
+ ion Moriches Bay (8513388). Predicted only: no water level sensor here\,
+  so the chance comes from the NOAA gauge at Montauk. Check the National 
+ Weather Service water level forecast for Montauk before you go: https://
+ water.noaa.gov/gauges/mtkn6 . Map flooding with the Sea Level Rise app f
+ or Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ny-MORI-20270507@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270507T213700
+DTEND;TZID=America/New_York:20270507T233700
+SUMMARY:Amplified tide near Moriches Bay (43% chance of flooding)
+DESCRIPTION:Predicted high tide 2.72 ft MLLW at 10:37 PM at NOAA tide sta
+ tion Moriches Bay (8513388). Predicted only: no water level sensor here\
+ , so the chance comes from the NOAA gauge at Montauk. Check the National
+  Weather Service water level forecast for Montauk before you go: https:/
+ /water.noaa.gov/gauges/mtkn6 . Map flooding with the Sea Level Rise app 
+ for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ny-MORI-20270508@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270508T222900
+DTEND;TZID=America/New_York:20270509T002900
+SUMMARY:Amplified tide near Moriches Bay (41% chance of flooding)
+DESCRIPTION:Predicted high tide 2.71 ft MLLW at 11:29 PM at NOAA tide sta
+ tion Moriches Bay (8513388). Predicted only: no water level sensor here\
+ , so the chance comes from the NOAA gauge at Montauk. Check the National
+  Weather Service water level forecast for Montauk before you go: https:/
+ /water.noaa.gov/gauges/mtkn6 . Map flooding with the Sea Level Rise app 
+ for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ny-MORI-20270510@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270509T232200
+DTEND;TZID=America/New_York:20270510T012200
+SUMMARY:Amplified tide near Moriches Bay (34% chance of flooding)
+DESCRIPTION:Predicted high tide 2.66 ft MLLW at 12:22 AM at NOAA tide sta
+ tion Moriches Bay (8513388). Predicted only: no water level sensor here\
+ , so the chance comes from the NOAA gauge at Montauk. Check the National
+  Weather Service water level forecast for Montauk before you go: https:/
+ /water.noaa.gov/gauges/mtkn6 . Map flooding with the Sea Level Rise app 
+ for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ny-MORI-20270603@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270603T193800
+DTEND;TZID=America/New_York:20270603T213800
+SUMMARY:Amplified tide near Moriches Bay (41% chance of flooding)
+DESCRIPTION:Predicted high tide 2.70 ft MLLW at 8:38 PM at NOAA tide stat
+ ion Moriches Bay (8513388). Predicted only: no water level sensor here\,
+  so the chance comes from the NOAA gauge at Montauk. Check the National 
+ Weather Service water level forecast for Montauk before you go: https://
+ water.noaa.gov/gauges/mtkn6 . Map flooding with the Sea Level Rise app f
+ or Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ny-MORI-20270604@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270604T202700
+DTEND;TZID=America/New_York:20270604T222700
+SUMMARY:King tide near Moriches Bay (53% chance of flooding)
+DESCRIPTION:Predicted high tide 2.77 ft MLLW at 9:27 PM at NOAA tide stat
+ ion Moriches Bay (8513388). Predicted only: no water level sensor here\,
+  so the chance comes from the NOAA gauge at Montauk. Check the National 
+ Weather Service water level forecast for Montauk before you go: https://
+ water.noaa.gov/gauges/mtkn6 . Map flooding with the Sea Level Rise app f
+ or Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ny-MORI-20270605@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270605T211900
+DTEND;TZID=America/New_York:20270605T231900
+SUMMARY:King tide near Moriches Bay (57% chance of flooding)
+DESCRIPTION:Predicted high tide 2.79 ft MLLW at 10:19 PM at NOAA tide sta
+ tion Moriches Bay (8513388). Predicted only: no water level sensor here\
+ , so the chance comes from the NOAA gauge at Montauk. Check the National
+  Weather Service water level forecast for Montauk before you go: https:/
+ /water.noaa.gov/gauges/mtkn6 . Map flooding with the Sea Level Rise app 
+ for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ny-MORI-20270606@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270606T221300
+DTEND;TZID=America/New_York:20270607T001300
+SUMMARY:King tide near Moriches Bay (51% chance of flooding)
+DESCRIPTION:Predicted high tide 2.77 ft MLLW at 11:13 PM at NOAA tide sta
+ tion Moriches Bay (8513388). Predicted only: no water level sensor here\
+ , so the chance comes from the NOAA gauge at Montauk. Check the National
+  Weather Service water level forecast for Montauk before you go: https:/
+ /water.noaa.gov/gauges/mtkn6 . Map flooding with the Sea Level Rise app 
+ for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ny-MORI-20270608@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270607T230700
+DTEND;TZID=America/New_York:20270608T010700
+SUMMARY:Amplified tide near Moriches Bay (40% chance of flooding)
+DESCRIPTION:Predicted high tide 2.69 ft MLLW at 12:07 AM at NOAA tide sta
+ tion Moriches Bay (8513388). Predicted only: no water level sensor here\
+ , so the chance comes from the NOAA gauge at Montauk. Check the National
+  Weather Service water level forecast for Montauk before you go: https:/
+ /water.noaa.gov/gauges/mtkn6 . Map flooding with the Sea Level Rise app 
+ for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ny-MORI-20270701@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270701T182500
+DTEND;TZID=America/New_York:20270701T202500
+SUMMARY:Amplified tide near Moriches Bay (28% chance of flooding)
+DESCRIPTION:Predicted high tide 2.60 ft MLLW at 7:25 PM at NOAA tide stat
+ ion Moriches Bay (8513388). Predicted only: no water level sensor here\,
+  so the chance comes from the NOAA gauge at Montauk. Check the National 
+ Weather Service water level forecast for Montauk before you go: https://
+ water.noaa.gov/gauges/mtkn6 . Map flooding with the Sea Level Rise app f
+ or Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ny-MORI-20270702@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270702T191800
+DTEND;TZID=America/New_York:20270702T211800
+SUMMARY:Amplified tide near Moriches Bay (43% chance of flooding)
+DESCRIPTION:Predicted high tide 2.72 ft MLLW at 8:18 PM at NOAA tide stat
+ ion Moriches Bay (8513388). Predicted only: no water level sensor here\,
+  so the chance comes from the NOAA gauge at Montauk. Check the National 
+ Weather Service water level forecast for Montauk before you go: https://
+ water.noaa.gov/gauges/mtkn6 . Map flooding with the Sea Level Rise app f
+ or Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ny-MORI-20270703@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270703T201000
+DTEND;TZID=America/New_York:20270703T221000
+SUMMARY:King tide near Moriches Bay (55% chance of flooding)
+DESCRIPTION:Predicted high tide 2.78 ft MLLW at 9:10 PM at NOAA tide stat
+ ion Moriches Bay (8513388). Predicted only: no water level sensor here\,
+  so the chance comes from the NOAA gauge at Montauk. Check the National 
+ Weather Service water level forecast for Montauk before you go: https://
+ water.noaa.gov/gauges/mtkn6 . Map flooding with the Sea Level Rise app f
+ or Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ny-MORI-20270704@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270704T210200
+DTEND;TZID=America/New_York:20270704T230200
+SUMMARY:King tide near Moriches Bay (57% chance of flooding)
+DESCRIPTION:Predicted high tide 2.79 ft MLLW at 10:02 PM at NOAA tide sta
+ tion Moriches Bay (8513388). Predicted only: no water level sensor here\
+ , so the chance comes from the NOAA gauge at Montauk. Check the National
+  Weather Service water level forecast for Montauk before you go: https:/
+ /water.noaa.gov/gauges/mtkn6 . Map flooding with the Sea Level Rise app 
+ for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ny-MORI-20270705@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270705T215500
+DTEND;TZID=America/New_York:20270705T235500
+SUMMARY:Amplified tide near Moriches Bay (48% chance of flooding)
+DESCRIPTION:Predicted high tide 2.75 ft MLLW at 10:55 PM at NOAA tide sta
+ tion Moriches Bay (8513388). Predicted only: no water level sensor here\
+ , so the chance comes from the NOAA gauge at Montauk. Check the National
+  Weather Service water level forecast for Montauk before you go: https:/
+ /water.noaa.gov/gauges/mtkn6 . Map flooding with the Sea Level Rise app 
+ for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ny-MORI-20270706@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270706T224800
+DTEND;TZID=America/New_York:20270707T004800
+SUMMARY:Amplified tide near Moriches Bay (34% chance of flooding)
+DESCRIPTION:Predicted high tide 2.66 ft MLLW at 11:48 PM at NOAA tide sta
+ tion Moriches Bay (8513388). Predicted only: no water level sensor here\
+ , so the chance comes from the NOAA gauge at Montauk. Check the National
+  Weather Service water level forecast for Montauk before you go: https:/
+ /water.noaa.gov/gauges/mtkn6 . Map flooding with the Sea Level Rise app 
+ for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ny-MORI-20270730@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270730T180500
+DTEND;TZID=America/New_York:20270730T200500
+SUMMARY:Amplified tide near Moriches Bay (29% chance of flooding)
+DESCRIPTION:Predicted high tide 2.61 ft MLLW at 7:05 PM at NOAA tide stat
+ ion Moriches Bay (8513388). Predicted only: no water level sensor here\,
+  so the chance comes from the NOAA gauge at Montauk. Check the National 
+ Weather Service water level forecast for Montauk before you go: https://
+ water.noaa.gov/gauges/mtkn6 . Map flooding with the Sea Level Rise app f
+ or Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ny-MORI-20270731@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270731T190100
+DTEND;TZID=America/New_York:20270731T210100
+SUMMARY:Amplified tide near Moriches Bay (41% chance of flooding)
+DESCRIPTION:Predicted high tide 2.71 ft MLLW at 8:01 PM at NOAA tide stat
+ ion Moriches Bay (8513388). Predicted only: no water level sensor here\,
+  so the chance comes from the NOAA gauge at Montauk. Check the National 
+ Weather Service water level forecast for Montauk before you go: https://
+ water.noaa.gov/gauges/mtkn6 . Map flooding with the Sea Level Rise app f
+ or Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ny-MORI-20270801@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270801T195200
+DTEND;TZID=America/New_York:20270801T215200
+SUMMARY:King tide near Moriches Bay (51% chance of flooding)
+DESCRIPTION:Predicted high tide 2.76 ft MLLW at 8:52 PM at NOAA tide stat
+ ion Moriches Bay (8513388). Predicted only: no water level sensor here\,
+  so the chance comes from the NOAA gauge at Montauk. Check the National 
+ Weather Service water level forecast for Montauk before you go: https://
+ water.noaa.gov/gauges/mtkn6 . Map flooding with the Sea Level Rise app f
+ or Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ny-MORI-20270802@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270802T204300
+DTEND;TZID=America/New_York:20270802T224300
+SUMMARY:King tide near Moriches Bay (50% chance of flooding)
+DESCRIPTION:Predicted high tide 2.76 ft MLLW at 9:43 PM at NOAA tide stat
+ ion Moriches Bay (8513388). Predicted only: no water level sensor here\,
+  so the chance comes from the NOAA gauge at Montauk. Check the National 
+ Weather Service water level forecast for Montauk before you go: https://
+ water.noaa.gov/gauges/mtkn6 . Map flooding with the Sea Level Rise app f
+ or Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ny-MORI-20270803@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270803T213400
+DTEND;TZID=America/New_York:20270803T233400
+SUMMARY:Amplified tide near Moriches Bay (40% chance of flooding)
+DESCRIPTION:Predicted high tide 2.70 ft MLLW at 10:34 PM at NOAA tide sta
+ tion Moriches Bay (8513388). Predicted only: no water level sensor here\
+ , so the chance comes from the NOAA gauge at Montauk. Check the National
+  Weather Service water level forecast for Montauk before you go: https:/
+ /water.noaa.gov/gauges/mtkn6 . Map flooding with the Sea Level Rise app 
+ for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ny-MORI-20270828@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270828T174500
+DTEND;TZID=America/New_York:20270828T194500
+SUMMARY:Amplified tide near Moriches Bay (28% chance of flooding)
+DESCRIPTION:Predicted high tide 2.60 ft MLLW at 6:45 PM at NOAA tide stat
+ ion Moriches Bay (8513388). Predicted only: no water level sensor here\,
+  so the chance comes from the NOAA gauge at Montauk. Check the National 
+ Weather Service water level forecast for Montauk before you go: https://
+ water.noaa.gov/gauges/mtkn6 . Map flooding with the Sea Level Rise app f
+ or Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ny-MORI-20270829@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270829T184200
+DTEND;TZID=America/New_York:20270829T204200
+SUMMARY:Amplified tide near Moriches Bay (36% chance of flooding)
+DESCRIPTION:Predicted high tide 2.67 ft MLLW at 7:42 PM at NOAA tide stat
+ ion Moriches Bay (8513388). Predicted only: no water level sensor here\,
+  so the chance comes from the NOAA gauge at Montauk. Check the National 
+ Weather Service water level forecast for Montauk before you go: https://
+ water.noaa.gov/gauges/mtkn6 . Map flooding with the Sea Level Rise app f
+ or Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ny-MORI-20270830@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270830T193300
+DTEND;TZID=America/New_York:20270830T213300
+SUMMARY:Amplified tide near Moriches Bay (41% chance of flooding)
+DESCRIPTION:Predicted high tide 2.70 ft MLLW at 8:33 PM at NOAA tide stat
+ ion Moriches Bay (8513388). Predicted only: no water level sensor here\,
+  so the chance comes from the NOAA gauge at Montauk. Check the National 
+ Weather Service water level forecast for Montauk before you go: https://
+ water.noaa.gov/gauges/mtkn6 . Map flooding with the Sea Level Rise app f
+ or Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ny-MORI-20270831@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270831T202100
+DTEND;TZID=America/New_York:20270831T222100
+SUMMARY:Amplified tide near Moriches Bay (37% chance of flooding)
+DESCRIPTION:Predicted high tide 2.67 ft MLLW at 9:21 PM at NOAA tide stat
+ ion Moriches Bay (8513388). Predicted only: no water level sensor here\,
+  so the chance comes from the NOAA gauge at Montauk. Check the National 
+ Weather Service water level forecast for Montauk before you go: https://
+ water.noaa.gov/gauges/mtkn6 . Map flooding with the Sea Level Rise app f
+ or Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ny-MORI-20270902@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270902T093500
+DTEND;TZID=America/New_York:20270902T113500
+SUMMARY:Amplified tide near Moriches Bay (33% chance of flooding)
+DESCRIPTION:Predicted high tide 2.65 ft MLLW at 10:35 AM at NOAA tide sta
+ tion Moriches Bay (8513388). Predicted only: no water level sensor here\
+ , so the chance comes from the NOAA gauge at Montauk. Check the National
+  Weather Service water level forecast for Montauk before you go: https:/
+ /water.noaa.gov/gauges/mtkn6 . Map flooding with the Sea Level Rise app 
+ for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ny-MORI-20270903@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270903T102600
+DTEND;TZID=America/New_York:20270903T122600
+SUMMARY:Amplified tide near Moriches Bay (36% chance of flooding)
+DESCRIPTION:Predicted high tide 2.67 ft MLLW at 11:26 AM at NOAA tide sta
+ tion Moriches Bay (8513388). Predicted only: no water level sensor here\
+ , so the chance comes from the NOAA gauge at Montauk. Check the National
+  Weather Service water level forecast for Montauk before you go: https:/
+ /water.noaa.gov/gauges/mtkn6 . Map flooding with the Sea Level Rise app 
+ for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ny-MORI-20270904@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270904T111500
+DTEND;TZID=America/New_York:20270904T131500
+SUMMARY:Amplified tide near Moriches Bay (31% chance of flooding)
+DESCRIPTION:Predicted high tide 2.63 ft MLLW at 12:15 PM at NOAA tide sta
+ tion Moriches Bay (8513388). Predicted only: no water level sensor here\
+ , so the chance comes from the NOAA gauge at Montauk. Check the National
+  Weather Service water level forecast for Montauk before you go: https:/
+ /water.noaa.gov/gauges/mtkn6 . Map flooding with the Sea Level Rise app 
+ for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ny-MORI-20270929@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270929T073500
+DTEND;TZID=America/New_York:20270929T093500
+SUMMARY:Amplified tide near Moriches Bay (32% chance of flooding)
+DESCRIPTION:Predicted high tide 2.64 ft MLLW at 8:35 AM at NOAA tide stat
+ ion Moriches Bay (8513388). Predicted only: no water level sensor here\,
+  so the chance comes from the NOAA gauge at Montauk. Check the National 
+ Weather Service water level forecast for Montauk before you go: https://
+ water.noaa.gov/gauges/mtkn6 . Map flooding with the Sea Level Rise app f
+ or Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ny-MORI-20270930@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270930T082200
+DTEND;TZID=America/New_York:20270930T102200
+SUMMARY:Amplified tide near Moriches Bay (45% chance of flooding)
+DESCRIPTION:Predicted high tide 2.74 ft MLLW at 9:22 AM at NOAA tide stat
+ ion Moriches Bay (8513388). Predicted only: no water level sensor here\,
+  so the chance comes from the NOAA gauge at Montauk. Check the National 
+ Weather Service water level forecast for Montauk before you go: https://
+ water.noaa.gov/gauges/mtkn6 . Map flooding with the Sea Level Rise app f
+ or Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ny-MORI-20271001@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271001T090900
+DTEND;TZID=America/New_York:20271001T110900
+SUMMARY:King tide near Moriches Bay (52% chance of flooding)
+DESCRIPTION:Predicted high tide 2.77 ft MLLW at 10:09 AM at NOAA tide sta
+ tion Moriches Bay (8513388). Predicted only: no water level sensor here\
+ , so the chance comes from the NOAA gauge at Montauk. Check the National
+  Weather Service water level forecast for Montauk before you go: https:/
+ /water.noaa.gov/gauges/mtkn6 . Map flooding with the Sea Level Rise app 
+ for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ny-MORI-20271002@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271002T095700
+DTEND;TZID=America/New_York:20271002T115700
+SUMMARY:Amplified tide near Moriches Bay (46% chance of flooding)
+DESCRIPTION:Predicted high tide 2.74 ft MLLW at 10:57 AM at NOAA tide sta
+ tion Moriches Bay (8513388). Predicted only: no water level sensor here\
+ , so the chance comes from the NOAA gauge at Montauk. Check the National
+  Weather Service water level forecast for Montauk before you go: https:/
+ /water.noaa.gov/gauges/mtkn6 . Map flooding with the Sea Level Rise app 
+ for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ny-MORI-20271003@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271003T104500
+DTEND;TZID=America/New_York:20271003T124500
+SUMMARY:Amplified tide near Moriches Bay (36% chance of flooding)
+DESCRIPTION:Predicted high tide 2.67 ft MLLW at 11:45 AM at NOAA tide sta
+ tion Moriches Bay (8513388). Predicted only: no water level sensor here\
+ , so the chance comes from the NOAA gauge at Montauk. Check the National
+  Weather Service water level forecast for Montauk before you go: https:/
+ /water.noaa.gov/gauges/mtkn6 . Map flooding with the Sea Level Rise app 
+ for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ny-MORI-20271016@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271016T084800
+DTEND;TZID=America/New_York:20271016T104800
+SUMMARY:Amplified tide near Moriches Bay (28% chance of flooding)
+DESCRIPTION:Predicted high tide 2.60 ft MLLW at 9:48 AM at NOAA tide stat
+ ion Moriches Bay (8513388). Predicted only: no water level sensor here\,
+  so the chance comes from the NOAA gauge at Montauk. Check the National 
+ Weather Service water level forecast for Montauk before you go: https://
+ water.noaa.gov/gauges/mtkn6 . Map flooding with the Sea Level Rise app f
+ or Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ny-MORI-20271017@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271017T093200
+DTEND;TZID=America/New_York:20271017T113200
+SUMMARY:Amplified tide near Moriches Bay (33% chance of flooding)
+DESCRIPTION:Predicted high tide 2.64 ft MLLW at 10:32 AM at NOAA tide sta
+ tion Moriches Bay (8513388). Predicted only: no water level sensor here\
+ , so the chance comes from the NOAA gauge at Montauk. Check the National
+  Weather Service water level forecast for Montauk before you go: https:/
+ /water.noaa.gov/gauges/mtkn6 . Map flooding with the Sea Level Rise app 
+ for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ny-MORI-20271018@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271018T101900
+DTEND;TZID=America/New_York:20271018T121900
+SUMMARY:Amplified tide near Moriches Bay (33% chance of flooding)
+DESCRIPTION:Predicted high tide 2.65 ft MLLW at 11:19 AM at NOAA tide sta
+ tion Moriches Bay (8513388). Predicted only: no water level sensor here\
+ , so the chance comes from the NOAA gauge at Montauk. Check the National
+  Weather Service water level forecast for Montauk before you go: https:/
+ /water.noaa.gov/gauges/mtkn6 . Map flooding with the Sea Level Rise app 
+ for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ny-MORI-20271019@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271019T110900
+DTEND;TZID=America/New_York:20271019T130900
+SUMMARY:Amplified tide near Moriches Bay (31% chance of flooding)
+DESCRIPTION:Predicted high tide 2.63 ft MLLW at 12:09 PM at NOAA tide sta
+ tion Moriches Bay (8513388). Predicted only: no water level sensor here\
+ , so the chance comes from the NOAA gauge at Montauk. Check the National
+  Weather Service water level forecast for Montauk before you go: https:/
+ /water.noaa.gov/gauges/mtkn6 . Map flooding with the Sea Level Rise app 
+ for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ny-MORI-20271028@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271028T071500
+DTEND;TZID=America/New_York:20271028T091500
+SUMMARY:Amplified tide near Moriches Bay (30% chance of flooding)
+DESCRIPTION:Predicted high tide 2.63 ft MLLW at 8:15 AM at NOAA tide stat
+ ion Moriches Bay (8513388). Predicted only: no water level sensor here\,
+  so the chance comes from the NOAA gauge at Montauk. Check the National 
+ Weather Service water level forecast for Montauk before you go: https://
+ water.noaa.gov/gauges/mtkn6 . Map flooding with the Sea Level Rise app f
+ or Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ny-MORI-20271029@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271029T080000
+DTEND;TZID=America/New_York:20271029T100000
+SUMMARY:Amplified tide near Moriches Bay (38% chance of flooding)
+DESCRIPTION:Predicted high tide 2.68 ft MLLW at 9:00 AM at NOAA tide stat
+ ion Moriches Bay (8513388). Predicted only: no water level sensor here\,
+  so the chance comes from the NOAA gauge at Montauk. Check the National 
+ Weather Service water level forecast for Montauk before you go: https://
+ water.noaa.gov/gauges/mtkn6 . Map flooding with the Sea Level Rise app f
+ or Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ny-MORI-20271030@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271030T084400
+DTEND;TZID=America/New_York:20271030T104400
+SUMMARY:Amplified tide near Moriches Bay (38% chance of flooding)
+DESCRIPTION:Predicted high tide 2.68 ft MLLW at 9:44 AM at NOAA tide stat
+ ion Moriches Bay (8513388). Predicted only: no water level sensor here\,
+  so the chance comes from the NOAA gauge at Montauk. Check the National 
+ Weather Service water level forecast for Montauk before you go: https://
+ water.noaa.gov/gauges/mtkn6 . Map flooding with the Sea Level Rise app f
+ or Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ny-MORI-20271031@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271031T093000
+DTEND;TZID=America/New_York:20271031T113000
+SUMMARY:Amplified tide near Moriches Bay (30% chance of flooding)
+DESCRIPTION:Predicted high tide 2.63 ft MLLW at 10:30 AM at NOAA tide sta
+ tion Moriches Bay (8513388). Predicted only: no water level sensor here\
+ , so the chance comes from the NOAA gauge at Montauk. Check the National
+  Weather Service water level forecast for Montauk before you go: https:/
+ /water.noaa.gov/gauges/mtkn6 . Map flooding with the Sea Level Rise app 
+ for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ny-MORI-20271114@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271114T072500
+DTEND;TZID=America/New_York:20271114T092500
+SUMMARY:Highest tides of the month near Moriches Bay (25% chance of flood
+ ing)
+DESCRIPTION:Predicted high tide 2.57 ft MLLW at 8:25 AM at NOAA tide stat
+ ion Moriches Bay (8513388). Predicted only: no water level sensor here\,
+  so the chance comes from the NOAA gauge at Montauk. Check the National 
+ Weather Service water level forecast for Montauk before you go: https://
+ water.noaa.gov/gauges/mtkn6 . Map flooding with the Sea Level Rise app f
+ or Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ny-MORI-20271115@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271115T081100
+DTEND;TZID=America/New_York:20271115T101100
+SUMMARY:Amplified tide near Moriches Bay (28% chance of flooding)
+DESCRIPTION:Predicted high tide 2.60 ft MLLW at 9:11 AM at NOAA tide stat
+ ion Moriches Bay (8513388). Predicted only: no water level sensor here\,
+  so the chance comes from the NOAA gauge at Montauk. Check the National 
+ Weather Service water level forecast for Montauk before you go: https://
+ water.noaa.gov/gauges/mtkn6 . Map flooding with the Sea Level Rise app f
+ or Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ny-MORI-20271116@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271116T090100
+DTEND;TZID=America/New_York:20271116T110100
+SUMMARY:Amplified tide near Moriches Bay (27% chance of flooding)
+DESCRIPTION:Predicted high tide 2.60 ft MLLW at 10:01 AM at NOAA tide sta
+ tion Moriches Bay (8513388). Predicted only: no water level sensor here\
+ , so the chance comes from the NOAA gauge at Montauk. Check the National
+  Weather Service water level forecast for Montauk before you go: https:/
+ /water.noaa.gov/gauges/mtkn6 . Map flooding with the Sea Level Rise app 
+ for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ny-MORI-20271213@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271213T070500
+DTEND;TZID=America/New_York:20271213T090500
+SUMMARY:Highest tides of the month near Moriches Bay (15% chance of flood
+ ing)
+DESCRIPTION:Predicted high tide 2.43 ft MLLW at 8:05 AM at NOAA tide stat
+ ion Moriches Bay (8513388). Predicted only: no water level sensor here\,
+  so the chance comes from the NOAA gauge at Montauk. Check the National 
+ Weather Service water level forecast for Montauk before you go: https://
+ water.noaa.gov/gauges/mtkn6 . Map flooding with the Sea Level Rise app f
+ or Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ny-MORI-20271214@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271214T075400
+DTEND;TZID=America/New_York:20271214T095400
+SUMMARY:Highest tides of the month near Moriches Bay (18% chance of flood
+ ing)
+DESCRIPTION:Predicted high tide 2.47 ft MLLW at 8:54 AM at NOAA tide stat
+ ion Moriches Bay (8513388). Predicted only: no water level sensor here\,
+  so the chance comes from the NOAA gauge at Montauk. Check the National 
+ Weather Service water level forecast for Montauk before you go: https://
+ water.noaa.gov/gauges/mtkn6 . Map flooding with the Sea Level Rise app f
+ or Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ny-MORI-20271215@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271215T084500
+DTEND;TZID=America/New_York:20271215T104500
+SUMMARY:Highest tides of the month near Moriches Bay (17% chance of flood
+ ing)
+DESCRIPTION:Predicted high tide 2.46 ft MLLW at 9:45 AM at NOAA tide stat
+ ion Moriches Bay (8513388). Predicted only: no water level sensor here\,
+  so the chance comes from the NOAA gauge at Montauk. Check the National 
+ Weather Service water level forecast for Montauk before you go: https://
+ water.noaa.gov/gauges/mtkn6 . Map flooding with the Sea Level Rise app f
+ or Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,1031 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//VIMS CCRM//New Jersey Tidal Flooding Calendar 2027//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:2027 high tides (NJ) - Mantoloking (Barnegat Bay)
+X-WR-TIMEZONE:America/New_York
+REFRESH-INTERVAL;VALUE=DURATION:P7D
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:ctk2027-nj-MANT-20270121@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270121T094900
+DTEND;TZID=America/New_York:20270121T114900
+SUMMARY:Highest tides of the month near Mantoloking (Barnegat Bay) (12% c
+ hance of flooding)
+DESCRIPTION:Predicted high tide 0.39 ft MLLW at 10:49 AM at NOAA tide sta
+ tion Mantoloking (Barnegat Bay) (8532786). Predicted only: no water leve
+ l sensor here\, so the chance comes from the NOAA gauge at Sandy Hook. C
+ heck the National Weather Service water level forecast for Sandy Hook be
+ fore you go: https://water.noaa.gov/gauges/sdhn4 . Map flooding with the
+  Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-MANT-20270122@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270122T104200
+DTEND;TZID=America/New_York:20270122T124200
+SUMMARY:Amplified tide near Mantoloking (Barnegat Bay) (17% chance of flo
+ oding)
+DESCRIPTION:Predicted high tide 0.41 ft MLLW at 11:42 AM at NOAA tide sta
+ tion Mantoloking (Barnegat Bay) (8532786). Predicted only: no water leve
+ l sensor here\, so the chance comes from the NOAA gauge at Sandy Hook. C
+ heck the National Weather Service water level forecast for Sandy Hook be
+ fore you go: https://water.noaa.gov/gauges/sdhn4 . Map flooding with the
+  Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-MANT-20270123@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270123T113200
+DTEND;TZID=America/New_York:20270123T133200
+SUMMARY:Amplified tide near Mantoloking (Barnegat Bay) (17% chance of flo
+ oding)
+DESCRIPTION:Predicted high tide 0.41 ft MLLW at 12:32 PM at NOAA tide sta
+ tion Mantoloking (Barnegat Bay) (8532786). Predicted only: no water leve
+ l sensor here\, so the chance comes from the NOAA gauge at Sandy Hook. C
+ heck the National Weather Service water level forecast for Sandy Hook be
+ fore you go: https://water.noaa.gov/gauges/sdhn4 . Map flooding with the
+  Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-MANT-20270220@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270220T102600
+DTEND;TZID=America/New_York:20270220T122600
+SUMMARY:Highest tides of the month near Mantoloking (Barnegat Bay) (11% c
+ hance of flooding)
+DESCRIPTION:Predicted high tide 0.39 ft MLLW at 11:26 AM at NOAA tide sta
+ tion Mantoloking (Barnegat Bay) (8532786). Predicted only: no water leve
+ l sensor here\, so the chance comes from the NOAA gauge at Sandy Hook. C
+ heck the National Weather Service water level forecast for Sandy Hook be
+ fore you go: https://water.noaa.gov/gauges/sdhn4 . Map flooding with the
+  Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-MANT-20270221@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270221T111400
+DTEND;TZID=America/New_York:20270221T131400
+SUMMARY:Highest tides of the month near Mantoloking (Barnegat Bay) (11% c
+ hance of flooding)
+DESCRIPTION:Predicted high tide 0.39 ft MLLW at 12:14 PM at NOAA tide sta
+ tion Mantoloking (Barnegat Bay) (8532786). Predicted only: no water leve
+ l sensor here\, so the chance comes from the NOAA gauge at Sandy Hook. C
+ heck the National Weather Service water level forecast for Sandy Hook be
+ fore you go: https://water.noaa.gov/gauges/sdhn4 . Map flooding with the
+  Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-MANT-20270222@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270222T120100
+DTEND;TZID=America/New_York:20270222T140100
+SUMMARY:Highest tides of the month near Mantoloking (Barnegat Bay) (7% ch
+ ance of flooding)
+DESCRIPTION:Predicted high tide 0.38 ft MLLW at 1:01 PM at NOAA tide stat
+ ion Mantoloking (Barnegat Bay) (8532786). Predicted only: no water level
+  sensor here\, so the chance comes from the NOAA gauge at Sandy Hook. Ch
+ eck the National Weather Service water level forecast for Sandy Hook bef
+ ore you go: https://water.noaa.gov/gauges/sdhn4 . Map flooding with the 
+ Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-MANT-20270322@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270322T115300
+DTEND;TZID=America/New_York:20270322T135300
+SUMMARY:Highest tides of the month near Mantoloking (Barnegat Bay) (10% c
+ hance of flooding)
+DESCRIPTION:Predicted high tide 0.38 ft MLLW at 12:53 PM at NOAA tide sta
+ tion Mantoloking (Barnegat Bay) (8532786). Predicted only: no water leve
+ l sensor here\, so the chance comes from the NOAA gauge at Sandy Hook. C
+ heck the National Weather Service water level forecast for Sandy Hook be
+ fore you go: https://water.noaa.gov/gauges/sdhn4 . Map flooding with the
+  Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-MANT-20270323@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270323T123800
+DTEND;TZID=America/New_York:20270323T143800
+SUMMARY:Highest tides of the month near Mantoloking (Barnegat Bay) (13% c
+ hance of flooding)
+DESCRIPTION:Predicted high tide 0.36 ft MLLW at 1:38 PM at NOAA tide stat
+ ion Mantoloking (Barnegat Bay) (8532786). Predicted only: no water level
+  sensor here\, so the chance comes from the NOAA gauge at Sandy Hook. Ch
+ eck the National Weather Service water level forecast for Sandy Hook bef
+ ore you go: https://water.noaa.gov/gauges/sdhn4 . Map flooding with the 
+ Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-MANT-20270324@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270324T132200
+DTEND;TZID=America/New_York:20270324T152200
+SUMMARY:Highest tides of the month near Mantoloking (Barnegat Bay) (12% c
+ hance of flooding)
+DESCRIPTION:Predicted high tide 0.35 ft MLLW at 2:22 PM at NOAA tide stat
+ ion Mantoloking (Barnegat Bay) (8532786). Predicted only: no water level
+  sensor here\, so the chance comes from the NOAA gauge at Sandy Hook. Ch
+ eck the National Weather Service water level forecast for Sandy Hook bef
+ ore you go: https://water.noaa.gov/gauges/sdhn4 . Map flooding with the 
+ Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-MANT-20270420@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270420T113000
+DTEND;TZID=America/New_York:20270420T133000
+SUMMARY:Amplified tide near Mantoloking (Barnegat Bay) (17% chance of flo
+ oding)
+DESCRIPTION:Predicted high tide 0.35 ft MLLW at 12:30 PM at NOAA tide sta
+ tion Mantoloking (Barnegat Bay) (8532786). Predicted only: no water leve
+ l sensor here\, so the chance comes from the NOAA gauge at Sandy Hook. C
+ heck the National Weather Service water level forecast for Sandy Hook be
+ fore you go: https://water.noaa.gov/gauges/sdhn4 . Map flooding with the
+  Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-MANT-20270421@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270421T121400
+DTEND;TZID=America/New_York:20270421T141400
+SUMMARY:Amplified tide near Mantoloking (Barnegat Bay) (19% chance of flo
+ oding)
+DESCRIPTION:Predicted high tide 0.34 ft MLLW at 1:14 PM at NOAA tide stat
+ ion Mantoloking (Barnegat Bay) (8532786). Predicted only: no water level
+  sensor here\, so the chance comes from the NOAA gauge at Sandy Hook. Ch
+ eck the National Weather Service water level forecast for Sandy Hook bef
+ ore you go: https://water.noaa.gov/gauges/sdhn4 . Map flooding with the 
+ Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-MANT-20270422@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270422T125800
+DTEND;TZID=America/New_York:20270422T145800
+SUMMARY:Amplified tide near Mantoloking (Barnegat Bay) (16% chance of flo
+ oding)
+DESCRIPTION:Predicted high tide 0.33 ft MLLW at 1:58 PM at NOAA tide stat
+ ion Mantoloking (Barnegat Bay) (8532786). Predicted only: no water level
+  sensor here\, so the chance comes from the NOAA gauge at Sandy Hook. Ch
+ eck the National Weather Service water level forecast for Sandy Hook bef
+ ore you go: https://water.noaa.gov/gauges/sdhn4 . Map flooding with the 
+ Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-MANT-20270506@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270506T114900
+DTEND;TZID=America/New_York:20270506T134900
+SUMMARY:Amplified tide near Mantoloking (Barnegat Bay) (16% chance of flo
+ oding)
+DESCRIPTION:Predicted high tide 0.33 ft MLLW at 12:49 PM at NOAA tide sta
+ tion Mantoloking (Barnegat Bay) (8532786). Predicted only: no water leve
+ l sensor here\, so the chance comes from the NOAA gauge at Sandy Hook. C
+ heck the National Weather Service water level forecast for Sandy Hook be
+ fore you go: https://water.noaa.gov/gauges/sdhn4 . Map flooding with the
+  Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-MANT-20270507@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270507T123500
+DTEND;TZID=America/New_York:20270507T143500
+SUMMARY:Amplified tide near Mantoloking (Barnegat Bay) (24% chance of flo
+ oding)
+DESCRIPTION:Predicted high tide 0.33 ft MLLW at 1:35 PM at NOAA tide stat
+ ion Mantoloking (Barnegat Bay) (8532786). Predicted only: no water level
+  sensor here\, so the chance comes from the NOAA gauge at Sandy Hook. Ch
+ eck the National Weather Service water level forecast for Sandy Hook bef
+ ore you go: https://water.noaa.gov/gauges/sdhn4 . Map flooding with the 
+ Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-MANT-20270508@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270508T132400
+DTEND;TZID=America/New_York:20270508T152400
+SUMMARY:Amplified tide near Mantoloking (Barnegat Bay) (28% chance of flo
+ oding)
+DESCRIPTION:Predicted high tide 0.33 ft MLLW at 2:24 PM at NOAA tide stat
+ ion Mantoloking (Barnegat Bay) (8532786). Predicted only: no water level
+  sensor here\, so the chance comes from the NOAA gauge at Sandy Hook. Ch
+ eck the National Weather Service water level forecast for Sandy Hook bef
+ ore you go: https://water.noaa.gov/gauges/sdhn4 . Map flooding with the 
+ Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-MANT-20270509@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270509T141900
+DTEND;TZID=America/New_York:20270509T161900
+SUMMARY:Amplified tide near Mantoloking (Barnegat Bay) (22% chance of flo
+ oding)
+DESCRIPTION:Predicted high tide 0.32 ft MLLW at 3:19 PM at NOAA tide stat
+ ion Mantoloking (Barnegat Bay) (8532786). Predicted only: no water level
+  sensor here\, so the chance comes from the NOAA gauge at Sandy Hook. Ch
+ eck the National Weather Service water level forecast for Sandy Hook bef
+ ore you go: https://water.noaa.gov/gauges/sdhn4 . Map flooding with the 
+ Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-MANT-20270510@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270510T151900
+DTEND;TZID=America/New_York:20270510T171900
+SUMMARY:Amplified tide near Mantoloking (Barnegat Bay) (15% chance of flo
+ oding)
+DESCRIPTION:Predicted high tide 0.32 ft MLLW at 4:19 PM at NOAA tide stat
+ ion Mantoloking (Barnegat Bay) (8532786). Predicted only: no water level
+  sensor here\, so the chance comes from the NOAA gauge at Sandy Hook. Ch
+ eck the National Weather Service water level forecast for Sandy Hook bef
+ ore you go: https://water.noaa.gov/gauges/sdhn4 . Map flooding with the 
+ Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-MANT-20270518@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270518T102100
+DTEND;TZID=America/New_York:20270518T122100
+SUMMARY:Amplified tide near Mantoloking (Barnegat Bay) (17% chance of flo
+ oding)
+DESCRIPTION:Predicted high tide 0.33 ft MLLW at 11:21 AM at NOAA tide sta
+ tion Mantoloking (Barnegat Bay) (8532786). Predicted only: no water leve
+ l sensor here\, so the chance comes from the NOAA gauge at Sandy Hook. C
+ heck the National Weather Service water level forecast for Sandy Hook be
+ fore you go: https://water.noaa.gov/gauges/sdhn4 . Map flooding with the
+  Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-MANT-20270520@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270520T115200
+DTEND;TZID=America/New_York:20270520T135200
+SUMMARY:Amplified tide near Mantoloking (Barnegat Bay) (17% chance of flo
+ oding)
+DESCRIPTION:Predicted high tide 0.32 ft MLLW at 12:52 PM at NOAA tide sta
+ tion Mantoloking (Barnegat Bay) (8532786). Predicted only: no water leve
+ l sensor here\, so the chance comes from the NOAA gauge at Sandy Hook. C
+ heck the National Weather Service water level forecast for Sandy Hook be
+ fore you go: https://water.noaa.gov/gauges/sdhn4 . Map flooding with the
+  Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-MANT-20270602@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270602T094600
+DTEND;TZID=America/New_York:20270602T114600
+SUMMARY:Amplified tide near Mantoloking (Barnegat Bay) (15% chance of flo
+ oding)
+DESCRIPTION:Predicted high tide 0.31 ft MLLW at 10:46 AM at NOAA tide sta
+ tion Mantoloking (Barnegat Bay) (8532786). Predicted only: no water leve
+ l sensor here\, so the chance comes from the NOAA gauge at Sandy Hook. C
+ heck the National Weather Service water level forecast for Sandy Hook be
+ fore you go: https://water.noaa.gov/gauges/sdhn4 . Map flooding with the
+  Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-MANT-20270603@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270603T103800
+DTEND;TZID=America/New_York:20270603T123800
+SUMMARY:Amplified tide near Mantoloking (Barnegat Bay) (29% chance of flo
+ oding)
+DESCRIPTION:Predicted high tide 0.32 ft MLLW at 11:38 AM at NOAA tide sta
+ tion Mantoloking (Barnegat Bay) (8532786). Predicted only: no water leve
+ l sensor here\, so the chance comes from the NOAA gauge at Sandy Hook. C
+ heck the National Weather Service water level forecast for Sandy Hook be
+ fore you go: https://water.noaa.gov/gauges/sdhn4 . Map flooding with the
+  Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-MANT-20270605@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270605T121900
+DTEND;TZID=America/New_York:20270605T141900
+SUMMARY:Amplified tide near Mantoloking (Barnegat Bay) (43% chance of flo
+ oding)
+DESCRIPTION:Predicted high tide 0.34 ft MLLW at 1:19 PM at NOAA tide stat
+ ion Mantoloking (Barnegat Bay) (8532786). Predicted only: no water level
+  sensor here\, so the chance comes from the NOAA gauge at Sandy Hook. Ch
+ eck the National Weather Service water level forecast for Sandy Hook bef
+ ore you go: https://water.noaa.gov/gauges/sdhn4 . Map flooding with the 
+ Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-MANT-20270606@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270606T131200
+DTEND;TZID=America/New_York:20270606T151200
+SUMMARY:Amplified tide near Mantoloking (Barnegat Bay) (48% chance of flo
+ oding)
+DESCRIPTION:Predicted high tide 0.34 ft MLLW at 2:12 PM at NOAA tide stat
+ ion Mantoloking (Barnegat Bay) (8532786). Predicted only: no water level
+  sensor here\, so the chance comes from the NOAA gauge at Sandy Hook. Ch
+ eck the National Weather Service water level forecast for Sandy Hook bef
+ ore you go: https://water.noaa.gov/gauges/sdhn4 . Map flooding with the 
+ Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-MANT-20270607@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270607T140900
+DTEND;TZID=America/New_York:20270607T160900
+SUMMARY:Amplified tide near Mantoloking (Barnegat Bay) (40% chance of flo
+ oding)
+DESCRIPTION:Predicted high tide 0.35 ft MLLW at 3:09 PM at NOAA tide stat
+ ion Mantoloking (Barnegat Bay) (8532786). Predicted only: no water level
+  sensor here\, so the chance comes from the NOAA gauge at Sandy Hook. Ch
+ eck the National Weather Service water level forecast for Sandy Hook bef
+ ore you go: https://water.noaa.gov/gauges/sdhn4 . Map flooding with the 
+ Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-MANT-20270608@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270608T150900
+DTEND;TZID=America/New_York:20270608T170900
+SUMMARY:Amplified tide near Mantoloking (Barnegat Bay) (25% chance of flo
+ oding)
+DESCRIPTION:Predicted high tide 0.35 ft MLLW at 4:09 PM at NOAA tide stat
+ ion Mantoloking (Barnegat Bay) (8532786). Predicted only: no water level
+  sensor here\, so the chance comes from the NOAA gauge at Sandy Hook. Ch
+ eck the National Weather Service water level forecast for Sandy Hook bef
+ ore you go: https://water.noaa.gov/gauges/sdhn4 . Map flooding with the 
+ Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-MANT-20270701@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270701T091500
+DTEND;TZID=America/New_York:20270701T111500
+SUMMARY:Amplified tide near Mantoloking (Barnegat Bay) (17% chance of flo
+ oding)
+DESCRIPTION:Predicted high tide 0.30 ft MLLW at 10:15 AM at NOAA tide sta
+ tion Mantoloking (Barnegat Bay) (8532786). Predicted only: no water leve
+ l sensor here\, so the chance comes from the NOAA gauge at Sandy Hook. C
+ heck the National Weather Service water level forecast for Sandy Hook be
+ fore you go: https://water.noaa.gov/gauges/sdhn4 . Map flooding with the
+  Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-MANT-20270702@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270702T101500
+DTEND;TZID=America/New_York:20270702T121500
+SUMMARY:Amplified tide near Mantoloking (Barnegat Bay) (35% chance of flo
+ oding)
+DESCRIPTION:Predicted high tide 0.32 ft MLLW at 11:15 AM at NOAA tide sta
+ tion Mantoloking (Barnegat Bay) (8532786). Predicted only: no water leve
+ l sensor here\, so the chance comes from the NOAA gauge at Sandy Hook. C
+ heck the National Weather Service water level forecast for Sandy Hook be
+ fore you go: https://water.noaa.gov/gauges/sdhn4 . Map flooding with the
+  Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-MANT-20270704@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270704T120300
+DTEND;TZID=America/New_York:20270704T140300
+SUMMARY:Amplified tide near Mantoloking (Barnegat Bay) (54% chance of flo
+ oding)
+DESCRIPTION:Predicted high tide 0.35 ft MLLW at 1:03 PM at NOAA tide stat
+ ion Mantoloking (Barnegat Bay) (8532786). Predicted only: no water level
+  sensor here\, so the chance comes from the NOAA gauge at Sandy Hook. Ch
+ eck the National Weather Service water level forecast for Sandy Hook bef
+ ore you go: https://water.noaa.gov/gauges/sdhn4 . Map flooding with the 
+ Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-MANT-20270705@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270705T125800
+DTEND;TZID=America/New_York:20270705T145800
+SUMMARY:Amplified tide near Mantoloking (Barnegat Bay) (60% chance of flo
+ oding)
+DESCRIPTION:Predicted high tide 0.36 ft MLLW at 1:58 PM at NOAA tide stat
+ ion Mantoloking (Barnegat Bay) (8532786). Predicted only: no water level
+  sensor here\, so the chance comes from the NOAA gauge at Sandy Hook. Ch
+ eck the National Weather Service water level forecast for Sandy Hook bef
+ ore you go: https://water.noaa.gov/gauges/sdhn4 . Map flooding with the 
+ Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-MANT-20270706@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270706T135300
+DTEND;TZID=America/New_York:20270706T155300
+SUMMARY:Amplified tide near Mantoloking (Barnegat Bay) (51% chance of flo
+ oding)
+DESCRIPTION:Predicted high tide 0.37 ft MLLW at 2:53 PM at NOAA tide stat
+ ion Mantoloking (Barnegat Bay) (8532786). Predicted only: no water level
+  sensor here\, so the chance comes from the NOAA gauge at Sandy Hook. Ch
+ eck the National Weather Service water level forecast for Sandy Hook bef
+ ore you go: https://water.noaa.gov/gauges/sdhn4 . Map flooding with the 
+ Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-MANT-20270707@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270707T145000
+DTEND;TZID=America/New_York:20270707T165000
+SUMMARY:Amplified tide near Mantoloking (Barnegat Bay) (33% chance of flo
+ oding)
+DESCRIPTION:Predicted high tide 0.38 ft MLLW at 3:50 PM at NOAA tide stat
+ ion Mantoloking (Barnegat Bay) (8532786). Predicted only: no water level
+  sensor here\, so the chance comes from the NOAA gauge at Sandy Hook. Ch
+ eck the National Weather Service water level forecast for Sandy Hook bef
+ ore you go: https://water.noaa.gov/gauges/sdhn4 . Map flooding with the 
+ Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-MANT-20270708@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270708T154700
+DTEND;TZID=America/New_York:20270708T174700
+SUMMARY:Amplified tide near Mantoloking (Barnegat Bay) (16% chance of flo
+ oding)
+DESCRIPTION:Predicted high tide 0.38 ft MLLW at 4:47 PM at NOAA tide stat
+ ion Mantoloking (Barnegat Bay) (8532786). Predicted only: no water level
+  sensor here\, so the chance comes from the NOAA gauge at Sandy Hook. Ch
+ eck the National Weather Service water level forecast for Sandy Hook bef
+ ore you go: https://water.noaa.gov/gauges/sdhn4 . Map flooding with the 
+ Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-MANT-20270730@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270730T085200
+DTEND;TZID=America/New_York:20270730T105200
+SUMMARY:Amplified tide near Mantoloking (Barnegat Bay) (16% chance of flo
+ oding)
+DESCRIPTION:Predicted high tide 0.30 ft MLLW at 9:52 AM at NOAA tide stat
+ ion Mantoloking (Barnegat Bay) (8532786). Predicted only: no water level
+  sensor here\, so the chance comes from the NOAA gauge at Sandy Hook. Ch
+ eck the National Weather Service water level forecast for Sandy Hook bef
+ ore you go: https://water.noaa.gov/gauges/sdhn4 . Map flooding with the 
+ Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-MANT-20270731@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270731T095700
+DTEND;TZID=America/New_York:20270731T115700
+SUMMARY:Amplified tide near Mantoloking (Barnegat Bay) (33% chance of flo
+ oding)
+DESCRIPTION:Predicted high tide 0.33 ft MLLW at 10:57 AM at NOAA tide sta
+ tion Mantoloking (Barnegat Bay) (8532786). Predicted only: no water leve
+ l sensor here\, so the chance comes from the NOAA gauge at Sandy Hook. C
+ heck the National Weather Service water level forecast for Sandy Hook be
+ fore you go: https://water.noaa.gov/gauges/sdhn4 . Map flooding with the
+  Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-MANT-20270802@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270802T114700
+DTEND;TZID=America/New_York:20270802T134700
+SUMMARY:Amplified tide near Mantoloking (Barnegat Bay) (54% chance of flo
+ oding)
+DESCRIPTION:Predicted high tide 0.38 ft MLLW at 12:47 PM at NOAA tide sta
+ tion Mantoloking (Barnegat Bay) (8532786). Predicted only: no water leve
+ l sensor here\, so the chance comes from the NOAA gauge at Sandy Hook. C
+ heck the National Weather Service water level forecast for Sandy Hook be
+ fore you go: https://water.noaa.gov/gauges/sdhn4 . Map flooding with the
+  Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-MANT-20270803@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270803T123900
+DTEND;TZID=America/New_York:20270803T143900
+SUMMARY:Amplified tide near Mantoloking (Barnegat Bay) (61% chance of flo
+ oding)
+DESCRIPTION:Predicted high tide 0.39 ft MLLW at 1:39 PM at NOAA tide stat
+ ion Mantoloking (Barnegat Bay) (8532786). Predicted only: no water level
+  sensor here\, so the chance comes from the NOAA gauge at Sandy Hook. Ch
+ eck the National Weather Service water level forecast for Sandy Hook bef
+ ore you go: https://water.noaa.gov/gauges/sdhn4 . Map flooding with the 
+ Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-MANT-20270804@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270804T133100
+DTEND;TZID=America/New_York:20270804T153100
+SUMMARY:Amplified tide near Mantoloking (Barnegat Bay) (51% chance of flo
+ oding)
+DESCRIPTION:Predicted high tide 0.40 ft MLLW at 2:31 PM at NOAA tide stat
+ ion Mantoloking (Barnegat Bay) (8532786). Predicted only: no water level
+  sensor here\, so the chance comes from the NOAA gauge at Sandy Hook. Ch
+ eck the National Weather Service water level forecast for Sandy Hook bef
+ ore you go: https://water.noaa.gov/gauges/sdhn4 . Map flooding with the 
+ Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-MANT-20270805@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270805T142400
+DTEND;TZID=America/New_York:20270805T162400
+SUMMARY:Amplified tide near Mantoloking (Barnegat Bay) (31% chance of flo
+ oding)
+DESCRIPTION:Predicted high tide 0.41 ft MLLW at 3:24 PM at NOAA tide stat
+ ion Mantoloking (Barnegat Bay) (8532786). Predicted only: no water level
+  sensor here\, so the chance comes from the NOAA gauge at Sandy Hook. Ch
+ eck the National Weather Service water level forecast for Sandy Hook bef
+ ore you go: https://water.noaa.gov/gauges/sdhn4 . Map flooding with the 
+ Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-MANT-20270806@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270806T151800
+DTEND;TZID=America/New_York:20270806T171800
+SUMMARY:Amplified tide near Mantoloking (Barnegat Bay) (15% chance of flo
+ oding)
+DESCRIPTION:Predicted high tide 0.40 ft MLLW at 4:18 PM at NOAA tide stat
+ ion Mantoloking (Barnegat Bay) (8532786). Predicted only: no water level
+  sensor here\, so the chance comes from the NOAA gauge at Sandy Hook. Ch
+ eck the National Weather Service water level forecast for Sandy Hook bef
+ ore you go: https://water.noaa.gov/gauges/sdhn4 . Map flooding with the 
+ Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-MANT-20270829@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270829T094100
+DTEND;TZID=America/New_York:20270829T114100
+SUMMARY:Amplified tide near Mantoloking (Barnegat Bay) (28% chance of flo
+ oding)
+DESCRIPTION:Predicted high tide 0.35 ft MLLW at 10:41 AM at NOAA tide sta
+ tion Mantoloking (Barnegat Bay) (8532786). Predicted only: no water leve
+ l sensor here\, so the chance comes from the NOAA gauge at Sandy Hook. C
+ heck the National Weather Service water level forecast for Sandy Hook be
+ fore you go: https://water.noaa.gov/gauges/sdhn4 . Map flooding with the
+  Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-MANT-20270830@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270830T103700
+DTEND;TZID=America/New_York:20270830T123700
+SUMMARY:Amplified tide near Mantoloking (Barnegat Bay) (43% chance of flo
+ oding)
+DESCRIPTION:Predicted high tide 0.38 ft MLLW at 11:37 AM at NOAA tide sta
+ tion Mantoloking (Barnegat Bay) (8532786). Predicted only: no water leve
+ l sensor here\, so the chance comes from the NOAA gauge at Sandy Hook. C
+ heck the National Weather Service water level forecast for Sandy Hook be
+ fore you go: https://water.noaa.gov/gauges/sdhn4 . Map flooding with the
+  Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-MANT-20270831@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270831T112800
+DTEND;TZID=America/New_York:20270831T132800
+SUMMARY:Amplified tide near Mantoloking (Barnegat Bay) (18% chance of flo
+ oding)
+DESCRIPTION:Predicted high tide 0.41 ft MLLW at 12:28 PM at NOAA tide sta
+ tion Mantoloking (Barnegat Bay) (8532786). Predicted only: no water leve
+ l sensor here\, so the chance comes from the NOAA gauge at Sandy Hook. C
+ heck the National Weather Service water level forecast for Sandy Hook be
+ fore you go: https://water.noaa.gov/gauges/sdhn4 . Map flooding with the
+  Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-MANT-20270901@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270901T121700
+DTEND;TZID=America/New_York:20270901T141700
+SUMMARY:Amplified tide near Mantoloking (Barnegat Bay) (49% chance of flo
+ oding)
+DESCRIPTION:Predicted high tide 0.42 ft MLLW at 1:17 PM at NOAA tide stat
+ ion Mantoloking (Barnegat Bay) (8532786). Predicted only: no water level
+  sensor here\, so the chance comes from the NOAA gauge at Sandy Hook. Ch
+ eck the National Weather Service water level forecast for Sandy Hook bef
+ ore you go: https://water.noaa.gov/gauges/sdhn4 . Map flooding with the 
+ Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-MANT-20270902@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270902T130600
+DTEND;TZID=America/New_York:20270902T150600
+SUMMARY:Amplified tide near Mantoloking (Barnegat Bay) (39% chance of flo
+ oding)
+DESCRIPTION:Predicted high tide 0.43 ft MLLW at 2:06 PM at NOAA tide stat
+ ion Mantoloking (Barnegat Bay) (8532786). Predicted only: no water level
+  sensor here\, so the chance comes from the NOAA gauge at Sandy Hook. Ch
+ eck the National Weather Service water level forecast for Sandy Hook bef
+ ore you go: https://water.noaa.gov/gauges/sdhn4 . Map flooding with the 
+ Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-MANT-20270903@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270903T135500
+DTEND;TZID=America/New_York:20270903T155500
+SUMMARY:Amplified tide near Mantoloking (Barnegat Bay) (32% chance of flo
+ oding)
+DESCRIPTION:Predicted high tide 0.42 ft MLLW at 2:55 PM at NOAA tide stat
+ ion Mantoloking (Barnegat Bay) (8532786). Predicted only: no water level
+  sensor here\, so the chance comes from the NOAA gauge at Sandy Hook. Ch
+ eck the National Weather Service water level forecast for Sandy Hook bef
+ ore you go: https://water.noaa.gov/gauges/sdhn4 . Map flooding with the 
+ Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-MANT-20270904@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270904T144500
+DTEND;TZID=America/New_York:20270904T164500
+SUMMARY:Amplified tide near Mantoloking (Barnegat Bay) (20% chance of flo
+ oding)
+DESCRIPTION:Predicted high tide 0.41 ft MLLW at 3:45 PM at NOAA tide stat
+ ion Mantoloking (Barnegat Bay) (8532786). Predicted only: no water level
+  sensor here\, so the chance comes from the NOAA gauge at Sandy Hook. Ch
+ eck the National Weather Service water level forecast for Sandy Hook bef
+ ore you go: https://water.noaa.gov/gauges/sdhn4 . Map flooding with the 
+ Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-MANT-20270927@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270927T092400
+DTEND;TZID=America/New_York:20270927T112400
+SUMMARY:Amplified tide near Mantoloking (Barnegat Bay) (16% chance of flo
+ oding)
+DESCRIPTION:Predicted high tide 0.37 ft MLLW at 10:24 AM at NOAA tide sta
+ tion Mantoloking (Barnegat Bay) (8532786). Predicted only: no water leve
+ l sensor here\, so the chance comes from the NOAA gauge at Sandy Hook. C
+ heck the National Weather Service water level forecast for Sandy Hook be
+ fore you go: https://water.noaa.gov/gauges/sdhn4 . Map flooding with the
+  Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-MANT-20270928@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270928T101800
+DTEND;TZID=America/New_York:20270928T121800
+SUMMARY:Amplified tide near Mantoloking (Barnegat Bay) (23% chance of flo
+ oding)
+DESCRIPTION:Predicted high tide 0.40 ft MLLW at 11:18 AM at NOAA tide sta
+ tion Mantoloking (Barnegat Bay) (8532786). Predicted only: no water leve
+ l sensor here\, so the chance comes from the NOAA gauge at Sandy Hook. C
+ heck the National Weather Service water level forecast for Sandy Hook be
+ fore you go: https://water.noaa.gov/gauges/sdhn4 . Map flooding with the
+  Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-MANT-20270929@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270929T110700
+DTEND;TZID=America/New_York:20270929T130700
+SUMMARY:Amplified tide near Mantoloking (Barnegat Bay) (38% chance of flo
+ oding)
+DESCRIPTION:Predicted high tide 0.43 ft MLLW at 12:07 PM at NOAA tide sta
+ tion Mantoloking (Barnegat Bay) (8532786). Predicted only: no water leve
+ l sensor here\, so the chance comes from the NOAA gauge at Sandy Hook. C
+ heck the National Weather Service water level forecast for Sandy Hook be
+ fore you go: https://water.noaa.gov/gauges/sdhn4 . Map flooding with the
+  Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-MANT-20270930@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270930T115300
+DTEND;TZID=America/New_York:20270930T135300
+SUMMARY:Amplified tide near Mantoloking (Barnegat Bay) (54% chance of flo
+ oding)
+DESCRIPTION:Predicted high tide 0.44 ft MLLW at 12:53 PM at NOAA tide sta
+ tion Mantoloking (Barnegat Bay) (8532786). Predicted only: no water leve
+ l sensor here\, so the chance comes from the NOAA gauge at Sandy Hook. C
+ heck the National Weather Service water level forecast for Sandy Hook be
+ fore you go: https://water.noaa.gov/gauges/sdhn4 . Map flooding with the
+  Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-MANT-20271001@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271001T123900
+DTEND;TZID=America/New_York:20271001T143900
+SUMMARY:Amplified tide near Mantoloking (Barnegat Bay) (54% chance of flo
+ oding)
+DESCRIPTION:Predicted high tide 0.44 ft MLLW at 1:39 PM at NOAA tide stat
+ ion Mantoloking (Barnegat Bay) (8532786). Predicted only: no water level
+  sensor here\, so the chance comes from the NOAA gauge at Sandy Hook. Ch
+ eck the National Weather Service water level forecast for Sandy Hook bef
+ ore you go: https://water.noaa.gov/gauges/sdhn4 . Map flooding with the 
+ Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-MANT-20271002@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271002T132400
+DTEND;TZID=America/New_York:20271002T152400
+SUMMARY:Amplified tide near Mantoloking (Barnegat Bay) (36% chance of flo
+ oding)
+DESCRIPTION:Predicted high tide 0.43 ft MLLW at 2:24 PM at NOAA tide stat
+ ion Mantoloking (Barnegat Bay) (8532786). Predicted only: no water level
+  sensor here\, so the chance comes from the NOAA gauge at Sandy Hook. Ch
+ eck the National Weather Service water level forecast for Sandy Hook bef
+ ore you go: https://water.noaa.gov/gauges/sdhn4 . Map flooding with the 
+ Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-MANT-20271003@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271003T141100
+DTEND;TZID=America/New_York:20271003T161100
+SUMMARY:Amplified tide near Mantoloking (Barnegat Bay) (18% chance of flo
+ oding)
+DESCRIPTION:Predicted high tide 0.41 ft MLLW at 3:11 PM at NOAA tide stat
+ ion Mantoloking (Barnegat Bay) (8532786). Predicted only: no water level
+  sensor here\, so the chance comes from the NOAA gauge at Sandy Hook. Ch
+ eck the National Weather Service water level forecast for Sandy Hook bef
+ ore you go: https://water.noaa.gov/gauges/sdhn4 . Map flooding with the 
+ Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-MANT-20271017@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271017T123800
+DTEND;TZID=America/New_York:20271017T143800
+SUMMARY:Amplified tide near Mantoloking (Barnegat Bay) (15% chance of flo
+ oding)
+DESCRIPTION:Predicted high tide 0.40 ft MLLW at 1:38 PM at NOAA tide stat
+ ion Mantoloking (Barnegat Bay) (8532786). Predicted only: no water level
+  sensor here\, so the chance comes from the NOAA gauge at Sandy Hook. Ch
+ eck the National Weather Service water level forecast for Sandy Hook bef
+ ore you go: https://water.noaa.gov/gauges/sdhn4 . Map flooding with the 
+ Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-MANT-20271027@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271027T095700
+DTEND;TZID=America/New_York:20271027T115700
+SUMMARY:Amplified tide near Mantoloking (Barnegat Bay) (21% chance of flo
+ oding)
+DESCRIPTION:Predicted high tide 0.41 ft MLLW at 10:57 AM at NOAA tide sta
+ tion Mantoloking (Barnegat Bay) (8532786). Predicted only: no water leve
+ l sensor here\, so the chance comes from the NOAA gauge at Sandy Hook. C
+ heck the National Weather Service water level forecast for Sandy Hook be
+ fore you go: https://water.noaa.gov/gauges/sdhn4 . Map flooding with the
+  Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-MANT-20271028@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271028T104500
+DTEND;TZID=America/New_York:20271028T124500
+SUMMARY:Amplified tide near Mantoloking (Barnegat Bay) (36% chance of flo
+ oding)
+DESCRIPTION:Predicted high tide 0.43 ft MLLW at 11:45 AM at NOAA tide sta
+ tion Mantoloking (Barnegat Bay) (8532786). Predicted only: no water leve
+ l sensor here\, so the chance comes from the NOAA gauge at Sandy Hook. C
+ heck the National Weather Service water level forecast for Sandy Hook be
+ fore you go: https://water.noaa.gov/gauges/sdhn4 . Map flooding with the
+  Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-MANT-20271029@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271029T113000
+DTEND;TZID=America/New_York:20271029T133000
+SUMMARY:Amplified tide near Mantoloking (Barnegat Bay) (45% chance of flo
+ oding)
+DESCRIPTION:Predicted high tide 0.43 ft MLLW at 12:30 PM at NOAA tide sta
+ tion Mantoloking (Barnegat Bay) (8532786). Predicted only: no water leve
+ l sensor here\, so the chance comes from the NOAA gauge at Sandy Hook. C
+ heck the National Weather Service water level forecast for Sandy Hook be
+ fore you go: https://water.noaa.gov/gauges/sdhn4 . Map flooding with the
+  Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-MANT-20271030@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271030T121300
+DTEND;TZID=America/New_York:20271030T141300
+SUMMARY:Amplified tide near Mantoloking (Barnegat Bay) (39% chance of flo
+ oding)
+DESCRIPTION:Predicted high tide 0.43 ft MLLW at 1:13 PM at NOAA tide stat
+ ion Mantoloking (Barnegat Bay) (8532786). Predicted only: no water level
+  sensor here\, so the chance comes from the NOAA gauge at Sandy Hook. Ch
+ eck the National Weather Service water level forecast for Sandy Hook bef
+ ore you go: https://water.noaa.gov/gauges/sdhn4 . Map flooding with the 
+ Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-MANT-20271031@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271031T125600
+DTEND;TZID=America/New_York:20271031T145600
+SUMMARY:Amplified tide near Mantoloking (Barnegat Bay) (23% chance of flo
+ oding)
+DESCRIPTION:Predicted high tide 0.41 ft MLLW at 1:56 PM at NOAA tide stat
+ ion Mantoloking (Barnegat Bay) (8532786). Predicted only: no water level
+  sensor here\, so the chance comes from the NOAA gauge at Sandy Hook. Ch
+ eck the National Weather Service water level forecast for Sandy Hook bef
+ ore you go: https://water.noaa.gov/gauges/sdhn4 . Map flooding with the 
+ Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-MANT-20271114@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271114T103800
+DTEND;TZID=America/New_York:20271114T123800
+SUMMARY:Amplified tide near Mantoloking (Barnegat Bay) (17% chance of flo
+ oding)
+DESCRIPTION:Predicted high tide 0.40 ft MLLW at 11:38 AM at NOAA tide sta
+ tion Mantoloking (Barnegat Bay) (8532786). Predicted only: no water leve
+ l sensor here\, so the chance comes from the NOAA gauge at Sandy Hook. C
+ heck the National Weather Service water level forecast for Sandy Hook be
+ fore you go: https://water.noaa.gov/gauges/sdhn4 . Map flooding with the
+  Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-MANT-20271115@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271115T111900
+DTEND;TZID=America/New_York:20271115T131900
+SUMMARY:Amplified tide near Mantoloking (Barnegat Bay) (20% chance of flo
+ oding)
+DESCRIPTION:Predicted high tide 0.41 ft MLLW at 12:19 PM at NOAA tide sta
+ tion Mantoloking (Barnegat Bay) (8532786). Predicted only: no water leve
+ l sensor here\, so the chance comes from the NOAA gauge at Sandy Hook. C
+ heck the National Weather Service water level forecast for Sandy Hook be
+ fore you go: https://water.noaa.gov/gauges/sdhn4 . Map flooding with the
+  Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-MANT-20271116@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271116T120400
+DTEND;TZID=America/New_York:20271116T140400
+SUMMARY:Amplified tide near Mantoloking (Barnegat Bay) (18% chance of flo
+ oding)
+DESCRIPTION:Predicted high tide 0.41 ft MLLW at 1:04 PM at NOAA tide stat
+ ion Mantoloking (Barnegat Bay) (8532786). Predicted only: no water level
+  sensor here\, so the chance comes from the NOAA gauge at Sandy Hook. Ch
+ eck the National Weather Service water level forecast for Sandy Hook bef
+ ore you go: https://water.noaa.gov/gauges/sdhn4 . Map flooding with the 
+ Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-MANT-20271126@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271126T092400
+DTEND;TZID=America/New_York:20271126T112400
+SUMMARY:Amplified tide near Mantoloking (Barnegat Bay) (15% chance of flo
+ oding)
+DESCRIPTION:Predicted high tide 0.40 ft MLLW at 10:24 AM at NOAA tide sta
+ tion Mantoloking (Barnegat Bay) (8532786). Predicted only: no water leve
+ l sensor here\, so the chance comes from the NOAA gauge at Sandy Hook. C
+ heck the National Weather Service water level forecast for Sandy Hook be
+ fore you go: https://water.noaa.gov/gauges/sdhn4 . Map flooding with the
+  Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-MANT-20271127@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271127T100800
+DTEND;TZID=America/New_York:20271127T120800
+SUMMARY:Amplified tide near Mantoloking (Barnegat Bay) (17% chance of flo
+ oding)
+DESCRIPTION:Predicted high tide 0.40 ft MLLW at 11:08 AM at NOAA tide sta
+ tion Mantoloking (Barnegat Bay) (8532786). Predicted only: no water leve
+ l sensor here\, so the chance comes from the NOAA gauge at Sandy Hook. C
+ heck the National Weather Service water level forecast for Sandy Hook be
+ fore you go: https://water.noaa.gov/gauges/sdhn4 . Map flooding with the
+  Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-MANT-20271213@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271213T101900
+DTEND;TZID=America/New_York:20271213T121900
+SUMMARY:Highest tides of the month near Mantoloking (Barnegat Bay) (14% c
+ hance of flooding)
+DESCRIPTION:Predicted high tide 0.40 ft MLLW at 11:19 AM at NOAA tide sta
+ tion Mantoloking (Barnegat Bay) (8532786). Predicted only: no water leve
+ l sensor here\, so the chance comes from the NOAA gauge at Sandy Hook. C
+ heck the National Weather Service water level forecast for Sandy Hook be
+ fore you go: https://water.noaa.gov/gauges/sdhn4 . Map flooding with the
+  Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-MANT-20271214@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271214T110600
+DTEND;TZID=America/New_York:20271214T130600
+SUMMARY:Amplified tide near Mantoloking (Barnegat Bay) (18% chance of flo
+ oding)
+DESCRIPTION:Predicted high tide 0.41 ft MLLW at 12:06 PM at NOAA tide sta
+ tion Mantoloking (Barnegat Bay) (8532786). Predicted only: no water leve
+ l sensor here\, so the chance comes from the NOAA gauge at Sandy Hook. C
+ heck the National Weather Service water level forecast for Sandy Hook be
+ fore you go: https://water.noaa.gov/gauges/sdhn4 . Map flooding with the
+  Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-MANT-20271215@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271215T115500
+DTEND;TZID=America/New_York:20271215T135500
+SUMMARY:Amplified tide near Mantoloking (Barnegat Bay) (17% chance of flo
+ oding)
+DESCRIPTION:Predicted high tide 0.41 ft MLLW at 12:55 PM at NOAA tide sta
+ tion Mantoloking (Barnegat Bay) (8532786). Predicted only: no water leve
+ l sensor here\, so the chance comes from the NOAA gauge at Sandy Hook. C
+ heck the National Weather Service water level forecast for Sandy Hook be
+ fore you go: https://water.noaa.gov/gauges/sdhn4 . Map flooding with the
+  Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

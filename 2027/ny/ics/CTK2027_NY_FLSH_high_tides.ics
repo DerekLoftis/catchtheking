@@ -1,0 +1,842 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//VIMS CCRM//New York Tidal Flooding Calendar 2027//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:2027 high tides (NY) - Flushing Bay (Worlds Fair Marina)
+X-WR-TIMEZONE:America/New_York
+REFRESH-INTERVAL;VALUE=DURATION:P7D
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:ctk2027-ny-FLSH-20270121@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270121T090600
+DTEND;TZID=America/New_York:20270121T110600
+SUMMARY:Highest tides of the month near Flushing Bay (Worlds Fair Marina)
+  (21% chance of flooding)
+DESCRIPTION:Predicted high tide 8.16 ft MLLW at 10:06 AM at NOAA tide sta
+ tion Flushing Bay (Worlds Fair Marina) (8517251). Predicted only: no wat
+ er level sensor here\, so the chance comes from the NOAA gauge at Kings 
+ Point (western Long Island Sound). Check the National Weather Service wa
+ ter level forecast for Kings Point (western Long Island Sound) before yo
+ u go: https://water.noaa.gov/gauges/kptn6 . Map flooding with the Sea Le
+ vel Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ny-FLSH-20270122@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270122T100600
+DTEND;TZID=America/New_York:20270122T120600
+SUMMARY:Highest tides of the month near Flushing Bay (Worlds Fair Marina)
+  (29% chance of flooding)
+DESCRIPTION:Predicted high tide 8.29 ft MLLW at 11:06 AM at NOAA tide sta
+ tion Flushing Bay (Worlds Fair Marina) (8517251). Predicted only: no wat
+ er level sensor here\, so the chance comes from the NOAA gauge at Kings 
+ Point (western Long Island Sound). Check the National Weather Service wa
+ ter level forecast for Kings Point (western Long Island Sound) before yo
+ u go: https://water.noaa.gov/gauges/kptn6 . Map flooding with the Sea Le
+ vel Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ny-FLSH-20270123@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270123T110000
+DTEND;TZID=America/New_York:20270123T130000
+SUMMARY:Highest tides of the month near Flushing Bay (Worlds Fair Marina)
+  (27% chance of flooding)
+DESCRIPTION:Predicted high tide 8.27 ft MLLW at 12:00 PM at NOAA tide sta
+ tion Flushing Bay (Worlds Fair Marina) (8517251). Predicted only: no wat
+ er level sensor here\, so the chance comes from the NOAA gauge at Kings 
+ Point (western Long Island Sound). Check the National Weather Service wa
+ ter level forecast for Kings Point (western Long Island Sound) before yo
+ u go: https://water.noaa.gov/gauges/kptn6 . Map flooding with the Sea Le
+ vel Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ny-FLSH-20270221@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270221T104800
+DTEND;TZID=America/New_York:20270221T124800
+SUMMARY:Highest tides of the month near Flushing Bay (Worlds Fair Marina)
+  (18% chance of flooding)
+DESCRIPTION:Predicted high tide 8.10 ft MLLW at 11:48 AM at NOAA tide sta
+ tion Flushing Bay (Worlds Fair Marina) (8517251). Predicted only: no wat
+ er level sensor here\, so the chance comes from the NOAA gauge at Kings 
+ Point (western Long Island Sound). Check the National Weather Service wa
+ ter level forecast for Kings Point (western Long Island Sound) before yo
+ u go: https://water.noaa.gov/gauges/kptn6 . Map flooding with the Sea Le
+ vel Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ny-FLSH-20270222@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270221T231200
+DTEND;TZID=America/New_York:20270222T011200
+SUMMARY:Highest tides of the month near Flushing Bay (Worlds Fair Marina)
+  (28% chance of flooding)
+DESCRIPTION:Predicted high tide 8.28 ft MLLW at 12:12 AM at NOAA tide sta
+ tion Flushing Bay (Worlds Fair Marina) (8517251). Predicted only: no wat
+ er level sensor here\, so the chance comes from the NOAA gauge at Kings 
+ Point (western Long Island Sound). Check the National Weather Service wa
+ ter level forecast for Kings Point (western Long Island Sound) before yo
+ u go: https://water.noaa.gov/gauges/kptn6 . Map flooding with the Sea Le
+ vel Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ny-FLSH-20270223@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270223T000000
+DTEND;TZID=America/New_York:20270223T020000
+SUMMARY:Highest tides of the month near Flushing Bay (Worlds Fair Marina)
+  (27% chance of flooding)
+DESCRIPTION:Predicted high tide 8.26 ft MLLW at 1:00 AM at NOAA tide stat
+ ion Flushing Bay (Worlds Fair Marina) (8517251). Predicted only: no wate
+ r level sensor here\, so the chance comes from the NOAA gauge at Kings P
+ oint (western Long Island Sound). Check the National Weather Service wat
+ er level forecast for Kings Point (western Long Island Sound) before you
+  go: https://water.noaa.gov/gauges/kptn6 . Map flooding with the Sea Lev
+ el Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ny-FLSH-20270322@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270321T230600
+DTEND;TZID=America/New_York:20270322T010600
+SUMMARY:Highest tides of the month near Flushing Bay (Worlds Fair Marina)
+  (30% chance of flooding)
+DESCRIPTION:Predicted high tide 8.31 ft MLLW at 12:06 AM at NOAA tide sta
+ tion Flushing Bay (Worlds Fair Marina) (8517251). Predicted only: no wat
+ er level sensor here\, so the chance comes from the NOAA gauge at Kings 
+ Point (western Long Island Sound). Check the National Weather Service wa
+ ter level forecast for Kings Point (western Long Island Sound) before yo
+ u go: https://water.noaa.gov/gauges/kptn6 . Map flooding with the Sea Le
+ vel Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ny-FLSH-20270323@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270322T234800
+DTEND;TZID=America/New_York:20270323T014800
+SUMMARY:Amplified tide near Flushing Bay (Worlds Fair Marina) (34% chance
+  of flooding)
+DESCRIPTION:Predicted high tide 8.39 ft MLLW at 12:48 AM at NOAA tide sta
+ tion Flushing Bay (Worlds Fair Marina) (8517251). Predicted only: no wat
+ er level sensor here\, so the chance comes from the NOAA gauge at Kings 
+ Point (western Long Island Sound). Check the National Weather Service wa
+ ter level forecast for Kings Point (western Long Island Sound) before yo
+ u go: https://water.noaa.gov/gauges/kptn6 . Map flooding with the Sea Le
+ vel Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ny-FLSH-20270324@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270324T003000
+DTEND;TZID=America/New_York:20270324T023000
+SUMMARY:Highest tides of the month near Flushing Bay (Worlds Fair Marina)
+  (27% chance of flooding)
+DESCRIPTION:Predicted high tide 8.26 ft MLLW at 1:30 AM at NOAA tide stat
+ ion Flushing Bay (Worlds Fair Marina) (8517251). Predicted only: no wate
+ r level sensor here\, so the chance comes from the NOAA gauge at Kings P
+ oint (western Long Island Sound). Check the National Weather Service wat
+ er level forecast for Kings Point (western Long Island Sound) before you
+  go: https://water.noaa.gov/gauges/kptn6 . Map flooding with the Sea Lev
+ el Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ny-FLSH-20270417@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270417T211200
+DTEND;TZID=America/New_York:20270417T231200
+SUMMARY:Highest tides of the month near Flushing Bay (Worlds Fair Marina)
+  (13% chance of flooding)
+DESCRIPTION:Predicted high tide 7.89 ft MLLW at 10:12 PM at NOAA tide sta
+ tion Flushing Bay (Worlds Fair Marina) (8517251). Predicted only: no wat
+ er level sensor here\, so the chance comes from the NOAA gauge at Kings 
+ Point (western Long Island Sound). Check the National Weather Service wa
+ ter level forecast for Kings Point (western Long Island Sound) before yo
+ u go: https://water.noaa.gov/gauges/kptn6 . Map flooding with the Sea Le
+ vel Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ny-FLSH-20270418@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270418T215400
+DTEND;TZID=America/New_York:20270418T235400
+SUMMARY:Highest tides of the month near Flushing Bay (Worlds Fair Marina)
+  (23% chance of flooding)
+DESCRIPTION:Predicted high tide 8.19 ft MLLW at 10:54 PM at NOAA tide sta
+ tion Flushing Bay (Worlds Fair Marina) (8517251). Predicted only: no wat
+ er level sensor here\, so the chance comes from the NOAA gauge at Kings 
+ Point (western Long Island Sound). Check the National Weather Service wa
+ ter level forecast for Kings Point (western Long Island Sound) before yo
+ u go: https://water.noaa.gov/gauges/kptn6 . Map flooding with the Sea Le
+ vel Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ny-FLSH-20270419@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270419T224200
+DTEND;TZID=America/New_York:20270420T004200
+SUMMARY:Highest tides of the month near Flushing Bay (Worlds Fair Marina)
+  (30% chance of flooding)
+DESCRIPTION:Predicted high tide 8.31 ft MLLW at 11:42 PM at NOAA tide sta
+ tion Flushing Bay (Worlds Fair Marina) (8517251). Predicted only: no wat
+ er level sensor here\, so the chance comes from the NOAA gauge at Kings 
+ Point (western Long Island Sound). Check the National Weather Service wa
+ ter level forecast for Kings Point (western Long Island Sound) before yo
+ u go: https://water.noaa.gov/gauges/kptn6 . Map flooding with the Sea Le
+ vel Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ny-FLSH-20270507@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270506T230000
+DTEND;TZID=America/New_York:20270507T010000
+SUMMARY:Amplified tide near Flushing Bay (Worlds Fair Marina) (38% chance
+  of flooding)
+DESCRIPTION:Predicted high tide 8.43 ft MLLW at 12:00 AM at NOAA tide sta
+ tion Flushing Bay (Worlds Fair Marina) (8517251). Predicted only: no wat
+ er level sensor here\, so the chance comes from the NOAA gauge at Kings 
+ Point (western Long Island Sound). Check the National Weather Service wa
+ ter level forecast for Kings Point (western Long Island Sound) before yo
+ u go: https://water.noaa.gov/gauges/kptn6 . Map flooding with the Sea Le
+ vel Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ny-FLSH-20270508@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270507T234800
+DTEND;TZID=America/New_York:20270508T014800
+SUMMARY:Amplified tide near Flushing Bay (Worlds Fair Marina) (40% chance
+  of flooding)
+DESCRIPTION:Predicted high tide 8.47 ft MLLW at 12:48 AM at NOAA tide sta
+ tion Flushing Bay (Worlds Fair Marina) (8517251). Predicted only: no wat
+ er level sensor here\, so the chance comes from the NOAA gauge at Kings 
+ Point (western Long Island Sound). Check the National Weather Service wa
+ ter level forecast for Kings Point (western Long Island Sound) before yo
+ u go: https://water.noaa.gov/gauges/kptn6 . Map flooding with the Sea Le
+ vel Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ny-FLSH-20270509@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270509T004200
+DTEND;TZID=America/New_York:20270509T024200
+SUMMARY:Highest tides of the month near Flushing Bay (Worlds Fair Marina)
+  (31% chance of flooding)
+DESCRIPTION:Predicted high tide 8.35 ft MLLW at 1:42 AM at NOAA tide stat
+ ion Flushing Bay (Worlds Fair Marina) (8517251). Predicted only: no wate
+ r level sensor here\, so the chance comes from the NOAA gauge at Kings P
+ oint (western Long Island Sound). Check the National Weather Service wat
+ er level forecast for Kings Point (western Long Island Sound) before you
+  go: https://water.noaa.gov/gauges/kptn6 . Map flooding with the Sea Lev
+ el Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ny-FLSH-20270603@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270603T215400
+DTEND;TZID=America/New_York:20270603T235400
+SUMMARY:Amplified tide near Flushing Bay (Worlds Fair Marina) (38% chance
+  of flooding)
+DESCRIPTION:Predicted high tide 8.43 ft MLLW at 10:54 PM at NOAA tide sta
+ tion Flushing Bay (Worlds Fair Marina) (8517251). Predicted only: no wat
+ er level sensor here\, so the chance comes from the NOAA gauge at Kings 
+ Point (western Long Island Sound). Check the National Weather Service wa
+ ter level forecast for Kings Point (western Long Island Sound) before yo
+ u go: https://water.noaa.gov/gauges/kptn6 . Map flooding with the Sea Le
+ vel Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ny-FLSH-20270604@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270604T224200
+DTEND;TZID=America/New_York:20270605T004200
+SUMMARY:Amplified tide near Flushing Bay (Worlds Fair Marina) (49% chance
+  of flooding)
+DESCRIPTION:Predicted high tide 8.60 ft MLLW at 11:42 PM at NOAA tide sta
+ tion Flushing Bay (Worlds Fair Marina) (8517251). Predicted only: no wat
+ er level sensor here\, so the chance comes from the NOAA gauge at Kings 
+ Point (western Long Island Sound). Check the National Weather Service wa
+ ter level forecast for Kings Point (western Long Island Sound) before yo
+ u go: https://water.noaa.gov/gauges/kptn6 . Map flooding with the Sea Le
+ vel Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ny-FLSH-20270606@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270605T233600
+DTEND;TZID=America/New_York:20270606T013600
+SUMMARY:King tide near Flushing Bay (Worlds Fair Marina) (50% chance of f
+ looding)
+DESCRIPTION:Predicted high tide 8.60 ft MLLW at 12:36 AM at NOAA tide sta
+ tion Flushing Bay (Worlds Fair Marina) (8517251). Predicted only: no wat
+ er level sensor here\, so the chance comes from the NOAA gauge at Kings 
+ Point (western Long Island Sound). Check the National Weather Service wa
+ ter level forecast for Kings Point (western Long Island Sound) before yo
+ u go: https://water.noaa.gov/gauges/kptn6 . Map flooding with the Sea Le
+ vel Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ny-FLSH-20270607@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270607T003600
+DTEND;TZID=America/New_York:20270607T023600
+SUMMARY:Amplified tide near Flushing Bay (Worlds Fair Marina) (39% chance
+  of flooding)
+DESCRIPTION:Predicted high tide 8.45 ft MLLW at 1:36 AM at NOAA tide stat
+ ion Flushing Bay (Worlds Fair Marina) (8517251). Predicted only: no wate
+ r level sensor here\, so the chance comes from the NOAA gauge at Kings P
+ oint (western Long Island Sound). Check the National Weather Service wat
+ er level forecast for Kings Point (western Long Island Sound) before you
+  go: https://water.noaa.gov/gauges/kptn6 . Map flooding with the Sea Lev
+ el Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ny-FLSH-20270608@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270608T013000
+DTEND;TZID=America/New_York:20270608T033000
+SUMMARY:Highest tides of the month near Flushing Bay (Worlds Fair Marina)
+  (22% chance of flooding)
+DESCRIPTION:Predicted high tide 8.16 ft MLLW at 2:30 AM at NOAA tide stat
+ ion Flushing Bay (Worlds Fair Marina) (8517251). Predicted only: no wate
+ r level sensor here\, so the chance comes from the NOAA gauge at Kings P
+ oint (western Long Island Sound). Check the National Weather Service wat
+ er level forecast for Kings Point (western Long Island Sound) before you
+  go: https://water.noaa.gov/gauges/kptn6 . Map flooding with the Sea Lev
+ el Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ny-FLSH-20270702@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270702T213600
+DTEND;TZID=America/New_York:20270702T233600
+SUMMARY:Amplified tide near Flushing Bay (Worlds Fair Marina) (38% chance
+  of flooding)
+DESCRIPTION:Predicted high tide 8.44 ft MLLW at 10:36 PM at NOAA tide sta
+ tion Flushing Bay (Worlds Fair Marina) (8517251). Predicted only: no wat
+ er level sensor here\, so the chance comes from the NOAA gauge at Kings 
+ Point (western Long Island Sound). Check the National Weather Service wa
+ ter level forecast for Kings Point (western Long Island Sound) before yo
+ u go: https://water.noaa.gov/gauges/kptn6 . Map flooding with the Sea Le
+ vel Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ny-FLSH-20270703@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270703T223600
+DTEND;TZID=America/New_York:20270704T003600
+SUMMARY:King tide near Flushing Bay (Worlds Fair Marina) (53% chance of f
+ looding)
+DESCRIPTION:Predicted high tide 8.61 ft MLLW at 11:36 PM at NOAA tide sta
+ tion Flushing Bay (Worlds Fair Marina) (8517251). Predicted only: no wat
+ er level sensor here\, so the chance comes from the NOAA gauge at Kings 
+ Point (western Long Island Sound). Check the National Weather Service wa
+ ter level forecast for Kings Point (western Long Island Sound) before yo
+ u go: https://water.noaa.gov/gauges/kptn6 . Map flooding with the Sea Le
+ vel Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ny-FLSH-20270705@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270704T233600
+DTEND;TZID=America/New_York:20270705T013600
+SUMMARY:King tide near Flushing Bay (Worlds Fair Marina) (56% chance of f
+ looding)
+DESCRIPTION:Predicted high tide 8.64 ft MLLW at 12:36 AM at NOAA tide sta
+ tion Flushing Bay (Worlds Fair Marina) (8517251). Predicted only: no wat
+ er level sensor here\, so the chance comes from the NOAA gauge at Kings 
+ Point (western Long Island Sound). Check the National Weather Service wa
+ ter level forecast for Kings Point (western Long Island Sound) before yo
+ u go: https://water.noaa.gov/gauges/kptn6 . Map flooding with the Sea Le
+ vel Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ny-FLSH-20270706@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270706T003000
+DTEND;TZID=America/New_York:20270706T023000
+SUMMARY:Amplified tide near Flushing Bay (Worlds Fair Marina) (44% chance
+  of flooding)
+DESCRIPTION:Predicted high tide 8.52 ft MLLW at 1:30 AM at NOAA tide stat
+ ion Flushing Bay (Worlds Fair Marina) (8517251). Predicted only: no wate
+ r level sensor here\, so the chance comes from the NOAA gauge at Kings P
+ oint (western Long Island Sound). Check the National Weather Service wat
+ er level forecast for Kings Point (western Long Island Sound) before you
+  go: https://water.noaa.gov/gauges/kptn6 . Map flooding with the Sea Lev
+ el Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ny-FLSH-20270707@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270707T140600
+DTEND;TZID=America/New_York:20270707T160600
+SUMMARY:Highest tides of the month near Flushing Bay (Worlds Fair Marina)
+  (27% chance of flooding)
+DESCRIPTION:Predicted high tide 8.21 ft MLLW at 3:06 PM at NOAA tide stat
+ ion Flushing Bay (Worlds Fair Marina) (8517251). Predicted only: no wate
+ r level sensor here\, so the chance comes from the NOAA gauge at Kings P
+ oint (western Long Island Sound). Check the National Weather Service wat
+ er level forecast for Kings Point (western Long Island Sound) before you
+  go: https://water.noaa.gov/gauges/kptn6 . Map flooding with the Sea Lev
+ el Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ny-FLSH-20270801@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270801T223000
+DTEND;TZID=America/New_York:20270802T003000
+SUMMARY:Amplified tide near Flushing Bay (Worlds Fair Marina) (47% chance
+  of flooding)
+DESCRIPTION:Predicted high tide 8.56 ft MLLW at 11:30 PM at NOAA tide sta
+ tion Flushing Bay (Worlds Fair Marina) (8517251). Predicted only: no wat
+ er level sensor here\, so the chance comes from the NOAA gauge at Kings 
+ Point (western Long Island Sound). Check the National Weather Service wa
+ ter level forecast for Kings Point (western Long Island Sound) before yo
+ u go: https://water.noaa.gov/gauges/kptn6 . Map flooding with the Sea Le
+ vel Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ny-FLSH-20270803@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270802T233000
+DTEND;TZID=America/New_York:20270803T013000
+SUMMARY:King tide near Flushing Bay (Worlds Fair Marina) (55% chance of f
+ looding)
+DESCRIPTION:Predicted high tide 8.63 ft MLLW at 12:30 AM at NOAA tide sta
+ tion Flushing Bay (Worlds Fair Marina) (8517251). Predicted only: no wat
+ er level sensor here\, so the chance comes from the NOAA gauge at Kings 
+ Point (western Long Island Sound). Check the National Weather Service wa
+ ter level forecast for Kings Point (western Long Island Sound) before yo
+ u go: https://water.noaa.gov/gauges/kptn6 . Map flooding with the Sea Le
+ vel Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ny-FLSH-20270804@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270804T125400
+DTEND;TZID=America/New_York:20270804T145400
+SUMMARY:King tide near Flushing Bay (Worlds Fair Marina) (52% chance of f
+ looding)
+DESCRIPTION:Predicted high tide 8.61 ft MLLW at 1:54 PM at NOAA tide stat
+ ion Flushing Bay (Worlds Fair Marina) (8517251). Predicted only: no wate
+ r level sensor here\, so the chance comes from the NOAA gauge at Kings P
+ oint (western Long Island Sound). Check the National Weather Service wat
+ er level forecast for Kings Point (western Long Island Sound) before you
+  go: https://water.noaa.gov/gauges/kptn6 . Map flooding with the Sea Lev
+ el Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ny-FLSH-20270805@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270805T134200
+DTEND;TZID=America/New_York:20270805T154200
+SUMMARY:Amplified tide near Flushing Bay (Worlds Fair Marina) (49% chance
+  of flooding)
+DESCRIPTION:Predicted high tide 8.59 ft MLLW at 2:42 PM at NOAA tide stat
+ ion Flushing Bay (Worlds Fair Marina) (8517251). Predicted only: no wate
+ r level sensor here\, so the chance comes from the NOAA gauge at Kings P
+ oint (western Long Island Sound). Check the National Weather Service wat
+ er level forecast for Kings Point (western Long Island Sound) before you
+  go: https://water.noaa.gov/gauges/kptn6 . Map flooding with the Sea Lev
+ el Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ny-FLSH-20270806@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270806T143600
+DTEND;TZID=America/New_York:20270806T163600
+SUMMARY:Amplified tide near Flushing Bay (Worlds Fair Marina) (33% chance
+  of flooding)
+DESCRIPTION:Predicted high tide 8.38 ft MLLW at 3:36 PM at NOAA tide stat
+ ion Flushing Bay (Worlds Fair Marina) (8517251). Predicted only: no wate
+ r level sensor here\, so the chance comes from the NOAA gauge at Kings P
+ oint (western Long Island Sound). Check the National Weather Service wat
+ er level forecast for Kings Point (western Long Island Sound) before you
+  go: https://water.noaa.gov/gauges/kptn6 . Map flooding with the Sea Lev
+ el Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ny-FLSH-20270830@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270830T222400
+DTEND;TZID=America/New_York:20270831T002400
+SUMMARY:Amplified tide near Flushing Bay (Worlds Fair Marina) (38% chance
+  of flooding)
+DESCRIPTION:Predicted high tide 8.43 ft MLLW at 11:24 PM at NOAA tide sta
+ tion Flushing Bay (Worlds Fair Marina) (8517251). Predicted only: no wat
+ er level sensor here\, so the chance comes from the NOAA gauge at Kings 
+ Point (western Long Island Sound). Check the National Weather Service wa
+ ter level forecast for Kings Point (western Long Island Sound) before yo
+ u go: https://water.noaa.gov/gauges/kptn6 . Map flooding with the Sea Le
+ vel Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ny-FLSH-20270831@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270831T105400
+DTEND;TZID=America/New_York:20270831T125400
+SUMMARY:Amplified tide near Flushing Bay (Worlds Fair Marina) (43% chance
+  of flooding)
+DESCRIPTION:Predicted high tide 8.51 ft MLLW at 11:54 AM at NOAA tide sta
+ tion Flushing Bay (Worlds Fair Marina) (8517251). Predicted only: no wat
+ er level sensor here\, so the chance comes from the NOAA gauge at Kings 
+ Point (western Long Island Sound). Check the National Weather Service wa
+ ter level forecast for Kings Point (western Long Island Sound) before yo
+ u go: https://water.noaa.gov/gauges/kptn6 . Map flooding with the Sea Le
+ vel Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ny-FLSH-20270901@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270901T114200
+DTEND;TZID=America/New_York:20270901T134200
+SUMMARY:King tide near Flushing Bay (Worlds Fair Marina) (66% chance of f
+ looding)
+DESCRIPTION:Predicted high tide 8.80 ft MLLW at 12:42 PM at NOAA tide sta
+ tion Flushing Bay (Worlds Fair Marina) (8517251). Predicted only: no wat
+ er level sensor here\, so the chance comes from the NOAA gauge at Kings 
+ Point (western Long Island Sound). Check the National Weather Service wa
+ ter level forecast for Kings Point (western Long Island Sound) before yo
+ u go: https://water.noaa.gov/gauges/kptn6 . Map flooding with the Sea Le
+ vel Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ny-FLSH-20270902@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270902T123000
+DTEND;TZID=America/New_York:20270902T143000
+SUMMARY:King tide near Flushing Bay (Worlds Fair Marina) (71% chance of f
+ looding)
+DESCRIPTION:Predicted high tide 8.87 ft MLLW at 1:30 PM at NOAA tide stat
+ ion Flushing Bay (Worlds Fair Marina) (8517251). Predicted only: no wate
+ r level sensor here\, so the chance comes from the NOAA gauge at Kings P
+ oint (western Long Island Sound). Check the National Weather Service wat
+ er level forecast for Kings Point (western Long Island Sound) before you
+  go: https://water.noaa.gov/gauges/kptn6 . Map flooding with the Sea Lev
+ el Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ny-FLSH-20270903@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270903T131800
+DTEND;TZID=America/New_York:20270903T151800
+SUMMARY:King tide near Flushing Bay (Worlds Fair Marina) (60% chance of f
+ looding)
+DESCRIPTION:Predicted high tide 8.71 ft MLLW at 2:18 PM at NOAA tide stat
+ ion Flushing Bay (Worlds Fair Marina) (8517251). Predicted only: no wate
+ r level sensor here\, so the chance comes from the NOAA gauge at Kings P
+ oint (western Long Island Sound). Check the National Weather Service wat
+ er level forecast for Kings Point (western Long Island Sound) before you
+  go: https://water.noaa.gov/gauges/kptn6 . Map flooding with the Sea Lev
+ el Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ny-FLSH-20270904@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270904T140600
+DTEND;TZID=America/New_York:20270904T160600
+SUMMARY:Amplified tide near Flushing Bay (Worlds Fair Marina) (31% chance
+  of flooding)
+DESCRIPTION:Predicted high tide 8.35 ft MLLW at 3:06 PM at NOAA tide stat
+ ion Flushing Bay (Worlds Fair Marina) (8517251). Predicted only: no wate
+ r level sensor here\, so the chance comes from the NOAA gauge at Kings P
+ oint (western Long Island Sound). Check the National Weather Service wat
+ er level forecast for Kings Point (western Long Island Sound) before you
+  go: https://water.noaa.gov/gauges/kptn6 . Map flooding with the Sea Lev
+ el Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ny-FLSH-20270928@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270928T094200
+DTEND;TZID=America/New_York:20270928T114200
+SUMMARY:Amplified tide near Flushing Bay (Worlds Fair Marina) (32% chance
+  of flooding)
+DESCRIPTION:Predicted high tide 8.36 ft MLLW at 10:42 AM at NOAA tide sta
+ tion Flushing Bay (Worlds Fair Marina) (8517251). Predicted only: no wat
+ er level sensor here\, so the chance comes from the NOAA gauge at Kings 
+ Point (western Long Island Sound). Check the National Weather Service wa
+ ter level forecast for Kings Point (western Long Island Sound) before yo
+ u go: https://water.noaa.gov/gauges/kptn6 . Map flooding with the Sea Le
+ vel Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ny-FLSH-20270929@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270929T103000
+DTEND;TZID=America/New_York:20270929T123000
+SUMMARY:King tide near Flushing Bay (Worlds Fair Marina) (61% chance of f
+ looding)
+DESCRIPTION:Predicted high tide 8.73 ft MLLW at 11:30 AM at NOAA tide sta
+ tion Flushing Bay (Worlds Fair Marina) (8517251). Predicted only: no wat
+ er level sensor here\, so the chance comes from the NOAA gauge at Kings 
+ Point (western Long Island Sound). Check the National Weather Service wa
+ ter level forecast for Kings Point (western Long Island Sound) before yo
+ u go: https://water.noaa.gov/gauges/kptn6 . Map flooding with the Sea Le
+ vel Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ny-FLSH-20270930@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270930T111800
+DTEND;TZID=America/New_York:20270930T131800
+SUMMARY:King tide near Flushing Bay (Worlds Fair Marina) (71% chance of f
+ looding)
+DESCRIPTION:Predicted high tide 8.88 ft MLLW at 12:18 PM at NOAA tide sta
+ tion Flushing Bay (Worlds Fair Marina) (8517251). Predicted only: no wat
+ er level sensor here\, so the chance comes from the NOAA gauge at Kings 
+ Point (western Long Island Sound). Check the National Weather Service wa
+ ter level forecast for Kings Point (western Long Island Sound) before yo
+ u go: https://water.noaa.gov/gauges/kptn6 . Map flooding with the Sea Le
+ vel Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ny-FLSH-20271001@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271001T120000
+DTEND;TZID=America/New_York:20271001T140000
+SUMMARY:King tide near Flushing Bay (Worlds Fair Marina) (66% chance of f
+ looding)
+DESCRIPTION:Predicted high tide 8.80 ft MLLW at 1:00 PM at NOAA tide stat
+ ion Flushing Bay (Worlds Fair Marina) (8517251). Predicted only: no wate
+ r level sensor here\, so the chance comes from the NOAA gauge at Kings P
+ oint (western Long Island Sound). Check the National Weather Service wat
+ er level forecast for Kings Point (western Long Island Sound) before you
+  go: https://water.noaa.gov/gauges/kptn6 . Map flooding with the Sea Lev
+ el Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ny-FLSH-20271002@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271002T124800
+DTEND;TZID=America/New_York:20271002T144800
+SUMMARY:Amplified tide near Flushing Bay (Worlds Fair Marina) (46% chance
+  of flooding)
+DESCRIPTION:Predicted high tide 8.54 ft MLLW at 1:48 PM at NOAA tide stat
+ ion Flushing Bay (Worlds Fair Marina) (8517251). Predicted only: no wate
+ r level sensor here\, so the chance comes from the NOAA gauge at Kings P
+ oint (western Long Island Sound). Check the National Weather Service wat
+ er level forecast for Kings Point (western Long Island Sound) before you
+  go: https://water.noaa.gov/gauges/kptn6 . Map flooding with the Sea Lev
+ el Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ny-FLSH-20271027@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271027T092400
+DTEND;TZID=America/New_York:20271027T112400
+SUMMARY:Amplified tide near Flushing Bay (Worlds Fair Marina) (34% chance
+  of flooding)
+DESCRIPTION:Predicted high tide 8.39 ft MLLW at 10:24 AM at NOAA tide sta
+ tion Flushing Bay (Worlds Fair Marina) (8517251). Predicted only: no wat
+ er level sensor here\, so the chance comes from the NOAA gauge at Kings 
+ Point (western Long Island Sound). Check the National Weather Service wa
+ ter level forecast for Kings Point (western Long Island Sound) before yo
+ u go: https://water.noaa.gov/gauges/kptn6 . Map flooding with the Sea Le
+ vel Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ny-FLSH-20271028@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271028T101200
+DTEND;TZID=America/New_York:20271028T121200
+SUMMARY:Amplified tide near Flushing Bay (Worlds Fair Marina) (49% chance
+  of flooding)
+DESCRIPTION:Predicted high tide 8.59 ft MLLW at 11:12 AM at NOAA tide sta
+ tion Flushing Bay (Worlds Fair Marina) (8517251). Predicted only: no wat
+ er level sensor here\, so the chance comes from the NOAA gauge at Kings 
+ Point (western Long Island Sound). Check the National Weather Service wa
+ ter level forecast for Kings Point (western Long Island Sound) before yo
+ u go: https://water.noaa.gov/gauges/kptn6 . Map flooding with the Sea Le
+ vel Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ny-FLSH-20271029@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271029T105400
+DTEND;TZID=America/New_York:20271029T125400
+SUMMARY:Amplified tide near Flushing Bay (Worlds Fair Marina) (50% chance
+  of flooding)
+DESCRIPTION:Predicted high tide 8.60 ft MLLW at 11:54 AM at NOAA tide sta
+ tion Flushing Bay (Worlds Fair Marina) (8517251). Predicted only: no wat
+ er level sensor here\, so the chance comes from the NOAA gauge at Kings 
+ Point (western Long Island Sound). Check the National Weather Service wa
+ ter level forecast for Kings Point (western Long Island Sound) before yo
+ u go: https://water.noaa.gov/gauges/kptn6 . Map flooding with the Sea Le
+ vel Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ny-FLSH-20271030@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271030T114200
+DTEND;TZID=America/New_York:20271030T134200
+SUMMARY:Amplified tide near Flushing Bay (Worlds Fair Marina) (38% chance
+  of flooding)
+DESCRIPTION:Predicted high tide 8.44 ft MLLW at 12:42 PM at NOAA tide sta
+ tion Flushing Bay (Worlds Fair Marina) (8517251). Predicted only: no wat
+ er level sensor here\, so the chance comes from the NOAA gauge at Kings 
+ Point (western Long Island Sound). Check the National Weather Service wa
+ ter level forecast for Kings Point (western Long Island Sound) before yo
+ u go: https://water.noaa.gov/gauges/kptn6 . Map flooding with the Sea Le
+ vel Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ny-FLSH-20271114@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271114T094200
+DTEND;TZID=America/New_York:20271114T114200
+SUMMARY:Highest tides of the month near Flushing Bay (Worlds Fair Marina)
+  (22% chance of flooding)
+DESCRIPTION:Predicted high tide 8.17 ft MLLW at 10:42 AM at NOAA tide sta
+ tion Flushing Bay (Worlds Fair Marina) (8517251). Predicted only: no wat
+ er level sensor here\, so the chance comes from the NOAA gauge at Kings 
+ Point (western Long Island Sound). Check the National Weather Service wa
+ ter level forecast for Kings Point (western Long Island Sound) before yo
+ u go: https://water.noaa.gov/gauges/kptn6 . Map flooding with the Sea Le
+ vel Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ny-FLSH-20271115@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271115T102400
+DTEND;TZID=America/New_York:20271115T122400
+SUMMARY:Highest tides of the month near Flushing Bay (Worlds Fair Marina)
+  (27% chance of flooding)
+DESCRIPTION:Predicted high tide 8.25 ft MLLW at 11:24 AM at NOAA tide sta
+ tion Flushing Bay (Worlds Fair Marina) (8517251). Predicted only: no wat
+ er level sensor here\, so the chance comes from the NOAA gauge at Kings 
+ Point (western Long Island Sound). Check the National Weather Service wa
+ ter level forecast for Kings Point (western Long Island Sound) before yo
+ u go: https://water.noaa.gov/gauges/kptn6 . Map flooding with the Sea Le
+ vel Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ny-FLSH-20271116@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271116T111200
+DTEND;TZID=America/New_York:20271116T131200
+SUMMARY:Highest tides of the month near Flushing Bay (Worlds Fair Marina)
+  (23% chance of flooding)
+DESCRIPTION:Predicted high tide 8.19 ft MLLW at 12:12 PM at NOAA tide sta
+ tion Flushing Bay (Worlds Fair Marina) (8517251). Predicted only: no wat
+ er level sensor here\, so the chance comes from the NOAA gauge at Kings 
+ Point (western Long Island Sound). Check the National Weather Service wa
+ ter level forecast for Kings Point (western Long Island Sound) before yo
+ u go: https://water.noaa.gov/gauges/kptn6 . Map flooding with the Sea Le
+ vel Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ny-FLSH-20271213@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271213T092400
+DTEND;TZID=America/New_York:20271213T112400
+SUMMARY:Highest tides of the month near Flushing Bay (Worlds Fair Marina)
+  (19% chance of flooding)
+DESCRIPTION:Predicted high tide 8.12 ft MLLW at 10:24 AM at NOAA tide sta
+ tion Flushing Bay (Worlds Fair Marina) (8517251). Predicted only: no wat
+ er level sensor here\, so the chance comes from the NOAA gauge at Kings 
+ Point (western Long Island Sound). Check the National Weather Service wa
+ ter level forecast for Kings Point (western Long Island Sound) before yo
+ u go: https://water.noaa.gov/gauges/kptn6 . Map flooding with the Sea Le
+ vel Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ny-FLSH-20271214@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271214T101200
+DTEND;TZID=America/New_York:20271214T121200
+SUMMARY:Highest tides of the month near Flushing Bay (Worlds Fair Marina)
+  (25% chance of flooding)
+DESCRIPTION:Predicted high tide 8.21 ft MLLW at 11:12 AM at NOAA tide sta
+ tion Flushing Bay (Worlds Fair Marina) (8517251). Predicted only: no wat
+ er level sensor here\, so the chance comes from the NOAA gauge at Kings 
+ Point (western Long Island Sound). Check the National Weather Service wa
+ ter level forecast for Kings Point (western Long Island Sound) before yo
+ u go: https://water.noaa.gov/gauges/kptn6 . Map flooding with the Sea Le
+ vel Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ny-FLSH-20271215@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271215T110600
+DTEND;TZID=America/New_York:20271215T130600
+SUMMARY:Highest tides of the month near Flushing Bay (Worlds Fair Marina)
+  (21% chance of flooding)
+DESCRIPTION:Predicted high tide 8.15 ft MLLW at 12:06 PM at NOAA tide sta
+ tion Flushing Bay (Worlds Fair Marina) (8517251). Predicted only: no wat
+ er level sensor here\, so the chance comes from the NOAA gauge at Kings 
+ Point (western Long Island Sound). Check the National Weather Service wa
+ ter level forecast for Kings Point (western Long Island Sound) before yo
+ u go: https://water.noaa.gov/gauges/kptn6 . Map flooding with the Sea Le
+ vel Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

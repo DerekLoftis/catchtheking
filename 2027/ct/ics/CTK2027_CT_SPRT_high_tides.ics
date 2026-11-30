@@ -1,0 +1,943 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//VIMS CCRM//Connecticut Tidal Flooding Calendar 2027//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:2027 high tides (CT) - Southport (Fairfield)
+X-WR-TIMEZONE:America/New_York
+REFRESH-INTERVAL;VALUE=DURATION:P7D
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:ctk2027-ct-SPRT-20270121@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270121T084800
+DTEND;TZID=America/New_York:20270121T104800
+SUMMARY:Highest tides of the month near Southport (Fairfield) (27% chance
+  of flooding)
+DESCRIPTION:Predicted high tide 7.99 ft MLLW at 9:48 AM at NOAA tide stat
+ ion Southport (Fairfield) (8467726). Predicted only: no water level sens
+ or here\, so the chance comes from the NOAA gauge at Bridgeport. Check t
+ he National Weather Service water level forecast for Bridgeport before y
+ ou go: https://water.noaa.gov/gauges/brhc3 . Map flooding with the Sea L
+ evel Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ct-SPRT-20270122@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270122T094300
+DTEND;TZID=America/New_York:20270122T114300
+SUMMARY:Amplified tide near Southport (Fairfield) (36% chance of flooding)
+DESCRIPTION:Predicted high tide 8.12 ft MLLW at 10:43 AM at NOAA tide sta
+ tion Southport (Fairfield) (8467726). Predicted only: no water level sen
+ sor here\, so the chance comes from the NOAA gauge at Bridgeport. Check 
+ the National Weather Service water level forecast for Bridgeport before 
+ you go: https://water.noaa.gov/gauges/brhc3 . Map flooding with the Sea 
+ Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ct-SPRT-20270123@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270123T103800
+DTEND;TZID=America/New_York:20270123T123800
+SUMMARY:Amplified tide near Southport (Fairfield) (36% chance of flooding)
+DESCRIPTION:Predicted high tide 8.12 ft MLLW at 11:38 AM at NOAA tide sta
+ tion Southport (Fairfield) (8467726). Predicted only: no water level sen
+ sor here\, so the chance comes from the NOAA gauge at Bridgeport. Check 
+ the National Weather Service water level forecast for Bridgeport before 
+ you go: https://water.noaa.gov/gauges/brhc3 . Map flooding with the Sea 
+ Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ct-SPRT-20270125@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270125T000000
+DTEND;TZID=America/New_York:20270125T020000
+SUMMARY:Amplified tide near Southport (Fairfield) (30% chance of flooding)
+DESCRIPTION:Predicted high tide 8.03 ft MLLW at 1:00 AM at NOAA tide stat
+ ion Southport (Fairfield) (8467726). Predicted only: no water level sens
+ or here\, so the chance comes from the NOAA gauge at Bridgeport. Check t
+ he National Weather Service water level forecast for Bridgeport before y
+ ou go: https://water.noaa.gov/gauges/brhc3 . Map flooding with the Sea L
+ evel Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ct-SPRT-20270221@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270221T224700
+DTEND;TZID=America/New_York:20270222T004700
+SUMMARY:Amplified tide near Southport (Fairfield) (38% chance of flooding)
+DESCRIPTION:Predicted high tide 8.13 ft MLLW at 11:47 PM at NOAA tide sta
+ tion Southport (Fairfield) (8467726). Predicted only: no water level sen
+ sor here\, so the chance comes from the NOAA gauge at Bridgeport. Check 
+ the National Weather Service water level forecast for Bridgeport before 
+ you go: https://water.noaa.gov/gauges/brhc3 . Map flooding with the Sea 
+ Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ct-SPRT-20270222@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270222T111100
+DTEND;TZID=America/New_York:20270222T131100
+SUMMARY:Highest tides of the month near Southport (Fairfield) (19% chance
+  of flooding)
+DESCRIPTION:Predicted high tide 7.83 ft MLLW at 12:11 PM at NOAA tide sta
+ tion Southport (Fairfield) (8467726). Predicted only: no water level sen
+ sor here\, so the chance comes from the NOAA gauge at Bridgeport. Check 
+ the National Weather Service water level forecast for Bridgeport before 
+ you go: https://water.noaa.gov/gauges/brhc3 . Map flooding with the Sea 
+ Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ct-SPRT-20270223@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270222T233500
+DTEND;TZID=America/New_York:20270223T013500
+SUMMARY:Amplified tide near Southport (Fairfield) (40% chance of flooding)
+DESCRIPTION:Predicted high tide 8.17 ft MLLW at 12:35 AM at NOAA tide sta
+ tion Southport (Fairfield) (8467726). Predicted only: no water level sen
+ sor here\, so the chance comes from the NOAA gauge at Bridgeport. Check 
+ the National Weather Service water level forecast for Bridgeport before 
+ you go: https://water.noaa.gov/gauges/brhc3 . Map flooding with the Sea 
+ Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ct-SPRT-20270224@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270224T002100
+DTEND;TZID=America/New_York:20270224T022100
+SUMMARY:Amplified tide near Southport (Fairfield) (29% chance of flooding)
+DESCRIPTION:Predicted high tide 8.02 ft MLLW at 1:21 AM at NOAA tide stat
+ ion Southport (Fairfield) (8467726). Predicted only: no water level sens
+ or here\, so the chance comes from the NOAA gauge at Bridgeport. Check t
+ he National Weather Service water level forecast for Bridgeport before y
+ ou go: https://water.noaa.gov/gauges/brhc3 . Map flooding with the Sea L
+ evel Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ct-SPRT-20270321@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270321T223400
+DTEND;TZID=America/New_York:20270322T003400
+SUMMARY:Amplified tide near Southport (Fairfield) (33% chance of flooding)
+DESCRIPTION:Predicted high tide 8.08 ft MLLW at 11:34 PM at NOAA tide sta
+ tion Southport (Fairfield) (8467726). Predicted only: no water level sen
+ sor here\, so the chance comes from the NOAA gauge at Bridgeport. Check 
+ the National Weather Service water level forecast for Bridgeport before 
+ you go: https://water.noaa.gov/gauges/brhc3 . Map flooding with the Sea 
+ Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ct-SPRT-20270323@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270322T232100
+DTEND;TZID=America/New_York:20270323T012100
+SUMMARY:Amplified tide near Southport (Fairfield) (43% chance of flooding)
+DESCRIPTION:Predicted high tide 8.20 ft MLLW at 12:21 AM at NOAA tide sta
+ tion Southport (Fairfield) (8467726). Predicted only: no water level sen
+ sor here\, so the chance comes from the NOAA gauge at Bridgeport. Check 
+ the National Weather Service water level forecast for Bridgeport before 
+ you go: https://water.noaa.gov/gauges/brhc3 . Map flooding with the Sea 
+ Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ct-SPRT-20270324@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270324T000700
+DTEND;TZID=America/New_York:20270324T020700
+SUMMARY:Amplified tide near Southport (Fairfield) (39% chance of flooding)
+DESCRIPTION:Predicted high tide 8.15 ft MLLW at 1:07 AM at NOAA tide stat
+ ion Southport (Fairfield) (8467726). Predicted only: no water level sens
+ or here\, so the chance comes from the NOAA gauge at Bridgeport. Check t
+ he National Weather Service water level forecast for Bridgeport before y
+ ou go: https://water.noaa.gov/gauges/brhc3 . Map flooding with the Sea L
+ evel Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ct-SPRT-20270325@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270325T005100
+DTEND;TZID=America/New_York:20270325T025100
+SUMMARY:Highest tides of the month near Southport (Fairfield) (26% chance
+  of flooding)
+DESCRIPTION:Predicted high tide 7.96 ft MLLW at 1:51 AM at NOAA tide stat
+ ion Southport (Fairfield) (8467726). Predicted only: no water level sens
+ or here\, so the chance comes from the NOAA gauge at Bridgeport. Check t
+ he National Weather Service water level forecast for Bridgeport before y
+ ou go: https://water.noaa.gov/gauges/brhc3 . Map flooding with the Sea L
+ evel Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ct-SPRT-20270418@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270418T212200
+DTEND;TZID=America/New_York:20270418T232200
+SUMMARY:Highest tides of the month near Southport (Fairfield) (24% chance
+  of flooding)
+DESCRIPTION:Predicted high tide 7.92 ft MLLW at 10:22 PM at NOAA tide sta
+ tion Southport (Fairfield) (8467726). Predicted only: no water level sen
+ sor here\, so the chance comes from the NOAA gauge at Bridgeport. Check 
+ the National Weather Service water level forecast for Bridgeport before 
+ you go: https://water.noaa.gov/gauges/brhc3 . Map flooding with the Sea 
+ Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ct-SPRT-20270419@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270419T220900
+DTEND;TZID=America/New_York:20270420T000900
+SUMMARY:Amplified tide near Southport (Fairfield) (32% chance of flooding)
+DESCRIPTION:Predicted high tide 8.06 ft MLLW at 11:09 PM at NOAA tide sta
+ tion Southport (Fairfield) (8467726). Predicted only: no water level sen
+ sor here\, so the chance comes from the NOAA gauge at Bridgeport. Check 
+ the National Weather Service water level forecast for Bridgeport before 
+ you go: https://water.noaa.gov/gauges/brhc3 . Map flooding with the Sea 
+ Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ct-SPRT-20270420@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270420T225400
+DTEND;TZID=America/New_York:20270421T005400
+SUMMARY:Amplified tide near Southport (Fairfield) (33% chance of flooding)
+DESCRIPTION:Predicted high tide 8.08 ft MLLW at 11:54 PM at NOAA tide sta
+ tion Southport (Fairfield) (8467726). Predicted only: no water level sen
+ sor here\, so the chance comes from the NOAA gauge at Bridgeport. Check 
+ the National Weather Service water level forecast for Bridgeport before 
+ you go: https://water.noaa.gov/gauges/brhc3 . Map flooding with the Sea 
+ Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ct-SPRT-20270505@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270505T222600
+DTEND;TZID=America/New_York:20270506T002600
+SUMMARY:Amplified tide near Southport (Fairfield) (32% chance of flooding)
+DESCRIPTION:Predicted high tide 8.05 ft MLLW at 11:26 PM at NOAA tide sta
+ tion Southport (Fairfield) (8467726). Predicted only: no water level sen
+ sor here\, so the chance comes from the NOAA gauge at Bridgeport. Check 
+ the National Weather Service water level forecast for Bridgeport before 
+ you go: https://water.noaa.gov/gauges/brhc3 . Map flooding with the Sea 
+ Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ct-SPRT-20270507@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270506T231200
+DTEND;TZID=America/New_York:20270507T011200
+SUMMARY:Amplified tide near Southport (Fairfield) (46% chance of flooding)
+DESCRIPTION:Predicted high tide 8.23 ft MLLW at 12:12 AM at NOAA tide sta
+ tion Southport (Fairfield) (8467726). Predicted only: no water level sen
+ sor here\, so the chance comes from the NOAA gauge at Bridgeport. Check 
+ the National Weather Service water level forecast for Bridgeport before 
+ you go: https://water.noaa.gov/gauges/brhc3 . Map flooding with the Sea 
+ Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ct-SPRT-20270508@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270508T000100
+DTEND;TZID=America/New_York:20270508T020100
+SUMMARY:Amplified tide near Southport (Fairfield) (51% chance of flooding)
+DESCRIPTION:Predicted high tide 8.29 ft MLLW at 1:01 AM at NOAA tide stat
+ ion Southport (Fairfield) (8467726). Predicted only: no water level sens
+ or here\, so the chance comes from the NOAA gauge at Bridgeport. Check t
+ he National Weather Service water level forecast for Bridgeport before y
+ ou go: https://water.noaa.gov/gauges/brhc3 . Map flooding with the Sea L
+ evel Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ct-SPRT-20270509@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270509T005100
+DTEND;TZID=America/New_York:20270509T025100
+SUMMARY:Amplified tide near Southport (Fairfield) (44% chance of flooding)
+DESCRIPTION:Predicted high tide 8.21 ft MLLW at 1:51 AM at NOAA tide stat
+ ion Southport (Fairfield) (8467726). Predicted only: no water level sens
+ or here\, so the chance comes from the NOAA gauge at Bridgeport. Check t
+ he National Weather Service water level forecast for Bridgeport before y
+ ou go: https://water.noaa.gov/gauges/brhc3 . Map flooding with the Sea L
+ evel Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ct-SPRT-20270510@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270510T014300
+DTEND;TZID=America/New_York:20270510T034300
+SUMMARY:Amplified tide near Southport (Fairfield) (28% chance of flooding)
+DESCRIPTION:Predicted high tide 8.01 ft MLLW at 2:43 AM at NOAA tide stat
+ ion Southport (Fairfield) (8467726). Predicted only: no water level sens
+ or here\, so the chance comes from the NOAA gauge at Bridgeport. Check t
+ he National Weather Service water level forecast for Bridgeport before y
+ ou go: https://water.noaa.gov/gauges/brhc3 . Map flooding with the Sea L
+ evel Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ct-SPRT-20270603@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270603T215800
+DTEND;TZID=America/New_York:20270603T235800
+SUMMARY:Amplified tide near Southport (Fairfield) (47% chance of flooding)
+DESCRIPTION:Predicted high tide 8.24 ft MLLW at 10:58 PM at NOAA tide sta
+ tion Southport (Fairfield) (8467726). Predicted only: no water level sen
+ sor here\, so the chance comes from the NOAA gauge at Bridgeport. Check 
+ the National Weather Service water level forecast for Bridgeport before 
+ you go: https://water.noaa.gov/gauges/brhc3 . Map flooding with the Sea 
+ Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ct-SPRT-20270604@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270604T224900
+DTEND;TZID=America/New_York:20270605T004900
+SUMMARY:King tide near Southport (Fairfield) (61% chance of flooding)
+DESCRIPTION:Predicted high tide 8.41 ft MLLW at 11:49 PM at NOAA tide sta
+ tion Southport (Fairfield) (8467726). Predicted only: no water level sen
+ sor here\, so the chance comes from the NOAA gauge at Bridgeport. Check 
+ the National Weather Service water level forecast for Bridgeport before 
+ you go: https://water.noaa.gov/gauges/brhc3 . Map flooding with the Sea 
+ Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ct-SPRT-20270606@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270605T234200
+DTEND;TZID=America/New_York:20270606T014200
+SUMMARY:King tide near Southport (Fairfield) (65% chance of flooding)
+DESCRIPTION:Predicted high tide 8.46 ft MLLW at 12:42 AM at NOAA tide sta
+ tion Southport (Fairfield) (8467726). Predicted only: no water level sen
+ sor here\, so the chance comes from the NOAA gauge at Bridgeport. Check 
+ the National Weather Service water level forecast for Bridgeport before 
+ you go: https://water.noaa.gov/gauges/brhc3 . Map flooding with the Sea 
+ Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ct-SPRT-20270607@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270607T003500
+DTEND;TZID=America/New_York:20270607T023500
+SUMMARY:King tide near Southport (Fairfield) (58% chance of flooding)
+DESCRIPTION:Predicted high tide 8.37 ft MLLW at 1:35 AM at NOAA tide stat
+ ion Southport (Fairfield) (8467726). Predicted only: no water level sens
+ or here\, so the chance comes from the NOAA gauge at Bridgeport. Check t
+ he National Weather Service water level forecast for Bridgeport before y
+ ou go: https://water.noaa.gov/gauges/brhc3 . Map flooding with the Sea L
+ evel Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ct-SPRT-20270608@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270608T012900
+DTEND;TZID=America/New_York:20270608T032900
+SUMMARY:Amplified tide near Southport (Fairfield) (39% chance of flooding)
+DESCRIPTION:Predicted high tide 8.15 ft MLLW at 2:29 AM at NOAA tide stat
+ ion Southport (Fairfield) (8467726). Predicted only: no water level sens
+ or here\, so the chance comes from the NOAA gauge at Bridgeport. Check t
+ he National Weather Service water level forecast for Bridgeport before y
+ ou go: https://water.noaa.gov/gauges/brhc3 . Map flooding with the Sea L
+ evel Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ct-SPRT-20270701@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270701T204200
+DTEND;TZID=America/New_York:20270701T224200
+SUMMARY:Amplified tide near Southport (Fairfield) (29% chance of flooding)
+DESCRIPTION:Predicted high tide 8.02 ft MLLW at 9:42 PM at NOAA tide stat
+ ion Southport (Fairfield) (8467726). Predicted only: no water level sens
+ or here\, so the chance comes from the NOAA gauge at Bridgeport. Check t
+ he National Weather Service water level forecast for Bridgeport before y
+ ou go: https://water.noaa.gov/gauges/brhc3 . Map flooding with the Sea L
+ evel Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ct-SPRT-20270702@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270702T213600
+DTEND;TZID=America/New_York:20270702T233600
+SUMMARY:Amplified tide near Southport (Fairfield) (49% chance of flooding)
+DESCRIPTION:Predicted high tide 8.28 ft MLLW at 10:36 PM at NOAA tide sta
+ tion Southport (Fairfield) (8467726). Predicted only: no water level sen
+ sor here\, so the chance comes from the NOAA gauge at Bridgeport. Check 
+ the National Weather Service water level forecast for Bridgeport before 
+ you go: https://water.noaa.gov/gauges/brhc3 . Map flooding with the Sea 
+ Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ct-SPRT-20270703@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270703T223100
+DTEND;TZID=America/New_York:20270704T003100
+SUMMARY:King tide near Southport (Fairfield) (65% chance of flooding)
+DESCRIPTION:Predicted high tide 8.45 ft MLLW at 11:31 PM at NOAA tide sta
+ tion Southport (Fairfield) (8467726). Predicted only: no water level sen
+ sor here\, so the chance comes from the NOAA gauge at Bridgeport. Check 
+ the National Weather Service water level forecast for Bridgeport before 
+ you go: https://water.noaa.gov/gauges/brhc3 . Map flooding with the Sea 
+ Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ct-SPRT-20270705@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270704T232600
+DTEND;TZID=America/New_York:20270705T012600
+SUMMARY:King tide near Southport (Fairfield) (69% chance of flooding)
+DESCRIPTION:Predicted high tide 8.51 ft MLLW at 12:26 AM at NOAA tide sta
+ tion Southport (Fairfield) (8467726). Predicted only: no water level sen
+ sor here\, so the chance comes from the NOAA gauge at Bridgeport. Check 
+ the National Weather Service water level forecast for Bridgeport before 
+ you go: https://water.noaa.gov/gauges/brhc3 . Map flooding with the Sea 
+ Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ct-SPRT-20270706@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270706T002000
+DTEND;TZID=America/New_York:20270706T022000
+SUMMARY:King tide near Southport (Fairfield) (63% chance of flooding)
+DESCRIPTION:Predicted high tide 8.44 ft MLLW at 1:20 AM at NOAA tide stat
+ ion Southport (Fairfield) (8467726). Predicted only: no water level sens
+ or here\, so the chance comes from the NOAA gauge at Bridgeport. Check t
+ he National Weather Service water level forecast for Bridgeport before y
+ ou go: https://water.noaa.gov/gauges/brhc3 . Map flooding with the Sea L
+ evel Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ct-SPRT-20270707@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270707T134700
+DTEND;TZID=America/New_York:20270707T154700
+SUMMARY:Amplified tide near Southport (Fairfield) (47% chance of flooding)
+DESCRIPTION:Predicted high tide 8.25 ft MLLW at 2:47 PM at NOAA tide stat
+ ion Southport (Fairfield) (8467726). Predicted only: no water level sens
+ or here\, so the chance comes from the NOAA gauge at Bridgeport. Check t
+ he National Weather Service water level forecast for Bridgeport before y
+ ou go: https://water.noaa.gov/gauges/brhc3 . Map flooding with the Sea L
+ evel Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ct-SPRT-20270708@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270708T144000
+DTEND;TZID=America/New_York:20270708T164000
+SUMMARY:Amplified tide near Southport (Fairfield) (41% chance of flooding)
+DESCRIPTION:Predicted high tide 8.19 ft MLLW at 3:40 PM at NOAA tide stat
+ ion Southport (Fairfield) (8467726). Predicted only: no water level sens
+ or here\, so the chance comes from the NOAA gauge at Bridgeport. Check t
+ he National Weather Service water level forecast for Bridgeport before y
+ ou go: https://water.noaa.gov/gauges/brhc3 . Map flooding with the Sea L
+ evel Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ct-SPRT-20270709@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270709T153400
+DTEND;TZID=America/New_York:20270709T173400
+SUMMARY:Amplified tide near Southport (Fairfield) (30% chance of flooding)
+DESCRIPTION:Predicted high tide 8.03 ft MLLW at 4:34 PM at NOAA tide stat
+ ion Southport (Fairfield) (8467726). Predicted only: no water level sens
+ or here\, so the chance comes from the NOAA gauge at Bridgeport. Check t
+ he National Weather Service water level forecast for Bridgeport before y
+ ou go: https://water.noaa.gov/gauges/brhc3 . Map flooding with the Sea L
+ evel Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ct-SPRT-20270731@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270731T211900
+DTEND;TZID=America/New_York:20270731T231900
+SUMMARY:Amplified tide near Southport (Fairfield) (42% chance of flooding)
+DESCRIPTION:Predicted high tide 8.20 ft MLLW at 10:19 PM at NOAA tide sta
+ tion Southport (Fairfield) (8467726). Predicted only: no water level sen
+ sor here\, so the chance comes from the NOAA gauge at Bridgeport. Check 
+ the National Weather Service water level forecast for Bridgeport before 
+ you go: https://water.noaa.gov/gauges/brhc3 . Map flooding with the Sea 
+ Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ct-SPRT-20270801@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270801T221500
+DTEND;TZID=America/New_York:20270802T001500
+SUMMARY:King tide near Southport (Fairfield) (60% chance of flooding)
+DESCRIPTION:Predicted high tide 8.39 ft MLLW at 11:15 PM at NOAA tide sta
+ tion Southport (Fairfield) (8467726). Predicted only: no water level sen
+ sor here\, so the chance comes from the NOAA gauge at Bridgeport. Check 
+ the National Weather Service water level forecast for Bridgeport before 
+ you go: https://water.noaa.gov/gauges/brhc3 . Map flooding with the Sea 
+ Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ct-SPRT-20270802@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270802T104900
+DTEND;TZID=America/New_York:20270802T124900
+SUMMARY:Amplified tide near Southport (Fairfield) (28% chance of flooding)
+DESCRIPTION:Predicted high tide 8.01 ft MLLW at 11:49 AM at NOAA tide sta
+ tion Southport (Fairfield) (8467726). Predicted only: no water level sen
+ sor here\, so the chance comes from the NOAA gauge at Bridgeport. Check 
+ the National Weather Service water level forecast for Bridgeport before 
+ you go: https://water.noaa.gov/gauges/brhc3 . Map flooding with the Sea 
+ Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ct-SPRT-20270803@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270803T114200
+DTEND;TZID=America/New_York:20270803T134200
+SUMMARY:King tide near Southport (Fairfield) (66% chance of flooding)
+DESCRIPTION:Predicted high tide 8.35 ft MLLW at 12:42 PM at NOAA tide sta
+ tion Southport (Fairfield) (8467726). Predicted only: no water level sen
+ sor here\, so the chance comes from the NOAA gauge at Bridgeport. Check 
+ the National Weather Service water level forecast for Bridgeport before 
+ you go: https://water.noaa.gov/gauges/brhc3 . Map flooding with the Sea 
+ Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ct-SPRT-20270804@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270804T123300
+DTEND;TZID=America/New_York:20270804T143300
+SUMMARY:King tide near Southport (Fairfield) (72% chance of flooding)
+DESCRIPTION:Predicted high tide 8.54 ft MLLW at 1:33 PM at NOAA tide stat
+ ion Southport (Fairfield) (8467726). Predicted only: no water level sens
+ or here\, so the chance comes from the NOAA gauge at Bridgeport. Check t
+ he National Weather Service water level forecast for Bridgeport before y
+ ou go: https://water.noaa.gov/gauges/brhc3 . Map flooding with the Sea L
+ evel Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ct-SPRT-20270805@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270805T132300
+DTEND;TZID=America/New_York:20270805T152300
+SUMMARY:King tide near Southport (Fairfield) (72% chance of flooding)
+DESCRIPTION:Predicted high tide 8.55 ft MLLW at 2:23 PM at NOAA tide stat
+ ion Southport (Fairfield) (8467726). Predicted only: no water level sens
+ or here\, so the chance comes from the NOAA gauge at Bridgeport. Check t
+ he National Weather Service water level forecast for Bridgeport before y
+ ou go: https://water.noaa.gov/gauges/brhc3 . Map flooding with the Sea L
+ evel Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ct-SPRT-20270806@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270806T141300
+DTEND;TZID=America/New_York:20270806T161300
+SUMMARY:King tide near Southport (Fairfield) (59% chance of flooding)
+DESCRIPTION:Predicted high tide 8.38 ft MLLW at 3:13 PM at NOAA tide stat
+ ion Southport (Fairfield) (8467726). Predicted only: no water level sens
+ or here\, so the chance comes from the NOAA gauge at Bridgeport. Check t
+ he National Weather Service water level forecast for Bridgeport before y
+ ou go: https://water.noaa.gov/gauges/brhc3 . Map flooding with the Sea L
+ evel Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ct-SPRT-20270807@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270807T150500
+DTEND;TZID=America/New_York:20270807T170500
+SUMMARY:Amplified tide near Southport (Fairfield) (32% chance of flooding)
+DESCRIPTION:Predicted high tide 8.07 ft MLLW at 4:05 PM at NOAA tide stat
+ ion Southport (Fairfield) (8467726). Predicted only: no water level sens
+ or here\, so the chance comes from the NOAA gauge at Bridgeport. Check t
+ he National Weather Service water level forecast for Bridgeport before y
+ ou go: https://water.noaa.gov/gauges/brhc3 . Map flooding with the Sea L
+ evel Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ct-SPRT-20270829@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270829T210400
+DTEND;TZID=America/New_York:20270829T230400
+SUMMARY:Amplified tide near Southport (Fairfield) (29% chance of flooding)
+DESCRIPTION:Predicted high tide 8.02 ft MLLW at 10:04 PM at NOAA tide sta
+ tion Southport (Fairfield) (8467726). Predicted only: no water level sen
+ sor here\, so the chance comes from the NOAA gauge at Bridgeport. Check 
+ the National Weather Service water level forecast for Bridgeport before 
+ you go: https://water.noaa.gov/gauges/brhc3 . Map flooding with the Sea 
+ Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ct-SPRT-20270830@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270830T215900
+DTEND;TZID=America/New_York:20270830T235900
+SUMMARY:Amplified tide near Southport (Fairfield) (46% chance of flooding)
+DESCRIPTION:Predicted high tide 8.23 ft MLLW at 10:59 PM at NOAA tide sta
+ tion Southport (Fairfield) (8467726). Predicted only: no water level sen
+ sor here\, so the chance comes from the NOAA gauge at Bridgeport. Check 
+ the National Weather Service water level forecast for Bridgeport before 
+ you go: https://water.noaa.gov/gauges/brhc3 . Map flooding with the Sea 
+ Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ct-SPRT-20270831@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270831T102800
+DTEND;TZID=America/New_York:20270831T122800
+SUMMARY:King tide near Southport (Fairfield) (56% chance of flooding)
+DESCRIPTION:Predicted high tide 8.34 ft MLLW at 11:28 AM at NOAA tide sta
+ tion Southport (Fairfield) (8467726). Predicted only: no water level sen
+ sor here\, so the chance comes from the NOAA gauge at Bridgeport. Check 
+ the National Weather Service water level forecast for Bridgeport before 
+ you go: https://water.noaa.gov/gauges/brhc3 . Map flooding with the Sea 
+ Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ct-SPRT-20270901@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270901T111800
+DTEND;TZID=America/New_York:20270901T131800
+SUMMARY:King tide near Southport (Fairfield) (77% chance of flooding)
+DESCRIPTION:Predicted high tide 8.63 ft MLLW at 12:18 PM at NOAA tide sta
+ tion Southport (Fairfield) (8467726). Predicted only: no water level sen
+ sor here\, so the chance comes from the NOAA gauge at Bridgeport. Check 
+ the National Weather Service water level forecast for Bridgeport before 
+ you go: https://water.noaa.gov/gauges/brhc3 . Map flooding with the Sea 
+ Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ct-SPRT-20270902@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270902T120800
+DTEND;TZID=America/New_York:20270902T140800
+SUMMARY:King tide near Southport (Fairfield) (83% chance of flooding)
+DESCRIPTION:Predicted high tide 8.73 ft MLLW at 1:08 PM at NOAA tide stat
+ ion Southport (Fairfield) (8467726). Predicted only: no water level sens
+ or here\, so the chance comes from the NOAA gauge at Bridgeport. Check t
+ he National Weather Service water level forecast for Bridgeport before y
+ ou go: https://water.noaa.gov/gauges/brhc3 . Map flooding with the Sea L
+ evel Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ct-SPRT-20270903@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270903T125600
+DTEND;TZID=America/New_York:20270903T145600
+SUMMARY:King tide near Southport (Fairfield) (77% chance of flooding)
+DESCRIPTION:Predicted high tide 8.63 ft MLLW at 1:56 PM at NOAA tide stat
+ ion Southport (Fairfield) (8467726). Predicted only: no water level sens
+ or here\, so the chance comes from the NOAA gauge at Bridgeport. Check t
+ he National Weather Service water level forecast for Bridgeport before y
+ ou go: https://water.noaa.gov/gauges/brhc3 . Map flooding with the Sea L
+ evel Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ct-SPRT-20270904@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270904T134400
+DTEND;TZID=America/New_York:20270904T154400
+SUMMARY:King tide near Southport (Fairfield) (56% chance of flooding)
+DESCRIPTION:Predicted high tide 8.34 ft MLLW at 2:44 PM at NOAA tide stat
+ ion Southport (Fairfield) (8467726). Predicted only: no water level sens
+ or here\, so the chance comes from the NOAA gauge at Bridgeport. Check t
+ he National Weather Service water level forecast for Bridgeport before y
+ ou go: https://water.noaa.gov/gauges/brhc3 . Map flooding with the Sea L
+ evel Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ct-SPRT-20270928@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270928T091500
+DTEND;TZID=America/New_York:20270928T111500
+SUMMARY:Amplified tide near Southport (Fairfield) (39% chance of flooding)
+DESCRIPTION:Predicted high tide 8.15 ft MLLW at 10:15 AM at NOAA tide sta
+ tion Southport (Fairfield) (8467726). Predicted only: no water level sen
+ sor here\, so the chance comes from the NOAA gauge at Bridgeport. Check 
+ the National Weather Service water level forecast for Bridgeport before 
+ you go: https://water.noaa.gov/gauges/brhc3 . Map flooding with the Sea 
+ Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ct-SPRT-20270929@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270929T100500
+DTEND;TZID=America/New_York:20270929T120500
+SUMMARY:King tide near Southport (Fairfield) (67% chance of flooding)
+DESCRIPTION:Predicted high tide 8.49 ft MLLW at 11:05 AM at NOAA tide sta
+ tion Southport (Fairfield) (8467726). Predicted only: no water level sen
+ sor here\, so the chance comes from the NOAA gauge at Bridgeport. Check 
+ the National Weather Service water level forecast for Bridgeport before 
+ you go: https://water.noaa.gov/gauges/brhc3 . Map flooding with the Sea 
+ Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ct-SPRT-20270930@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270930T105300
+DTEND;TZID=America/New_York:20270930T125300
+SUMMARY:King tide near Southport (Fairfield) (78% chance of flooding)
+DESCRIPTION:Predicted high tide 8.66 ft MLLW at 11:53 AM at NOAA tide sta
+ tion Southport (Fairfield) (8467726). Predicted only: no water level sen
+ sor here\, so the chance comes from the NOAA gauge at Bridgeport. Check 
+ the National Weather Service water level forecast for Bridgeport before 
+ you go: https://water.noaa.gov/gauges/brhc3 . Map flooding with the Sea 
+ Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ct-SPRT-20271001@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271001T114100
+DTEND;TZID=America/New_York:20271001T134100
+SUMMARY:King tide near Southport (Fairfield) (78% chance of flooding)
+DESCRIPTION:Predicted high tide 8.64 ft MLLW at 12:41 PM at NOAA tide sta
+ tion Southport (Fairfield) (8467726). Predicted only: no water level sen
+ sor here\, so the chance comes from the NOAA gauge at Bridgeport. Check 
+ the National Weather Service water level forecast for Bridgeport before 
+ you go: https://water.noaa.gov/gauges/brhc3 . Map flooding with the Sea 
+ Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ct-SPRT-20271002@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271002T122800
+DTEND;TZID=America/New_York:20271002T142800
+SUMMARY:King tide near Southport (Fairfield) (65% chance of flooding)
+DESCRIPTION:Predicted high tide 8.45 ft MLLW at 1:28 PM at NOAA tide stat
+ ion Southport (Fairfield) (8467726). Predicted only: no water level sens
+ or here\, so the chance comes from the NOAA gauge at Bridgeport. Check t
+ he National Weather Service water level forecast for Bridgeport before y
+ ou go: https://water.noaa.gov/gauges/brhc3 . Map flooding with the Sea L
+ evel Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ct-SPRT-20271003@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271003T131400
+DTEND;TZID=America/New_York:20271003T151400
+SUMMARY:Amplified tide near Southport (Fairfield) (36% chance of flooding)
+DESCRIPTION:Predicted high tide 8.12 ft MLLW at 2:14 PM at NOAA tide stat
+ ion Southport (Fairfield) (8467726). Predicted only: no water level sens
+ or here\, so the chance comes from the NOAA gauge at Bridgeport. Check t
+ he National Weather Service water level forecast for Bridgeport before y
+ ou go: https://water.noaa.gov/gauges/brhc3 . Map flooding with the Sea L
+ evel Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ct-SPRT-20271027@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271027T085300
+DTEND;TZID=America/New_York:20271027T105300
+SUMMARY:Amplified tide near Southport (Fairfield) (38% chance of flooding)
+DESCRIPTION:Predicted high tide 8.13 ft MLLW at 9:53 AM at NOAA tide stat
+ ion Southport (Fairfield) (8467726). Predicted only: no water level sens
+ or here\, so the chance comes from the NOAA gauge at Bridgeport. Check t
+ he National Weather Service water level forecast for Bridgeport before y
+ ou go: https://water.noaa.gov/gauges/brhc3 . Map flooding with the Sea L
+ evel Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ct-SPRT-20271028@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271028T094200
+DTEND;TZID=America/New_York:20271028T114200
+SUMMARY:King tide near Southport (Fairfield) (54% chance of flooding)
+DESCRIPTION:Predicted high tide 8.32 ft MLLW at 10:42 AM at NOAA tide sta
+ tion Southport (Fairfield) (8467726). Predicted only: no water level sen
+ sor here\, so the chance comes from the NOAA gauge at Bridgeport. Check 
+ the National Weather Service water level forecast for Bridgeport before 
+ you go: https://water.noaa.gov/gauges/brhc3 . Map flooding with the Sea 
+ Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ct-SPRT-20271029@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271029T102900
+DTEND;TZID=America/New_York:20271029T122900
+SUMMARY:King tide near Southport (Fairfield) (58% chance of flooding)
+DESCRIPTION:Predicted high tide 8.37 ft MLLW at 11:29 AM at NOAA tide sta
+ tion Southport (Fairfield) (8467726). Predicted only: no water level sen
+ sor here\, so the chance comes from the NOAA gauge at Bridgeport. Check 
+ the National Weather Service water level forecast for Bridgeport before 
+ you go: https://water.noaa.gov/gauges/brhc3 . Map flooding with the Sea 
+ Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ct-SPRT-20271030@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271030T111500
+DTEND;TZID=America/New_York:20271030T131500
+SUMMARY:Amplified tide near Southport (Fairfield) (49% chance of flooding)
+DESCRIPTION:Predicted high tide 8.28 ft MLLW at 12:15 PM at NOAA tide sta
+ tion Southport (Fairfield) (8467726). Predicted only: no water level sen
+ sor here\, so the chance comes from the NOAA gauge at Bridgeport. Check 
+ the National Weather Service water level forecast for Bridgeport before 
+ you go: https://water.noaa.gov/gauges/brhc3 . Map flooding with the Sea 
+ Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ct-SPRT-20271031@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271031T120100
+DTEND;TZID=America/New_York:20271031T140100
+SUMMARY:Amplified tide near Southport (Fairfield) (32% chance of flooding)
+DESCRIPTION:Predicted high tide 8.07 ft MLLW at 1:01 PM at NOAA tide stat
+ ion Southport (Fairfield) (8467726). Predicted only: no water level sens
+ or here\, so the chance comes from the NOAA gauge at Bridgeport. Check t
+ he National Weather Service water level forecast for Bridgeport before y
+ ou go: https://water.noaa.gov/gauges/brhc3 . Map flooding with the Sea L
+ evel Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ct-SPRT-20271114@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271114T095000
+DTEND;TZID=America/New_York:20271114T115000
+SUMMARY:Highest tides of the month near Southport (Fairfield) (26% chance
+  of flooding)
+DESCRIPTION:Predicted high tide 7.96 ft MLLW at 10:50 AM at NOAA tide sta
+ tion Southport (Fairfield) (8467726). Predicted only: no water level sen
+ sor here\, so the chance comes from the NOAA gauge at Bridgeport. Check 
+ the National Weather Service water level forecast for Bridgeport before 
+ you go: https://water.noaa.gov/gauges/brhc3 . Map flooding with the Sea 
+ Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ct-SPRT-20271115@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271115T103600
+DTEND;TZID=America/New_York:20271115T123600
+SUMMARY:Amplified tide near Southport (Fairfield) (30% chance of flooding)
+DESCRIPTION:Predicted high tide 8.03 ft MLLW at 11:36 AM at NOAA tide sta
+ tion Southport (Fairfield) (8467726). Predicted only: no water level sen
+ sor here\, so the chance comes from the NOAA gauge at Bridgeport. Check 
+ the National Weather Service water level forecast for Bridgeport before 
+ you go: https://water.noaa.gov/gauges/brhc3 . Map flooding with the Sea 
+ Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ct-SPRT-20271116@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271116T112400
+DTEND;TZID=America/New_York:20271116T132400
+SUMMARY:Highest tides of the month near Southport (Fairfield) (28% chance
+  of flooding)
+DESCRIPTION:Predicted high tide 8.00 ft MLLW at 12:24 PM at NOAA tide sta
+ tion Southport (Fairfield) (8467726). Predicted only: no water level sen
+ sor here\, so the chance comes from the NOAA gauge at Bridgeport. Check 
+ the National Weather Service water level forecast for Bridgeport before 
+ you go: https://water.noaa.gov/gauges/brhc3 . Map flooding with the Sea 
+ Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ct-SPRT-20271213@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271213T092600
+DTEND;TZID=America/New_York:20271213T112600
+SUMMARY:Highest tides of the month near Southport (Fairfield) (24% chance
+  of flooding)
+DESCRIPTION:Predicted high tide 7.93 ft MLLW at 10:26 AM at NOAA tide sta
+ tion Southport (Fairfield) (8467726). Predicted only: no water level sen
+ sor here\, so the chance comes from the NOAA gauge at Bridgeport. Check 
+ the National Weather Service water level forecast for Bridgeport before 
+ you go: https://water.noaa.gov/gauges/brhc3 . Map flooding with the Sea 
+ Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ct-SPRT-20271214@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271214T101700
+DTEND;TZID=America/New_York:20271214T121700
+SUMMARY:Amplified tide near Southport (Fairfield) (31% chance of flooding)
+DESCRIPTION:Predicted high tide 8.04 ft MLLW at 11:17 AM at NOAA tide sta
+ tion Southport (Fairfield) (8467726). Predicted only: no water level sen
+ sor here\, so the chance comes from the NOAA gauge at Bridgeport. Check 
+ the National Weather Service water level forecast for Bridgeport before 
+ you go: https://water.noaa.gov/gauges/brhc3 . Map flooding with the Sea 
+ Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ct-SPRT-20271215@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271215T110800
+DTEND;TZID=America/New_York:20271215T130800
+SUMMARY:Amplified tide near Southport (Fairfield) (29% chance of flooding)
+DESCRIPTION:Predicted high tide 8.02 ft MLLW at 12:08 PM at NOAA tide sta
+ tion Southport (Fairfield) (8467726). Predicted only: no water level sen
+ sor here\, so the chance comes from the NOAA gauge at Bridgeport. Check 
+ the National Weather Service water level forecast for Bridgeport before 
+ you go: https://water.noaa.gov/gauges/brhc3 . Map flooding with the Sea 
+ Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

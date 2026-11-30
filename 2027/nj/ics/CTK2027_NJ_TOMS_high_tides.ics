@@ -1,0 +1,1046 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//VIMS CCRM//New Jersey Tidal Flooding Calendar 2027//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:2027 high tides (NJ) - Toms River
+X-WR-TIMEZONE:America/New_York
+REFRESH-INTERVAL;VALUE=DURATION:P7D
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:ctk2027-nj-TOMS-20270121@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270121T092300
+DTEND;TZID=America/New_York:20270121T112300
+SUMMARY:Highest tides of the month near Toms River (2% chance of flooding)
+DESCRIPTION:Predicted high tide 0.78 ft MLLW at 10:23 AM at NOAA tide sta
+ tion Toms River (8533051). Predicted only: no water level sensor here\, 
+ so the chance comes from the NOAA gauge at Newbold (Delaware River\, Tre
+ nton area). Check the National Weather Service water level forecast for 
+ Newbold (Delaware River\, Trenton area) before you go: https://water.noa
+ a.gov/gauges/nblp1 . Map flooding with the Sea Level Rise app for Catch 
+ the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-TOMS-20270122@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270122T101100
+DTEND;TZID=America/New_York:20270122T121100
+SUMMARY:Highest tides of the month near Toms River (2% chance of flooding)
+DESCRIPTION:Predicted high tide 0.79 ft MLLW at 11:11 AM at NOAA tide sta
+ tion Toms River (8533051). Predicted only: no water level sensor here\, 
+ so the chance comes from the NOAA gauge at Newbold (Delaware River\, Tre
+ nton area). Check the National Weather Service water level forecast for 
+ Newbold (Delaware River\, Trenton area) before you go: https://water.noa
+ a.gov/gauges/nblp1 . Map flooding with the Sea Level Rise app for Catch 
+ the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-TOMS-20270123@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270123T105700
+DTEND;TZID=America/New_York:20270123T125700
+SUMMARY:Highest tides of the month near Toms River (2% chance of flooding)
+DESCRIPTION:Predicted high tide 0.78 ft MLLW at 11:57 AM at NOAA tide sta
+ tion Toms River (8533051). Predicted only: no water level sensor here\, 
+ so the chance comes from the NOAA gauge at Newbold (Delaware River\, Tre
+ nton area). Check the National Weather Service water level forecast for 
+ Newbold (Delaware River\, Trenton area) before you go: https://water.noa
+ a.gov/gauges/nblp1 . Map flooding with the Sea Level Rise app for Catch 
+ the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-TOMS-20270219@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270219T090300
+DTEND;TZID=America/New_York:20270219T110300
+SUMMARY:Highest tides of the month near Toms River (2% chance of flooding)
+DESCRIPTION:Predicted high tide 0.78 ft MLLW at 10:03 AM at NOAA tide sta
+ tion Toms River (8533051). Predicted only: no water level sensor here\, 
+ so the chance comes from the NOAA gauge at Newbold (Delaware River\, Tre
+ nton area). Check the National Weather Service water level forecast for 
+ Newbold (Delaware River\, Trenton area) before you go: https://water.noa
+ a.gov/gauges/nblp1 . Map flooding with the Sea Level Rise app for Catch 
+ the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-TOMS-20270220@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270220T094800
+DTEND;TZID=America/New_York:20270220T114800
+SUMMARY:Highest tides of the month near Toms River (2% chance of flooding)
+DESCRIPTION:Predicted high tide 0.79 ft MLLW at 10:48 AM at NOAA tide sta
+ tion Toms River (8533051). Predicted only: no water level sensor here\, 
+ so the chance comes from the NOAA gauge at Newbold (Delaware River\, Tre
+ nton area). Check the National Weather Service water level forecast for 
+ Newbold (Delaware River\, Trenton area) before you go: https://water.noa
+ a.gov/gauges/nblp1 . Map flooding with the Sea Level Rise app for Catch 
+ the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-TOMS-20270221@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270221T103000
+DTEND;TZID=America/New_York:20270221T123000
+SUMMARY:Highest tides of the month near Toms River (2% chance of flooding)
+DESCRIPTION:Predicted high tide 0.78 ft MLLW at 11:30 AM at NOAA tide sta
+ tion Toms River (8533051). Predicted only: no water level sensor here\, 
+ so the chance comes from the NOAA gauge at Newbold (Delaware River\, Tre
+ nton area). Check the National Weather Service water level forecast for 
+ Newbold (Delaware River\, Trenton area) before you go: https://water.noa
+ a.gov/gauges/nblp1 . Map flooding with the Sea Level Rise app for Catch 
+ the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-TOMS-20270319@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270319T084100
+DTEND;TZID=America/New_York:20270319T104100
+SUMMARY:Highest tides of the month near Toms River (3% chance of flooding)
+DESCRIPTION:Predicted high tide 0.83 ft MLLW at 9:41 AM at NOAA tide stat
+ ion Toms River (8533051). Predicted only: no water level sensor here\, s
+ o the chance comes from the NOAA gauge at Newbold (Delaware River\, Tren
+ ton area). Check the National Weather Service water level forecast for N
+ ewbold (Delaware River\, Trenton area) before you go: https://water.noaa
+ .gov/gauges/nblp1 . Map flooding with the Sea Level Rise app for Catch t
+ he King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-TOMS-20270320@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270320T093400
+DTEND;TZID=America/New_York:20270320T113400
+SUMMARY:Highest tides of the month near Toms River (3% chance of flooding)
+DESCRIPTION:Predicted high tide 0.84 ft MLLW at 10:34 AM at NOAA tide sta
+ tion Toms River (8533051). Predicted only: no water level sensor here\, 
+ so the chance comes from the NOAA gauge at Newbold (Delaware River\, Tre
+ nton area). Check the National Weather Service water level forecast for 
+ Newbold (Delaware River\, Trenton area) before you go: https://water.noa
+ a.gov/gauges/nblp1 . Map flooding with the Sea Level Rise app for Catch 
+ the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-TOMS-20270321@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270321T101900
+DTEND;TZID=America/New_York:20270321T121900
+SUMMARY:Highest tides of the month near Toms River (3% chance of flooding)
+DESCRIPTION:Predicted high tide 0.83 ft MLLW at 11:19 AM at NOAA tide sta
+ tion Toms River (8533051). Predicted only: no water level sensor here\, 
+ so the chance comes from the NOAA gauge at Newbold (Delaware River\, Tre
+ nton area). Check the National Weather Service water level forecast for 
+ Newbold (Delaware River\, Trenton area) before you go: https://water.noa
+ a.gov/gauges/nblp1 . Map flooding with the Sea Level Rise app for Catch 
+ the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-TOMS-20270421@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270420T231000
+DTEND;TZID=America/New_York:20270421T011000
+SUMMARY:Highest tides of the month near Toms River (6% chance of flooding)
+DESCRIPTION:Predicted high tide 0.96 ft MLLW at 12:10 AM at NOAA tide sta
+ tion Toms River (8533051). Predicted only: no water level sensor here\, 
+ so the chance comes from the NOAA gauge at Newbold (Delaware River\, Tre
+ nton area). Check the National Weather Service water level forecast for 
+ Newbold (Delaware River\, Trenton area) before you go: https://water.noa
+ a.gov/gauges/nblp1 . Map flooding with the Sea Level Rise app for Catch 
+ the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-TOMS-20270422@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270421T235400
+DTEND;TZID=America/New_York:20270422T015400
+SUMMARY:Highest tides of the month near Toms River (6% chance of flooding)
+DESCRIPTION:Predicted high tide 0.97 ft MLLW at 12:54 AM at NOAA tide sta
+ tion Toms River (8533051). Predicted only: no water level sensor here\, 
+ so the chance comes from the NOAA gauge at Newbold (Delaware River\, Tre
+ nton area). Check the National Weather Service water level forecast for 
+ Newbold (Delaware River\, Trenton area) before you go: https://water.noa
+ a.gov/gauges/nblp1 . Map flooding with the Sea Level Rise app for Catch 
+ the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-TOMS-20270423@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270423T004100
+DTEND;TZID=America/New_York:20270423T024100
+SUMMARY:Highest tides of the month near Toms River (6% chance of flooding)
+DESCRIPTION:Predicted high tide 0.97 ft MLLW at 1:41 AM at NOAA tide stat
+ ion Toms River (8533051). Predicted only: no water level sensor here\, s
+ o the chance comes from the NOAA gauge at Newbold (Delaware River\, Tren
+ ton area). Check the National Weather Service water level forecast for N
+ ewbold (Delaware River\, Trenton area) before you go: https://water.noaa
+ .gov/gauges/nblp1 . Map flooding with the Sea Level Rise app for Catch t
+ he King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-TOMS-20270508@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270508T003000
+DTEND;TZID=America/New_York:20270508T023000
+SUMMARY:Highest tides of the month near Toms River (10% chance of flooding)
+DESCRIPTION:Predicted high tide 1.07 ft MLLW at 1:30 AM at NOAA tide stat
+ ion Toms River (8533051). Predicted only: no water level sensor here\, s
+ o the chance comes from the NOAA gauge at Newbold (Delaware River\, Tren
+ ton area). Check the National Weather Service water level forecast for N
+ ewbold (Delaware River\, Trenton area) before you go: https://water.noaa
+ .gov/gauges/nblp1 . Map flooding with the Sea Level Rise app for Catch t
+ he King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-TOMS-20270509@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270509T012400
+DTEND;TZID=America/New_York:20270509T032400
+SUMMARY:Highest tides of the month near Toms River (11% chance of flooding)
+DESCRIPTION:Predicted high tide 1.08 ft MLLW at 2:24 AM at NOAA tide stat
+ ion Toms River (8533051). Predicted only: no water level sensor here\, s
+ o the chance comes from the NOAA gauge at Newbold (Delaware River\, Tren
+ ton area). Check the National Weather Service water level forecast for N
+ ewbold (Delaware River\, Trenton area) before you go: https://water.noaa
+ .gov/gauges/nblp1 . Map flooding with the Sea Level Rise app for Catch t
+ he King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-TOMS-20270510@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270510T021900
+DTEND;TZID=America/New_York:20270510T041900
+SUMMARY:Highest tides of the month near Toms River (11% chance of flooding)
+DESCRIPTION:Predicted high tide 1.07 ft MLLW at 3:19 AM at NOAA tide stat
+ ion Toms River (8533051). Predicted only: no water level sensor here\, s
+ o the chance comes from the NOAA gauge at Newbold (Delaware River\, Tren
+ ton area). Check the National Weather Service water level forecast for N
+ ewbold (Delaware River\, Trenton area) before you go: https://water.noaa
+ .gov/gauges/nblp1 . Map flooding with the Sea Level Rise app for Catch t
+ he King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-TOMS-20270605@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270604T232200
+DTEND;TZID=America/New_York:20270605T012200
+SUMMARY:Highest tides of the month near Toms River (16% chance of flooding)
+DESCRIPTION:Predicted high tide 1.12 ft MLLW at 12:22 AM at NOAA tide sta
+ tion Toms River (8533051). Predicted only: no water level sensor here\, 
+ so the chance comes from the NOAA gauge at Newbold (Delaware River\, Tre
+ nton area). Check the National Weather Service water level forecast for 
+ Newbold (Delaware River\, Trenton area) before you go: https://water.noa
+ a.gov/gauges/nblp1 . Map flooding with the Sea Level Rise app for Catch 
+ the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-TOMS-20270606@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270606T001200
+DTEND;TZID=America/New_York:20270606T021200
+SUMMARY:Highest tides of the month near Toms River (18% chance of flooding)
+DESCRIPTION:Predicted high tide 1.14 ft MLLW at 1:12 AM at NOAA tide stat
+ ion Toms River (8533051). Predicted only: no water level sensor here\, s
+ o the chance comes from the NOAA gauge at Newbold (Delaware River\, Tren
+ ton area). Check the National Weather Service water level forecast for N
+ ewbold (Delaware River\, Trenton area) before you go: https://water.noaa
+ .gov/gauges/nblp1 . Map flooding with the Sea Level Rise app for Catch t
+ he King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-TOMS-20270607@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270607T010600
+DTEND;TZID=America/New_York:20270607T030600
+SUMMARY:Highest tides of the month near Toms River (18% chance of flooding)
+DESCRIPTION:Predicted high tide 1.13 ft MLLW at 2:06 AM at NOAA tide stat
+ ion Toms River (8533051). Predicted only: no water level sensor here\, s
+ o the chance comes from the NOAA gauge at Newbold (Delaware River\, Tren
+ ton area). Check the National Weather Service water level forecast for N
+ ewbold (Delaware River\, Trenton area) before you go: https://water.noaa
+ .gov/gauges/nblp1 . Map flooding with the Sea Level Rise app for Catch t
+ he King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-TOMS-20270704@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270703T230500
+DTEND;TZID=America/New_York:20270704T010500
+SUMMARY:Amplified tide near Toms River (29% chance of flooding)
+DESCRIPTION:Predicted high tide 1.17 ft MLLW at 12:05 AM at NOAA tide sta
+ tion Toms River (8533051). Predicted only: no water level sensor here\, 
+ so the chance comes from the NOAA gauge at Newbold (Delaware River\, Tre
+ nton area). Check the National Weather Service water level forecast for 
+ Newbold (Delaware River\, Trenton area) before you go: https://water.noa
+ a.gov/gauges/nblp1 . Map flooding with the Sea Level Rise app for Catch 
+ the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-TOMS-20270705@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270704T235300
+DTEND;TZID=America/New_York:20270705T015300
+SUMMARY:Amplified tide near Toms River (32% chance of flooding)
+DESCRIPTION:Predicted high tide 1.18 ft MLLW at 12:53 AM at NOAA tide sta
+ tion Toms River (8533051). Predicted only: no water level sensor here\, 
+ so the chance comes from the NOAA gauge at Newbold (Delaware River\, Tre
+ nton area). Check the National Weather Service water level forecast for 
+ Newbold (Delaware River\, Trenton area) before you go: https://water.noa
+ a.gov/gauges/nblp1 . Map flooding with the Sea Level Rise app for Catch 
+ the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-TOMS-20270706@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270706T004400
+DTEND;TZID=America/New_York:20270706T024400
+SUMMARY:Amplified tide near Toms River (28% chance of flooding)
+DESCRIPTION:Predicted high tide 1.17 ft MLLW at 1:44 AM at NOAA tide stat
+ ion Toms River (8533051). Predicted only: no water level sensor here\, s
+ o the chance comes from the NOAA gauge at Newbold (Delaware River\, Tren
+ ton area). Check the National Weather Service water level forecast for N
+ ewbold (Delaware River\, Trenton area) before you go: https://water.noaa
+ .gov/gauges/nblp1 . Map flooding with the Sea Level Rise app for Catch t
+ he King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-TOMS-20270731@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270731T215600
+DTEND;TZID=America/New_York:20270731T235600
+SUMMARY:Amplified tide near Toms River (36% chance of flooding)
+DESCRIPTION:Predicted high tide 1.19 ft MLLW at 10:56 PM at NOAA tide sta
+ tion Toms River (8533051). Predicted only: no water level sensor here\, 
+ so the chance comes from the NOAA gauge at Newbold (Delaware River\, Tre
+ nton area). Check the National Weather Service water level forecast for 
+ Newbold (Delaware River\, Trenton area) before you go: https://water.noa
+ a.gov/gauges/nblp1 . Map flooding with the Sea Level Rise app for Catch 
+ the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-TOMS-20270801@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270801T224500
+DTEND;TZID=America/New_York:20270802T004500
+SUMMARY:King tide near Toms River (48% chance of flooding)
+DESCRIPTION:Predicted high tide 1.23 ft MLLW at 11:45 PM at NOAA tide sta
+ tion Toms River (8533051). Predicted only: no water level sensor here\, 
+ so the chance comes from the NOAA gauge at Newbold (Delaware River\, Tre
+ nton area). Check the National Weather Service water level forecast for 
+ Newbold (Delaware River\, Trenton area) before you go: https://water.noa
+ a.gov/gauges/nblp1 . Map flooding with the Sea Level Rise app for Catch 
+ the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-TOMS-20270803@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270802T233100
+DTEND;TZID=America/New_York:20270803T013100
+SUMMARY:King tide near Toms River (49% chance of flooding)
+DESCRIPTION:Predicted high tide 1.23 ft MLLW at 12:31 AM at NOAA tide sta
+ tion Toms River (8533051). Predicted only: no water level sensor here\, 
+ so the chance comes from the NOAA gauge at Newbold (Delaware River\, Tre
+ nton area). Check the National Weather Service water level forecast for 
+ Newbold (Delaware River\, Trenton area) before you go: https://water.noa
+ a.gov/gauges/nblp1 . Map flooding with the Sea Level Rise app for Catch 
+ the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-TOMS-20270804@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270804T001700
+DTEND;TZID=America/New_York:20270804T021700
+SUMMARY:King tide near Toms River (39% chance of flooding)
+DESCRIPTION:Predicted high tide 1.20 ft MLLW at 1:17 AM at NOAA tide stat
+ ion Toms River (8533051). Predicted only: no water level sensor here\, s
+ o the chance comes from the NOAA gauge at Newbold (Delaware River\, Tren
+ ton area). Check the National Weather Service water level forecast for N
+ ewbold (Delaware River\, Trenton area) before you go: https://water.noaa
+ .gov/gauges/nblp1 . Map flooding with the Sea Level Rise app for Catch t
+ he King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-TOMS-20270805@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270805T010600
+DTEND;TZID=America/New_York:20270805T030600
+SUMMARY:Amplified tide near Toms River (27% chance of flooding)
+DESCRIPTION:Predicted high tide 1.16 ft MLLW at 2:06 AM at NOAA tide stat
+ ion Toms River (8533051). Predicted only: no water level sensor here\, s
+ o the chance comes from the NOAA gauge at Newbold (Delaware River\, Tren
+ ton area). Check the National Weather Service water level forecast for N
+ ewbold (Delaware River\, Trenton area) before you go: https://water.noaa
+ .gov/gauges/nblp1 . Map flooding with the Sea Level Rise app for Catch t
+ he King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-TOMS-20270827@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270827T193800
+DTEND;TZID=America/New_York:20270827T213800
+SUMMARY:Amplified tide near Toms River (33% chance of flooding)
+DESCRIPTION:Predicted high tide 1.19 ft MLLW at 8:38 PM at NOAA tide stat
+ ion Toms River (8533051). Predicted only: no water level sensor here\, s
+ o the chance comes from the NOAA gauge at Newbold (Delaware River\, Tren
+ ton area). Check the National Weather Service water level forecast for N
+ ewbold (Delaware River\, Trenton area) before you go: https://water.noaa
+ .gov/gauges/nblp1 . Map flooding with the Sea Level Rise app for Catch t
+ he King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-TOMS-20270828@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270828T203600
+DTEND;TZID=America/New_York:20270828T223600
+SUMMARY:King tide near Toms River (47% chance of flooding)
+DESCRIPTION:Predicted high tide 1.22 ft MLLW at 9:36 PM at NOAA tide stat
+ ion Toms River (8533051). Predicted only: no water level sensor here\, s
+ o the chance comes from the NOAA gauge at Newbold (Delaware River\, Tren
+ ton area). Check the National Weather Service water level forecast for N
+ ewbold (Delaware River\, Trenton area) before you go: https://water.noaa
+ .gov/gauges/nblp1 . Map flooding with the Sea Level Rise app for Catch t
+ he King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-TOMS-20270829@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270829T213200
+DTEND;TZID=America/New_York:20270829T233200
+SUMMARY:King tide near Toms River (59% chance of flooding)
+DESCRIPTION:Predicted high tide 1.25 ft MLLW at 10:32 PM at NOAA tide sta
+ tion Toms River (8533051). Predicted only: no water level sensor here\, 
+ so the chance comes from the NOAA gauge at Newbold (Delaware River\, Tre
+ nton area). Check the National Weather Service water level forecast for 
+ Newbold (Delaware River\, Trenton area) before you go: https://water.noa
+ a.gov/gauges/nblp1 . Map flooding with the Sea Level Rise app for Catch 
+ the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-TOMS-20270830@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270830T222000
+DTEND;TZID=America/New_York:20270831T002000
+SUMMARY:King tide near Toms River (66% chance of flooding)
+DESCRIPTION:Predicted high tide 1.26 ft MLLW at 11:20 PM at NOAA tide sta
+ tion Toms River (8533051). Predicted only: no water level sensor here\, 
+ so the chance comes from the NOAA gauge at Newbold (Delaware River\, Tre
+ nton area). Check the National Weather Service water level forecast for 
+ Newbold (Delaware River\, Trenton area) before you go: https://water.noa
+ a.gov/gauges/nblp1 . Map flooding with the Sea Level Rise app for Catch 
+ the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-TOMS-20270901@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270901T111400
+DTEND;TZID=America/New_York:20270901T131400
+SUMMARY:King tide near Toms River (59% chance of flooding)
+DESCRIPTION:Predicted high tide 1.13 ft MLLW at 12:14 PM at NOAA tide sta
+ tion Toms River (8533051). Predicted only: no water level sensor here\, 
+ so the chance comes from the NOAA gauge at Newbold (Delaware River\, Tre
+ nton area). Check the National Weather Service water level forecast for 
+ Newbold (Delaware River\, Trenton area) before you go: https://water.noa
+ a.gov/gauges/nblp1 . Map flooding with the Sea Level Rise app for Catch 
+ the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-TOMS-20270902@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270902T120600
+DTEND;TZID=America/New_York:20270902T140600
+SUMMARY:King tide near Toms River (44% chance of flooding)
+DESCRIPTION:Predicted high tide 1.16 ft MLLW at 1:06 PM at NOAA tide stat
+ ion Toms River (8533051). Predicted only: no water level sensor here\, s
+ o the chance comes from the NOAA gauge at Newbold (Delaware River\, Tren
+ ton area). Check the National Weather Service water level forecast for N
+ ewbold (Delaware River\, Trenton area) before you go: https://water.noaa
+ .gov/gauges/nblp1 . Map flooding with the Sea Level Rise app for Catch t
+ he King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-TOMS-20270903@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270903T130200
+DTEND;TZID=America/New_York:20270903T150200
+SUMMARY:Amplified tide near Toms River (30% chance of flooding)
+DESCRIPTION:Predicted high tide 1.17 ft MLLW at 2:02 PM at NOAA tide stat
+ ion Toms River (8533051). Predicted only: no water level sensor here\, s
+ o the chance comes from the NOAA gauge at Newbold (Delaware River\, Tren
+ ton area). Check the National Weather Service water level forecast for N
+ ewbold (Delaware River\, Trenton area) before you go: https://water.noaa
+ .gov/gauges/nblp1 . Map flooding with the Sea Level Rise app for Catch t
+ he King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-TOMS-20270904@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270904T140100
+DTEND;TZID=America/New_York:20270904T160100
+SUMMARY:Amplified tide near Toms River (31% chance of flooding)
+DESCRIPTION:Predicted high tide 1.17 ft MLLW at 3:01 PM at NOAA tide stat
+ ion Toms River (8533051). Predicted only: no water level sensor here\, s
+ o the chance comes from the NOAA gauge at Newbold (Delaware River\, Tren
+ ton area). Check the National Weather Service water level forecast for N
+ ewbold (Delaware River\, Trenton area) before you go: https://water.noaa
+ .gov/gauges/nblp1 . Map flooding with the Sea Level Rise app for Catch t
+ he King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-TOMS-20270905@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270905T145400
+DTEND;TZID=America/New_York:20270905T165400
+SUMMARY:Amplified tide near Toms River (27% chance of flooding)
+DESCRIPTION:Predicted high tide 1.16 ft MLLW at 3:54 PM at NOAA tide stat
+ ion Toms River (8533051). Predicted only: no water level sensor here\, s
+ o the chance comes from the NOAA gauge at Newbold (Delaware River\, Tren
+ ton area). Check the National Weather Service water level forecast for N
+ ewbold (Delaware River\, Trenton area) before you go: https://water.noaa
+ .gov/gauges/nblp1 . Map flooding with the Sea Level Rise app for Catch t
+ he King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-TOMS-20270914@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270914T095400
+DTEND;TZID=America/New_York:20270914T115400
+SUMMARY:Amplified tide near Toms River (23% chance of flooding)
+DESCRIPTION:Predicted high tide 1.04 ft MLLW at 10:54 AM at NOAA tide sta
+ tion Toms River (8533051). Predicted only: no water level sensor here\, 
+ so the chance comes from the NOAA gauge at Newbold (Delaware River\, Tre
+ nton area). Check the National Weather Service water level forecast for 
+ Newbold (Delaware River\, Trenton area) before you go: https://water.noa
+ a.gov/gauges/nblp1 . Map flooding with the Sea Level Rise app for Catch 
+ the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-TOMS-20270919@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270919T134100
+DTEND;TZID=America/New_York:20270919T154100
+SUMMARY:Amplified tide near Toms River (24% chance of flooding)
+DESCRIPTION:Predicted high tide 1.16 ft MLLW at 2:41 PM at NOAA tide stat
+ ion Toms River (8533051). Predicted only: no water level sensor here\, s
+ o the chance comes from the NOAA gauge at Newbold (Delaware River\, Tren
+ ton area). Check the National Weather Service water level forecast for N
+ ewbold (Delaware River\, Trenton area) before you go: https://water.noaa
+ .gov/gauges/nblp1 . Map flooding with the Sea Level Rise app for Catch t
+ he King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-TOMS-20270920@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270920T143100
+DTEND;TZID=America/New_York:20270920T163100
+SUMMARY:Amplified tide near Toms River (30% chance of flooding)
+DESCRIPTION:Predicted high tide 1.17 ft MLLW at 3:31 PM at NOAA tide stat
+ ion Toms River (8533051). Predicted only: no water level sensor here\, s
+ o the chance comes from the NOAA gauge at Newbold (Delaware River\, Tren
+ ton area). Check the National Weather Service water level forecast for N
+ ewbold (Delaware River\, Trenton area) before you go: https://water.noaa
+ .gov/gauges/nblp1 . Map flooding with the Sea Level Rise app for Catch t
+ he King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-TOMS-20270921@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270921T152100
+DTEND;TZID=America/New_York:20270921T172100
+SUMMARY:Amplified tide near Toms River (32% chance of flooding)
+DESCRIPTION:Predicted high tide 1.18 ft MLLW at 4:21 PM at NOAA tide stat
+ ion Toms River (8533051). Predicted only: no water level sensor here\, s
+ o the chance comes from the NOAA gauge at Newbold (Delaware River\, Tren
+ ton area). Check the National Weather Service water level forecast for N
+ ewbold (Delaware River\, Trenton area) before you go: https://water.noaa
+ .gov/gauges/nblp1 . Map flooding with the Sea Level Rise app for Catch t
+ he King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-TOMS-20270922@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270922T161400
+DTEND;TZID=America/New_York:20270922T181400
+SUMMARY:Amplified tide near Toms River (33% chance of flooding)
+DESCRIPTION:Predicted high tide 1.18 ft MLLW at 5:14 PM at NOAA tide stat
+ ion Toms River (8533051). Predicted only: no water level sensor here\, s
+ o the chance comes from the NOAA gauge at Newbold (Delaware River\, Tren
+ ton area). Check the National Weather Service water level forecast for N
+ ewbold (Delaware River\, Trenton area) before you go: https://water.noaa
+ .gov/gauges/nblp1 . Map flooding with the Sea Level Rise app for Catch t
+ he King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-TOMS-20270923@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270923T171500
+DTEND;TZID=America/New_York:20270923T191500
+SUMMARY:Amplified tide near Toms River (33% chance of flooding)
+DESCRIPTION:Predicted high tide 1.19 ft MLLW at 6:15 PM at NOAA tide stat
+ ion Toms River (8533051). Predicted only: no water level sensor here\, s
+ o the chance comes from the NOAA gauge at Newbold (Delaware River\, Tren
+ ton area). Check the National Weather Service water level forecast for N
+ ewbold (Delaware River\, Trenton area) before you go: https://water.noaa
+ .gov/gauges/nblp1 . Map flooding with the Sea Level Rise app for Catch t
+ he King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-TOMS-20270924@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270924T181700
+DTEND;TZID=America/New_York:20270924T201700
+SUMMARY:King tide near Toms River (38% chance of flooding)
+DESCRIPTION:Predicted high tide 1.20 ft MLLW at 7:17 PM at NOAA tide stat
+ ion Toms River (8533051). Predicted only: no water level sensor here\, s
+ o the chance comes from the NOAA gauge at Newbold (Delaware River\, Tren
+ ton area). Check the National Weather Service water level forecast for N
+ ewbold (Delaware River\, Trenton area) before you go: https://water.noaa
+ .gov/gauges/nblp1 . Map flooding with the Sea Level Rise app for Catch t
+ he King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-TOMS-20270925@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270925T191400
+DTEND;TZID=America/New_York:20270925T211400
+SUMMARY:King tide near Toms River (43% chance of flooding)
+DESCRIPTION:Predicted high tide 1.22 ft MLLW at 8:14 PM at NOAA tide stat
+ ion Toms River (8533051). Predicted only: no water level sensor here\, s
+ o the chance comes from the NOAA gauge at Newbold (Delaware River\, Tren
+ ton area). Check the National Weather Service water level forecast for N
+ ewbold (Delaware River\, Trenton area) before you go: https://water.noaa
+ .gov/gauges/nblp1 . Map flooding with the Sea Level Rise app for Catch t
+ he King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-TOMS-20270926@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270926T200700
+DTEND;TZID=America/New_York:20270926T220700
+SUMMARY:King tide near Toms River (46% chance of flooding)
+DESCRIPTION:Predicted high tide 1.22 ft MLLW at 9:07 PM at NOAA tide stat
+ ion Toms River (8533051). Predicted only: no water level sensor here\, s
+ o the chance comes from the NOAA gauge at Newbold (Delaware River\, Tren
+ ton area). Check the National Weather Service water level forecast for N
+ ewbold (Delaware River\, Trenton area) before you go: https://water.noaa
+ .gov/gauges/nblp1 . Map flooding with the Sea Level Rise app for Catch t
+ he King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-TOMS-20270927@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270927T210000
+DTEND;TZID=America/New_York:20270927T230000
+SUMMARY:King tide near Toms River (46% chance of flooding)
+DESCRIPTION:Predicted high tide 1.22 ft MLLW at 10:00 PM at NOAA tide sta
+ tion Toms River (8533051). Predicted only: no water level sensor here\, 
+ so the chance comes from the NOAA gauge at Newbold (Delaware River\, Tre
+ nton area). Check the National Weather Service water level forecast for 
+ Newbold (Delaware River\, Trenton area) before you go: https://water.noa
+ a.gov/gauges/nblp1 . Map flooding with the Sea Level Rise app for Catch 
+ the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-TOMS-20270928@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270928T091500
+DTEND;TZID=America/New_York:20270928T111500
+SUMMARY:King tide near Toms River (41% chance of flooding)
+DESCRIPTION:Predicted high tide 1.11 ft MLLW at 10:15 AM at NOAA tide sta
+ tion Toms River (8533051). Predicted only: no water level sensor here\, 
+ so the chance comes from the NOAA gauge at Newbold (Delaware River\, Tre
+ nton area). Check the National Weather Service water level forecast for 
+ Newbold (Delaware River\, Trenton area) before you go: https://water.noa
+ a.gov/gauges/nblp1 . Map flooding with the Sea Level Rise app for Catch 
+ the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-TOMS-20270929@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270929T101100
+DTEND;TZID=America/New_York:20270929T121100
+SUMMARY:Amplified tide near Toms River (33% chance of flooding)
+DESCRIPTION:Predicted high tide 1.17 ft MLLW at 11:11 AM at NOAA tide sta
+ tion Toms River (8533051). Predicted only: no water level sensor here\, 
+ so the chance comes from the NOAA gauge at Newbold (Delaware River\, Tre
+ nton area). Check the National Weather Service water level forecast for 
+ Newbold (Delaware River\, Trenton area) before you go: https://water.noa
+ a.gov/gauges/nblp1 . Map flooding with the Sea Level Rise app for Catch 
+ the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-TOMS-20270930@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270930T110100
+DTEND;TZID=America/New_York:20270930T130100
+SUMMARY:King tide near Toms River (46% chance of flooding)
+DESCRIPTION:Predicted high tide 1.22 ft MLLW at 12:01 PM at NOAA tide sta
+ tion Toms River (8533051). Predicted only: no water level sensor here\, 
+ so the chance comes from the NOAA gauge at Newbold (Delaware River\, Tre
+ nton area). Check the National Weather Service water level forecast for 
+ Newbold (Delaware River\, Trenton area) before you go: https://water.noa
+ a.gov/gauges/nblp1 . Map flooding with the Sea Level Rise app for Catch 
+ the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-TOMS-20271001@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271001T115000
+DTEND;TZID=America/New_York:20271001T135000
+SUMMARY:King tide near Toms River (56% chance of flooding)
+DESCRIPTION:Predicted high tide 1.24 ft MLLW at 12:50 PM at NOAA tide sta
+ tion Toms River (8533051). Predicted only: no water level sensor here\, 
+ so the chance comes from the NOAA gauge at Newbold (Delaware River\, Tre
+ nton area). Check the National Weather Service water level forecast for 
+ Newbold (Delaware River\, Trenton area) before you go: https://water.noa
+ a.gov/gauges/nblp1 . Map flooding with the Sea Level Rise app for Catch 
+ the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-TOMS-20271002@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271002T124100
+DTEND;TZID=America/New_York:20271002T144100
+SUMMARY:King tide near Toms River (55% chance of flooding)
+DESCRIPTION:Predicted high tide 1.24 ft MLLW at 1:41 PM at NOAA tide stat
+ ion Toms River (8533051). Predicted only: no water level sensor here\, s
+ o the chance comes from the NOAA gauge at Newbold (Delaware River\, Tren
+ ton area). Check the National Weather Service water level forecast for N
+ ewbold (Delaware River\, Trenton area) before you go: https://water.noaa
+ .gov/gauges/nblp1 . Map flooding with the Sea Level Rise app for Catch t
+ he King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-TOMS-20271003@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271003T133600
+DTEND;TZID=America/New_York:20271003T153600
+SUMMARY:King tide near Toms River (46% chance of flooding)
+DESCRIPTION:Predicted high tide 1.22 ft MLLW at 2:36 PM at NOAA tide stat
+ ion Toms River (8533051). Predicted only: no water level sensor here\, s
+ o the chance comes from the NOAA gauge at Newbold (Delaware River\, Tren
+ ton area). Check the National Weather Service water level forecast for N
+ ewbold (Delaware River\, Trenton area) before you go: https://water.noaa
+ .gov/gauges/nblp1 . Map flooding with the Sea Level Rise app for Catch t
+ he King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-TOMS-20271004@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271004T142900
+DTEND;TZID=America/New_York:20271004T162900
+SUMMARY:Amplified tide near Toms River (37% chance of flooding)
+DESCRIPTION:Predicted high tide 1.20 ft MLLW at 3:29 PM at NOAA tide stat
+ ion Toms River (8533051). Predicted only: no water level sensor here\, s
+ o the chance comes from the NOAA gauge at Newbold (Delaware River\, Tren
+ ton area). Check the National Weather Service water level forecast for N
+ ewbold (Delaware River\, Trenton area) before you go: https://water.noaa
+ .gov/gauges/nblp1 . Map flooding with the Sea Level Rise app for Catch t
+ he King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-TOMS-20271005@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271005T151800
+DTEND;TZID=America/New_York:20271005T171800
+SUMMARY:Amplified tide near Toms River (27% chance of flooding)
+DESCRIPTION:Predicted high tide 1.16 ft MLLW at 4:18 PM at NOAA tide stat
+ ion Toms River (8533051). Predicted only: no water level sensor here\, s
+ o the chance comes from the NOAA gauge at Newbold (Delaware River\, Tren
+ ton area). Check the National Weather Service water level forecast for N
+ ewbold (Delaware River\, Trenton area) before you go: https://water.noaa
+ .gov/gauges/nblp1 . Map flooding with the Sea Level Rise app for Catch t
+ he King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-TOMS-20271016@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271016T114000
+DTEND;TZID=America/New_York:20271016T134000
+SUMMARY:Amplified tide near Toms River (27% chance of flooding)
+DESCRIPTION:Predicted high tide 1.16 ft MLLW at 12:40 PM at NOAA tide sta
+ tion Toms River (8533051). Predicted only: no water level sensor here\, 
+ so the chance comes from the NOAA gauge at Newbold (Delaware River\, Tre
+ nton area). Check the National Weather Service water level forecast for 
+ Newbold (Delaware River\, Trenton area) before you go: https://water.noa
+ a.gov/gauges/nblp1 . Map flooding with the Sea Level Rise app for Catch 
+ the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-TOMS-20271017@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271017T122600
+DTEND;TZID=America/New_York:20271017T142600
+SUMMARY:Amplified tide near Toms River (31% chance of flooding)
+DESCRIPTION:Predicted high tide 1.18 ft MLLW at 1:26 PM at NOAA tide stat
+ ion Toms River (8533051). Predicted only: no water level sensor here\, s
+ o the chance comes from the NOAA gauge at Newbold (Delaware River\, Tren
+ ton area). Check the National Weather Service water level forecast for N
+ ewbold (Delaware River\, Trenton area) before you go: https://water.noaa
+ .gov/gauges/nblp1 . Map flooding with the Sea Level Rise app for Catch t
+ he King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-TOMS-20271018@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271018T131800
+DTEND;TZID=America/New_York:20271018T151800
+SUMMARY:Amplified tide near Toms River (32% chance of flooding)
+DESCRIPTION:Predicted high tide 1.18 ft MLLW at 2:18 PM at NOAA tide stat
+ ion Toms River (8533051). Predicted only: no water level sensor here\, s
+ o the chance comes from the NOAA gauge at Newbold (Delaware River\, Tren
+ ton area). Check the National Weather Service water level forecast for N
+ ewbold (Delaware River\, Trenton area) before you go: https://water.noaa
+ .gov/gauges/nblp1 . Map flooding with the Sea Level Rise app for Catch t
+ he King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-TOMS-20271019@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271019T141100
+DTEND;TZID=America/New_York:20271019T161100
+SUMMARY:Amplified tide near Toms River (33% chance of flooding)
+DESCRIPTION:Predicted high tide 1.18 ft MLLW at 3:11 PM at NOAA tide stat
+ ion Toms River (8533051). Predicted only: no water level sensor here\, s
+ o the chance comes from the NOAA gauge at Newbold (Delaware River\, Tren
+ ton area). Check the National Weather Service water level forecast for N
+ ewbold (Delaware River\, Trenton area) before you go: https://water.noaa
+ .gov/gauges/nblp1 . Map flooding with the Sea Level Rise app for Catch t
+ he King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-TOMS-20271020@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271020T150200
+DTEND;TZID=America/New_York:20271020T170200
+SUMMARY:Amplified tide near Toms River (32% chance of flooding)
+DESCRIPTION:Predicted high tide 1.18 ft MLLW at 4:02 PM at NOAA tide stat
+ ion Toms River (8533051). Predicted only: no water level sensor here\, s
+ o the chance comes from the NOAA gauge at Newbold (Delaware River\, Tren
+ ton area). Check the National Weather Service water level forecast for N
+ ewbold (Delaware River\, Trenton area) before you go: https://water.noaa
+ .gov/gauges/nblp1 . Map flooding with the Sea Level Rise app for Catch t
+ he King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-TOMS-20271021@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271021T155400
+DTEND;TZID=America/New_York:20271021T175400
+SUMMARY:Amplified tide near Toms River (27% chance of flooding)
+DESCRIPTION:Predicted high tide 1.16 ft MLLW at 4:54 PM at NOAA tide stat
+ ion Toms River (8533051). Predicted only: no water level sensor here\, s
+ o the chance comes from the NOAA gauge at Newbold (Delaware River\, Tren
+ ton area). Check the National Weather Service water level forecast for N
+ ewbold (Delaware River\, Trenton area) before you go: https://water.noaa
+ .gov/gauges/nblp1 . Map flooding with the Sea Level Rise app for Catch t
+ he King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-TOMS-20271029@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271029T104900
+DTEND;TZID=America/New_York:20271029T124900
+SUMMARY:Amplified tide near Toms River (24% chance of flooding)
+DESCRIPTION:Predicted high tide 1.16 ft MLLW at 11:49 AM at NOAA tide sta
+ tion Toms River (8533051). Predicted only: no water level sensor here\, 
+ so the chance comes from the NOAA gauge at Newbold (Delaware River\, Tre
+ nton area). Check the National Weather Service water level forecast for 
+ Newbold (Delaware River\, Trenton area) before you go: https://water.noa
+ a.gov/gauges/nblp1 . Map flooding with the Sea Level Rise app for Catch 
+ the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-TOMS-20271030@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271030T113400
+DTEND;TZID=America/New_York:20271030T133400
+SUMMARY:Amplified tide near Toms River (29% chance of flooding)
+DESCRIPTION:Predicted high tide 1.17 ft MLLW at 12:34 PM at NOAA tide sta
+ tion Toms River (8533051). Predicted only: no water level sensor here\, 
+ so the chance comes from the NOAA gauge at Newbold (Delaware River\, Tre
+ nton area). Check the National Weather Service water level forecast for 
+ Newbold (Delaware River\, Trenton area) before you go: https://water.noa
+ a.gov/gauges/nblp1 . Map flooding with the Sea Level Rise app for Catch 
+ the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-TOMS-20271031@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271031T122100
+DTEND;TZID=America/New_York:20271031T142100
+SUMMARY:Amplified tide near Toms River (23% chance of flooding)
+DESCRIPTION:Predicted high tide 1.15 ft MLLW at 1:21 PM at NOAA tide stat
+ ion Toms River (8533051). Predicted only: no water level sensor here\, s
+ o the chance comes from the NOAA gauge at Newbold (Delaware River\, Tren
+ ton area). Check the National Weather Service water level forecast for N
+ ewbold (Delaware River\, Trenton area) before you go: https://water.noaa
+ .gov/gauges/nblp1 . Map flooding with the Sea Level Rise app for Catch t
+ he King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-TOMS-20271101@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271101T131200
+DTEND;TZID=America/New_York:20271101T151200
+SUMMARY:Highest tides of the month near Toms River (16% chance of flooding)
+DESCRIPTION:Predicted high tide 1.12 ft MLLW at 2:12 PM at NOAA tide stat
+ ion Toms River (8533051). Predicted only: no water level sensor here\, s
+ o the chance comes from the NOAA gauge at Newbold (Delaware River\, Tren
+ ton area). Check the National Weather Service water level forecast for N
+ ewbold (Delaware River\, Trenton area) before you go: https://water.noaa
+ .gov/gauges/nblp1 . Map flooding with the Sea Level Rise app for Catch t
+ he King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-TOMS-20271102@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271102T140300
+DTEND;TZID=America/New_York:20271102T160300
+SUMMARY:Highest tides of the month near Toms River (12% chance of flooding)
+DESCRIPTION:Predicted high tide 1.09 ft MLLW at 3:03 PM at NOAA tide stat
+ ion Toms River (8533051). Predicted only: no water level sensor here\, s
+ o the chance comes from the NOAA gauge at Newbold (Delaware River\, Tren
+ ton area). Check the National Weather Service water level forecast for N
+ ewbold (Delaware River\, Trenton area) before you go: https://water.noaa
+ .gov/gauges/nblp1 . Map flooding with the Sea Level Rise app for Catch t
+ he King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-TOMS-20271103@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271103T145100
+DTEND;TZID=America/New_York:20271103T165100
+SUMMARY:Highest tides of the month near Toms River (9% chance of flooding)
+DESCRIPTION:Predicted high tide 1.05 ft MLLW at 3:51 PM at NOAA tide stat
+ ion Toms River (8533051). Predicted only: no water level sensor here\, s
+ o the chance comes from the NOAA gauge at Newbold (Delaware River\, Tren
+ ton area). Check the National Weather Service water level forecast for N
+ ewbold (Delaware River\, Trenton area) before you go: https://water.noaa
+ .gov/gauges/nblp1 . Map flooding with the Sea Level Rise app for Catch t
+ he King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-TOMS-20271213@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271213T100200
+DTEND;TZID=America/New_York:20271213T120200
+SUMMARY:Highest tides of the month near Toms River (4% chance of flooding)
+DESCRIPTION:Predicted high tide 0.89 ft MLLW at 11:02 AM at NOAA tide sta
+ tion Toms River (8533051). Predicted only: no water level sensor here\, 
+ so the chance comes from the NOAA gauge at Newbold (Delaware River\, Tre
+ nton area). Check the National Weather Service water level forecast for 
+ Newbold (Delaware River\, Trenton area) before you go: https://water.noa
+ a.gov/gauges/nblp1 . Map flooding with the Sea Level Rise app for Catch 
+ the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-TOMS-20271214@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271214T104900
+DTEND;TZID=America/New_York:20271214T124900
+SUMMARY:Highest tides of the month near Toms River (5% chance of flooding)
+DESCRIPTION:Predicted high tide 0.91 ft MLLW at 11:49 AM at NOAA tide sta
+ tion Toms River (8533051). Predicted only: no water level sensor here\, 
+ so the chance comes from the NOAA gauge at Newbold (Delaware River\, Tre
+ nton area). Check the National Weather Service water level forecast for 
+ Newbold (Delaware River\, Trenton area) before you go: https://water.noa
+ a.gov/gauges/nblp1 . Map flooding with the Sea Level Rise app for Catch 
+ the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-TOMS-20271215@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271215T113900
+DTEND;TZID=America/New_York:20271215T133900
+SUMMARY:Highest tides of the month near Toms River (5% chance of flooding)
+DESCRIPTION:Predicted high tide 0.91 ft MLLW at 12:39 PM at NOAA tide sta
+ tion Toms River (8533051). Predicted only: no water level sensor here\, 
+ so the chance comes from the NOAA gauge at Newbold (Delaware River\, Tre
+ nton area). Check the National Weather Service water level forecast for 
+ Newbold (Delaware River\, Trenton area) before you go: https://water.noa
+ a.gov/gauges/nblp1 . Map flooding with the Sea Level Rise app for Catch 
+ the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

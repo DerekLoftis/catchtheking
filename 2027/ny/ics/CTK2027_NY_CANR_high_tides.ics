@@ -1,0 +1,761 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//VIMS CCRM//New York Tidal Flooding Calendar 2027//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:2027 high tides (NY) - Canarsie
+X-WR-TIMEZONE:America/New_York
+REFRESH-INTERVAL;VALUE=DURATION:P7D
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:ctk2027-ny-CANR-20270121@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270121T054800
+DTEND;TZID=America/New_York:20270121T074800
+SUMMARY:Highest tides of the month near Canarsie (14% chance of flooding)
+DESCRIPTION:Predicted high tide 6.30 ft MLLW at 6:48 AM at NOAA tide stat
+ ion Canarsie (8517381). Predicted only: no water level sensor here\, so 
+ the chance comes from the NOAA gauge at The Battery (New York Harbor). C
+ heck the National Weather Service water level forecast for The Battery (
+ New York Harbor) before you go: https://water.noaa.gov/gauges/batn6 . Ma
+ p flooding with the Sea Level Rise app for Catch the King: https://www.v
+ ims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ny-CANR-20270122@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270122T064100
+DTEND;TZID=America/New_York:20270122T084100
+SUMMARY:Highest tides of the month near Canarsie (20% chance of flooding)
+DESCRIPTION:Predicted high tide 6.48 ft MLLW at 7:41 AM at NOAA tide stat
+ ion Canarsie (8517381). Predicted only: no water level sensor here\, so 
+ the chance comes from the NOAA gauge at The Battery (New York Harbor). C
+ heck the National Weather Service water level forecast for The Battery (
+ New York Harbor) before you go: https://water.noaa.gov/gauges/batn6 . Ma
+ p flooding with the Sea Level Rise app for Catch the King: https://www.v
+ ims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ny-CANR-20270123@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270123T073100
+DTEND;TZID=America/New_York:20270123T093100
+SUMMARY:Highest tides of the month near Canarsie (20% chance of flooding)
+DESCRIPTION:Predicted high tide 6.48 ft MLLW at 8:31 AM at NOAA tide stat
+ ion Canarsie (8517381). Predicted only: no water level sensor here\, so 
+ the chance comes from the NOAA gauge at The Battery (New York Harbor). C
+ heck the National Weather Service water level forecast for The Battery (
+ New York Harbor) before you go: https://water.noaa.gov/gauges/batn6 . Ma
+ p flooding with the Sea Level Rise app for Catch the King: https://www.v
+ ims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ny-CANR-20270220@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270220T062500
+DTEND;TZID=America/New_York:20270220T082500
+SUMMARY:Highest tides of the month near Canarsie (13% chance of flooding)
+DESCRIPTION:Predicted high tide 6.25 ft MLLW at 7:25 AM at NOAA tide stat
+ ion Canarsie (8517381). Predicted only: no water level sensor here\, so 
+ the chance comes from the NOAA gauge at The Battery (New York Harbor). C
+ heck the National Weather Service water level forecast for The Battery (
+ New York Harbor) before you go: https://water.noaa.gov/gauges/batn6 . Ma
+ p flooding with the Sea Level Rise app for Catch the King: https://www.v
+ ims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ny-CANR-20270221@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270221T071300
+DTEND;TZID=America/New_York:20270221T091300
+SUMMARY:Highest tides of the month near Canarsie (13% chance of flooding)
+DESCRIPTION:Predicted high tide 6.25 ft MLLW at 8:13 AM at NOAA tide stat
+ ion Canarsie (8517381). Predicted only: no water level sensor here\, so 
+ the chance comes from the NOAA gauge at The Battery (New York Harbor). C
+ heck the National Weather Service water level forecast for The Battery (
+ New York Harbor) before you go: https://water.noaa.gov/gauges/batn6 . Ma
+ p flooding with the Sea Level Rise app for Catch the King: https://www.v
+ ims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ny-CANR-20270222@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270222T080000
+DTEND;TZID=America/New_York:20270222T100000
+SUMMARY:Highest tides of the month near Canarsie (9% chance of flooding)
+DESCRIPTION:Predicted high tide 6.07 ft MLLW at 9:00 AM at NOAA tide stat
+ ion Canarsie (8517381). Predicted only: no water level sensor here\, so 
+ the chance comes from the NOAA gauge at The Battery (New York Harbor). C
+ heck the National Weather Service water level forecast for The Battery (
+ New York Harbor) before you go: https://water.noaa.gov/gauges/batn6 . Ma
+ p flooding with the Sea Level Rise app for Catch the King: https://www.v
+ ims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ny-CANR-20270321@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270321T193400
+DTEND;TZID=America/New_York:20270321T213400
+SUMMARY:Highest tides of the month near Canarsie (12% chance of flooding)
+DESCRIPTION:Predicted high tide 6.22 ft MLLW at 8:34 PM at NOAA tide stat
+ ion Canarsie (8517381). Predicted only: no water level sensor here\, so 
+ the chance comes from the NOAA gauge at The Battery (New York Harbor). C
+ heck the National Weather Service water level forecast for The Battery (
+ New York Harbor) before you go: https://water.noaa.gov/gauges/batn6 . Ma
+ p flooding with the Sea Level Rise app for Catch the King: https://www.v
+ ims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ny-CANR-20270322@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270322T201900
+DTEND;TZID=America/New_York:20270322T221900
+SUMMARY:Highest tides of the month near Canarsie (15% chance of flooding)
+DESCRIPTION:Predicted high tide 6.35 ft MLLW at 9:19 PM at NOAA tide stat
+ ion Canarsie (8517381). Predicted only: no water level sensor here\, so 
+ the chance comes from the NOAA gauge at The Battery (New York Harbor). C
+ heck the National Weather Service water level forecast for The Battery (
+ New York Harbor) before you go: https://water.noaa.gov/gauges/batn6 . Ma
+ p flooding with the Sea Level Rise app for Catch the King: https://www.v
+ ims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ny-CANR-20270323@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270323T210200
+DTEND;TZID=America/New_York:20270323T230200
+SUMMARY:Highest tides of the month near Canarsie (14% chance of flooding)
+DESCRIPTION:Predicted high tide 6.29 ft MLLW at 10:02 PM at NOAA tide sta
+ tion Canarsie (8517381). Predicted only: no water level sensor here\, so
+  the chance comes from the NOAA gauge at The Battery (New York Harbor). 
+ Check the National Weather Service water level forecast for The Battery 
+ (New York Harbor) before you go: https://water.noaa.gov/gauges/batn6 . M
+ ap flooding with the Sea Level Rise app for Catch the King: https://www.
+ vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ny-CANR-20270419@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270419T191000
+DTEND;TZID=America/New_York:20270419T211000
+SUMMARY:Highest tides of the month near Canarsie (20% chance of flooding)
+DESCRIPTION:Predicted high tide 6.48 ft MLLW at 8:10 PM at NOAA tide stat
+ ion Canarsie (8517381). Predicted only: no water level sensor here\, so 
+ the chance comes from the NOAA gauge at The Battery (New York Harbor). C
+ heck the National Weather Service water level forecast for The Battery (
+ New York Harbor) before you go: https://water.noaa.gov/gauges/batn6 . Ma
+ p flooding with the Sea Level Rise app for Catch the King: https://www.v
+ ims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ny-CANR-20270420@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270420T195200
+DTEND;TZID=America/New_York:20270420T215200
+SUMMARY:Highest tides of the month near Canarsie (22% chance of flooding)
+DESCRIPTION:Predicted high tide 6.53 ft MLLW at 8:52 PM at NOAA tide stat
+ ion Canarsie (8517381). Predicted only: no water level sensor here\, so 
+ the chance comes from the NOAA gauge at The Battery (New York Harbor). C
+ heck the National Weather Service water level forecast for The Battery (
+ New York Harbor) before you go: https://water.noaa.gov/gauges/batn6 . Ma
+ p flooding with the Sea Level Rise app for Catch the King: https://www.v
+ ims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ny-CANR-20270421@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270421T203300
+DTEND;TZID=America/New_York:20270421T223300
+SUMMARY:Highest tides of the month near Canarsie (18% chance of flooding)
+DESCRIPTION:Predicted high tide 6.42 ft MLLW at 9:33 PM at NOAA tide stat
+ ion Canarsie (8517381). Predicted only: no water level sensor here\, so 
+ the chance comes from the NOAA gauge at The Battery (New York Harbor). C
+ heck the National Weather Service water level forecast for The Battery (
+ New York Harbor) before you go: https://water.noaa.gov/gauges/batn6 . Ma
+ p flooding with the Sea Level Rise app for Catch the King: https://www.v
+ ims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ny-CANR-20270506@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270506T195800
+DTEND;TZID=America/New_York:20270506T215800
+SUMMARY:Highest tides of the month near Canarsie (27% chance of flooding)
+DESCRIPTION:Predicted high tide 6.64 ft MLLW at 8:58 PM at NOAA tide stat
+ ion Canarsie (8517381). Predicted only: no water level sensor here\, so 
+ the chance comes from the NOAA gauge at The Battery (New York Harbor). C
+ heck the National Weather Service water level forecast for The Battery (
+ New York Harbor) before you go: https://water.noaa.gov/gauges/batn6 . Ma
+ p flooding with the Sea Level Rise app for Catch the King: https://www.v
+ ims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ny-CANR-20270507@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270507T204300
+DTEND;TZID=America/New_York:20270507T224300
+SUMMARY:Highest tides of the month near Canarsie (29% chance of flooding)
+DESCRIPTION:Predicted high tide 6.69 ft MLLW at 9:43 PM at NOAA tide stat
+ ion Canarsie (8517381). Predicted only: no water level sensor here\, so 
+ the chance comes from the NOAA gauge at The Battery (New York Harbor). C
+ heck the National Weather Service water level forecast for The Battery (
+ New York Harbor) before you go: https://water.noaa.gov/gauges/batn6 . Ma
+ p flooding with the Sea Level Rise app for Catch the King: https://www.v
+ ims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ny-CANR-20270508@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270508T213200
+DTEND;TZID=America/New_York:20270508T233200
+SUMMARY:Highest tides of the month near Canarsie (24% chance of flooding)
+DESCRIPTION:Predicted high tide 6.59 ft MLLW at 10:32 PM at NOAA tide sta
+ tion Canarsie (8517381). Predicted only: no water level sensor here\, so
+  the chance comes from the NOAA gauge at The Battery (New York Harbor). 
+ Check the National Weather Service water level forecast for The Battery 
+ (New York Harbor) before you go: https://water.noaa.gov/gauges/batn6 . M
+ ap flooding with the Sea Level Rise app for Catch the King: https://www.
+ vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ny-CANR-20270603@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270603T185100
+DTEND;TZID=America/New_York:20270603T205100
+SUMMARY:Amplified tide near Canarsie (33% chance of flooding)
+DESCRIPTION:Predicted high tide 6.73 ft MLLW at 7:51 PM at NOAA tide stat
+ ion Canarsie (8517381). Predicted only: no water level sensor here\, so 
+ the chance comes from the NOAA gauge at The Battery (New York Harbor). C
+ heck the National Weather Service water level forecast for The Battery (
+ New York Harbor) before you go: https://water.noaa.gov/gauges/batn6 . Ma
+ p flooding with the Sea Level Rise app for Catch the King: https://www.v
+ ims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ny-CANR-20270604@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270604T193900
+DTEND;TZID=America/New_York:20270604T213900
+SUMMARY:Amplified tide near Canarsie (46% chance of flooding)
+DESCRIPTION:Predicted high tide 6.93 ft MLLW at 8:39 PM at NOAA tide stat
+ ion Canarsie (8517381). Predicted only: no water level sensor here\, so 
+ the chance comes from the NOAA gauge at The Battery (New York Harbor). C
+ heck the National Weather Service water level forecast for The Battery (
+ New York Harbor) before you go: https://water.noaa.gov/gauges/batn6 . Ma
+ p flooding with the Sea Level Rise app for Catch the King: https://www.v
+ ims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ny-CANR-20270605@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270605T202900
+DTEND;TZID=America/New_York:20270605T222900
+SUMMARY:Amplified tide near Canarsie (52% chance of flooding)
+DESCRIPTION:Predicted high tide 6.98 ft MLLW at 9:29 PM at NOAA tide stat
+ ion Canarsie (8517381). Predicted only: no water level sensor here\, so 
+ the chance comes from the NOAA gauge at The Battery (New York Harbor). C
+ heck the National Weather Service water level forecast for The Battery (
+ New York Harbor) before you go: https://water.noaa.gov/gauges/batn6 . Ma
+ p flooding with the Sea Level Rise app for Catch the King: https://www.v
+ ims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ny-CANR-20270606@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270606T212300
+DTEND;TZID=America/New_York:20270606T232300
+SUMMARY:Amplified tide near Canarsie (42% chance of flooding)
+DESCRIPTION:Predicted high tide 6.88 ft MLLW at 10:23 PM at NOAA tide sta
+ tion Canarsie (8517381). Predicted only: no water level sensor here\, so
+  the chance comes from the NOAA gauge at The Battery (New York Harbor). 
+ Check the National Weather Service water level forecast for The Battery 
+ (New York Harbor) before you go: https://water.noaa.gov/gauges/batn6 . M
+ ap flooding with the Sea Level Rise app for Catch the King: https://www.
+ vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ny-CANR-20270702@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270702T183200
+DTEND;TZID=America/New_York:20270702T203200
+SUMMARY:Amplified tide near Canarsie (37% chance of flooding)
+DESCRIPTION:Predicted high tide 6.81 ft MLLW at 7:32 PM at NOAA tide stat
+ ion Canarsie (8517381). Predicted only: no water level sensor here\, so 
+ the chance comes from the NOAA gauge at The Battery (New York Harbor). C
+ heck the National Weather Service water level forecast for The Battery (
+ New York Harbor) before you go: https://water.noaa.gov/gauges/batn6 . Ma
+ p flooding with the Sea Level Rise app for Catch the King: https://www.v
+ ims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ny-CANR-20270703@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270703T192500
+DTEND;TZID=America/New_York:20270703T212500
+SUMMARY:King tide near Canarsie (55% chance of flooding)
+DESCRIPTION:Predicted high tide 7.04 ft MLLW at 8:25 PM at NOAA tide stat
+ ion Canarsie (8517381). Predicted only: no water level sensor here\, so 
+ the chance comes from the NOAA gauge at The Battery (New York Harbor). C
+ heck the National Weather Service water level forecast for The Battery (
+ New York Harbor) before you go: https://water.noaa.gov/gauges/batn6 . Ma
+ p flooding with the Sea Level Rise app for Catch the King: https://www.v
+ ims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ny-CANR-20270704@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270704T201700
+DTEND;TZID=America/New_York:20270704T221700
+SUMMARY:King tide near Canarsie (63% chance of flooding)
+DESCRIPTION:Predicted high tide 7.11 ft MLLW at 9:17 PM at NOAA tide stat
+ ion Canarsie (8517381). Predicted only: no water level sensor here\, so 
+ the chance comes from the NOAA gauge at The Battery (New York Harbor). C
+ heck the National Weather Service water level forecast for The Battery (
+ New York Harbor) before you go: https://water.noaa.gov/gauges/batn6 . Ma
+ p flooding with the Sea Level Rise app for Catch the King: https://www.v
+ ims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ny-CANR-20270705@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270705T211000
+DTEND;TZID=America/New_York:20270705T231000
+SUMMARY:King tide near Canarsie (54% chance of flooding)
+DESCRIPTION:Predicted high tide 7.02 ft MLLW at 10:10 PM at NOAA tide sta
+ tion Canarsie (8517381). Predicted only: no water level sensor here\, so
+  the chance comes from the NOAA gauge at The Battery (New York Harbor). 
+ Check the National Weather Service water level forecast for The Battery 
+ (New York Harbor) before you go: https://water.noaa.gov/gauges/batn6 . M
+ ap flooding with the Sea Level Rise app for Catch the King: https://www.
+ vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ny-CANR-20270706@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270706T220500
+DTEND;TZID=America/New_York:20270707T000500
+SUMMARY:Amplified tide near Canarsie (35% chance of flooding)
+DESCRIPTION:Predicted high tide 6.78 ft MLLW at 11:05 PM at NOAA tide sta
+ tion Canarsie (8517381). Predicted only: no water level sensor here\, so
+  the chance comes from the NOAA gauge at The Battery (New York Harbor). 
+ Check the National Weather Service water level forecast for The Battery 
+ (New York Harbor) before you go: https://water.noaa.gov/gauges/batn6 . M
+ ap flooding with the Sea Level Rise app for Catch the King: https://www.
+ vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ny-CANR-20270731@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270731T181600
+DTEND;TZID=America/New_York:20270731T201600
+SUMMARY:Amplified tide near Canarsie (36% chance of flooding)
+DESCRIPTION:Predicted high tide 6.79 ft MLLW at 7:16 PM at NOAA tide stat
+ ion Canarsie (8517381). Predicted only: no water level sensor here\, so 
+ the chance comes from the NOAA gauge at The Battery (New York Harbor). C
+ heck the National Weather Service water level forecast for The Battery (
+ New York Harbor) before you go: https://water.noaa.gov/gauges/batn6 . Ma
+ p flooding with the Sea Level Rise app for Catch the King: https://www.v
+ ims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ny-CANR-20270801@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270801T191100
+DTEND;TZID=America/New_York:20270801T211100
+SUMMARY:King tide near Canarsie (56% chance of flooding)
+DESCRIPTION:Predicted high tide 7.04 ft MLLW at 8:11 PM at NOAA tide stat
+ ion Canarsie (8517381). Predicted only: no water level sensor here\, so 
+ the chance comes from the NOAA gauge at The Battery (New York Harbor). C
+ heck the National Weather Service water level forecast for The Battery (
+ New York Harbor) before you go: https://water.noaa.gov/gauges/batn6 . Ma
+ p flooding with the Sea Level Rise app for Catch the King: https://www.v
+ ims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ny-CANR-20270802@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270802T200200
+DTEND;TZID=America/New_York:20270802T220200
+SUMMARY:King tide near Canarsie (63% chance of flooding)
+DESCRIPTION:Predicted high tide 7.13 ft MLLW at 9:02 PM at NOAA tide stat
+ ion Canarsie (8517381). Predicted only: no water level sensor here\, so 
+ the chance comes from the NOAA gauge at The Battery (New York Harbor). C
+ heck the National Weather Service water level forecast for The Battery (
+ New York Harbor) before you go: https://water.noaa.gov/gauges/batn6 . Ma
+ p flooding with the Sea Level Rise app for Catch the King: https://www.v
+ ims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ny-CANR-20270803@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270803T205300
+DTEND;TZID=America/New_York:20270803T225300
+SUMMARY:King tide near Canarsie (54% chance of flooding)
+DESCRIPTION:Predicted high tide 7.02 ft MLLW at 9:53 PM at NOAA tide stat
+ ion Canarsie (8517381). Predicted only: no water level sensor here\, so 
+ the chance comes from the NOAA gauge at The Battery (New York Harbor). C
+ heck the National Weather Service water level forecast for The Battery (
+ New York Harbor) before you go: https://water.noaa.gov/gauges/batn6 . Ma
+ p flooding with the Sea Level Rise app for Catch the King: https://www.v
+ ims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ny-CANR-20270804@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270804T214500
+DTEND;TZID=America/New_York:20270804T234500
+SUMMARY:Amplified tide near Canarsie (34% chance of flooding)
+DESCRIPTION:Predicted high tide 6.75 ft MLLW at 10:45 PM at NOAA tide sta
+ tion Canarsie (8517381). Predicted only: no water level sensor here\, so
+  the chance comes from the NOAA gauge at The Battery (New York Harbor). 
+ Check the National Weather Service water level forecast for The Battery 
+ (New York Harbor) before you go: https://water.noaa.gov/gauges/batn6 . M
+ ap flooding with the Sea Level Rise app for Catch the King: https://www.
+ vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ny-CANR-20270829@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270829T180100
+DTEND;TZID=America/New_York:20270829T200100
+SUMMARY:Amplified tide near Canarsie (30% chance of flooding)
+DESCRIPTION:Predicted high tide 6.70 ft MLLW at 7:01 PM at NOAA tide stat
+ ion Canarsie (8517381). Predicted only: no water level sensor here\, so 
+ the chance comes from the NOAA gauge at The Battery (New York Harbor). C
+ heck the National Weather Service water level forecast for The Battery (
+ New York Harbor) before you go: https://water.noaa.gov/gauges/batn6 . Ma
+ p flooding with the Sea Level Rise app for Catch the King: https://www.v
+ ims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ny-CANR-20270830@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270830T185400
+DTEND;TZID=America/New_York:20270830T205400
+SUMMARY:Amplified tide near Canarsie (46% chance of flooding)
+DESCRIPTION:Predicted high tide 6.93 ft MLLW at 7:54 PM at NOAA tide stat
+ ion Canarsie (8517381). Predicted only: no water level sensor here\, so 
+ the chance comes from the NOAA gauge at The Battery (New York Harbor). C
+ heck the National Weather Service water level forecast for The Battery (
+ New York Harbor) before you go: https://water.noaa.gov/gauges/batn6 . Ma
+ p flooding with the Sea Level Rise app for Catch the King: https://www.v
+ ims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ny-CANR-20270831@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270831T194400
+DTEND;TZID=America/New_York:20270831T214400
+SUMMARY:Amplified tide near Canarsie (52% chance of flooding)
+DESCRIPTION:Predicted high tide 6.99 ft MLLW at 8:44 PM at NOAA tide stat
+ ion Canarsie (8517381). Predicted only: no water level sensor here\, so 
+ the chance comes from the NOAA gauge at The Battery (New York Harbor). C
+ heck the National Weather Service water level forecast for The Battery (
+ New York Harbor) before you go: https://water.noaa.gov/gauges/batn6 . Ma
+ p flooding with the Sea Level Rise app for Catch the King: https://www.v
+ ims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ny-CANR-20270901@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270901T081600
+DTEND;TZID=America/New_York:20270901T101600
+SUMMARY:Amplified tide near Canarsie (41% chance of flooding)
+DESCRIPTION:Predicted high tide 6.78 ft MLLW at 9:16 AM at NOAA tide stat
+ ion Canarsie (8517381). Predicted only: no water level sensor here\, so 
+ the chance comes from the NOAA gauge at The Battery (New York Harbor). C
+ heck the National Weather Service water level forecast for The Battery (
+ New York Harbor) before you go: https://water.noaa.gov/gauges/batn6 . Ma
+ p flooding with the Sea Level Rise app for Catch the King: https://www.v
+ ims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ny-CANR-20270902@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270902T090500
+DTEND;TZID=America/New_York:20270902T110500
+SUMMARY:Amplified tide near Canarsie (41% chance of flooding)
+DESCRIPTION:Predicted high tide 6.86 ft MLLW at 10:05 AM at NOAA tide sta
+ tion Canarsie (8517381). Predicted only: no water level sensor here\, so
+  the chance comes from the NOAA gauge at The Battery (New York Harbor). 
+ Check the National Weather Service water level forecast for The Battery 
+ (New York Harbor) before you go: https://water.noaa.gov/gauges/batn6 . M
+ ap flooding with the Sea Level Rise app for Catch the King: https://www.
+ vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ny-CANR-20270903@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270903T095400
+DTEND;TZID=America/New_York:20270903T115400
+SUMMARY:Amplified tide near Canarsie (35% chance of flooding)
+DESCRIPTION:Predicted high tide 6.77 ft MLLW at 10:54 AM at NOAA tide sta
+ tion Canarsie (8517381). Predicted only: no water level sensor here\, so
+  the chance comes from the NOAA gauge at The Battery (New York Harbor). 
+ Check the National Weather Service water level forecast for The Battery 
+ (New York Harbor) before you go: https://water.noaa.gov/gauges/batn6 . M
+ ap flooding with the Sea Level Rise app for Catch the King: https://www.
+ vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ny-CANR-20270928@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270928T061700
+DTEND;TZID=America/New_York:20270928T081700
+SUMMARY:Highest tides of the month near Canarsie (25% chance of flooding)
+DESCRIPTION:Predicted high tide 6.46 ft MLLW at 7:17 AM at NOAA tide stat
+ ion Canarsie (8517381). Predicted only: no water level sensor here\, so 
+ the chance comes from the NOAA gauge at The Battery (New York Harbor). C
+ heck the National Weather Service water level forecast for The Battery (
+ New York Harbor) before you go: https://water.noaa.gov/gauges/batn6 . Ma
+ p flooding with the Sea Level Rise app for Catch the King: https://www.v
+ ims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ny-CANR-20270929@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270929T070600
+DTEND;TZID=America/New_York:20270929T090600
+SUMMARY:Amplified tide near Canarsie (41% chance of flooding)
+DESCRIPTION:Predicted high tide 6.85 ft MLLW at 8:06 AM at NOAA tide stat
+ ion Canarsie (8517381). Predicted only: no water level sensor here\, so 
+ the chance comes from the NOAA gauge at The Battery (New York Harbor). C
+ heck the National Weather Service water level forecast for The Battery (
+ New York Harbor) before you go: https://water.noaa.gov/gauges/batn6 . Ma
+ p flooding with the Sea Level Rise app for Catch the King: https://www.v
+ ims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ny-CANR-20270930@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270930T075200
+DTEND;TZID=America/New_York:20270930T095200
+SUMMARY:King tide near Canarsie (57% chance of flooding)
+DESCRIPTION:Predicted high tide 7.05 ft MLLW at 8:52 AM at NOAA tide stat
+ ion Canarsie (8517381). Predicted only: no water level sensor here\, so 
+ the chance comes from the NOAA gauge at The Battery (New York Harbor). C
+ heck the National Weather Service water level forecast for The Battery (
+ New York Harbor) before you go: https://water.noaa.gov/gauges/batn6 . Ma
+ p flooding with the Sea Level Rise app for Catch the King: https://www.v
+ ims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ny-CANR-20271001@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271001T083800
+DTEND;TZID=America/New_York:20271001T103800
+SUMMARY:King tide near Canarsie (55% chance of flooding)
+DESCRIPTION:Predicted high tide 7.04 ft MLLW at 9:38 AM at NOAA tide stat
+ ion Canarsie (8517381). Predicted only: no water level sensor here\, so 
+ the chance comes from the NOAA gauge at The Battery (New York Harbor). C
+ heck the National Weather Service water level forecast for The Battery (
+ New York Harbor) before you go: https://water.noaa.gov/gauges/batn6 . Ma
+ p flooding with the Sea Level Rise app for Catch the King: https://www.v
+ ims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ny-CANR-20271002@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271002T092300
+DTEND;TZID=America/New_York:20271002T112300
+SUMMARY:Amplified tide near Canarsie (39% chance of flooding)
+DESCRIPTION:Predicted high tide 6.84 ft MLLW at 10:23 AM at NOAA tide sta
+ tion Canarsie (8517381). Predicted only: no water level sensor here\, so
+  the chance comes from the NOAA gauge at The Battery (New York Harbor). 
+ Check the National Weather Service water level forecast for The Battery 
+ (New York Harbor) before you go: https://water.noaa.gov/gauges/batn6 . M
+ ap flooding with the Sea Level Rise app for Catch the King: https://www.
+ vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ny-CANR-20271028@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271028T064400
+DTEND;TZID=America/New_York:20271028T084400
+SUMMARY:Amplified tide near Canarsie (39% chance of flooding)
+DESCRIPTION:Predicted high tide 6.84 ft MLLW at 7:44 AM at NOAA tide stat
+ ion Canarsie (8517381). Predicted only: no water level sensor here\, so 
+ the chance comes from the NOAA gauge at The Battery (New York Harbor). C
+ heck the National Weather Service water level forecast for The Battery (
+ New York Harbor) before you go: https://water.noaa.gov/gauges/batn6 . Ma
+ p flooding with the Sea Level Rise app for Catch the King: https://www.v
+ ims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ny-CANR-20271029@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271029T072900
+DTEND;TZID=America/New_York:20271029T092900
+SUMMARY:Amplified tide near Canarsie (47% chance of flooding)
+DESCRIPTION:Predicted high tide 6.94 ft MLLW at 8:29 AM at NOAA tide stat
+ ion Canarsie (8517381). Predicted only: no water level sensor here\, so 
+ the chance comes from the NOAA gauge at The Battery (New York Harbor). C
+ heck the National Weather Service water level forecast for The Battery (
+ New York Harbor) before you go: https://water.noaa.gov/gauges/batn6 . Ma
+ p flooding with the Sea Level Rise app for Catch the King: https://www.v
+ ims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ny-CANR-20271030@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271030T081200
+DTEND;TZID=America/New_York:20271030T101200
+SUMMARY:Amplified tide near Canarsie (41% chance of flooding)
+DESCRIPTION:Predicted high tide 6.86 ft MLLW at 9:12 AM at NOAA tide stat
+ ion Canarsie (8517381). Predicted only: no water level sensor here\, so 
+ the chance comes from the NOAA gauge at The Battery (New York Harbor). C
+ heck the National Weather Service water level forecast for The Battery (
+ New York Harbor) before you go: https://water.noaa.gov/gauges/batn6 . Ma
+ p flooding with the Sea Level Rise app for Catch the King: https://www.v
+ ims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ny-CANR-20271114@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271114T063700
+DTEND;TZID=America/New_York:20271114T083700
+SUMMARY:Highest tides of the month near Canarsie (19% chance of flooding)
+DESCRIPTION:Predicted high tide 6.46 ft MLLW at 7:37 AM at NOAA tide stat
+ ion Canarsie (8517381). Predicted only: no water level sensor here\, so 
+ the chance comes from the NOAA gauge at The Battery (New York Harbor). C
+ heck the National Weather Service water level forecast for The Battery (
+ New York Harbor) before you go: https://water.noaa.gov/gauges/batn6 . Ma
+ p flooding with the Sea Level Rise app for Catch the King: https://www.v
+ ims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ny-CANR-20271115@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271115T071800
+DTEND;TZID=America/New_York:20271115T091800
+SUMMARY:Highest tides of the month near Canarsie (22% chance of flooding)
+DESCRIPTION:Predicted high tide 6.54 ft MLLW at 8:18 AM at NOAA tide stat
+ ion Canarsie (8517381). Predicted only: no water level sensor here\, so 
+ the chance comes from the NOAA gauge at The Battery (New York Harbor). C
+ heck the National Weather Service water level forecast for The Battery (
+ New York Harbor) before you go: https://water.noaa.gov/gauges/batn6 . Ma
+ p flooding with the Sea Level Rise app for Catch the King: https://www.v
+ ims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ny-CANR-20271116@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271116T080300
+DTEND;TZID=America/New_York:20271116T100300
+SUMMARY:Highest tides of the month near Canarsie (20% chance of flooding)
+DESCRIPTION:Predicted high tide 6.49 ft MLLW at 9:03 AM at NOAA tide stat
+ ion Canarsie (8517381). Predicted only: no water level sensor here\, so 
+ the chance comes from the NOAA gauge at The Battery (New York Harbor). C
+ heck the National Weather Service water level forecast for The Battery (
+ New York Harbor) before you go: https://water.noaa.gov/gauges/batn6 . Ma
+ p flooding with the Sea Level Rise app for Catch the King: https://www.v
+ ims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ny-CANR-20271213@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271213T061800
+DTEND;TZID=America/New_York:20271213T081800
+SUMMARY:Highest tides of the month near Canarsie (16% chance of flooding)
+DESCRIPTION:Predicted high tide 6.36 ft MLLW at 7:18 AM at NOAA tide stat
+ ion Canarsie (8517381). Predicted only: no water level sensor here\, so 
+ the chance comes from the NOAA gauge at The Battery (New York Harbor). C
+ heck the National Weather Service water level forecast for The Battery (
+ New York Harbor) before you go: https://water.noaa.gov/gauges/batn6 . Ma
+ p flooding with the Sea Level Rise app for Catch the King: https://www.v
+ ims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ny-CANR-20271214@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271214T070500
+DTEND;TZID=America/New_York:20271214T090500
+SUMMARY:Highest tides of the month near Canarsie (20% chance of flooding)
+DESCRIPTION:Predicted high tide 6.49 ft MLLW at 8:05 AM at NOAA tide stat
+ ion Canarsie (8517381). Predicted only: no water level sensor here\, so 
+ the chance comes from the NOAA gauge at The Battery (New York Harbor). C
+ heck the National Weather Service water level forecast for The Battery (
+ New York Harbor) before you go: https://water.noaa.gov/gauges/batn6 . Ma
+ p flooding with the Sea Level Rise app for Catch the King: https://www.v
+ ims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ny-CANR-20271215@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271215T075400
+DTEND;TZID=America/New_York:20271215T095400
+SUMMARY:Highest tides of the month near Canarsie (20% chance of flooding)
+DESCRIPTION:Predicted high tide 6.48 ft MLLW at 8:54 AM at NOAA tide stat
+ ion Canarsie (8517381). Predicted only: no water level sensor here\, so 
+ the chance comes from the NOAA gauge at The Battery (New York Harbor). C
+ heck the National Weather Service water level forecast for The Battery (
+ New York Harbor) before you go: https://water.noaa.gov/gauges/batn6 . Ma
+ p flooding with the Sea Level Rise app for Catch the King: https://www.v
+ ims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

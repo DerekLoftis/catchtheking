@@ -1,0 +1,810 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//VIMS CCRM//New York Tidal Flooding Calendar 2027//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:2027 high tides (NY) - The Battery (New York Harbor)
+X-WR-TIMEZONE:America/New_York
+REFRESH-INTERVAL;VALUE=DURATION:P7D
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:ctk2027-ny-BATT-20270121@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270121T054400
+DTEND;TZID=America/New_York:20270121T074400
+SUMMARY:Highest tides of the month near The Battery (New York Harbor) (14
+ % chance of flooding)
+DESCRIPTION:Predicted high tide 5.52 ft MLLW at 6:44 AM at NOAA gauge The
+  Battery (New York Harbor) (8518750). Water there has been running about
+  0.53 ft above predictions. Flood level used 6.6 ft MLLW. Check the Nati
+ onal Weather Service water level forecast for The Battery (New York Harb
+ or) before you go: https://water.noaa.gov/gauges/batn6 . Map flooding wi
+ th the Sea Level Rise app for Catch the King: https://www.vims.edu/kingt
+ ide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ny-BATT-20270122@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270122T063600
+DTEND;TZID=America/New_York:20270122T083600
+SUMMARY:Highest tides of the month near The Battery (New York Harbor) (20
+ % chance of flooding)
+DESCRIPTION:Predicted high tide 5.67 ft MLLW at 7:36 AM at NOAA gauge The
+  Battery (New York Harbor) (8518750). Water there has been running about
+  0.53 ft above predictions. Flood level used 6.6 ft MLLW. Check the Nati
+ onal Weather Service water level forecast for The Battery (New York Harb
+ or) before you go: https://water.noaa.gov/gauges/batn6 . Map flooding wi
+ th the Sea Level Rise app for Catch the King: https://www.vims.edu/kingt
+ ide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ny-BATT-20270123@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270123T072800
+DTEND;TZID=America/New_York:20270123T092800
+SUMMARY:Highest tides of the month near The Battery (New York Harbor) (19
+ % chance of flooding)
+DESCRIPTION:Predicted high tide 5.66 ft MLLW at 8:28 AM at NOAA gauge The
+  Battery (New York Harbor) (8518750). Water there has been running about
+  0.53 ft above predictions. Flood level used 6.6 ft MLLW. Check the Nati
+ onal Weather Service water level forecast for The Battery (New York Harb
+ or) before you go: https://water.noaa.gov/gauges/batn6 . Map flooding wi
+ th the Sea Level Rise app for Catch the King: https://www.vims.edu/kingt
+ ide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ny-BATT-20270220@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270220T062300
+DTEND;TZID=America/New_York:20270220T082300
+SUMMARY:Highest tides of the month near The Battery (New York Harbor) (14
+ % chance of flooding)
+DESCRIPTION:Predicted high tide 5.50 ft MLLW at 7:23 AM at NOAA gauge The
+  Battery (New York Harbor) (8518750). Water there has been running about
+  0.53 ft above predictions. Flood level used 6.6 ft MLLW. Check the Nati
+ onal Weather Service water level forecast for The Battery (New York Harb
+ or) before you go: https://water.noaa.gov/gauges/batn6 . Map flooding wi
+ th the Sea Level Rise app for Catch the King: https://www.vims.edu/kingt
+ ide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ny-BATT-20270221@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270221T071100
+DTEND;TZID=America/New_York:20270221T091100
+SUMMARY:Highest tides of the month near The Battery (New York Harbor) (14
+ % chance of flooding)
+DESCRIPTION:Predicted high tide 5.50 ft MLLW at 8:11 AM at NOAA gauge The
+  Battery (New York Harbor) (8518750). Water there has been running about
+  0.53 ft above predictions. Flood level used 6.6 ft MLLW. Check the Nati
+ onal Weather Service water level forecast for The Battery (New York Harb
+ or) before you go: https://water.noaa.gov/gauges/batn6 . Map flooding wi
+ th the Sea Level Rise app for Catch the King: https://www.vims.edu/kingt
+ ide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ny-BATT-20270222@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270222T075900
+DTEND;TZID=America/New_York:20270222T095900
+SUMMARY:Highest tides of the month near The Battery (New York Harbor) (9%
+  chance of flooding)
+DESCRIPTION:Predicted high tide 5.34 ft MLLW at 8:59 AM at NOAA gauge The
+  Battery (New York Harbor) (8518750). Water there has been running about
+  0.53 ft above predictions. Flood level used 6.6 ft MLLW. Check the Nati
+ onal Weather Service water level forecast for The Battery (New York Harb
+ or) before you go: https://water.noaa.gov/gauges/batn6 . Map flooding wi
+ th the Sea Level Rise app for Catch the King: https://www.vims.edu/kingt
+ ide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ny-BATT-20270321@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270321T193200
+DTEND;TZID=America/New_York:20270321T213200
+SUMMARY:Highest tides of the month near The Battery (New York Harbor) (14
+ % chance of flooding)
+DESCRIPTION:Predicted high tide 5.49 ft MLLW at 8:32 PM at NOAA gauge The
+  Battery (New York Harbor) (8518750). Water there has been running about
+  0.53 ft above predictions. Flood level used 6.6 ft MLLW. Check the Nati
+ onal Weather Service water level forecast for The Battery (New York Harb
+ or) before you go: https://water.noaa.gov/gauges/batn6 . Map flooding wi
+ th the Sea Level Rise app for Catch the King: https://www.vims.edu/kingt
+ ide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ny-BATT-20270322@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270322T201600
+DTEND;TZID=America/New_York:20270322T221600
+SUMMARY:Highest tides of the month near The Battery (New York Harbor) (16
+ % chance of flooding)
+DESCRIPTION:Predicted high tide 5.59 ft MLLW at 9:16 PM at NOAA gauge The
+  Battery (New York Harbor) (8518750). Water there has been running about
+  0.53 ft above predictions. Flood level used 6.6 ft MLLW. Check the Nati
+ onal Weather Service water level forecast for The Battery (New York Harb
+ or) before you go: https://water.noaa.gov/gauges/batn6 . Map flooding wi
+ th the Sea Level Rise app for Catch the King: https://www.vims.edu/kingt
+ ide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ny-BATT-20270323@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270323T210000
+DTEND;TZID=America/New_York:20270323T230000
+SUMMARY:Highest tides of the month near The Battery (New York Harbor) (14
+ % chance of flooding)
+DESCRIPTION:Predicted high tide 5.52 ft MLLW at 10:00 PM at NOAA gauge Th
+ e Battery (New York Harbor) (8518750). Water there has been running abou
+ t 0.53 ft above predictions. Flood level used 6.6 ft MLLW. Check the Nat
+ ional Weather Service water level forecast for The Battery (New York Har
+ bor) before you go: https://water.noaa.gov/gauges/batn6 . Map flooding w
+ ith the Sea Level Rise app for Catch the King: https://www.vims.edu/king
+ tide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ny-BATT-20270419@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270419T190800
+DTEND;TZID=America/New_York:20270419T210800
+SUMMARY:Highest tides of the month near The Battery (New York Harbor) (20
+ % chance of flooding)
+DESCRIPTION:Predicted high tide 5.69 ft MLLW at 8:08 PM at NOAA gauge The
+  Battery (New York Harbor) (8518750). Water there has been running about
+  0.53 ft above predictions. Flood level used 6.6 ft MLLW. Check the Nati
+ onal Weather Service water level forecast for The Battery (New York Harb
+ or) before you go: https://water.noaa.gov/gauges/batn6 . Map flooding wi
+ th the Sea Level Rise app for Catch the King: https://www.vims.edu/kingt
+ ide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ny-BATT-20270420@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270420T195000
+DTEND;TZID=America/New_York:20270420T215000
+SUMMARY:Highest tides of the month near The Battery (New York Harbor) (22
+ % chance of flooding)
+DESCRIPTION:Predicted high tide 5.72 ft MLLW at 8:50 PM at NOAA gauge The
+  Battery (New York Harbor) (8518750). Water there has been running about
+  0.53 ft above predictions. Flood level used 6.6 ft MLLW. Check the Nati
+ onal Weather Service water level forecast for The Battery (New York Harb
+ or) before you go: https://water.noaa.gov/gauges/batn6 . Map flooding wi
+ th the Sea Level Rise app for Catch the King: https://www.vims.edu/kingt
+ ide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ny-BATT-20270421@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270421T203100
+DTEND;TZID=America/New_York:20270421T223100
+SUMMARY:Highest tides of the month near The Battery (New York Harbor) (17
+ % chance of flooding)
+DESCRIPTION:Predicted high tide 5.62 ft MLLW at 9:31 PM at NOAA gauge The
+  Battery (New York Harbor) (8518750). Water there has been running about
+  0.53 ft above predictions. Flood level used 6.6 ft MLLW. Check the Nati
+ onal Weather Service water level forecast for The Battery (New York Harb
+ or) before you go: https://water.noaa.gov/gauges/batn6 . Map flooding wi
+ th the Sea Level Rise app for Catch the King: https://www.vims.edu/kingt
+ ide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ny-BATT-20270506@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270506T194700
+DTEND;TZID=America/New_York:20270506T214700
+SUMMARY:Highest tides of the month near The Battery (New York Harbor) (26
+ % chance of flooding)
+DESCRIPTION:Predicted high tide 5.79 ft MLLW at 8:47 PM at NOAA gauge The
+  Battery (New York Harbor) (8518750). Water there has been running about
+  0.53 ft above predictions. Flood level used 6.6 ft MLLW. Check the Nati
+ onal Weather Service water level forecast for The Battery (New York Harb
+ or) before you go: https://water.noaa.gov/gauges/batn6 . Map flooding wi
+ th the Sea Level Rise app for Catch the King: https://www.vims.edu/kingt
+ ide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ny-BATT-20270507@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270507T203000
+DTEND;TZID=America/New_York:20270507T223000
+SUMMARY:Highest tides of the month near The Battery (New York Harbor) (28
+ % chance of flooding)
+DESCRIPTION:Predicted high tide 5.83 ft MLLW at 9:30 PM at NOAA gauge The
+  Battery (New York Harbor) (8518750). Water there has been running about
+  0.53 ft above predictions. Flood level used 6.6 ft MLLW. Check the Nati
+ onal Weather Service water level forecast for The Battery (New York Harb
+ or) before you go: https://water.noaa.gov/gauges/batn6 . Map flooding wi
+ th the Sea Level Rise app for Catch the King: https://www.vims.edu/kingt
+ ide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ny-BATT-20270508@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270508T212000
+DTEND;TZID=America/New_York:20270508T232000
+SUMMARY:Highest tides of the month near The Battery (New York Harbor) (22
+ % chance of flooding)
+DESCRIPTION:Predicted high tide 5.73 ft MLLW at 10:20 PM at NOAA gauge Th
+ e Battery (New York Harbor) (8518750). Water there has been running abou
+ t 0.53 ft above predictions. Flood level used 6.6 ft MLLW. Check the Nat
+ ional Weather Service water level forecast for The Battery (New York Har
+ bor) before you go: https://water.noaa.gov/gauges/batn6 . Map flooding w
+ ith the Sea Level Rise app for Catch the King: https://www.vims.edu/king
+ tide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ny-BATT-20270603@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270603T184200
+DTEND;TZID=America/New_York:20270603T204200
+SUMMARY:Amplified tide near The Battery (New York Harbor) (31% chance of 
+ flooding)
+DESCRIPTION:Predicted high tide 5.86 ft MLLW at 7:42 PM at NOAA gauge The
+  Battery (New York Harbor) (8518750). Water there has been running about
+  0.53 ft above predictions. Flood level used 6.6 ft MLLW. Check the Nati
+ onal Weather Service water level forecast for The Battery (New York Harb
+ or) before you go: https://water.noaa.gov/gauges/batn6 . Map flooding wi
+ th the Sea Level Rise app for Catch the King: https://www.vims.edu/kingt
+ ide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ny-BATT-20270604@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270604T192800
+DTEND;TZID=America/New_York:20270604T212800
+SUMMARY:Amplified tide near The Battery (New York Harbor) (44% chance of 
+ flooding)
+DESCRIPTION:Predicted high tide 6.03 ft MLLW at 8:28 PM at NOAA gauge The
+  Battery (New York Harbor) (8518750). Water there has been running about
+  0.53 ft above predictions. Flood level used 6.6 ft MLLW. Check the Nati
+ onal Weather Service water level forecast for The Battery (New York Harb
+ or) before you go: https://water.noaa.gov/gauges/batn6 . Map flooding wi
+ th the Sea Level Rise app for Catch the King: https://www.vims.edu/kingt
+ ide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ny-BATT-20270605@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270605T201900
+DTEND;TZID=America/New_York:20270605T221900
+SUMMARY:Amplified tide near The Battery (New York Harbor) (46% chance of 
+ flooding)
+DESCRIPTION:Predicted high tide 6.05 ft MLLW at 9:19 PM at NOAA gauge The
+  Battery (New York Harbor) (8518750). Water there has been running about
+  0.53 ft above predictions. Flood level used 6.6 ft MLLW. Check the Nati
+ onal Weather Service water level forecast for The Battery (New York Harb
+ or) before you go: https://water.noaa.gov/gauges/batn6 . Map flooding wi
+ th the Sea Level Rise app for Catch the King: https://www.vims.edu/kingt
+ ide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ny-BATT-20270606@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270606T211400
+DTEND;TZID=America/New_York:20270606T231400
+SUMMARY:Amplified tide near The Battery (New York Harbor) (36% chance of 
+ flooding)
+DESCRIPTION:Predicted high tide 5.94 ft MLLW at 10:14 PM at NOAA gauge Th
+ e Battery (New York Harbor) (8518750). Water there has been running abou
+ t 0.53 ft above predictions. Flood level used 6.6 ft MLLW. Check the Nat
+ ional Weather Service water level forecast for The Battery (New York Har
+ bor) before you go: https://water.noaa.gov/gauges/batn6 . Map flooding w
+ ith the Sea Level Rise app for Catch the King: https://www.vims.edu/king
+ tide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ny-BATT-20270702@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270702T182300
+DTEND;TZID=America/New_York:20270702T202300
+SUMMARY:Amplified tide near The Battery (New York Harbor) (37% chance of 
+ flooding)
+DESCRIPTION:Predicted high tide 5.95 ft MLLW at 7:23 PM at NOAA gauge The
+  Battery (New York Harbor) (8518750). Water there has been running about
+  0.53 ft above predictions. Flood level used 6.6 ft MLLW. Check the Nati
+ onal Weather Service water level forecast for The Battery (New York Harb
+ or) before you go: https://water.noaa.gov/gauges/batn6 . Map flooding wi
+ th the Sea Level Rise app for Catch the King: https://www.vims.edu/kingt
+ ide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ny-BATT-20270703@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270703T191600
+DTEND;TZID=America/New_York:20270703T211600
+SUMMARY:King tide near The Battery (New York Harbor) (55% chance of flood
+ ing)
+DESCRIPTION:Predicted high tide 6.13 ft MLLW at 8:16 PM at NOAA gauge The
+  Battery (New York Harbor) (8518750). Water there has been running about
+  0.53 ft above predictions. Flood level used 6.6 ft MLLW. Check the Nati
+ onal Weather Service water level forecast for The Battery (New York Harb
+ or) before you go: https://water.noaa.gov/gauges/batn6 . Map flooding wi
+ th the Sea Level Rise app for Catch the King: https://www.vims.edu/kingt
+ ide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ny-BATT-20270704@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270704T200900
+DTEND;TZID=America/New_York:20270704T220900
+SUMMARY:King tide near The Battery (New York Harbor) (59% chance of flood
+ ing)
+DESCRIPTION:Predicted high tide 6.17 ft MLLW at 9:09 PM at NOAA gauge The
+  Battery (New York Harbor) (8518750). Water there has been running about
+  0.53 ft above predictions. Flood level used 6.6 ft MLLW. Check the Nati
+ onal Weather Service water level forecast for The Battery (New York Harb
+ or) before you go: https://water.noaa.gov/gauges/batn6 . Map flooding wi
+ th the Sea Level Rise app for Catch the King: https://www.vims.edu/kingt
+ ide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ny-BATT-20270705@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270705T210400
+DTEND;TZID=America/New_York:20270705T230400
+SUMMARY:Amplified tide near The Battery (New York Harbor) (48% chance of 
+ flooding)
+DESCRIPTION:Predicted high tide 6.07 ft MLLW at 10:04 PM at NOAA gauge Th
+ e Battery (New York Harbor) (8518750). Water there has been running abou
+ t 0.53 ft above predictions. Flood level used 6.6 ft MLLW. Check the Nat
+ ional Weather Service water level forecast for The Battery (New York Har
+ bor) before you go: https://water.noaa.gov/gauges/batn6 . Map flooding w
+ ith the Sea Level Rise app for Catch the King: https://www.vims.edu/king
+ tide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ny-BATT-20270706@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270706T220200
+DTEND;TZID=America/New_York:20270707T000200
+SUMMARY:Amplified tide near The Battery (New York Harbor) (30% chance of 
+ flooding)
+DESCRIPTION:Predicted high tide 5.86 ft MLLW at 11:02 PM at NOAA gauge Th
+ e Battery (New York Harbor) (8518750). Water there has been running abou
+ t 0.53 ft above predictions. Flood level used 6.6 ft MLLW. Check the Nat
+ ional Weather Service water level forecast for The Battery (New York Har
+ bor) before you go: https://water.noaa.gov/gauges/batn6 . Map flooding w
+ ith the Sea Level Rise app for Catch the King: https://www.vims.edu/king
+ tide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ny-BATT-20270731@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270731T181100
+DTEND;TZID=America/New_York:20270731T201100
+SUMMARY:Amplified tide near The Battery (New York Harbor) (38% chance of 
+ flooding)
+DESCRIPTION:Predicted high tide 5.96 ft MLLW at 7:11 PM at NOAA gauge The
+  Battery (New York Harbor) (8518750). Water there has been running about
+  0.53 ft above predictions. Flood level used 6.6 ft MLLW. Check the Nati
+ onal Weather Service water level forecast for The Battery (New York Harb
+ or) before you go: https://water.noaa.gov/gauges/batn6 . Map flooding wi
+ th the Sea Level Rise app for Catch the King: https://www.vims.edu/kingt
+ ide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ny-BATT-20270801@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270801T190500
+DTEND;TZID=America/New_York:20270801T210500
+SUMMARY:King tide near The Battery (New York Harbor) (58% chance of flood
+ ing)
+DESCRIPTION:Predicted high tide 6.16 ft MLLW at 8:05 PM at NOAA gauge The
+  Battery (New York Harbor) (8518750). Water there has been running about
+  0.53 ft above predictions. Flood level used 6.6 ft MLLW. Check the Nati
+ onal Weather Service water level forecast for The Battery (New York Harb
+ or) before you go: https://water.noaa.gov/gauges/batn6 . Map flooding wi
+ th the Sea Level Rise app for Catch the King: https://www.vims.edu/kingt
+ ide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ny-BATT-20270802@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270802T195700
+DTEND;TZID=America/New_York:20270802T215700
+SUMMARY:King tide near The Battery (New York Harbor) (63% chance of flood
+ ing)
+DESCRIPTION:Predicted high tide 6.21 ft MLLW at 8:57 PM at NOAA gauge The
+  Battery (New York Harbor) (8518750). Water there has been running about
+  0.53 ft above predictions. Flood level used 6.6 ft MLLW. Check the Nati
+ onal Weather Service water level forecast for The Battery (New York Harb
+ or) before you go: https://water.noaa.gov/gauges/batn6 . Map flooding wi
+ th the Sea Level Rise app for Catch the King: https://www.vims.edu/kingt
+ ide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ny-BATT-20270803@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270803T204900
+DTEND;TZID=America/New_York:20270803T224900
+SUMMARY:King tide near The Battery (New York Harbor) (53% chance of flood
+ ing)
+DESCRIPTION:Predicted high tide 6.11 ft MLLW at 9:49 PM at NOAA gauge The
+  Battery (New York Harbor) (8518750). Water there has been running about
+  0.53 ft above predictions. Flood level used 6.6 ft MLLW. Check the Nati
+ onal Weather Service water level forecast for The Battery (New York Harb
+ or) before you go: https://water.noaa.gov/gauges/batn6 . Map flooding wi
+ th the Sea Level Rise app for Catch the King: https://www.vims.edu/kingt
+ ide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ny-BATT-20270804@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270804T214200
+DTEND;TZID=America/New_York:20270804T234200
+SUMMARY:Amplified tide near The Battery (New York Harbor) (31% chance of 
+ flooding)
+DESCRIPTION:Predicted high tide 5.87 ft MLLW at 10:42 PM at NOAA gauge Th
+ e Battery (New York Harbor) (8518750). Water there has been running abou
+ t 0.53 ft above predictions. Flood level used 6.6 ft MLLW. Check the Nat
+ ional Weather Service water level forecast for The Battery (New York Har
+ bor) before you go: https://water.noaa.gov/gauges/batn6 . Map flooding w
+ ith the Sea Level Rise app for Catch the King: https://www.vims.edu/king
+ tide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ny-BATT-20270829@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270829T175800
+DTEND;TZID=America/New_York:20270829T195800
+SUMMARY:Amplified tide near The Battery (New York Harbor) (33% chance of 
+ flooding)
+DESCRIPTION:Predicted high tide 5.90 ft MLLW at 6:58 PM at NOAA gauge The
+  Battery (New York Harbor) (8518750). Water there has been running about
+  0.53 ft above predictions. Flood level used 6.6 ft MLLW. Check the Nati
+ onal Weather Service water level forecast for The Battery (New York Harb
+ or) before you go: https://water.noaa.gov/gauges/batn6 . Map flooding wi
+ th the Sea Level Rise app for Catch the King: https://www.vims.edu/kingt
+ ide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ny-BATT-20270830@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270830T185000
+DTEND;TZID=America/New_York:20270830T205000
+SUMMARY:Amplified tide near The Battery (New York Harbor) (51% chance of 
+ flooding)
+DESCRIPTION:Predicted high tide 6.09 ft MLLW at 7:50 PM at NOAA gauge The
+  Battery (New York Harbor) (8518750). Water there has been running about
+  0.53 ft above predictions. Flood level used 6.6 ft MLLW. Check the Nati
+ onal Weather Service water level forecast for The Battery (New York Harb
+ or) before you go: https://water.noaa.gov/gauges/batn6 . Map flooding wi
+ th the Sea Level Rise app for Catch the King: https://www.vims.edu/kingt
+ ide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ny-BATT-20270831@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270831T194000
+DTEND;TZID=America/New_York:20270831T214000
+SUMMARY:King tide near The Battery (New York Harbor) (55% chance of flood
+ ing)
+DESCRIPTION:Predicted high tide 6.13 ft MLLW at 8:40 PM at NOAA gauge The
+  Battery (New York Harbor) (8518750). Water there has been running about
+  0.53 ft above predictions. Flood level used 6.6 ft MLLW. Check the Nati
+ onal Weather Service water level forecast for The Battery (New York Harb
+ or) before you go: https://water.noaa.gov/gauges/batn6 . Map flooding wi
+ th the Sea Level Rise app for Catch the King: https://www.vims.edu/kingt
+ ide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ny-BATT-20270901@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270901T081300
+DTEND;TZID=America/New_York:20270901T101300
+SUMMARY:Amplified tide near The Battery (New York Harbor) (42% chance of 
+ flooding)
+DESCRIPTION:Predicted high tide 5.95 ft MLLW at 9:13 AM at NOAA gauge The
+  Battery (New York Harbor) (8518750). Water there has been running about
+  0.53 ft above predictions. Flood level used 6.6 ft MLLW. Check the Nati
+ onal Weather Service water level forecast for The Battery (New York Harb
+ or) before you go: https://water.noaa.gov/gauges/batn6 . Map flooding wi
+ th the Sea Level Rise app for Catch the King: https://www.vims.edu/kingt
+ ide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ny-BATT-20270902@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270902T090200
+DTEND;TZID=America/New_York:20270902T110200
+SUMMARY:Amplified tide near The Battery (New York Harbor) (43% chance of 
+ flooding)
+DESCRIPTION:Predicted high tide 6.02 ft MLLW at 10:02 AM at NOAA gauge Th
+ e Battery (New York Harbor) (8518750). Water there has been running abou
+ t 0.53 ft above predictions. Flood level used 6.6 ft MLLW. Check the Nat
+ ional Weather Service water level forecast for The Battery (New York Har
+ bor) before you go: https://water.noaa.gov/gauges/batn6 . Map flooding w
+ ith the Sea Level Rise app for Catch the King: https://www.vims.edu/king
+ tide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ny-BATT-20270903@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270903T095300
+DTEND;TZID=America/New_York:20270903T115300
+SUMMARY:Amplified tide near The Battery (New York Harbor) (36% chance of 
+ flooding)
+DESCRIPTION:Predicted high tide 5.94 ft MLLW at 10:53 AM at NOAA gauge Th
+ e Battery (New York Harbor) (8518750). Water there has been running abou
+ t 0.53 ft above predictions. Flood level used 6.6 ft MLLW. Check the Nat
+ ional Weather Service water level forecast for The Battery (New York Har
+ bor) before you go: https://water.noaa.gov/gauges/batn6 . Map flooding w
+ ith the Sea Level Rise app for Catch the King: https://www.vims.edu/king
+ tide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ny-BATT-20270928@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270928T061600
+DTEND;TZID=America/New_York:20270928T081600
+SUMMARY:Highest tides of the month near The Battery (New York Harbor) (28
+ % chance of flooding)
+DESCRIPTION:Predicted high tide 5.70 ft MLLW at 7:16 AM at NOAA gauge The
+  Battery (New York Harbor) (8518750). Water there has been running about
+  0.53 ft above predictions. Flood level used 6.6 ft MLLW. Check the Nati
+ onal Weather Service water level forecast for The Battery (New York Harb
+ or) before you go: https://water.noaa.gov/gauges/batn6 . Map flooding wi
+ th the Sea Level Rise app for Catch the King: https://www.vims.edu/kingt
+ ide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ny-BATT-20270929@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270929T070400
+DTEND;TZID=America/New_York:20270929T090400
+SUMMARY:Amplified tide near The Battery (New York Harbor) (44% chance of 
+ flooding)
+DESCRIPTION:Predicted high tide 6.03 ft MLLW at 8:04 AM at NOAA gauge The
+  Battery (New York Harbor) (8518750). Water there has been running about
+  0.53 ft above predictions. Flood level used 6.6 ft MLLW. Check the Nati
+ onal Weather Service water level forecast for The Battery (New York Harb
+ or) before you go: https://water.noaa.gov/gauges/batn6 . Map flooding wi
+ th the Sea Level Rise app for Catch the King: https://www.vims.edu/kingt
+ ide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ny-BATT-20270930@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270930T074900
+DTEND;TZID=America/New_York:20270930T094900
+SUMMARY:King tide near The Battery (New York Harbor) (61% chance of flood
+ ing)
+DESCRIPTION:Predicted high tide 6.18 ft MLLW at 8:49 AM at NOAA gauge The
+  Battery (New York Harbor) (8518750). Water there has been running about
+  0.53 ft above predictions. Flood level used 6.6 ft MLLW. Check the Nati
+ onal Weather Service water level forecast for The Battery (New York Harb
+ or) before you go: https://water.noaa.gov/gauges/batn6 . Map flooding wi
+ th the Sea Level Rise app for Catch the King: https://www.vims.edu/kingt
+ ide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ny-BATT-20271001@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271001T083500
+DTEND;TZID=America/New_York:20271001T103500
+SUMMARY:King tide near The Battery (New York Harbor) (58% chance of flood
+ ing)
+DESCRIPTION:Predicted high tide 6.16 ft MLLW at 9:35 AM at NOAA gauge The
+  Battery (New York Harbor) (8518750). Water there has been running about
+  0.53 ft above predictions. Flood level used 6.6 ft MLLW. Check the Nati
+ onal Weather Service water level forecast for The Battery (New York Harb
+ or) before you go: https://water.noaa.gov/gauges/batn6 . Map flooding wi
+ th the Sea Level Rise app for Catch the King: https://www.vims.edu/kingt
+ ide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ny-BATT-20271002@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271002T092100
+DTEND;TZID=America/New_York:20271002T112100
+SUMMARY:Amplified tide near The Battery (New York Harbor) (40% chance of 
+ flooding)
+DESCRIPTION:Predicted high tide 5.98 ft MLLW at 10:21 AM at NOAA gauge Th
+ e Battery (New York Harbor) (8518750). Water there has been running abou
+ t 0.53 ft above predictions. Flood level used 6.6 ft MLLW. Check the Nat
+ ional Weather Service water level forecast for The Battery (New York Har
+ bor) before you go: https://water.noaa.gov/gauges/batn6 . Map flooding w
+ ith the Sea Level Rise app for Catch the King: https://www.vims.edu/king
+ tide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ny-BATT-20271028@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271028T064200
+DTEND;TZID=America/New_York:20271028T084200
+SUMMARY:Amplified tide near The Battery (New York Harbor) (42% chance of 
+ flooding)
+DESCRIPTION:Predicted high tide 6.00 ft MLLW at 7:42 AM at NOAA gauge The
+  Battery (New York Harbor) (8518750). Water there has been running about
+  0.53 ft above predictions. Flood level used 6.6 ft MLLW. Check the Nati
+ onal Weather Service water level forecast for The Battery (New York Harb
+ or) before you go: https://water.noaa.gov/gauges/batn6 . Map flooding wi
+ th the Sea Level Rise app for Catch the King: https://www.vims.edu/kingt
+ ide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ny-BATT-20271029@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271029T072600
+DTEND;TZID=America/New_York:20271029T092600
+SUMMARY:Amplified tide near The Battery (New York Harbor) (49% chance of 
+ flooding)
+DESCRIPTION:Predicted high tide 6.08 ft MLLW at 8:26 AM at NOAA gauge The
+  Battery (New York Harbor) (8518750). Water there has been running about
+  0.53 ft above predictions. Flood level used 6.6 ft MLLW. Check the Nati
+ onal Weather Service water level forecast for The Battery (New York Harb
+ or) before you go: https://water.noaa.gov/gauges/batn6 . Map flooding wi
+ th the Sea Level Rise app for Catch the King: https://www.vims.edu/kingt
+ ide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ny-BATT-20271030@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271030T080900
+DTEND;TZID=America/New_York:20271030T100900
+SUMMARY:Amplified tide near The Battery (New York Harbor) (41% chance of 
+ flooding)
+DESCRIPTION:Predicted high tide 5.99 ft MLLW at 9:09 AM at NOAA gauge The
+  Battery (New York Harbor) (8518750). Water there has been running about
+  0.53 ft above predictions. Flood level used 6.6 ft MLLW. Check the Nati
+ onal Weather Service water level forecast for The Battery (New York Harb
+ or) before you go: https://water.noaa.gov/gauges/batn6 . Map flooding wi
+ th the Sea Level Rise app for Catch the King: https://www.vims.edu/kingt
+ ide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ny-BATT-20271114@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271114T062700
+DTEND;TZID=America/New_York:20271114T082700
+SUMMARY:Highest tides of the month near The Battery (New York Harbor) (19
+ % chance of flooding)
+DESCRIPTION:Predicted high tide 5.65 ft MLLW at 7:27 AM at NOAA gauge The
+  Battery (New York Harbor) (8518750). Water there has been running about
+  0.53 ft above predictions. Flood level used 6.6 ft MLLW. Check the Nati
+ onal Weather Service water level forecast for The Battery (New York Harb
+ or) before you go: https://water.noaa.gov/gauges/batn6 . Map flooding wi
+ th the Sea Level Rise app for Catch the King: https://www.vims.edu/kingt
+ ide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ny-BATT-20271115@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271115T070600
+DTEND;TZID=America/New_York:20271115T090600
+SUMMARY:Highest tides of the month near The Battery (New York Harbor) (22
+ % chance of flooding)
+DESCRIPTION:Predicted high tide 5.72 ft MLLW at 8:06 AM at NOAA gauge The
+  Battery (New York Harbor) (8518750). Water there has been running about
+  0.53 ft above predictions. Flood level used 6.6 ft MLLW. Check the Nati
+ onal Weather Service water level forecast for The Battery (New York Harb
+ or) before you go: https://water.noaa.gov/gauges/batn6 . Map flooding wi
+ th the Sea Level Rise app for Catch the King: https://www.vims.edu/kingt
+ ide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ny-BATT-20271116@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271116T075000
+DTEND;TZID=America/New_York:20271116T095000
+SUMMARY:Highest tides of the month near The Battery (New York Harbor) (20
+ % chance of flooding)
+DESCRIPTION:Predicted high tide 5.67 ft MLLW at 8:50 AM at NOAA gauge The
+  Battery (New York Harbor) (8518750). Water there has been running about
+  0.53 ft above predictions. Flood level used 6.6 ft MLLW. Check the Nati
+ onal Weather Service water level forecast for The Battery (New York Harb
+ or) before you go: https://water.noaa.gov/gauges/batn6 . Map flooding wi
+ th the Sea Level Rise app for Catch the King: https://www.vims.edu/kingt
+ ide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ny-BATT-20271213@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271213T060900
+DTEND;TZID=America/New_York:20271213T080900
+SUMMARY:Highest tides of the month near The Battery (New York Harbor) (15
+ % chance of flooding)
+DESCRIPTION:Predicted high tide 5.56 ft MLLW at 7:09 AM at NOAA gauge The
+  Battery (New York Harbor) (8518750). Water there has been running about
+  0.53 ft above predictions. Flood level used 6.6 ft MLLW. Check the Nati
+ onal Weather Service water level forecast for The Battery (New York Harb
+ or) before you go: https://water.noaa.gov/gauges/batn6 . Map flooding wi
+ th the Sea Level Rise app for Catch the King: https://www.vims.edu/kingt
+ ide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ny-BATT-20271214@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271214T065500
+DTEND;TZID=America/New_York:20271214T085500
+SUMMARY:Highest tides of the month near The Battery (New York Harbor) (19
+ % chance of flooding)
+DESCRIPTION:Predicted high tide 5.67 ft MLLW at 7:55 AM at NOAA gauge The
+  Battery (New York Harbor) (8518750). Water there has been running about
+  0.53 ft above predictions. Flood level used 6.6 ft MLLW. Check the Nati
+ onal Weather Service water level forecast for The Battery (New York Harb
+ or) before you go: https://water.noaa.gov/gauges/batn6 . Map flooding wi
+ th the Sea Level Rise app for Catch the King: https://www.vims.edu/kingt
+ ide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ny-BATT-20271215@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271215T074500
+DTEND;TZID=America/New_York:20271215T094500
+SUMMARY:Highest tides of the month near The Battery (New York Harbor) (18
+ % chance of flooding)
+DESCRIPTION:Predicted high tide 5.64 ft MLLW at 8:45 AM at NOAA gauge The
+  Battery (New York Harbor) (8518750). Water there has been running about
+  0.53 ft above predictions. Flood level used 6.6 ft MLLW. Check the Nati
+ onal Weather Service water level forecast for The Battery (New York Harb
+ or) before you go: https://water.noaa.gov/gauges/batn6 . Map flooding wi
+ th the Sea Level Rise app for Catch the King: https://www.vims.edu/kingt
+ ide/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR
