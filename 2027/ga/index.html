@@ -1,3 +1,7 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Georgia Tidal Flooding Calendar 2027</title>
 <meta name="claude:viewport-fit-sides" content="cover">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -34,7 +38,8 @@ h1 span{color:var(--navy)}
 .intro{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:16px;margin:14px 0 4px}
 @media (max-width:860px){.intro{grid-template-columns:minmax(0,1fr)}}
 .intro p{margin:0 0 6px;max-width:70ch}
-.intro .links{display:flex;flex-wrap:wrap;gap:4px 16px;font-size:14px}
+.intro .links{display:grid;grid-template-columns:repeat(2,max-content);gap:4px 32px;font-size:14px}
+@media (max-width:520px){.intro .links{grid-template-columns:minmax(0,1fr)}}
 .intro a{color:var(--navy)}
 .ctk{display:inline;font-weight:700;white-space:nowrap}
 .ctk img{height:1.25em;width:auto;vertical-align:-0.28em;margin-right:3px}
@@ -95,7 +100,7 @@ button:focus-visible,select:focus-visible,input:focus-visible,.day:focus-visible
 .day.dim{opacity:.28}
 .day.sel{border-color:var(--flood);border-width:2px}
 .day .m{display:none}
-.strip{position:absolute;left:2px;right:2px;bottom:2px;display:grid;grid-template-columns:repeat(6,1fr);gap:1px;height:4px}
+.day>.strip{position:absolute;left:2px;right:2px;bottom:2px;display:grid;grid-template-columns:repeat(6,1fr);gap:1px;height:4px}
 .strip i{border-radius:1px;background:var(--line)}
 .strip i.r1{background:var(--amp)} .strip i.r2{background:var(--king)}
 .day.t2 .strip i{outline:1px solid rgba(255,255,255,.5)}
@@ -141,7 +146,7 @@ svg text{fill:var(--muted);font-family:var(--body)}
 
 <div class="intro">
   <div>
-    <p><b>Catch the King</b> is a king tide flood mapping event that invites community volunteers to use Wetlands Watch's "Sea Level Rise" mobile app to collect inundation data in their neighborhoods. Tide Captains with The Landings Association have brought it to Skidaway Island, Georgia. This calendar shows when the highest tides of 2027 are most likely to put water over low ground, so you can plan flood mapping all year.</p>
+    <p><b>Catch the King</b> is a community science tidal flood mapping effort, originated in Virginia by Wetlands Watch, the Virginia Institute of Marine Science (VIMS), and Virginia local media organizations. Catch the King is the Guinness World Record-holding initiative that invites community volunteers to use Wetlands Watch's "Sea Level Rise" mobile app to collect king tide and storm tide inundation data in their neighborhoods. Tide Captains with The Landings Association have brought it to Skidaway Island. This dynamic calendar brings the same approach to Skidaway Island and Savannah, Georgia. It shows when the highest tides of 2027 are most likely to inundate low-lying areas in the Skidaway Island area, so you can plan flood mapping all year.</p>
     <div class="links"><a href="https://water.noaa.gov/gauges/fpkg1" target="_blank" rel="noopener">NWS | Fort Pulaski Water Level Forecast</a><a href="https://tidesandcurrents.noaa.gov/stationhome.html?id=8670870" target="_blank" rel="noopener">NOAA | Fort Pulaski Tide Gauge</a><a href="https://www.vims.edu/kingtide/" target="_blank" rel="noopener">VIMS | Catch the King</a><a href="https://www.wetlandswatch.org/what-is-a-king-tide" target="_blank" rel="noopener">Wetlands Watch | What Is a King Tide?</a></div>
   </div>
   <div>
