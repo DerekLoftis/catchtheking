@@ -18,5 +18,5 @@ pip install ephem astral pandas openpyxl scipy scikit-image shapely pyproj
 9. `python3 printpdf.py S S/web/print.html`, then `node print_to_pdf.js <abs path>/print.html <out>.pdf`
 10. `python3 xlsx.py S <out_dir>/NC_Tidal_Flooding_Calendar_2027_data.xlsx`
 
-Flood levels (Derek 2026-11-30): NWS action at Duck 5.0, Beaufort 4.5, Wrightsville Beach 5.5; local matched to Beaufort King-day frequency (freqmatch_bft.py) at ORIN 1.9, HATT 1.3, WILM 5.6. Amplified = King - 0.25 ft.
+Flood levels (Derek 2026-11-30): NWS action at Duck 5.0, Beaufort 4.5, Wrightsville Beach 5.5; local matched to Beaufort King-day frequency (freqmatch_bft.py) at ORIN 1.9, HATT 1.3, WILM 5.6. Amplified = 67th-percentile residual (about 1 in 3; higher NC CSI than King - 0.25 ft).
 All-NC dark = 3+ of 6 gauges at King. Note: fetch.py in md_calendar_2027/code has a misplaced comment that breaks the `with` line; fixed here.
