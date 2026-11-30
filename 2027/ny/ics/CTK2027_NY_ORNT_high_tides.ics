@@ -1,0 +1,810 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//VIMS CCRM//New York Tidal Flooding Calendar 2027//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:2027 high tides (NY) - Orient
+X-WR-TIMEZONE:America/New_York
+REFRESH-INTERVAL;VALUE=DURATION:P7D
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:ctk2027-ny-ORNT-20270120@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270120T065300
+DTEND;TZID=America/New_York:20270120T085300
+SUMMARY:Highest tides of the month near Orient (16% chance of flooding)
+DESCRIPTION:Predicted high tide 3.14 ft MLLW at 7:53 AM at NOAA tide stat
+ ion Orient (8511671). Predicted only: no water level sensor here\, so th
+ e chance comes from the NOAA gauge at Montauk. Check the National Weathe
+ r Service water level forecast for Montauk before you go: https://water.
+ noaa.gov/gauges/mtkn6 . Map flooding with the Sea Level Rise app for Cat
+ ch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ny-ORNT-20270121@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270121T074800
+DTEND;TZID=America/New_York:20270121T094800
+SUMMARY:Highest tides of the month near Orient (19% chance of flooding)
+DESCRIPTION:Predicted high tide 3.20 ft MLLW at 8:48 AM at NOAA tide stat
+ ion Orient (8511671). Predicted only: no water level sensor here\, so th
+ e chance comes from the NOAA gauge at Montauk. Check the National Weathe
+ r Service water level forecast for Montauk before you go: https://water.
+ noaa.gov/gauges/mtkn6 . Map flooding with the Sea Level Rise app for Cat
+ ch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ny-ORNT-20270122@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270122T084000
+DTEND;TZID=America/New_York:20270122T104000
+SUMMARY:Highest tides of the month near Orient (19% chance of flooding)
+DESCRIPTION:Predicted high tide 3.19 ft MLLW at 9:40 AM at NOAA tide stat
+ ion Orient (8511671). Predicted only: no water level sensor here\, so th
+ e chance comes from the NOAA gauge at Montauk. Check the National Weathe
+ r Service water level forecast for Montauk before you go: https://water.
+ noaa.gov/gauges/mtkn6 . Map flooding with the Sea Level Rise app for Cat
+ ch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ny-ORNT-20270218@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270218T064100
+DTEND;TZID=America/New_York:20270218T084100
+SUMMARY:Highest tides of the month near Orient (9% chance of flooding)
+DESCRIPTION:Predicted high tide 2.98 ft MLLW at 7:41 AM at NOAA tide stat
+ ion Orient (8511671). Predicted only: no water level sensor here\, so th
+ e chance comes from the NOAA gauge at Montauk. Check the National Weathe
+ r Service water level forecast for Montauk before you go: https://water.
+ noaa.gov/gauges/mtkn6 . Map flooding with the Sea Level Rise app for Cat
+ ch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ny-ORNT-20270219@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270219T073600
+DTEND;TZID=America/New_York:20270219T093600
+SUMMARY:Highest tides of the month near Orient (11% chance of flooding)
+DESCRIPTION:Predicted high tide 3.03 ft MLLW at 8:36 AM at NOAA tide stat
+ ion Orient (8511671). Predicted only: no water level sensor here\, so th
+ e chance comes from the NOAA gauge at Montauk. Check the National Weathe
+ r Service water level forecast for Montauk before you go: https://water.
+ noaa.gov/gauges/mtkn6 . Map flooding with the Sea Level Rise app for Cat
+ ch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ny-ORNT-20270220@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270220T082700
+DTEND;TZID=America/New_York:20270220T102700
+SUMMARY:Highest tides of the month near Orient (11% chance of flooding)
+DESCRIPTION:Predicted high tide 3.01 ft MLLW at 9:27 AM at NOAA tide stat
+ ion Orient (8511671). Predicted only: no water level sensor here\, so th
+ e chance comes from the NOAA gauge at Montauk. Check the National Weathe
+ r Service water level forecast for Montauk before you go: https://water.
+ noaa.gov/gauges/mtkn6 . Map flooding with the Sea Level Rise app for Cat
+ ch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ny-ORNT-20270320@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270320T082300
+DTEND;TZID=America/New_York:20270320T102300
+SUMMARY:Highest tides of the month near Orient (10% chance of flooding)
+DESCRIPTION:Predicted high tide 2.86 ft MLLW at 9:23 AM at NOAA tide stat
+ ion Orient (8511671). Predicted only: no water level sensor here\, so th
+ e chance comes from the NOAA gauge at Montauk. Check the National Weathe
+ r Service water level forecast for Montauk before you go: https://water.
+ noaa.gov/gauges/mtkn6 . Map flooding with the Sea Level Rise app for Cat
+ ch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ny-ORNT-20270321@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270321T213300
+DTEND;TZID=America/New_York:20270321T233300
+SUMMARY:Highest tides of the month near Orient (16% chance of flooding)
+DESCRIPTION:Predicted high tide 3.14 ft MLLW at 10:33 PM at NOAA tide sta
+ tion Orient (8511671). Predicted only: no water level sensor here\, so t
+ he chance comes from the NOAA gauge at Montauk. Check the National Weath
+ er Service water level forecast for Montauk before you go: https://water
+ .noaa.gov/gauges/mtkn6 . Map flooding with the Sea Level Rise app for Ca
+ tch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ny-ORNT-20270322@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270322T221800
+DTEND;TZID=America/New_York:20270323T001800
+SUMMARY:Highest tides of the month near Orient (18% chance of flooding)
+DESCRIPTION:Predicted high tide 3.19 ft MLLW at 11:18 PM at NOAA tide sta
+ tion Orient (8511671). Predicted only: no water level sensor here\, so t
+ he chance comes from the NOAA gauge at Montauk. Check the National Weath
+ er Service water level forecast for Montauk before you go: https://water
+ .noaa.gov/gauges/mtkn6 . Map flooding with the Sea Level Rise app for Ca
+ tch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ny-ORNT-20270418@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270418T202800
+DTEND;TZID=America/New_York:20270418T222800
+SUMMARY:Highest tides of the month near Orient (21% chance of flooding)
+DESCRIPTION:Predicted high tide 3.23 ft MLLW at 9:28 PM at NOAA tide stat
+ ion Orient (8511671). Predicted only: no water level sensor here\, so th
+ e chance comes from the NOAA gauge at Montauk. Check the National Weathe
+ r Service water level forecast for Montauk before you go: https://water.
+ noaa.gov/gauges/mtkn6 . Map flooding with the Sea Level Rise app for Cat
+ ch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ny-ORNT-20270419@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270419T211200
+DTEND;TZID=America/New_York:20270419T231200
+SUMMARY:Highest tides of the month near Orient (26% chance of flooding)
+DESCRIPTION:Predicted high tide 3.30 ft MLLW at 10:12 PM at NOAA tide sta
+ tion Orient (8511671). Predicted only: no water level sensor here\, so t
+ he chance comes from the NOAA gauge at Montauk. Check the National Weath
+ er Service water level forecast for Montauk before you go: https://water
+ .noaa.gov/gauges/mtkn6 . Map flooding with the Sea Level Rise app for Ca
+ tch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ny-ORNT-20270420@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270420T215300
+DTEND;TZID=America/New_York:20270420T235300
+SUMMARY:Highest tides of the month near Orient (25% chance of flooding)
+DESCRIPTION:Predicted high tide 3.29 ft MLLW at 10:53 PM at NOAA tide sta
+ tion Orient (8511671). Predicted only: no water level sensor here\, so t
+ he chance comes from the NOAA gauge at Montauk. Check the National Weath
+ er Service water level forecast for Montauk before you go: https://water
+ .noaa.gov/gauges/mtkn6 . Map flooding with the Sea Level Rise app for Ca
+ tch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ny-ORNT-20270505@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270505T211600
+DTEND;TZID=America/New_York:20270505T231600
+SUMMARY:Amplified tide near Orient (30% chance of flooding)
+DESCRIPTION:Predicted high tide 3.36 ft MLLW at 10:16 PM at NOAA tide sta
+ tion Orient (8511671). Predicted only: no water level sensor here\, so t
+ he chance comes from the NOAA gauge at Montauk. Check the National Weath
+ er Service water level forecast for Montauk before you go: https://water
+ .noaa.gov/gauges/mtkn6 . Map flooding with the Sea Level Rise app for Ca
+ tch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ny-ORNT-20270506@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270506T220100
+DTEND;TZID=America/New_York:20270507T000100
+SUMMARY:Amplified tide near Orient (36% chance of flooding)
+DESCRIPTION:Predicted high tide 3.42 ft MLLW at 11:01 PM at NOAA tide sta
+ tion Orient (8511671). Predicted only: no water level sensor here\, so t
+ he chance comes from the NOAA gauge at Montauk. Check the National Weath
+ er Service water level forecast for Montauk before you go: https://water
+ .noaa.gov/gauges/mtkn6 . Map flooding with the Sea Level Rise app for Ca
+ tch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ny-ORNT-20270507@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270507T224900
+DTEND;TZID=America/New_York:20270508T004900
+SUMMARY:Amplified tide near Orient (35% chance of flooding)
+DESCRIPTION:Predicted high tide 3.41 ft MLLW at 11:49 PM at NOAA tide sta
+ tion Orient (8511671). Predicted only: no water level sensor here\, so t
+ he chance comes from the NOAA gauge at Montauk. Check the National Weath
+ er Service water level forecast for Montauk before you go: https://water
+ .noaa.gov/gauges/mtkn6 . Map flooding with the Sea Level Rise app for Ca
+ tch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ny-ORNT-20270509@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270508T234100
+DTEND;TZID=America/New_York:20270509T014100
+SUMMARY:Amplified tide near Orient (29% chance of flooding)
+DESCRIPTION:Predicted high tide 3.34 ft MLLW at 12:41 AM at NOAA tide sta
+ tion Orient (8511671). Predicted only: no water level sensor here\, so t
+ he chance comes from the NOAA gauge at Montauk. Check the National Weath
+ er Service water level forecast for Montauk before you go: https://water
+ .noaa.gov/gauges/mtkn6 . Map flooding with the Sea Level Rise app for Ca
+ tch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ny-ORNT-20270517@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270517T200900
+DTEND;TZID=America/New_York:20270517T220900
+SUMMARY:Amplified tide near Orient (26% chance of flooding)
+DESCRIPTION:Predicted high tide 3.30 ft MLLW at 9:09 PM at NOAA tide stat
+ ion Orient (8511671). Predicted only: no water level sensor here\, so th
+ e chance comes from the NOAA gauge at Montauk. Check the National Weathe
+ r Service water level forecast for Montauk before you go: https://water.
+ noaa.gov/gauges/mtkn6 . Map flooding with the Sea Level Rise app for Cat
+ ch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ny-ORNT-20270518@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270518T205200
+DTEND;TZID=America/New_York:20270518T225200
+SUMMARY:Amplified tide near Orient (27% chance of flooding)
+DESCRIPTION:Predicted high tide 3.31 ft MLLW at 9:52 PM at NOAA tide stat
+ ion Orient (8511671). Predicted only: no water level sensor here\, so th
+ e chance comes from the NOAA gauge at Montauk. Check the National Weathe
+ r Service water level forecast for Montauk before you go: https://water.
+ noaa.gov/gauges/mtkn6 . Map flooding with the Sea Level Rise app for Cat
+ ch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ny-ORNT-20270602@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270602T200500
+DTEND;TZID=America/New_York:20270602T220500
+SUMMARY:Amplified tide near Orient (34% chance of flooding)
+DESCRIPTION:Predicted high tide 3.40 ft MLLW at 9:05 PM at NOAA tide stat
+ ion Orient (8511671). Predicted only: no water level sensor here\, so th
+ e chance comes from the NOAA gauge at Montauk. Check the National Weathe
+ r Service water level forecast for Montauk before you go: https://water.
+ noaa.gov/gauges/mtkn6 . Map flooding with the Sea Level Rise app for Cat
+ ch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ny-ORNT-20270603@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270603T205300
+DTEND;TZID=America/New_York:20270603T225300
+SUMMARY:Amplified tide near Orient (46% chance of flooding)
+DESCRIPTION:Predicted high tide 3.51 ft MLLW at 9:53 PM at NOAA tide stat
+ ion Orient (8511671). Predicted only: no water level sensor here\, so th
+ e chance comes from the NOAA gauge at Montauk. Check the National Weathe
+ r Service water level forecast for Montauk before you go: https://water.
+ noaa.gov/gauges/mtkn6 . Map flooding with the Sea Level Rise app for Cat
+ ch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ny-ORNT-20270604@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270604T214200
+DTEND;TZID=America/New_York:20270604T234200
+SUMMARY:King tide near Orient (51% chance of flooding)
+DESCRIPTION:Predicted high tide 3.55 ft MLLW at 10:42 PM at NOAA tide sta
+ tion Orient (8511671). Predicted only: no water level sensor here\, so t
+ he chance comes from the NOAA gauge at Montauk. Check the National Weath
+ er Service water level forecast for Montauk before you go: https://water
+ .noaa.gov/gauges/mtkn6 . Map flooding with the Sea Level Rise app for Ca
+ tch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ny-ORNT-20270605@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270605T223300
+DTEND;TZID=America/New_York:20270606T003300
+SUMMARY:Amplified tide near Orient (47% chance of flooding)
+DESCRIPTION:Predicted high tide 3.52 ft MLLW at 11:33 PM at NOAA tide sta
+ tion Orient (8511671). Predicted only: no water level sensor here\, so t
+ he chance comes from the NOAA gauge at Montauk. Check the National Weath
+ er Service water level forecast for Montauk before you go: https://water
+ .noaa.gov/gauges/mtkn6 . Map flooding with the Sea Level Rise app for Ca
+ tch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ny-ORNT-20270607@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270606T232800
+DTEND;TZID=America/New_York:20270607T012800
+SUMMARY:Amplified tide near Orient (37% chance of flooding)
+DESCRIPTION:Predicted high tide 3.42 ft MLLW at 12:28 AM at NOAA tide sta
+ tion Orient (8511671). Predicted only: no water level sensor here\, so t
+ he chance comes from the NOAA gauge at Montauk. Check the National Weath
+ er Service water level forecast for Montauk before you go: https://water
+ .noaa.gov/gauges/mtkn6 . Map flooding with the Sea Level Rise app for Ca
+ tch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ny-ORNT-20270630@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270630T184500
+DTEND;TZID=America/New_York:20270630T204500
+SUMMARY:Amplified tide near Orient (26% chance of flooding)
+DESCRIPTION:Predicted high tide 3.30 ft MLLW at 7:45 PM at NOAA tide stat
+ ion Orient (8511671). Predicted only: no water level sensor here\, so th
+ e chance comes from the NOAA gauge at Montauk. Check the National Weathe
+ r Service water level forecast for Montauk before you go: https://water.
+ noaa.gov/gauges/mtkn6 . Map flooding with the Sea Level Rise app for Cat
+ ch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ny-ORNT-20270701@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270701T194100
+DTEND;TZID=America/New_York:20270701T214100
+SUMMARY:Amplified tide near Orient (38% chance of flooding)
+DESCRIPTION:Predicted high tide 3.43 ft MLLW at 8:41 PM at NOAA tide stat
+ ion Orient (8511671). Predicted only: no water level sensor here\, so th
+ e chance comes from the NOAA gauge at Montauk. Check the National Weathe
+ r Service water level forecast for Montauk before you go: https://water.
+ noaa.gov/gauges/mtkn6 . Map flooding with the Sea Level Rise app for Cat
+ ch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ny-ORNT-20270702@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270702T203500
+DTEND;TZID=America/New_York:20270702T223500
+SUMMARY:Amplified tide near Orient (49% chance of flooding)
+DESCRIPTION:Predicted high tide 3.53 ft MLLW at 9:35 PM at NOAA tide stat
+ ion Orient (8511671). Predicted only: no water level sensor here\, so th
+ e chance comes from the NOAA gauge at Montauk. Check the National Weathe
+ r Service water level forecast for Montauk before you go: https://water.
+ noaa.gov/gauges/mtkn6 . Map flooding with the Sea Level Rise app for Cat
+ ch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ny-ORNT-20270703@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270703T212700
+DTEND;TZID=America/New_York:20270703T232700
+SUMMARY:King tide near Orient (52% chance of flooding)
+DESCRIPTION:Predicted high tide 3.56 ft MLLW at 10:27 PM at NOAA tide sta
+ tion Orient (8511671). Predicted only: no water level sensor here\, so t
+ he chance comes from the NOAA gauge at Montauk. Check the National Weath
+ er Service water level forecast for Montauk before you go: https://water
+ .noaa.gov/gauges/mtkn6 . Map flooding with the Sea Level Rise app for Ca
+ tch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ny-ORNT-20270704@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270704T221900
+DTEND;TZID=America/New_York:20270705T001900
+SUMMARY:Amplified tide near Orient (47% chance of flooding)
+DESCRIPTION:Predicted high tide 3.52 ft MLLW at 11:19 PM at NOAA tide sta
+ tion Orient (8511671). Predicted only: no water level sensor here\, so t
+ he chance comes from the NOAA gauge at Montauk. Check the National Weath
+ er Service water level forecast for Montauk before you go: https://water
+ .noaa.gov/gauges/mtkn6 . Map flooding with the Sea Level Rise app for Ca
+ tch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ny-ORNT-20270706@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270705T231300
+DTEND;TZID=America/New_York:20270706T011300
+SUMMARY:Amplified tide near Orient (35% chance of flooding)
+DESCRIPTION:Predicted high tide 3.40 ft MLLW at 12:13 AM at NOAA tide sta
+ tion Orient (8511671). Predicted only: no water level sensor here\, so t
+ he chance comes from the NOAA gauge at Montauk. Check the National Weath
+ er Service water level forecast for Montauk before you go: https://water
+ .noaa.gov/gauges/mtkn6 . Map flooding with the Sea Level Rise app for Ca
+ tch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ny-ORNT-20270730@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270730T192200
+DTEND;TZID=America/New_York:20270730T212200
+SUMMARY:Amplified tide near Orient (31% chance of flooding)
+DESCRIPTION:Predicted high tide 3.38 ft MLLW at 8:22 PM at NOAA tide stat
+ ion Orient (8511671). Predicted only: no water level sensor here\, so th
+ e chance comes from the NOAA gauge at Montauk. Check the National Weathe
+ r Service water level forecast for Montauk before you go: https://water.
+ noaa.gov/gauges/mtkn6 . Map flooding with the Sea Level Rise app for Cat
+ ch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ny-ORNT-20270731@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270731T201900
+DTEND;TZID=America/New_York:20270731T221900
+SUMMARY:Amplified tide near Orient (40% chance of flooding)
+DESCRIPTION:Predicted high tide 3.46 ft MLLW at 9:19 PM at NOAA tide stat
+ ion Orient (8511671). Predicted only: no water level sensor here\, so th
+ e chance comes from the NOAA gauge at Montauk. Check the National Weathe
+ r Service water level forecast for Montauk before you go: https://water.
+ noaa.gov/gauges/mtkn6 . Map flooding with the Sea Level Rise app for Cat
+ ch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ny-ORNT-20270801@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270801T211200
+DTEND;TZID=America/New_York:20270801T231200
+SUMMARY:Amplified tide near Orient (43% chance of flooding)
+DESCRIPTION:Predicted high tide 3.48 ft MLLW at 10:12 PM at NOAA tide sta
+ tion Orient (8511671). Predicted only: no water level sensor here\, so t
+ he chance comes from the NOAA gauge at Montauk. Check the National Weath
+ er Service water level forecast for Montauk before you go: https://water
+ .noaa.gov/gauges/mtkn6 . Map flooding with the Sea Level Rise app for Ca
+ tch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ny-ORNT-20270802@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270802T220300
+DTEND;TZID=America/New_York:20270803T000300
+SUMMARY:Amplified tide near Orient (37% chance of flooding)
+DESCRIPTION:Predicted high tide 3.43 ft MLLW at 11:03 PM at NOAA tide sta
+ tion Orient (8511671). Predicted only: no water level sensor here\, so t
+ he chance comes from the NOAA gauge at Montauk. Check the National Weath
+ er Service water level forecast for Montauk before you go: https://water
+ .noaa.gov/gauges/mtkn6 . Map flooding with the Sea Level Rise app for Ca
+ tch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ny-ORNT-20270803@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270803T225500
+DTEND;TZID=America/New_York:20270804T005500
+SUMMARY:Amplified tide near Orient (26% chance of flooding)
+DESCRIPTION:Predicted high tide 3.31 ft MLLW at 11:55 PM at NOAA tide sta
+ tion Orient (8511671). Predicted only: no water level sensor here\, so t
+ he chance comes from the NOAA gauge at Montauk. Check the National Weath
+ er Service water level forecast for Montauk before you go: https://water
+ .noaa.gov/gauges/mtkn6 . Map flooding with the Sea Level Rise app for Ca
+ tch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ny-ORNT-20270805@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270805T122100
+DTEND;TZID=America/New_York:20270805T142100
+SUMMARY:Amplified tide near Orient (26% chance of flooding)
+DESCRIPTION:Predicted high tide 3.30 ft MLLW at 1:21 PM at NOAA tide stat
+ ion Orient (8511671). Predicted only: no water level sensor here\, so th
+ e chance comes from the NOAA gauge at Montauk. Check the National Weathe
+ r Service water level forecast for Montauk before you go: https://water.
+ noaa.gov/gauges/mtkn6 . Map flooding with the Sea Level Rise app for Cat
+ ch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ny-ORNT-20270829@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270829T200400
+DTEND;TZID=America/New_York:20270829T220400
+SUMMARY:Amplified tide near Orient (26% chance of flooding)
+DESCRIPTION:Predicted high tide 3.30 ft MLLW at 9:04 PM at NOAA tide stat
+ ion Orient (8511671). Predicted only: no water level sensor here\, so th
+ e chance comes from the NOAA gauge at Montauk. Check the National Weathe
+ r Service water level forecast for Montauk before you go: https://water.
+ noaa.gov/gauges/mtkn6 . Map flooding with the Sea Level Rise app for Cat
+ ch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ny-ORNT-20270830@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270830T205700
+DTEND;TZID=America/New_York:20270830T225700
+SUMMARY:Amplified tide near Orient (27% chance of flooding)
+DESCRIPTION:Predicted high tide 3.31 ft MLLW at 9:57 PM at NOAA tide stat
+ ion Orient (8511671). Predicted only: no water level sensor here\, so th
+ e chance comes from the NOAA gauge at Montauk. Check the National Weathe
+ r Service water level forecast for Montauk before you go: https://water.
+ noaa.gov/gauges/mtkn6 . Map flooding with the Sea Level Rise app for Cat
+ ch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ny-ORNT-20270901@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270901T101200
+DTEND;TZID=America/New_York:20270901T121200
+SUMMARY:Amplified tide near Orient (35% chance of flooding)
+DESCRIPTION:Predicted high tide 3.41 ft MLLW at 11:12 AM at NOAA tide sta
+ tion Orient (8511671). Predicted only: no water level sensor here\, so t
+ he chance comes from the NOAA gauge at Montauk. Check the National Weath
+ er Service water level forecast for Montauk before you go: https://water
+ .noaa.gov/gauges/mtkn6 . Map flooding with the Sea Level Rise app for Ca
+ tch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ny-ORNT-20270902@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270902T110200
+DTEND;TZID=America/New_York:20270902T130200
+SUMMARY:Amplified tide near Orient (41% chance of flooding)
+DESCRIPTION:Predicted high tide 3.46 ft MLLW at 12:02 PM at NOAA tide sta
+ tion Orient (8511671). Predicted only: no water level sensor here\, so t
+ he chance comes from the NOAA gauge at Montauk. Check the National Weath
+ er Service water level forecast for Montauk before you go: https://water
+ .noaa.gov/gauges/mtkn6 . Map flooding with the Sea Level Rise app for Ca
+ tch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ny-ORNT-20270903@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270903T115300
+DTEND;TZID=America/New_York:20270903T135300
+SUMMARY:Amplified tide near Orient (38% chance of flooding)
+DESCRIPTION:Predicted high tide 3.43 ft MLLW at 12:53 PM at NOAA tide sta
+ tion Orient (8511671). Predicted only: no water level sensor here\, so t
+ he chance comes from the NOAA gauge at Montauk. Check the National Weath
+ er Service water level forecast for Montauk before you go: https://water
+ .noaa.gov/gauges/mtkn6 . Map flooding with the Sea Level Rise app for Ca
+ tch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ny-ORNT-20270904@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270904T124300
+DTEND;TZID=America/New_York:20270904T144300
+SUMMARY:Amplified tide near Orient (27% chance of flooding)
+DESCRIPTION:Predicted high tide 3.33 ft MLLW at 1:43 PM at NOAA tide stat
+ ion Orient (8511671). Predicted only: no water level sensor here\, so th
+ e chance comes from the NOAA gauge at Montauk. Check the National Weathe
+ r Service water level forecast for Montauk before you go: https://water.
+ noaa.gov/gauges/mtkn6 . Map flooding with the Sea Level Rise app for Cat
+ ch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ny-ORNT-20270928@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270928T081400
+DTEND;TZID=America/New_York:20270928T101400
+SUMMARY:Highest tides of the month near Orient (26% chance of flooding)
+DESCRIPTION:Predicted high tide 3.29 ft MLLW at 9:14 AM at NOAA tide stat
+ ion Orient (8511671). Predicted only: no water level sensor here\, so th
+ e chance comes from the NOAA gauge at Montauk. Check the National Weathe
+ r Service water level forecast for Montauk before you go: https://water.
+ noaa.gov/gauges/mtkn6 . Map flooding with the Sea Level Rise app for Cat
+ ch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ny-ORNT-20270929@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270929T090200
+DTEND;TZID=America/New_York:20270929T110200
+SUMMARY:Amplified tide near Orient (41% chance of flooding)
+DESCRIPTION:Predicted high tide 3.47 ft MLLW at 10:02 AM at NOAA tide sta
+ tion Orient (8511671). Predicted only: no water level sensor here\, so t
+ he chance comes from the NOAA gauge at Montauk. Check the National Weath
+ er Service water level forecast for Montauk before you go: https://water
+ .noaa.gov/gauges/mtkn6 . Map flooding with the Sea Level Rise app for Ca
+ tch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ny-ORNT-20270930@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270930T094900
+DTEND;TZID=America/New_York:20270930T114900
+SUMMARY:Amplified tide near Orient (50% chance of flooding)
+DESCRIPTION:Predicted high tide 3.55 ft MLLW at 10:49 AM at NOAA tide sta
+ tion Orient (8511671). Predicted only: no water level sensor here\, so t
+ he chance comes from the NOAA gauge at Montauk. Check the National Weath
+ er Service water level forecast for Montauk before you go: https://water
+ .noaa.gov/gauges/mtkn6 . Map flooding with the Sea Level Rise app for Ca
+ tch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ny-ORNT-20271001@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271001T103600
+DTEND;TZID=America/New_York:20271001T123600
+SUMMARY:Amplified tide near Orient (48% chance of flooding)
+DESCRIPTION:Predicted high tide 3.53 ft MLLW at 11:36 AM at NOAA tide sta
+ tion Orient (8511671). Predicted only: no water level sensor here\, so t
+ he chance comes from the NOAA gauge at Montauk. Check the National Weath
+ er Service water level forecast for Montauk before you go: https://water
+ .noaa.gov/gauges/mtkn6 . Map flooding with the Sea Level Rise app for Ca
+ tch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ny-ORNT-20271002@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271002T112400
+DTEND;TZID=America/New_York:20271002T132400
+SUMMARY:Amplified tide near Orient (37% chance of flooding)
+DESCRIPTION:Predicted high tide 3.43 ft MLLW at 12:24 PM at NOAA tide sta
+ tion Orient (8511671). Predicted only: no water level sensor here\, so t
+ he chance comes from the NOAA gauge at Montauk. Check the National Weath
+ er Service water level forecast for Montauk before you go: https://water
+ .noaa.gov/gauges/mtkn6 . Map flooding with the Sea Level Rise app for Ca
+ tch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ny-ORNT-20271027@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271027T075600
+DTEND;TZID=America/New_York:20271027T095600
+SUMMARY:Amplified tide near Orient (31% chance of flooding)
+DESCRIPTION:Predicted high tide 3.38 ft MLLW at 8:56 AM at NOAA tide stat
+ ion Orient (8511671). Predicted only: no water level sensor here\, so th
+ e chance comes from the NOAA gauge at Montauk. Check the National Weathe
+ r Service water level forecast for Montauk before you go: https://water.
+ noaa.gov/gauges/mtkn6 . Map flooding with the Sea Level Rise app for Cat
+ ch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ny-ORNT-20271028@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271028T084400
+DTEND;TZID=America/New_York:20271028T104400
+SUMMARY:Amplified tide near Orient (42% chance of flooding)
+DESCRIPTION:Predicted high tide 3.48 ft MLLW at 9:44 AM at NOAA tide stat
+ ion Orient (8511671). Predicted only: no water level sensor here\, so th
+ e chance comes from the NOAA gauge at Montauk. Check the National Weathe
+ r Service water level forecast for Montauk before you go: https://water.
+ noaa.gov/gauges/mtkn6 . Map flooding with the Sea Level Rise app for Cat
+ ch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ny-ORNT-20271029@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271029T092800
+DTEND;TZID=America/New_York:20271029T112800
+SUMMARY:Amplified tide near Orient (44% chance of flooding)
+DESCRIPTION:Predicted high tide 3.49 ft MLLW at 10:28 AM at NOAA tide sta
+ tion Orient (8511671). Predicted only: no water level sensor here\, so t
+ he chance comes from the NOAA gauge at Montauk. Check the National Weath
+ er Service water level forecast for Montauk before you go: https://water
+ .noaa.gov/gauges/mtkn6 . Map flooding with the Sea Level Rise app for Ca
+ tch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ny-ORNT-20271030@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271030T101300
+DTEND;TZID=America/New_York:20271030T121300
+SUMMARY:Amplified tide near Orient (37% chance of flooding)
+DESCRIPTION:Predicted high tide 3.42 ft MLLW at 11:13 AM at NOAA tide sta
+ tion Orient (8511671). Predicted only: no water level sensor here\, so t
+ he chance comes from the NOAA gauge at Montauk. Check the National Weath
+ er Service water level forecast for Montauk before you go: https://water
+ .noaa.gov/gauges/mtkn6 . Map flooding with the Sea Level Rise app for Ca
+ tch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ny-ORNT-20271114@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271114T084000
+DTEND;TZID=America/New_York:20271114T104000
+SUMMARY:Amplified tide near Orient (26% chance of flooding)
+DESCRIPTION:Predicted high tide 3.31 ft MLLW at 9:40 AM at NOAA tide stat
+ ion Orient (8511671). Predicted only: no water level sensor here\, so th
+ e chance comes from the NOAA gauge at Montauk. Check the National Weathe
+ r Service water level forecast for Montauk before you go: https://water.
+ noaa.gov/gauges/mtkn6 . Map flooding with the Sea Level Rise app for Cat
+ ch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ny-ORNT-20271115@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271115T092500
+DTEND;TZID=America/New_York:20271115T112500
+SUMMARY:Amplified tide near Orient (26% chance of flooding)
+DESCRIPTION:Predicted high tide 3.31 ft MLLW at 10:25 AM at NOAA tide sta
+ tion Orient (8511671). Predicted only: no water level sensor here\, so t
+ he chance comes from the NOAA gauge at Montauk. Check the National Weath
+ er Service water level forecast for Montauk before you go: https://water
+ .noaa.gov/gauges/mtkn6 . Map flooding with the Sea Level Rise app for Ca
+ tch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ny-ORNT-20271116@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271116T101400
+DTEND;TZID=America/New_York:20271116T121400
+SUMMARY:Highest tides of the month near Orient (22% chance of flooding)
+DESCRIPTION:Predicted high tide 3.25 ft MLLW at 11:14 AM at NOAA tide sta
+ tion Orient (8511671). Predicted only: no water level sensor here\, so t
+ he chance comes from the NOAA gauge at Montauk. Check the National Weath
+ er Service water level forecast for Montauk before you go: https://water
+ .noaa.gov/gauges/mtkn6 . Map flooding with the Sea Level Rise app for Ca
+ tch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ny-ORNT-20271212@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271212T073400
+DTEND;TZID=America/New_York:20271212T093400
+SUMMARY:Highest tides of the month near Orient (19% chance of flooding)
+DESCRIPTION:Predicted high tide 3.20 ft MLLW at 8:34 AM at NOAA tide stat
+ ion Orient (8511671). Predicted only: no water level sensor here\, so th
+ e chance comes from the NOAA gauge at Montauk. Check the National Weathe
+ r Service water level forecast for Montauk before you go: https://water.
+ noaa.gov/gauges/mtkn6 . Map flooding with the Sea Level Rise app for Cat
+ ch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ny-ORNT-20271213@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271213T082100
+DTEND;TZID=America/New_York:20271213T102100
+SUMMARY:Highest tides of the month near Orient (23% chance of flooding)
+DESCRIPTION:Predicted high tide 3.26 ft MLLW at 9:21 AM at NOAA tide stat
+ ion Orient (8511671). Predicted only: no water level sensor here\, so th
+ e chance comes from the NOAA gauge at Montauk. Check the National Weathe
+ r Service water level forecast for Montauk before you go: https://water.
+ noaa.gov/gauges/mtkn6 . Map flooding with the Sea Level Rise app for Cat
+ ch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ny-ORNT-20271214@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271214T090800
+DTEND;TZID=America/New_York:20271214T110800
+SUMMARY:Highest tides of the month near Orient (23% chance of flooding)
+DESCRIPTION:Predicted high tide 3.26 ft MLLW at 10:08 AM at NOAA tide sta
+ tion Orient (8511671). Predicted only: no water level sensor here\, so t
+ he chance comes from the NOAA gauge at Montauk. Check the National Weath
+ er Service water level forecast for Montauk before you go: https://water
+ .noaa.gov/gauges/mtkn6 . Map flooding with the Sea Level Rise app for Ca
+ tch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

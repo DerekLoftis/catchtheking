@@ -1,0 +1,701 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//VIMS CCRM//New York Tidal Flooding Calendar 2027//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:2027 high tides (NY) - Kingston
+X-WR-TIMEZONE:America/New_York
+REFRESH-INTERVAL;VALUE=DURATION:P7D
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:ctk2027-ny-KING-20270121@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270121T110400
+DTEND;TZID=America/New_York:20270121T130400
+SUMMARY:Highest tides of the month near Kingston (14% chance of flooding)
+DESCRIPTION:Predicted high tide 4.47 ft MLLW at 12:04 PM at NOAA tide sta
+ tion Kingston (8518993). Predicted only: no water level sensor here\, so
+  the chance comes from the NOAA gauge at The Battery (New York Harbor). 
+ Check the National Weather Service water level forecast for The Battery 
+ (New York Harbor) before you go: https://water.noaa.gov/gauges/batn6 . M
+ ap flooding with the Sea Level Rise app for Catch the King: https://www.
+ vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ny-KING-20270122@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270122T115600
+DTEND;TZID=America/New_York:20270122T135600
+SUMMARY:Highest tides of the month near Kingston (20% chance of flooding)
+DESCRIPTION:Predicted high tide 4.59 ft MLLW at 12:56 PM at NOAA tide sta
+ tion Kingston (8518993). Predicted only: no water level sensor here\, so
+  the chance comes from the NOAA gauge at The Battery (New York Harbor). 
+ Check the National Weather Service water level forecast for The Battery 
+ (New York Harbor) before you go: https://water.noaa.gov/gauges/batn6 . M
+ ap flooding with the Sea Level Rise app for Catch the King: https://www.
+ vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ny-KING-20270123@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270123T124800
+DTEND;TZID=America/New_York:20270123T144800
+SUMMARY:Highest tides of the month near Kingston (20% chance of flooding)
+DESCRIPTION:Predicted high tide 4.58 ft MLLW at 1:48 PM at NOAA tide stat
+ ion Kingston (8518993). Predicted only: no water level sensor here\, so 
+ the chance comes from the NOAA gauge at The Battery (New York Harbor). C
+ heck the National Weather Service water level forecast for The Battery (
+ New York Harbor) before you go: https://water.noaa.gov/gauges/batn6 . Ma
+ p flooding with the Sea Level Rise app for Catch the King: https://www.v
+ ims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ny-KING-20270220@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270220T114300
+DTEND;TZID=America/New_York:20270220T134300
+SUMMARY:Highest tides of the month near Kingston (14% chance of flooding)
+DESCRIPTION:Predicted high tide 4.45 ft MLLW at 12:43 PM at NOAA tide sta
+ tion Kingston (8518993). Predicted only: no water level sensor here\, so
+  the chance comes from the NOAA gauge at The Battery (New York Harbor). 
+ Check the National Weather Service water level forecast for The Battery 
+ (New York Harbor) before you go: https://water.noaa.gov/gauges/batn6 . M
+ ap flooding with the Sea Level Rise app for Catch the King: https://www.
+ vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ny-KING-20270221@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270221T123100
+DTEND;TZID=America/New_York:20270221T143100
+SUMMARY:Highest tides of the month near Kingston (14% chance of flooding)
+DESCRIPTION:Predicted high tide 4.45 ft MLLW at 1:31 PM at NOAA tide stat
+ ion Kingston (8518993). Predicted only: no water level sensor here\, so 
+ the chance comes from the NOAA gauge at The Battery (New York Harbor). C
+ heck the National Weather Service water level forecast for The Battery (
+ New York Harbor) before you go: https://water.noaa.gov/gauges/batn6 . Ma
+ p flooding with the Sea Level Rise app for Catch the King: https://www.v
+ ims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ny-KING-20270222@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270222T131900
+DTEND;TZID=America/New_York:20270222T151900
+SUMMARY:Highest tides of the month near Kingston (9% chance of flooding)
+DESCRIPTION:Predicted high tide 4.33 ft MLLW at 2:19 PM at NOAA tide stat
+ ion Kingston (8518993). Predicted only: no water level sensor here\, so 
+ the chance comes from the NOAA gauge at The Battery (New York Harbor). C
+ heck the National Weather Service water level forecast for The Battery (
+ New York Harbor) before you go: https://water.noaa.gov/gauges/batn6 . Ma
+ p flooding with the Sea Level Rise app for Catch the King: https://www.v
+ ims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ny-KING-20270322@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270322T005200
+DTEND;TZID=America/New_York:20270322T025200
+SUMMARY:Highest tides of the month near Kingston (14% chance of flooding)
+DESCRIPTION:Predicted high tide 4.45 ft MLLW at 1:52 AM at NOAA tide stat
+ ion Kingston (8518993). Predicted only: no water level sensor here\, so 
+ the chance comes from the NOAA gauge at The Battery (New York Harbor). C
+ heck the National Weather Service water level forecast for The Battery (
+ New York Harbor) before you go: https://water.noaa.gov/gauges/batn6 . Ma
+ p flooding with the Sea Level Rise app for Catch the King: https://www.v
+ ims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ny-KING-20270323@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270323T013600
+DTEND;TZID=America/New_York:20270323T033600
+SUMMARY:Highest tides of the month near Kingston (17% chance of flooding)
+DESCRIPTION:Predicted high tide 4.53 ft MLLW at 2:36 AM at NOAA tide stat
+ ion Kingston (8518993). Predicted only: no water level sensor here\, so 
+ the chance comes from the NOAA gauge at The Battery (New York Harbor). C
+ heck the National Weather Service water level forecast for The Battery (
+ New York Harbor) before you go: https://water.noaa.gov/gauges/batn6 . Ma
+ p flooding with the Sea Level Rise app for Catch the King: https://www.v
+ ims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ny-KING-20270324@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270324T022000
+DTEND;TZID=America/New_York:20270324T042000
+SUMMARY:Highest tides of the month near Kingston (15% chance of flooding)
+DESCRIPTION:Predicted high tide 4.47 ft MLLW at 3:20 AM at NOAA tide stat
+ ion Kingston (8518993). Predicted only: no water level sensor here\, so 
+ the chance comes from the NOAA gauge at The Battery (New York Harbor). C
+ heck the National Weather Service water level forecast for The Battery (
+ New York Harbor) before you go: https://water.noaa.gov/gauges/batn6 . Ma
+ p flooding with the Sea Level Rise app for Catch the King: https://www.v
+ ims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ny-KING-20270420@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270420T002800
+DTEND;TZID=America/New_York:20270420T022800
+SUMMARY:Highest tides of the month near Kingston (21% chance of flooding)
+DESCRIPTION:Predicted high tide 4.61 ft MLLW at 1:28 AM at NOAA tide stat
+ ion Kingston (8518993). Predicted only: no water level sensor here\, so 
+ the chance comes from the NOAA gauge at The Battery (New York Harbor). C
+ heck the National Weather Service water level forecast for The Battery (
+ New York Harbor) before you go: https://water.noaa.gov/gauges/batn6 . Ma
+ p flooding with the Sea Level Rise app for Catch the King: https://www.v
+ ims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ny-KING-20270421@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270421T011000
+DTEND;TZID=America/New_York:20270421T031000
+SUMMARY:Highest tides of the month near Kingston (22% chance of flooding)
+DESCRIPTION:Predicted high tide 4.63 ft MLLW at 2:10 AM at NOAA tide stat
+ ion Kingston (8518993). Predicted only: no water level sensor here\, so 
+ the chance comes from the NOAA gauge at The Battery (New York Harbor). C
+ heck the National Weather Service water level forecast for The Battery (
+ New York Harbor) before you go: https://water.noaa.gov/gauges/batn6 . Ma
+ p flooding with the Sea Level Rise app for Catch the King: https://www.v
+ ims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ny-KING-20270422@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270422T015100
+DTEND;TZID=America/New_York:20270422T035100
+SUMMARY:Highest tides of the month near Kingston (18% chance of flooding)
+DESCRIPTION:Predicted high tide 4.55 ft MLLW at 2:51 AM at NOAA tide stat
+ ion Kingston (8518993). Predicted only: no water level sensor here\, so 
+ the chance comes from the NOAA gauge at The Battery (New York Harbor). C
+ heck the National Weather Service water level forecast for The Battery (
+ New York Harbor) before you go: https://water.noaa.gov/gauges/batn6 . Ma
+ p flooding with the Sea Level Rise app for Catch the King: https://www.v
+ ims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ny-KING-20270507@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270507T010700
+DTEND;TZID=America/New_York:20270507T030700
+SUMMARY:Highest tides of the month near Kingston (27% chance of flooding)
+DESCRIPTION:Predicted high tide 4.69 ft MLLW at 2:07 AM at NOAA tide stat
+ ion Kingston (8518993). Predicted only: no water level sensor here\, so 
+ the chance comes from the NOAA gauge at The Battery (New York Harbor). C
+ heck the National Weather Service water level forecast for The Battery (
+ New York Harbor) before you go: https://water.noaa.gov/gauges/batn6 . Ma
+ p flooding with the Sea Level Rise app for Catch the King: https://www.v
+ ims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ny-KING-20270508@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270508T015000
+DTEND;TZID=America/New_York:20270508T035000
+SUMMARY:Highest tides of the month near Kingston (29% chance of flooding)
+DESCRIPTION:Predicted high tide 4.72 ft MLLW at 2:50 AM at NOAA tide stat
+ ion Kingston (8518993). Predicted only: no water level sensor here\, so 
+ the chance comes from the NOAA gauge at The Battery (New York Harbor). C
+ heck the National Weather Service water level forecast for The Battery (
+ New York Harbor) before you go: https://water.noaa.gov/gauges/batn6 . Ma
+ p flooding with the Sea Level Rise app for Catch the King: https://www.v
+ ims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ny-KING-20270509@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270509T024000
+DTEND;TZID=America/New_York:20270509T044000
+SUMMARY:Highest tides of the month near Kingston (23% chance of flooding)
+DESCRIPTION:Predicted high tide 4.64 ft MLLW at 3:40 AM at NOAA tide stat
+ ion Kingston (8518993). Predicted only: no water level sensor here\, so 
+ the chance comes from the NOAA gauge at The Battery (New York Harbor). C
+ heck the National Weather Service water level forecast for The Battery (
+ New York Harbor) before you go: https://water.noaa.gov/gauges/batn6 . Ma
+ p flooding with the Sea Level Rise app for Catch the King: https://www.v
+ ims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ny-KING-20270605@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270605T004800
+DTEND;TZID=America/New_York:20270605T024800
+SUMMARY:Amplified tide near Kingston (44% chance of flooding)
+DESCRIPTION:Predicted high tide 4.88 ft MLLW at 1:48 AM at NOAA tide stat
+ ion Kingston (8518993). Predicted only: no water level sensor here\, so 
+ the chance comes from the NOAA gauge at The Battery (New York Harbor). C
+ heck the National Weather Service water level forecast for The Battery (
+ New York Harbor) before you go: https://water.noaa.gov/gauges/batn6 . Ma
+ p flooding with the Sea Level Rise app for Catch the King: https://www.v
+ ims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ny-KING-20270606@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270606T013900
+DTEND;TZID=America/New_York:20270606T033900
+SUMMARY:Amplified tide near Kingston (46% chance of flooding)
+DESCRIPTION:Predicted high tide 4.90 ft MLLW at 2:39 AM at NOAA tide stat
+ ion Kingston (8518993). Predicted only: no water level sensor here\, so 
+ the chance comes from the NOAA gauge at The Battery (New York Harbor). C
+ heck the National Weather Service water level forecast for The Battery (
+ New York Harbor) before you go: https://water.noaa.gov/gauges/batn6 . Ma
+ p flooding with the Sea Level Rise app for Catch the King: https://www.v
+ ims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ny-KING-20270607@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270607T023400
+DTEND;TZID=America/New_York:20270607T043400
+SUMMARY:Amplified tide near Kingston (37% chance of flooding)
+DESCRIPTION:Predicted high tide 4.81 ft MLLW at 3:34 AM at NOAA tide stat
+ ion Kingston (8518993). Predicted only: no water level sensor here\, so 
+ the chance comes from the NOAA gauge at The Battery (New York Harbor). C
+ heck the National Weather Service water level forecast for The Battery (
+ New York Harbor) before you go: https://water.noaa.gov/gauges/batn6 . Ma
+ p flooding with the Sea Level Rise app for Catch the King: https://www.v
+ ims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ny-KING-20270703@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270702T234300
+DTEND;TZID=America/New_York:20270703T014300
+SUMMARY:Amplified tide near Kingston (38% chance of flooding)
+DESCRIPTION:Predicted high tide 4.82 ft MLLW at 12:43 AM at NOAA tide sta
+ tion Kingston (8518993). Predicted only: no water level sensor here\, so
+  the chance comes from the NOAA gauge at The Battery (New York Harbor). 
+ Check the National Weather Service water level forecast for The Battery 
+ (New York Harbor) before you go: https://water.noaa.gov/gauges/batn6 . M
+ ap flooding with the Sea Level Rise app for Catch the King: https://www.
+ vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ny-KING-20270704@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270704T003600
+DTEND;TZID=America/New_York:20270704T023600
+SUMMARY:King tide near Kingston (55% chance of flooding)
+DESCRIPTION:Predicted high tide 4.96 ft MLLW at 1:36 AM at NOAA tide stat
+ ion Kingston (8518993). Predicted only: no water level sensor here\, so 
+ the chance comes from the NOAA gauge at The Battery (New York Harbor). C
+ heck the National Weather Service water level forecast for The Battery (
+ New York Harbor) before you go: https://water.noaa.gov/gauges/batn6 . Ma
+ p flooding with the Sea Level Rise app for Catch the King: https://www.v
+ ims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ny-KING-20270705@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270705T012900
+DTEND;TZID=America/New_York:20270705T032900
+SUMMARY:King tide near Kingston (59% chance of flooding)
+DESCRIPTION:Predicted high tide 5.00 ft MLLW at 2:29 AM at NOAA tide stat
+ ion Kingston (8518993). Predicted only: no water level sensor here\, so 
+ the chance comes from the NOAA gauge at The Battery (New York Harbor). C
+ heck the National Weather Service water level forecast for The Battery (
+ New York Harbor) before you go: https://water.noaa.gov/gauges/batn6 . Ma
+ p flooding with the Sea Level Rise app for Catch the King: https://www.v
+ ims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ny-KING-20270706@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270706T022400
+DTEND;TZID=America/New_York:20270706T042400
+SUMMARY:Amplified tide near Kingston (48% chance of flooding)
+DESCRIPTION:Predicted high tide 4.92 ft MLLW at 3:24 AM at NOAA tide stat
+ ion Kingston (8518993). Predicted only: no water level sensor here\, so 
+ the chance comes from the NOAA gauge at The Battery (New York Harbor). C
+ heck the National Weather Service water level forecast for The Battery (
+ New York Harbor) before you go: https://water.noaa.gov/gauges/batn6 . Ma
+ p flooding with the Sea Level Rise app for Catch the King: https://www.v
+ ims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ny-KING-20270801@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270731T233100
+DTEND;TZID=America/New_York:20270801T013100
+SUMMARY:Amplified tide near Kingston (39% chance of flooding)
+DESCRIPTION:Predicted high tide 4.83 ft MLLW at 12:31 AM at NOAA tide sta
+ tion Kingston (8518993). Predicted only: no water level sensor here\, so
+  the chance comes from the NOAA gauge at The Battery (New York Harbor). 
+ Check the National Weather Service water level forecast for The Battery 
+ (New York Harbor) before you go: https://water.noaa.gov/gauges/batn6 . M
+ ap flooding with the Sea Level Rise app for Catch the King: https://www.
+ vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ny-KING-20270802@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270802T002500
+DTEND;TZID=America/New_York:20270802T022500
+SUMMARY:King tide near Kingston (58% chance of flooding)
+DESCRIPTION:Predicted high tide 4.99 ft MLLW at 1:25 AM at NOAA tide stat
+ ion Kingston (8518993). Predicted only: no water level sensor here\, so 
+ the chance comes from the NOAA gauge at The Battery (New York Harbor). C
+ heck the National Weather Service water level forecast for The Battery (
+ New York Harbor) before you go: https://water.noaa.gov/gauges/batn6 . Ma
+ p flooding with the Sea Level Rise app for Catch the King: https://www.v
+ ims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ny-KING-20270803@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270803T011700
+DTEND;TZID=America/New_York:20270803T031700
+SUMMARY:King tide near Kingston (63% chance of flooding)
+DESCRIPTION:Predicted high tide 5.03 ft MLLW at 2:17 AM at NOAA tide stat
+ ion Kingston (8518993). Predicted only: no water level sensor here\, so 
+ the chance comes from the NOAA gauge at The Battery (New York Harbor). C
+ heck the National Weather Service water level forecast for The Battery (
+ New York Harbor) before you go: https://water.noaa.gov/gauges/batn6 . Ma
+ p flooding with the Sea Level Rise app for Catch the King: https://www.v
+ ims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ny-KING-20270804@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270804T020900
+DTEND;TZID=America/New_York:20270804T040900
+SUMMARY:King tide near Kingston (53% chance of flooding)
+DESCRIPTION:Predicted high tide 4.95 ft MLLW at 3:09 AM at NOAA tide stat
+ ion Kingston (8518993). Predicted only: no water level sensor here\, so 
+ the chance comes from the NOAA gauge at The Battery (New York Harbor). C
+ heck the National Weather Service water level forecast for The Battery (
+ New York Harbor) before you go: https://water.noaa.gov/gauges/batn6 . Ma
+ p flooding with the Sea Level Rise app for Catch the King: https://www.v
+ ims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ny-KING-20270805@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270805T030200
+DTEND;TZID=America/New_York:20270805T050200
+SUMMARY:Amplified tide near Kingston (32% chance of flooding)
+DESCRIPTION:Predicted high tide 4.76 ft MLLW at 4:02 AM at NOAA tide stat
+ ion Kingston (8518993). Predicted only: no water level sensor here\, so 
+ the chance comes from the NOAA gauge at The Battery (New York Harbor). C
+ heck the National Weather Service water level forecast for The Battery (
+ New York Harbor) before you go: https://water.noaa.gov/gauges/batn6 . Ma
+ p flooding with the Sea Level Rise app for Catch the King: https://www.v
+ ims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ny-KING-20270830@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270829T231800
+DTEND;TZID=America/New_York:20270830T011800
+SUMMARY:Amplified tide near Kingston (35% chance of flooding)
+DESCRIPTION:Predicted high tide 4.78 ft MLLW at 12:18 AM at NOAA tide sta
+ tion Kingston (8518993). Predicted only: no water level sensor here\, so
+  the chance comes from the NOAA gauge at The Battery (New York Harbor). 
+ Check the National Weather Service water level forecast for The Battery 
+ (New York Harbor) before you go: https://water.noaa.gov/gauges/batn6 . M
+ ap flooding with the Sea Level Rise app for Catch the King: https://www.
+ vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ny-KING-20270831@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270831T001000
+DTEND;TZID=America/New_York:20270831T021000
+SUMMARY:Amplified tide near Kingston (51% chance of flooding)
+DESCRIPTION:Predicted high tide 4.93 ft MLLW at 1:10 AM at NOAA tide stat
+ ion Kingston (8518993). Predicted only: no water level sensor here\, so 
+ the chance comes from the NOAA gauge at The Battery (New York Harbor). C
+ heck the National Weather Service water level forecast for The Battery (
+ New York Harbor) before you go: https://water.noaa.gov/gauges/batn6 . Ma
+ p flooding with the Sea Level Rise app for Catch the King: https://www.v
+ ims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ny-KING-20270901@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270901T133300
+DTEND;TZID=America/New_York:20270901T153300
+SUMMARY:King tide near Kingston (55% chance of flooding)
+DESCRIPTION:Predicted high tide 4.82 ft MLLW at 2:33 PM at NOAA tide stat
+ ion Kingston (8518993). Predicted only: no water level sensor here\, so 
+ the chance comes from the NOAA gauge at The Battery (New York Harbor). C
+ heck the National Weather Service water level forecast for The Battery (
+ New York Harbor) before you go: https://water.noaa.gov/gauges/batn6 . Ma
+ p flooding with the Sea Level Rise app for Catch the King: https://www.v
+ ims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ny-KING-20270902@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270902T142200
+DTEND;TZID=America/New_York:20270902T162200
+SUMMARY:Amplified tide near Kingston (44% chance of flooding)
+DESCRIPTION:Predicted high tide 4.87 ft MLLW at 3:22 PM at NOAA tide stat
+ ion Kingston (8518993). Predicted only: no water level sensor here\, so 
+ the chance comes from the NOAA gauge at The Battery (New York Harbor). C
+ heck the National Weather Service water level forecast for The Battery (
+ New York Harbor) before you go: https://water.noaa.gov/gauges/batn6 . Ma
+ p flooding with the Sea Level Rise app for Catch the King: https://www.v
+ ims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ny-KING-20270903@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270903T151300
+DTEND;TZID=America/New_York:20270903T171300
+SUMMARY:Amplified tide near Kingston (37% chance of flooding)
+DESCRIPTION:Predicted high tide 4.81 ft MLLW at 4:13 PM at NOAA tide stat
+ ion Kingston (8518993). Predicted only: no water level sensor here\, so 
+ the chance comes from the NOAA gauge at The Battery (New York Harbor). C
+ heck the National Weather Service water level forecast for The Battery (
+ New York Harbor) before you go: https://water.noaa.gov/gauges/batn6 . Ma
+ p flooding with the Sea Level Rise app for Catch the King: https://www.v
+ ims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ny-KING-20270929@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270929T122400
+DTEND;TZID=America/New_York:20270929T142400
+SUMMARY:Amplified tide near Kingston (45% chance of flooding)
+DESCRIPTION:Predicted high tide 4.88 ft MLLW at 1:24 PM at NOAA tide stat
+ ion Kingston (8518993). Predicted only: no water level sensor here\, so 
+ the chance comes from the NOAA gauge at The Battery (New York Harbor). C
+ heck the National Weather Service water level forecast for The Battery (
+ New York Harbor) before you go: https://water.noaa.gov/gauges/batn6 . Ma
+ p flooding with the Sea Level Rise app for Catch the King: https://www.v
+ ims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ny-KING-20270930@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270930T130900
+DTEND;TZID=America/New_York:20270930T150900
+SUMMARY:King tide near Kingston (61% chance of flooding)
+DESCRIPTION:Predicted high tide 5.01 ft MLLW at 2:09 PM at NOAA tide stat
+ ion Kingston (8518993). Predicted only: no water level sensor here\, so 
+ the chance comes from the NOAA gauge at The Battery (New York Harbor). C
+ heck the National Weather Service water level forecast for The Battery (
+ New York Harbor) before you go: https://water.noaa.gov/gauges/batn6 . Ma
+ p flooding with the Sea Level Rise app for Catch the King: https://www.v
+ ims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ny-KING-20271001@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271001T135500
+DTEND;TZID=America/New_York:20271001T155500
+SUMMARY:King tide near Kingston (58% chance of flooding)
+DESCRIPTION:Predicted high tide 4.99 ft MLLW at 2:55 PM at NOAA tide stat
+ ion Kingston (8518993). Predicted only: no water level sensor here\, so 
+ the chance comes from the NOAA gauge at The Battery (New York Harbor). C
+ heck the National Weather Service water level forecast for The Battery (
+ New York Harbor) before you go: https://water.noaa.gov/gauges/batn6 . Ma
+ p flooding with the Sea Level Rise app for Catch the King: https://www.v
+ ims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ny-KING-20271002@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271002T144100
+DTEND;TZID=America/New_York:20271002T164100
+SUMMARY:Amplified tide near Kingston (41% chance of flooding)
+DESCRIPTION:Predicted high tide 4.85 ft MLLW at 3:41 PM at NOAA tide stat
+ ion Kingston (8518993). Predicted only: no water level sensor here\, so 
+ the chance comes from the NOAA gauge at The Battery (New York Harbor). C
+ heck the National Weather Service water level forecast for The Battery (
+ New York Harbor) before you go: https://water.noaa.gov/gauges/batn6 . Ma
+ p flooding with the Sea Level Rise app for Catch the King: https://www.v
+ ims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ny-KING-20271028@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271028T120200
+DTEND;TZID=America/New_York:20271028T140200
+SUMMARY:Amplified tide near Kingston (42% chance of flooding)
+DESCRIPTION:Predicted high tide 4.86 ft MLLW at 1:02 PM at NOAA tide stat
+ ion Kingston (8518993). Predicted only: no water level sensor here\, so 
+ the chance comes from the NOAA gauge at The Battery (New York Harbor). C
+ heck the National Weather Service water level forecast for The Battery (
+ New York Harbor) before you go: https://water.noaa.gov/gauges/batn6 . Ma
+ p flooding with the Sea Level Rise app for Catch the King: https://www.v
+ ims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ny-KING-20271029@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271029T124600
+DTEND;TZID=America/New_York:20271029T144600
+SUMMARY:Amplified tide near Kingston (49% chance of flooding)
+DESCRIPTION:Predicted high tide 4.92 ft MLLW at 1:46 PM at NOAA tide stat
+ ion Kingston (8518993). Predicted only: no water level sensor here\, so 
+ the chance comes from the NOAA gauge at The Battery (New York Harbor). C
+ heck the National Weather Service water level forecast for The Battery (
+ New York Harbor) before you go: https://water.noaa.gov/gauges/batn6 . Ma
+ p flooding with the Sea Level Rise app for Catch the King: https://www.v
+ ims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ny-KING-20271030@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271030T132900
+DTEND;TZID=America/New_York:20271030T152900
+SUMMARY:Amplified tide near Kingston (41% chance of flooding)
+DESCRIPTION:Predicted high tide 4.85 ft MLLW at 2:29 PM at NOAA tide stat
+ ion Kingston (8518993). Predicted only: no water level sensor here\, so 
+ the chance comes from the NOAA gauge at The Battery (New York Harbor). C
+ heck the National Weather Service water level forecast for The Battery (
+ New York Harbor) before you go: https://water.noaa.gov/gauges/batn6 . Ma
+ p flooding with the Sea Level Rise app for Catch the King: https://www.v
+ ims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ny-KING-20271114@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271114T114700
+DTEND;TZID=America/New_York:20271114T134700
+SUMMARY:Highest tides of the month near Kingston (19% chance of flooding)
+DESCRIPTION:Predicted high tide 4.58 ft MLLW at 12:47 PM at NOAA tide sta
+ tion Kingston (8518993). Predicted only: no water level sensor here\, so
+  the chance comes from the NOAA gauge at The Battery (New York Harbor). 
+ Check the National Weather Service water level forecast for The Battery 
+ (New York Harbor) before you go: https://water.noaa.gov/gauges/batn6 . M
+ ap flooding with the Sea Level Rise app for Catch the King: https://www.
+ vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ny-KING-20271115@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271115T122600
+DTEND;TZID=America/New_York:20271115T142600
+SUMMARY:Highest tides of the month near Kingston (22% chance of flooding)
+DESCRIPTION:Predicted high tide 4.63 ft MLLW at 1:26 PM at NOAA tide stat
+ ion Kingston (8518993). Predicted only: no water level sensor here\, so 
+ the chance comes from the NOAA gauge at The Battery (New York Harbor). C
+ heck the National Weather Service water level forecast for The Battery (
+ New York Harbor) before you go: https://water.noaa.gov/gauges/batn6 . Ma
+ p flooding with the Sea Level Rise app for Catch the King: https://www.v
+ ims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ny-KING-20271116@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271116T131000
+DTEND;TZID=America/New_York:20271116T151000
+SUMMARY:Highest tides of the month near Kingston (20% chance of flooding)
+DESCRIPTION:Predicted high tide 4.59 ft MLLW at 2:10 PM at NOAA tide stat
+ ion Kingston (8518993). Predicted only: no water level sensor here\, so 
+ the chance comes from the NOAA gauge at The Battery (New York Harbor). C
+ heck the National Weather Service water level forecast for The Battery (
+ New York Harbor) before you go: https://water.noaa.gov/gauges/batn6 . Ma
+ p flooding with the Sea Level Rise app for Catch the King: https://www.v
+ ims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ny-KING-20271213@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271213T112900
+DTEND;TZID=America/New_York:20271213T132900
+SUMMARY:Highest tides of the month near Kingston (16% chance of flooding)
+DESCRIPTION:Predicted high tide 4.50 ft MLLW at 12:29 PM at NOAA tide sta
+ tion Kingston (8518993). Predicted only: no water level sensor here\, so
+  the chance comes from the NOAA gauge at The Battery (New York Harbor). 
+ Check the National Weather Service water level forecast for The Battery 
+ (New York Harbor) before you go: https://water.noaa.gov/gauges/batn6 . M
+ ap flooding with the Sea Level Rise app for Catch the King: https://www.
+ vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ny-KING-20271214@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271214T121500
+DTEND;TZID=America/New_York:20271214T141500
+SUMMARY:Highest tides of the month near Kingston (20% chance of flooding)
+DESCRIPTION:Predicted high tide 4.59 ft MLLW at 1:15 PM at NOAA tide stat
+ ion Kingston (8518993). Predicted only: no water level sensor here\, so 
+ the chance comes from the NOAA gauge at The Battery (New York Harbor). C
+ heck the National Weather Service water level forecast for The Battery (
+ New York Harbor) before you go: https://water.noaa.gov/gauges/batn6 . Ma
+ p flooding with the Sea Level Rise app for Catch the King: https://www.v
+ ims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ny-KING-20271215@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271215T130500
+DTEND;TZID=America/New_York:20271215T150500
+SUMMARY:Highest tides of the month near Kingston (19% chance of flooding)
+DESCRIPTION:Predicted high tide 4.57 ft MLLW at 2:05 PM at NOAA tide stat
+ ion Kingston (8518993). Predicted only: no water level sensor here\, so 
+ the chance comes from the NOAA gauge at The Battery (New York Harbor). C
+ heck the National Weather Service water level forecast for The Battery (
+ New York Harbor) before you go: https://water.noaa.gov/gauges/batn6 . Ma
+ p flooding with the Sea Level Rise app for Catch the King: https://www.v
+ ims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

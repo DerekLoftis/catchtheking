@@ -1,0 +1,836 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//VIMS CCRM//Connecticut Tidal Flooding Calendar 2027//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:2027 high tides (CT) - Middletown (Connecticut River)
+X-WR-TIMEZONE:America/New_York
+REFRESH-INTERVAL;VALUE=DURATION:P7D
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:ctk2027-ct-MIDL-20270121@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270121T104700
+DTEND;TZID=America/New_York:20270121T124700
+SUMMARY:Highest tides of the month near Middletown (Connecticut River) (1
+ 8% chance of flooding)
+DESCRIPTION:Predicted high tide 2.65 ft MLLW at 11:47 AM at NOAA tide sta
+ tion Middletown (Connecticut River) (8464336). Predicted only: no water 
+ level sensor here\, so the chance comes from the NOAA gauge at New Londo
+ n. Check the National Weather Service water level forecast for New Londo
+ n before you go: https://water.noaa.gov/gauges/nlhc3 . Map flooding with
+  the Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ct-MIDL-20270122@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270122T113800
+DTEND;TZID=America/New_York:20270122T133800
+SUMMARY:Highest tides of the month near Middletown (Connecticut River) (2
+ 0% chance of flooding)
+DESCRIPTION:Predicted high tide 2.68 ft MLLW at 12:38 PM at NOAA tide sta
+ tion Middletown (Connecticut River) (8464336). Predicted only: no water 
+ level sensor here\, so the chance comes from the NOAA gauge at New Londo
+ n. Check the National Weather Service water level forecast for New Londo
+ n before you go: https://water.noaa.gov/gauges/nlhc3 . Map flooding with
+  the Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ct-MIDL-20270123@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270123T122900
+DTEND;TZID=America/New_York:20270123T142900
+SUMMARY:Highest tides of the month near Middletown (Connecticut River) (1
+ 7% chance of flooding)
+DESCRIPTION:Predicted high tide 2.63 ft MLLW at 1:29 PM at NOAA tide stat
+ ion Middletown (Connecticut River) (8464336). Predicted only: no water l
+ evel sensor here\, so the chance comes from the NOAA gauge at New London
+ . Check the National Weather Service water level forecast for New London
+  before you go: https://water.noaa.gov/gauges/nlhc3 . Map flooding with 
+ the Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ct-MIDL-20270219@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270219T103300
+DTEND;TZID=America/New_York:20270219T123300
+SUMMARY:Highest tides of the month near Middletown (Connecticut River) (1
+ 1% chance of flooding)
+DESCRIPTION:Predicted high tide 2.51 ft MLLW at 11:33 AM at NOAA tide sta
+ tion Middletown (Connecticut River) (8464336). Predicted only: no water 
+ level sensor here\, so the chance comes from the NOAA gauge at New Londo
+ n. Check the National Weather Service water level forecast for New Londo
+ n before you go: https://water.noaa.gov/gauges/nlhc3 . Map flooding with
+  the Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ct-MIDL-20270220@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270220T112300
+DTEND;TZID=America/New_York:20270220T132300
+SUMMARY:Highest tides of the month near Middletown (Connecticut River) (1
+ 2% chance of flooding)
+DESCRIPTION:Predicted high tide 2.52 ft MLLW at 12:23 PM at NOAA tide sta
+ tion Middletown (Connecticut River) (8464336). Predicted only: no water 
+ level sensor here\, so the chance comes from the NOAA gauge at New Londo
+ n. Check the National Weather Service water level forecast for New Londo
+ n before you go: https://water.noaa.gov/gauges/nlhc3 . Map flooding with
+  the Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ct-MIDL-20270221@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270221T121100
+DTEND;TZID=America/New_York:20270221T141100
+SUMMARY:Highest tides of the month near Middletown (Connecticut River) (1
+ 0% chance of flooding)
+DESCRIPTION:Predicted high tide 2.46 ft MLLW at 1:11 PM at NOAA tide stat
+ ion Middletown (Connecticut River) (8464336). Predicted only: no water l
+ evel sensor here\, so the chance comes from the NOAA gauge at New London
+ . Check the National Weather Service water level forecast for New London
+  before you go: https://water.noaa.gov/gauges/nlhc3 . Map flooding with 
+ the Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ct-MIDL-20270323@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270323T010900
+DTEND;TZID=America/New_York:20270323T030900
+SUMMARY:Highest tides of the month near Middletown (Connecticut River) (1
+ 7% chance of flooding)
+DESCRIPTION:Predicted high tide 2.63 ft MLLW at 2:09 AM at NOAA tide stat
+ ion Middletown (Connecticut River) (8464336). Predicted only: no water l
+ evel sensor here\, so the chance comes from the NOAA gauge at New London
+ . Check the National Weather Service water level forecast for New London
+  before you go: https://water.noaa.gov/gauges/nlhc3 . Map flooding with 
+ the Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ct-MIDL-20270324@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270324T015500
+DTEND;TZID=America/New_York:20270324T035500
+SUMMARY:Highest tides of the month near Middletown (Connecticut River) (1
+ 8% chance of flooding)
+DESCRIPTION:Predicted high tide 2.64 ft MLLW at 2:55 AM at NOAA tide stat
+ ion Middletown (Connecticut River) (8464336). Predicted only: no water l
+ evel sensor here\, so the chance comes from the NOAA gauge at New London
+ . Check the National Weather Service water level forecast for New London
+  before you go: https://water.noaa.gov/gauges/nlhc3 . Map flooding with 
+ the Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ct-MIDL-20270325@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270325T024100
+DTEND;TZID=America/New_York:20270325T044100
+SUMMARY:Highest tides of the month near Middletown (Connecticut River) (1
+ 5% chance of flooding)
+DESCRIPTION:Predicted high tide 2.58 ft MLLW at 3:41 AM at NOAA tide stat
+ ion Middletown (Connecticut River) (8464336). Predicted only: no water l
+ evel sensor here\, so the chance comes from the NOAA gauge at New London
+ . Check the National Weather Service water level forecast for New London
+  before you go: https://water.noaa.gov/gauges/nlhc3 . Map flooding with 
+ the Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ct-MIDL-20270420@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270420T000200
+DTEND;TZID=America/New_York:20270420T020200
+SUMMARY:Highest tides of the month near Middletown (Connecticut River) (2
+ 5% chance of flooding)
+DESCRIPTION:Predicted high tide 2.75 ft MLLW at 1:02 AM at NOAA tide stat
+ ion Middletown (Connecticut River) (8464336). Predicted only: no water l
+ evel sensor here\, so the chance comes from the NOAA gauge at New London
+ . Check the National Weather Service water level forecast for New London
+  before you go: https://water.noaa.gov/gauges/nlhc3 . Map flooding with 
+ the Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ct-MIDL-20270421@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270421T004600
+DTEND;TZID=America/New_York:20270421T024600
+SUMMARY:Highest tides of the month near Middletown (Connecticut River) (2
+ 7% chance of flooding)
+DESCRIPTION:Predicted high tide 2.78 ft MLLW at 1:46 AM at NOAA tide stat
+ ion Middletown (Connecticut River) (8464336). Predicted only: no water l
+ evel sensor here\, so the chance comes from the NOAA gauge at New London
+ . Check the National Weather Service water level forecast for New London
+  before you go: https://water.noaa.gov/gauges/nlhc3 . Map flooding with 
+ the Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ct-MIDL-20270422@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270422T012900
+DTEND;TZID=America/New_York:20270422T032900
+SUMMARY:Highest tides of the month near Middletown (Connecticut River) (2
+ 4% chance of flooding)
+DESCRIPTION:Predicted high tide 2.74 ft MLLW at 2:29 AM at NOAA tide stat
+ ion Middletown (Connecticut River) (8464336). Predicted only: no water l
+ evel sensor here\, so the chance comes from the NOAA gauge at New London
+ . Check the National Weather Service water level forecast for New London
+  before you go: https://water.noaa.gov/gauges/nlhc3 . Map flooding with 
+ the Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ct-MIDL-20270507@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270507T010200
+DTEND;TZID=America/New_York:20270507T030200
+SUMMARY:Amplified tide near Middletown (Connecticut River) (33% chance of
+  flooding)
+DESCRIPTION:Predicted high tide 2.85 ft MLLW at 2:02 AM at NOAA tide stat
+ ion Middletown (Connecticut River) (8464336). Predicted only: no water l
+ evel sensor here\, so the chance comes from the NOAA gauge at New London
+ . Check the National Weather Service water level forecast for New London
+  before you go: https://water.noaa.gov/gauges/nlhc3 . Map flooding with 
+ the Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ct-MIDL-20270508@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270508T014700
+DTEND;TZID=America/New_York:20270508T034700
+SUMMARY:Amplified tide near Middletown (Connecticut River) (33% chance of
+  flooding)
+DESCRIPTION:Predicted high tide 2.85 ft MLLW at 2:47 AM at NOAA tide stat
+ ion Middletown (Connecticut River) (8464336). Predicted only: no water l
+ evel sensor here\, so the chance comes from the NOAA gauge at New London
+ . Check the National Weather Service water level forecast for New London
+  before you go: https://water.noaa.gov/gauges/nlhc3 . Map flooding with 
+ the Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ct-MIDL-20270509@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270509T023700
+DTEND;TZID=America/New_York:20270509T043700
+SUMMARY:Highest tides of the month near Middletown (Connecticut River) (2
+ 9% chance of flooding)
+DESCRIPTION:Predicted high tide 2.80 ft MLLW at 3:37 AM at NOAA tide stat
+ ion Middletown (Connecticut River) (8464336). Predicted only: no water l
+ evel sensor here\, so the chance comes from the NOAA gauge at New London
+ . Check the National Weather Service water level forecast for New London
+  before you go: https://water.noaa.gov/gauges/nlhc3 . Map flooding with 
+ the Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ct-MIDL-20270603@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270602T230900
+DTEND;TZID=America/New_York:20270603T010900
+SUMMARY:Amplified tide near Middletown (Connecticut River) (32% chance of
+  flooding)
+DESCRIPTION:Predicted high tide 2.83 ft MLLW at 12:09 AM at NOAA tide sta
+ tion Middletown (Connecticut River) (8464336). Predicted only: no water 
+ level sensor here\, so the chance comes from the NOAA gauge at New Londo
+ n. Check the National Weather Service water level forecast for New Londo
+ n before you go: https://water.noaa.gov/gauges/nlhc3 . Map flooding with
+  the Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ct-MIDL-20270604@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270603T235300
+DTEND;TZID=America/New_York:20270604T015300
+SUMMARY:Amplified tide near Middletown (Connecticut River) (42% chance of
+  flooding)
+DESCRIPTION:Predicted high tide 2.93 ft MLLW at 12:53 AM at NOAA tide sta
+ tion Middletown (Connecticut River) (8464336). Predicted only: no water 
+ level sensor here\, so the chance comes from the NOAA gauge at New Londo
+ n. Check the National Weather Service water level forecast for New Londo
+ n before you go: https://water.noaa.gov/gauges/nlhc3 . Map flooding with
+  the Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ct-MIDL-20270605@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270605T004100
+DTEND;TZID=America/New_York:20270605T024100
+SUMMARY:Amplified tide near Middletown (Connecticut River) (49% chance of
+  flooding)
+DESCRIPTION:Predicted high tide 2.98 ft MLLW at 1:41 AM at NOAA tide stat
+ ion Middletown (Connecticut River) (8464336). Predicted only: no water l
+ evel sensor here\, so the chance comes from the NOAA gauge at New London
+ . Check the National Weather Service water level forecast for New London
+  before you go: https://water.noaa.gov/gauges/nlhc3 . Map flooding with 
+ the Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ct-MIDL-20270606@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270606T013100
+DTEND;TZID=America/New_York:20270606T033100
+SUMMARY:Amplified tide near Middletown (Connecticut River) (49% chance of
+  flooding)
+DESCRIPTION:Predicted high tide 2.98 ft MLLW at 2:31 AM at NOAA tide stat
+ ion Middletown (Connecticut River) (8464336). Predicted only: no water l
+ evel sensor here\, so the chance comes from the NOAA gauge at New London
+ . Check the National Weather Service water level forecast for New London
+  before you go: https://water.noaa.gov/gauges/nlhc3 . Map flooding with 
+ the Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ct-MIDL-20270607@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270607T022500
+DTEND;TZID=America/New_York:20270607T042500
+SUMMARY:Amplified tide near Middletown (Connecticut River) (41% chance of
+  flooding)
+DESCRIPTION:Predicted high tide 2.92 ft MLLW at 3:25 AM at NOAA tide stat
+ ion Middletown (Connecticut River) (8464336). Predicted only: no water l
+ evel sensor here\, so the chance comes from the NOAA gauge at New London
+ . Check the National Weather Service water level forecast for New London
+  before you go: https://water.noaa.gov/gauges/nlhc3 . Map flooding with 
+ the Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ct-MIDL-20270608@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270608T032200
+DTEND;TZID=America/New_York:20270608T052200
+SUMMARY:Amplified tide near Middletown (Connecticut River) (29% chance of
+  flooding)
+DESCRIPTION:Predicted high tide 2.81 ft MLLW at 4:22 AM at NOAA tide stat
+ ion Middletown (Connecticut River) (8464336). Predicted only: no water l
+ evel sensor here\, so the chance comes from the NOAA gauge at New London
+ . Check the National Weather Service water level forecast for New London
+  before you go: https://water.noaa.gov/gauges/nlhc3 . Map flooding with 
+ the Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ct-MIDL-20270701@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270701T224300
+DTEND;TZID=America/New_York:20270702T004300
+SUMMARY:Amplified tide near Middletown (Connecticut River) (35% chance of
+  flooding)
+DESCRIPTION:Predicted high tide 2.87 ft MLLW at 11:43 PM at NOAA tide sta
+ tion Middletown (Connecticut River) (8464336). Predicted only: no water 
+ level sensor here\, so the chance comes from the NOAA gauge at New Londo
+ n. Check the National Weather Service water level forecast for New Londo
+ n before you go: https://water.noaa.gov/gauges/nlhc3 . Map flooding with
+  the Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ct-MIDL-20270703@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270702T233300
+DTEND;TZID=America/New_York:20270703T013300
+SUMMARY:Amplified tide near Middletown (Connecticut River) (47% chance of
+  flooding)
+DESCRIPTION:Predicted high tide 2.97 ft MLLW at 12:33 AM at NOAA tide sta
+ tion Middletown (Connecticut River) (8464336). Predicted only: no water 
+ level sensor here\, so the chance comes from the NOAA gauge at New Londo
+ n. Check the National Weather Service water level forecast for New Londo
+ n before you go: https://water.noaa.gov/gauges/nlhc3 . Map flooding with
+  the Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ct-MIDL-20270704@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270704T002500
+DTEND;TZID=America/New_York:20270704T022500
+SUMMARY:King tide near Middletown (Connecticut River) (55% chance of floo
+ ding)
+DESCRIPTION:Predicted high tide 3.03 ft MLLW at 1:25 AM at NOAA tide stat
+ ion Middletown (Connecticut River) (8464336). Predicted only: no water l
+ evel sensor here\, so the chance comes from the NOAA gauge at New London
+ . Check the National Weather Service water level forecast for New London
+  before you go: https://water.noaa.gov/gauges/nlhc3 . Map flooding with 
+ the Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ct-MIDL-20270705@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270705T011700
+DTEND;TZID=America/New_York:20270705T031700
+SUMMARY:King tide near Middletown (Connecticut River) (55% chance of floo
+ ding)
+DESCRIPTION:Predicted high tide 3.02 ft MLLW at 2:17 AM at NOAA tide stat
+ ion Middletown (Connecticut River) (8464336). Predicted only: no water l
+ evel sensor here\, so the chance comes from the NOAA gauge at New London
+ . Check the National Weather Service water level forecast for New London
+  before you go: https://water.noaa.gov/gauges/nlhc3 . Map flooding with 
+ the Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ct-MIDL-20270706@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270706T021000
+DTEND;TZID=America/New_York:20270706T041000
+SUMMARY:Amplified tide near Middletown (Connecticut River) (44% chance of
+  flooding)
+DESCRIPTION:Predicted high tide 2.95 ft MLLW at 3:10 AM at NOAA tide stat
+ ion Middletown (Connecticut River) (8464336). Predicted only: no water l
+ evel sensor here\, so the chance comes from the NOAA gauge at New London
+ . Check the National Weather Service water level forecast for New London
+  before you go: https://water.noaa.gov/gauges/nlhc3 . Map flooding with 
+ the Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ct-MIDL-20270707@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270707T030400
+DTEND;TZID=America/New_York:20270707T050400
+SUMMARY:Amplified tide near Middletown (Connecticut River) (29% chance of
+  flooding)
+DESCRIPTION:Predicted high tide 2.81 ft MLLW at 4:04 AM at NOAA tide stat
+ ion Middletown (Connecticut River) (8464336). Predicted only: no water l
+ evel sensor here\, so the chance comes from the NOAA gauge at New London
+ . Check the National Weather Service water level forecast for New London
+  before you go: https://water.noaa.gov/gauges/nlhc3 . Map flooding with 
+ the Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ct-MIDL-20270730@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270730T222400
+DTEND;TZID=America/New_York:20270731T002400
+SUMMARY:Amplified tide near Middletown (Connecticut River) (33% chance of
+  flooding)
+DESCRIPTION:Predicted high tide 2.85 ft MLLW at 11:24 PM at NOAA tide sta
+ tion Middletown (Connecticut River) (8464336). Predicted only: no water 
+ level sensor here\, so the chance comes from the NOAA gauge at New Londo
+ n. Check the National Weather Service water level forecast for New Londo
+ n before you go: https://water.noaa.gov/gauges/nlhc3 . Map flooding with
+  the Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ct-MIDL-20270801@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270731T231600
+DTEND;TZID=America/New_York:20270801T011600
+SUMMARY:Amplified tide near Middletown (Connecticut River) (44% chance of
+  flooding)
+DESCRIPTION:Predicted high tide 2.95 ft MLLW at 12:16 AM at NOAA tide sta
+ tion Middletown (Connecticut River) (8464336). Predicted only: no water 
+ level sensor here\, so the chance comes from the NOAA gauge at New Londo
+ n. Check the National Weather Service water level forecast for New Londo
+ n before you go: https://water.noaa.gov/gauges/nlhc3 . Map flooding with
+  the Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ct-MIDL-20270802@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270802T000900
+DTEND;TZID=America/New_York:20270802T020900
+SUMMARY:Amplified tide near Middletown (Connecticut River) (51% chance of
+  flooding)
+DESCRIPTION:Predicted high tide 3.00 ft MLLW at 1:09 AM at NOAA tide stat
+ ion Middletown (Connecticut River) (8464336). Predicted only: no water l
+ evel sensor here\, so the chance comes from the NOAA gauge at New London
+ . Check the National Weather Service water level forecast for New London
+  before you go: https://water.noaa.gov/gauges/nlhc3 . Map flooding with 
+ the Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ct-MIDL-20270803@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270803T010000
+DTEND;TZID=America/New_York:20270803T030000
+SUMMARY:Amplified tide near Middletown (Connecticut River) (48% chance of
+  flooding)
+DESCRIPTION:Predicted high tide 2.98 ft MLLW at 2:00 AM at NOAA tide stat
+ ion Middletown (Connecticut River) (8464336). Predicted only: no water l
+ evel sensor here\, so the chance comes from the NOAA gauge at New London
+ . Check the National Weather Service water level forecast for New London
+  before you go: https://water.noaa.gov/gauges/nlhc3 . Map flooding with 
+ the Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ct-MIDL-20270804@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270804T015000
+DTEND;TZID=America/New_York:20270804T035000
+SUMMARY:Amplified tide near Middletown (Connecticut River) (36% chance of
+  flooding)
+DESCRIPTION:Predicted high tide 2.88 ft MLLW at 2:50 AM at NOAA tide stat
+ ion Middletown (Connecticut River) (8464336). Predicted only: no water l
+ evel sensor here\, so the chance comes from the NOAA gauge at New London
+ . Check the National Weather Service water level forecast for New London
+  before you go: https://water.noaa.gov/gauges/nlhc3 . Map flooding with 
+ the Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ct-MIDL-20270830@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270829T230000
+DTEND;TZID=America/New_York:20270830T010000
+SUMMARY:Amplified tide near Middletown (Connecticut River) (35% chance of
+  flooding)
+DESCRIPTION:Predicted high tide 2.87 ft MLLW at 12:00 AM at NOAA tide sta
+ tion Middletown (Connecticut River) (8464336). Predicted only: no water 
+ level sensor here\, so the chance comes from the NOAA gauge at New Londo
+ n. Check the National Weather Service water level forecast for New Londo
+ n before you go: https://water.noaa.gov/gauges/nlhc3 . Map flooding with
+  the Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ct-MIDL-20270831@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270830T235000
+DTEND;TZID=America/New_York:20270831T015000
+SUMMARY:Amplified tide near Middletown (Connecticut River) (37% chance of
+  flooding)
+DESCRIPTION:Predicted high tide 2.88 ft MLLW at 12:50 AM at NOAA tide sta
+ tion Middletown (Connecticut River) (8464336). Predicted only: no water 
+ level sensor here\, so the chance comes from the NOAA gauge at New Londo
+ n. Check the National Weather Service water level forecast for New Londo
+ n before you go: https://water.noaa.gov/gauges/nlhc3 . Map flooding with
+  the Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ct-MIDL-20270901@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270901T130500
+DTEND;TZID=America/New_York:20270901T150500
+SUMMARY:Amplified tide near Middletown (Connecticut River) (32% chance of
+  flooding)
+DESCRIPTION:Predicted high tide 2.84 ft MLLW at 2:05 PM at NOAA tide stat
+ ion Middletown (Connecticut River) (8464336). Predicted only: no water l
+ evel sensor here\, so the chance comes from the NOAA gauge at New London
+ . Check the National Weather Service water level forecast for New London
+  before you go: https://water.noaa.gov/gauges/nlhc3 . Map flooding with 
+ the Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ct-MIDL-20270902@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270902T135600
+DTEND;TZID=America/New_York:20270902T155600
+SUMMARY:Amplified tide near Middletown (Connecticut River) (42% chance of
+  flooding)
+DESCRIPTION:Predicted high tide 2.93 ft MLLW at 2:56 PM at NOAA tide stat
+ ion Middletown (Connecticut River) (8464336). Predicted only: no water l
+ evel sensor here\, so the chance comes from the NOAA gauge at New London
+ . Check the National Weather Service water level forecast for New London
+  before you go: https://water.noaa.gov/gauges/nlhc3 . Map flooding with 
+ the Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ct-MIDL-20270903@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270903T144700
+DTEND;TZID=America/New_York:20270903T164700
+SUMMARY:Amplified tide near Middletown (Connecticut River) (44% chance of
+  flooding)
+DESCRIPTION:Predicted high tide 2.95 ft MLLW at 3:47 PM at NOAA tide stat
+ ion Middletown (Connecticut River) (8464336). Predicted only: no water l
+ evel sensor here\, so the chance comes from the NOAA gauge at New London
+ . Check the National Weather Service water level forecast for New London
+  before you go: https://water.noaa.gov/gauges/nlhc3 . Map flooding with 
+ the Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ct-MIDL-20270904@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270904T154000
+DTEND;TZID=America/New_York:20270904T174000
+SUMMARY:Amplified tide near Middletown (Connecticut River) (38% chance of
+  flooding)
+DESCRIPTION:Predicted high tide 2.89 ft MLLW at 4:40 PM at NOAA tide stat
+ ion Middletown (Connecticut River) (8464336). Predicted only: no water l
+ evel sensor here\, so the chance comes from the NOAA gauge at New London
+ . Check the National Weather Service water level forecast for New London
+  before you go: https://water.noaa.gov/gauges/nlhc3 . Map flooding with 
+ the Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ct-MIDL-20270929@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270929T115600
+DTEND;TZID=America/New_York:20270929T135600
+SUMMARY:Amplified tide near Middletown (Connecticut River) (37% chance of
+  flooding)
+DESCRIPTION:Predicted high tide 2.89 ft MLLW at 12:56 PM at NOAA tide sta
+ tion Middletown (Connecticut River) (8464336). Predicted only: no water 
+ level sensor here\, so the chance comes from the NOAA gauge at New Londo
+ n. Check the National Weather Service water level forecast for New Londo
+ n before you go: https://water.noaa.gov/gauges/nlhc3 . Map flooding with
+  the Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ct-MIDL-20270930@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270930T124300
+DTEND;TZID=America/New_York:20270930T144300
+SUMMARY:King tide near Middletown (Connecticut River) (53% chance of floo
+ ding)
+DESCRIPTION:Predicted high tide 3.01 ft MLLW at 1:43 PM at NOAA tide stat
+ ion Middletown (Connecticut River) (8464336). Predicted only: no water l
+ evel sensor here\, so the chance comes from the NOAA gauge at New London
+ . Check the National Weather Service water level forecast for New London
+  before you go: https://water.noaa.gov/gauges/nlhc3 . Map flooding with 
+ the Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ct-MIDL-20271001@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271001T133000
+DTEND;TZID=America/New_York:20271001T153000
+SUMMARY:King tide near Middletown (Connecticut River) (58% chance of floo
+ ding)
+DESCRIPTION:Predicted high tide 3.04 ft MLLW at 2:30 PM at NOAA tide stat
+ ion Middletown (Connecticut River) (8464336). Predicted only: no water l
+ evel sensor here\, so the chance comes from the NOAA gauge at New London
+ . Check the National Weather Service water level forecast for New London
+  before you go: https://water.noaa.gov/gauges/nlhc3 . Map flooding with 
+ the Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ct-MIDL-20271002@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271002T141800
+DTEND;TZID=America/New_York:20271002T161800
+SUMMARY:Amplified tide near Middletown (Connecticut River) (50% chance of
+  flooding)
+DESCRIPTION:Predicted high tide 2.99 ft MLLW at 3:18 PM at NOAA tide stat
+ ion Middletown (Connecticut River) (8464336). Predicted only: no water l
+ evel sensor here\, so the chance comes from the NOAA gauge at New London
+ . Check the National Weather Service water level forecast for New London
+  before you go: https://water.noaa.gov/gauges/nlhc3 . Map flooding with 
+ the Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ct-MIDL-20271003@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271003T150800
+DTEND;TZID=America/New_York:20271003T170800
+SUMMARY:Amplified tide near Middletown (Connecticut River) (35% chance of
+  flooding)
+DESCRIPTION:Predicted high tide 2.87 ft MLLW at 4:08 PM at NOAA tide stat
+ ion Middletown (Connecticut River) (8464336). Predicted only: no water l
+ evel sensor here\, so the chance comes from the NOAA gauge at New London
+ . Check the National Weather Service water level forecast for New London
+  before you go: https://water.noaa.gov/gauges/nlhc3 . Map flooding with 
+ the Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ct-MIDL-20271027@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271027T105100
+DTEND;TZID=America/New_York:20271027T125100
+SUMMARY:Amplified tide near Middletown (Connecticut River) (29% chance of
+  flooding)
+DESCRIPTION:Predicted high tide 2.81 ft MLLW at 11:51 AM at NOAA tide sta
+ tion Middletown (Connecticut River) (8464336). Predicted only: no water 
+ level sensor here\, so the chance comes from the NOAA gauge at New Londo
+ n. Check the National Weather Service water level forecast for New Londo
+ n before you go: https://water.noaa.gov/gauges/nlhc3 . Map flooding with
+  the Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ct-MIDL-20271028@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271028T113700
+DTEND;TZID=America/New_York:20271028T133700
+SUMMARY:Amplified tide near Middletown (Connecticut River) (42% chance of
+  flooding)
+DESCRIPTION:Predicted high tide 2.93 ft MLLW at 12:37 PM at NOAA tide sta
+ tion Middletown (Connecticut River) (8464336). Predicted only: no water 
+ level sensor here\, so the chance comes from the NOAA gauge at New Londo
+ n. Check the National Weather Service water level forecast for New Londo
+ n before you go: https://water.noaa.gov/gauges/nlhc3 . Map flooding with
+  the Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ct-MIDL-20271029@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271029T122200
+DTEND;TZID=America/New_York:20271029T142200
+SUMMARY:Amplified tide near Middletown (Connecticut River) (49% chance of
+  flooding)
+DESCRIPTION:Predicted high tide 2.98 ft MLLW at 1:22 PM at NOAA tide stat
+ ion Middletown (Connecticut River) (8464336). Predicted only: no water l
+ evel sensor here\, so the chance comes from the NOAA gauge at New London
+ . Check the National Weather Service water level forecast for New London
+  before you go: https://water.noaa.gov/gauges/nlhc3 . Map flooding with 
+ the Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ct-MIDL-20271030@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271030T130700
+DTEND;TZID=America/New_York:20271030T150700
+SUMMARY:Amplified tide near Middletown (Connecticut River) (45% chance of
+  flooding)
+DESCRIPTION:Predicted high tide 2.95 ft MLLW at 2:07 PM at NOAA tide stat
+ ion Middletown (Connecticut River) (8464336). Predicted only: no water l
+ evel sensor here\, so the chance comes from the NOAA gauge at New London
+ . Check the National Weather Service water level forecast for New London
+  before you go: https://water.noaa.gov/gauges/nlhc3 . Map flooding with 
+ the Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ct-MIDL-20271031@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271031T135300
+DTEND;TZID=America/New_York:20271031T155300
+SUMMARY:Amplified tide near Middletown (Connecticut River) (34% chance of
+  flooding)
+DESCRIPTION:Predicted high tide 2.86 ft MLLW at 2:53 PM at NOAA tide stat
+ ion Middletown (Connecticut River) (8464336). Predicted only: no water l
+ evel sensor here\, so the chance comes from the NOAA gauge at New London
+ . Check the National Weather Service water level forecast for New London
+  before you go: https://water.noaa.gov/gauges/nlhc3 . Map flooding with 
+ the Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ct-MIDL-20271114@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271114T114700
+DTEND;TZID=America/New_York:20271114T134700
+SUMMARY:Highest tides of the month near Middletown (Connecticut River) (2
+ 6% chance of flooding)
+DESCRIPTION:Predicted high tide 2.77 ft MLLW at 12:47 PM at NOAA tide sta
+ tion Middletown (Connecticut River) (8464336). Predicted only: no water 
+ level sensor here\, so the chance comes from the NOAA gauge at New Londo
+ n. Check the National Weather Service water level forecast for New Londo
+ n before you go: https://water.noaa.gov/gauges/nlhc3 . Map flooding with
+  the Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ct-MIDL-20271115@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271115T122800
+DTEND;TZID=America/New_York:20271115T142800
+SUMMARY:Highest tides of the month near Middletown (Connecticut River) (2
+ 6% chance of flooding)
+DESCRIPTION:Predicted high tide 2.77 ft MLLW at 1:28 PM at NOAA tide stat
+ ion Middletown (Connecticut River) (8464336). Predicted only: no water l
+ evel sensor here\, so the chance comes from the NOAA gauge at New London
+ . Check the National Weather Service water level forecast for New London
+  before you go: https://water.noaa.gov/gauges/nlhc3 . Map flooding with 
+ the Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ct-MIDL-20271116@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271116T131300
+DTEND;TZID=America/New_York:20271116T151300
+SUMMARY:Highest tides of the month near Middletown (Connecticut River) (2
+ 4% chance of flooding)
+DESCRIPTION:Predicted high tide 2.74 ft MLLW at 2:13 PM at NOAA tide stat
+ ion Middletown (Connecticut River) (8464336). Predicted only: no water l
+ evel sensor here\, so the chance comes from the NOAA gauge at New London
+ . Check the National Weather Service water level forecast for New London
+  before you go: https://water.noaa.gov/gauges/nlhc3 . Map flooding with 
+ the Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ct-MIDL-20271213@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271213T112500
+DTEND;TZID=America/New_York:20271213T132500
+SUMMARY:Highest tides of the month near Middletown (Connecticut River) (2
+ 0% chance of flooding)
+DESCRIPTION:Predicted high tide 2.69 ft MLLW at 12:25 PM at NOAA tide sta
+ tion Middletown (Connecticut River) (8464336). Predicted only: no water 
+ level sensor here\, so the chance comes from the NOAA gauge at New Londo
+ n. Check the National Weather Service water level forecast for New Londo
+ n before you go: https://water.noaa.gov/gauges/nlhc3 . Map flooding with
+  the Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ct-MIDL-20271214@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271214T121100
+DTEND;TZID=America/New_York:20271214T141100
+SUMMARY:Highest tides of the month near Middletown (Connecticut River) (2
+ 2% chance of flooding)
+DESCRIPTION:Predicted high tide 2.72 ft MLLW at 1:11 PM at NOAA tide stat
+ ion Middletown (Connecticut River) (8464336). Predicted only: no water l
+ evel sensor here\, so the chance comes from the NOAA gauge at New London
+ . Check the National Weather Service water level forecast for New London
+  before you go: https://water.noaa.gov/gauges/nlhc3 . Map flooding with 
+ the Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ct-MIDL-20271215@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271215T125900
+DTEND;TZID=America/New_York:20271215T145900
+SUMMARY:Highest tides of the month near Middletown (Connecticut River) (2
+ 1% chance of flooding)
+DESCRIPTION:Predicted high tide 2.69 ft MLLW at 1:59 PM at NOAA tide stat
+ ion Middletown (Connecticut River) (8464336). Predicted only: no water l
+ evel sensor here\, so the chance comes from the NOAA gauge at New London
+ . Check the National Weather Service water level forecast for New London
+  before you go: https://water.noaa.gov/gauges/nlhc3 . Map flooding with 
+ the Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,1027 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//VIMS CCRM//New York Tidal Flooding Calendar 2027//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:2027 high tides (NY) - Mattituck Inlet
+X-WR-TIMEZONE:America/New_York
+REFRESH-INTERVAL;VALUE=DURATION:P7D
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:ctk2027-ny-MATT-20270121@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270121T085700
+DTEND;TZID=America/New_York:20270121T105700
+SUMMARY:Highest tides of the month near Mattituck Inlet (25% chance of fl
+ ooding)
+DESCRIPTION:Predicted high tide 5.98 ft MLLW at 9:57 AM at NOAA tide stat
+ ion Mattituck Inlet (8512668). Predicted only: no water level sensor her
+ e\, so the chance comes from the NOAA gauge at Bridgeport. Check the Nat
+ ional Weather Service water level forecast for Bridgeport before you go:
+  https://water.noaa.gov/gauges/brhc3 . Map flooding with the Sea Level R
+ ise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ny-MATT-20270122@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270122T094900
+DTEND;TZID=America/New_York:20270122T114900
+SUMMARY:Amplified tide near Mattituck Inlet (36% chance of flooding)
+DESCRIPTION:Predicted high tide 6.09 ft MLLW at 10:49 AM at NOAA tide sta
+ tion Mattituck Inlet (8512668). Predicted only: no water level sensor he
+ re\, so the chance comes from the NOAA gauge at Bridgeport. Check the Na
+ tional Weather Service water level forecast for Bridgeport before you go
+ : https://water.noaa.gov/gauges/brhc3 . Map flooding with the Sea Level 
+ Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ny-MATT-20270123@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270123T104000
+DTEND;TZID=America/New_York:20270123T124000
+SUMMARY:Amplified tide near Mattituck Inlet (32% chance of flooding)
+DESCRIPTION:Predicted high tide 6.06 ft MLLW at 11:40 AM at NOAA tide sta
+ tion Mattituck Inlet (8512668). Predicted only: no water level sensor he
+ re\, so the chance comes from the NOAA gauge at Bridgeport. Check the Na
+ tional Weather Service water level forecast for Bridgeport before you go
+ : https://water.noaa.gov/gauges/brhc3 . Map flooding with the Sea Level 
+ Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ny-MATT-20270219@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270219T084300
+DTEND;TZID=America/New_York:20270219T104300
+SUMMARY:Highest tides of the month near Mattituck Inlet (16% chance of fl
+ ooding)
+DESCRIPTION:Predicted high tide 5.85 ft MLLW at 9:43 AM at NOAA tide stat
+ ion Mattituck Inlet (8512668). Predicted only: no water level sensor her
+ e\, so the chance comes from the NOAA gauge at Bridgeport. Check the Nat
+ ional Weather Service water level forecast for Bridgeport before you go:
+  https://water.noaa.gov/gauges/brhc3 . Map flooding with the Sea Level R
+ ise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ny-MATT-20270220@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270220T093400
+DTEND;TZID=America/New_York:20270220T113400
+SUMMARY:Highest tides of the month near Mattituck Inlet (24% chance of fl
+ ooding)
+DESCRIPTION:Predicted high tide 5.97 ft MLLW at 10:34 AM at NOAA tide sta
+ tion Mattituck Inlet (8512668). Predicted only: no water level sensor he
+ re\, so the chance comes from the NOAA gauge at Bridgeport. Check the Na
+ tional Weather Service water level forecast for Bridgeport before you go
+ : https://water.noaa.gov/gauges/brhc3 . Map flooding with the Sea Level 
+ Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ny-MATT-20270221@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270221T102300
+DTEND;TZID=America/New_York:20270221T122300
+SUMMARY:Highest tides of the month near Mattituck Inlet (23% chance of fl
+ ooding)
+DESCRIPTION:Predicted high tide 5.96 ft MLLW at 11:23 AM at NOAA tide sta
+ tion Mattituck Inlet (8512668). Predicted only: no water level sensor he
+ re\, so the chance comes from the NOAA gauge at Bridgeport. Check the Na
+ tional Weather Service water level forecast for Bridgeport before you go
+ : https://water.noaa.gov/gauges/brhc3 . Map flooding with the Sea Level 
+ Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ny-MATT-20270323@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270322T232400
+DTEND;TZID=America/New_York:20270323T012400
+SUMMARY:Amplified tide near Mattituck Inlet (28% chance of flooding)
+DESCRIPTION:Predicted high tide 6.02 ft MLLW at 12:24 AM at NOAA tide sta
+ tion Mattituck Inlet (8512668). Predicted only: no water level sensor he
+ re\, so the chance comes from the NOAA gauge at Bridgeport. Check the Na
+ tional Weather Service water level forecast for Bridgeport before you go
+ : https://water.noaa.gov/gauges/brhc3 . Map flooding with the Sea Level 
+ Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ny-MATT-20270324@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270324T000700
+DTEND;TZID=America/New_York:20270324T020700
+SUMMARY:Highest tides of the month near Mattituck Inlet (26% chance of fl
+ ooding)
+DESCRIPTION:Predicted high tide 5.99 ft MLLW at 1:07 AM at NOAA tide stat
+ ion Mattituck Inlet (8512668). Predicted only: no water level sensor her
+ e\, so the chance comes from the NOAA gauge at Bridgeport. Check the Nat
+ ional Weather Service water level forecast for Bridgeport before you go:
+  https://water.noaa.gov/gauges/brhc3 . Map flooding with the Sea Level R
+ ise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ny-MATT-20270325@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270325T005200
+DTEND;TZID=America/New_York:20270325T025200
+SUMMARY:Highest tides of the month near Mattituck Inlet (15% chance of fl
+ ooding)
+DESCRIPTION:Predicted high tide 5.83 ft MLLW at 1:52 AM at NOAA tide stat
+ ion Mattituck Inlet (8512668). Predicted only: no water level sensor her
+ e\, so the chance comes from the NOAA gauge at Bridgeport. Check the Nat
+ ional Weather Service water level forecast for Bridgeport before you go:
+  https://water.noaa.gov/gauges/brhc3 . Map flooding with the Sea Level R
+ ise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ny-MATT-20270419@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270419T221600
+DTEND;TZID=America/New_York:20270420T001600
+SUMMARY:Amplified tide near Mattituck Inlet (37% chance of flooding)
+DESCRIPTION:Predicted high tide 6.09 ft MLLW at 11:16 PM at NOAA tide sta
+ tion Mattituck Inlet (8512668). Predicted only: no water level sensor he
+ re\, so the chance comes from the NOAA gauge at Bridgeport. Check the Na
+ tional Weather Service water level forecast for Bridgeport before you go
+ : https://water.noaa.gov/gauges/brhc3 . Map flooding with the Sea Level 
+ Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ny-MATT-20270421@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270420T230000
+DTEND;TZID=America/New_York:20270421T010000
+SUMMARY:Amplified tide near Mattituck Inlet (40% chance of flooding)
+DESCRIPTION:Predicted high tide 6.12 ft MLLW at 12:00 AM at NOAA tide sta
+ tion Mattituck Inlet (8512668). Predicted only: no water level sensor he
+ re\, so the chance comes from the NOAA gauge at Bridgeport. Check the Na
+ tional Weather Service water level forecast for Bridgeport before you go
+ : https://water.noaa.gov/gauges/brhc3 . Map flooding with the Sea Level 
+ Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ny-MATT-20270422@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270421T234300
+DTEND;TZID=America/New_York:20270422T014300
+SUMMARY:Amplified tide near Mattituck Inlet (29% chance of flooding)
+DESCRIPTION:Predicted high tide 6.03 ft MLLW at 12:43 AM at NOAA tide sta
+ tion Mattituck Inlet (8512668). Predicted only: no water level sensor he
+ re\, so the chance comes from the NOAA gauge at Bridgeport. Check the Na
+ tional Weather Service water level forecast for Bridgeport before you go
+ : https://water.noaa.gov/gauges/brhc3 . Map flooding with the Sea Level 
+ Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ny-MATT-20270423@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270423T002600
+DTEND;TZID=America/New_York:20270423T022600
+SUMMARY:Highest tides of the month near Mattituck Inlet (15% chance of fl
+ ooding)
+DESCRIPTION:Predicted high tide 5.84 ft MLLW at 1:26 AM at NOAA tide stat
+ ion Mattituck Inlet (8512668). Predicted only: no water level sensor her
+ e\, so the chance comes from the NOAA gauge at Bridgeport. Check the Nat
+ ional Weather Service water level forecast for Bridgeport before you go:
+  https://water.noaa.gov/gauges/brhc3 . Map flooding with the Sea Level R
+ ise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ny-MATT-20270505@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270505T223300
+DTEND;TZID=America/New_York:20270506T003300
+SUMMARY:Amplified tide near Mattituck Inlet (41% chance of flooding)
+DESCRIPTION:Predicted high tide 6.13 ft MLLW at 11:33 PM at NOAA tide sta
+ tion Mattituck Inlet (8512668). Predicted only: no water level sensor he
+ re\, so the chance comes from the NOAA gauge at Bridgeport. Check the Na
+ tional Weather Service water level forecast for Bridgeport before you go
+ : https://water.noaa.gov/gauges/brhc3 . Map flooding with the Sea Level 
+ Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ny-MATT-20270507@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270506T231800
+DTEND;TZID=America/New_York:20270507T011800
+SUMMARY:King tide near Mattituck Inlet (50% chance of flooding)
+DESCRIPTION:Predicted high tide 6.20 ft MLLW at 12:18 AM at NOAA tide sta
+ tion Mattituck Inlet (8512668). Predicted only: no water level sensor he
+ re\, so the chance comes from the NOAA gauge at Bridgeport. Check the Na
+ tional Weather Service water level forecast for Bridgeport before you go
+ : https://water.noaa.gov/gauges/brhc3 . Map flooding with the Sea Level 
+ Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ny-MATT-20270508@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270508T000500
+DTEND;TZID=America/New_York:20270508T020500
+SUMMARY:Amplified tide near Mattituck Inlet (47% chance of flooding)
+DESCRIPTION:Predicted high tide 6.18 ft MLLW at 1:05 AM at NOAA tide stat
+ ion Mattituck Inlet (8512668). Predicted only: no water level sensor her
+ e\, so the chance comes from the NOAA gauge at Bridgeport. Check the Nat
+ ional Weather Service water level forecast for Bridgeport before you go:
+  https://water.noaa.gov/gauges/brhc3 . Map flooding with the Sea Level R
+ ise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ny-MATT-20270509@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270509T005400
+DTEND;TZID=America/New_York:20270509T025400
+SUMMARY:Amplified tide near Mattituck Inlet (32% chance of flooding)
+DESCRIPTION:Predicted high tide 6.06 ft MLLW at 1:54 AM at NOAA tide stat
+ ion Mattituck Inlet (8512668). Predicted only: no water level sensor her
+ e\, so the chance comes from the NOAA gauge at Bridgeport. Check the Nat
+ ional Weather Service water level forecast for Bridgeport before you go:
+  https://water.noaa.gov/gauges/brhc3 . Map flooding with the Sea Level R
+ ise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ny-MATT-20270517@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270517T210600
+DTEND;TZID=America/New_York:20270517T230600
+SUMMARY:Amplified tide near Mattituck Inlet (28% chance of flooding)
+DESCRIPTION:Predicted high tide 6.01 ft MLLW at 10:06 PM at NOAA tide sta
+ tion Mattituck Inlet (8512668). Predicted only: no water level sensor he
+ re\, so the chance comes from the NOAA gauge at Bridgeport. Check the Na
+ tional Weather Service water level forecast for Bridgeport before you go
+ : https://water.noaa.gov/gauges/brhc3 . Map flooding with the Sea Level 
+ Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ny-MATT-20270518@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270518T215300
+DTEND;TZID=America/New_York:20270518T235300
+SUMMARY:Amplified tide near Mattituck Inlet (32% chance of flooding)
+DESCRIPTION:Predicted high tide 6.06 ft MLLW at 10:53 PM at NOAA tide sta
+ tion Mattituck Inlet (8512668). Predicted only: no water level sensor he
+ re\, so the chance comes from the NOAA gauge at Bridgeport. Check the Na
+ tional Weather Service water level forecast for Bridgeport before you go
+ : https://water.noaa.gov/gauges/brhc3 . Map flooding with the Sea Level 
+ Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ny-MATT-20270519@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270519T223800
+DTEND;TZID=America/New_York:20270520T003800
+SUMMARY:Amplified tide near Mattituck Inlet (29% chance of flooding)
+DESCRIPTION:Predicted high tide 6.02 ft MLLW at 11:38 PM at NOAA tide sta
+ tion Mattituck Inlet (8512668). Predicted only: no water level sensor he
+ re\, so the chance comes from the NOAA gauge at Bridgeport. Check the Na
+ tional Weather Service water level forecast for Bridgeport before you go
+ : https://water.noaa.gov/gauges/brhc3 . Map flooding with the Sea Level 
+ Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ny-MATT-20270602@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270602T211800
+DTEND;TZID=America/New_York:20270602T231800
+SUMMARY:Amplified tide near Mattituck Inlet (34% chance of flooding)
+DESCRIPTION:Predicted high tide 6.08 ft MLLW at 10:18 PM at NOAA tide sta
+ tion Mattituck Inlet (8512668). Predicted only: no water level sensor he
+ re\, so the chance comes from the NOAA gauge at Bridgeport. Check the Na
+ tional Weather Service water level forecast for Bridgeport before you go
+ : https://water.noaa.gov/gauges/brhc3 . Map flooding with the Sea Level 
+ Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ny-MATT-20270603@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270603T220700
+DTEND;TZID=America/New_York:20270604T000700
+SUMMARY:King tide near Mattituck Inlet (55% chance of flooding)
+DESCRIPTION:Predicted high tide 6.24 ft MLLW at 11:07 PM at NOAA tide sta
+ tion Mattituck Inlet (8512668). Predicted only: no water level sensor he
+ re\, so the chance comes from the NOAA gauge at Bridgeport. Check the Na
+ tional Weather Service water level forecast for Bridgeport before you go
+ : https://water.noaa.gov/gauges/brhc3 . Map flooding with the Sea Level 
+ Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ny-MATT-20270604@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270604T225700
+DTEND;TZID=America/New_York:20270605T005700
+SUMMARY:King tide near Mattituck Inlet (66% chance of flooding)
+DESCRIPTION:Predicted high tide 6.33 ft MLLW at 11:57 PM at NOAA tide sta
+ tion Mattituck Inlet (8512668). Predicted only: no water level sensor he
+ re\, so the chance comes from the NOAA gauge at Bridgeport. Check the Na
+ tional Weather Service water level forecast for Bridgeport before you go
+ : https://water.noaa.gov/gauges/brhc3 . Map flooding with the Sea Level 
+ Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ny-MATT-20270606@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270605T234800
+DTEND;TZID=America/New_York:20270606T014800
+SUMMARY:King tide near Mattituck Inlet (66% chance of flooding)
+DESCRIPTION:Predicted high tide 6.33 ft MLLW at 12:48 AM at NOAA tide sta
+ tion Mattituck Inlet (8512668). Predicted only: no water level sensor he
+ re\, so the chance comes from the NOAA gauge at Bridgeport. Check the Na
+ tional Weather Service water level forecast for Bridgeport before you go
+ : https://water.noaa.gov/gauges/brhc3 . Map flooding with the Sea Level 
+ Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ny-MATT-20270607@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270607T004000
+DTEND;TZID=America/New_York:20270607T024000
+SUMMARY:King tide near Mattituck Inlet (54% chance of flooding)
+DESCRIPTION:Predicted high tide 6.24 ft MLLW at 1:40 AM at NOAA tide stat
+ ion Mattituck Inlet (8512668). Predicted only: no water level sensor her
+ e\, so the chance comes from the NOAA gauge at Bridgeport. Check the Nat
+ ional Weather Service water level forecast for Bridgeport before you go:
+  https://water.noaa.gov/gauges/brhc3 . Map flooding with the Sea Level R
+ ise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ny-MATT-20270608@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270608T013400
+DTEND;TZID=America/New_York:20270608T033400
+SUMMARY:Amplified tide near Mattituck Inlet (31% chance of flooding)
+DESCRIPTION:Predicted high tide 6.04 ft MLLW at 2:34 AM at NOAA tide stat
+ ion Mattituck Inlet (8512668). Predicted only: no water level sensor her
+ e\, so the chance comes from the NOAA gauge at Bridgeport. Check the Nat
+ ional Weather Service water level forecast for Bridgeport before you go:
+  https://water.noaa.gov/gauges/brhc3 . Map flooding with the Sea Level R
+ ise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ny-MATT-20270701@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270701T205100
+DTEND;TZID=America/New_York:20270701T225100
+SUMMARY:Amplified tide near Mattituck Inlet (34% chance of flooding)
+DESCRIPTION:Predicted high tide 6.08 ft MLLW at 9:51 PM at NOAA tide stat
+ ion Mattituck Inlet (8512668). Predicted only: no water level sensor her
+ e\, so the chance comes from the NOAA gauge at Bridgeport. Check the Nat
+ ional Weather Service water level forecast for Bridgeport before you go:
+  https://water.noaa.gov/gauges/brhc3 . Map flooding with the Sea Level R
+ ise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ny-MATT-20270702@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270702T214500
+DTEND;TZID=America/New_York:20270702T234500
+SUMMARY:King tide near Mattituck Inlet (57% chance of flooding)
+DESCRIPTION:Predicted high tide 6.26 ft MLLW at 10:45 PM at NOAA tide sta
+ tion Mattituck Inlet (8512668). Predicted only: no water level sensor he
+ re\, so the chance comes from the NOAA gauge at Bridgeport. Check the Na
+ tional Weather Service water level forecast for Bridgeport before you go
+ : https://water.noaa.gov/gauges/brhc3 . Map flooding with the Sea Level 
+ Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ny-MATT-20270703@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270703T223800
+DTEND;TZID=America/New_York:20270704T003800
+SUMMARY:King tide near Mattituck Inlet (73% chance of flooding)
+DESCRIPTION:Predicted high tide 6.38 ft MLLW at 11:38 PM at NOAA tide sta
+ tion Mattituck Inlet (8512668). Predicted only: no water level sensor he
+ re\, so the chance comes from the NOAA gauge at Bridgeport. Check the Na
+ tional Weather Service water level forecast for Bridgeport before you go
+ : https://water.noaa.gov/gauges/brhc3 . Map flooding with the Sea Level 
+ Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ny-MATT-20270705@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270704T233200
+DTEND;TZID=America/New_York:20270705T013200
+SUMMARY:King tide near Mattituck Inlet (75% chance of flooding)
+DESCRIPTION:Predicted high tide 6.41 ft MLLW at 12:32 AM at NOAA tide sta
+ tion Mattituck Inlet (8512668). Predicted only: no water level sensor he
+ re\, so the chance comes from the NOAA gauge at Bridgeport. Check the Na
+ tional Weather Service water level forecast for Bridgeport before you go
+ : https://water.noaa.gov/gauges/brhc3 . Map flooding with the Sea Level 
+ Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ny-MATT-20270706@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270706T002500
+DTEND;TZID=America/New_York:20270706T022500
+SUMMARY:King tide near Mattituck Inlet (65% chance of flooding)
+DESCRIPTION:Predicted high tide 6.32 ft MLLW at 1:25 AM at NOAA tide stat
+ ion Mattituck Inlet (8512668). Predicted only: no water level sensor her
+ e\, so the chance comes from the NOAA gauge at Bridgeport. Check the Nat
+ ional Weather Service water level forecast for Bridgeport before you go:
+  https://water.noaa.gov/gauges/brhc3 . Map flooding with the Sea Level R
+ ise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ny-MATT-20270707@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270707T011800
+DTEND;TZID=America/New_York:20270707T031800
+SUMMARY:Amplified tide near Mattituck Inlet (41% chance of flooding)
+DESCRIPTION:Predicted high tide 6.13 ft MLLW at 2:18 AM at NOAA tide stat
+ ion Mattituck Inlet (8512668). Predicted only: no water level sensor her
+ e\, so the chance comes from the NOAA gauge at Bridgeport. Check the Nat
+ ional Weather Service water level forecast for Bridgeport before you go:
+  https://water.noaa.gov/gauges/brhc3 . Map flooding with the Sea Level R
+ ise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ny-MATT-20270730@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270730T202900
+DTEND;TZID=America/New_York:20270730T222900
+SUMMARY:Amplified tide near Mattituck Inlet (31% chance of flooding)
+DESCRIPTION:Predicted high tide 6.04 ft MLLW at 9:29 PM at NOAA tide stat
+ ion Mattituck Inlet (8512668). Predicted only: no water level sensor her
+ e\, so the chance comes from the NOAA gauge at Bridgeport. Check the Nat
+ ional Weather Service water level forecast for Bridgeport before you go:
+  https://water.noaa.gov/gauges/brhc3 . Map flooding with the Sea Level R
+ ise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ny-MATT-20270731@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270731T212600
+DTEND;TZID=America/New_York:20270731T232600
+SUMMARY:King tide near Mattituck Inlet (54% chance of flooding)
+DESCRIPTION:Predicted high tide 6.23 ft MLLW at 10:26 PM at NOAA tide sta
+ tion Mattituck Inlet (8512668). Predicted only: no water level sensor he
+ re\, so the chance comes from the NOAA gauge at Bridgeport. Check the Na
+ tional Weather Service water level forecast for Bridgeport before you go
+ : https://water.noaa.gov/gauges/brhc3 . Map flooding with the Sea Level 
+ Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ny-MATT-20270801@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270801T222100
+DTEND;TZID=America/New_York:20270802T002100
+SUMMARY:King tide near Mattituck Inlet (71% chance of flooding)
+DESCRIPTION:Predicted high tide 6.36 ft MLLW at 11:21 PM at NOAA tide sta
+ tion Mattituck Inlet (8512668). Predicted only: no water level sensor he
+ re\, so the chance comes from the NOAA gauge at Bridgeport. Check the Na
+ tional Weather Service water level forecast for Bridgeport before you go
+ : https://water.noaa.gov/gauges/brhc3 . Map flooding with the Sea Level 
+ Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ny-MATT-20270803@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270802T231500
+DTEND;TZID=America/New_York:20270803T011500
+SUMMARY:King tide near Mattituck Inlet (74% chance of flooding)
+DESCRIPTION:Predicted high tide 6.40 ft MLLW at 12:15 AM at NOAA tide sta
+ tion Mattituck Inlet (8512668). Predicted only: no water level sensor he
+ re\, so the chance comes from the NOAA gauge at Bridgeport. Check the Na
+ tional Weather Service water level forecast for Bridgeport before you go
+ : https://water.noaa.gov/gauges/brhc3 . Map flooding with the Sea Level 
+ Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ny-MATT-20270804@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270804T123700
+DTEND;TZID=America/New_York:20270804T143700
+SUMMARY:King tide near Mattituck Inlet (64% chance of flooding)
+DESCRIPTION:Predicted high tide 6.19 ft MLLW at 1:37 PM at NOAA tide stat
+ ion Mattituck Inlet (8512668). Predicted only: no water level sensor her
+ e\, so the chance comes from the NOAA gauge at Bridgeport. Check the Nat
+ ional Weather Service water level forecast for Bridgeport before you go:
+  https://water.noaa.gov/gauges/brhc3 . Map flooding with the Sea Level R
+ ise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ny-MATT-20270805@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270805T132700
+DTEND;TZID=America/New_York:20270805T152700
+SUMMARY:King tide near Mattituck Inlet (58% chance of flooding)
+DESCRIPTION:Predicted high tide 6.27 ft MLLW at 2:27 PM at NOAA tide stat
+ ion Mattituck Inlet (8512668). Predicted only: no water level sensor her
+ e\, so the chance comes from the NOAA gauge at Bridgeport. Check the Nat
+ ional Weather Service water level forecast for Bridgeport before you go:
+  https://water.noaa.gov/gauges/brhc3 . Map flooding with the Sea Level R
+ ise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ny-MATT-20270806@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270806T141700
+DTEND;TZID=America/New_York:20270806T161700
+SUMMARY:King tide near Mattituck Inlet (54% chance of flooding)
+DESCRIPTION:Predicted high tide 6.24 ft MLLW at 3:17 PM at NOAA tide stat
+ ion Mattituck Inlet (8512668). Predicted only: no water level sensor her
+ e\, so the chance comes from the NOAA gauge at Bridgeport. Check the Nat
+ ional Weather Service water level forecast for Bridgeport before you go:
+  https://water.noaa.gov/gauges/brhc3 . Map flooding with the Sea Level R
+ ise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ny-MATT-20270807@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270807T151000
+DTEND;TZID=America/New_York:20270807T171000
+SUMMARY:Amplified tide near Mattituck Inlet (39% chance of flooding)
+DESCRIPTION:Predicted high tide 6.11 ft MLLW at 4:10 PM at NOAA tide stat
+ ion Mattituck Inlet (8512668). Predicted only: no water level sensor her
+ e\, so the chance comes from the NOAA gauge at Bridgeport. Check the Nat
+ ional Weather Service water level forecast for Bridgeport before you go:
+  https://water.noaa.gov/gauges/brhc3 . Map flooding with the Sea Level R
+ ise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ny-MATT-20270829@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270829T211000
+DTEND;TZID=America/New_York:20270829T231000
+SUMMARY:Amplified tide near Mattituck Inlet (42% chance of flooding)
+DESCRIPTION:Predicted high tide 6.14 ft MLLW at 10:10 PM at NOAA tide sta
+ tion Mattituck Inlet (8512668). Predicted only: no water level sensor he
+ re\, so the chance comes from the NOAA gauge at Bridgeport. Check the Na
+ tional Weather Service water level forecast for Bridgeport before you go
+ : https://water.noaa.gov/gauges/brhc3 . Map flooding with the Sea Level 
+ Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ny-MATT-20270830@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270830T220400
+DTEND;TZID=America/New_York:20270831T000400
+SUMMARY:King tide near Mattituck Inlet (57% chance of flooding)
+DESCRIPTION:Predicted high tide 6.26 ft MLLW at 11:04 PM at NOAA tide sta
+ tion Mattituck Inlet (8512668). Predicted only: no water level sensor he
+ re\, so the chance comes from the NOAA gauge at Bridgeport. Check the Na
+ tional Weather Service water level forecast for Bridgeport before you go
+ : https://water.noaa.gov/gauges/brhc3 . Map flooding with the Sea Level 
+ Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ny-MATT-20270831@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270831T225600
+DTEND;TZID=America/New_York:20270901T005600
+SUMMARY:King tide near Mattituck Inlet (59% chance of flooding)
+DESCRIPTION:Predicted high tide 6.28 ft MLLW at 11:56 PM at NOAA tide sta
+ tion Mattituck Inlet (8512668). Predicted only: no water level sensor he
+ re\, so the chance comes from the NOAA gauge at Bridgeport. Check the Na
+ tional Weather Service water level forecast for Bridgeport before you go
+ : https://water.noaa.gov/gauges/brhc3 . Map flooding with the Sea Level 
+ Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ny-MATT-20270901@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270901T112300
+DTEND;TZID=America/New_York:20270901T132300
+SUMMARY:King tide near Mattituck Inlet (65% chance of flooding)
+DESCRIPTION:Predicted high tide 6.33 ft MLLW at 12:23 PM at NOAA tide sta
+ tion Mattituck Inlet (8512668). Predicted only: no water level sensor he
+ re\, so the chance comes from the NOAA gauge at Bridgeport. Check the Na
+ tional Weather Service water level forecast for Bridgeport before you go
+ : https://water.noaa.gov/gauges/brhc3 . Map flooding with the Sea Level 
+ Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ny-MATT-20270902@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270902T121100
+DTEND;TZID=America/New_York:20270902T141100
+SUMMARY:King tide near Mattituck Inlet (79% chance of flooding)
+DESCRIPTION:Predicted high tide 6.46 ft MLLW at 1:11 PM at NOAA tide stat
+ ion Mattituck Inlet (8512668). Predicted only: no water level sensor her
+ e\, so the chance comes from the NOAA gauge at Bridgeport. Check the Nat
+ ional Weather Service water level forecast for Bridgeport before you go:
+  https://water.noaa.gov/gauges/brhc3 . Map flooding with the Sea Level R
+ ise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ny-MATT-20270903@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270903T125900
+DTEND;TZID=America/New_York:20270903T145900
+SUMMARY:King tide near Mattituck Inlet (78% chance of flooding)
+DESCRIPTION:Predicted high tide 6.45 ft MLLW at 1:59 PM at NOAA tide stat
+ ion Mattituck Inlet (8512668). Predicted only: no water level sensor her
+ e\, so the chance comes from the NOAA gauge at Bridgeport. Check the Nat
+ ional Weather Service water level forecast for Bridgeport before you go:
+  https://water.noaa.gov/gauges/brhc3 . Map flooding with the Sea Level R
+ ise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ny-MATT-20270904@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270904T134800
+DTEND;TZID=America/New_York:20270904T154800
+SUMMARY:King tide near Mattituck Inlet (63% chance of flooding)
+DESCRIPTION:Predicted high tide 6.31 ft MLLW at 2:48 PM at NOAA tide stat
+ ion Mattituck Inlet (8512668). Predicted only: no water level sensor her
+ e\, so the chance comes from the NOAA gauge at Bridgeport. Check the Nat
+ ional Weather Service water level forecast for Bridgeport before you go:
+  https://water.noaa.gov/gauges/brhc3 . Map flooding with the Sea Level R
+ ise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ny-MATT-20270905@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270905T143900
+DTEND;TZID=America/New_York:20270905T163900
+SUMMARY:Amplified tide near Mattituck Inlet (35% chance of flooding)
+DESCRIPTION:Predicted high tide 6.08 ft MLLW at 3:39 PM at NOAA tide stat
+ ion Mattituck Inlet (8512668). Predicted only: no water level sensor her
+ e\, so the chance comes from the NOAA gauge at Bridgeport. Check the Nat
+ ional Weather Service water level forecast for Bridgeport before you go:
+  https://water.noaa.gov/gauges/brhc3 . Map flooding with the Sea Level R
+ ise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ny-MATT-20270928@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270928T092200
+DTEND;TZID=America/New_York:20270928T112200
+SUMMARY:Amplified tide near Mattituck Inlet (29% chance of flooding)
+DESCRIPTION:Predicted high tide 6.03 ft MLLW at 10:22 AM at NOAA tide sta
+ tion Mattituck Inlet (8512668). Predicted only: no water level sensor he
+ re\, so the chance comes from the NOAA gauge at Bridgeport. Check the Na
+ tional Weather Service water level forecast for Bridgeport before you go
+ : https://water.noaa.gov/gauges/brhc3 . Map flooding with the Sea Level 
+ Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ny-MATT-20270929@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270929T101100
+DTEND;TZID=America/New_York:20270929T121100
+SUMMARY:King tide near Mattituck Inlet (63% chance of flooding)
+DESCRIPTION:Predicted high tide 6.31 ft MLLW at 11:11 AM at NOAA tide sta
+ tion Mattituck Inlet (8512668). Predicted only: no water level sensor he
+ re\, so the chance comes from the NOAA gauge at Bridgeport. Check the Na
+ tional Weather Service water level forecast for Bridgeport before you go
+ : https://water.noaa.gov/gauges/brhc3 . Map flooding with the Sea Level 
+ Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ny-MATT-20270930@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270930T105800
+DTEND;TZID=America/New_York:20270930T125800
+SUMMARY:King tide near Mattituck Inlet (82% chance of flooding)
+DESCRIPTION:Predicted high tide 6.48 ft MLLW at 11:58 AM at NOAA tide sta
+ tion Mattituck Inlet (8512668). Predicted only: no water level sensor he
+ re\, so the chance comes from the NOAA gauge at Bridgeport. Check the Na
+ tional Weather Service water level forecast for Bridgeport before you go
+ : https://water.noaa.gov/gauges/brhc3 . Map flooding with the Sea Level 
+ Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ny-MATT-20271001@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271001T114500
+DTEND;TZID=America/New_York:20271001T134500
+SUMMARY:King tide near Mattituck Inlet (84% chance of flooding)
+DESCRIPTION:Predicted high tide 6.50 ft MLLW at 12:45 PM at NOAA tide sta
+ tion Mattituck Inlet (8512668). Predicted only: no water level sensor he
+ re\, so the chance comes from the NOAA gauge at Bridgeport. Check the Na
+ tional Weather Service water level forecast for Bridgeport before you go
+ : https://water.noaa.gov/gauges/brhc3 . Map flooding with the Sea Level 
+ Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ny-MATT-20271002@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271002T123200
+DTEND;TZID=America/New_York:20271002T143200
+SUMMARY:King tide near Mattituck Inlet (75% chance of flooding)
+DESCRIPTION:Predicted high tide 6.40 ft MLLW at 1:32 PM at NOAA tide stat
+ ion Mattituck Inlet (8512668). Predicted only: no water level sensor her
+ e\, so the chance comes from the NOAA gauge at Bridgeport. Check the Nat
+ ional Weather Service water level forecast for Bridgeport before you go:
+  https://water.noaa.gov/gauges/brhc3 . Map flooding with the Sea Level R
+ ise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ny-MATT-20271003@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271003T132000
+DTEND;TZID=America/New_York:20271003T152000
+SUMMARY:Amplified tide near Mattituck Inlet (49% chance of flooding)
+DESCRIPTION:Predicted high tide 6.19 ft MLLW at 2:20 PM at NOAA tide stat
+ ion Mattituck Inlet (8512668). Predicted only: no water level sensor her
+ e\, so the chance comes from the NOAA gauge at Bridgeport. Check the Nat
+ ional Weather Service water level forecast for Bridgeport before you go:
+  https://water.noaa.gov/gauges/brhc3 . Map flooding with the Sea Level R
+ ise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ny-MATT-20271015@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271015T104600
+DTEND;TZID=America/New_York:20271015T124600
+SUMMARY:Amplified tide near Mattituck Inlet (29% chance of flooding)
+DESCRIPTION:Predicted high tide 6.02 ft MLLW at 11:46 AM at NOAA tide sta
+ tion Mattituck Inlet (8512668). Predicted only: no water level sensor he
+ re\, so the chance comes from the NOAA gauge at Bridgeport. Check the Na
+ tional Weather Service water level forecast for Bridgeport before you go
+ : https://water.noaa.gov/gauges/brhc3 . Map flooding with the Sea Level 
+ Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ny-MATT-20271016@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271016T112500
+DTEND;TZID=America/New_York:20271016T132500
+SUMMARY:Amplified tide near Mattituck Inlet (36% chance of flooding)
+DESCRIPTION:Predicted high tide 6.08 ft MLLW at 12:25 PM at NOAA tide sta
+ tion Mattituck Inlet (8512668). Predicted only: no water level sensor he
+ re\, so the chance comes from the NOAA gauge at Bridgeport. Check the Na
+ tional Weather Service water level forecast for Bridgeport before you go
+ : https://water.noaa.gov/gauges/brhc3 . Map flooding with the Sea Level 
+ Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ny-MATT-20271017@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271017T120700
+DTEND;TZID=America/New_York:20271017T140700
+SUMMARY:Amplified tide near Mattituck Inlet (35% chance of flooding)
+DESCRIPTION:Predicted high tide 6.08 ft MLLW at 1:07 PM at NOAA tide stat
+ ion Mattituck Inlet (8512668). Predicted only: no water level sensor her
+ e\, so the chance comes from the NOAA gauge at Bridgeport. Check the Nat
+ ional Weather Service water level forecast for Bridgeport before you go:
+  https://water.noaa.gov/gauges/brhc3 . Map flooding with the Sea Level R
+ ise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ny-MATT-20271018@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271018T125000
+DTEND;TZID=America/New_York:20271018T145000
+SUMMARY:Amplified tide near Mattituck Inlet (28% chance of flooding)
+DESCRIPTION:Predicted high tide 6.02 ft MLLW at 1:50 PM at NOAA tide stat
+ ion Mattituck Inlet (8512668). Predicted only: no water level sensor her
+ e\, so the chance comes from the NOAA gauge at Bridgeport. Check the Nat
+ ional Weather Service water level forecast for Bridgeport before you go:
+  https://water.noaa.gov/gauges/brhc3 . Map flooding with the Sea Level R
+ ise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ny-MATT-20271027@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271027T090000
+DTEND;TZID=America/New_York:20271027T110000
+SUMMARY:Amplified tide near Mattituck Inlet (40% chance of flooding)
+DESCRIPTION:Predicted high tide 6.12 ft MLLW at 10:00 AM at NOAA tide sta
+ tion Mattituck Inlet (8512668). Predicted only: no water level sensor he
+ re\, so the chance comes from the NOAA gauge at Bridgeport. Check the Na
+ tional Weather Service water level forecast for Bridgeport before you go
+ : https://water.noaa.gov/gauges/brhc3 . Map flooding with the Sea Level 
+ Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ny-MATT-20271028@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271028T094800
+DTEND;TZID=America/New_York:20271028T114800
+SUMMARY:King tide near Mattituck Inlet (61% chance of flooding)
+DESCRIPTION:Predicted high tide 6.30 ft MLLW at 10:48 AM at NOAA tide sta
+ tion Mattituck Inlet (8512668). Predicted only: no water level sensor he
+ re\, so the chance comes from the NOAA gauge at Bridgeport. Check the Na
+ tional Weather Service water level forecast for Bridgeport before you go
+ : https://water.noaa.gov/gauges/brhc3 . Map flooding with the Sea Level 
+ Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ny-MATT-20271029@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271029T103500
+DTEND;TZID=America/New_York:20271029T123500
+SUMMARY:King tide near Mattituck Inlet (70% chance of flooding)
+DESCRIPTION:Predicted high tide 6.36 ft MLLW at 11:35 AM at NOAA tide sta
+ tion Mattituck Inlet (8512668). Predicted only: no water level sensor he
+ re\, so the chance comes from the NOAA gauge at Bridgeport. Check the Na
+ tional Weather Service water level forecast for Bridgeport before you go
+ : https://water.noaa.gov/gauges/brhc3 . Map flooding with the Sea Level 
+ Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ny-MATT-20271030@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271030T112100
+DTEND;TZID=America/New_York:20271030T132100
+SUMMARY:King tide near Mattituck Inlet (62% chance of flooding)
+DESCRIPTION:Predicted high tide 6.31 ft MLLW at 12:21 PM at NOAA tide sta
+ tion Mattituck Inlet (8512668). Predicted only: no water level sensor he
+ re\, so the chance comes from the NOAA gauge at Bridgeport. Check the Na
+ tional Weather Service water level forecast for Bridgeport before you go
+ : https://water.noaa.gov/gauges/brhc3 . Map flooding with the Sea Level 
+ Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ny-MATT-20271031@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271031T120700
+DTEND;TZID=America/New_York:20271031T140700
+SUMMARY:Amplified tide near Mattituck Inlet (44% chance of flooding)
+DESCRIPTION:Predicted high tide 6.15 ft MLLW at 1:07 PM at NOAA tide stat
+ ion Mattituck Inlet (8512668). Predicted only: no water level sensor her
+ e\, so the chance comes from the NOAA gauge at Bridgeport. Check the Nat
+ ional Weather Service water level forecast for Bridgeport before you go:
+  https://water.noaa.gov/gauges/brhc3 . Map flooding with the Sea Level R
+ ise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ny-MATT-20271114@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271114T095800
+DTEND;TZID=America/New_York:20271114T115800
+SUMMARY:Amplified tide near Mattituck Inlet (35% chance of flooding)
+DESCRIPTION:Predicted high tide 6.08 ft MLLW at 10:58 AM at NOAA tide sta
+ tion Mattituck Inlet (8512668). Predicted only: no water level sensor he
+ re\, so the chance comes from the NOAA gauge at Bridgeport. Check the Na
+ tional Weather Service water level forecast for Bridgeport before you go
+ : https://water.noaa.gov/gauges/brhc3 . Map flooding with the Sea Level 
+ Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ny-MATT-20271115@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271115T104300
+DTEND;TZID=America/New_York:20271115T124300
+SUMMARY:Amplified tide near Mattituck Inlet (37% chance of flooding)
+DESCRIPTION:Predicted high tide 6.09 ft MLLW at 11:43 AM at NOAA tide sta
+ tion Mattituck Inlet (8512668). Predicted only: no water level sensor he
+ re\, so the chance comes from the NOAA gauge at Bridgeport. Check the Na
+ tional Weather Service water level forecast for Bridgeport before you go
+ : https://water.noaa.gov/gauges/brhc3 . Map flooding with the Sea Level 
+ Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ny-MATT-20271116@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271116T113100
+DTEND;TZID=America/New_York:20271116T133100
+SUMMARY:Amplified tide near Mattituck Inlet (29% chance of flooding)
+DESCRIPTION:Predicted high tide 6.03 ft MLLW at 12:31 PM at NOAA tide sta
+ tion Mattituck Inlet (8512668). Predicted only: no water level sensor he
+ re\, so the chance comes from the NOAA gauge at Bridgeport. Check the Na
+ tional Weather Service water level forecast for Bridgeport before you go
+ : https://water.noaa.gov/gauges/brhc3 . Map flooding with the Sea Level 
+ Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ny-MATT-20271126@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271126T082800
+DTEND;TZID=America/New_York:20271126T102800
+SUMMARY:Amplified tide near Mattituck Inlet (28% chance of flooding)
+DESCRIPTION:Predicted high tide 6.01 ft MLLW at 9:28 AM at NOAA tide stat
+ ion Mattituck Inlet (8512668). Predicted only: no water level sensor her
+ e\, so the chance comes from the NOAA gauge at Bridgeport. Check the Nat
+ ional Weather Service water level forecast for Bridgeport before you go:
+  https://water.noaa.gov/gauges/brhc3 . Map flooding with the Sea Level R
+ ise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ny-MATT-20271127@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271127T091600
+DTEND;TZID=America/New_York:20271127T111600
+SUMMARY:Amplified tide near Mattituck Inlet (28% chance of flooding)
+DESCRIPTION:Predicted high tide 6.02 ft MLLW at 10:16 AM at NOAA tide sta
+ tion Mattituck Inlet (8512668). Predicted only: no water level sensor he
+ re\, so the chance comes from the NOAA gauge at Bridgeport. Check the Na
+ tional Weather Service water level forecast for Bridgeport before you go
+ : https://water.noaa.gov/gauges/brhc3 . Map flooding with the Sea Level 
+ Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ny-MATT-20271213@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271213T093500
+DTEND;TZID=America/New_York:20271213T113500
+SUMMARY:Amplified tide near Mattituck Inlet (27% chance of flooding)
+DESCRIPTION:Predicted high tide 6.00 ft MLLW at 10:35 AM at NOAA tide sta
+ tion Mattituck Inlet (8512668). Predicted only: no water level sensor he
+ re\, so the chance comes from the NOAA gauge at Bridgeport. Check the Na
+ tional Weather Service water level forecast for Bridgeport before you go
+ : https://water.noaa.gov/gauges/brhc3 . Map flooding with the Sea Level 
+ Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ny-MATT-20271214@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271214T102400
+DTEND;TZID=America/New_York:20271214T122400
+SUMMARY:Amplified tide near Mattituck Inlet (32% chance of flooding)
+DESCRIPTION:Predicted high tide 6.05 ft MLLW at 11:24 AM at NOAA tide sta
+ tion Mattituck Inlet (8512668). Predicted only: no water level sensor he
+ re\, so the chance comes from the NOAA gauge at Bridgeport. Check the Na
+ tional Weather Service water level forecast for Bridgeport before you go
+ : https://water.noaa.gov/gauges/brhc3 . Map flooding with the Sea Level 
+ Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ny-MATT-20271215@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271215T111400
+DTEND;TZID=America/New_York:20271215T131400
+SUMMARY:Amplified tide near Mattituck Inlet (27% chance of flooding)
+DESCRIPTION:Predicted high tide 6.00 ft MLLW at 12:14 PM at NOAA tide sta
+ tion Mattituck Inlet (8512668). Predicted only: no water level sensor he
+ re\, so the chance comes from the NOAA gauge at Bridgeport. Check the Na
+ tional Weather Service water level forecast for Bridgeport before you go
+ : https://water.noaa.gov/gauges/brhc3 . Map flooding with the Sea Level 
+ Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

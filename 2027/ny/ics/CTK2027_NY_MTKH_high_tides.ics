@@ -1,0 +1,815 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//VIMS CCRM//New York Tidal Flooding Calendar 2027//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:2027 high tides (NY) - Montauk Harbor
+X-WR-TIMEZONE:America/New_York
+REFRESH-INTERVAL;VALUE=DURATION:P7D
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:ctk2027-ny-MTKH-20270121@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270121T062900
+DTEND;TZID=America/New_York:20270121T082900
+SUMMARY:Highest tides of the month near Montauk Harbor (17% chance of flo
+ oding)
+DESCRIPTION:Predicted high tide 2.36 ft MLLW at 7:29 AM at NOAA tide stat
+ ion Montauk Harbor (8510502). Predicted only: no water level sensor here
+ \, so the chance comes from the NOAA gauge at Montauk. Check the Nationa
+ l Weather Service water level forecast for Montauk before you go: https:
+ //water.noaa.gov/gauges/mtkn6 . Map flooding with the Sea Level Rise app
+  for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ny-MTKH-20270122@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270122T072000
+DTEND;TZID=America/New_York:20270122T092000
+SUMMARY:Highest tides of the month near Montauk Harbor (19% chance of flo
+ oding)
+DESCRIPTION:Predicted high tide 2.39 ft MLLW at 8:20 AM at NOAA tide stat
+ ion Montauk Harbor (8510502). Predicted only: no water level sensor here
+ \, so the chance comes from the NOAA gauge at Montauk. Check the Nationa
+ l Weather Service water level forecast for Montauk before you go: https:
+ //water.noaa.gov/gauges/mtkn6 . Map flooding with the Sea Level Rise app
+  for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ny-MTKH-20270123@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270123T081100
+DTEND;TZID=America/New_York:20270123T101100
+SUMMARY:Highest tides of the month near Montauk Harbor (16% chance of flo
+ oding)
+DESCRIPTION:Predicted high tide 2.34 ft MLLW at 9:11 AM at NOAA tide stat
+ ion Montauk Harbor (8510502). Predicted only: no water level sensor here
+ \, so the chance comes from the NOAA gauge at Montauk. Check the Nationa
+ l Weather Service water level forecast for Montauk before you go: https:
+ //water.noaa.gov/gauges/mtkn6 . Map flooding with the Sea Level Rise app
+  for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ny-MTKH-20270219@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270219T061500
+DTEND;TZID=America/New_York:20270219T081500
+SUMMARY:Highest tides of the month near Montauk Harbor (10% chance of flo
+ oding)
+DESCRIPTION:Predicted high tide 2.24 ft MLLW at 7:15 AM at NOAA tide stat
+ ion Montauk Harbor (8510502). Predicted only: no water level sensor here
+ \, so the chance comes from the NOAA gauge at Montauk. Check the Nationa
+ l Weather Service water level forecast for Montauk before you go: https:
+ //water.noaa.gov/gauges/mtkn6 . Map flooding with the Sea Level Rise app
+  for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ny-MTKH-20270220@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270220T070500
+DTEND;TZID=America/New_York:20270220T090500
+SUMMARY:Highest tides of the month near Montauk Harbor (10% chance of flo
+ oding)
+DESCRIPTION:Predicted high tide 2.25 ft MLLW at 8:05 AM at NOAA tide stat
+ ion Montauk Harbor (8510502). Predicted only: no water level sensor here
+ \, so the chance comes from the NOAA gauge at Montauk. Check the Nationa
+ l Weather Service water level forecast for Montauk before you go: https:
+ //water.noaa.gov/gauges/mtkn6 . Map flooding with the Sea Level Rise app
+  for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ny-MTKH-20270221@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270221T075300
+DTEND;TZID=America/New_York:20270221T095300
+SUMMARY:Highest tides of the month near Montauk Harbor (8% chance of floo
+ ding)
+DESCRIPTION:Predicted high tide 2.19 ft MLLW at 8:53 AM at NOAA tide stat
+ ion Montauk Harbor (8510502). Predicted only: no water level sensor here
+ \, so the chance comes from the NOAA gauge at Montauk. Check the Nationa
+ l Weather Service water level forecast for Montauk before you go: https:
+ //water.noaa.gov/gauges/mtkn6 . Map flooding with the Sea Level Rise app
+  for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ny-MTKH-20270322@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270322T205100
+DTEND;TZID=America/New_York:20270322T225100
+SUMMARY:Highest tides of the month near Montauk Harbor (16% chance of flo
+ oding)
+DESCRIPTION:Predicted high tide 2.34 ft MLLW at 9:51 PM at NOAA tide stat
+ ion Montauk Harbor (8510502). Predicted only: no water level sensor here
+ \, so the chance comes from the NOAA gauge at Montauk. Check the Nationa
+ l Weather Service water level forecast for Montauk before you go: https:
+ //water.noaa.gov/gauges/mtkn6 . Map flooding with the Sea Level Rise app
+  for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ny-MTKH-20270323@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270323T213700
+DTEND;TZID=America/New_York:20270323T233700
+SUMMARY:Highest tides of the month near Montauk Harbor (16% chance of flo
+ oding)
+DESCRIPTION:Predicted high tide 2.35 ft MLLW at 10:37 PM at NOAA tide sta
+ tion Montauk Harbor (8510502). Predicted only: no water level sensor her
+ e\, so the chance comes from the NOAA gauge at Montauk. Check the Nation
+ al Weather Service water level forecast for Montauk before you go: https
+ ://water.noaa.gov/gauges/mtkn6 . Map flooding with the Sea Level Rise ap
+ p for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ny-MTKH-20270324@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270324T222300
+DTEND;TZID=America/New_York:20270325T002300
+SUMMARY:Highest tides of the month near Montauk Harbor (13% chance of flo
+ oding)
+DESCRIPTION:Predicted high tide 2.30 ft MLLW at 11:23 PM at NOAA tide sta
+ tion Montauk Harbor (8510502). Predicted only: no water level sensor her
+ e\, so the chance comes from the NOAA gauge at Montauk. Check the Nation
+ al Weather Service water level forecast for Montauk before you go: https
+ ://water.noaa.gov/gauges/mtkn6 . Map flooding with the Sea Level Rise ap
+ p for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ny-MTKH-20270419@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270419T194400
+DTEND;TZID=America/New_York:20270419T214400
+SUMMARY:Highest tides of the month near Montauk Harbor (22% chance of flo
+ oding)
+DESCRIPTION:Predicted high tide 2.45 ft MLLW at 8:44 PM at NOAA tide stat
+ ion Montauk Harbor (8510502). Predicted only: no water level sensor here
+ \, so the chance comes from the NOAA gauge at Montauk. Check the Nationa
+ l Weather Service water level forecast for Montauk before you go: https:
+ //water.noaa.gov/gauges/mtkn6 . Map flooding with the Sea Level Rise app
+  for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ny-MTKH-20270420@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270420T202800
+DTEND;TZID=America/New_York:20270420T222800
+SUMMARY:Highest tides of the month near Montauk Harbor (25% chance of flo
+ oding)
+DESCRIPTION:Predicted high tide 2.48 ft MLLW at 9:28 PM at NOAA tide stat
+ ion Montauk Harbor (8510502). Predicted only: no water level sensor here
+ \, so the chance comes from the NOAA gauge at Montauk. Check the Nationa
+ l Weather Service water level forecast for Montauk before you go: https:
+ //water.noaa.gov/gauges/mtkn6 . Map flooding with the Sea Level Rise app
+  for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ny-MTKH-20270421@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270421T211100
+DTEND;TZID=America/New_York:20270421T231100
+SUMMARY:Highest tides of the month near Montauk Harbor (22% chance of flo
+ oding)
+DESCRIPTION:Predicted high tide 2.45 ft MLLW at 10:11 PM at NOAA tide sta
+ tion Montauk Harbor (8510502). Predicted only: no water level sensor her
+ e\, so the chance comes from the NOAA gauge at Montauk. Check the Nation
+ al Weather Service water level forecast for Montauk before you go: https
+ ://water.noaa.gov/gauges/mtkn6 . Map flooding with the Sea Level Rise ap
+ p for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ny-MTKH-20270506@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270506T204400
+DTEND;TZID=America/New_York:20270506T224400
+SUMMARY:Amplified tide near Montauk Harbor (31% chance of flooding)
+DESCRIPTION:Predicted high tide 2.54 ft MLLW at 9:44 PM at NOAA tide stat
+ ion Montauk Harbor (8510502). Predicted only: no water level sensor here
+ \, so the chance comes from the NOAA gauge at Montauk. Check the Nationa
+ l Weather Service water level forecast for Montauk before you go: https:
+ //water.noaa.gov/gauges/mtkn6 . Map flooding with the Sea Level Rise app
+  for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ny-MTKH-20270507@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270507T212900
+DTEND;TZID=America/New_York:20270507T232900
+SUMMARY:Amplified tide near Montauk Harbor (31% chance of flooding)
+DESCRIPTION:Predicted high tide 2.54 ft MLLW at 10:29 PM at NOAA tide sta
+ tion Montauk Harbor (8510502). Predicted only: no water level sensor her
+ e\, so the chance comes from the NOAA gauge at Montauk. Check the Nation
+ al Weather Service water level forecast for Montauk before you go: https
+ ://water.noaa.gov/gauges/mtkn6 . Map flooding with the Sea Level Rise ap
+ p for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ny-MTKH-20270508@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270508T221900
+DTEND;TZID=America/New_York:20270509T001900
+SUMMARY:Highest tides of the month near Montauk Harbor (26% chance of flo
+ oding)
+DESCRIPTION:Predicted high tide 2.50 ft MLLW at 11:19 PM at NOAA tide sta
+ tion Montauk Harbor (8510502). Predicted only: no water level sensor her
+ e\, so the chance comes from the NOAA gauge at Montauk. Check the Nation
+ al Weather Service water level forecast for Montauk before you go: https
+ ://water.noaa.gov/gauges/mtkn6 . Map flooding with the Sea Level Rise ap
+ p for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ny-MTKH-20270602@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270602T185100
+DTEND;TZID=America/New_York:20270602T205100
+SUMMARY:Amplified tide near Montauk Harbor (29% chance of flooding)
+DESCRIPTION:Predicted high tide 2.53 ft MLLW at 7:51 PM at NOAA tide stat
+ ion Montauk Harbor (8510502). Predicted only: no water level sensor here
+ \, so the chance comes from the NOAA gauge at Montauk. Check the Nationa
+ l Weather Service water level forecast for Montauk before you go: https:
+ //water.noaa.gov/gauges/mtkn6 . Map flooding with the Sea Level Rise app
+  for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ny-MTKH-20270603@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270603T193500
+DTEND;TZID=America/New_York:20270603T213500
+SUMMARY:Amplified tide near Montauk Harbor (40% chance of flooding)
+DESCRIPTION:Predicted high tide 2.61 ft MLLW at 8:35 PM at NOAA tide stat
+ ion Montauk Harbor (8510502). Predicted only: no water level sensor here
+ \, so the chance comes from the NOAA gauge at Montauk. Check the Nationa
+ l Weather Service water level forecast for Montauk before you go: https:
+ //water.noaa.gov/gauges/mtkn6 . Map flooding with the Sea Level Rise app
+  for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ny-MTKH-20270604@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270604T202300
+DTEND;TZID=America/New_York:20270604T222300
+SUMMARY:Amplified tide near Montauk Harbor (46% chance of flooding)
+DESCRIPTION:Predicted high tide 2.66 ft MLLW at 9:23 PM at NOAA tide stat
+ ion Montauk Harbor (8510502). Predicted only: no water level sensor here
+ \, so the chance comes from the NOAA gauge at Montauk. Check the Nationa
+ l Weather Service water level forecast for Montauk before you go: https:
+ //water.noaa.gov/gauges/mtkn6 . Map flooding with the Sea Level Rise app
+  for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ny-MTKH-20270605@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270605T211300
+DTEND;TZID=America/New_York:20270605T231300
+SUMMARY:Amplified tide near Montauk Harbor (45% chance of flooding)
+DESCRIPTION:Predicted high tide 2.66 ft MLLW at 10:13 PM at NOAA tide sta
+ tion Montauk Harbor (8510502). Predicted only: no water level sensor her
+ e\, so the chance comes from the NOAA gauge at Montauk. Check the Nation
+ al Weather Service water level forecast for Montauk before you go: https
+ ://water.noaa.gov/gauges/mtkn6 . Map flooding with the Sea Level Rise ap
+ p for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ny-MTKH-20270606@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270606T220700
+DTEND;TZID=America/New_York:20270607T000700
+SUMMARY:Amplified tide near Montauk Harbor (39% chance of flooding)
+DESCRIPTION:Predicted high tide 2.60 ft MLLW at 11:07 PM at NOAA tide sta
+ tion Montauk Harbor (8510502). Predicted only: no water level sensor her
+ e\, so the chance comes from the NOAA gauge at Montauk. Check the Nation
+ al Weather Service water level forecast for Montauk before you go: https
+ ://water.noaa.gov/gauges/mtkn6 . Map flooding with the Sea Level Rise ap
+ p for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ny-MTKH-20270608@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270607T230400
+DTEND;TZID=America/New_York:20270608T010400
+SUMMARY:Amplified tide near Montauk Harbor (27% chance of flooding)
+DESCRIPTION:Predicted high tide 2.50 ft MLLW at 12:04 AM at NOAA tide sta
+ tion Montauk Harbor (8510502). Predicted only: no water level sensor her
+ e\, so the chance comes from the NOAA gauge at Montauk. Check the Nation
+ al Weather Service water level forecast for Montauk before you go: https
+ ://water.noaa.gov/gauges/mtkn6 . Map flooding with the Sea Level Rise ap
+ p for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ny-MTKH-20270701@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270701T182500
+DTEND;TZID=America/New_York:20270701T202500
+SUMMARY:Amplified tide near Montauk Harbor (34% chance of flooding)
+DESCRIPTION:Predicted high tide 2.56 ft MLLW at 7:25 PM at NOAA tide stat
+ ion Montauk Harbor (8510502). Predicted only: no water level sensor here
+ \, so the chance comes from the NOAA gauge at Montauk. Check the Nationa
+ l Weather Service water level forecast for Montauk before you go: https:
+ //water.noaa.gov/gauges/mtkn6 . Map flooding with the Sea Level Rise app
+  for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ny-MTKH-20270702@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270702T191500
+DTEND;TZID=America/New_York:20270702T211500
+SUMMARY:Amplified tide near Montauk Harbor (44% chance of flooding)
+DESCRIPTION:Predicted high tide 2.65 ft MLLW at 8:15 PM at NOAA tide stat
+ ion Montauk Harbor (8510502). Predicted only: no water level sensor here
+ \, so the chance comes from the NOAA gauge at Montauk. Check the Nationa
+ l Weather Service water level forecast for Montauk before you go: https:
+ //water.noaa.gov/gauges/mtkn6 . Map flooding with the Sea Level Rise app
+  for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ny-MTKH-20270703@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270703T200700
+DTEND;TZID=America/New_York:20270703T220700
+SUMMARY:Amplified tide near Montauk Harbor (52% chance of flooding)
+DESCRIPTION:Predicted high tide 2.70 ft MLLW at 9:07 PM at NOAA tide stat
+ ion Montauk Harbor (8510502). Predicted only: no water level sensor here
+ \, so the chance comes from the NOAA gauge at Montauk. Check the Nationa
+ l Weather Service water level forecast for Montauk before you go: https:
+ //water.noaa.gov/gauges/mtkn6 . Map flooding with the Sea Level Rise app
+  for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ny-MTKH-20270704@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270704T205900
+DTEND;TZID=America/New_York:20270704T225900
+SUMMARY:Amplified tide near Montauk Harbor (52% chance of flooding)
+DESCRIPTION:Predicted high tide 2.69 ft MLLW at 9:59 PM at NOAA tide stat
+ ion Montauk Harbor (8510502). Predicted only: no water level sensor here
+ \, so the chance comes from the NOAA gauge at Montauk. Check the Nationa
+ l Weather Service water level forecast for Montauk before you go: https:
+ //water.noaa.gov/gauges/mtkn6 . Map flooding with the Sea Level Rise app
+  for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ny-MTKH-20270705@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270705T215200
+DTEND;TZID=America/New_York:20270705T235200
+SUMMARY:Amplified tide near Montauk Harbor (42% chance of flooding)
+DESCRIPTION:Predicted high tide 2.63 ft MLLW at 10:52 PM at NOAA tide sta
+ tion Montauk Harbor (8510502). Predicted only: no water level sensor her
+ e\, so the chance comes from the NOAA gauge at Montauk. Check the Nation
+ al Weather Service water level forecast for Montauk before you go: https
+ ://water.noaa.gov/gauges/mtkn6 . Map flooding with the Sea Level Rise ap
+ p for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ny-MTKH-20270706@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270706T224600
+DTEND;TZID=America/New_York:20270707T004600
+SUMMARY:Amplified tide near Montauk Harbor (27% chance of flooding)
+DESCRIPTION:Predicted high tide 2.50 ft MLLW at 11:46 PM at NOAA tide sta
+ tion Montauk Harbor (8510502). Predicted only: no water level sensor her
+ e\, so the chance comes from the NOAA gauge at Montauk. Check the Nation
+ al Weather Service water level forecast for Montauk before you go: https
+ ://water.noaa.gov/gauges/mtkn6 . Map flooding with the Sea Level Rise ap
+ p for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ny-MTKH-20270730@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270730T180600
+DTEND;TZID=America/New_York:20270730T200600
+SUMMARY:Amplified tide near Montauk Harbor (31% chance of flooding)
+DESCRIPTION:Predicted high tide 2.54 ft MLLW at 7:06 PM at NOAA tide stat
+ ion Montauk Harbor (8510502). Predicted only: no water level sensor here
+ \, so the chance comes from the NOAA gauge at Montauk. Check the Nationa
+ l Weather Service water level forecast for Montauk before you go: https:
+ //water.noaa.gov/gauges/mtkn6 . Map flooding with the Sea Level Rise app
+  for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ny-MTKH-20270731@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270731T185800
+DTEND;TZID=America/New_York:20270731T205800
+SUMMARY:Amplified tide near Montauk Harbor (42% chance of flooding)
+DESCRIPTION:Predicted high tide 2.63 ft MLLW at 7:58 PM at NOAA tide stat
+ ion Montauk Harbor (8510502). Predicted only: no water level sensor here
+ \, so the chance comes from the NOAA gauge at Montauk. Check the Nationa
+ l Weather Service water level forecast for Montauk before you go: https:
+ //water.noaa.gov/gauges/mtkn6 . Map flooding with the Sea Level Rise app
+  for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ny-MTKH-20270801@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270801T195100
+DTEND;TZID=America/New_York:20270801T215100
+SUMMARY:Amplified tide near Montauk Harbor (49% chance of flooding)
+DESCRIPTION:Predicted high tide 2.67 ft MLLW at 8:51 PM at NOAA tide stat
+ ion Montauk Harbor (8510502). Predicted only: no water level sensor here
+ \, so the chance comes from the NOAA gauge at Montauk. Check the Nationa
+ l Weather Service water level forecast for Montauk before you go: https:
+ //water.noaa.gov/gauges/mtkn6 . Map flooding with the Sea Level Rise app
+  for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ny-MTKH-20270802@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270802T204200
+DTEND;TZID=America/New_York:20270802T224200
+SUMMARY:Amplified tide near Montauk Harbor (44% chance of flooding)
+DESCRIPTION:Predicted high tide 2.65 ft MLLW at 9:42 PM at NOAA tide stat
+ ion Montauk Harbor (8510502). Predicted only: no water level sensor here
+ \, so the chance comes from the NOAA gauge at Montauk. Check the Nationa
+ l Weather Service water level forecast for Montauk before you go: https:
+ //water.noaa.gov/gauges/mtkn6 . Map flooding with the Sea Level Rise app
+  for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ny-MTKH-20270803@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270803T213200
+DTEND;TZID=America/New_York:20270803T233200
+SUMMARY:Amplified tide near Montauk Harbor (34% chance of flooding)
+DESCRIPTION:Predicted high tide 2.56 ft MLLW at 10:32 PM at NOAA tide sta
+ tion Montauk Harbor (8510502). Predicted only: no water level sensor her
+ e\, so the chance comes from the NOAA gauge at Montauk. Check the Nation
+ al Weather Service water level forecast for Montauk before you go: https
+ ://water.noaa.gov/gauges/mtkn6 . Map flooding with the Sea Level Rise ap
+ p for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ny-MTKH-20270829@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270829T184200
+DTEND;TZID=America/New_York:20270829T204200
+SUMMARY:Amplified tide near Montauk Harbor (33% chance of flooding)
+DESCRIPTION:Predicted high tide 2.55 ft MLLW at 7:42 PM at NOAA tide stat
+ ion Montauk Harbor (8510502). Predicted only: no water level sensor here
+ \, so the chance comes from the NOAA gauge at Montauk. Check the Nationa
+ l Weather Service water level forecast for Montauk before you go: https:
+ //water.noaa.gov/gauges/mtkn6 . Map flooding with the Sea Level Rise app
+  for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ny-MTKH-20270830@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270830T193200
+DTEND;TZID=America/New_York:20270830T213200
+SUMMARY:Amplified tide near Montauk Harbor (35% chance of flooding)
+DESCRIPTION:Predicted high tide 2.57 ft MLLW at 8:32 PM at NOAA tide stat
+ ion Montauk Harbor (8510502). Predicted only: no water level sensor here
+ \, so the chance comes from the NOAA gauge at Montauk. Check the Nationa
+ l Weather Service water level forecast for Montauk before you go: https:
+ //water.noaa.gov/gauges/mtkn6 . Map flooding with the Sea Level Rise app
+  for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ny-MTKH-20270831@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270831T075700
+DTEND;TZID=America/New_York:20270831T095700
+SUMMARY:Amplified tide near Montauk Harbor (29% chance of flooding)
+DESCRIPTION:Predicted high tide 2.39 ft MLLW at 8:57 AM at NOAA tide stat
+ ion Montauk Harbor (8510502). Predicted only: no water level sensor here
+ \, so the chance comes from the NOAA gauge at Montauk. Check the Nationa
+ l Weather Service water level forecast for Montauk before you go: https:
+ //water.noaa.gov/gauges/mtkn6 . Map flooding with the Sea Level Rise app
+  for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ny-MTKH-20270901@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270901T084700
+DTEND;TZID=America/New_York:20270901T104700
+SUMMARY:Amplified tide near Montauk Harbor (30% chance of flooding)
+DESCRIPTION:Predicted high tide 2.53 ft MLLW at 9:47 AM at NOAA tide stat
+ ion Montauk Harbor (8510502). Predicted only: no water level sensor here
+ \, so the chance comes from the NOAA gauge at Montauk. Check the Nationa
+ l Weather Service water level forecast for Montauk before you go: https:
+ //water.noaa.gov/gauges/mtkn6 . Map flooding with the Sea Level Rise app
+  for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ny-MTKH-20270902@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270902T093800
+DTEND;TZID=America/New_York:20270902T113800
+SUMMARY:Amplified tide near Montauk Harbor (40% chance of flooding)
+DESCRIPTION:Predicted high tide 2.61 ft MLLW at 10:38 AM at NOAA tide sta
+ tion Montauk Harbor (8510502). Predicted only: no water level sensor her
+ e\, so the chance comes from the NOAA gauge at Montauk. Check the Nation
+ al Weather Service water level forecast for Montauk before you go: https
+ ://water.noaa.gov/gauges/mtkn6 . Map flooding with the Sea Level Rise ap
+ p for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ny-MTKH-20270903@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270903T102900
+DTEND;TZID=America/New_York:20270903T122900
+SUMMARY:Amplified tide near Montauk Harbor (42% chance of flooding)
+DESCRIPTION:Predicted high tide 2.63 ft MLLW at 11:29 AM at NOAA tide sta
+ tion Montauk Harbor (8510502). Predicted only: no water level sensor her
+ e\, so the chance comes from the NOAA gauge at Montauk. Check the Nation
+ al Weather Service water level forecast for Montauk before you go: https
+ ://water.noaa.gov/gauges/mtkn6 . Map flooding with the Sea Level Rise ap
+ p for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ny-MTKH-20270904@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270904T112200
+DTEND;TZID=America/New_York:20270904T132200
+SUMMARY:Amplified tide near Montauk Harbor (36% chance of flooding)
+DESCRIPTION:Predicted high tide 2.58 ft MLLW at 12:22 PM at NOAA tide sta
+ tion Montauk Harbor (8510502). Predicted only: no water level sensor her
+ e\, so the chance comes from the NOAA gauge at Montauk. Check the Nation
+ al Weather Service water level forecast for Montauk before you go: https
+ ://water.noaa.gov/gauges/mtkn6 . Map flooding with the Sea Level Rise ap
+ p for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ny-MTKH-20270929@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270929T073800
+DTEND;TZID=America/New_York:20270929T093800
+SUMMARY:Amplified tide near Montauk Harbor (36% chance of flooding)
+DESCRIPTION:Predicted high tide 2.58 ft MLLW at 8:38 AM at NOAA tide stat
+ ion Montauk Harbor (8510502). Predicted only: no water level sensor here
+ \, so the chance comes from the NOAA gauge at Montauk. Check the Nationa
+ l Weather Service water level forecast for Montauk before you go: https:
+ //water.noaa.gov/gauges/mtkn6 . Map flooding with the Sea Level Rise app
+  for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ny-MTKH-20270930@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270930T082500
+DTEND;TZID=America/New_York:20270930T102500
+SUMMARY:Amplified tide near Montauk Harbor (50% chance of flooding)
+DESCRIPTION:Predicted high tide 2.68 ft MLLW at 9:25 AM at NOAA tide stat
+ ion Montauk Harbor (8510502). Predicted only: no water level sensor here
+ \, so the chance comes from the NOAA gauge at Montauk. Check the Nationa
+ l Weather Service water level forecast for Montauk before you go: https:
+ //water.noaa.gov/gauges/mtkn6 . Map flooding with the Sea Level Rise app
+  for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ny-MTKH-20271001@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271001T091200
+DTEND;TZID=America/New_York:20271001T111200
+SUMMARY:King tide near Montauk Harbor (55% chance of flooding)
+DESCRIPTION:Predicted high tide 2.71 ft MLLW at 10:12 AM at NOAA tide sta
+ tion Montauk Harbor (8510502). Predicted only: no water level sensor her
+ e\, so the chance comes from the NOAA gauge at Montauk. Check the Nation
+ al Weather Service water level forecast for Montauk before you go: https
+ ://water.noaa.gov/gauges/mtkn6 . Map flooding with the Sea Level Rise ap
+ p for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ny-MTKH-20271002@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271002T100000
+DTEND;TZID=America/New_York:20271002T120000
+SUMMARY:Amplified tide near Montauk Harbor (47% chance of flooding)
+DESCRIPTION:Predicted high tide 2.67 ft MLLW at 11:00 AM at NOAA tide sta
+ tion Montauk Harbor (8510502). Predicted only: no water level sensor her
+ e\, so the chance comes from the NOAA gauge at Montauk. Check the Nation
+ al Weather Service water level forecast for Montauk before you go: https
+ ://water.noaa.gov/gauges/mtkn6 . Map flooding with the Sea Level Rise ap
+ p for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ny-MTKH-20271003@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271003T105000
+DTEND;TZID=America/New_York:20271003T125000
+SUMMARY:Amplified tide near Montauk Harbor (33% chance of flooding)
+DESCRIPTION:Predicted high tide 2.56 ft MLLW at 11:50 AM at NOAA tide sta
+ tion Montauk Harbor (8510502). Predicted only: no water level sensor her
+ e\, so the chance comes from the NOAA gauge at Montauk. Check the Nation
+ al Weather Service water level forecast for Montauk before you go: https
+ ://water.noaa.gov/gauges/mtkn6 . Map flooding with the Sea Level Rise ap
+ p for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ny-MTKH-20271027@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271027T063300
+DTEND;TZID=America/New_York:20271027T083300
+SUMMARY:Amplified tide near Montauk Harbor (27% chance of flooding)
+DESCRIPTION:Predicted high tide 2.51 ft MLLW at 7:33 AM at NOAA tide stat
+ ion Montauk Harbor (8510502). Predicted only: no water level sensor here
+ \, so the chance comes from the NOAA gauge at Montauk. Check the Nationa
+ l Weather Service water level forecast for Montauk before you go: https:
+ //water.noaa.gov/gauges/mtkn6 . Map flooding with the Sea Level Rise app
+  for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ny-MTKH-20271028@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271028T071900
+DTEND;TZID=America/New_York:20271028T091900
+SUMMARY:Amplified tide near Montauk Harbor (41% chance of flooding)
+DESCRIPTION:Predicted high tide 2.62 ft MLLW at 8:19 AM at NOAA tide stat
+ ion Montauk Harbor (8510502). Predicted only: no water level sensor here
+ \, so the chance comes from the NOAA gauge at Montauk. Check the Nationa
+ l Weather Service water level forecast for Montauk before you go: https:
+ //water.noaa.gov/gauges/mtkn6 . Map flooding with the Sea Level Rise app
+  for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ny-MTKH-20271029@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271029T080400
+DTEND;TZID=America/New_York:20271029T100400
+SUMMARY:Amplified tide near Montauk Harbor (45% chance of flooding)
+DESCRIPTION:Predicted high tide 2.66 ft MLLW at 9:04 AM at NOAA tide stat
+ ion Montauk Harbor (8510502). Predicted only: no water level sensor here
+ \, so the chance comes from the NOAA gauge at Montauk. Check the Nationa
+ l Weather Service water level forecast for Montauk before you go: https:
+ //water.noaa.gov/gauges/mtkn6 . Map flooding with the Sea Level Rise app
+  for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ny-MTKH-20271030@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271030T084900
+DTEND;TZID=America/New_York:20271030T104900
+SUMMARY:Amplified tide near Montauk Harbor (42% chance of flooding)
+DESCRIPTION:Predicted high tide 2.63 ft MLLW at 9:49 AM at NOAA tide stat
+ ion Montauk Harbor (8510502). Predicted only: no water level sensor here
+ \, so the chance comes from the NOAA gauge at Montauk. Check the Nationa
+ l Weather Service water level forecast for Montauk before you go: https:
+ //water.noaa.gov/gauges/mtkn6 . Map flooding with the Sea Level Rise app
+  for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ny-MTKH-20271031@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271031T093500
+DTEND;TZID=America/New_York:20271031T113500
+SUMMARY:Amplified tide near Montauk Harbor (33% chance of flooding)
+DESCRIPTION:Predicted high tide 2.55 ft MLLW at 10:35 AM at NOAA tide sta
+ tion Montauk Harbor (8510502). Predicted only: no water level sensor her
+ e\, so the chance comes from the NOAA gauge at Montauk. Check the Nation
+ al Weather Service water level forecast for Montauk before you go: https
+ ://water.noaa.gov/gauges/mtkn6 . Map flooding with the Sea Level Rise ap
+ p for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ny-MTKH-20271114@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271114T072900
+DTEND;TZID=America/New_York:20271114T092900
+SUMMARY:Highest tides of the month near Montauk Harbor (24% chance of flo
+ oding)
+DESCRIPTION:Predicted high tide 2.46 ft MLLW at 8:29 AM at NOAA tide stat
+ ion Montauk Harbor (8510502). Predicted only: no water level sensor here
+ \, so the chance comes from the NOAA gauge at Montauk. Check the Nationa
+ l Weather Service water level forecast for Montauk before you go: https:
+ //water.noaa.gov/gauges/mtkn6 . Map flooding with the Sea Level Rise app
+  for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ny-MTKH-20271115@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271115T081000
+DTEND;TZID=America/New_York:20271115T101000
+SUMMARY:Highest tides of the month near Montauk Harbor (24% chance of flo
+ oding)
+DESCRIPTION:Predicted high tide 2.47 ft MLLW at 9:10 AM at NOAA tide stat
+ ion Montauk Harbor (8510502). Predicted only: no water level sensor here
+ \, so the chance comes from the NOAA gauge at Montauk. Check the Nationa
+ l Weather Service water level forecast for Montauk before you go: https:
+ //water.noaa.gov/gauges/mtkn6 . Map flooding with the Sea Level Rise app
+  for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ny-MTKH-20271116@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271116T085500
+DTEND;TZID=America/New_York:20271116T105500
+SUMMARY:Highest tides of the month near Montauk Harbor (22% chance of flo
+ oding)
+DESCRIPTION:Predicted high tide 2.44 ft MLLW at 9:55 AM at NOAA tide stat
+ ion Montauk Harbor (8510502). Predicted only: no water level sensor here
+ \, so the chance comes from the NOAA gauge at Montauk. Check the Nationa
+ l Weather Service water level forecast for Montauk before you go: https:
+ //water.noaa.gov/gauges/mtkn6 . Map flooding with the Sea Level Rise app
+  for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ny-MTKH-20271213@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271213T070700
+DTEND;TZID=America/New_York:20271213T090700
+SUMMARY:Highest tides of the month near Montauk Harbor (19% chance of flo
+ oding)
+DESCRIPTION:Predicted high tide 2.40 ft MLLW at 8:07 AM at NOAA tide stat
+ ion Montauk Harbor (8510502). Predicted only: no water level sensor here
+ \, so the chance comes from the NOAA gauge at Montauk. Check the Nationa
+ l Weather Service water level forecast for Montauk before you go: https:
+ //water.noaa.gov/gauges/mtkn6 . Map flooding with the Sea Level Rise app
+  for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ny-MTKH-20271214@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271214T075300
+DTEND;TZID=America/New_York:20271214T095300
+SUMMARY:Highest tides of the month near Montauk Harbor (21% chance of flo
+ oding)
+DESCRIPTION:Predicted high tide 2.42 ft MLLW at 8:53 AM at NOAA tide stat
+ ion Montauk Harbor (8510502). Predicted only: no water level sensor here
+ \, so the chance comes from the NOAA gauge at Montauk. Check the Nationa
+ l Weather Service water level forecast for Montauk before you go: https:
+ //water.noaa.gov/gauges/mtkn6 . Map flooding with the Sea Level Rise app
+  for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ny-MTKH-20271215@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271215T084100
+DTEND;TZID=America/New_York:20271215T104100
+SUMMARY:Highest tides of the month near Montauk Harbor (19% chance of flo
+ oding)
+DESCRIPTION:Predicted high tide 2.40 ft MLLW at 9:41 AM at NOAA tide stat
+ ion Montauk Harbor (8510502). Predicted only: no water level sensor here
+ \, so the chance comes from the NOAA gauge at Montauk. Check the Nationa
+ l Weather Service water level forecast for Montauk before you go: https:
+ //water.noaa.gov/gauges/mtkn6 . Map flooding with the Sea Level Rise app
+  for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

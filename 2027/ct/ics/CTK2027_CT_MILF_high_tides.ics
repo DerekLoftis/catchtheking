@@ -1,0 +1,708 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//VIMS CCRM//Connecticut Tidal Flooding Calendar 2027//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:2027 high tides (CT) - Milford Harbor
+X-WR-TIMEZONE:America/New_York
+REFRESH-INTERVAL;VALUE=DURATION:P7D
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:ctk2027-ct-MILF-20270121@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270121T084200
+DTEND;TZID=America/New_York:20270121T104200
+SUMMARY:Highest tides of the month near Milford Harbor (11% chance of flo
+ oding)
+DESCRIPTION:Predicted high tide 7.23 ft MLLW at 9:42 AM at NOAA tide stat
+ ion Milford Harbor (8466442). Predicted only: no water level sensor here
+ \, so the chance comes from the NOAA gauge at Bridgeport. Check the Nati
+ onal Weather Service water level forecast for Bridgeport before you go: 
+ https://water.noaa.gov/gauges/brhc3 . Map flooding with the Sea Level Ri
+ se app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ct-MILF-20270122@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270122T093600
+DTEND;TZID=America/New_York:20270122T113600
+SUMMARY:Highest tides of the month near Milford Harbor (17% chance of flo
+ oding)
+DESCRIPTION:Predicted high tide 7.37 ft MLLW at 10:36 AM at NOAA tide sta
+ tion Milford Harbor (8466442). Predicted only: no water level sensor her
+ e\, so the chance comes from the NOAA gauge at Bridgeport. Check the Nat
+ ional Weather Service water level forecast for Bridgeport before you go:
+  https://water.noaa.gov/gauges/brhc3 . Map flooding with the Sea Level R
+ ise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ct-MILF-20270123@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270123T102800
+DTEND;TZID=America/New_York:20270123T122800
+SUMMARY:Highest tides of the month near Milford Harbor (16% chance of flo
+ oding)
+DESCRIPTION:Predicted high tide 7.37 ft MLLW at 11:28 AM at NOAA tide sta
+ tion Milford Harbor (8466442). Predicted only: no water level sensor her
+ e\, so the chance comes from the NOAA gauge at Bridgeport. Check the Nat
+ ional Weather Service water level forecast for Bridgeport before you go:
+  https://water.noaa.gov/gauges/brhc3 . Map flooding with the Sea Level R
+ ise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ct-MILF-20270219@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270219T083000
+DTEND;TZID=America/New_York:20270219T103000
+SUMMARY:Highest tides of the month near Milford Harbor (7% chance of floo
+ ding)
+DESCRIPTION:Predicted high tide 7.07 ft MLLW at 9:30 AM at NOAA tide stat
+ ion Milford Harbor (8466442). Predicted only: no water level sensor here
+ \, so the chance comes from the NOAA gauge at Bridgeport. Check the Nati
+ onal Weather Service water level forecast for Bridgeport before you go: 
+ https://water.noaa.gov/gauges/brhc3 . Map flooding with the Sea Level Ri
+ se app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ct-MILF-20270220@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270220T092200
+DTEND;TZID=America/New_York:20270220T112200
+SUMMARY:Highest tides of the month near Milford Harbor (11% chance of flo
+ oding)
+DESCRIPTION:Predicted high tide 7.22 ft MLLW at 10:22 AM at NOAA tide sta
+ tion Milford Harbor (8466442). Predicted only: no water level sensor her
+ e\, so the chance comes from the NOAA gauge at Bridgeport. Check the Nat
+ ional Weather Service water level forecast for Bridgeport before you go:
+  https://water.noaa.gov/gauges/brhc3 . Map flooding with the Sea Level R
+ ise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ct-MILF-20270221@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270221T101200
+DTEND;TZID=America/New_York:20270221T121200
+SUMMARY:Highest tides of the month near Milford Harbor (11% chance of flo
+ oding)
+DESCRIPTION:Predicted high tide 7.21 ft MLLW at 11:12 AM at NOAA tide sta
+ tion Milford Harbor (8466442). Predicted only: no water level sensor her
+ e\, so the chance comes from the NOAA gauge at Bridgeport. Check the Nat
+ ional Weather Service water level forecast for Bridgeport before you go:
+  https://water.noaa.gov/gauges/brhc3 . Map flooding with the Sea Level R
+ ise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ct-MILF-20270323@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270322T231400
+DTEND;TZID=America/New_York:20270323T011400
+SUMMARY:Highest tides of the month near Milford Harbor (18% chance of flo
+ oding)
+DESCRIPTION:Predicted high tide 7.39 ft MLLW at 12:14 AM at NOAA tide sta
+ tion Milford Harbor (8466442). Predicted only: no water level sensor her
+ e\, so the chance comes from the NOAA gauge at Bridgeport. Check the Nat
+ ional Weather Service water level forecast for Bridgeport before you go:
+  https://water.noaa.gov/gauges/brhc3 . Map flooding with the Sea Level R
+ ise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ct-MILF-20270324@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270323T235800
+DTEND;TZID=America/New_York:20270324T015800
+SUMMARY:Highest tides of the month near Milford Harbor (15% chance of flo
+ oding)
+DESCRIPTION:Predicted high tide 7.33 ft MLLW at 12:58 AM at NOAA tide sta
+ tion Milford Harbor (8466442). Predicted only: no water level sensor her
+ e\, so the chance comes from the NOAA gauge at Bridgeport. Check the Nat
+ ional Weather Service water level forecast for Bridgeport before you go:
+  https://water.noaa.gov/gauges/brhc3 . Map flooding with the Sea Level R
+ ise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ct-MILF-20270325@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270325T004200
+DTEND;TZID=America/New_York:20270325T024200
+SUMMARY:Highest tides of the month near Milford Harbor (9% chance of floo
+ ding)
+DESCRIPTION:Predicted high tide 7.14 ft MLLW at 1:42 AM at NOAA tide stat
+ ion Milford Harbor (8466442). Predicted only: no water level sensor here
+ \, so the chance comes from the NOAA gauge at Bridgeport. Check the Nati
+ onal Weather Service water level forecast for Bridgeport before you go: 
+ https://water.noaa.gov/gauges/brhc3 . Map flooding with the Sea Level Ri
+ se app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ct-MILF-20270418@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270418T212000
+DTEND;TZID=America/New_York:20270418T232000
+SUMMARY:Highest tides of the month near Milford Harbor (13% chance of flo
+ oding)
+DESCRIPTION:Predicted high tide 7.30 ft MLLW at 10:20 PM at NOAA tide sta
+ tion Milford Harbor (8466442). Predicted only: no water level sensor her
+ e\, so the chance comes from the NOAA gauge at Bridgeport. Check the Nat
+ ional Weather Service water level forecast for Bridgeport before you go:
+  https://water.noaa.gov/gauges/brhc3 . Map flooding with the Sea Level R
+ ise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ct-MILF-20270419@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270419T220600
+DTEND;TZID=America/New_York:20270420T000600
+SUMMARY:Highest tides of the month near Milford Harbor (21% chance of flo
+ oding)
+DESCRIPTION:Predicted high tide 7.44 ft MLLW at 11:06 PM at NOAA tide sta
+ tion Milford Harbor (8466442). Predicted only: no water level sensor her
+ e\, so the chance comes from the NOAA gauge at Bridgeport. Check the Nat
+ ional Weather Service water level forecast for Bridgeport before you go:
+  https://water.noaa.gov/gauges/brhc3 . Map flooding with the Sea Level R
+ ise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ct-MILF-20270420@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270420T224900
+DTEND;TZID=America/New_York:20270421T004900
+SUMMARY:Highest tides of the month near Milford Harbor (20% chance of flo
+ oding)
+DESCRIPTION:Predicted high tide 7.44 ft MLLW at 11:49 PM at NOAA tide sta
+ tion Milford Harbor (8466442). Predicted only: no water level sensor her
+ e\, so the chance comes from the NOAA gauge at Bridgeport. Check the Nat
+ ional Weather Service water level forecast for Bridgeport before you go:
+  https://water.noaa.gov/gauges/brhc3 . Map flooding with the Sea Level R
+ ise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ct-MILF-20270507@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270506T230000
+DTEND;TZID=America/New_York:20270507T010000
+SUMMARY:Highest tides of the month near Milford Harbor (18% chance of flo
+ oding)
+DESCRIPTION:Predicted high tide 7.40 ft MLLW at 12:00 AM at NOAA tide sta
+ tion Milford Harbor (8466442). Predicted only: no water level sensor her
+ e\, so the chance comes from the NOAA gauge at Bridgeport. Check the Nat
+ ional Weather Service water level forecast for Bridgeport before you go:
+  https://water.noaa.gov/gauges/brhc3 . Map flooding with the Sea Level R
+ ise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ct-MILF-20270508@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270507T234700
+DTEND;TZID=America/New_York:20270508T014700
+SUMMARY:Highest tides of the month near Milford Harbor (19% chance of flo
+ oding)
+DESCRIPTION:Predicted high tide 7.41 ft MLLW at 12:47 AM at NOAA tide sta
+ tion Milford Harbor (8466442). Predicted only: no water level sensor her
+ e\, so the chance comes from the NOAA gauge at Bridgeport. Check the Nat
+ ional Weather Service water level forecast for Bridgeport before you go:
+  https://water.noaa.gov/gauges/brhc3 . Map flooding with the Sea Level R
+ ise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ct-MILF-20270509@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270509T003700
+DTEND;TZID=America/New_York:20270509T023700
+SUMMARY:Highest tides of the month near Milford Harbor (15% chance of flo
+ oding)
+DESCRIPTION:Predicted high tide 7.34 ft MLLW at 1:37 AM at NOAA tide stat
+ ion Milford Harbor (8466442). Predicted only: no water level sensor here
+ \, so the chance comes from the NOAA gauge at Bridgeport. Check the Nati
+ onal Weather Service water level forecast for Bridgeport before you go: 
+ https://water.noaa.gov/gauges/brhc3 . Map flooding with the Sea Level Ri
+ se app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ct-MILF-20270604@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270604T223900
+DTEND;TZID=America/New_York:20270605T003900
+SUMMARY:Amplified tide near Milford Harbor (29% chance of flooding)
+DESCRIPTION:Predicted high tide 7.57 ft MLLW at 11:39 PM at NOAA tide sta
+ tion Milford Harbor (8466442). Predicted only: no water level sensor her
+ e\, so the chance comes from the NOAA gauge at Bridgeport. Check the Nat
+ ional Weather Service water level forecast for Bridgeport before you go:
+  https://water.noaa.gov/gauges/brhc3 . Map flooding with the Sea Level R
+ ise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ct-MILF-20270606@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270605T233000
+DTEND;TZID=America/New_York:20270606T013000
+SUMMARY:Amplified tide near Milford Harbor (31% chance of flooding)
+DESCRIPTION:Predicted high tide 7.61 ft MLLW at 12:30 AM at NOAA tide sta
+ tion Milford Harbor (8466442). Predicted only: no water level sensor her
+ e\, so the chance comes from the NOAA gauge at Bridgeport. Check the Nat
+ ional Weather Service water level forecast for Bridgeport before you go:
+  https://water.noaa.gov/gauges/brhc3 . Map flooding with the Sea Level R
+ ise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ct-MILF-20270607@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270607T002400
+DTEND;TZID=America/New_York:20270607T022400
+SUMMARY:Highest tides of the month near Milford Harbor (26% chance of flo
+ oding)
+DESCRIPTION:Predicted high tide 7.54 ft MLLW at 1:24 AM at NOAA tide stat
+ ion Milford Harbor (8466442). Predicted only: no water level sensor here
+ \, so the chance comes from the NOAA gauge at Bridgeport. Check the Nati
+ onal Weather Service water level forecast for Bridgeport before you go: 
+ https://water.noaa.gov/gauges/brhc3 . Map flooding with the Sea Level Ri
+ se app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ct-MILF-20270608@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270608T012000
+DTEND;TZID=America/New_York:20270608T032000
+SUMMARY:Highest tides of the month near Milford Harbor (17% chance of flo
+ oding)
+DESCRIPTION:Predicted high tide 7.38 ft MLLW at 2:20 AM at NOAA tide stat
+ ion Milford Harbor (8466442). Predicted only: no water level sensor here
+ \, so the chance comes from the NOAA gauge at Bridgeport. Check the Nati
+ onal Weather Service water level forecast for Bridgeport before you go: 
+ https://water.noaa.gov/gauges/brhc3 . Map flooding with the Sea Level Ri
+ se app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ct-MILF-20270703@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270703T222200
+DTEND;TZID=America/New_York:20270704T002200
+SUMMARY:Amplified tide near Milford Harbor (37% chance of flooding)
+DESCRIPTION:Predicted high tide 7.67 ft MLLW at 11:22 PM at NOAA tide sta
+ tion Milford Harbor (8466442). Predicted only: no water level sensor her
+ e\, so the chance comes from the NOAA gauge at Bridgeport. Check the Nat
+ ional Weather Service water level forecast for Bridgeport before you go:
+  https://water.noaa.gov/gauges/brhc3 . Map flooding with the Sea Level R
+ ise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ct-MILF-20270705@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270704T231600
+DTEND;TZID=America/New_York:20270705T011600
+SUMMARY:Amplified tide near Milford Harbor (43% chance of flooding)
+DESCRIPTION:Predicted high tide 7.73 ft MLLW at 12:16 AM at NOAA tide sta
+ tion Milford Harbor (8466442). Predicted only: no water level sensor her
+ e\, so the chance comes from the NOAA gauge at Bridgeport. Check the Nat
+ ional Weather Service water level forecast for Bridgeport before you go:
+  https://water.noaa.gov/gauges/brhc3 . Map flooding with the Sea Level R
+ ise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ct-MILF-20270706@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270706T001000
+DTEND;TZID=America/New_York:20270706T021000
+SUMMARY:Amplified tide near Milford Harbor (38% chance of flooding)
+DESCRIPTION:Predicted high tide 7.67 ft MLLW at 1:10 AM at NOAA tide stat
+ ion Milford Harbor (8466442). Predicted only: no water level sensor here
+ \, so the chance comes from the NOAA gauge at Bridgeport. Check the Nati
+ onal Weather Service water level forecast for Bridgeport before you go: 
+ https://water.noaa.gov/gauges/brhc3 . Map flooding with the Sea Level Ri
+ se app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ct-MILF-20270707@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270707T010500
+DTEND;TZID=America/New_York:20270707T030500
+SUMMARY:Highest tides of the month near Milford Harbor (23% chance of flo
+ oding)
+DESCRIPTION:Predicted high tide 7.50 ft MLLW at 2:05 AM at NOAA tide stat
+ ion Milford Harbor (8466442). Predicted only: no water level sensor here
+ \, so the chance comes from the NOAA gauge at Bridgeport. Check the Nati
+ onal Weather Service water level forecast for Bridgeport before you go: 
+ https://water.noaa.gov/gauges/brhc3 . Map flooding with the Sea Level Ri
+ se app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ct-MILF-20270801@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270801T220700
+DTEND;TZID=America/New_York:20270802T000700
+SUMMARY:Amplified tide near Milford Harbor (41% chance of flooding)
+DESCRIPTION:Predicted high tide 7.71 ft MLLW at 11:07 PM at NOAA tide sta
+ tion Milford Harbor (8466442). Predicted only: no water level sensor her
+ e\, so the chance comes from the NOAA gauge at Bridgeport. Check the Nat
+ ional Weather Service water level forecast for Bridgeport before you go:
+  https://water.noaa.gov/gauges/brhc3 . Map flooding with the Sea Level R
+ ise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ct-MILF-20270803@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270802T230000
+DTEND;TZID=America/New_York:20270803T010000
+SUMMARY:Amplified tide near Milford Harbor (48% chance of flooding)
+DESCRIPTION:Predicted high tide 7.78 ft MLLW at 12:00 AM at NOAA tide sta
+ tion Milford Harbor (8466442). Predicted only: no water level sensor her
+ e\, so the chance comes from the NOAA gauge at Bridgeport. Check the Nat
+ ional Weather Service water level forecast for Bridgeport before you go:
+  https://water.noaa.gov/gauges/brhc3 . Map flooding with the Sea Level R
+ ise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ct-MILF-20270804@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270803T235300
+DTEND;TZID=America/New_York:20270804T015300
+SUMMARY:Amplified tide near Milford Harbor (41% chance of flooding)
+DESCRIPTION:Predicted high tide 7.71 ft MLLW at 12:53 AM at NOAA tide sta
+ tion Milford Harbor (8466442). Predicted only: no water level sensor her
+ e\, so the chance comes from the NOAA gauge at Bridgeport. Check the Nat
+ ional Weather Service water level forecast for Bridgeport before you go:
+  https://water.noaa.gov/gauges/brhc3 . Map flooding with the Sea Level R
+ ise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ct-MILF-20270805@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270805T131600
+DTEND;TZID=America/New_York:20270805T151600
+SUMMARY:Amplified tide near Milford Harbor (32% chance of flooding)
+DESCRIPTION:Predicted high tide 7.62 ft MLLW at 2:16 PM at NOAA tide stat
+ ion Milford Harbor (8466442). Predicted only: no water level sensor here
+ \, so the chance comes from the NOAA gauge at Bridgeport. Check the Nati
+ onal Weather Service water level forecast for Bridgeport before you go: 
+ https://water.noaa.gov/gauges/brhc3 . Map flooding with the Sea Level Ri
+ se app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ct-MILF-20270806@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270806T140800
+DTEND;TZID=America/New_York:20270806T160800
+SUMMARY:Amplified tide near Milford Harbor (28% chance of flooding)
+DESCRIPTION:Predicted high tide 7.56 ft MLLW at 3:08 PM at NOAA tide stat
+ ion Milford Harbor (8466442). Predicted only: no water level sensor here
+ \, so the chance comes from the NOAA gauge at Bridgeport. Check the Nati
+ onal Weather Service water level forecast for Bridgeport before you go: 
+ https://water.noaa.gov/gauges/brhc3 . Map flooding with the Sea Level Ri
+ se app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ct-MILF-20270830@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270830T215200
+DTEND;TZID=America/New_York:20270830T235200
+SUMMARY:Amplified tide near Milford Harbor (34% chance of flooding)
+DESCRIPTION:Predicted high tide 7.64 ft MLLW at 10:52 PM at NOAA tide sta
+ tion Milford Harbor (8466442). Predicted only: no water level sensor her
+ e\, so the chance comes from the NOAA gauge at Bridgeport. Check the Nat
+ ional Weather Service water level forecast for Bridgeport before you go:
+  https://water.noaa.gov/gauges/brhc3 . Map flooding with the Sea Level R
+ ise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ct-MILF-20270831@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270831T224300
+DTEND;TZID=America/New_York:20270901T004300
+SUMMARY:Amplified tide near Milford Harbor (39% chance of flooding)
+DESCRIPTION:Predicted high tide 7.68 ft MLLW at 11:43 PM at NOAA tide sta
+ tion Milford Harbor (8466442). Predicted only: no water level sensor her
+ e\, so the chance comes from the NOAA gauge at Bridgeport. Check the Nat
+ ional Weather Service water level forecast for Bridgeport before you go:
+  https://water.noaa.gov/gauges/brhc3 . Map flooding with the Sea Level R
+ ise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ct-MILF-20270901@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270901T111100
+DTEND;TZID=America/New_York:20270901T131100
+SUMMARY:Amplified tide near Milford Harbor (45% chance of flooding)
+DESCRIPTION:Predicted high tide 7.75 ft MLLW at 12:11 PM at NOAA tide sta
+ tion Milford Harbor (8466442). Predicted only: no water level sensor her
+ e\, so the chance comes from the NOAA gauge at Bridgeport. Check the Nat
+ ional Weather Service water level forecast for Bridgeport before you go:
+  https://water.noaa.gov/gauges/brhc3 . Map flooding with the Sea Level R
+ ise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ct-MILF-20270902@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270902T115900
+DTEND;TZID=America/New_York:20270902T135900
+SUMMARY:King tide near Milford Harbor (56% chance of flooding)
+DESCRIPTION:Predicted high tide 7.87 ft MLLW at 12:59 PM at NOAA tide sta
+ tion Milford Harbor (8466442). Predicted only: no water level sensor her
+ e\, so the chance comes from the NOAA gauge at Bridgeport. Check the Nat
+ ional Weather Service water level forecast for Bridgeport before you go:
+  https://water.noaa.gov/gauges/brhc3 . Map flooding with the Sea Level R
+ ise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ct-MILF-20270903@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270903T124800
+DTEND;TZID=America/New_York:20270903T144800
+SUMMARY:King tide near Milford Harbor (52% chance of flooding)
+DESCRIPTION:Predicted high tide 7.82 ft MLLW at 1:48 PM at NOAA tide stat
+ ion Milford Harbor (8466442). Predicted only: no water level sensor here
+ \, so the chance comes from the NOAA gauge at Bridgeport. Check the Nati
+ onal Weather Service water level forecast for Bridgeport before you go: 
+ https://water.noaa.gov/gauges/brhc3 . Map flooding with the Sea Level Ri
+ se app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ct-MILF-20270904@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270904T133700
+DTEND;TZID=America/New_York:20270904T153700
+SUMMARY:Amplified tide near Milford Harbor (32% chance of flooding)
+DESCRIPTION:Predicted high tide 7.62 ft MLLW at 2:37 PM at NOAA tide stat
+ ion Milford Harbor (8466442). Predicted only: no water level sensor here
+ \, so the chance comes from the NOAA gauge at Bridgeport. Check the Nati
+ onal Weather Service water level forecast for Bridgeport before you go: 
+ https://water.noaa.gov/gauges/brhc3 . Map flooding with the Sea Level Ri
+ se app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ct-MILF-20270929@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270929T100000
+DTEND;TZID=America/New_York:20270929T120000
+SUMMARY:Amplified tide near Milford Harbor (47% chance of flooding)
+DESCRIPTION:Predicted high tide 7.77 ft MLLW at 11:00 AM at NOAA tide sta
+ tion Milford Harbor (8466442). Predicted only: no water level sensor her
+ e\, so the chance comes from the NOAA gauge at Bridgeport. Check the Nat
+ ional Weather Service water level forecast for Bridgeport before you go:
+  https://water.noaa.gov/gauges/brhc3 . Map flooding with the Sea Level R
+ ise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ct-MILF-20270930@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270930T104700
+DTEND;TZID=America/New_York:20270930T124700
+SUMMARY:King tide near Milford Harbor (64% chance of flooding)
+DESCRIPTION:Predicted high tide 7.95 ft MLLW at 11:47 AM at NOAA tide sta
+ tion Milford Harbor (8466442). Predicted only: no water level sensor her
+ e\, so the chance comes from the NOAA gauge at Bridgeport. Check the Nat
+ ional Weather Service water level forecast for Bridgeport before you go:
+  https://water.noaa.gov/gauges/brhc3 . Map flooding with the Sea Level R
+ ise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ct-MILF-20271001@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271001T113300
+DTEND;TZID=America/New_York:20271001T133300
+SUMMARY:King tide near Milford Harbor (63% chance of flooding)
+DESCRIPTION:Predicted high tide 7.94 ft MLLW at 12:33 PM at NOAA tide sta
+ tion Milford Harbor (8466442). Predicted only: no water level sensor her
+ e\, so the chance comes from the NOAA gauge at Bridgeport. Check the Nat
+ ional Weather Service water level forecast for Bridgeport before you go:
+  https://water.noaa.gov/gauges/brhc3 . Map flooding with the Sea Level R
+ ise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ct-MILF-20271002@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271002T121900
+DTEND;TZID=America/New_York:20271002T141900
+SUMMARY:Amplified tide near Milford Harbor (45% chance of flooding)
+DESCRIPTION:Predicted high tide 7.75 ft MLLW at 1:19 PM at NOAA tide stat
+ ion Milford Harbor (8466442). Predicted only: no water level sensor here
+ \, so the chance comes from the NOAA gauge at Bridgeport. Check the Nati
+ onal Weather Service water level forecast for Bridgeport before you go: 
+ https://water.noaa.gov/gauges/brhc3 . Map flooding with the Sea Level Ri
+ se app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ct-MILF-20271028@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271028T093900
+DTEND;TZID=America/New_York:20271028T113900
+SUMMARY:Amplified tide near Milford Harbor (44% chance of flooding)
+DESCRIPTION:Predicted high tide 7.75 ft MLLW at 10:39 AM at NOAA tide sta
+ tion Milford Harbor (8466442). Predicted only: no water level sensor her
+ e\, so the chance comes from the NOAA gauge at Bridgeport. Check the Nat
+ ional Weather Service water level forecast for Bridgeport before you go:
+  https://water.noaa.gov/gauges/brhc3 . Map flooding with the Sea Level R
+ ise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ct-MILF-20271029@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271029T102400
+DTEND;TZID=America/New_York:20271029T122400
+SUMMARY:Amplified tide near Milford Harbor (49% chance of flooding)
+DESCRIPTION:Predicted high tide 7.79 ft MLLW at 11:24 AM at NOAA tide sta
+ tion Milford Harbor (8466442). Predicted only: no water level sensor her
+ e\, so the chance comes from the NOAA gauge at Bridgeport. Check the Nat
+ ional Weather Service water level forecast for Bridgeport before you go:
+  https://water.noaa.gov/gauges/brhc3 . Map flooding with the Sea Level R
+ ise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ct-MILF-20271030@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271030T110900
+DTEND;TZID=America/New_York:20271030T130900
+SUMMARY:Amplified tide near Milford Harbor (39% chance of flooding)
+DESCRIPTION:Predicted high tide 7.68 ft MLLW at 12:09 PM at NOAA tide sta
+ tion Milford Harbor (8466442). Predicted only: no water level sensor her
+ e\, so the chance comes from the NOAA gauge at Bridgeport. Check the Nat
+ ional Weather Service water level forecast for Bridgeport before you go:
+  https://water.noaa.gov/gauges/brhc3 . Map flooding with the Sea Level R
+ ise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ct-MILF-20271125@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271125T073200
+DTEND;TZID=America/New_York:20271125T093200
+SUMMARY:Highest tides of the month near Milford Harbor (13% chance of flo
+ oding)
+DESCRIPTION:Predicted high tide 7.29 ft MLLW at 8:32 AM at NOAA tide stat
+ ion Milford Harbor (8466442). Predicted only: no water level sensor here
+ \, so the chance comes from the NOAA gauge at Bridgeport. Check the Nati
+ onal Weather Service water level forecast for Bridgeport before you go: 
+ https://water.noaa.gov/gauges/brhc3 . Map flooding with the Sea Level Ri
+ se app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ct-MILF-20271126@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271126T082000
+DTEND;TZID=America/New_York:20271126T102000
+SUMMARY:Highest tides of the month near Milford Harbor (17% chance of flo
+ oding)
+DESCRIPTION:Predicted high tide 7.37 ft MLLW at 9:20 AM at NOAA tide stat
+ ion Milford Harbor (8466442). Predicted only: no water level sensor here
+ \, so the chance comes from the NOAA gauge at Bridgeport. Check the Nati
+ onal Weather Service water level forecast for Bridgeport before you go: 
+ https://water.noaa.gov/gauges/brhc3 . Map flooding with the Sea Level Ri
+ se app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ct-MILF-20271127@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271127T090500
+DTEND;TZID=America/New_York:20271127T110500
+SUMMARY:Highest tides of the month near Milford Harbor (15% chance of flo
+ oding)
+DESCRIPTION:Predicted high tide 7.34 ft MLLW at 10:05 AM at NOAA tide sta
+ tion Milford Harbor (8466442). Predicted only: no water level sensor her
+ e\, so the chance comes from the NOAA gauge at Bridgeport. Check the Nat
+ ional Weather Service water level forecast for Bridgeport before you go:
+  https://water.noaa.gov/gauges/brhc3 . Map flooding with the Sea Level R
+ ise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ct-MILF-20271213@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271213T091800
+DTEND;TZID=America/New_York:20271213T111800
+SUMMARY:Highest tides of the month near Milford Harbor (10% chance of flo
+ oding)
+DESCRIPTION:Predicted high tide 7.16 ft MLLW at 10:18 AM at NOAA tide sta
+ tion Milford Harbor (8466442). Predicted only: no water level sensor her
+ e\, so the chance comes from the NOAA gauge at Bridgeport. Check the Nat
+ ional Weather Service water level forecast for Bridgeport before you go:
+  https://water.noaa.gov/gauges/brhc3 . Map flooding with the Sea Level R
+ ise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ct-MILF-20271214@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271214T100600
+DTEND;TZID=America/New_York:20271214T120600
+SUMMARY:Highest tides of the month near Milford Harbor (12% chance of flo
+ oding)
+DESCRIPTION:Predicted high tide 7.25 ft MLLW at 11:06 AM at NOAA tide sta
+ tion Milford Harbor (8466442). Predicted only: no water level sensor her
+ e\, so the chance comes from the NOAA gauge at Bridgeport. Check the Nat
+ ional Weather Service water level forecast for Bridgeport before you go:
+  https://water.noaa.gov/gauges/brhc3 . Map flooding with the Sea Level R
+ ise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ct-MILF-20271215@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271215T105600
+DTEND;TZID=America/New_York:20271215T125600
+SUMMARY:Highest tides of the month near Milford Harbor (12% chance of flo
+ oding)
+DESCRIPTION:Predicted high tide 7.24 ft MLLW at 11:56 AM at NOAA tide sta
+ tion Milford Harbor (8466442). Predicted only: no water level sensor her
+ e\, so the chance comes from the NOAA gauge at Bridgeport. Check the Nat
+ ional Weather Service water level forecast for Bridgeport before you go:
+  https://water.noaa.gov/gauges/brhc3 . Map flooding with the Sea Level R
+ ise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

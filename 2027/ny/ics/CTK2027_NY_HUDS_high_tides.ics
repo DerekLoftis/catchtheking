@@ -1,0 +1,791 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//VIMS CCRM//New York Tidal Flooding Calendar 2027//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:2027 high tides (NY) - Hudson
+X-WR-TIMEZONE:America/New_York
+REFRESH-INTERVAL;VALUE=DURATION:P7D
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:ctk2027-ny-HUDS-20270121@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270121T124200
+DTEND;TZID=America/New_York:20270121T144200
+SUMMARY:Highest tides of the month near Hudson (20% chance of flooding)
+DESCRIPTION:Predicted high tide 4.86 ft MLLW at 1:42 PM at NOAA tide stat
+ ion Hudson (8518974). Predicted only: no water level sensor here\, so th
+ e chance comes from the NOAA gauge at Turkey Point (Hudson River\, Sauge
+ rties). Check the National Weather Service water level forecast for Turk
+ ey Point (Hudson River\, Saugerties) before you go: https://water.noaa.g
+ ov/gauges/tkpn6 . Map flooding with the Sea Level Rise app for Catch the
+  King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ny-HUDS-20270122@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270122T133400
+DTEND;TZID=America/New_York:20270122T153400
+SUMMARY:Highest tides of the month near Hudson (25% chance of flooding)
+DESCRIPTION:Predicted high tide 4.99 ft MLLW at 2:34 PM at NOAA tide stat
+ ion Hudson (8518974). Predicted only: no water level sensor here\, so th
+ e chance comes from the NOAA gauge at Turkey Point (Hudson River\, Sauge
+ rties). Check the National Weather Service water level forecast for Turk
+ ey Point (Hudson River\, Saugerties) before you go: https://water.noaa.g
+ ov/gauges/tkpn6 . Map flooding with the Sea Level Rise app for Catch the
+  King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ny-HUDS-20270123@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270123T142600
+DTEND;TZID=America/New_York:20270123T162600
+SUMMARY:Highest tides of the month near Hudson (25% chance of flooding)
+DESCRIPTION:Predicted high tide 4.98 ft MLLW at 3:26 PM at NOAA tide stat
+ ion Hudson (8518974). Predicted only: no water level sensor here\, so th
+ e chance comes from the NOAA gauge at Turkey Point (Hudson River\, Sauge
+ rties). Check the National Weather Service water level forecast for Turk
+ ey Point (Hudson River\, Saugerties) before you go: https://water.noaa.g
+ ov/gauges/tkpn6 . Map flooding with the Sea Level Rise app for Catch the
+  King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ny-HUDS-20270220@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270220T132100
+DTEND;TZID=America/New_York:20270220T152100
+SUMMARY:Highest tides of the month near Hudson (19% chance of flooding)
+DESCRIPTION:Predicted high tide 4.84 ft MLLW at 2:21 PM at NOAA tide stat
+ ion Hudson (8518974). Predicted only: no water level sensor here\, so th
+ e chance comes from the NOAA gauge at Turkey Point (Hudson River\, Sauge
+ rties). Check the National Weather Service water level forecast for Turk
+ ey Point (Hudson River\, Saugerties) before you go: https://water.noaa.g
+ ov/gauges/tkpn6 . Map flooding with the Sea Level Rise app for Catch the
+  King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ny-HUDS-20270221@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270221T140900
+DTEND;TZID=America/New_York:20270221T160900
+SUMMARY:Highest tides of the month near Hudson (19% chance of flooding)
+DESCRIPTION:Predicted high tide 4.84 ft MLLW at 3:09 PM at NOAA tide stat
+ ion Hudson (8518974). Predicted only: no water level sensor here\, so th
+ e chance comes from the NOAA gauge at Turkey Point (Hudson River\, Sauge
+ rties). Check the National Weather Service water level forecast for Turk
+ ey Point (Hudson River\, Saugerties) before you go: https://water.noaa.g
+ ov/gauges/tkpn6 . Map flooding with the Sea Level Rise app for Catch the
+  King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ny-HUDS-20270222@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270222T145700
+DTEND;TZID=America/New_York:20270222T165700
+SUMMARY:Highest tides of the month near Hudson (14% chance of flooding)
+DESCRIPTION:Predicted high tide 4.70 ft MLLW at 3:57 PM at NOAA tide stat
+ ion Hudson (8518974). Predicted only: no water level sensor here\, so th
+ e chance comes from the NOAA gauge at Turkey Point (Hudson River\, Sauge
+ rties). Check the National Weather Service water level forecast for Turk
+ ey Point (Hudson River\, Saugerties) before you go: https://water.noaa.g
+ ov/gauges/tkpn6 . Map flooding with the Sea Level Rise app for Catch the
+  King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ny-HUDS-20270322@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270322T023000
+DTEND;TZID=America/New_York:20270322T043000
+SUMMARY:Highest tides of the month near Hudson (19% chance of flooding)
+DESCRIPTION:Predicted high tide 4.83 ft MLLW at 3:30 AM at NOAA tide stat
+ ion Hudson (8518974). Predicted only: no water level sensor here\, so th
+ e chance comes from the NOAA gauge at Turkey Point (Hudson River\, Sauge
+ rties). Check the National Weather Service water level forecast for Turk
+ ey Point (Hudson River\, Saugerties) before you go: https://water.noaa.g
+ ov/gauges/tkpn6 . Map flooding with the Sea Level Rise app for Catch the
+  King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ny-HUDS-20270323@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270323T031400
+DTEND;TZID=America/New_York:20270323T051400
+SUMMARY:Highest tides of the month near Hudson (22% chance of flooding)
+DESCRIPTION:Predicted high tide 4.92 ft MLLW at 4:14 AM at NOAA tide stat
+ ion Hudson (8518974). Predicted only: no water level sensor here\, so th
+ e chance comes from the NOAA gauge at Turkey Point (Hudson River\, Sauge
+ rties). Check the National Weather Service water level forecast for Turk
+ ey Point (Hudson River\, Saugerties) before you go: https://water.noaa.g
+ ov/gauges/tkpn6 . Map flooding with the Sea Level Rise app for Catch the
+  King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ny-HUDS-20270324@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270324T035800
+DTEND;TZID=America/New_York:20270324T055800
+SUMMARY:Highest tides of the month near Hudson (20% chance of flooding)
+DESCRIPTION:Predicted high tide 4.86 ft MLLW at 4:58 AM at NOAA tide stat
+ ion Hudson (8518974). Predicted only: no water level sensor here\, so th
+ e chance comes from the NOAA gauge at Turkey Point (Hudson River\, Sauge
+ rties). Check the National Weather Service water level forecast for Turk
+ ey Point (Hudson River\, Saugerties) before you go: https://water.noaa.g
+ ov/gauges/tkpn6 . Map flooding with the Sea Level Rise app for Catch the
+  King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ny-HUDS-20270420@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270420T020600
+DTEND;TZID=America/New_York:20270420T040600
+SUMMARY:Highest tides of the month near Hudson (27% chance of flooding)
+DESCRIPTION:Predicted high tide 5.01 ft MLLW at 3:06 AM at NOAA tide stat
+ ion Hudson (8518974). Predicted only: no water level sensor here\, so th
+ e chance comes from the NOAA gauge at Turkey Point (Hudson River\, Sauge
+ rties). Check the National Weather Service water level forecast for Turk
+ ey Point (Hudson River\, Saugerties) before you go: https://water.noaa.g
+ ov/gauges/tkpn6 . Map flooding with the Sea Level Rise app for Catch the
+  King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ny-HUDS-20270421@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270421T024800
+DTEND;TZID=America/New_York:20270421T044800
+SUMMARY:Highest tides of the month near Hudson (28% chance of flooding)
+DESCRIPTION:Predicted high tide 5.03 ft MLLW at 3:48 AM at NOAA tide stat
+ ion Hudson (8518974). Predicted only: no water level sensor here\, so th
+ e chance comes from the NOAA gauge at Turkey Point (Hudson River\, Sauge
+ rties). Check the National Weather Service water level forecast for Turk
+ ey Point (Hudson River\, Saugerties) before you go: https://water.noaa.g
+ ov/gauges/tkpn6 . Map flooding with the Sea Level Rise app for Catch the
+  King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ny-HUDS-20270422@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270422T032900
+DTEND;TZID=America/New_York:20270422T052900
+SUMMARY:Highest tides of the month near Hudson (24% chance of flooding)
+DESCRIPTION:Predicted high tide 4.94 ft MLLW at 4:29 AM at NOAA tide stat
+ ion Hudson (8518974). Predicted only: no water level sensor here\, so th
+ e chance comes from the NOAA gauge at Turkey Point (Hudson River\, Sauge
+ rties). Check the National Weather Service water level forecast for Turk
+ ey Point (Hudson River\, Saugerties) before you go: https://water.noaa.g
+ ov/gauges/tkpn6 . Map flooding with the Sea Level Rise app for Catch the
+  King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ny-HUDS-20270507@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270507T024500
+DTEND;TZID=America/New_York:20270507T044500
+SUMMARY:Amplified tide near Hudson (32% chance of flooding)
+DESCRIPTION:Predicted high tide 5.10 ft MLLW at 3:45 AM at NOAA tide stat
+ ion Hudson (8518974). Predicted only: no water level sensor here\, so th
+ e chance comes from the NOAA gauge at Turkey Point (Hudson River\, Sauge
+ rties). Check the National Weather Service water level forecast for Turk
+ ey Point (Hudson River\, Saugerties) before you go: https://water.noaa.g
+ ov/gauges/tkpn6 . Map flooding with the Sea Level Rise app for Catch the
+  King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ny-HUDS-20270508@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270508T032800
+DTEND;TZID=America/New_York:20270508T052800
+SUMMARY:Amplified tide near Hudson (33% chance of flooding)
+DESCRIPTION:Predicted high tide 5.13 ft MLLW at 4:28 AM at NOAA tide stat
+ ion Hudson (8518974). Predicted only: no water level sensor here\, so th
+ e chance comes from the NOAA gauge at Turkey Point (Hudson River\, Sauge
+ rties). Check the National Weather Service water level forecast for Turk
+ ey Point (Hudson River\, Saugerties) before you go: https://water.noaa.g
+ ov/gauges/tkpn6 . Map flooding with the Sea Level Rise app for Catch the
+  King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ny-HUDS-20270509@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270509T041800
+DTEND;TZID=America/New_York:20270509T061800
+SUMMARY:Highest tides of the month near Hudson (29% chance of flooding)
+DESCRIPTION:Predicted high tide 5.04 ft MLLW at 5:18 AM at NOAA tide stat
+ ion Hudson (8518974). Predicted only: no water level sensor here\, so th
+ e chance comes from the NOAA gauge at Turkey Point (Hudson River\, Sauge
+ rties). Check the National Weather Service water level forecast for Turk
+ ey Point (Hudson River\, Saugerties) before you go: https://water.noaa.g
+ ov/gauges/tkpn6 . Map flooding with the Sea Level Rise app for Catch the
+  King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ny-HUDS-20270604@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270604T014000
+DTEND;TZID=America/New_York:20270604T034000
+SUMMARY:Amplified tide near Hudson (35% chance of flooding)
+DESCRIPTION:Predicted high tide 5.16 ft MLLW at 2:40 AM at NOAA tide stat
+ ion Hudson (8518974). Predicted only: no water level sensor here\, so th
+ e chance comes from the NOAA gauge at Turkey Point (Hudson River\, Sauge
+ rties). Check the National Weather Service water level forecast for Turk
+ ey Point (Hudson River\, Saugerties) before you go: https://water.noaa.g
+ ov/gauges/tkpn6 . Map flooding with the Sea Level Rise app for Catch the
+  King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ny-HUDS-20270605@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270605T022600
+DTEND;TZID=America/New_York:20270605T042600
+SUMMARY:Amplified tide near Hudson (43% chance of flooding)
+DESCRIPTION:Predicted high tide 5.30 ft MLLW at 3:26 AM at NOAA tide stat
+ ion Hudson (8518974). Predicted only: no water level sensor here\, so th
+ e chance comes from the NOAA gauge at Turkey Point (Hudson River\, Sauge
+ rties). Check the National Weather Service water level forecast for Turk
+ ey Point (Hudson River\, Saugerties) before you go: https://water.noaa.g
+ ov/gauges/tkpn6 . Map flooding with the Sea Level Rise app for Catch the
+  King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ny-HUDS-20270606@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270606T031700
+DTEND;TZID=America/New_York:20270606T051700
+SUMMARY:Amplified tide near Hudson (44% chance of flooding)
+DESCRIPTION:Predicted high tide 5.32 ft MLLW at 4:17 AM at NOAA tide stat
+ ion Hudson (8518974). Predicted only: no water level sensor here\, so th
+ e chance comes from the NOAA gauge at Turkey Point (Hudson River\, Sauge
+ rties). Check the National Weather Service water level forecast for Turk
+ ey Point (Hudson River\, Saugerties) before you go: https://water.noaa.g
+ ov/gauges/tkpn6 . Map flooding with the Sea Level Rise app for Catch the
+  King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ny-HUDS-20270607@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270607T041200
+DTEND;TZID=America/New_York:20270607T061200
+SUMMARY:Amplified tide near Hudson (38% chance of flooding)
+DESCRIPTION:Predicted high tide 5.22 ft MLLW at 5:12 AM at NOAA tide stat
+ ion Hudson (8518974). Predicted only: no water level sensor here\, so th
+ e chance comes from the NOAA gauge at Turkey Point (Hudson River\, Sauge
+ rties). Check the National Weather Service water level forecast for Turk
+ ey Point (Hudson River\, Saugerties) before you go: https://water.noaa.g
+ ov/gauges/tkpn6 . Map flooding with the Sea Level Rise app for Catch the
+  King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ny-HUDS-20270608@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270608T051200
+DTEND;TZID=America/New_York:20270608T071200
+SUMMARY:Amplified tide near Hudson (29% chance of flooding)
+DESCRIPTION:Predicted high tide 5.05 ft MLLW at 6:12 AM at NOAA tide stat
+ ion Hudson (8518974). Predicted only: no water level sensor here\, so th
+ e chance comes from the NOAA gauge at Turkey Point (Hudson River\, Sauge
+ rties). Check the National Weather Service water level forecast for Turk
+ ey Point (Hudson River\, Saugerties) before you go: https://water.noaa.g
+ ov/gauges/tkpn6 . Map flooding with the Sea Level Rise app for Catch the
+  King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ny-HUDS-20270703@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270703T012100
+DTEND;TZID=America/New_York:20270703T032100
+SUMMARY:Amplified tide near Hudson (38% chance of flooding)
+DESCRIPTION:Predicted high tide 5.23 ft MLLW at 2:21 AM at NOAA tide stat
+ ion Hudson (8518974). Predicted only: no water level sensor here\, so th
+ e chance comes from the NOAA gauge at Turkey Point (Hudson River\, Sauge
+ rties). Check the National Weather Service water level forecast for Turk
+ ey Point (Hudson River\, Saugerties) before you go: https://water.noaa.g
+ ov/gauges/tkpn6 . Map flooding with the Sea Level Rise app for Catch the
+  King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ny-HUDS-20270704@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270704T021400
+DTEND;TZID=America/New_York:20270704T041400
+SUMMARY:Amplified tide near Hudson (50% chance of flooding)
+DESCRIPTION:Predicted high tide 5.39 ft MLLW at 3:14 AM at NOAA tide stat
+ ion Hudson (8518974). Predicted only: no water level sensor here\, so th
+ e chance comes from the NOAA gauge at Turkey Point (Hudson River\, Sauge
+ rties). Check the National Weather Service water level forecast for Turk
+ ey Point (Hudson River\, Saugerties) before you go: https://water.noaa.g
+ ov/gauges/tkpn6 . Map flooding with the Sea Level Rise app for Catch the
+  King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ny-HUDS-20270705@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270705T030700
+DTEND;TZID=America/New_York:20270705T050700
+SUMMARY:King tide near Hudson (52% chance of flooding)
+DESCRIPTION:Predicted high tide 5.43 ft MLLW at 4:07 AM at NOAA tide stat
+ ion Hudson (8518974). Predicted only: no water level sensor here\, so th
+ e chance comes from the NOAA gauge at Turkey Point (Hudson River\, Sauge
+ rties). Check the National Weather Service water level forecast for Turk
+ ey Point (Hudson River\, Saugerties) before you go: https://water.noaa.g
+ ov/gauges/tkpn6 . Map flooding with the Sea Level Rise app for Catch the
+  King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ny-HUDS-20270706@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270706T040200
+DTEND;TZID=America/New_York:20270706T060200
+SUMMARY:Amplified tide near Hudson (45% chance of flooding)
+DESCRIPTION:Predicted high tide 5.34 ft MLLW at 5:02 AM at NOAA tide stat
+ ion Hudson (8518974). Predicted only: no water level sensor here\, so th
+ e chance comes from the NOAA gauge at Turkey Point (Hudson River\, Sauge
+ rties). Check the National Weather Service water level forecast for Turk
+ ey Point (Hudson River\, Saugerties) before you go: https://water.noaa.g
+ ov/gauges/tkpn6 . Map flooding with the Sea Level Rise app for Catch the
+  King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ny-HUDS-20270707@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270707T050000
+DTEND;TZID=America/New_York:20270707T070000
+SUMMARY:Amplified tide near Hudson (35% chance of flooding)
+DESCRIPTION:Predicted high tide 5.16 ft MLLW at 6:00 AM at NOAA tide stat
+ ion Hudson (8518974). Predicted only: no water level sensor here\, so th
+ e chance comes from the NOAA gauge at Turkey Point (Hudson River\, Sauge
+ rties). Check the National Weather Service water level forecast for Turk
+ ey Point (Hudson River\, Saugerties) before you go: https://water.noaa.g
+ ov/gauges/tkpn6 . Map flooding with the Sea Level Rise app for Catch the
+  King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ny-HUDS-20270801@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270801T010900
+DTEND;TZID=America/New_York:20270801T030900
+SUMMARY:Amplified tide near Hudson (40% chance of flooding)
+DESCRIPTION:Predicted high tide 5.24 ft MLLW at 2:09 AM at NOAA tide stat
+ ion Hudson (8518974). Predicted only: no water level sensor here\, so th
+ e chance comes from the NOAA gauge at Turkey Point (Hudson River\, Sauge
+ rties). Check the National Weather Service water level forecast for Turk
+ ey Point (Hudson River\, Saugerties) before you go: https://water.noaa.g
+ ov/gauges/tkpn6 . Map flooding with the Sea Level Rise app for Catch the
+  King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ny-HUDS-20270802@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270802T020300
+DTEND;TZID=America/New_York:20270802T040300
+SUMMARY:King tide near Hudson (52% chance of flooding)
+DESCRIPTION:Predicted high tide 5.42 ft MLLW at 3:03 AM at NOAA tide stat
+ ion Hudson (8518974). Predicted only: no water level sensor here\, so th
+ e chance comes from the NOAA gauge at Turkey Point (Hudson River\, Sauge
+ rties). Check the National Weather Service water level forecast for Turk
+ ey Point (Hudson River\, Saugerties) before you go: https://water.noaa.g
+ ov/gauges/tkpn6 . Map flooding with the Sea Level Rise app for Catch the
+  King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ny-HUDS-20270803@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270803T025500
+DTEND;TZID=America/New_York:20270803T045500
+SUMMARY:King tide near Hudson (58% chance of flooding)
+DESCRIPTION:Predicted high tide 5.47 ft MLLW at 3:55 AM at NOAA tide stat
+ ion Hudson (8518974). Predicted only: no water level sensor here\, so th
+ e chance comes from the NOAA gauge at Turkey Point (Hudson River\, Sauge
+ rties). Check the National Weather Service water level forecast for Turk
+ ey Point (Hudson River\, Saugerties) before you go: https://water.noaa.g
+ ov/gauges/tkpn6 . Map flooding with the Sea Level Rise app for Catch the
+  King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ny-HUDS-20270804@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270804T034700
+DTEND;TZID=America/New_York:20270804T054700
+SUMMARY:Amplified tide near Hudson (49% chance of flooding)
+DESCRIPTION:Predicted high tide 5.38 ft MLLW at 4:47 AM at NOAA tide stat
+ ion Hudson (8518974). Predicted only: no water level sensor here\, so th
+ e chance comes from the NOAA gauge at Turkey Point (Hudson River\, Sauge
+ rties). Check the National Weather Service water level forecast for Turk
+ ey Point (Hudson River\, Saugerties) before you go: https://water.noaa.g
+ ov/gauges/tkpn6 . Map flooding with the Sea Level Rise app for Catch the
+  King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ny-HUDS-20270805@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270805T044000
+DTEND;TZID=America/New_York:20270805T064000
+SUMMARY:Amplified tide near Hudson (36% chance of flooding)
+DESCRIPTION:Predicted high tide 5.17 ft MLLW at 5:40 AM at NOAA tide stat
+ ion Hudson (8518974). Predicted only: no water level sensor here\, so th
+ e chance comes from the NOAA gauge at Turkey Point (Hudson River\, Sauge
+ rties). Check the National Weather Service water level forecast for Turk
+ ey Point (Hudson River\, Saugerties) before you go: https://water.noaa.g
+ ov/gauges/tkpn6 . Map flooding with the Sea Level Rise app for Catch the
+  King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ny-HUDS-20270830@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270830T005600
+DTEND;TZID=America/New_York:20270830T025600
+SUMMARY:Amplified tide near Hudson (36% chance of flooding)
+DESCRIPTION:Predicted high tide 5.19 ft MLLW at 1:56 AM at NOAA tide stat
+ ion Hudson (8518974). Predicted only: no water level sensor here\, so th
+ e chance comes from the NOAA gauge at Turkey Point (Hudson River\, Sauge
+ rties). Check the National Weather Service water level forecast for Turk
+ ey Point (Hudson River\, Saugerties) before you go: https://water.noaa.g
+ ov/gauges/tkpn6 . Map flooding with the Sea Level Rise app for Catch the
+  King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ny-HUDS-20270831@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270831T014800
+DTEND;TZID=America/New_York:20270831T034800
+SUMMARY:Amplified tide near Hudson (46% chance of flooding)
+DESCRIPTION:Predicted high tide 5.36 ft MLLW at 2:48 AM at NOAA tide stat
+ ion Hudson (8518974). Predicted only: no water level sensor here\, so th
+ e chance comes from the NOAA gauge at Turkey Point (Hudson River\, Sauge
+ rties). Check the National Weather Service water level forecast for Turk
+ ey Point (Hudson River\, Saugerties) before you go: https://water.noaa.g
+ ov/gauges/tkpn6 . Map flooding with the Sea Level Rise app for Catch the
+  King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ny-HUDS-20270901@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270901T023800
+DTEND;TZID=America/New_York:20270901T043800
+SUMMARY:Amplified tide near Hudson (50% chance of flooding)
+DESCRIPTION:Predicted high tide 5.39 ft MLLW at 3:38 AM at NOAA tide stat
+ ion Hudson (8518974). Predicted only: no water level sensor here\, so th
+ e chance comes from the NOAA gauge at Turkey Point (Hudson River\, Sauge
+ rties). Check the National Weather Service water level forecast for Turk
+ ey Point (Hudson River\, Saugerties) before you go: https://water.noaa.g
+ ov/gauges/tkpn6 . Map flooding with the Sea Level Rise app for Catch the
+  King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ny-HUDS-20270902@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270902T160000
+DTEND;TZID=America/New_York:20270902T180000
+SUMMARY:Amplified tide near Hudson (43% chance of flooding)
+DESCRIPTION:Predicted high tide 5.29 ft MLLW at 5:00 PM at NOAA tide stat
+ ion Hudson (8518974). Predicted only: no water level sensor here\, so th
+ e chance comes from the NOAA gauge at Turkey Point (Hudson River\, Sauge
+ rties). Check the National Weather Service water level forecast for Turk
+ ey Point (Hudson River\, Saugerties) before you go: https://water.noaa.g
+ ov/gauges/tkpn6 . Map flooding with the Sea Level Rise app for Catch the
+  King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ny-HUDS-20270903@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270903T165100
+DTEND;TZID=America/New_York:20270903T185100
+SUMMARY:Amplified tide near Hudson (38% chance of flooding)
+DESCRIPTION:Predicted high tide 5.22 ft MLLW at 5:51 PM at NOAA tide stat
+ ion Hudson (8518974). Predicted only: no water level sensor here\, so th
+ e chance comes from the NOAA gauge at Turkey Point (Hudson River\, Sauge
+ rties). Check the National Weather Service water level forecast for Turk
+ ey Point (Hudson River\, Saugerties) before you go: https://water.noaa.g
+ ov/gauges/tkpn6 . Map flooding with the Sea Level Rise app for Catch the
+  King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ny-HUDS-20270904@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270904T174300
+DTEND;TZID=America/New_York:20270904T194300
+SUMMARY:Amplified tide near Hudson (30% chance of flooding)
+DESCRIPTION:Predicted high tide 5.06 ft MLLW at 6:43 PM at NOAA tide stat
+ ion Hudson (8518974). Predicted only: no water level sensor here\, so th
+ e chance comes from the NOAA gauge at Turkey Point (Hudson River\, Sauge
+ rties). Check the National Weather Service water level forecast for Turk
+ ey Point (Hudson River\, Saugerties) before you go: https://water.noaa.g
+ ov/gauges/tkpn6 . Map flooding with the Sea Level Rise app for Catch the
+  King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ny-HUDS-20270929@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270929T140200
+DTEND;TZID=America/New_York:20270929T160200
+SUMMARY:Amplified tide near Hudson (43% chance of flooding)
+DESCRIPTION:Predicted high tide 5.30 ft MLLW at 3:02 PM at NOAA tide stat
+ ion Hudson (8518974). Predicted only: no water level sensor here\, so th
+ e chance comes from the NOAA gauge at Turkey Point (Hudson River\, Sauge
+ rties). Check the National Weather Service water level forecast for Turk
+ ey Point (Hudson River\, Saugerties) before you go: https://water.noaa.g
+ ov/gauges/tkpn6 . Map flooding with the Sea Level Rise app for Catch the
+  King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ny-HUDS-20270930@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270930T144700
+DTEND;TZID=America/New_York:20270930T164700
+SUMMARY:King tide near Hudson (54% chance of flooding)
+DESCRIPTION:Predicted high tide 5.44 ft MLLW at 3:47 PM at NOAA tide stat
+ ion Hudson (8518974). Predicted only: no water level sensor here\, so th
+ e chance comes from the NOAA gauge at Turkey Point (Hudson River\, Sauge
+ rties). Check the National Weather Service water level forecast for Turk
+ ey Point (Hudson River\, Saugerties) before you go: https://water.noaa.g
+ ov/gauges/tkpn6 . Map flooding with the Sea Level Rise app for Catch the
+  King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ny-HUDS-20271001@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271001T153300
+DTEND;TZID=America/New_York:20271001T173300
+SUMMARY:King tide near Hudson (52% chance of flooding)
+DESCRIPTION:Predicted high tide 5.42 ft MLLW at 4:33 PM at NOAA tide stat
+ ion Hudson (8518974). Predicted only: no water level sensor here\, so th
+ e chance comes from the NOAA gauge at Turkey Point (Hudson River\, Sauge
+ rties). Check the National Weather Service water level forecast for Turk
+ ey Point (Hudson River\, Saugerties) before you go: https://water.noaa.g
+ ov/gauges/tkpn6 . Map flooding with the Sea Level Rise app for Catch the
+  King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ny-HUDS-20271002@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271002T161900
+DTEND;TZID=America/New_York:20271002T181900
+SUMMARY:Amplified tide near Hudson (41% chance of flooding)
+DESCRIPTION:Predicted high tide 5.26 ft MLLW at 5:19 PM at NOAA tide stat
+ ion Hudson (8518974). Predicted only: no water level sensor here\, so th
+ e chance comes from the NOAA gauge at Turkey Point (Hudson River\, Sauge
+ rties). Check the National Weather Service water level forecast for Turk
+ ey Point (Hudson River\, Saugerties) before you go: https://water.noaa.g
+ ov/gauges/tkpn6 . Map flooding with the Sea Level Rise app for Catch the
+  King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ny-HUDS-20271027@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271027T125400
+DTEND;TZID=America/New_York:20271027T145400
+SUMMARY:Amplified tide near Hudson (30% chance of flooding)
+DESCRIPTION:Predicted high tide 5.08 ft MLLW at 1:54 PM at NOAA tide stat
+ ion Hudson (8518974). Predicted only: no water level sensor here\, so th
+ e chance comes from the NOAA gauge at Turkey Point (Hudson River\, Sauge
+ rties). Check the National Weather Service water level forecast for Turk
+ ey Point (Hudson River\, Saugerties) before you go: https://water.noaa.g
+ ov/gauges/tkpn6 . Map flooding with the Sea Level Rise app for Catch the
+  King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ny-HUDS-20271028@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271028T134000
+DTEND;TZID=America/New_York:20271028T154000
+SUMMARY:Amplified tide near Hudson (42% chance of flooding)
+DESCRIPTION:Predicted high tide 5.28 ft MLLW at 2:40 PM at NOAA tide stat
+ ion Hudson (8518974). Predicted only: no water level sensor here\, so th
+ e chance comes from the NOAA gauge at Turkey Point (Hudson River\, Sauge
+ rties). Check the National Weather Service water level forecast for Turk
+ ey Point (Hudson River\, Saugerties) before you go: https://water.noaa.g
+ ov/gauges/tkpn6 . Map flooding with the Sea Level Rise app for Catch the
+  King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ny-HUDS-20271029@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271029T142400
+DTEND;TZID=America/New_York:20271029T162400
+SUMMARY:Amplified tide near Hudson (45% chance of flooding)
+DESCRIPTION:Predicted high tide 5.35 ft MLLW at 3:24 PM at NOAA tide stat
+ ion Hudson (8518974). Predicted only: no water level sensor here\, so th
+ e chance comes from the NOAA gauge at Turkey Point (Hudson River\, Sauge
+ rties). Check the National Weather Service water level forecast for Turk
+ ey Point (Hudson River\, Saugerties) before you go: https://water.noaa.g
+ ov/gauges/tkpn6 . Map flooding with the Sea Level Rise app for Catch the
+  King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ny-HUDS-20271030@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271030T150700
+DTEND;TZID=America/New_York:20271030T170700
+SUMMARY:Amplified tide near Hudson (41% chance of flooding)
+DESCRIPTION:Predicted high tide 5.27 ft MLLW at 4:07 PM at NOAA tide stat
+ ion Hudson (8518974). Predicted only: no water level sensor here\, so th
+ e chance comes from the NOAA gauge at Turkey Point (Hudson River\, Sauge
+ rties). Check the National Weather Service water level forecast for Turk
+ ey Point (Hudson River\, Saugerties) before you go: https://water.noaa.g
+ ov/gauges/tkpn6 . Map flooding with the Sea Level Rise app for Catch the
+  King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ny-HUDS-20271031@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271031T155000
+DTEND;TZID=America/New_York:20271031T175000
+SUMMARY:Amplified tide near Hudson (31% chance of flooding)
+DESCRIPTION:Predicted high tide 5.09 ft MLLW at 4:50 PM at NOAA tide stat
+ ion Hudson (8518974). Predicted only: no water level sensor here\, so th
+ e chance comes from the NOAA gauge at Turkey Point (Hudson River\, Sauge
+ rties). Check the National Weather Service water level forecast for Turk
+ ey Point (Hudson River\, Saugerties) before you go: https://water.noaa.g
+ ov/gauges/tkpn6 . Map flooding with the Sea Level Rise app for Catch the
+  King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ny-HUDS-20271114@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271114T132500
+DTEND;TZID=America/New_York:20271114T152500
+SUMMARY:Highest tides of the month near Hudson (25% chance of flooding)
+DESCRIPTION:Predicted high tide 4.97 ft MLLW at 2:25 PM at NOAA tide stat
+ ion Hudson (8518974). Predicted only: no water level sensor here\, so th
+ e chance comes from the NOAA gauge at Turkey Point (Hudson River\, Sauge
+ rties). Check the National Weather Service water level forecast for Turk
+ ey Point (Hudson River\, Saugerties) before you go: https://water.noaa.g
+ ov/gauges/tkpn6 . Map flooding with the Sea Level Rise app for Catch the
+  King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ny-HUDS-20271115@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271115T140400
+DTEND;TZID=America/New_York:20271115T160400
+SUMMARY:Highest tides of the month near Hudson (28% chance of flooding)
+DESCRIPTION:Predicted high tide 5.03 ft MLLW at 3:04 PM at NOAA tide stat
+ ion Hudson (8518974). Predicted only: no water level sensor here\, so th
+ e chance comes from the NOAA gauge at Turkey Point (Hudson River\, Sauge
+ rties). Check the National Weather Service water level forecast for Turk
+ ey Point (Hudson River\, Saugerties) before you go: https://water.noaa.g
+ ov/gauges/tkpn6 . Map flooding with the Sea Level Rise app for Catch the
+  King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ny-HUDS-20271116@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271116T144800
+DTEND;TZID=America/New_York:20271116T164800
+SUMMARY:Highest tides of the month near Hudson (25% chance of flooding)
+DESCRIPTION:Predicted high tide 4.99 ft MLLW at 3:48 PM at NOAA tide stat
+ ion Hudson (8518974). Predicted only: no water level sensor here\, so th
+ e chance comes from the NOAA gauge at Turkey Point (Hudson River\, Sauge
+ rties). Check the National Weather Service water level forecast for Turk
+ ey Point (Hudson River\, Saugerties) before you go: https://water.noaa.g
+ ov/gauges/tkpn6 . Map flooding with the Sea Level Rise app for Catch the
+  King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ny-HUDS-20271213@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271213T130700
+DTEND;TZID=America/New_York:20271213T150700
+SUMMARY:Highest tides of the month near Hudson (21% chance of flooding)
+DESCRIPTION:Predicted high tide 4.89 ft MLLW at 2:07 PM at NOAA tide stat
+ ion Hudson (8518974). Predicted only: no water level sensor here\, so th
+ e chance comes from the NOAA gauge at Turkey Point (Hudson River\, Sauge
+ rties). Check the National Weather Service water level forecast for Turk
+ ey Point (Hudson River\, Saugerties) before you go: https://water.noaa.g
+ ov/gauges/tkpn6 . Map flooding with the Sea Level Rise app for Catch the
+  King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ny-HUDS-20271214@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271214T135300
+DTEND;TZID=America/New_York:20271214T155300
+SUMMARY:Highest tides of the month near Hudson (25% chance of flooding)
+DESCRIPTION:Predicted high tide 4.99 ft MLLW at 2:53 PM at NOAA tide stat
+ ion Hudson (8518974). Predicted only: no water level sensor here\, so th
+ e chance comes from the NOAA gauge at Turkey Point (Hudson River\, Sauge
+ rties). Check the National Weather Service water level forecast for Turk
+ ey Point (Hudson River\, Saugerties) before you go: https://water.noaa.g
+ ov/gauges/tkpn6 . Map flooding with the Sea Level Rise app for Catch the
+  King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ny-HUDS-20271215@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271215T144300
+DTEND;TZID=America/New_York:20271215T164300
+SUMMARY:Highest tides of the month near Hudson (24% chance of flooding)
+DESCRIPTION:Predicted high tide 4.96 ft MLLW at 3:43 PM at NOAA tide stat
+ ion Hudson (8518974). Predicted only: no water level sensor here\, so th
+ e chance comes from the NOAA gauge at Turkey Point (Hudson River\, Sauge
+ rties). Check the National Weather Service water level forecast for Turk
+ ey Point (Hudson River\, Saugerties) before you go: https://water.noaa.g
+ ov/gauges/tkpn6 . Map flooding with the Sea Level Rise app for Catch the
+  King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

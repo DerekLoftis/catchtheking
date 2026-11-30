@@ -1,0 +1,826 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//VIMS CCRM//Connecticut Tidal Flooding Calendar 2027//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:2027 high tides (CT) - Kings Point (western Long Island Sound)
+X-WR-TIMEZONE:America/New_York
+REFRESH-INTERVAL;VALUE=DURATION:P7D
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:ctk2027-ct-KNGP-20270121@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270121T085000
+DTEND;TZID=America/New_York:20270121T105000
+SUMMARY:Highest tides of the month near Kings Point (western Long Island 
+ Sound) (16% chance of flooding)
+DESCRIPTION:Predicted high tide 8.44 ft MLLW at 9:50 AM at NOAA gauge Kin
+ gs Point (western Long Island Sound) (8516945). Water there has been run
+ ning about 0.46 ft above predictions. Flood level used 9.5 ft MLLW. Chec
+ k the National Weather Service water level forecast for Kings Point (wes
+ tern Long Island Sound) before you go: https://water.noaa.gov/gauges/kpt
+ n6 . Map flooding with the Sea Level Rise app for Catch the King: https:
+ //www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ct-KNGP-20270122@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270122T094700
+DTEND;TZID=America/New_York:20270122T114700
+SUMMARY:Highest tides of the month near Kings Point (western Long Island 
+ Sound) (24% chance of flooding)
+DESCRIPTION:Predicted high tide 8.61 ft MLLW at 10:47 AM at NOAA gauge Ki
+ ngs Point (western Long Island Sound) (8516945). Water there has been ru
+ nning about 0.46 ft above predictions. Flood level used 9.5 ft MLLW. Che
+ ck the National Weather Service water level forecast for Kings Point (we
+ stern Long Island Sound) before you go: https://water.noaa.gov/gauges/kp
+ tn6 . Map flooding with the Sea Level Rise app for Catch the King: https
+ ://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ct-KNGP-20270123@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270123T104200
+DTEND;TZID=America/New_York:20270123T124200
+SUMMARY:Highest tides of the month near Kings Point (western Long Island 
+ Sound) (23% chance of flooding)
+DESCRIPTION:Predicted high tide 8.60 ft MLLW at 11:42 AM at NOAA gauge Ki
+ ngs Point (western Long Island Sound) (8516945). Water there has been ru
+ nning about 0.46 ft above predictions. Flood level used 9.5 ft MLLW. Che
+ ck the National Weather Service water level forecast for Kings Point (we
+ stern Long Island Sound) before you go: https://water.noaa.gov/gauges/kp
+ tn6 . Map flooding with the Sea Level Rise app for Catch the King: https
+ ://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ct-KNGP-20270221@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270221T103400
+DTEND;TZID=America/New_York:20270221T123400
+SUMMARY:Highest tides of the month near Kings Point (western Long Island 
+ Sound) (16% chance of flooding)
+DESCRIPTION:Predicted high tide 8.43 ft MLLW at 11:34 AM at NOAA gauge Ki
+ ngs Point (western Long Island Sound) (8516945). Water there has been ru
+ nning about 0.46 ft above predictions. Flood level used 9.5 ft MLLW. Che
+ ck the National Weather Service water level forecast for Kings Point (we
+ stern Long Island Sound) before you go: https://water.noaa.gov/gauges/kp
+ tn6 . Map flooding with the Sea Level Rise app for Catch the King: https
+ ://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ct-KNGP-20270222@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270221T230100
+DTEND;TZID=America/New_York:20270222T010100
+SUMMARY:Highest tides of the month near Kings Point (western Long Island 
+ Sound) (16% chance of flooding)
+DESCRIPTION:Predicted high tide 8.45 ft MLLW at 12:01 AM at NOAA gauge Ki
+ ngs Point (western Long Island Sound) (8516945). Water there has been ru
+ nning about 0.46 ft above predictions. Flood level used 9.5 ft MLLW. Che
+ ck the National Weather Service water level forecast for Kings Point (we
+ stern Long Island Sound) before you go: https://water.noaa.gov/gauges/kp
+ tn6 . Map flooding with the Sea Level Rise app for Catch the King: https
+ ://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ct-KNGP-20270223@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270222T234500
+DTEND;TZID=America/New_York:20270223T014500
+SUMMARY:Highest tides of the month near Kings Point (western Long Island 
+ Sound) (16% chance of flooding)
+DESCRIPTION:Predicted high tide 8.45 ft MLLW at 12:45 AM at NOAA gauge Ki
+ ngs Point (western Long Island Sound) (8516945). Water there has been ru
+ nning about 0.46 ft above predictions. Flood level used 9.5 ft MLLW. Che
+ ck the National Weather Service water level forecast for Kings Point (we
+ stern Long Island Sound) before you go: https://water.noaa.gov/gauges/kp
+ tn6 . Map flooding with the Sea Level Rise app for Catch the King: https
+ ://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ct-KNGP-20270323@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270322T233700
+DTEND;TZID=America/New_York:20270323T013700
+SUMMARY:Highest tides of the month near Kings Point (western Long Island 
+ Sound) (29% chance of flooding)
+DESCRIPTION:Predicted high tide 8.72 ft MLLW at 12:37 AM at NOAA gauge Ki
+ ngs Point (western Long Island Sound) (8516945). Water there has been ru
+ nning about 0.46 ft above predictions. Flood level used 9.5 ft MLLW. Che
+ ck the National Weather Service water level forecast for Kings Point (we
+ stern Long Island Sound) before you go: https://water.noaa.gov/gauges/kp
+ tn6 . Map flooding with the Sea Level Rise app for Catch the King: https
+ ://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ct-KNGP-20270324@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270324T001800
+DTEND;TZID=America/New_York:20270324T021800
+SUMMARY:Highest tides of the month near Kings Point (western Long Island 
+ Sound) (23% chance of flooding)
+DESCRIPTION:Predicted high tide 8.59 ft MLLW at 1:18 AM at NOAA gauge Kin
+ gs Point (western Long Island Sound) (8516945). Water there has been run
+ ning about 0.46 ft above predictions. Flood level used 9.5 ft MLLW. Chec
+ k the National Weather Service water level forecast for Kings Point (wes
+ tern Long Island Sound) before you go: https://water.noaa.gov/gauges/kpt
+ n6 . Map flooding with the Sea Level Rise app for Catch the King: https:
+ //www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ct-KNGP-20270325@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270325T005600
+DTEND;TZID=America/New_York:20270325T025600
+SUMMARY:Highest tides of the month near Kings Point (western Long Island 
+ Sound) (12% chance of flooding)
+DESCRIPTION:Predicted high tide 8.30 ft MLLW at 1:56 AM at NOAA gauge Kin
+ gs Point (western Long Island Sound) (8516945). Water there has been run
+ ning about 0.46 ft above predictions. Flood level used 9.5 ft MLLW. Chec
+ k the National Weather Service water level forecast for Kings Point (wes
+ tern Long Island Sound) before you go: https://water.noaa.gov/gauges/kpt
+ n6 . Map flooding with the Sea Level Rise app for Catch the King: https:
+ //www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ct-KNGP-20270417@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270417T210300
+DTEND;TZID=America/New_York:20270417T230300
+SUMMARY:Highest tides of the month near Kings Point (western Long Island 
+ Sound) (13% chance of flooding)
+DESCRIPTION:Predicted high tide 8.32 ft MLLW at 10:03 PM at NOAA gauge Ki
+ ngs Point (western Long Island Sound) (8516945). Water there has been ru
+ nning about 0.46 ft above predictions. Flood level used 9.5 ft MLLW. Che
+ ck the National Weather Service water level forecast for Kings Point (we
+ stern Long Island Sound) before you go: https://water.noaa.gov/gauges/kp
+ tn6 . Map flooding with the Sea Level Rise app for Catch the King: https
+ ://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ct-KNGP-20270418@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270418T214900
+DTEND;TZID=America/New_York:20270418T234900
+SUMMARY:Highest tides of the month near Kings Point (western Long Island 
+ Sound) (26% chance of flooding)
+DESCRIPTION:Predicted high tide 8.65 ft MLLW at 10:49 PM at NOAA gauge Ki
+ ngs Point (western Long Island Sound) (8516945). Water there has been ru
+ nning about 0.46 ft above predictions. Flood level used 9.5 ft MLLW. Che
+ ck the National Weather Service water level forecast for Kings Point (we
+ stern Long Island Sound) before you go: https://water.noaa.gov/gauges/kp
+ tn6 . Map flooding with the Sea Level Rise app for Catch the King: https
+ ://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ct-KNGP-20270419@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270419T223200
+DTEND;TZID=America/New_York:20270420T003200
+SUMMARY:Amplified tide near Kings Point (western Long Island Sound) (34% 
+ chance of flooding)
+DESCRIPTION:Predicted high tide 8.79 ft MLLW at 11:32 PM at NOAA gauge Ki
+ ngs Point (western Long Island Sound) (8516945). Water there has been ru
+ nning about 0.46 ft above predictions. Flood level used 9.5 ft MLLW. Che
+ ck the National Weather Service water level forecast for Kings Point (we
+ stern Long Island Sound) before you go: https://water.noaa.gov/gauges/kp
+ tn6 . Map flooding with the Sea Level Rise app for Catch the King: https
+ ://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ct-KNGP-20270508@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270507T233400
+DTEND;TZID=America/New_York:20270508T013400
+SUMMARY:Amplified tide near Kings Point (western Long Island Sound) (36% 
+ chance of flooding)
+DESCRIPTION:Predicted high tide 8.82 ft MLLW at 12:34 AM at NOAA gauge Ki
+ ngs Point (western Long Island Sound) (8516945). Water there has been ru
+ nning about 0.46 ft above predictions. Flood level used 9.5 ft MLLW. Che
+ ck the National Weather Service water level forecast for Kings Point (we
+ stern Long Island Sound) before you go: https://water.noaa.gov/gauges/kp
+ tn6 . Map flooding with the Sea Level Rise app for Catch the King: https
+ ://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ct-KNGP-20270509@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270509T002500
+DTEND;TZID=America/New_York:20270509T022500
+SUMMARY:Highest tides of the month near Kings Point (western Long Island 
+ Sound) (31% chance of flooding)
+DESCRIPTION:Predicted high tide 8.75 ft MLLW at 1:25 AM at NOAA gauge Kin
+ gs Point (western Long Island Sound) (8516945). Water there has been run
+ ning about 0.46 ft above predictions. Flood level used 9.5 ft MLLW. Chec
+ k the National Weather Service water level forecast for Kings Point (wes
+ tern Long Island Sound) before you go: https://water.noaa.gov/gauges/kpt
+ n6 . Map flooding with the Sea Level Rise app for Catch the King: https:
+ //www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ct-KNGP-20270510@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270510T011800
+DTEND;TZID=America/New_York:20270510T031800
+SUMMARY:Highest tides of the month near Kings Point (western Long Island 
+ Sound) (19% chance of flooding)
+DESCRIPTION:Predicted high tide 8.53 ft MLLW at 2:18 AM at NOAA gauge Kin
+ gs Point (western Long Island Sound) (8516945). Water there has been run
+ ning about 0.46 ft above predictions. Flood level used 9.5 ft MLLW. Chec
+ k the National Weather Service water level forecast for Kings Point (wes
+ tern Long Island Sound) before you go: https://water.noaa.gov/gauges/kpt
+ n6 . Map flooding with the Sea Level Rise app for Catch the King: https:
+ //www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ct-KNGP-20270604@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270604T222800
+DTEND;TZID=America/New_York:20270605T002800
+SUMMARY:Amplified tide near Kings Point (western Long Island Sound) (44% 
+ chance of flooding)
+DESCRIPTION:Predicted high tide 8.93 ft MLLW at 11:28 PM at NOAA gauge Ki
+ ngs Point (western Long Island Sound) (8516945). Water there has been ru
+ nning about 0.46 ft above predictions. Flood level used 9.5 ft MLLW. Che
+ ck the National Weather Service water level forecast for Kings Point (we
+ stern Long Island Sound) before you go: https://water.noaa.gov/gauges/kp
+ tn6 . Map flooding with the Sea Level Rise app for Catch the King: https
+ ://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ct-KNGP-20270606@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270605T232100
+DTEND;TZID=America/New_York:20270606T012100
+SUMMARY:Amplified tide near Kings Point (western Long Island Sound) (49% 
+ chance of flooding)
+DESCRIPTION:Predicted high tide 8.98 ft MLLW at 12:21 AM at NOAA gauge Ki
+ ngs Point (western Long Island Sound) (8516945). Water there has been ru
+ nning about 0.46 ft above predictions. Flood level used 9.5 ft MLLW. Che
+ ck the National Weather Service water level forecast for Kings Point (we
+ stern Long Island Sound) before you go: https://water.noaa.gov/gauges/kp
+ tn6 . Map flooding with the Sea Level Rise app for Catch the King: https
+ ://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ct-KNGP-20270607@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270607T001700
+DTEND;TZID=America/New_York:20270607T021700
+SUMMARY:Amplified tide near Kings Point (western Long Island Sound) (41% 
+ chance of flooding)
+DESCRIPTION:Predicted high tide 8.89 ft MLLW at 1:17 AM at NOAA gauge Kin
+ gs Point (western Long Island Sound) (8516945). Water there has been run
+ ning about 0.46 ft above predictions. Flood level used 9.5 ft MLLW. Chec
+ k the National Weather Service water level forecast for Kings Point (wes
+ tern Long Island Sound) before you go: https://water.noaa.gov/gauges/kpt
+ n6 . Map flooding with the Sea Level Rise app for Catch the King: https:
+ //www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ct-KNGP-20270608@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270608T011500
+DTEND;TZID=America/New_York:20270608T031500
+SUMMARY:Highest tides of the month near Kings Point (western Long Island 
+ Sound) (26% chance of flooding)
+DESCRIPTION:Predicted high tide 8.66 ft MLLW at 2:15 AM at NOAA gauge Kin
+ gs Point (western Long Island Sound) (8516945). Water there has been run
+ ning about 0.46 ft above predictions. Flood level used 9.5 ft MLLW. Chec
+ k the National Weather Service water level forecast for Kings Point (wes
+ tern Long Island Sound) before you go: https://water.noaa.gov/gauges/kpt
+ n6 . Map flooding with the Sea Level Rise app for Catch the King: https:
+ //www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ct-KNGP-20270702@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270702T212000
+DTEND;TZID=America/New_York:20270702T232000
+SUMMARY:Amplified tide near Kings Point (western Long Island Sound) (34% 
+ chance of flooding)
+DESCRIPTION:Predicted high tide 8.78 ft MLLW at 10:20 PM at NOAA gauge Ki
+ ngs Point (western Long Island Sound) (8516945). Water there has been ru
+ nning about 0.46 ft above predictions. Flood level used 9.5 ft MLLW. Che
+ ck the National Weather Service water level forecast for Kings Point (we
+ stern Long Island Sound) before you go: https://water.noaa.gov/gauges/kp
+ tn6 . Map flooding with the Sea Level Rise app for Catch the King: https
+ ://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ct-KNGP-20270703@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270703T221700
+DTEND;TZID=America/New_York:20270704T001700
+SUMMARY:Amplified tide near Kings Point (western Long Island Sound) (49% 
+ chance of flooding)
+DESCRIPTION:Predicted high tide 8.99 ft MLLW at 11:17 PM at NOAA gauge Ki
+ ngs Point (western Long Island Sound) (8516945). Water there has been ru
+ nning about 0.46 ft above predictions. Flood level used 9.5 ft MLLW. Che
+ ck the National Weather Service water level forecast for Kings Point (we
+ stern Long Island Sound) before you go: https://water.noaa.gov/gauges/kp
+ tn6 . Map flooding with the Sea Level Rise app for Catch the King: https
+ ://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ct-KNGP-20270705@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270704T231500
+DTEND;TZID=America/New_York:20270705T011500
+SUMMARY:King tide near Kings Point (western Long Island Sound) (55% chanc
+ e of flooding)
+DESCRIPTION:Predicted high tide 9.06 ft MLLW at 12:15 AM at NOAA gauge Ki
+ ngs Point (western Long Island Sound) (8516945). Water there has been ru
+ nning about 0.46 ft above predictions. Flood level used 9.5 ft MLLW. Che
+ ck the National Weather Service water level forecast for Kings Point (we
+ stern Long Island Sound) before you go: https://water.noaa.gov/gauges/kp
+ tn6 . Map flooding with the Sea Level Rise app for Catch the King: https
+ ://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ct-KNGP-20270706@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270706T001300
+DTEND;TZID=America/New_York:20270706T021300
+SUMMARY:Amplified tide near Kings Point (western Long Island Sound) (48% 
+ chance of flooding)
+DESCRIPTION:Predicted high tide 8.97 ft MLLW at 1:13 AM at NOAA gauge Kin
+ gs Point (western Long Island Sound) (8516945). Water there has been run
+ ning about 0.46 ft above predictions. Flood level used 9.5 ft MLLW. Chec
+ k the National Weather Service water level forecast for Kings Point (wes
+ tern Long Island Sound) before you go: https://water.noaa.gov/gauges/kpt
+ n6 . Map flooding with the Sea Level Rise app for Catch the King: https:
+ //www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ct-KNGP-20270707@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270707T011100
+DTEND;TZID=America/New_York:20270707T031100
+SUMMARY:Highest tides of the month near Kings Point (western Long Island 
+ Sound) (30% chance of flooding)
+DESCRIPTION:Predicted high tide 8.74 ft MLLW at 2:11 AM at NOAA gauge Kin
+ gs Point (western Long Island Sound) (8516945). Water there has been run
+ ning about 0.46 ft above predictions. Flood level used 9.5 ft MLLW. Chec
+ k the National Weather Service water level forecast for Kings Point (wes
+ tern Long Island Sound) before you go: https://water.noaa.gov/gauges/kpt
+ n6 . Map flooding with the Sea Level Rise app for Catch the King: https:
+ //www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ct-KNGP-20270801@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270801T221200
+DTEND;TZID=America/New_York:20270802T001200
+SUMMARY:Amplified tide near Kings Point (western Long Island Sound) (49% 
+ chance of flooding)
+DESCRIPTION:Predicted high tide 8.99 ft MLLW at 11:12 PM at NOAA gauge Ki
+ ngs Point (western Long Island Sound) (8516945). Water there has been ru
+ nning about 0.46 ft above predictions. Flood level used 9.5 ft MLLW. Che
+ ck the National Weather Service water level forecast for Kings Point (we
+ stern Long Island Sound) before you go: https://water.noaa.gov/gauges/kp
+ tn6 . Map flooding with the Sea Level Rise app for Catch the King: https
+ ://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ct-KNGP-20270803@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270802T231000
+DTEND;TZID=America/New_York:20270803T011000
+SUMMARY:King tide near Kings Point (western Long Island Sound) (56% chanc
+ e of flooding)
+DESCRIPTION:Predicted high tide 9.07 ft MLLW at 12:10 AM at NOAA gauge Ki
+ ngs Point (western Long Island Sound) (8516945). Water there has been ru
+ nning about 0.46 ft above predictions. Flood level used 9.5 ft MLLW. Che
+ ck the National Weather Service water level forecast for Kings Point (we
+ stern Long Island Sound) before you go: https://water.noaa.gov/gauges/kp
+ tn6 . Map flooding with the Sea Level Rise app for Catch the King: https
+ ://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ct-KNGP-20270804@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270804T124100
+DTEND;TZID=America/New_York:20270804T144100
+SUMMARY:Amplified tide near Kings Point (western Long Island Sound) (49% 
+ chance of flooding)
+DESCRIPTION:Predicted high tide 8.90 ft MLLW at 1:41 PM at NOAA gauge Kin
+ gs Point (western Long Island Sound) (8516945). Water there has been run
+ ning about 0.46 ft above predictions. Flood level used 9.5 ft MLLW. Chec
+ k the National Weather Service water level forecast for Kings Point (wes
+ tern Long Island Sound) before you go: https://water.noaa.gov/gauges/kpt
+ n6 . Map flooding with the Sea Level Rise app for Catch the King: https:
+ //www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ct-KNGP-20270805@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270805T133200
+DTEND;TZID=America/New_York:20270805T153200
+SUMMARY:Amplified tide near Kings Point (western Long Island Sound) (46% 
+ chance of flooding)
+DESCRIPTION:Predicted high tide 8.95 ft MLLW at 2:32 PM at NOAA gauge Kin
+ gs Point (western Long Island Sound) (8516945). Water there has been run
+ ning about 0.46 ft above predictions. Flood level used 9.5 ft MLLW. Chec
+ k the National Weather Service water level forecast for Kings Point (wes
+ tern Long Island Sound) before you go: https://water.noaa.gov/gauges/kpt
+ n6 . Map flooding with the Sea Level Rise app for Catch the King: https:
+ //www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ct-KNGP-20270806@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270806T142500
+DTEND;TZID=America/New_York:20270806T162500
+SUMMARY:Amplified tide near Kings Point (western Long Island Sound) (37% 
+ chance of flooding)
+DESCRIPTION:Predicted high tide 8.82 ft MLLW at 3:25 PM at NOAA gauge Kin
+ gs Point (western Long Island Sound) (8516945). Water there has been run
+ ning about 0.46 ft above predictions. Flood level used 9.5 ft MLLW. Chec
+ k the National Weather Service water level forecast for Kings Point (wes
+ tern Long Island Sound) before you go: https://water.noaa.gov/gauges/kpt
+ n6 . Map flooding with the Sea Level Rise app for Catch the King: https:
+ //www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ct-KNGP-20270830@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270830T220800
+DTEND;TZID=America/New_York:20270831T000800
+SUMMARY:Amplified tide near Kings Point (western Long Island Sound) (43% 
+ chance of flooding)
+DESCRIPTION:Predicted high tide 8.91 ft MLLW at 11:08 PM at NOAA gauge Ki
+ ngs Point (western Long Island Sound) (8516945). Water there has been ru
+ nning about 0.46 ft above predictions. Flood level used 9.5 ft MLLW. Che
+ ck the National Weather Service water level forecast for Kings Point (we
+ stern Long Island Sound) before you go: https://water.noaa.gov/gauges/kp
+ tn6 . Map flooding with the Sea Level Rise app for Catch the King: https
+ ://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ct-KNGP-20270831@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270831T104000
+DTEND;TZID=America/New_York:20270831T124000
+SUMMARY:Amplified tide near Kings Point (western Long Island Sound) (39% 
+ chance of flooding)
+DESCRIPTION:Predicted high tide 8.86 ft MLLW at 11:40 AM at NOAA gauge Ki
+ ngs Point (western Long Island Sound) (8516945). Water there has been ru
+ nning about 0.46 ft above predictions. Flood level used 9.5 ft MLLW. Che
+ ck the National Weather Service water level forecast for Kings Point (we
+ stern Long Island Sound) before you go: https://water.noaa.gov/gauges/kp
+ tn6 . Map flooding with the Sea Level Rise app for Catch the King: https
+ ://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ct-KNGP-20270901@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270901T112900
+DTEND;TZID=America/New_York:20270901T132900
+SUMMARY:King tide near Kings Point (western Long Island Sound) (64% chanc
+ e of flooding)
+DESCRIPTION:Predicted high tide 9.18 ft MLLW at 12:29 PM at NOAA gauge Ki
+ ngs Point (western Long Island Sound) (8516945). Water there has been ru
+ nning about 0.46 ft above predictions. Flood level used 9.5 ft MLLW. Che
+ ck the National Weather Service water level forecast for Kings Point (we
+ stern Long Island Sound) before you go: https://water.noaa.gov/gauges/kp
+ tn6 . Map flooding with the Sea Level Rise app for Catch the King: https
+ ://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ct-KNGP-20270902@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270902T121600
+DTEND;TZID=America/New_York:20270902T141600
+SUMMARY:King tide near Kings Point (western Long Island Sound) (71% chanc
+ e of flooding)
+DESCRIPTION:Predicted high tide 9.28 ft MLLW at 1:16 PM at NOAA gauge Kin
+ gs Point (western Long Island Sound) (8516945). Water there has been run
+ ning about 0.46 ft above predictions. Flood level used 9.5 ft MLLW. Chec
+ k the National Weather Service water level forecast for Kings Point (wes
+ tern Long Island Sound) before you go: https://water.noaa.gov/gauges/kpt
+ n6 . Map flooding with the Sea Level Rise app for Catch the King: https:
+ //www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ct-KNGP-20270903@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270903T130300
+DTEND;TZID=America/New_York:20270903T150300
+SUMMARY:King tide near Kings Point (western Long Island Sound) (63% chanc
+ e of flooding)
+DESCRIPTION:Predicted high tide 9.16 ft MLLW at 2:03 PM at NOAA gauge Kin
+ gs Point (western Long Island Sound) (8516945). Water there has been run
+ ning about 0.46 ft above predictions. Flood level used 9.5 ft MLLW. Chec
+ k the National Weather Service water level forecast for Kings Point (wes
+ tern Long Island Sound) before you go: https://water.noaa.gov/gauges/kpt
+ n6 . Map flooding with the Sea Level Rise app for Catch the King: https:
+ //www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ct-KNGP-20270904@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270904T135000
+DTEND;TZID=America/New_York:20270904T155000
+SUMMARY:Amplified tide near Kings Point (western Long Island Sound) (38% 
+ chance of flooding)
+DESCRIPTION:Predicted high tide 8.84 ft MLLW at 2:50 PM at NOAA gauge Kin
+ gs Point (western Long Island Sound) (8516945). Water there has been run
+ ning about 0.46 ft above predictions. Flood level used 9.5 ft MLLW. Chec
+ k the National Weather Service water level forecast for Kings Point (wes
+ tern Long Island Sound) before you go: https://water.noaa.gov/gauges/kpt
+ n6 . Map flooding with the Sea Level Rise app for Catch the King: https:
+ //www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ct-KNGP-20270928@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270928T093500
+DTEND;TZID=America/New_York:20270928T113500
+SUMMARY:Amplified tide near Kings Point (western Long Island Sound) (38% 
+ chance of flooding)
+DESCRIPTION:Predicted high tide 8.84 ft MLLW at 10:35 AM at NOAA gauge Ki
+ ngs Point (western Long Island Sound) (8516945). Water there has been ru
+ nning about 0.46 ft above predictions. Flood level used 9.5 ft MLLW. Che
+ ck the National Weather Service water level forecast for Kings Point (we
+ stern Long Island Sound) before you go: https://water.noaa.gov/gauges/kp
+ tn6 . Map flooding with the Sea Level Rise app for Catch the King: https
+ ://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ct-KNGP-20270929@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270929T102200
+DTEND;TZID=America/New_York:20270929T122200
+SUMMARY:King tide near Kings Point (western Long Island Sound) (69% chanc
+ e of flooding)
+DESCRIPTION:Predicted high tide 9.24 ft MLLW at 11:22 AM at NOAA gauge Ki
+ ngs Point (western Long Island Sound) (8516945). Water there has been ru
+ nning about 0.46 ft above predictions. Flood level used 9.5 ft MLLW. Che
+ ck the National Weather Service water level forecast for Kings Point (we
+ stern Long Island Sound) before you go: https://water.noaa.gov/gauges/kp
+ tn6 . Map flooding with the Sea Level Rise app for Catch the King: https
+ ://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ct-KNGP-20270930@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270930T110600
+DTEND;TZID=America/New_York:20270930T130600
+SUMMARY:King tide near Kings Point (western Long Island Sound) (79% chanc
+ e of flooding)
+DESCRIPTION:Predicted high tide 9.41 ft MLLW at 12:06 PM at NOAA gauge Ki
+ ngs Point (western Long Island Sound) (8516945). Water there has been ru
+ nning about 0.46 ft above predictions. Flood level used 9.5 ft MLLW. Che
+ ck the National Weather Service water level forecast for Kings Point (we
+ stern Long Island Sound) before you go: https://water.noaa.gov/gauges/kp
+ tn6 . Map flooding with the Sea Level Rise app for Catch the King: https
+ ://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ct-KNGP-20271001@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271001T115000
+DTEND;TZID=America/New_York:20271001T135000
+SUMMARY:King tide near Kings Point (western Long Island Sound) (75% chanc
+ e of flooding)
+DESCRIPTION:Predicted high tide 9.33 ft MLLW at 12:50 PM at NOAA gauge Ki
+ ngs Point (western Long Island Sound) (8516945). Water there has been ru
+ nning about 0.46 ft above predictions. Flood level used 9.5 ft MLLW. Che
+ ck the National Weather Service water level forecast for Kings Point (we
+ stern Long Island Sound) before you go: https://water.noaa.gov/gauges/kp
+ tn6 . Map flooding with the Sea Level Rise app for Catch the King: https
+ ://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ct-KNGP-20271002@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271002T123300
+DTEND;TZID=America/New_York:20271002T143300
+SUMMARY:King tide near Kings Point (western Long Island Sound) (55% chanc
+ e of flooding)
+DESCRIPTION:Predicted high tide 9.05 ft MLLW at 1:33 PM at NOAA gauge Kin
+ gs Point (western Long Island Sound) (8516945). Water there has been run
+ ning about 0.46 ft above predictions. Flood level used 9.5 ft MLLW. Chec
+ k the National Weather Service water level forecast for Kings Point (wes
+ tern Long Island Sound) before you go: https://water.noaa.gov/gauges/kpt
+ n6 . Map flooding with the Sea Level Rise app for Catch the King: https:
+ //www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ct-KNGP-20271027@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271027T091800
+DTEND;TZID=America/New_York:20271027T111800
+SUMMARY:Amplified tide near Kings Point (western Long Island Sound) (49% 
+ chance of flooding)
+DESCRIPTION:Predicted high tide 8.99 ft MLLW at 10:18 AM at NOAA gauge Ki
+ ngs Point (western Long Island Sound) (8516945). Water there has been ru
+ nning about 0.46 ft above predictions. Flood level used 9.5 ft MLLW. Che
+ ck the National Weather Service water level forecast for Kings Point (we
+ stern Long Island Sound) before you go: https://water.noaa.gov/gauges/kp
+ tn6 . Map flooding with the Sea Level Rise app for Catch the King: https
+ ://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ct-KNGP-20271028@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271028T100300
+DTEND;TZID=America/New_York:20271028T120300
+SUMMARY:King tide near Kings Point (western Long Island Sound) (66% chanc
+ e of flooding)
+DESCRIPTION:Predicted high tide 9.21 ft MLLW at 11:03 AM at NOAA gauge Ki
+ ngs Point (western Long Island Sound) (8516945). Water there has been ru
+ nning about 0.46 ft above predictions. Flood level used 9.5 ft MLLW. Che
+ ck the National Weather Service water level forecast for Kings Point (we
+ stern Long Island Sound) before you go: https://water.noaa.gov/gauges/kp
+ tn6 . Map flooding with the Sea Level Rise app for Catch the King: https
+ ://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ct-KNGP-20271029@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271029T104600
+DTEND;TZID=America/New_York:20271029T124600
+SUMMARY:King tide near Kings Point (western Long Island Sound) (66% chanc
+ e of flooding)
+DESCRIPTION:Predicted high tide 9.20 ft MLLW at 11:46 AM at NOAA gauge Ki
+ ngs Point (western Long Island Sound) (8516945). Water there has been ru
+ nning about 0.46 ft above predictions. Flood level used 9.5 ft MLLW. Che
+ ck the National Weather Service water level forecast for Kings Point (we
+ stern Long Island Sound) before you go: https://water.noaa.gov/gauges/kp
+ tn6 . Map flooding with the Sea Level Rise app for Catch the King: https
+ ://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ct-KNGP-20271030@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271030T112700
+DTEND;TZID=America/New_York:20271030T132700
+SUMMARY:Amplified tide near Kings Point (western Long Island Sound) (50% 
+ chance of flooding)
+DESCRIPTION:Predicted high tide 9.00 ft MLLW at 12:27 PM at NOAA gauge Ki
+ ngs Point (western Long Island Sound) (8516945). Water there has been ru
+ nning about 0.46 ft above predictions. Flood level used 9.5 ft MLLW. Che
+ ck the National Weather Service water level forecast for Kings Point (we
+ stern Long Island Sound) before you go: https://water.noaa.gov/gauges/kp
+ tn6 . Map flooding with the Sea Level Rise app for Catch the King: https
+ ://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ct-KNGP-20271125@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271125T080100
+DTEND;TZID=America/New_York:20271125T100100
+SUMMARY:Highest tides of the month near Kings Point (western Long Island 
+ Sound) (27% chance of flooding)
+DESCRIPTION:Predicted high tide 8.67 ft MLLW at 9:01 AM at NOAA gauge Kin
+ gs Point (western Long Island Sound) (8516945). Water there has been run
+ ning about 0.46 ft above predictions. Flood level used 9.5 ft MLLW. Chec
+ k the National Weather Service water level forecast for Kings Point (wes
+ tern Long Island Sound) before you go: https://water.noaa.gov/gauges/kpt
+ n6 . Map flooding with the Sea Level Rise app for Catch the King: https:
+ //www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ct-KNGP-20271126@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271126T084700
+DTEND;TZID=America/New_York:20271126T104700
+SUMMARY:Highest tides of the month near Kings Point (western Long Island 
+ Sound) (30% chance of flooding)
+DESCRIPTION:Predicted high tide 8.73 ft MLLW at 9:47 AM at NOAA gauge Kin
+ gs Point (western Long Island Sound) (8516945). Water there has been run
+ ning about 0.46 ft above predictions. Flood level used 9.5 ft MLLW. Chec
+ k the National Weather Service water level forecast for Kings Point (wes
+ tern Long Island Sound) before you go: https://water.noaa.gov/gauges/kpt
+ n6 . Map flooding with the Sea Level Rise app for Catch the King: https:
+ //www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ct-KNGP-20271127@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271127T093000
+DTEND;TZID=America/New_York:20271127T113000
+SUMMARY:Highest tides of the month near Kings Point (western Long Island 
+ Sound) (25% chance of flooding)
+DESCRIPTION:Predicted high tide 8.63 ft MLLW at 10:30 AM at NOAA gauge Ki
+ ngs Point (western Long Island Sound) (8516945). Water there has been ru
+ nning about 0.46 ft above predictions. Flood level used 9.5 ft MLLW. Che
+ ck the National Weather Service water level forecast for Kings Point (we
+ stern Long Island Sound) before you go: https://water.noaa.gov/gauges/kp
+ tn6 . Map flooding with the Sea Level Rise app for Catch the King: https
+ ://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ct-KNGP-20271213@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271213T090500
+DTEND;TZID=America/New_York:20271213T110500
+SUMMARY:Highest tides of the month near Kings Point (western Long Island 
+ Sound) (16% chance of flooding)
+DESCRIPTION:Predicted high tide 8.45 ft MLLW at 10:05 AM at NOAA gauge Ki
+ ngs Point (western Long Island Sound) (8516945). Water there has been ru
+ nning about 0.46 ft above predictions. Flood level used 9.5 ft MLLW. Che
+ ck the National Weather Service water level forecast for Kings Point (we
+ stern Long Island Sound) before you go: https://water.noaa.gov/gauges/kp
+ tn6 . Map flooding with the Sea Level Rise app for Catch the King: https
+ ://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ct-KNGP-20271214@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271214T095400
+DTEND;TZID=America/New_York:20271214T115400
+SUMMARY:Highest tides of the month near Kings Point (western Long Island 
+ Sound) (23% chance of flooding)
+DESCRIPTION:Predicted high tide 8.59 ft MLLW at 10:54 AM at NOAA gauge Ki
+ ngs Point (western Long Island Sound) (8516945). Water there has been ru
+ nning about 0.46 ft above predictions. Flood level used 9.5 ft MLLW. Che
+ ck the National Weather Service water level forecast for Kings Point (we
+ stern Long Island Sound) before you go: https://water.noaa.gov/gauges/kp
+ tn6 . Map flooding with the Sea Level Rise app for Catch the King: https
+ ://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ct-KNGP-20271215@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271215T104500
+DTEND;TZID=America/New_York:20271215T124500
+SUMMARY:Highest tides of the month near Kings Point (western Long Island 
+ Sound) (22% chance of flooding)
+DESCRIPTION:Predicted high tide 8.59 ft MLLW at 11:45 AM at NOAA gauge Ki
+ ngs Point (western Long Island Sound) (8516945). Water there has been ru
+ nning about 0.46 ft above predictions. Flood level used 9.5 ft MLLW. Che
+ ck the National Weather Service water level forecast for Kings Point (we
+ stern Long Island Sound) before you go: https://water.noaa.gov/gauges/kp
+ tn6 . Map flooding with the Sea Level Rise app for Catch the King: https
+ ://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

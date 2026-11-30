@@ -1,0 +1,782 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//VIMS CCRM//New Jersey Tidal Flooding Calendar 2027//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:2027 high tides (NJ) - Sea Bright
+X-WR-TIMEZONE:America/New_York
+REFRESH-INTERVAL;VALUE=DURATION:P7D
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:ctk2027-nj-SBRT-20270121@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270121T063600
+DTEND;TZID=America/New_York:20270121T083600
+SUMMARY:Highest tides of the month near Sea Bright (18% chance of flooding)
+DESCRIPTION:Predicted high tide 3.83 ft MLLW at 7:36 AM at NOAA tide stat
+ ion Sea Bright (8531804). Predicted only: no water level sensor here\, s
+ o the chance comes from the NOAA gauge at Sandy Hook. Check the National
+  Weather Service water level forecast for Sandy Hook before you go: http
+ s://water.noaa.gov/gauges/sdhn4 . Map flooding with the Sea Level Rise a
+ pp for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-SBRT-20270122@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270122T072900
+DTEND;TZID=America/New_York:20270122T092900
+SUMMARY:Highest tides of the month near Sea Bright (28% chance of flooding)
+DESCRIPTION:Predicted high tide 3.94 ft MLLW at 8:29 AM at NOAA tide stat
+ ion Sea Bright (8531804). Predicted only: no water level sensor here\, s
+ o the chance comes from the NOAA gauge at Sandy Hook. Check the National
+  Weather Service water level forecast for Sandy Hook before you go: http
+ s://water.noaa.gov/gauges/sdhn4 . Map flooding with the Sea Level Rise a
+ pp for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-SBRT-20270123@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270123T081900
+DTEND;TZID=America/New_York:20270123T101900
+SUMMARY:Highest tides of the month near Sea Bright (28% chance of flooding)
+DESCRIPTION:Predicted high tide 3.93 ft MLLW at 9:19 AM at NOAA tide stat
+ ion Sea Bright (8531804). Predicted only: no water level sensor here\, s
+ o the chance comes from the NOAA gauge at Sandy Hook. Check the National
+  Weather Service water level forecast for Sandy Hook before you go: http
+ s://water.noaa.gov/gauges/sdhn4 . Map flooding with the Sea Level Rise a
+ pp for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-SBRT-20270220@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270220T071300
+DTEND;TZID=America/New_York:20270220T091300
+SUMMARY:Highest tides of the month near Sea Bright (17% chance of flooding)
+DESCRIPTION:Predicted high tide 3.80 ft MLLW at 8:13 AM at NOAA tide stat
+ ion Sea Bright (8531804). Predicted only: no water level sensor here\, s
+ o the chance comes from the NOAA gauge at Sandy Hook. Check the National
+  Weather Service water level forecast for Sandy Hook before you go: http
+ s://water.noaa.gov/gauges/sdhn4 . Map flooding with the Sea Level Rise a
+ pp for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-SBRT-20270221@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270221T080100
+DTEND;TZID=America/New_York:20270221T100100
+SUMMARY:Highest tides of the month near Sea Bright (17% chance of flooding)
+DESCRIPTION:Predicted high tide 3.80 ft MLLW at 9:01 AM at NOAA tide stat
+ ion Sea Bright (8531804). Predicted only: no water level sensor here\, s
+ o the chance comes from the NOAA gauge at Sandy Hook. Check the National
+  Weather Service water level forecast for Sandy Hook before you go: http
+ s://water.noaa.gov/gauges/sdhn4 . Map flooding with the Sea Level Rise a
+ pp for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-SBRT-20270222@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270222T084800
+DTEND;TZID=America/New_York:20270222T104800
+SUMMARY:Highest tides of the month near Sea Bright (12% chance of flooding)
+DESCRIPTION:Predicted high tide 3.69 ft MLLW at 9:48 AM at NOAA tide stat
+ ion Sea Bright (8531804). Predicted only: no water level sensor here\, s
+ o the chance comes from the NOAA gauge at Sandy Hook. Check the National
+  Weather Service water level forecast for Sandy Hook before you go: http
+ s://water.noaa.gov/gauges/sdhn4 . Map flooding with the Sea Level Rise a
+ pp for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-SBRT-20270321@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270321T075400
+DTEND;TZID=America/New_York:20270321T095400
+SUMMARY:Highest tides of the month near Sea Bright (16% chance of flooding)
+DESCRIPTION:Predicted high tide 3.65 ft MLLW at 8:54 AM at NOAA tide stat
+ ion Sea Bright (8531804). Predicted only: no water level sensor here\, s
+ o the chance comes from the NOAA gauge at Sandy Hook. Check the National
+  Weather Service water level forecast for Sandy Hook before you go: http
+ s://water.noaa.gov/gauges/sdhn4 . Map flooding with the Sea Level Rise a
+ pp for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-SBRT-20270322@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270322T210700
+DTEND;TZID=America/New_York:20270322T230700
+SUMMARY:Highest tides of the month near Sea Bright (20% chance of flooding)
+DESCRIPTION:Predicted high tide 3.85 ft MLLW at 10:07 PM at NOAA tide sta
+ tion Sea Bright (8531804). Predicted only: no water level sensor here\, 
+ so the chance comes from the NOAA gauge at Sandy Hook. Check the Nationa
+ l Weather Service water level forecast for Sandy Hook before you go: htt
+ ps://water.noaa.gov/gauges/sdhn4 . Map flooding with the Sea Level Rise 
+ app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-SBRT-20270323@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270323T215000
+DTEND;TZID=America/New_York:20270323T235000
+SUMMARY:Highest tides of the month near Sea Bright (18% chance of flooding)
+DESCRIPTION:Predicted high tide 3.82 ft MLLW at 10:50 PM at NOAA tide sta
+ tion Sea Bright (8531804). Predicted only: no water level sensor here\, 
+ so the chance comes from the NOAA gauge at Sandy Hook. Check the Nationa
+ l Weather Service water level forecast for Sandy Hook before you go: htt
+ ps://water.noaa.gov/gauges/sdhn4 . Map flooding with the Sea Level Rise 
+ app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-SBRT-20270419@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270419T195800
+DTEND;TZID=America/New_York:20270419T215800
+SUMMARY:Highest tides of the month near Sea Bright (27% chance of flooding)
+DESCRIPTION:Predicted high tide 3.93 ft MLLW at 8:58 PM at NOAA tide stat
+ ion Sea Bright (8531804). Predicted only: no water level sensor here\, s
+ o the chance comes from the NOAA gauge at Sandy Hook. Check the National
+  Weather Service water level forecast for Sandy Hook before you go: http
+ s://water.noaa.gov/gauges/sdhn4 . Map flooding with the Sea Level Rise a
+ pp for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-SBRT-20270420@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270420T204000
+DTEND;TZID=America/New_York:20270420T224000
+SUMMARY:Amplified tide near Sea Bright (30% chance of flooding)
+DESCRIPTION:Predicted high tide 3.96 ft MLLW at 9:40 PM at NOAA tide stat
+ ion Sea Bright (8531804). Predicted only: no water level sensor here\, s
+ o the chance comes from the NOAA gauge at Sandy Hook. Check the National
+  Weather Service water level forecast for Sandy Hook before you go: http
+ s://water.noaa.gov/gauges/sdhn4 . Map flooding with the Sea Level Rise a
+ pp for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-SBRT-20270421@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270421T212100
+DTEND;TZID=America/New_York:20270421T232100
+SUMMARY:Highest tides of the month near Sea Bright (24% chance of flooding)
+DESCRIPTION:Predicted high tide 3.90 ft MLLW at 10:21 PM at NOAA tide sta
+ tion Sea Bright (8531804). Predicted only: no water level sensor here\, 
+ so the chance comes from the NOAA gauge at Sandy Hook. Check the Nationa
+ l Weather Service water level forecast for Sandy Hook before you go: htt
+ ps://water.noaa.gov/gauges/sdhn4 . Map flooding with the Sea Level Rise 
+ app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-SBRT-20270506@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270506T204600
+DTEND;TZID=America/New_York:20270506T224600
+SUMMARY:Amplified tide near Sea Bright (38% chance of flooding)
+DESCRIPTION:Predicted high tide 4.03 ft MLLW at 9:46 PM at NOAA tide stat
+ ion Sea Bright (8531804). Predicted only: no water level sensor here\, s
+ o the chance comes from the NOAA gauge at Sandy Hook. Check the National
+  Weather Service water level forecast for Sandy Hook before you go: http
+ s://water.noaa.gov/gauges/sdhn4 . Map flooding with the Sea Level Rise a
+ pp for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-SBRT-20270507@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270507T213100
+DTEND;TZID=America/New_York:20270507T233100
+SUMMARY:Amplified tide near Sea Bright (42% chance of flooding)
+DESCRIPTION:Predicted high tide 4.06 ft MLLW at 10:31 PM at NOAA tide sta
+ tion Sea Bright (8531804). Predicted only: no water level sensor here\, 
+ so the chance comes from the NOAA gauge at Sandy Hook. Check the Nationa
+ l Weather Service water level forecast for Sandy Hook before you go: htt
+ ps://water.noaa.gov/gauges/sdhn4 . Map flooding with the Sea Level Rise 
+ app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-SBRT-20270508@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270508T222000
+DTEND;TZID=America/New_York:20270509T002000
+SUMMARY:Amplified tide near Sea Bright (35% chance of flooding)
+DESCRIPTION:Predicted high tide 4.00 ft MLLW at 11:20 PM at NOAA tide sta
+ tion Sea Bright (8531804). Predicted only: no water level sensor here\, 
+ so the chance comes from the NOAA gauge at Sandy Hook. Check the Nationa
+ l Weather Service water level forecast for Sandy Hook before you go: htt
+ ps://water.noaa.gov/gauges/sdhn4 . Map flooding with the Sea Level Rise 
+ app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-SBRT-20270603@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270603T193900
+DTEND;TZID=America/New_York:20270603T213900
+SUMMARY:Amplified tide near Sea Bright (45% chance of flooding)
+DESCRIPTION:Predicted high tide 4.08 ft MLLW at 8:39 PM at NOAA tide stat
+ ion Sea Bright (8531804). Predicted only: no water level sensor here\, s
+ o the chance comes from the NOAA gauge at Sandy Hook. Check the National
+  Weather Service water level forecast for Sandy Hook before you go: http
+ s://water.noaa.gov/gauges/sdhn4 . Map flooding with the Sea Level Rise a
+ pp for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-SBRT-20270604@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270604T202700
+DTEND;TZID=America/New_York:20270604T222700
+SUMMARY:King tide near Sea Bright (65% chance of flooding)
+DESCRIPTION:Predicted high tide 4.21 ft MLLW at 9:27 PM at NOAA tide stat
+ ion Sea Bright (8531804). Predicted only: no water level sensor here\, s
+ o the chance comes from the NOAA gauge at Sandy Hook. Check the National
+  Weather Service water level forecast for Sandy Hook before you go: http
+ s://water.noaa.gov/gauges/sdhn4 . Map flooding with the Sea Level Rise a
+ pp for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-SBRT-20270605@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270605T211700
+DTEND;TZID=America/New_York:20270605T231700
+SUMMARY:King tide near Sea Bright (68% chance of flooding)
+DESCRIPTION:Predicted high tide 4.24 ft MLLW at 10:17 PM at NOAA tide sta
+ tion Sea Bright (8531804). Predicted only: no water level sensor here\, 
+ so the chance comes from the NOAA gauge at Sandy Hook. Check the Nationa
+ l Weather Service water level forecast for Sandy Hook before you go: htt
+ ps://water.noaa.gov/gauges/sdhn4 . Map flooding with the Sea Level Rise 
+ app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-SBRT-20270606@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270606T221100
+DTEND;TZID=America/New_York:20270607T001100
+SUMMARY:King tide near Sea Bright (59% chance of flooding)
+DESCRIPTION:Predicted high tide 4.17 ft MLLW at 11:11 PM at NOAA tide sta
+ tion Sea Bright (8531804). Predicted only: no water level sensor here\, 
+ so the chance comes from the NOAA gauge at Sandy Hook. Check the Nationa
+ l Weather Service water level forecast for Sandy Hook before you go: htt
+ ps://water.noaa.gov/gauges/sdhn4 . Map flooding with the Sea Level Rise 
+ app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-SBRT-20270608@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270607T230700
+DTEND;TZID=America/New_York:20270608T010700
+SUMMARY:Amplified tide near Sea Bright (40% chance of flooding)
+DESCRIPTION:Predicted high tide 4.04 ft MLLW at 12:07 AM at NOAA tide sta
+ tion Sea Bright (8531804). Predicted only: no water level sensor here\, 
+ so the chance comes from the NOAA gauge at Sandy Hook. Check the Nationa
+ l Weather Service water level forecast for Sandy Hook before you go: htt
+ ps://water.noaa.gov/gauges/sdhn4 . Map flooding with the Sea Level Rise 
+ app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-SBRT-20270702@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270702T192000
+DTEND;TZID=America/New_York:20270702T212000
+SUMMARY:King tide near Sea Bright (53% chance of flooding)
+DESCRIPTION:Predicted high tide 4.13 ft MLLW at 8:20 PM at NOAA tide stat
+ ion Sea Bright (8531804). Predicted only: no water level sensor here\, s
+ o the chance comes from the NOAA gauge at Sandy Hook. Check the National
+  Weather Service water level forecast for Sandy Hook before you go: http
+ s://water.noaa.gov/gauges/sdhn4 . Map flooding with the Sea Level Rise a
+ pp for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-SBRT-20270703@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270703T201300
+DTEND;TZID=America/New_York:20270703T221300
+SUMMARY:King tide near Sea Bright (72% chance of flooding)
+DESCRIPTION:Predicted high tide 4.27 ft MLLW at 9:13 PM at NOAA tide stat
+ ion Sea Bright (8531804). Predicted only: no water level sensor here\, s
+ o the chance comes from the NOAA gauge at Sandy Hook. Check the National
+  Weather Service water level forecast for Sandy Hook before you go: http
+ s://water.noaa.gov/gauges/sdhn4 . Map flooding with the Sea Level Rise a
+ pp for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-SBRT-20270704@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270704T210500
+DTEND;TZID=America/New_York:20270704T230500
+SUMMARY:King tide near Sea Bright (78% chance of flooding)
+DESCRIPTION:Predicted high tide 4.32 ft MLLW at 10:05 PM at NOAA tide sta
+ tion Sea Bright (8531804). Predicted only: no water level sensor here\, 
+ so the chance comes from the NOAA gauge at Sandy Hook. Check the Nationa
+ l Weather Service water level forecast for Sandy Hook before you go: htt
+ ps://water.noaa.gov/gauges/sdhn4 . Map flooding with the Sea Level Rise 
+ app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-SBRT-20270705@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270705T215800
+DTEND;TZID=America/New_York:20270705T235800
+SUMMARY:King tide near Sea Bright (71% chance of flooding)
+DESCRIPTION:Predicted high tide 4.26 ft MLLW at 10:58 PM at NOAA tide sta
+ tion Sea Bright (8531804). Predicted only: no water level sensor here\, 
+ so the chance comes from the NOAA gauge at Sandy Hook. Check the Nationa
+ l Weather Service water level forecast for Sandy Hook before you go: htt
+ ps://water.noaa.gov/gauges/sdhn4 . Map flooding with the Sea Level Rise 
+ app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-SBRT-20270706@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270706T225300
+DTEND;TZID=America/New_York:20270707T005300
+SUMMARY:King tide near Sea Bright (50% chance of flooding)
+DESCRIPTION:Predicted high tide 4.12 ft MLLW at 11:53 PM at NOAA tide sta
+ tion Sea Bright (8531804). Predicted only: no water level sensor here\, 
+ so the chance comes from the NOAA gauge at Sandy Hook. Check the Nationa
+ l Weather Service water level forecast for Sandy Hook before you go: htt
+ ps://water.noaa.gov/gauges/sdhn4 . Map flooding with the Sea Level Rise 
+ app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-SBRT-20270731@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270731T190400
+DTEND;TZID=America/New_York:20270731T210400
+SUMMARY:King tide near Sea Bright (51% chance of flooding)
+DESCRIPTION:Predicted high tide 4.12 ft MLLW at 8:04 PM at NOAA tide stat
+ ion Sea Bright (8531804). Predicted only: no water level sensor here\, s
+ o the chance comes from the NOAA gauge at Sandy Hook. Check the National
+  Weather Service water level forecast for Sandy Hook before you go: http
+ s://water.noaa.gov/gauges/sdhn4 . Map flooding with the Sea Level Rise a
+ pp for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-SBRT-20270801@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270801T195900
+DTEND;TZID=America/New_York:20270801T215900
+SUMMARY:King tide near Sea Bright (73% chance of flooding)
+DESCRIPTION:Predicted high tide 4.28 ft MLLW at 8:59 PM at NOAA tide stat
+ ion Sea Bright (8531804). Predicted only: no water level sensor here\, s
+ o the chance comes from the NOAA gauge at Sandy Hook. Check the National
+  Weather Service water level forecast for Sandy Hook before you go: http
+ s://water.noaa.gov/gauges/sdhn4 . Map flooding with the Sea Level Rise a
+ pp for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-SBRT-20270802@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270802T205000
+DTEND;TZID=America/New_York:20270802T225000
+SUMMARY:King tide near Sea Bright (79% chance of flooding)
+DESCRIPTION:Predicted high tide 4.33 ft MLLW at 9:50 PM at NOAA tide stat
+ ion Sea Bright (8531804). Predicted only: no water level sensor here\, s
+ o the chance comes from the NOAA gauge at Sandy Hook. Check the National
+  Weather Service water level forecast for Sandy Hook before you go: http
+ s://water.noaa.gov/gauges/sdhn4 . Map flooding with the Sea Level Rise a
+ pp for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-SBRT-20270803@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270803T214100
+DTEND;TZID=America/New_York:20270803T234100
+SUMMARY:King tide near Sea Bright (71% chance of flooding)
+DESCRIPTION:Predicted high tide 4.26 ft MLLW at 10:41 PM at NOAA tide sta
+ tion Sea Bright (8531804). Predicted only: no water level sensor here\, 
+ so the chance comes from the NOAA gauge at Sandy Hook. Check the Nationa
+ l Weather Service water level forecast for Sandy Hook before you go: htt
+ ps://water.noaa.gov/gauges/sdhn4 . Map flooding with the Sea Level Rise 
+ app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-SBRT-20270804@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270804T223300
+DTEND;TZID=America/New_York:20270805T003300
+SUMMARY:Amplified tide near Sea Bright (47% chance of flooding)
+DESCRIPTION:Predicted high tide 4.10 ft MLLW at 11:33 PM at NOAA tide sta
+ tion Sea Bright (8531804). Predicted only: no water level sensor here\, 
+ so the chance comes from the NOAA gauge at Sandy Hook. Check the Nationa
+ l Weather Service water level forecast for Sandy Hook before you go: htt
+ ps://water.noaa.gov/gauges/sdhn4 . Map flooding with the Sea Level Rise 
+ app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-SBRT-20270829@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270829T184900
+DTEND;TZID=America/New_York:20270829T204900
+SUMMARY:Amplified tide near Sea Bright (43% chance of flooding)
+DESCRIPTION:Predicted high tide 4.07 ft MLLW at 7:49 PM at NOAA tide stat
+ ion Sea Bright (8531804). Predicted only: no water level sensor here\, s
+ o the chance comes from the NOAA gauge at Sandy Hook. Check the National
+  Weather Service water level forecast for Sandy Hook before you go: http
+ s://water.noaa.gov/gauges/sdhn4 . Map flooding with the Sea Level Rise a
+ pp for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-SBRT-20270830@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270830T194200
+DTEND;TZID=America/New_York:20270830T214200
+SUMMARY:King tide near Sea Bright (65% chance of flooding)
+DESCRIPTION:Predicted high tide 4.21 ft MLLW at 8:42 PM at NOAA tide stat
+ ion Sea Bright (8531804). Predicted only: no water level sensor here\, s
+ o the chance comes from the NOAA gauge at Sandy Hook. Check the National
+  Weather Service water level forecast for Sandy Hook before you go: http
+ s://water.noaa.gov/gauges/sdhn4 . Map flooding with the Sea Level Rise a
+ pp for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-SBRT-20270831@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270831T203200
+DTEND;TZID=America/New_York:20270831T223200
+SUMMARY:King tide near Sea Bright (69% chance of flooding)
+DESCRIPTION:Predicted high tide 4.24 ft MLLW at 9:32 PM at NOAA tide stat
+ ion Sea Bright (8531804). Predicted only: no water level sensor here\, s
+ o the chance comes from the NOAA gauge at Sandy Hook. Check the National
+  Weather Service water level forecast for Sandy Hook before you go: http
+ s://water.noaa.gov/gauges/sdhn4 . Map flooding with the Sea Level Rise a
+ pp for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-SBRT-20270901@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270901T090400
+DTEND;TZID=America/New_York:20270901T110400
+SUMMARY:King tide near Sea Bright (57% chance of flooding)
+DESCRIPTION:Predicted high tide 4.12 ft MLLW at 10:04 AM at NOAA tide sta
+ tion Sea Bright (8531804). Predicted only: no water level sensor here\, 
+ so the chance comes from the NOAA gauge at Sandy Hook. Check the Nationa
+ l Weather Service water level forecast for Sandy Hook before you go: htt
+ ps://water.noaa.gov/gauges/sdhn4 . Map flooding with the Sea Level Rise 
+ app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-SBRT-20270902@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270902T095300
+DTEND;TZID=America/New_York:20270902T115300
+SUMMARY:King tide near Sea Bright (58% chance of flooding)
+DESCRIPTION:Predicted high tide 4.17 ft MLLW at 10:53 AM at NOAA tide sta
+ tion Sea Bright (8531804). Predicted only: no water level sensor here\, 
+ so the chance comes from the NOAA gauge at Sandy Hook. Check the Nationa
+ l Weather Service water level forecast for Sandy Hook before you go: htt
+ ps://water.noaa.gov/gauges/sdhn4 . Map flooding with the Sea Level Rise 
+ app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-SBRT-20270903@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270903T104200
+DTEND;TZID=America/New_York:20270903T124200
+SUMMARY:King tide near Sea Bright (49% chance of flooding)
+DESCRIPTION:Predicted high tide 4.11 ft MLLW at 11:42 AM at NOAA tide sta
+ tion Sea Bright (8531804). Predicted only: no water level sensor here\, 
+ so the chance comes from the NOAA gauge at Sandy Hook. Check the Nationa
+ l Weather Service water level forecast for Sandy Hook before you go: htt
+ ps://water.noaa.gov/gauges/sdhn4 . Map flooding with the Sea Level Rise 
+ app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-SBRT-20270904@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270904T113200
+DTEND;TZID=America/New_York:20270904T133200
+SUMMARY:Amplified tide near Sea Bright (31% chance of flooding)
+DESCRIPTION:Predicted high tide 3.97 ft MLLW at 12:32 PM at NOAA tide sta
+ tion Sea Bright (8531804). Predicted only: no water level sensor here\, 
+ so the chance comes from the NOAA gauge at Sandy Hook. Check the Nationa
+ l Weather Service water level forecast for Sandy Hook before you go: htt
+ ps://water.noaa.gov/gauges/sdhn4 . Map flooding with the Sea Level Rise 
+ app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-SBRT-20270928@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270928T070500
+DTEND;TZID=America/New_York:20270928T090500
+SUMMARY:Amplified tide near Sea Bright (35% chance of flooding)
+DESCRIPTION:Predicted high tide 3.92 ft MLLW at 8:05 AM at NOAA tide stat
+ ion Sea Bright (8531804). Predicted only: no water level sensor here\, s
+ o the chance comes from the NOAA gauge at Sandy Hook. Check the National
+  Weather Service water level forecast for Sandy Hook before you go: http
+ s://water.noaa.gov/gauges/sdhn4 . Map flooding with the Sea Level Rise a
+ pp for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-SBRT-20270929@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270929T075400
+DTEND;TZID=America/New_York:20270929T095400
+SUMMARY:King tide near Sea Bright (57% chance of flooding)
+DESCRIPTION:Predicted high tide 4.16 ft MLLW at 8:54 AM at NOAA tide stat
+ ion Sea Bright (8531804). Predicted only: no water level sensor here\, s
+ o the chance comes from the NOAA gauge at Sandy Hook. Check the National
+  Weather Service water level forecast for Sandy Hook before you go: http
+ s://water.noaa.gov/gauges/sdhn4 . Map flooding with the Sea Level Rise a
+ pp for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-SBRT-20270930@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270930T084000
+DTEND;TZID=America/New_York:20270930T104000
+SUMMARY:King tide near Sea Bright (73% chance of flooding)
+DESCRIPTION:Predicted high tide 4.28 ft MLLW at 9:40 AM at NOAA tide stat
+ ion Sea Bright (8531804). Predicted only: no water level sensor here\, s
+ o the chance comes from the NOAA gauge at Sandy Hook. Check the National
+  Weather Service water level forecast for Sandy Hook before you go: http
+ s://water.noaa.gov/gauges/sdhn4 . Map flooding with the Sea Level Rise a
+ pp for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-SBRT-20271001@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271001T092600
+DTEND;TZID=America/New_York:20271001T112600
+SUMMARY:King tide near Sea Bright (72% chance of flooding)
+DESCRIPTION:Predicted high tide 4.27 ft MLLW at 10:26 AM at NOAA tide sta
+ tion Sea Bright (8531804). Predicted only: no water level sensor here\, 
+ so the chance comes from the NOAA gauge at Sandy Hook. Check the Nationa
+ l Weather Service water level forecast for Sandy Hook before you go: htt
+ ps://water.noaa.gov/gauges/sdhn4 . Map flooding with the Sea Level Rise 
+ app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-SBRT-20271002@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271002T101100
+DTEND;TZID=America/New_York:20271002T121100
+SUMMARY:King tide near Sea Bright (55% chance of flooding)
+DESCRIPTION:Predicted high tide 4.15 ft MLLW at 11:11 AM at NOAA tide sta
+ tion Sea Bright (8531804). Predicted only: no water level sensor here\, 
+ so the chance comes from the NOAA gauge at Sandy Hook. Check the Nationa
+ l Weather Service water level forecast for Sandy Hook before you go: htt
+ ps://water.noaa.gov/gauges/sdhn4 . Map flooding with the Sea Level Rise 
+ app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-SBRT-20271003@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271003T105800
+DTEND;TZID=America/New_York:20271003T125800
+SUMMARY:Amplified tide near Sea Bright (29% chance of flooding)
+DESCRIPTION:Predicted high tide 3.95 ft MLLW at 11:58 AM at NOAA tide sta
+ tion Sea Bright (8531804). Predicted only: no water level sensor here\, 
+ so the chance comes from the NOAA gauge at Sandy Hook. Check the Nationa
+ l Weather Service water level forecast for Sandy Hook before you go: htt
+ ps://water.noaa.gov/gauges/sdhn4 . Map flooding with the Sea Level Rise 
+ app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-SBRT-20271027@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271027T064400
+DTEND;TZID=America/New_York:20271027T084400
+SUMMARY:Amplified tide near Sea Bright (32% chance of flooding)
+DESCRIPTION:Predicted high tide 3.98 ft MLLW at 7:44 AM at NOAA tide stat
+ ion Sea Bright (8531804). Predicted only: no water level sensor here\, s
+ o the chance comes from the NOAA gauge at Sandy Hook. Check the National
+  Weather Service water level forecast for Sandy Hook before you go: http
+ s://water.noaa.gov/gauges/sdhn4 . Map flooding with the Sea Level Rise a
+ pp for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-SBRT-20271028@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271028T073200
+DTEND;TZID=America/New_York:20271028T093200
+SUMMARY:King tide near Sea Bright (55% chance of flooding)
+DESCRIPTION:Predicted high tide 4.15 ft MLLW at 8:32 AM at NOAA tide stat
+ ion Sea Bright (8531804). Predicted only: no water level sensor here\, s
+ o the chance comes from the NOAA gauge at Sandy Hook. Check the National
+  Weather Service water level forecast for Sandy Hook before you go: http
+ s://water.noaa.gov/gauges/sdhn4 . Map flooding with the Sea Level Rise a
+ pp for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-SBRT-20271029@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271029T081700
+DTEND;TZID=America/New_York:20271029T101700
+SUMMARY:King tide near Sea Bright (66% chance of flooding)
+DESCRIPTION:Predicted high tide 4.21 ft MLLW at 9:17 AM at NOAA tide stat
+ ion Sea Bright (8531804). Predicted only: no water level sensor here\, s
+ o the chance comes from the NOAA gauge at Sandy Hook. Check the National
+  Weather Service water level forecast for Sandy Hook before you go: http
+ s://water.noaa.gov/gauges/sdhn4 . Map flooding with the Sea Level Rise a
+ pp for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-SBRT-20271030@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271030T090000
+DTEND;TZID=America/New_York:20271030T110000
+SUMMARY:King tide near Sea Bright (57% chance of flooding)
+DESCRIPTION:Predicted high tide 4.16 ft MLLW at 10:00 AM at NOAA tide sta
+ tion Sea Bright (8531804). Predicted only: no water level sensor here\, 
+ so the chance comes from the NOAA gauge at Sandy Hook. Check the Nationa
+ l Weather Service water level forecast for Sandy Hook before you go: htt
+ ps://water.noaa.gov/gauges/sdhn4 . Map flooding with the Sea Level Rise 
+ app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-SBRT-20271031@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271031T094300
+DTEND;TZID=America/New_York:20271031T114300
+SUMMARY:Amplified tide near Sea Bright (37% chance of flooding)
+DESCRIPTION:Predicted high tide 4.02 ft MLLW at 10:43 AM at NOAA tide sta
+ tion Sea Bright (8531804). Predicted only: no water level sensor here\, 
+ so the chance comes from the NOAA gauge at Sandy Hook. Check the Nationa
+ l Weather Service water level forecast for Sandy Hook before you go: htt
+ ps://water.noaa.gov/gauges/sdhn4 . Map flooding with the Sea Level Rise 
+ app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-SBRT-20271114@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271114T072500
+DTEND;TZID=America/New_York:20271114T092500
+SUMMARY:Highest tides of the month near Sea Bright (27% chance of flooding)
+DESCRIPTION:Predicted high tide 3.92 ft MLLW at 8:25 AM at NOAA tide stat
+ ion Sea Bright (8531804). Predicted only: no water level sensor here\, s
+ o the chance comes from the NOAA gauge at Sandy Hook. Check the National
+  Weather Service water level forecast for Sandy Hook before you go: http
+ s://water.noaa.gov/gauges/sdhn4 . Map flooding with the Sea Level Rise a
+ pp for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-SBRT-20271115@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271115T080600
+DTEND;TZID=America/New_York:20271115T100600
+SUMMARY:Amplified tide near Sea Bright (31% chance of flooding)
+DESCRIPTION:Predicted high tide 3.97 ft MLLW at 9:06 AM at NOAA tide stat
+ ion Sea Bright (8531804). Predicted only: no water level sensor here\, s
+ o the chance comes from the NOAA gauge at Sandy Hook. Check the National
+  Weather Service water level forecast for Sandy Hook before you go: http
+ s://water.noaa.gov/gauges/sdhn4 . Map flooding with the Sea Level Rise a
+ pp for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-SBRT-20271116@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271116T085100
+DTEND;TZID=America/New_York:20271116T105100
+SUMMARY:Highest tides of the month near Sea Bright (28% chance of flooding)
+DESCRIPTION:Predicted high tide 3.94 ft MLLW at 9:51 AM at NOAA tide stat
+ ion Sea Bright (8531804). Predicted only: no water level sensor here\, s
+ o the chance comes from the NOAA gauge at Sandy Hook. Check the National
+  Weather Service water level forecast for Sandy Hook before you go: http
+ s://water.noaa.gov/gauges/sdhn4 . Map flooding with the Sea Level Rise a
+ pp for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-SBRT-20271213@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271213T070600
+DTEND;TZID=America/New_York:20271213T090600
+SUMMARY:Highest tides of the month near Sea Bright (21% chance of flooding)
+DESCRIPTION:Predicted high tide 3.86 ft MLLW at 8:06 AM at NOAA tide stat
+ ion Sea Bright (8531804). Predicted only: no water level sensor here\, s
+ o the chance comes from the NOAA gauge at Sandy Hook. Check the National
+  Weather Service water level forecast for Sandy Hook before you go: http
+ s://water.noaa.gov/gauges/sdhn4 . Map flooding with the Sea Level Rise a
+ pp for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-SBRT-20271214@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271214T075300
+DTEND;TZID=America/New_York:20271214T095300
+SUMMARY:Highest tides of the month near Sea Bright (29% chance of flooding)
+DESCRIPTION:Predicted high tide 3.94 ft MLLW at 8:53 AM at NOAA tide stat
+ ion Sea Bright (8531804). Predicted only: no water level sensor here\, s
+ o the chance comes from the NOAA gauge at Sandy Hook. Check the National
+  Weather Service water level forecast for Sandy Hook before you go: http
+ s://water.noaa.gov/gauges/sdhn4 . Map flooding with the Sea Level Rise a
+ pp for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nj-SBRT-20271215@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271215T084200
+DTEND;TZID=America/New_York:20271215T104200
+SUMMARY:Highest tides of the month near Sea Bright (27% chance of flooding)
+DESCRIPTION:Predicted high tide 3.93 ft MLLW at 9:42 AM at NOAA tide stat
+ ion Sea Bright (8531804). Predicted only: no water level sensor here\, s
+ o the chance comes from the NOAA gauge at Sandy Hook. Check the National
+  Weather Service water level forecast for Sandy Hook before you go: http
+ s://water.noaa.gov/gauges/sdhn4 . Map flooding with the Sea Level Rise a
+ pp for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR
