@@ -1,0 +1,1086 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//VIMS CCRM//Florida Tidal Flooding Calendar 2027//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:2027 high tides (FL) - Vaca Key (Marathon)
+X-WR-TIMEZONE:America/New_York
+REFRESH-INTERVAL;VALUE=DURATION:P7D
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:ctk2027-fl-VACA-20270119@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270119T194800
+DTEND;TZID=America/New_York:20270119T214800
+SUMMARY:Highest tides of the month near Vaca Key (Marathon) (5% chance of
+  flooding)
+DESCRIPTION:Predicted high tide 0.89 ft MLLW at 8:48 PM at NOAA gauge Vac
+ a Key (Marathon) (8723970). Water there has been running about 0.56 ft a
+ bove predictions. Flood level used 2.0 ft MLLW. Check the National Weath
+ er Service water level forecast for Vaca Key (Marathon) before you go: h
+ ttps://water.noaa.gov/gauges/vcaf1 . Map flooding with the Sea Level Ris
+ e app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-VACA-20270120@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270120T204100
+DTEND;TZID=America/New_York:20270120T224100
+SUMMARY:Highest tides of the month near Vaca Key (Marathon) (6% chance of
+  flooding)
+DESCRIPTION:Predicted high tide 0.93 ft MLLW at 9:41 PM at NOAA gauge Vac
+ a Key (Marathon) (8723970). Water there has been running about 0.56 ft a
+ bove predictions. Flood level used 2.0 ft MLLW. Check the National Weath
+ er Service water level forecast for Vaca Key (Marathon) before you go: h
+ ttps://water.noaa.gov/gauges/vcaf1 . Map flooding with the Sea Level Ris
+ e app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-VACA-20270121@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270121T220200
+DTEND;TZID=America/New_York:20270122T000200
+SUMMARY:Highest tides of the month near Vaca Key (Marathon) (6% chance of
+  flooding)
+DESCRIPTION:Predicted high tide 0.93 ft MLLW at 11:02 PM at NOAA gauge Va
+ ca Key (Marathon) (8723970). Water there has been running about 0.56 ft 
+ above predictions. Flood level used 2.0 ft MLLW. Check the National Weat
+ her Service water level forecast for Vaca Key (Marathon) before you go: 
+ https://water.noaa.gov/gauges/vcaf1 . Map flooding with the Sea Level Ri
+ se app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-VACA-20270217@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270217T194600
+DTEND;TZID=America/New_York:20270217T214600
+SUMMARY:Highest tides of the month near Vaca Key (Marathon) (2% chance of
+  flooding)
+DESCRIPTION:Predicted high tide 0.73 ft MLLW at 8:46 PM at NOAA gauge Vac
+ a Key (Marathon) (8723970). Water there has been running about 0.56 ft a
+ bove predictions. Flood level used 2.0 ft MLLW. Check the National Weath
+ er Service water level forecast for Vaca Key (Marathon) before you go: h
+ ttps://water.noaa.gov/gauges/vcaf1 . Map flooding with the Sea Level Ris
+ e app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-VACA-20270218@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270218T205800
+DTEND;TZID=America/New_York:20270218T225800
+SUMMARY:Highest tides of the month near Vaca Key (Marathon) (2% chance of
+  flooding)
+DESCRIPTION:Predicted high tide 0.73 ft MLLW at 9:58 PM at NOAA gauge Vac
+ a Key (Marathon) (8723970). Water there has been running about 0.56 ft a
+ bove predictions. Flood level used 2.0 ft MLLW. Check the National Weath
+ er Service water level forecast for Vaca Key (Marathon) before you go: h
+ ttps://water.noaa.gov/gauges/vcaf1 . Map flooding with the Sea Level Ris
+ e app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-VACA-20270219@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270219T222800
+DTEND;TZID=America/New_York:20270220T002800
+SUMMARY:Highest tides of the month near Vaca Key (Marathon) (1% chance of
+  flooding)
+DESCRIPTION:Predicted high tide 0.71 ft MLLW at 11:28 PM at NOAA gauge Va
+ ca Key (Marathon) (8723970). Water there has been running about 0.56 ft 
+ above predictions. Flood level used 2.0 ft MLLW. Check the National Weat
+ her Service water level forecast for Vaca Key (Marathon) before you go: 
+ https://water.noaa.gov/gauges/vcaf1 . Map flooding with the Sea Level Ri
+ se app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-VACA-20270325@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270325T144500
+DTEND;TZID=America/New_York:20270325T164500
+SUMMARY:Highest tides of the month near Vaca Key (Marathon) (2% chance of
+  flooding)
+DESCRIPTION:Predicted high tide 0.73 ft MLLW at 3:45 PM at NOAA gauge Vac
+ a Key (Marathon) (8723970). Water there has been running about 0.56 ft a
+ bove predictions. Flood level used 2.0 ft MLLW. Check the National Weath
+ er Service water level forecast for Vaca Key (Marathon) before you go: h
+ ttps://water.noaa.gov/gauges/vcaf1 . Map flooding with the Sea Level Ris
+ e app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-VACA-20270326@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270326T152300
+DTEND;TZID=America/New_York:20270326T172300
+SUMMARY:Highest tides of the month near Vaca Key (Marathon) (2% chance of
+  flooding)
+DESCRIPTION:Predicted high tide 0.74 ft MLLW at 4:23 PM at NOAA gauge Vac
+ a Key (Marathon) (8723970). Water there has been running about 0.56 ft a
+ bove predictions. Flood level used 2.0 ft MLLW. Check the National Weath
+ er Service water level forecast for Vaca Key (Marathon) before you go: h
+ ttps://water.noaa.gov/gauges/vcaf1 . Map flooding with the Sea Level Ris
+ e app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-VACA-20270327@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270327T160400
+DTEND;TZID=America/New_York:20270327T180400
+SUMMARY:Highest tides of the month near Vaca Key (Marathon) (1% chance of
+  flooding)
+DESCRIPTION:Predicted high tide 0.72 ft MLLW at 5:04 PM at NOAA gauge Vac
+ a Key (Marathon) (8723970). Water there has been running about 0.56 ft a
+ bove predictions. Flood level used 2.0 ft MLLW. Check the National Weath
+ er Service water level forecast for Vaca Key (Marathon) before you go: h
+ ttps://water.noaa.gov/gauges/vcaf1 . Map flooding with the Sea Level Ris
+ e app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-VACA-20270422@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270422T131900
+DTEND;TZID=America/New_York:20270422T151900
+SUMMARY:Highest tides of the month near Vaca Key (Marathon) (4% chance of
+  flooding)
+DESCRIPTION:Predicted high tide 0.86 ft MLLW at 2:19 PM at NOAA gauge Vac
+ a Key (Marathon) (8723970). Water there has been running about 0.56 ft a
+ bove predictions. Flood level used 2.0 ft MLLW. Check the National Weath
+ er Service water level forecast for Vaca Key (Marathon) before you go: h
+ ttps://water.noaa.gov/gauges/vcaf1 . Map flooding with the Sea Level Ris
+ e app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-VACA-20270423@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270423T140300
+DTEND;TZID=America/New_York:20270423T160300
+SUMMARY:Highest tides of the month near Vaca Key (Marathon) (5% chance of
+  flooding)
+DESCRIPTION:Predicted high tide 0.87 ft MLLW at 3:03 PM at NOAA gauge Vac
+ a Key (Marathon) (8723970). Water there has been running about 0.56 ft a
+ bove predictions. Flood level used 2.0 ft MLLW. Check the National Weath
+ er Service water level forecast for Vaca Key (Marathon) before you go: h
+ ttps://water.noaa.gov/gauges/vcaf1 . Map flooding with the Sea Level Ris
+ e app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-VACA-20270424@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270424T144800
+DTEND;TZID=America/New_York:20270424T164800
+SUMMARY:Highest tides of the month near Vaca Key (Marathon) (4% chance of
+  flooding)
+DESCRIPTION:Predicted high tide 0.86 ft MLLW at 3:48 PM at NOAA gauge Vac
+ a Key (Marathon) (8723970). Water there has been running about 0.56 ft a
+ bove predictions. Flood level used 2.0 ft MLLW. Check the National Weath
+ er Service water level forecast for Vaca Key (Marathon) before you go: h
+ ttps://water.noaa.gov/gauges/vcaf1 . Map flooding with the Sea Level Ris
+ e app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-VACA-20270508@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270508T134500
+DTEND;TZID=America/New_York:20270508T154500
+SUMMARY:Highest tides of the month near Vaca Key (Marathon) (8% chance of
+  flooding)
+DESCRIPTION:Predicted high tide 1.00 ft MLLW at 2:45 PM at NOAA gauge Vac
+ a Key (Marathon) (8723970). Water there has been running about 0.56 ft a
+ bove predictions. Flood level used 2.0 ft MLLW. Check the National Weath
+ er Service water level forecast for Vaca Key (Marathon) before you go: h
+ ttps://water.noaa.gov/gauges/vcaf1 . Map flooding with the Sea Level Ris
+ e app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-VACA-20270509@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270509T143700
+DTEND;TZID=America/New_York:20270509T163700
+SUMMARY:Highest tides of the month near Vaca Key (Marathon) (9% chance of
+  flooding)
+DESCRIPTION:Predicted high tide 1.03 ft MLLW at 3:37 PM at NOAA gauge Vac
+ a Key (Marathon) (8723970). Water there has been running about 0.56 ft a
+ bove predictions. Flood level used 2.0 ft MLLW. Check the National Weath
+ er Service water level forecast for Vaca Key (Marathon) before you go: h
+ ttps://water.noaa.gov/gauges/vcaf1 . Map flooding with the Sea Level Ris
+ e app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-VACA-20270510@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270510T152800
+DTEND;TZID=America/New_York:20270510T172800
+SUMMARY:Highest tides of the month near Vaca Key (Marathon) (9% chance of
+  flooding)
+DESCRIPTION:Predicted high tide 1.03 ft MLLW at 4:28 PM at NOAA gauge Vac
+ a Key (Marathon) (8723970). Water there has been running about 0.56 ft a
+ bove predictions. Flood level used 2.0 ft MLLW. Check the National Weath
+ er Service water level forecast for Vaca Key (Marathon) before you go: h
+ ttps://water.noaa.gov/gauges/vcaf1 . Map flooding with the Sea Level Ris
+ e app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-VACA-20270605@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270605T095800
+DTEND;TZID=America/New_York:20270605T115800
+SUMMARY:Highest tides of the month near Vaca Key (Marathon) (15% chance o
+ f flooding)
+DESCRIPTION:Predicted high tide 1.12 ft MLLW at 10:58 AM at NOAA gauge Va
+ ca Key (Marathon) (8723970). Water there has been running about 0.56 ft 
+ above predictions. Flood level used 2.0 ft MLLW. Check the National Weat
+ her Service water level forecast for Vaca Key (Marathon) before you go: 
+ https://water.noaa.gov/gauges/vcaf1 . Map flooding with the Sea Level Ri
+ se app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-VACA-20270606@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270606T131900
+DTEND;TZID=America/New_York:20270606T151900
+SUMMARY:Highest tides of the month near Vaca Key (Marathon) (16% chance o
+ f flooding)
+DESCRIPTION:Predicted high tide 1.13 ft MLLW at 2:19 PM at NOAA gauge Vac
+ a Key (Marathon) (8723970). Water there has been running about 0.56 ft a
+ bove predictions. Flood level used 2.0 ft MLLW. Check the National Weath
+ er Service water level forecast for Vaca Key (Marathon) before you go: h
+ ttps://water.noaa.gov/gauges/vcaf1 . Map flooding with the Sea Level Ris
+ e app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-VACA-20270607@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270607T142200
+DTEND;TZID=America/New_York:20270607T162200
+SUMMARY:Highest tides of the month near Vaca Key (Marathon) (16% chance o
+ f flooding)
+DESCRIPTION:Predicted high tide 1.13 ft MLLW at 3:22 PM at NOAA gauge Vac
+ a Key (Marathon) (8723970). Water there has been running about 0.56 ft a
+ bove predictions. Flood level used 2.0 ft MLLW. Check the National Weath
+ er Service water level forecast for Vaca Key (Marathon) before you go: h
+ ttps://water.noaa.gov/gauges/vcaf1 . Map flooding with the Sea Level Ris
+ e app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-VACA-20270703@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270703T092800
+DTEND;TZID=America/New_York:20270703T112800
+SUMMARY:Highest tides of the month near Vaca Key (Marathon) (19% chance o
+ f flooding)
+DESCRIPTION:Predicted high tide 1.17 ft MLLW at 10:28 AM at NOAA gauge Va
+ ca Key (Marathon) (8723970). Water there has been running about 0.56 ft 
+ above predictions. Flood level used 2.0 ft MLLW. Check the National Weat
+ her Service water level forecast for Vaca Key (Marathon) before you go: 
+ https://water.noaa.gov/gauges/vcaf1 . Map flooding with the Sea Level Ri
+ se app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-VACA-20270704@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270704T115700
+DTEND;TZID=America/New_York:20270704T135700
+SUMMARY:Highest tides of the month near Vaca Key (Marathon) (22% chance o
+ f flooding)
+DESCRIPTION:Predicted high tide 1.20 ft MLLW at 12:57 PM at NOAA gauge Va
+ ca Key (Marathon) (8723970). Water there has been running about 0.56 ft 
+ above predictions. Flood level used 2.0 ft MLLW. Check the National Weat
+ her Service water level forecast for Vaca Key (Marathon) before you go: 
+ https://water.noaa.gov/gauges/vcaf1 . Map flooding with the Sea Level Ri
+ se app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-VACA-20270705@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270705T131500
+DTEND;TZID=America/New_York:20270705T151500
+SUMMARY:Highest tides of the month near Vaca Key (Marathon) (22% chance o
+ f flooding)
+DESCRIPTION:Predicted high tide 1.20 ft MLLW at 2:15 PM at NOAA gauge Vac
+ a Key (Marathon) (8723970). Water there has been running about 0.56 ft a
+ bove predictions. Flood level used 2.0 ft MLLW. Check the National Weath
+ er Service water level forecast for Vaca Key (Marathon) before you go: h
+ ttps://water.noaa.gov/gauges/vcaf1 . Map flooding with the Sea Level Ris
+ e app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-VACA-20270829@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270829T094500
+DTEND;TZID=America/New_York:20270829T114500
+SUMMARY:Amplified tide near Vaca Key (Marathon) (35% chance of flooding)
+DESCRIPTION:Predicted high tide 1.32 ft MLLW at 10:45 AM at NOAA gauge Va
+ ca Key (Marathon) (8723970). Water there has been running about 0.56 ft 
+ above predictions. Flood level used 2.0 ft MLLW. Check the National Weat
+ her Service water level forecast for Vaca Key (Marathon) before you go: 
+ https://water.noaa.gov/gauges/vcaf1 . Map flooding with the Sea Level Ri
+ se app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-VACA-20270830@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270830T110900
+DTEND;TZID=America/New_York:20270830T130900
+SUMMARY:Amplified tide near Vaca Key (Marathon) (36% chance of flooding)
+DESCRIPTION:Predicted high tide 1.33 ft MLLW at 12:09 PM at NOAA gauge Va
+ ca Key (Marathon) (8723970). Water there has been running about 0.56 ft 
+ above predictions. Flood level used 2.0 ft MLLW. Check the National Weat
+ her Service water level forecast for Vaca Key (Marathon) before you go: 
+ https://water.noaa.gov/gauges/vcaf1 . Map flooding with the Sea Level Ri
+ se app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-VACA-20270831@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270831T125900
+DTEND;TZID=America/New_York:20270831T145900
+SUMMARY:Amplified tide near Vaca Key (Marathon) (36% chance of flooding)
+DESCRIPTION:Predicted high tide 1.32 ft MLLW at 1:59 PM at NOAA gauge Vac
+ a Key (Marathon) (8723970). Water there has been running about 0.56 ft a
+ bove predictions. Flood level used 2.0 ft MLLW. Check the National Weath
+ er Service water level forecast for Vaca Key (Marathon) before you go: h
+ ttps://water.noaa.gov/gauges/vcaf1 . Map flooding with the Sea Level Ris
+ e app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-VACA-20270906@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270906T041500
+DTEND;TZID=America/New_York:20270906T061500
+SUMMARY:Amplified tide near Vaca Key (Marathon) (35% chance of flooding)
+DESCRIPTION:Predicted high tide 1.31 ft MLLW at 5:15 AM at NOAA gauge Vac
+ a Key (Marathon) (8723970). Water there has been running about 0.56 ft a
+ bove predictions. Flood level used 2.0 ft MLLW. Check the National Weath
+ er Service water level forecast for Vaca Key (Marathon) before you go: h
+ ttps://water.noaa.gov/gauges/vcaf1 . Map flooding with the Sea Level Ris
+ e app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-VACA-20270920@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270920T031900
+DTEND;TZID=America/New_York:20270920T051900
+SUMMARY:Amplified tide near Vaca Key (Marathon) (35% chance of flooding)
+DESCRIPTION:Predicted high tide 1.32 ft MLLW at 4:19 AM at NOAA gauge Vac
+ a Key (Marathon) (8723970). Water there has been running about 0.56 ft a
+ bove predictions. Flood level used 2.0 ft MLLW. Check the National Weath
+ er Service water level forecast for Vaca Key (Marathon) before you go: h
+ ttps://water.noaa.gov/gauges/vcaf1 . Map flooding with the Sea Level Ris
+ e app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-VACA-20270921@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270921T035600
+DTEND;TZID=America/New_York:20270921T055600
+SUMMARY:Amplified tide near Vaca Key (Marathon) (39% chance of flooding)
+DESCRIPTION:Predicted high tide 1.34 ft MLLW at 4:56 AM at NOAA gauge Vac
+ a Key (Marathon) (8723970). Water there has been running about 0.56 ft a
+ bove predictions. Flood level used 2.0 ft MLLW. Check the National Weath
+ er Service water level forecast for Vaca Key (Marathon) before you go: h
+ ttps://water.noaa.gov/gauges/vcaf1 . Map flooding with the Sea Level Ris
+ e app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-VACA-20270922@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270922T043600
+DTEND;TZID=America/New_York:20270922T063600
+SUMMARY:Amplified tide near Vaca Key (Marathon) (43% chance of flooding)
+DESCRIPTION:Predicted high tide 1.36 ft MLLW at 5:36 AM at NOAA gauge Vac
+ a Key (Marathon) (8723970). Water there has been running about 0.56 ft a
+ bove predictions. Flood level used 2.0 ft MLLW. Check the National Weath
+ er Service water level forecast for Vaca Key (Marathon) before you go: h
+ ttps://water.noaa.gov/gauges/vcaf1 . Map flooding with the Sea Level Ris
+ e app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-VACA-20270923@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270923T052100
+DTEND;TZID=America/New_York:20270923T072100
+SUMMARY:Amplified tide near Vaca Key (Marathon) (45% chance of flooding)
+DESCRIPTION:Predicted high tide 1.38 ft MLLW at 6:21 AM at NOAA gauge Vac
+ a Key (Marathon) (8723970). Water there has been running about 0.56 ft a
+ bove predictions. Flood level used 2.0 ft MLLW. Check the National Weath
+ er Service water level forecast for Vaca Key (Marathon) before you go: h
+ ttps://water.noaa.gov/gauges/vcaf1 . Map flooding with the Sea Level Ris
+ e app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-VACA-20270924@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270924T061400
+DTEND;TZID=America/New_York:20270924T081400
+SUMMARY:Amplified tide near Vaca Key (Marathon) (45% chance of flooding)
+DESCRIPTION:Predicted high tide 1.38 ft MLLW at 7:14 AM at NOAA gauge Vac
+ a Key (Marathon) (8723970). Water there has been running about 0.56 ft a
+ bove predictions. Flood level used 2.0 ft MLLW. Check the National Weath
+ er Service water level forecast for Vaca Key (Marathon) before you go: h
+ ttps://water.noaa.gov/gauges/vcaf1 . Map flooding with the Sea Level Ris
+ e app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-VACA-20270925@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270925T071800
+DTEND;TZID=America/New_York:20270925T091800
+SUMMARY:Amplified tide near Vaca Key (Marathon) (44% chance of flooding)
+DESCRIPTION:Predicted high tide 1.37 ft MLLW at 8:18 AM at NOAA gauge Vac
+ a Key (Marathon) (8723970). Water there has been running about 0.56 ft a
+ bove predictions. Flood level used 2.0 ft MLLW. Check the National Weath
+ er Service water level forecast for Vaca Key (Marathon) before you go: h
+ ttps://water.noaa.gov/gauges/vcaf1 . Map flooding with the Sea Level Ris
+ e app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-VACA-20270926@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270926T083200
+DTEND;TZID=America/New_York:20270926T103200
+SUMMARY:Amplified tide near Vaca Key (Marathon) (41% chance of flooding)
+DESCRIPTION:Predicted high tide 1.36 ft MLLW at 9:32 AM at NOAA gauge Vac
+ a Key (Marathon) (8723970). Water there has been running about 0.56 ft a
+ bove predictions. Flood level used 2.0 ft MLLW. Check the National Weath
+ er Service water level forecast for Vaca Key (Marathon) before you go: h
+ ttps://water.noaa.gov/gauges/vcaf1 . Map flooding with the Sea Level Ris
+ e app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-VACA-20270927@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270927T100600
+DTEND;TZID=America/New_York:20270927T120600
+SUMMARY:Amplified tide near Vaca Key (Marathon) (38% chance of flooding)
+DESCRIPTION:Predicted high tide 1.34 ft MLLW at 11:06 AM at NOAA gauge Va
+ ca Key (Marathon) (8723970). Water there has been running about 0.56 ft 
+ above predictions. Flood level used 2.0 ft MLLW. Check the National Weat
+ her Service water level forecast for Vaca Key (Marathon) before you go: 
+ https://water.noaa.gov/gauges/vcaf1 . Map flooding with the Sea Level Ri
+ se app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-VACA-20270928@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270928T124500
+DTEND;TZID=America/New_York:20270928T144500
+SUMMARY:Amplified tide near Vaca Key (Marathon) (42% chance of flooding)
+DESCRIPTION:Predicted high tide 1.36 ft MLLW at 1:45 PM at NOAA gauge Vac
+ a Key (Marathon) (8723970). Water there has been running about 0.56 ft a
+ bove predictions. Flood level used 2.0 ft MLLW. Check the National Weath
+ er Service water level forecast for Vaca Key (Marathon) before you go: h
+ ttps://water.noaa.gov/gauges/vcaf1 . Map flooding with the Sea Level Ris
+ e app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-VACA-20270929@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270929T135300
+DTEND;TZID=America/New_York:20270929T155300
+SUMMARY:Amplified tide near Vaca Key (Marathon) (43% chance of flooding)
+DESCRIPTION:Predicted high tide 1.37 ft MLLW at 2:53 PM at NOAA gauge Vac
+ a Key (Marathon) (8723970). Water there has been running about 0.56 ft a
+ bove predictions. Flood level used 2.0 ft MLLW. Check the National Weath
+ er Service water level forecast for Vaca Key (Marathon) before you go: h
+ ttps://water.noaa.gov/gauges/vcaf1 . Map flooding with the Sea Level Ris
+ e app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-VACA-20270930@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270930T145100
+DTEND;TZID=America/New_York:20270930T165100
+SUMMARY:Amplified tide near Vaca Key (Marathon) (37% chance of flooding)
+DESCRIPTION:Predicted high tide 1.33 ft MLLW at 3:51 PM at NOAA gauge Vac
+ a Key (Marathon) (8723970). Water there has been running about 0.56 ft a
+ bove predictions. Flood level used 2.0 ft MLLW. Check the National Weath
+ er Service water level forecast for Vaca Key (Marathon) before you go: h
+ ttps://water.noaa.gov/gauges/vcaf1 . Map flooding with the Sea Level Ris
+ e app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-VACA-20271001@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271001T154600
+DTEND;TZID=America/New_York:20271001T174600
+SUMMARY:Amplified tide near Vaca Key (Marathon) (37% chance of flooding)
+DESCRIPTION:Predicted high tide 1.26 ft MLLW at 4:46 PM at NOAA gauge Vac
+ a Key (Marathon) (8723970). Water there has been running about 0.56 ft a
+ bove predictions. Flood level used 2.0 ft MLLW. Check the National Weath
+ er Service water level forecast for Vaca Key (Marathon) before you go: h
+ ttps://water.noaa.gov/gauges/vcaf1 . Map flooding with the Sea Level Ris
+ e app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-VACA-20271002@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271002T013300
+DTEND;TZID=America/New_York:20271002T033300
+SUMMARY:King tide near Vaca Key (Marathon) (52% chance of flooding)
+DESCRIPTION:Predicted high tide 1.42 ft MLLW at 2:33 AM at NOAA gauge Vac
+ a Key (Marathon) (8723970). Water there has been running about 0.56 ft a
+ bove predictions. Flood level used 2.0 ft MLLW. Check the National Weath
+ er Service water level forecast for Vaca Key (Marathon) before you go: h
+ ttps://water.noaa.gov/gauges/vcaf1 . Map flooding with the Sea Level Ris
+ e app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-VACA-20271003@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271003T021200
+DTEND;TZID=America/New_York:20271003T041200
+SUMMARY:King tide near Vaca Key (Marathon) (61% chance of flooding)
+DESCRIPTION:Predicted high tide 1.47 ft MLLW at 3:12 AM at NOAA gauge Vac
+ a Key (Marathon) (8723970). Water there has been running about 0.56 ft a
+ bove predictions. Flood level used 2.0 ft MLLW. Check the National Weath
+ er Service water level forecast for Vaca Key (Marathon) before you go: h
+ ttps://water.noaa.gov/gauges/vcaf1 . Map flooding with the Sea Level Ris
+ e app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-VACA-20271004@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271004T025500
+DTEND;TZID=America/New_York:20271004T045500
+SUMMARY:King tide near Vaca Key (Marathon) (63% chance of flooding)
+DESCRIPTION:Predicted high tide 1.48 ft MLLW at 3:55 AM at NOAA gauge Vac
+ a Key (Marathon) (8723970). Water there has been running about 0.56 ft a
+ bove predictions. Flood level used 2.0 ft MLLW. Check the National Weath
+ er Service water level forecast for Vaca Key (Marathon) before you go: h
+ ttps://water.noaa.gov/gauges/vcaf1 . Map flooding with the Sea Level Ris
+ e app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-VACA-20271005@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271005T034000
+DTEND;TZID=America/New_York:20271005T054000
+SUMMARY:King tide near Vaca Key (Marathon) (58% chance of flooding)
+DESCRIPTION:Predicted high tide 1.46 ft MLLW at 4:40 AM at NOAA gauge Vac
+ a Key (Marathon) (8723970). Water there has been running about 0.56 ft a
+ bove predictions. Flood level used 2.0 ft MLLW. Check the National Weath
+ er Service water level forecast for Vaca Key (Marathon) before you go: h
+ ttps://water.noaa.gov/gauges/vcaf1 . Map flooding with the Sea Level Ris
+ e app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-VACA-20271006@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271006T042700
+DTEND;TZID=America/New_York:20271006T062700
+SUMMARY:King tide near Vaca Key (Marathon) (49% chance of flooding)
+DESCRIPTION:Predicted high tide 1.40 ft MLLW at 5:27 AM at NOAA gauge Vac
+ a Key (Marathon) (8723970). Water there has been running about 0.56 ft a
+ bove predictions. Flood level used 2.0 ft MLLW. Check the National Weath
+ er Service water level forecast for Vaca Key (Marathon) before you go: h
+ ttps://water.noaa.gov/gauges/vcaf1 . Map flooding with the Sea Level Ris
+ e app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-VACA-20271007@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271007T051600
+DTEND;TZID=America/New_York:20271007T071600
+SUMMARY:Amplified tide near Vaca Key (Marathon) (37% chance of flooding)
+DESCRIPTION:Predicted high tide 1.33 ft MLLW at 6:16 AM at NOAA gauge Vac
+ a Key (Marathon) (8723970). Water there has been running about 0.56 ft a
+ bove predictions. Flood level used 2.0 ft MLLW. Check the National Weath
+ er Service water level forecast for Vaca Key (Marathon) before you go: h
+ ttps://water.noaa.gov/gauges/vcaf1 . Map flooding with the Sea Level Ris
+ e app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-VACA-20271016@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271016T155800
+DTEND;TZID=America/New_York:20271016T175800
+SUMMARY:Amplified tide near Vaca Key (Marathon) (41% chance of flooding)
+DESCRIPTION:Predicted high tide 1.21 ft MLLW at 4:58 PM at NOAA gauge Vac
+ a Key (Marathon) (8723970). Water there has been running about 0.56 ft a
+ bove predictions. Flood level used 2.0 ft MLLW. Check the National Weath
+ er Service water level forecast for Vaca Key (Marathon) before you go: h
+ ttps://water.noaa.gov/gauges/vcaf1 . Map flooding with the Sea Level Ris
+ e app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-VACA-20271017@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271017T011200
+DTEND;TZID=America/New_York:20271017T031200
+SUMMARY:King tide near Vaca Key (Marathon) (49% chance of flooding)
+DESCRIPTION:Predicted high tide 1.40 ft MLLW at 2:12 AM at NOAA gauge Vac
+ a Key (Marathon) (8723970). Water there has been running about 0.56 ft a
+ bove predictions. Flood level used 2.0 ft MLLW. Check the National Weath
+ er Service water level forecast for Vaca Key (Marathon) before you go: h
+ ttps://water.noaa.gov/gauges/vcaf1 . Map flooding with the Sea Level Ris
+ e app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-VACA-20271018@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271018T015400
+DTEND;TZID=America/New_York:20271018T035400
+SUMMARY:King tide near Vaca Key (Marathon) (56% chance of flooding)
+DESCRIPTION:Predicted high tide 1.44 ft MLLW at 2:54 AM at NOAA gauge Vac
+ a Key (Marathon) (8723970). Water there has been running about 0.56 ft a
+ bove predictions. Flood level used 2.0 ft MLLW. Check the National Weath
+ er Service water level forecast for Vaca Key (Marathon) before you go: h
+ ttps://water.noaa.gov/gauges/vcaf1 . Map flooding with the Sea Level Ris
+ e app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-VACA-20271019@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271019T023800
+DTEND;TZID=America/New_York:20271019T043800
+SUMMARY:King tide near Vaca Key (Marathon) (62% chance of flooding)
+DESCRIPTION:Predicted high tide 1.48 ft MLLW at 3:38 AM at NOAA gauge Vac
+ a Key (Marathon) (8723970). Water there has been running about 0.56 ft a
+ bove predictions. Flood level used 2.0 ft MLLW. Check the National Weath
+ er Service water level forecast for Vaca Key (Marathon) before you go: h
+ ttps://water.noaa.gov/gauges/vcaf1 . Map flooding with the Sea Level Ris
+ e app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-VACA-20271020@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271020T032200
+DTEND;TZID=America/New_York:20271020T052200
+SUMMARY:King tide near Vaca Key (Marathon) (65% chance of flooding)
+DESCRIPTION:Predicted high tide 1.50 ft MLLW at 4:22 AM at NOAA gauge Vac
+ a Key (Marathon) (8723970). Water there has been running about 0.56 ft a
+ bove predictions. Flood level used 2.0 ft MLLW. Check the National Weath
+ er Service water level forecast for Vaca Key (Marathon) before you go: h
+ ttps://water.noaa.gov/gauges/vcaf1 . Map flooding with the Sea Level Ris
+ e app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-VACA-20271021@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271021T040900
+DTEND;TZID=America/New_York:20271021T060900
+SUMMARY:King tide near Vaca Key (Marathon) (64% chance of flooding)
+DESCRIPTION:Predicted high tide 1.49 ft MLLW at 5:09 AM at NOAA gauge Vac
+ a Key (Marathon) (8723970). Water there has been running about 0.56 ft a
+ bove predictions. Flood level used 2.0 ft MLLW. Check the National Weath
+ er Service water level forecast for Vaca Key (Marathon) before you go: h
+ ttps://water.noaa.gov/gauges/vcaf1 . Map flooding with the Sea Level Ris
+ e app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-VACA-20271022@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271022T050100
+DTEND;TZID=America/New_York:20271022T070100
+SUMMARY:King tide near Vaca Key (Marathon) (59% chance of flooding)
+DESCRIPTION:Predicted high tide 1.46 ft MLLW at 6:01 AM at NOAA gauge Vac
+ a Key (Marathon) (8723970). Water there has been running about 0.56 ft a
+ bove predictions. Flood level used 2.0 ft MLLW. Check the National Weath
+ er Service water level forecast for Vaca Key (Marathon) before you go: h
+ ttps://water.noaa.gov/gauges/vcaf1 . Map flooding with the Sea Level Ris
+ e app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-VACA-20271023@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271023T060100
+DTEND;TZID=America/New_York:20271023T080100
+SUMMARY:King tide near Vaca Key (Marathon) (49% chance of flooding)
+DESCRIPTION:Predicted high tide 1.40 ft MLLW at 7:01 AM at NOAA gauge Vac
+ a Key (Marathon) (8723970). Water there has been running about 0.56 ft a
+ bove predictions. Flood level used 2.0 ft MLLW. Check the National Weath
+ er Service water level forecast for Vaca Key (Marathon) before you go: h
+ ttps://water.noaa.gov/gauges/vcaf1 . Map flooding with the Sea Level Ris
+ e app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-VACA-20271024@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271024T071100
+DTEND;TZID=America/New_York:20271024T091100
+SUMMARY:Amplified tide near Vaca Key (Marathon) (35% chance of flooding)
+DESCRIPTION:Predicted high tide 1.32 ft MLLW at 8:11 AM at NOAA gauge Vac
+ a Key (Marathon) (8723970). Water there has been running about 0.56 ft a
+ bove predictions. Flood level used 2.0 ft MLLW. Check the National Weath
+ er Service water level forecast for Vaca Key (Marathon) before you go: h
+ ttps://water.noaa.gov/gauges/vcaf1 . Map flooding with the Sea Level Ris
+ e app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-VACA-20271027@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271027T130600
+DTEND;TZID=America/New_York:20271027T150600
+SUMMARY:Amplified tide near Vaca Key (Marathon) (34% chance of flooding)
+DESCRIPTION:Predicted high tide 1.27 ft MLLW at 2:06 PM at NOAA gauge Vac
+ a Key (Marathon) (8723970). Water there has been running about 0.56 ft a
+ bove predictions. Flood level used 2.0 ft MLLW. Check the National Weath
+ er Service water level forecast for Vaca Key (Marathon) before you go: h
+ ttps://water.noaa.gov/gauges/vcaf1 . Map flooding with the Sea Level Ris
+ e app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-VACA-20271029@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271028T231300
+DTEND;TZID=America/New_York:20271029T011300
+SUMMARY:King tide near Vaca Key (Marathon) (50% chance of flooding)
+DESCRIPTION:Predicted high tide 1.41 ft MLLW at 12:13 AM at NOAA gauge Va
+ ca Key (Marathon) (8723970). Water there has been running about 0.56 ft 
+ above predictions. Flood level used 2.0 ft MLLW. Check the National Weat
+ her Service water level forecast for Vaca Key (Marathon) before you go: 
+ https://water.noaa.gov/gauges/vcaf1 . Map flooding with the Sea Level Ri
+ se app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-VACA-20271030@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271029T235200
+DTEND;TZID=America/New_York:20271030T015200
+SUMMARY:King tide near Vaca Key (Marathon) (61% chance of flooding)
+DESCRIPTION:Predicted high tide 1.47 ft MLLW at 12:52 AM at NOAA gauge Va
+ ca Key (Marathon) (8723970). Water there has been running about 0.56 ft 
+ above predictions. Flood level used 2.0 ft MLLW. Check the National Weat
+ her Service water level forecast for Vaca Key (Marathon) before you go: 
+ https://water.noaa.gov/gauges/vcaf1 . Map flooding with the Sea Level Ri
+ se app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-VACA-20271031@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271031T004000
+DTEND;TZID=America/New_York:20271031T024000
+SUMMARY:King tide near Vaca Key (Marathon) (65% chance of flooding)
+DESCRIPTION:Predicted high tide 1.50 ft MLLW at 1:40 AM at NOAA gauge Vac
+ a Key (Marathon) (8723970). Water there has been running about 0.56 ft a
+ bove predictions. Flood level used 2.0 ft MLLW. Check the National Weath
+ er Service water level forecast for Vaca Key (Marathon) before you go: h
+ ttps://water.noaa.gov/gauges/vcaf1 . Map flooding with the Sea Level Ris
+ e app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-VACA-20271101@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271101T013100
+DTEND;TZID=America/New_York:20271101T033100
+SUMMARY:King tide near Vaca Key (Marathon) (65% chance of flooding)
+DESCRIPTION:Predicted high tide 1.50 ft MLLW at 2:31 AM at NOAA gauge Vac
+ a Key (Marathon) (8723970). Water there has been running about 0.56 ft a
+ bove predictions. Flood level used 2.0 ft MLLW. Check the National Weath
+ er Service water level forecast for Vaca Key (Marathon) before you go: h
+ ttps://water.noaa.gov/gauges/vcaf1 . Map flooding with the Sea Level Ris
+ e app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-VACA-20271102@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271102T022100
+DTEND;TZID=America/New_York:20271102T042100
+SUMMARY:King tide near Vaca Key (Marathon) (61% chance of flooding)
+DESCRIPTION:Predicted high tide 1.47 ft MLLW at 3:21 AM at NOAA gauge Vac
+ a Key (Marathon) (8723970). Water there has been running about 0.56 ft a
+ bove predictions. Flood level used 2.0 ft MLLW. Check the National Weath
+ er Service water level forecast for Vaca Key (Marathon) before you go: h
+ ttps://water.noaa.gov/gauges/vcaf1 . Map flooding with the Sea Level Ris
+ e app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-VACA-20271103@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271103T031000
+DTEND;TZID=America/New_York:20271103T051000
+SUMMARY:King tide near Vaca Key (Marathon) (53% chance of flooding)
+DESCRIPTION:Predicted high tide 1.42 ft MLLW at 4:10 AM at NOAA gauge Vac
+ a Key (Marathon) (8723970). Water there has been running about 0.56 ft a
+ bove predictions. Flood level used 2.0 ft MLLW. Check the National Weath
+ er Service water level forecast for Vaca Key (Marathon) before you go: h
+ ttps://water.noaa.gov/gauges/vcaf1 . Map flooding with the Sea Level Ris
+ e app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-VACA-20271104@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271104T035900
+DTEND;TZID=America/New_York:20271104T055900
+SUMMARY:Amplified tide near Vaca Key (Marathon) (42% chance of flooding)
+DESCRIPTION:Predicted high tide 1.36 ft MLLW at 4:59 AM at NOAA gauge Vac
+ a Key (Marathon) (8723970). Water there has been running about 0.56 ft a
+ bove predictions. Flood level used 2.0 ft MLLW. Check the National Weath
+ er Service water level forecast for Vaca Key (Marathon) before you go: h
+ ttps://water.noaa.gov/gauges/vcaf1 . Map flooding with the Sea Level Ris
+ e app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-VACA-20271112@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271112T215300
+DTEND;TZID=America/New_York:20271112T235300
+SUMMARY:Amplified tide near Vaca Key (Marathon) (35% chance of flooding)
+DESCRIPTION:Predicted high tide 1.32 ft MLLW at 10:53 PM at NOAA gauge Va
+ ca Key (Marathon) (8723970). Water there has been running about 0.56 ft 
+ above predictions. Flood level used 2.0 ft MLLW. Check the National Weat
+ her Service water level forecast for Vaca Key (Marathon) before you go: 
+ https://water.noaa.gov/gauges/vcaf1 . Map flooding with the Sea Level Ri
+ se app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-VACA-20271113@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271113T222600
+DTEND;TZID=America/New_York:20271114T002600
+SUMMARY:Amplified tide near Vaca Key (Marathon) (43% chance of flooding)
+DESCRIPTION:Predicted high tide 1.37 ft MLLW at 11:26 PM at NOAA gauge Va
+ ca Key (Marathon) (8723970). Water there has been running about 0.56 ft 
+ above predictions. Flood level used 2.0 ft MLLW. Check the National Weat
+ her Service water level forecast for Vaca Key (Marathon) before you go: 
+ https://water.noaa.gov/gauges/vcaf1 . Map flooding with the Sea Level Ri
+ se app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-VACA-20271114@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271114T204700
+DTEND;TZID=America/New_York:20271114T224700
+SUMMARY:King tide near Vaca Key (Marathon) (55% chance of flooding)
+DESCRIPTION:Predicted high tide 1.43 ft MLLW at 9:47 PM at NOAA gauge Vac
+ a Key (Marathon) (8723970). Water there has been running about 0.56 ft a
+ bove predictions. Flood level used 2.0 ft MLLW. Check the National Weath
+ er Service water level forecast for Vaca Key (Marathon) before you go: h
+ ttps://water.noaa.gov/gauges/vcaf1 . Map flooding with the Sea Level Ris
+ e app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-VACA-20271116@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271116T000600
+DTEND;TZID=America/New_York:20271116T020600
+SUMMARY:King tide near Vaca Key (Marathon) (55% chance of flooding)
+DESCRIPTION:Predicted high tide 1.44 ft MLLW at 1:06 AM at NOAA gauge Vac
+ a Key (Marathon) (8723970). Water there has been running about 0.56 ft a
+ bove predictions. Flood level used 2.0 ft MLLW. Check the National Weath
+ er Service water level forecast for Vaca Key (Marathon) before you go: h
+ ttps://water.noaa.gov/gauges/vcaf1 . Map flooding with the Sea Level Ris
+ e app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-VACA-20271117@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271117T010600
+DTEND;TZID=America/New_York:20271117T030600
+SUMMARY:King tide near Vaca Key (Marathon) (58% chance of flooding)
+DESCRIPTION:Predicted high tide 1.46 ft MLLW at 2:06 AM at NOAA gauge Vac
+ a Key (Marathon) (8723970). Water there has been running about 0.56 ft a
+ bove predictions. Flood level used 2.0 ft MLLW. Check the National Weath
+ er Service water level forecast for Vaca Key (Marathon) before you go: h
+ ttps://water.noaa.gov/gauges/vcaf1 . Map flooding with the Sea Level Ris
+ e app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-VACA-20271118@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271118T020200
+DTEND;TZID=America/New_York:20271118T040200
+SUMMARY:King tide near Vaca Key (Marathon) (57% chance of flooding)
+DESCRIPTION:Predicted high tide 1.45 ft MLLW at 3:02 AM at NOAA gauge Vac
+ a Key (Marathon) (8723970). Water there has been running about 0.56 ft a
+ bove predictions. Flood level used 2.0 ft MLLW. Check the National Weath
+ er Service water level forecast for Vaca Key (Marathon) before you go: h
+ ttps://water.noaa.gov/gauges/vcaf1 . Map flooding with the Sea Level Ris
+ e app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-VACA-20271119@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271119T025700
+DTEND;TZID=America/New_York:20271119T045700
+SUMMARY:King tide near Vaca Key (Marathon) (49% chance of flooding)
+DESCRIPTION:Predicted high tide 1.40 ft MLLW at 3:57 AM at NOAA gauge Vac
+ a Key (Marathon) (8723970). Water there has been running about 0.56 ft a
+ bove predictions. Flood level used 2.0 ft MLLW. Check the National Weath
+ er Service water level forecast for Vaca Key (Marathon) before you go: h
+ ttps://water.noaa.gov/gauges/vcaf1 . Map flooding with the Sea Level Ris
+ e app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-VACA-20271120@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271120T035300
+DTEND;TZID=America/New_York:20271120T055300
+SUMMARY:Amplified tide near Vaca Key (Marathon) (35% chance of flooding)
+DESCRIPTION:Predicted high tide 1.31 ft MLLW at 4:53 AM at NOAA gauge Vac
+ a Key (Marathon) (8723970). Water there has been running about 0.56 ft a
+ bove predictions. Flood level used 2.0 ft MLLW. Check the National Weath
+ er Service water level forecast for Vaca Key (Marathon) before you go: h
+ ttps://water.noaa.gov/gauges/vcaf1 . Map flooding with the Sea Level Ris
+ e app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-VACA-20271126@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271126T212700
+DTEND;TZID=America/New_York:20271126T232700
+SUMMARY:Amplified tide near Vaca Key (Marathon) (37% chance of flooding)
+DESCRIPTION:Predicted high tide 1.33 ft MLLW at 10:27 PM at NOAA gauge Va
+ ca Key (Marathon) (8723970). Water there has been running about 0.56 ft 
+ above predictions. Flood level used 2.0 ft MLLW. Check the National Weat
+ her Service water level forecast for Vaca Key (Marathon) before you go: 
+ https://water.noaa.gov/gauges/vcaf1 . Map flooding with the Sea Level Ri
+ se app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-VACA-20271127@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271127T221200
+DTEND;TZID=America/New_York:20271128T001200
+SUMMARY:Amplified tide near Vaca Key (Marathon) (39% chance of flooding)
+DESCRIPTION:Predicted high tide 1.34 ft MLLW at 11:12 PM at NOAA gauge Va
+ ca Key (Marathon) (8723970). Water there has been running about 0.56 ft 
+ above predictions. Flood level used 2.0 ft MLLW. Check the National Weat
+ her Service water level forecast for Vaca Key (Marathon) before you go: 
+ https://water.noaa.gov/gauges/vcaf1 . Map flooding with the Sea Level Ri
+ se app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-VACA-20271129@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271128T230400
+DTEND;TZID=America/New_York:20271129T010400
+SUMMARY:Amplified tide near Vaca Key (Marathon) (36% chance of flooding)
+DESCRIPTION:Predicted high tide 1.33 ft MLLW at 12:04 AM at NOAA gauge Va
+ ca Key (Marathon) (8723970). Water there has been running about 0.56 ft 
+ above predictions. Flood level used 2.0 ft MLLW. Check the National Weat
+ her Service water level forecast for Vaca Key (Marathon) before you go: 
+ https://water.noaa.gov/gauges/vcaf1 . Map flooding with the Sea Level Ri
+ se app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-VACA-20271215@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271214T234200
+DTEND;TZID=America/New_York:20271215T014200
+SUMMARY:Highest tides of the month near Vaca Key (Marathon) (28% chance o
+ f flooding)
+DESCRIPTION:Predicted high tide 1.25 ft MLLW at 12:42 AM at NOAA gauge Va
+ ca Key (Marathon) (8723970). Water there has been running about 0.56 ft 
+ above predictions. Flood level used 2.0 ft MLLW. Check the National Weat
+ her Service water level forecast for Vaca Key (Marathon) before you go: 
+ https://water.noaa.gov/gauges/vcaf1 . Map flooding with the Sea Level Ri
+ se app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-VACA-20271216@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271216T005600
+DTEND;TZID=America/New_York:20271216T025600
+SUMMARY:Highest tides of the month near Vaca Key (Marathon) (27% chance o
+ f flooding)
+DESCRIPTION:Predicted high tide 1.25 ft MLLW at 1:56 AM at NOAA gauge Vac
+ a Key (Marathon) (8723970). Water there has been running about 0.56 ft a
+ bove predictions. Flood level used 2.0 ft MLLW. Check the National Weath
+ er Service water level forecast for Vaca Key (Marathon) before you go: h
+ ttps://water.noaa.gov/gauges/vcaf1 . Map flooding with the Sea Level Ris
+ e app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-VACA-20271217@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271217T015800
+DTEND;TZID=America/New_York:20271217T035800
+SUMMARY:Highest tides of the month near Vaca Key (Marathon) (22% chance o
+ f flooding)
+DESCRIPTION:Predicted high tide 1.20 ft MLLW at 2:58 AM at NOAA gauge Vac
+ a Key (Marathon) (8723970). Water there has been running about 0.56 ft a
+ bove predictions. Flood level used 2.0 ft MLLW. Check the National Weath
+ er Service water level forecast for Vaca Key (Marathon) before you go: h
+ ttps://water.noaa.gov/gauges/vcaf1 . Map flooding with the Sea Level Ris
+ e app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

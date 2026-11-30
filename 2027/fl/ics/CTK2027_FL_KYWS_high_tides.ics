@@ -1,0 +1,964 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//VIMS CCRM//Florida Tidal Flooding Calendar 2027//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:2027 high tides (FL) - Key West
+X-WR-TIMEZONE:America/New_York
+REFRESH-INTERVAL;VALUE=DURATION:P7D
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:ctk2027-fl-KYWS-20270121@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270121T195100
+DTEND;TZID=America/New_York:20270121T215100
+SUMMARY:Highest tides of the month near Key West (10% chance of flooding)
+DESCRIPTION:Predicted high tide 1.95 ft MLLW at 8:51 PM at NOAA gauge Key
+  West (8724580). Water there has been running about 0.49 ft above predic
+ tions. Flood level used 2.8 ft MLLW. Check the National Weather Service 
+ water level forecast for Key West before you go: https://water.noaa.gov/
+ gauges/kywf1 . Map flooding with the Sea Level Rise app for Catch the Ki
+ ng: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-KYWS-20270122@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270122T204600
+DTEND;TZID=America/New_York:20270122T224600
+SUMMARY:Highest tides of the month near Key West (11% chance of flooding)
+DESCRIPTION:Predicted high tide 1.98 ft MLLW at 9:46 PM at NOAA gauge Key
+  West (8724580). Water there has been running about 0.49 ft above predic
+ tions. Flood level used 2.8 ft MLLW. Check the National Weather Service 
+ water level forecast for Key West before you go: https://water.noaa.gov/
+ gauges/kywf1 . Map flooding with the Sea Level Rise app for Catch the Ki
+ ng: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-KYWS-20270123@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270123T213800
+DTEND;TZID=America/New_York:20270123T233800
+SUMMARY:Highest tides of the month near Key West (7% chance of flooding)
+DESCRIPTION:Predicted high tide 1.91 ft MLLW at 10:38 PM at NOAA gauge Ke
+ y West (8724580). Water there has been running about 0.49 ft above predi
+ ctions. Flood level used 2.8 ft MLLW. Check the National Weather Service
+  water level forecast for Key West before you go: https://water.noaa.gov
+ /gauges/kywf1 . Map flooding with the Sea Level Rise app for Catch the K
+ ing: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-KYWS-20270218@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270218T185200
+DTEND;TZID=America/New_York:20270218T205200
+SUMMARY:Highest tides of the month near Key West (3% chance of flooding)
+DESCRIPTION:Predicted high tide 1.76 ft MLLW at 7:52 PM at NOAA gauge Key
+  West (8724580). Water there has been running about 0.49 ft above predic
+ tions. Flood level used 2.8 ft MLLW. Check the National Weather Service 
+ water level forecast for Key West before you go: https://water.noaa.gov/
+ gauges/kywf1 . Map flooding with the Sea Level Rise app for Catch the Ki
+ ng: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-KYWS-20270219@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270219T194900
+DTEND;TZID=America/New_York:20270219T214900
+SUMMARY:Highest tides of the month near Key West (5% chance of flooding)
+DESCRIPTION:Predicted high tide 1.82 ft MLLW at 8:49 PM at NOAA gauge Key
+  West (8724580). Water there has been running about 0.49 ft above predic
+ tions. Flood level used 2.8 ft MLLW. Check the National Weather Service 
+ water level forecast for Key West before you go: https://water.noaa.gov/
+ gauges/kywf1 . Map flooding with the Sea Level Rise app for Catch the Ki
+ ng: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-KYWS-20270220@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270220T204200
+DTEND;TZID=America/New_York:20270220T224200
+SUMMARY:Highest tides of the month near Key West (4% chance of flooding)
+DESCRIPTION:Predicted high tide 1.81 ft MLLW at 9:42 PM at NOAA gauge Key
+  West (8724580). Water there has been running about 0.49 ft above predic
+ tions. Flood level used 2.8 ft MLLW. Check the National Weather Service 
+ water level forecast for Key West before you go: https://water.noaa.gov/
+ gauges/kywf1 . Map flooding with the Sea Level Rise app for Catch the Ki
+ ng: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-KYWS-20270323@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270323T101000
+DTEND;TZID=America/New_York:20270323T121000
+SUMMARY:Highest tides of the month near Key West (2% chance of flooding)
+DESCRIPTION:Predicted high tide 1.73 ft MLLW at 11:10 AM at NOAA gauge Ke
+ y West (8724580). Water there has been running about 0.49 ft above predi
+ ctions. Flood level used 2.8 ft MLLW. Check the National Weather Service
+  water level forecast for Key West before you go: https://water.noaa.gov
+ /gauges/kywf1 . Map flooding with the Sea Level Rise app for Catch the K
+ ing: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-KYWS-20270324@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270324T104300
+DTEND;TZID=America/New_York:20270324T124300
+SUMMARY:Highest tides of the month near Key West (3% chance of flooding)
+DESCRIPTION:Predicted high tide 1.77 ft MLLW at 11:43 AM at NOAA gauge Ke
+ y West (8724580). Water there has been running about 0.49 ft above predi
+ ctions. Flood level used 2.8 ft MLLW. Check the National Weather Service
+  water level forecast for Key West before you go: https://water.noaa.gov
+ /gauges/kywf1 . Map flooding with the Sea Level Rise app for Catch the K
+ ing: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-KYWS-20270325@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270325T111700
+DTEND;TZID=America/New_York:20270325T131700
+SUMMARY:Highest tides of the month near Key West (3% chance of flooding)
+DESCRIPTION:Predicted high tide 1.75 ft MLLW at 12:17 PM at NOAA gauge Ke
+ y West (8724580). Water there has been running about 0.49 ft above predi
+ ctions. Flood level used 2.8 ft MLLW. Check the National Weather Service
+  water level forecast for Key West before you go: https://water.noaa.gov
+ /gauges/kywf1 . Map flooding with the Sea Level Rise app for Catch the K
+ ing: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-KYWS-20270420@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270420T090000
+DTEND;TZID=America/New_York:20270420T110000
+SUMMARY:Highest tides of the month near Key West (6% chance of flooding)
+DESCRIPTION:Predicted high tide 1.88 ft MLLW at 10:00 AM at NOAA gauge Ke
+ y West (8724580). Water there has been running about 0.49 ft above predi
+ ctions. Flood level used 2.8 ft MLLW. Check the National Weather Service
+  water level forecast for Key West before you go: https://water.noaa.gov
+ /gauges/kywf1 . Map flooding with the Sea Level Rise app for Catch the K
+ ing: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-KYWS-20270421@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270421T093400
+DTEND;TZID=America/New_York:20270421T113400
+SUMMARY:Highest tides of the month near Key West (8% chance of flooding)
+DESCRIPTION:Predicted high tide 1.92 ft MLLW at 10:34 AM at NOAA gauge Ke
+ y West (8724580). Water there has been running about 0.49 ft above predi
+ ctions. Flood level used 2.8 ft MLLW. Check the National Weather Service
+  water level forecast for Key West before you go: https://water.noaa.gov
+ /gauges/kywf1 . Map flooding with the Sea Level Rise app for Catch the K
+ ing: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-KYWS-20270422@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270422T100800
+DTEND;TZID=America/New_York:20270422T120800
+SUMMARY:Highest tides of the month near Key West (7% chance of flooding)
+DESCRIPTION:Predicted high tide 1.91 ft MLLW at 11:08 AM at NOAA gauge Ke
+ y West (8724580). Water there has been running about 0.49 ft above predi
+ ctions. Flood level used 2.8 ft MLLW. Check the National Weather Service
+  water level forecast for Key West before you go: https://water.noaa.gov
+ /gauges/kywf1 . Map flooding with the Sea Level Rise app for Catch the K
+ ing: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-KYWS-20270507@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270507T094200
+DTEND;TZID=America/New_York:20270507T114200
+SUMMARY:Highest tides of the month near Key West (13% chance of flooding)
+DESCRIPTION:Predicted high tide 2.01 ft MLLW at 10:42 AM at NOAA gauge Ke
+ y West (8724580). Water there has been running about 0.49 ft above predi
+ ctions. Flood level used 2.8 ft MLLW. Check the National Weather Service
+  water level forecast for Key West before you go: https://water.noaa.gov
+ /gauges/kywf1 . Map flooding with the Sea Level Rise app for Catch the K
+ ing: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-KYWS-20270508@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270508T102700
+DTEND;TZID=America/New_York:20270508T122700
+SUMMARY:Highest tides of the month near Key West (16% chance of flooding)
+DESCRIPTION:Predicted high tide 2.04 ft MLLW at 11:27 AM at NOAA gauge Ke
+ y West (8724580). Water there has been running about 0.49 ft above predi
+ ctions. Flood level used 2.8 ft MLLW. Check the National Weather Service
+  water level forecast for Key West before you go: https://water.noaa.gov
+ /gauges/kywf1 . Map flooding with the Sea Level Rise app for Catch the K
+ ing: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-KYWS-20270509@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270509T111700
+DTEND;TZID=America/New_York:20270509T131700
+SUMMARY:Highest tides of the month near Key West (14% chance of flooding)
+DESCRIPTION:Predicted high tide 2.02 ft MLLW at 12:17 PM at NOAA gauge Ke
+ y West (8724580). Water there has been running about 0.49 ft above predi
+ ctions. Flood level used 2.8 ft MLLW. Check the National Weather Service
+  water level forecast for Key West before you go: https://water.noaa.gov
+ /gauges/kywf1 . Map flooding with the Sea Level Rise app for Catch the K
+ ing: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-KYWS-20270605@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270605T092700
+DTEND;TZID=America/New_York:20270605T112700
+SUMMARY:Highest tides of the month near Key West (25% chance of flooding)
+DESCRIPTION:Predicted high tide 2.12 ft MLLW at 10:27 AM at NOAA gauge Ke
+ y West (8724580). Water there has been running about 0.49 ft above predi
+ ctions. Flood level used 2.8 ft MLLW. Check the National Weather Service
+  water level forecast for Key West before you go: https://water.noaa.gov
+ /gauges/kywf1 . Map flooding with the Sea Level Rise app for Catch the K
+ ing: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-KYWS-20270606@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270606T102000
+DTEND;TZID=America/New_York:20270606T122000
+SUMMARY:Highest tides of the month near Key West (27% chance of flooding)
+DESCRIPTION:Predicted high tide 2.14 ft MLLW at 11:20 AM at NOAA gauge Ke
+ y West (8724580). Water there has been running about 0.49 ft above predi
+ ctions. Flood level used 2.8 ft MLLW. Check the National Weather Service
+  water level forecast for Key West before you go: https://water.noaa.gov
+ /gauges/kywf1 . Map flooding with the Sea Level Rise app for Catch the K
+ ing: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-KYWS-20270607@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270607T111500
+DTEND;TZID=America/New_York:20270607T131500
+SUMMARY:Highest tides of the month near Key West (21% chance of flooding)
+DESCRIPTION:Predicted high tide 2.09 ft MLLW at 12:15 PM at NOAA gauge Ke
+ y West (8724580). Water there has been running about 0.49 ft above predi
+ ctions. Flood level used 2.8 ft MLLW. Check the National Weather Service
+  water level forecast for Key West before you go: https://water.noaa.gov
+ /gauges/kywf1 . Map flooding with the Sea Level Rise app for Catch the K
+ ing: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-KYWS-20270703@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270703T082500
+DTEND;TZID=America/New_York:20270703T102500
+SUMMARY:Highest tides of the month near Key West (28% chance of flooding)
+DESCRIPTION:Predicted high tide 2.14 ft MLLW at 9:25 AM at NOAA gauge Key
+  West (8724580). Water there has been running about 0.49 ft above predic
+ tions. Flood level used 2.8 ft MLLW. Check the National Weather Service 
+ water level forecast for Key West before you go: https://water.noaa.gov/
+ gauges/kywf1 . Map flooding with the Sea Level Rise app for Catch the Ki
+ ng: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-KYWS-20270704@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270704T092100
+DTEND;TZID=America/New_York:20270704T112100
+SUMMARY:Amplified tide near Key West (37% chance of flooding)
+DESCRIPTION:Predicted high tide 2.21 ft MLLW at 10:21 AM at NOAA gauge Ke
+ y West (8724580). Water there has been running about 0.49 ft above predi
+ ctions. Flood level used 2.8 ft MLLW. Check the National Weather Service
+  water level forecast for Key West before you go: https://water.noaa.gov
+ /gauges/kywf1 . Map flooding with the Sea Level Rise app for Catch the K
+ ing: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-KYWS-20270705@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270705T101700
+DTEND;TZID=America/New_York:20270705T121700
+SUMMARY:Amplified tide near Key West (37% chance of flooding)
+DESCRIPTION:Predicted high tide 2.21 ft MLLW at 11:17 AM at NOAA gauge Ke
+ y West (8724580). Water there has been running about 0.49 ft above predi
+ ctions. Flood level used 2.8 ft MLLW. Check the National Weather Service
+  water level forecast for Key West before you go: https://water.noaa.gov
+ /gauges/kywf1 . Map flooding with the Sea Level Rise app for Catch the K
+ ing: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-KYWS-20270801@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270801T082200
+DTEND;TZID=America/New_York:20270801T102200
+SUMMARY:Amplified tide near Key West (49% chance of flooding)
+DESCRIPTION:Predicted high tide 2.27 ft MLLW at 9:22 AM at NOAA gauge Key
+  West (8724580). Water there has been running about 0.49 ft above predic
+ tions. Flood level used 2.8 ft MLLW. Check the National Weather Service 
+ water level forecast for Key West before you go: https://water.noaa.gov/
+ gauges/kywf1 . Map flooding with the Sea Level Rise app for Catch the Ki
+ ng: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-KYWS-20270802@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270802T091800
+DTEND;TZID=America/New_York:20270802T111800
+SUMMARY:King tide near Key West (57% chance of flooding)
+DESCRIPTION:Predicted high tide 2.32 ft MLLW at 10:18 AM at NOAA gauge Ke
+ y West (8724580). Water there has been running about 0.49 ft above predi
+ ctions. Flood level used 2.8 ft MLLW. Check the National Weather Service
+  water level forecast for Key West before you go: https://water.noaa.gov
+ /gauges/kywf1 . Map flooding with the Sea Level Rise app for Catch the K
+ ing: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-KYWS-20270803@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270803T101300
+DTEND;TZID=America/New_York:20270803T121300
+SUMMARY:Amplified tide near Key West (51% chance of flooding)
+DESCRIPTION:Predicted high tide 2.29 ft MLLW at 11:13 AM at NOAA gauge Ke
+ y West (8724580). Water there has been running about 0.49 ft above predi
+ ctions. Flood level used 2.8 ft MLLW. Check the National Weather Service
+  water level forecast for Key West before you go: https://water.noaa.gov
+ /gauges/kywf1 . Map flooding with the Sea Level Rise app for Catch the K
+ ing: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-KYWS-20270828@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270828T061300
+DTEND;TZID=America/New_York:20270828T081300
+SUMMARY:Amplified tide near Key West (37% chance of flooding)
+DESCRIPTION:Predicted high tide 2.20 ft MLLW at 7:13 AM at NOAA gauge Key
+  West (8724580). Water there has been running about 0.49 ft above predic
+ tions. Flood level used 2.8 ft MLLW. Check the National Weather Service 
+ water level forecast for Key West before you go: https://water.noaa.gov/
+ gauges/kywf1 . Map flooding with the Sea Level Rise app for Catch the Ki
+ ng: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-KYWS-20270829@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270829T072000
+DTEND;TZID=America/New_York:20270829T092000
+SUMMARY:King tide near Key West (58% chance of flooding)
+DESCRIPTION:Predicted high tide 2.33 ft MLLW at 8:20 AM at NOAA gauge Key
+  West (8724580). Water there has been running about 0.49 ft above predic
+ tions. Flood level used 2.8 ft MLLW. Check the National Weather Service 
+ water level forecast for Key West before you go: https://water.noaa.gov/
+ gauges/kywf1 . Map flooding with the Sea Level Rise app for Catch the Ki
+ ng: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-KYWS-20270830@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270830T081900
+DTEND;TZID=America/New_York:20270830T101900
+SUMMARY:King tide near Key West (72% chance of flooding)
+DESCRIPTION:Predicted high tide 2.41 ft MLLW at 9:19 AM at NOAA gauge Key
+  West (8724580). Water there has been running about 0.49 ft above predic
+ tions. Flood level used 2.8 ft MLLW. Check the National Weather Service 
+ water level forecast for Key West before you go: https://water.noaa.gov/
+ gauges/kywf1 . Map flooding with the Sea Level Rise app for Catch the Ki
+ ng: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-KYWS-20270831@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270831T091400
+DTEND;TZID=America/New_York:20270831T111400
+SUMMARY:King tide near Key West (72% chance of flooding)
+DESCRIPTION:Predicted high tide 2.41 ft MLLW at 10:14 AM at NOAA gauge Ke
+ y West (8724580). Water there has been running about 0.49 ft above predi
+ ctions. Flood level used 2.8 ft MLLW. Check the National Weather Service
+  water level forecast for Key West before you go: https://water.noaa.gov
+ /gauges/kywf1 . Map flooding with the Sea Level Rise app for Catch the K
+ ing: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-KYWS-20270901@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270901T100600
+DTEND;TZID=America/New_York:20270901T120600
+SUMMARY:King tide near Key West (58% chance of flooding)
+DESCRIPTION:Predicted high tide 2.32 ft MLLW at 11:06 AM at NOAA gauge Ke
+ y West (8724580). Water there has been running about 0.49 ft above predi
+ ctions. Flood level used 2.8 ft MLLW. Check the National Weather Service
+  water level forecast for Key West before you go: https://water.noaa.gov
+ /gauges/kywf1 . Map flooding with the Sea Level Rise app for Catch the K
+ ing: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-KYWS-20270904@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270903T233700
+DTEND;TZID=America/New_York:20270904T013700
+SUMMARY:Amplified tide near Key West (37% chance of flooding)
+DESCRIPTION:Predicted high tide 2.20 ft MLLW at 12:37 AM at NOAA gauge Ke
+ y West (8724580). Water there has been running about 0.49 ft above predi
+ ctions. Flood level used 2.8 ft MLLW. Check the National Weather Service
+  water level forecast for Key West before you go: https://water.noaa.gov
+ /gauges/kywf1 . Map flooding with the Sea Level Rise app for Catch the K
+ ing: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-KYWS-20270905@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270905T001700
+DTEND;TZID=America/New_York:20270905T021700
+SUMMARY:Amplified tide near Key West (37% chance of flooding)
+DESCRIPTION:Predicted high tide 2.20 ft MLLW at 1:17 AM at NOAA gauge Key
+  West (8724580). Water there has been running about 0.49 ft above predic
+ tions. Flood level used 2.8 ft MLLW. Check the National Weather Service 
+ water level forecast for Key West before you go: https://water.noaa.gov/
+ gauges/kywf1 . Map flooding with the Sea Level Rise app for Catch the Ki
+ ng: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-KYWS-20270925@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270925T045300
+DTEND;TZID=America/New_York:20270925T065300
+SUMMARY:Amplified tide near Key West (39% chance of flooding)
+DESCRIPTION:Predicted high tide 2.21 ft MLLW at 5:53 AM at NOAA gauge Key
+  West (8724580). Water there has been running about 0.49 ft above predic
+ tions. Flood level used 2.8 ft MLLW. Check the National Weather Service 
+ water level forecast for Key West before you go: https://water.noaa.gov/
+ gauges/kywf1 . Map flooding with the Sea Level Rise app for Catch the Ki
+ ng: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-KYWS-20270926@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270926T061200
+DTEND;TZID=America/New_York:20270926T081200
+SUMMARY:Amplified tide near Key West (53% chance of flooding)
+DESCRIPTION:Predicted high tide 2.29 ft MLLW at 7:12 AM at NOAA gauge Key
+  West (8724580). Water there has been running about 0.49 ft above predic
+ tions. Flood level used 2.8 ft MLLW. Check the National Weather Service 
+ water level forecast for Key West before you go: https://water.noaa.gov/
+ gauges/kywf1 . Map flooding with the Sea Level Rise app for Catch the Ki
+ ng: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-KYWS-20270927@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270927T071800
+DTEND;TZID=America/New_York:20270927T091800
+SUMMARY:King tide near Key West (64% chance of flooding)
+DESCRIPTION:Predicted high tide 2.36 ft MLLW at 8:18 AM at NOAA gauge Key
+  West (8724580). Water there has been running about 0.49 ft above predic
+ tions. Flood level used 2.8 ft MLLW. Check the National Weather Service 
+ water level forecast for Key West before you go: https://water.noaa.gov/
+ gauges/kywf1 . Map flooding with the Sea Level Rise app for Catch the Ki
+ ng: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-KYWS-20270928@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270928T081500
+DTEND;TZID=America/New_York:20270928T101500
+SUMMARY:King tide near Key West (66% chance of flooding)
+DESCRIPTION:Predicted high tide 2.37 ft MLLW at 9:15 AM at NOAA gauge Key
+  West (8724580). Water there has been running about 0.49 ft above predic
+ tions. Flood level used 2.8 ft MLLW. Check the National Weather Service 
+ water level forecast for Key West before you go: https://water.noaa.gov/
+ gauges/kywf1 . Map flooding with the Sea Level Rise app for Catch the Ki
+ ng: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-KYWS-20270929@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270929T090800
+DTEND;TZID=America/New_York:20270929T110800
+SUMMARY:King tide near Key West (56% chance of flooding)
+DESCRIPTION:Predicted high tide 2.32 ft MLLW at 10:08 AM at NOAA gauge Ke
+ y West (8724580). Water there has been running about 0.49 ft above predi
+ ctions. Flood level used 2.8 ft MLLW. Check the National Weather Service
+  water level forecast for Key West before you go: https://water.noaa.gov
+ /gauges/kywf1 . Map flooding with the Sea Level Rise app for Catch the K
+ ing: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-KYWS-20270930@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270930T214400
+DTEND;TZID=America/New_York:20270930T234400
+SUMMARY:King tide near Key West (71% chance of flooding)
+DESCRIPTION:Predicted high tide 2.40 ft MLLW at 10:44 PM at NOAA gauge Ke
+ y West (8724580). Water there has been running about 0.49 ft above predi
+ ctions. Flood level used 2.8 ft MLLW. Check the National Weather Service
+  water level forecast for Key West before you go: https://water.noaa.gov
+ /gauges/kywf1 . Map flooding with the Sea Level Rise app for Catch the K
+ ing: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-KYWS-20271001@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271001T222000
+DTEND;TZID=America/New_York:20271002T002000
+SUMMARY:King tide near Key West (79% chance of flooding)
+DESCRIPTION:Predicted high tide 2.46 ft MLLW at 11:20 PM at NOAA gauge Ke
+ y West (8724580). Water there has been running about 0.49 ft above predi
+ ctions. Flood level used 2.8 ft MLLW. Check the National Weather Service
+  water level forecast for Key West before you go: https://water.noaa.gov
+ /gauges/kywf1 . Map flooding with the Sea Level Rise app for Catch the K
+ ing: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-KYWS-20271002@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271002T225800
+DTEND;TZID=America/New_York:20271003T005800
+SUMMARY:King tide near Key West (78% chance of flooding)
+DESCRIPTION:Predicted high tide 2.45 ft MLLW at 11:58 PM at NOAA gauge Ke
+ y West (8724580). Water there has been running about 0.49 ft above predi
+ ctions. Flood level used 2.8 ft MLLW. Check the National Weather Service
+  water level forecast for Key West before you go: https://water.noaa.gov
+ /gauges/kywf1 . Map flooding with the Sea Level Rise app for Catch the K
+ ing: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-KYWS-20271004@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271003T233800
+DTEND;TZID=America/New_York:20271004T013800
+SUMMARY:King tide near Key West (68% chance of flooding)
+DESCRIPTION:Predicted high tide 2.38 ft MLLW at 12:38 AM at NOAA gauge Ke
+ y West (8724580). Water there has been running about 0.49 ft above predi
+ ctions. Flood level used 2.8 ft MLLW. Check the National Weather Service
+  water level forecast for Key West before you go: https://water.noaa.gov
+ /gauges/kywf1 . Map flooding with the Sea Level Rise app for Catch the K
+ ing: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-KYWS-20271005@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271005T002100
+DTEND;TZID=America/New_York:20271005T022100
+SUMMARY:Amplified tide near Key West (49% chance of flooding)
+DESCRIPTION:Predicted high tide 2.27 ft MLLW at 1:21 AM at NOAA gauge Key
+  West (8724580). Water there has been running about 0.49 ft above predic
+ tions. Flood level used 2.8 ft MLLW. Check the National Weather Service 
+ water level forecast for Key West before you go: https://water.noaa.gov/
+ gauges/kywf1 . Map flooding with the Sea Level Rise app for Catch the Ki
+ ng: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-KYWS-20271014@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271014T204800
+DTEND;TZID=America/New_York:20271014T224800
+SUMMARY:Amplified tide near Key West (37% chance of flooding)
+DESCRIPTION:Predicted high tide 2.21 ft MLLW at 9:48 PM at NOAA gauge Key
+  West (8724580). Water there has been running about 0.49 ft above predic
+ tions. Flood level used 2.8 ft MLLW. Check the National Weather Service 
+ water level forecast for Key West before you go: https://water.noaa.gov/
+ gauges/kywf1 . Map flooding with the Sea Level Rise app for Catch the Ki
+ ng: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-KYWS-20271015@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271015T211800
+DTEND;TZID=America/New_York:20271015T231800
+SUMMARY:Amplified tide near Key West (51% chance of flooding)
+DESCRIPTION:Predicted high tide 2.29 ft MLLW at 10:18 PM at NOAA gauge Ke
+ y West (8724580). Water there has been running about 0.49 ft above predi
+ ctions. Flood level used 2.8 ft MLLW. Check the National Weather Service
+  water level forecast for Key West before you go: https://water.noaa.gov
+ /gauges/kywf1 . Map flooding with the Sea Level Rise app for Catch the K
+ ing: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-KYWS-20271016@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271016T215000
+DTEND;TZID=America/New_York:20271016T235000
+SUMMARY:King tide near Key West (62% chance of flooding)
+DESCRIPTION:Predicted high tide 2.35 ft MLLW at 10:50 PM at NOAA gauge Ke
+ y West (8724580). Water there has been running about 0.49 ft above predi
+ ctions. Flood level used 2.8 ft MLLW. Check the National Weather Service
+  water level forecast for Key West before you go: https://water.noaa.gov
+ /gauges/kywf1 . Map flooding with the Sea Level Rise app for Catch the K
+ ing: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-KYWS-20271017@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271017T222500
+DTEND;TZID=America/New_York:20271018T002500
+SUMMARY:King tide near Key West (68% chance of flooding)
+DESCRIPTION:Predicted high tide 2.38 ft MLLW at 11:25 PM at NOAA gauge Ke
+ y West (8724580). Water there has been running about 0.49 ft above predi
+ ctions. Flood level used 2.8 ft MLLW. Check the National Weather Service
+  water level forecast for Key West before you go: https://water.noaa.gov
+ /gauges/kywf1 . Map flooding with the Sea Level Rise app for Catch the K
+ ing: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-KYWS-20271019@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271018T230400
+DTEND;TZID=America/New_York:20271019T010400
+SUMMARY:King tide near Key West (69% chance of flooding)
+DESCRIPTION:Predicted high tide 2.39 ft MLLW at 12:04 AM at NOAA gauge Ke
+ y West (8724580). Water there has been running about 0.49 ft above predi
+ ctions. Flood level used 2.8 ft MLLW. Check the National Weather Service
+  water level forecast for Key West before you go: https://water.noaa.gov
+ /gauges/kywf1 . Map flooding with the Sea Level Rise app for Catch the K
+ ing: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-KYWS-20271020@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271019T235000
+DTEND;TZID=America/New_York:20271020T015000
+SUMMARY:King tide near Key West (64% chance of flooding)
+DESCRIPTION:Predicted high tide 2.36 ft MLLW at 12:50 AM at NOAA gauge Ke
+ y West (8724580). Water there has been running about 0.49 ft above predi
+ ctions. Flood level used 2.8 ft MLLW. Check the National Weather Service
+  water level forecast for Key West before you go: https://water.noaa.gov
+ /gauges/kywf1 . Map flooding with the Sea Level Rise app for Catch the K
+ ing: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-KYWS-20271021@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271021T004400
+DTEND;TZID=America/New_York:20271021T024400
+SUMMARY:King tide near Key West (55% chance of flooding)
+DESCRIPTION:Predicted high tide 2.31 ft MLLW at 1:44 AM at NOAA gauge Key
+  West (8724580). Water there has been running about 0.49 ft above predic
+ tions. Flood level used 2.8 ft MLLW. Check the National Weather Service 
+ water level forecast for Key West before you go: https://water.noaa.gov/
+ gauges/kywf1 . Map flooding with the Sea Level Rise app for Catch the Ki
+ ng: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-KYWS-20271022@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271022T015300
+DTEND;TZID=America/New_York:20271022T035300
+SUMMARY:Amplified tide near Key West (41% chance of flooding)
+DESCRIPTION:Predicted high tide 2.23 ft MLLW at 2:53 AM at NOAA gauge Key
+  West (8724580). Water there has been running about 0.49 ft above predic
+ tions. Flood level used 2.8 ft MLLW. Check the National Weather Service 
+ water level forecast for Key West before you go: https://water.noaa.gov/
+ gauges/kywf1 . Map flooding with the Sea Level Rise app for Catch the Ki
+ ng: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-KYWS-20271027@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271027T195700
+DTEND;TZID=America/New_York:20271027T215700
+SUMMARY:King tide near Key West (55% chance of flooding)
+DESCRIPTION:Predicted high tide 2.31 ft MLLW at 8:57 PM at NOAA gauge Key
+  West (8724580). Water there has been running about 0.49 ft above predic
+ tions. Flood level used 2.8 ft MLLW. Check the National Weather Service 
+ water level forecast for Key West before you go: https://water.noaa.gov/
+ gauges/kywf1 . Map flooding with the Sea Level Rise app for Catch the Ki
+ ng: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-KYWS-20271028@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271028T203400
+DTEND;TZID=America/New_York:20271028T223400
+SUMMARY:King tide near Key West (75% chance of flooding)
+DESCRIPTION:Predicted high tide 2.42 ft MLLW at 9:34 PM at NOAA gauge Key
+  West (8724580). Water there has been running about 0.49 ft above predic
+ tions. Flood level used 2.8 ft MLLW. Check the National Weather Service 
+ water level forecast for Key West before you go: https://water.noaa.gov/
+ gauges/kywf1 . Map flooding with the Sea Level Rise app for Catch the Ki
+ ng: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-KYWS-20271029@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271029T211100
+DTEND;TZID=America/New_York:20271029T231100
+SUMMARY:King tide near Key West (81% chance of flooding)
+DESCRIPTION:Predicted high tide 2.48 ft MLLW at 10:11 PM at NOAA gauge Ke
+ y West (8724580). Water there has been running about 0.49 ft above predi
+ ctions. Flood level used 2.8 ft MLLW. Check the National Weather Service
+  water level forecast for Key West before you go: https://water.noaa.gov
+ /gauges/kywf1 . Map flooding with the Sea Level Rise app for Catch the K
+ ing: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-KYWS-20271030@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271030T214900
+DTEND;TZID=America/New_York:20271030T234900
+SUMMARY:King tide near Key West (81% chance of flooding)
+DESCRIPTION:Predicted high tide 2.47 ft MLLW at 10:49 PM at NOAA gauge Ke
+ y West (8724580). Water there has been running about 0.49 ft above predi
+ ctions. Flood level used 2.8 ft MLLW. Check the National Weather Service
+  water level forecast for Key West before you go: https://water.noaa.gov
+ /gauges/kywf1 . Map flooding with the Sea Level Rise app for Catch the K
+ ing: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-KYWS-20271031@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271031T222800
+DTEND;TZID=America/New_York:20271101T002800
+SUMMARY:King tide near Key West (74% chance of flooding)
+DESCRIPTION:Predicted high tide 2.42 ft MLLW at 11:28 PM at NOAA gauge Ke
+ y West (8724580). Water there has been running about 0.49 ft above predi
+ ctions. Flood level used 2.8 ft MLLW. Check the National Weather Service
+  water level forecast for Key West before you go: https://water.noaa.gov
+ /gauges/kywf1 . Map flooding with the Sea Level Rise app for Catch the K
+ ing: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-KYWS-20271102@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271101T230900
+DTEND;TZID=America/New_York:20271102T010900
+SUMMARY:King tide near Key West (58% chance of flooding)
+DESCRIPTION:Predicted high tide 2.32 ft MLLW at 12:09 AM at NOAA gauge Ke
+ y West (8724580). Water there has been running about 0.49 ft above predi
+ ctions. Flood level used 2.8 ft MLLW. Check the National Weather Service
+  water level forecast for Key West before you go: https://water.noaa.gov
+ /gauges/kywf1 . Map flooding with the Sea Level Rise app for Catch the K
+ ing: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-KYWS-20271103@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271102T235200
+DTEND;TZID=America/New_York:20271103T015200
+SUMMARY:Amplified tide near Key West (38% chance of flooding)
+DESCRIPTION:Predicted high tide 2.21 ft MLLW at 12:52 AM at NOAA gauge Ke
+ y West (8724580). Water there has been running about 0.49 ft above predi
+ ctions. Flood level used 2.8 ft MLLW. Check the National Weather Service
+  water level forecast for Key West before you go: https://water.noaa.gov
+ /gauges/kywf1 . Map flooding with the Sea Level Rise app for Catch the K
+ ing: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-KYWS-20271113@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271113T194200
+DTEND;TZID=America/New_York:20271113T214200
+SUMMARY:Amplified tide near Key West (50% chance of flooding)
+DESCRIPTION:Predicted high tide 2.28 ft MLLW at 8:42 PM at NOAA gauge Key
+  West (8724580). Water there has been running about 0.49 ft above predic
+ tions. Flood level used 2.8 ft MLLW. Check the National Weather Service 
+ water level forecast for Key West before you go: https://water.noaa.gov/
+ gauges/kywf1 . Map flooding with the Sea Level Rise app for Catch the Ki
+ ng: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-KYWS-20271114@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271114T202200
+DTEND;TZID=America/New_York:20271114T222200
+SUMMARY:King tide near Key West (60% chance of flooding)
+DESCRIPTION:Predicted high tide 2.34 ft MLLW at 9:22 PM at NOAA gauge Key
+  West (8724580). Water there has been running about 0.49 ft above predic
+ tions. Flood level used 2.8 ft MLLW. Check the National Weather Service 
+ water level forecast for Key West before you go: https://water.noaa.gov/
+ gauges/kywf1 . Map flooding with the Sea Level Rise app for Catch the Ki
+ ng: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-KYWS-20271115@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271115T210500
+DTEND;TZID=America/New_York:20271115T230500
+SUMMARY:King tide near Key West (66% chance of flooding)
+DESCRIPTION:Predicted high tide 2.37 ft MLLW at 10:05 PM at NOAA gauge Ke
+ y West (8724580). Water there has been running about 0.49 ft above predi
+ ctions. Flood level used 2.8 ft MLLW. Check the National Weather Service
+  water level forecast for Key West before you go: https://water.noaa.gov
+ /gauges/kywf1 . Map flooding with the Sea Level Rise app for Catch the K
+ ing: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-KYWS-20271116@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271116T215300
+DTEND;TZID=America/New_York:20271116T235300
+SUMMARY:King tide near Key West (64% chance of flooding)
+DESCRIPTION:Predicted high tide 2.36 ft MLLW at 10:53 PM at NOAA gauge Ke
+ y West (8724580). Water there has been running about 0.49 ft above predi
+ ctions. Flood level used 2.8 ft MLLW. Check the National Weather Service
+  water level forecast for Key West before you go: https://water.noaa.gov
+ /gauges/kywf1 . Map flooding with the Sea Level Rise app for Catch the K
+ ing: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-KYWS-20271117@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271117T224500
+DTEND;TZID=America/New_York:20271118T004500
+SUMMARY:King tide near Key West (54% chance of flooding)
+DESCRIPTION:Predicted high tide 2.30 ft MLLW at 11:45 PM at NOAA gauge Ke
+ y West (8724580). Water there has been running about 0.49 ft above predi
+ ctions. Flood level used 2.8 ft MLLW. Check the National Weather Service
+  water level forecast for Key West before you go: https://water.noaa.gov
+ /gauges/kywf1 . Map flooding with the Sea Level Rise app for Catch the K
+ ing: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-KYWS-20271126@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271126T190800
+DTEND;TZID=America/New_York:20271126T210800
+SUMMARY:Amplified tide near Key West (41% chance of flooding)
+DESCRIPTION:Predicted high tide 2.23 ft MLLW at 8:08 PM at NOAA gauge Key
+  West (8724580). Water there has been running about 0.49 ft above predic
+ tions. Flood level used 2.8 ft MLLW. Check the National Weather Service 
+ water level forecast for Key West before you go: https://water.noaa.gov/
+ gauges/kywf1 . Map flooding with the Sea Level Rise app for Catch the Ki
+ ng: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-KYWS-20271127@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271127T194900
+DTEND;TZID=America/New_York:20271127T214900
+SUMMARY:Amplified tide near Key West (42% chance of flooding)
+DESCRIPTION:Predicted high tide 2.23 ft MLLW at 8:49 PM at NOAA gauge Key
+  West (8724580). Water there has been running about 0.49 ft above predic
+ tions. Flood level used 2.8 ft MLLW. Check the National Weather Service 
+ water level forecast for Key West before you go: https://water.noaa.gov/
+ gauges/kywf1 . Map flooding with the Sea Level Rise app for Catch the Ki
+ ng: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-KYWS-20271128@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271128T202900
+DTEND;TZID=America/New_York:20271128T222900
+SUMMARY:Amplified tide near Key West (37% chance of flooding)
+DESCRIPTION:Predicted high tide 2.20 ft MLLW at 9:29 PM at NOAA gauge Key
+  West (8724580). Water there has been running about 0.49 ft above predic
+ tions. Flood level used 2.8 ft MLLW. Check the National Weather Service 
+ water level forecast for Key West before you go: https://water.noaa.gov/
+ gauges/kywf1 . Map flooding with the Sea Level Rise app for Catch the Ki
+ ng: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-KYWS-20271213@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271213T200800
+DTEND;TZID=America/New_York:20271213T220800
+SUMMARY:Highest tides of the month near Key West (31% chance of flooding)
+DESCRIPTION:Predicted high tide 2.16 ft MLLW at 9:08 PM at NOAA gauge Key
+  West (8724580). Water there has been running about 0.49 ft above predic
+ tions. Flood level used 2.8 ft MLLW. Check the National Weather Service 
+ water level forecast for Key West before you go: https://water.noaa.gov/
+ gauges/kywf1 . Map flooding with the Sea Level Rise app for Catch the Ki
+ ng: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-KYWS-20271214@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271214T205800
+DTEND;TZID=America/New_York:20271214T225800
+SUMMARY:Highest tides of the month near Key West (36% chance of flooding)
+DESCRIPTION:Predicted high tide 2.20 ft MLLW at 9:58 PM at NOAA gauge Key
+  West (8724580). Water there has been running about 0.49 ft above predic
+ tions. Flood level used 2.8 ft MLLW. Check the National Weather Service 
+ water level forecast for Key West before you go: https://water.noaa.gov/
+ gauges/kywf1 . Map flooding with the Sea Level Rise app for Catch the Ki
+ ng: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-KYWS-20271215@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271215T215100
+DTEND;TZID=America/New_York:20271215T235100
+SUMMARY:Highest tides of the month near Key West (33% chance of flooding)
+DESCRIPTION:Predicted high tide 2.17 ft MLLW at 10:51 PM at NOAA gauge Ke
+ y West (8724580). Water there has been running about 0.49 ft above predi
+ ctions. Flood level used 2.8 ft MLLW. Check the National Weather Service
+  water level forecast for Key West before you go: https://water.noaa.gov
+ /gauges/kywf1 . Map flooding with the Sea Level Rise app for Catch the K
+ ing: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,1076 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//VIMS CCRM//Florida Tidal Flooding Calendar 2027//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:2027 high tides (FL) - Pensacola
+X-WR-TIMEZONE:America/Chicago
+REFRESH-INTERVAL;VALUE=DURATION:P7D
+BEGIN:VTIMEZONE
+TZID:America/Chicago
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0600
+TZOFFSETTO:-0500
+TZNAME:CDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0600
+TZNAME:CST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:ctk2027-fl-PENS-20270119@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/Chicago:20270119T192100
+DTEND;TZID=America/Chicago:20270119T212100
+SUMMARY:Highest tides of the month near Pensacola (6% chance of flooding)
+DESCRIPTION:Predicted high tide 1.21 ft MLLW at 8:21 PM at NOAA gauge Pen
+ sacola (8729840). Water there has been running about 0.52 ft above predi
+ ctions. Flood level used 2.3 ft MLLW. Check the National Weather Service
+  water level forecast for Pensacola before you go: https://water.noaa.go
+ v/gauges/pclf1 . Map flooding with the Sea Level Rise app for Catch the 
+ King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-PENS-20270120@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/Chicago:20270120T202000
+DTEND;TZID=America/Chicago:20270120T222000
+SUMMARY:Highest tides of the month near Pensacola (7% chance of flooding)
+DESCRIPTION:Predicted high tide 1.27 ft MLLW at 9:20 PM at NOAA gauge Pen
+ sacola (8729840). Water there has been running about 0.52 ft above predi
+ ctions. Flood level used 2.3 ft MLLW. Check the National Weather Service
+  water level forecast for Pensacola before you go: https://water.noaa.go
+ v/gauges/pclf1 . Map flooding with the Sea Level Rise app for Catch the 
+ King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-PENS-20270121@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/Chicago:20270121T211700
+DTEND;TZID=America/Chicago:20270121T231700
+SUMMARY:Highest tides of the month near Pensacola (6% chance of flooding)
+DESCRIPTION:Predicted high tide 1.25 ft MLLW at 10:17 PM at NOAA gauge Pe
+ nsacola (8729840). Water there has been running about 0.52 ft above pred
+ ictions. Flood level used 2.3 ft MLLW. Check the National Weather Servic
+ e water level forecast for Pensacola before you go: https://water.noaa.g
+ ov/gauges/pclf1 . Map flooding with the Sea Level Rise app for Catch the
+  King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-PENS-20270216@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/Chicago:20270216T181400
+DTEND;TZID=America/Chicago:20270216T201400
+SUMMARY:Highest tides of the month near Pensacola (5% chance of flooding)
+DESCRIPTION:Predicted high tide 1.16 ft MLLW at 7:14 PM at NOAA gauge Pen
+ sacola (8729840). Water there has been running about 0.52 ft above predi
+ ctions. Flood level used 2.3 ft MLLW. Check the National Weather Service
+  water level forecast for Pensacola before you go: https://water.noaa.go
+ v/gauges/pclf1 . Map flooding with the Sea Level Rise app for Catch the 
+ King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-PENS-20270217@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/Chicago:20270217T191600
+DTEND;TZID=America/Chicago:20270217T211600
+SUMMARY:Highest tides of the month near Pensacola (5% chance of flooding)
+DESCRIPTION:Predicted high tide 1.20 ft MLLW at 8:16 PM at NOAA gauge Pen
+ sacola (8729840). Water there has been running about 0.52 ft above predi
+ ctions. Flood level used 2.3 ft MLLW. Check the National Weather Service
+  water level forecast for Pensacola before you go: https://water.noaa.go
+ v/gauges/pclf1 . Map flooding with the Sea Level Rise app for Catch the 
+ King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-PENS-20270218@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/Chicago:20270218T201500
+DTEND;TZID=America/Chicago:20270218T221500
+SUMMARY:Highest tides of the month near Pensacola (4% chance of flooding)
+DESCRIPTION:Predicted high tide 1.16 ft MLLW at 9:15 PM at NOAA gauge Pen
+ sacola (8729840). Water there has been running about 0.52 ft above predi
+ ctions. Flood level used 2.3 ft MLLW. Check the National Weather Service
+  water level forecast for Pensacola before you go: https://water.noaa.go
+ v/gauges/pclf1 . Map flooding with the Sea Level Rise app for Catch the 
+ King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-PENS-20270315@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/Chicago:20270315T162600
+DTEND;TZID=America/Chicago:20270315T182600
+SUMMARY:Highest tides of the month near Pensacola (6% chance of flooding)
+DESCRIPTION:Predicted high tide 1.23 ft MLLW at 5:26 PM at NOAA gauge Pen
+ sacola (8729840). Water there has been running about 0.52 ft above predi
+ ctions. Flood level used 2.3 ft MLLW. Check the National Weather Service
+  water level forecast for Pensacola before you go: https://water.noaa.go
+ v/gauges/pclf1 . Map flooding with the Sea Level Rise app for Catch the 
+ King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-PENS-20270316@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/Chicago:20270316T174600
+DTEND;TZID=America/Chicago:20270316T194600
+SUMMARY:Highest tides of the month near Pensacola (7% chance of flooding)
+DESCRIPTION:Predicted high tide 1.26 ft MLLW at 6:46 PM at NOAA gauge Pen
+ sacola (8729840). Water there has been running about 0.52 ft above predi
+ ctions. Flood level used 2.3 ft MLLW. Check the National Weather Service
+  water level forecast for Pensacola before you go: https://water.noaa.go
+ v/gauges/pclf1 . Map flooding with the Sea Level Rise app for Catch the 
+ King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-PENS-20270317@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/Chicago:20270317T185800
+DTEND;TZID=America/Chicago:20270317T205800
+SUMMARY:Highest tides of the month near Pensacola (6% chance of flooding)
+DESCRIPTION:Predicted high tide 1.25 ft MLLW at 7:58 PM at NOAA gauge Pen
+ sacola (8729840). Water there has been running about 0.52 ft above predi
+ ctions. Flood level used 2.3 ft MLLW. Check the National Weather Service
+  water level forecast for Pensacola before you go: https://water.noaa.go
+ v/gauges/pclf1 . Map flooding with the Sea Level Rise app for Catch the 
+ King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-PENS-20270411@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/Chicago:20270411T135000
+DTEND;TZID=America/Chicago:20270411T155000
+SUMMARY:Highest tides of the month near Pensacola (17% chance of flooding)
+DESCRIPTION:Predicted high tide 1.48 ft MLLW at 2:50 PM at NOAA gauge Pen
+ sacola (8729840). Water there has been running about 0.52 ft above predi
+ ctions. Flood level used 2.3 ft MLLW. Check the National Weather Service
+  water level forecast for Pensacola before you go: https://water.noaa.go
+ v/gauges/pclf1 . Map flooding with the Sea Level Rise app for Catch the 
+ King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-PENS-20270412@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/Chicago:20270412T145400
+DTEND;TZID=America/Chicago:20270412T165400
+SUMMARY:Highest tides of the month near Pensacola (18% chance of flooding)
+DESCRIPTION:Predicted high tide 1.49 ft MLLW at 3:54 PM at NOAA gauge Pen
+ sacola (8729840). Water there has been running about 0.52 ft above predi
+ ctions. Flood level used 2.3 ft MLLW. Check the National Weather Service
+  water level forecast for Pensacola before you go: https://water.noaa.go
+ v/gauges/pclf1 . Map flooding with the Sea Level Rise app for Catch the 
+ King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-PENS-20270413@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/Chicago:20270413T160300
+DTEND;TZID=America/Chicago:20270413T180300
+SUMMARY:Highest tides of the month near Pensacola (15% chance of flooding)
+DESCRIPTION:Predicted high tide 1.44 ft MLLW at 5:03 PM at NOAA gauge Pen
+ sacola (8729840). Water there has been running about 0.52 ft above predi
+ ctions. Flood level used 2.3 ft MLLW. Check the National Weather Service
+  water level forecast for Pensacola before you go: https://water.noaa.go
+ v/gauges/pclf1 . Map flooding with the Sea Level Rise app for Catch the 
+ King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-PENS-20270508@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/Chicago:20270508T114900
+DTEND;TZID=America/Chicago:20270508T134900
+SUMMARY:Amplified tide near Pensacola (35% chance of flooding)
+DESCRIPTION:Predicted high tide 1.67 ft MLLW at 12:49 PM at NOAA gauge Pe
+ nsacola (8729840). Water there has been running about 0.52 ft above pred
+ ictions. Flood level used 2.3 ft MLLW. Check the National Weather Servic
+ e water level forecast for Pensacola before you go: https://water.noaa.g
+ ov/gauges/pclf1 . Map flooding with the Sea Level Rise app for Catch the
+  King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-PENS-20270509@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/Chicago:20270509T124800
+DTEND;TZID=America/Chicago:20270509T144800
+SUMMARY:Amplified tide near Pensacola (39% chance of flooding)
+DESCRIPTION:Predicted high tide 1.71 ft MLLW at 1:48 PM at NOAA gauge Pen
+ sacola (8729840). Water there has been running about 0.52 ft above predi
+ ctions. Flood level used 2.3 ft MLLW. Check the National Weather Service
+  water level forecast for Pensacola before you go: https://water.noaa.go
+ v/gauges/pclf1 . Map flooding with the Sea Level Rise app for Catch the 
+ King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-PENS-20270510@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/Chicago:20270510T134400
+DTEND;TZID=America/Chicago:20270510T154400
+SUMMARY:Amplified tide near Pensacola (36% chance of flooding)
+DESCRIPTION:Predicted high tide 1.68 ft MLLW at 2:44 PM at NOAA gauge Pen
+ sacola (8729840). Water there has been running about 0.52 ft above predi
+ ctions. Flood level used 2.3 ft MLLW. Check the National Weather Service
+  water level forecast for Pensacola before you go: https://water.noaa.go
+ v/gauges/pclf1 . Map flooding with the Sea Level Rise app for Catch the 
+ King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-PENS-20270604@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/Chicago:20270604T095200
+DTEND;TZID=America/Chicago:20270604T115200
+SUMMARY:Amplified tide near Pensacola (41% chance of flooding)
+DESCRIPTION:Predicted high tide 1.72 ft MLLW at 10:52 AM at NOAA gauge Pe
+ nsacola (8729840). Water there has been running about 0.52 ft above pred
+ ictions. Flood level used 2.3 ft MLLW. Check the National Weather Servic
+ e water level forecast for Pensacola before you go: https://water.noaa.g
+ ov/gauges/pclf1 . Map flooding with the Sea Level Rise app for Catch the
+  King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-PENS-20270605@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/Chicago:20270605T105300
+DTEND;TZID=America/Chicago:20270605T125300
+SUMMARY:Amplified tide near Pensacola (50% chance of flooding)
+DESCRIPTION:Predicted high tide 1.79 ft MLLW at 11:53 AM at NOAA gauge Pe
+ nsacola (8729840). Water there has been running about 0.52 ft above pred
+ ictions. Flood level used 2.3 ft MLLW. Check the National Weather Servic
+ e water level forecast for Pensacola before you go: https://water.noaa.g
+ ov/gauges/pclf1 . Map flooding with the Sea Level Rise app for Catch the
+  King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-PENS-20270606@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/Chicago:20270606T115200
+DTEND;TZID=America/Chicago:20270606T135200
+SUMMARY:King tide near Pensacola (53% chance of flooding)
+DESCRIPTION:Predicted high tide 1.82 ft MLLW at 12:52 PM at NOAA gauge Pe
+ nsacola (8729840). Water there has been running about 0.52 ft above pred
+ ictions. Flood level used 2.3 ft MLLW. Check the National Weather Servic
+ e water level forecast for Pensacola before you go: https://water.noaa.g
+ ov/gauges/pclf1 . Map flooding with the Sea Level Rise app for Catch the
+  King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-PENS-20270607@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/Chicago:20270607T124700
+DTEND;TZID=America/Chicago:20270607T144700
+SUMMARY:Amplified tide near Pensacola (46% chance of flooding)
+DESCRIPTION:Predicted high tide 1.76 ft MLLW at 1:47 PM at NOAA gauge Pen
+ sacola (8729840). Water there has been running about 0.52 ft above predi
+ ctions. Flood level used 2.3 ft MLLW. Check the National Weather Service
+  water level forecast for Pensacola before you go: https://water.noaa.go
+ v/gauges/pclf1 . Map flooding with the Sea Level Rise app for Catch the 
+ King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-PENS-20270701@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/Chicago:20270701T075900
+DTEND;TZID=America/Chicago:20270701T095900
+SUMMARY:Amplified tide near Pensacola (33% chance of flooding)
+DESCRIPTION:Predicted high tide 1.66 ft MLLW at 8:59 AM at NOAA gauge Pen
+ sacola (8729840). Water there has been running about 0.52 ft above predi
+ ctions. Flood level used 2.3 ft MLLW. Check the National Weather Service
+  water level forecast for Pensacola before you go: https://water.noaa.go
+ v/gauges/pclf1 . Map flooding with the Sea Level Rise app for Catch the 
+ King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-PENS-20270702@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/Chicago:20270702T085600
+DTEND;TZID=America/Chicago:20270702T105600
+SUMMARY:Amplified tide near Pensacola (47% chance of flooding)
+DESCRIPTION:Predicted high tide 1.77 ft MLLW at 9:56 AM at NOAA gauge Pen
+ sacola (8729840). Water there has been running about 0.52 ft above predi
+ ctions. Flood level used 2.3 ft MLLW. Check the National Weather Service
+  water level forecast for Pensacola before you go: https://water.noaa.go
+ v/gauges/pclf1 . Map flooding with the Sea Level Rise app for Catch the 
+ King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-PENS-20270703@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/Chicago:20270703T095600
+DTEND;TZID=America/Chicago:20270703T115600
+SUMMARY:King tide near Pensacola (58% chance of flooding)
+DESCRIPTION:Predicted high tide 1.85 ft MLLW at 10:56 AM at NOAA gauge Pe
+ nsacola (8729840). Water there has been running about 0.52 ft above pred
+ ictions. Flood level used 2.3 ft MLLW. Check the National Weather Servic
+ e water level forecast for Pensacola before you go: https://water.noaa.g
+ ov/gauges/pclf1 . Map flooding with the Sea Level Rise app for Catch the
+  King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-PENS-20270704@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/Chicago:20270704T105500
+DTEND;TZID=America/Chicago:20270704T125500
+SUMMARY:King tide near Pensacola (59% chance of flooding)
+DESCRIPTION:Predicted high tide 1.86 ft MLLW at 11:55 AM at NOAA gauge Pe
+ nsacola (8729840). Water there has been running about 0.52 ft above pred
+ ictions. Flood level used 2.3 ft MLLW. Check the National Weather Servic
+ e water level forecast for Pensacola before you go: https://water.noaa.g
+ ov/gauges/pclf1 . Map flooding with the Sea Level Rise app for Catch the
+  King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-PENS-20270705@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/Chicago:20270705T115100
+DTEND;TZID=America/Chicago:20270705T135100
+SUMMARY:Amplified tide near Pensacola (49% chance of flooding)
+DESCRIPTION:Predicted high tide 1.78 ft MLLW at 12:51 PM at NOAA gauge Pe
+ nsacola (8729840). Water there has been running about 0.52 ft above pred
+ ictions. Flood level used 2.3 ft MLLW. Check the National Weather Servic
+ e water level forecast for Pensacola before you go: https://water.noaa.g
+ ov/gauges/pclf1 . Map flooding with the Sea Level Rise app for Catch the
+  King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-PENS-20270729@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/Chicago:20270729T065200
+DTEND;TZID=America/Chicago:20270729T085200
+SUMMARY:Amplified tide near Pensacola (39% chance of flooding)
+DESCRIPTION:Predicted high tide 1.71 ft MLLW at 7:52 AM at NOAA gauge Pen
+ sacola (8729840). Water there has been running about 0.52 ft above predi
+ ctions. Flood level used 2.3 ft MLLW. Check the National Weather Service
+  water level forecast for Pensacola before you go: https://water.noaa.go
+ v/gauges/pclf1 . Map flooding with the Sea Level Rise app for Catch the 
+ King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-PENS-20270730@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/Chicago:20270730T075500
+DTEND;TZID=America/Chicago:20270730T095500
+SUMMARY:King tide near Pensacola (55% chance of flooding)
+DESCRIPTION:Predicted high tide 1.83 ft MLLW at 8:55 AM at NOAA gauge Pen
+ sacola (8729840). Water there has been running about 0.52 ft above predi
+ ctions. Flood level used 2.3 ft MLLW. Check the National Weather Service
+  water level forecast for Pensacola before you go: https://water.noaa.go
+ v/gauges/pclf1 . Map flooding with the Sea Level Rise app for Catch the 
+ King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-PENS-20270731@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/Chicago:20270731T085500
+DTEND;TZID=America/Chicago:20270731T105500
+SUMMARY:King tide near Pensacola (65% chance of flooding)
+DESCRIPTION:Predicted high tide 1.90 ft MLLW at 9:55 AM at NOAA gauge Pen
+ sacola (8729840). Water there has been running about 0.52 ft above predi
+ ctions. Flood level used 2.3 ft MLLW. Check the National Weather Service
+  water level forecast for Pensacola before you go: https://water.noaa.go
+ v/gauges/pclf1 . Map flooding with the Sea Level Rise app for Catch the 
+ King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-PENS-20270801@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/Chicago:20270801T095500
+DTEND;TZID=America/Chicago:20270801T115500
+SUMMARY:King tide near Pensacola (64% chance of flooding)
+DESCRIPTION:Predicted high tide 1.89 ft MLLW at 10:55 AM at NOAA gauge Pe
+ nsacola (8729840). Water there has been running about 0.52 ft above pred
+ ictions. Flood level used 2.3 ft MLLW. Check the National Weather Servic
+ e water level forecast for Pensacola before you go: https://water.noaa.g
+ ov/gauges/pclf1 . Map flooding with the Sea Level Rise app for Catch the
+  King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-PENS-20270802@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/Chicago:20270802T105300
+DTEND;TZID=America/Chicago:20270802T125300
+SUMMARY:Amplified tide near Pensacola (50% chance of flooding)
+DESCRIPTION:Predicted high tide 1.79 ft MLLW at 11:53 AM at NOAA gauge Pe
+ nsacola (8729840). Water there has been running about 0.52 ft above pred
+ ictions. Flood level used 2.3 ft MLLW. Check the National Weather Servic
+ e water level forecast for Pensacola before you go: https://water.noaa.g
+ ov/gauges/pclf1 . Map flooding with the Sea Level Rise app for Catch the
+  King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-PENS-20270813@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/Chicago:20270813T080300
+DTEND;TZID=America/Chicago:20270813T100300
+SUMMARY:Amplified tide near Pensacola (33% chance of flooding)
+DESCRIPTION:Predicted high tide 1.66 ft MLLW at 9:03 AM at NOAA gauge Pen
+ sacola (8729840). Water there has been running about 0.52 ft above predi
+ ctions. Flood level used 2.3 ft MLLW. Check the National Weather Service
+  water level forecast for Pensacola before you go: https://water.noaa.go
+ v/gauges/pclf1 . Map flooding with the Sea Level Rise app for Catch the 
+ King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-PENS-20270825@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/Chicago:20270825T040900
+DTEND;TZID=America/Chicago:20270825T060900
+SUMMARY:Amplified tide near Pensacola (38% chance of flooding)
+DESCRIPTION:Predicted high tide 1.70 ft MLLW at 5:09 AM at NOAA gauge Pen
+ sacola (8729840). Water there has been running about 0.52 ft above predi
+ ctions. Flood level used 2.3 ft MLLW. Check the National Weather Service
+  water level forecast for Pensacola before you go: https://water.noaa.go
+ v/gauges/pclf1 . Map flooding with the Sea Level Rise app for Catch the 
+ King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-PENS-20270826@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/Chicago:20270826T052600
+DTEND;TZID=America/Chicago:20270826T072600
+SUMMARY:King tide near Pensacola (52% chance of flooding)
+DESCRIPTION:Predicted high tide 1.81 ft MLLW at 6:26 AM at NOAA gauge Pen
+ sacola (8729840). Water there has been running about 0.52 ft above predi
+ ctions. Flood level used 2.3 ft MLLW. Check the National Weather Service
+  water level forecast for Pensacola before you go: https://water.noaa.go
+ v/gauges/pclf1 . Map flooding with the Sea Level Rise app for Catch the 
+ King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-PENS-20270827@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/Chicago:20270827T064000
+DTEND;TZID=America/Chicago:20270827T084000
+SUMMARY:King tide near Pensacola (64% chance of flooding)
+DESCRIPTION:Predicted high tide 1.90 ft MLLW at 7:40 AM at NOAA gauge Pen
+ sacola (8729840). Water there has been running about 0.52 ft above predi
+ ctions. Flood level used 2.3 ft MLLW. Check the National Weather Service
+  water level forecast for Pensacola before you go: https://water.noaa.go
+ v/gauges/pclf1 . Map flooding with the Sea Level Rise app for Catch the 
+ King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-PENS-20270828@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/Chicago:20270828T074500
+DTEND;TZID=America/Chicago:20270828T094500
+SUMMARY:King tide near Pensacola (69% chance of flooding)
+DESCRIPTION:Predicted high tide 1.94 ft MLLW at 8:45 AM at NOAA gauge Pen
+ sacola (8729840). Water there has been running about 0.52 ft above predi
+ ctions. Flood level used 2.3 ft MLLW. Check the National Weather Service
+  water level forecast for Pensacola before you go: https://water.noaa.go
+ v/gauges/pclf1 . Map flooding with the Sea Level Rise app for Catch the 
+ King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-PENS-20270829@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/Chicago:20270829T084700
+DTEND;TZID=America/Chicago:20270829T104700
+SUMMARY:King tide near Pensacola (64% chance of flooding)
+DESCRIPTION:Predicted high tide 1.89 ft MLLW at 9:47 AM at NOAA gauge Pen
+ sacola (8729840). Water there has been running about 0.52 ft above predi
+ ctions. Flood level used 2.3 ft MLLW. Check the National Weather Service
+  water level forecast for Pensacola before you go: https://water.noaa.go
+ v/gauges/pclf1 . Map flooding with the Sea Level Rise app for Catch the 
+ King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-PENS-20270830@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/Chicago:20270830T095000
+DTEND;TZID=America/Chicago:20270830T115000
+SUMMARY:Amplified tide near Pensacola (45% chance of flooding)
+DESCRIPTION:Predicted high tide 1.76 ft MLLW at 10:50 AM at NOAA gauge Pe
+ nsacola (8729840). Water there has been running about 0.52 ft above pred
+ ictions. Flood level used 2.3 ft MLLW. Check the National Weather Servic
+ e water level forecast for Pensacola before you go: https://water.noaa.g
+ ov/gauges/pclf1 . Map flooding with the Sea Level Rise app for Catch the
+  King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-PENS-20270906@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/Chicago:20270906T021000
+DTEND;TZID=America/Chicago:20270906T041000
+SUMMARY:Amplified tide near Pensacola (38% chance of flooding)
+DESCRIPTION:Predicted high tide 1.71 ft MLLW at 3:10 AM at NOAA gauge Pen
+ sacola (8729840). Water there has been running about 0.52 ft above predi
+ ctions. Flood level used 2.3 ft MLLW. Check the National Weather Service
+  water level forecast for Pensacola before you go: https://water.noaa.go
+ v/gauges/pclf1 . Map flooding with the Sea Level Rise app for Catch the 
+ King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-PENS-20270907@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/Chicago:20270907T030600
+DTEND;TZID=America/Chicago:20270907T050600
+SUMMARY:Amplified tide near Pensacola (41% chance of flooding)
+DESCRIPTION:Predicted high tide 1.73 ft MLLW at 4:06 AM at NOAA gauge Pen
+ sacola (8729840). Water there has been running about 0.52 ft above predi
+ ctions. Flood level used 2.3 ft MLLW. Check the National Weather Service
+  water level forecast for Pensacola before you go: https://water.noaa.go
+ v/gauges/pclf1 . Map flooding with the Sea Level Rise app for Catch the 
+ King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-PENS-20270908@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/Chicago:20270908T041500
+DTEND;TZID=America/Chicago:20270908T061500
+SUMMARY:Amplified tide near Pensacola (40% chance of flooding)
+DESCRIPTION:Predicted high tide 1.72 ft MLLW at 5:15 AM at NOAA gauge Pen
+ sacola (8729840). Water there has been running about 0.52 ft above predi
+ ctions. Flood level used 2.3 ft MLLW. Check the National Weather Service
+  water level forecast for Pensacola before you go: https://water.noaa.go
+ v/gauges/pclf1 . Map flooding with the Sea Level Rise app for Catch the 
+ King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-PENS-20270909@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/Chicago:20270909T053100
+DTEND;TZID=America/Chicago:20270909T073100
+SUMMARY:Amplified tide near Pensacola (39% chance of flooding)
+DESCRIPTION:Predicted high tide 1.71 ft MLLW at 6:31 AM at NOAA gauge Pen
+ sacola (8729840). Water there has been running about 0.52 ft above predi
+ ctions. Flood level used 2.3 ft MLLW. Check the National Weather Service
+  water level forecast for Pensacola before you go: https://water.noaa.go
+ v/gauges/pclf1 . Map flooding with the Sea Level Rise app for Catch the 
+ King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-PENS-20270910@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/Chicago:20270910T063800
+DTEND;TZID=America/Chicago:20270910T083800
+SUMMARY:Amplified tide near Pensacola (38% chance of flooding)
+DESCRIPTION:Predicted high tide 1.70 ft MLLW at 7:38 AM at NOAA gauge Pen
+ sacola (8729840). Water there has been running about 0.52 ft above predi
+ ctions. Flood level used 2.3 ft MLLW. Check the National Weather Service
+  water level forecast for Pensacola before you go: https://water.noaa.go
+ v/gauges/pclf1 . Map flooding with the Sea Level Rise app for Catch the 
+ King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-PENS-20270911@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/Chicago:20270911T073300
+DTEND;TZID=America/Chicago:20270911T093300
+SUMMARY:Amplified tide near Pensacola (34% chance of flooding)
+DESCRIPTION:Predicted high tide 1.66 ft MLLW at 8:33 AM at NOAA gauge Pen
+ sacola (8729840). Water there has been running about 0.52 ft above predi
+ ctions. Flood level used 2.3 ft MLLW. Check the National Weather Service
+  water level forecast for Pensacola before you go: https://water.noaa.go
+ v/gauges/pclf1 . Map flooding with the Sea Level Rise app for Catch the 
+ King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-PENS-20270920@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/Chicago:20270920T004400
+DTEND;TZID=America/Chicago:20270920T024400
+SUMMARY:Amplified tide near Pensacola (38% chance of flooding)
+DESCRIPTION:Predicted high tide 1.70 ft MLLW at 1:44 AM at NOAA gauge Pen
+ sacola (8729840). Water there has been running about 0.52 ft above predi
+ ctions. Flood level used 2.3 ft MLLW. Check the National Weather Service
+  water level forecast for Pensacola before you go: https://water.noaa.go
+ v/gauges/pclf1 . Map flooding with the Sea Level Rise app for Catch the 
+ King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-PENS-20270921@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/Chicago:20270921T013300
+DTEND;TZID=America/Chicago:20270921T033300
+SUMMARY:Amplified tide near Pensacola (50% chance of flooding)
+DESCRIPTION:Predicted high tide 1.80 ft MLLW at 2:33 AM at NOAA gauge Pen
+ sacola (8729840). Water there has been running about 0.52 ft above predi
+ ctions. Flood level used 2.3 ft MLLW. Check the National Weather Service
+  water level forecast for Pensacola before you go: https://water.noaa.go
+ v/gauges/pclf1 . Map flooding with the Sea Level Rise app for Catch the 
+ King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-PENS-20270922@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/Chicago:20270922T023300
+DTEND;TZID=America/Chicago:20270922T043300
+SUMMARY:King tide near Pensacola (60% chance of flooding)
+DESCRIPTION:Predicted high tide 1.87 ft MLLW at 3:33 AM at NOAA gauge Pen
+ sacola (8729840). Water there has been running about 0.52 ft above predi
+ ctions. Flood level used 2.3 ft MLLW. Check the National Weather Service
+  water level forecast for Pensacola before you go: https://water.noaa.go
+ v/gauges/pclf1 . Map flooding with the Sea Level Rise app for Catch the 
+ King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-PENS-20270923@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/Chicago:20270923T034400
+DTEND;TZID=America/Chicago:20270923T054400
+SUMMARY:King tide near Pensacola (66% chance of flooding)
+DESCRIPTION:Predicted high tide 1.91 ft MLLW at 4:44 AM at NOAA gauge Pen
+ sacola (8729840). Water there has been running about 0.52 ft above predi
+ ctions. Flood level used 2.3 ft MLLW. Check the National Weather Service
+  water level forecast for Pensacola before you go: https://water.noaa.go
+ v/gauges/pclf1 . Map flooding with the Sea Level Rise app for Catch the 
+ King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-PENS-20270924@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/Chicago:20270924T050300
+DTEND;TZID=America/Chicago:20270924T070300
+SUMMARY:King tide near Pensacola (68% chance of flooding)
+DESCRIPTION:Predicted high tide 1.93 ft MLLW at 6:03 AM at NOAA gauge Pen
+ sacola (8729840). Water there has been running about 0.52 ft above predi
+ ctions. Flood level used 2.3 ft MLLW. Check the National Weather Service
+  water level forecast for Pensacola before you go: https://water.noaa.go
+ v/gauges/pclf1 . Map flooding with the Sea Level Rise app for Catch the 
+ King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-PENS-20270925@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/Chicago:20270925T061900
+DTEND;TZID=America/Chicago:20270925T081900
+SUMMARY:King tide near Pensacola (63% chance of flooding)
+DESCRIPTION:Predicted high tide 1.89 ft MLLW at 7:19 AM at NOAA gauge Pen
+ sacola (8729840). Water there has been running about 0.52 ft above predi
+ ctions. Flood level used 2.3 ft MLLW. Check the National Weather Service
+  water level forecast for Pensacola before you go: https://water.noaa.go
+ v/gauges/pclf1 . Map flooding with the Sea Level Rise app for Catch the 
+ King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-PENS-20270926@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/Chicago:20270926T072900
+DTEND;TZID=America/Chicago:20270926T092900
+SUMMARY:Amplified tide near Pensacola (48% chance of flooding)
+DESCRIPTION:Predicted high tide 1.78 ft MLLW at 8:29 AM at NOAA gauge Pen
+ sacola (8729840). Water there has been running about 0.52 ft above predi
+ ctions. Flood level used 2.3 ft MLLW. Check the National Weather Service
+  water level forecast for Pensacola before you go: https://water.noaa.go
+ v/gauges/pclf1 . Map flooding with the Sea Level Rise app for Catch the 
+ King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-PENS-20271002@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/Chicago:20271001T231200
+DTEND;TZID=America/Chicago:20271002T011200
+SUMMARY:Amplified tide near Pensacola (39% chance of flooding)
+DESCRIPTION:Predicted high tide 1.71 ft MLLW at 12:12 AM at NOAA gauge Pe
+ nsacola (8729840). Water there has been running about 0.52 ft above pred
+ ictions. Flood level used 2.3 ft MLLW. Check the National Weather Servic
+ e water level forecast for Pensacola before you go: https://water.noaa.g
+ ov/gauges/pclf1 . Map flooding with the Sea Level Rise app for Catch the
+  King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-PENS-20271003@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/Chicago:20271002T235300
+DTEND;TZID=America/Chicago:20271003T015300
+SUMMARY:King tide near Pensacola (51% chance of flooding)
+DESCRIPTION:Predicted high tide 1.80 ft MLLW at 12:53 AM at NOAA gauge Pe
+ nsacola (8729840). Water there has been running about 0.52 ft above pred
+ ictions. Flood level used 2.3 ft MLLW. Check the National Weather Servic
+ e water level forecast for Pensacola before you go: https://water.noaa.g
+ ov/gauges/pclf1 . Map flooding with the Sea Level Rise app for Catch the
+  King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-PENS-20271004@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/Chicago:20271004T004000
+DTEND;TZID=America/Chicago:20271004T024000
+SUMMARY:King tide near Pensacola (57% chance of flooding)
+DESCRIPTION:Predicted high tide 1.84 ft MLLW at 1:40 AM at NOAA gauge Pen
+ sacola (8729840). Water there has been running about 0.52 ft above predi
+ ctions. Flood level used 2.3 ft MLLW. Check the National Weather Service
+  water level forecast for Pensacola before you go: https://water.noaa.go
+ v/gauges/pclf1 . Map flooding with the Sea Level Rise app for Catch the 
+ King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-PENS-20271005@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/Chicago:20271005T013200
+DTEND;TZID=America/Chicago:20271005T033200
+SUMMARY:King tide near Pensacola (55% chance of flooding)
+DESCRIPTION:Predicted high tide 1.83 ft MLLW at 2:32 AM at NOAA gauge Pen
+ sacola (8729840). Water there has been running about 0.52 ft above predi
+ ctions. Flood level used 2.3 ft MLLW. Check the National Weather Service
+  water level forecast for Pensacola before you go: https://water.noaa.go
+ v/gauges/pclf1 . Map flooding with the Sea Level Rise app for Catch the 
+ King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-PENS-20271006@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/Chicago:20271006T022700
+DTEND;TZID=America/Chicago:20271006T042700
+SUMMARY:Amplified tide near Pensacola (50% chance of flooding)
+DESCRIPTION:Predicted high tide 1.79 ft MLLW at 3:27 AM at NOAA gauge Pen
+ sacola (8729840). Water there has been running about 0.52 ft above predi
+ ctions. Flood level used 2.3 ft MLLW. Check the National Weather Service
+  water level forecast for Pensacola before you go: https://water.noaa.go
+ v/gauges/pclf1 . Map flooding with the Sea Level Rise app for Catch the 
+ King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-PENS-20271007@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/Chicago:20271007T032700
+DTEND;TZID=America/Chicago:20271007T052700
+SUMMARY:Amplified tide near Pensacola (43% chance of flooding)
+DESCRIPTION:Predicted high tide 1.74 ft MLLW at 4:27 AM at NOAA gauge Pen
+ sacola (8729840). Water there has been running about 0.52 ft above predi
+ ctions. Flood level used 2.3 ft MLLW. Check the National Weather Service
+  water level forecast for Pensacola before you go: https://water.noaa.go
+ v/gauges/pclf1 . Map flooding with the Sea Level Rise app for Catch the 
+ King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-PENS-20271008@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/Chicago:20271008T043100
+DTEND;TZID=America/Chicago:20271008T063100
+SUMMARY:Amplified tide near Pensacola (34% chance of flooding)
+DESCRIPTION:Predicted high tide 1.66 ft MLLW at 5:31 AM at NOAA gauge Pen
+ sacola (8729840). Water there has been running about 0.52 ft above predi
+ ctions. Flood level used 2.3 ft MLLW. Check the National Weather Service
+  water level forecast for Pensacola before you go: https://water.noaa.go
+ v/gauges/pclf1 . Map flooding with the Sea Level Rise app for Catch the 
+ King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-PENS-20271016@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/Chicago:20271016T224100
+DTEND;TZID=America/Chicago:20271017T004100
+SUMMARY:Amplified tide near Pensacola (39% chance of flooding)
+DESCRIPTION:Predicted high tide 1.71 ft MLLW at 11:41 PM at NOAA gauge Pe
+ nsacola (8729840). Water there has been running about 0.52 ft above pred
+ ictions. Flood level used 2.3 ft MLLW. Check the National Weather Servic
+ e water level forecast for Pensacola before you go: https://water.noaa.g
+ ov/gauges/pclf1 . Map flooding with the Sea Level Rise app for Catch the
+  King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-PENS-20271018@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/Chicago:20271017T232800
+DTEND;TZID=America/Chicago:20271018T012800
+SUMMARY:King tide near Pensacola (51% chance of flooding)
+DESCRIPTION:Predicted high tide 1.80 ft MLLW at 12:28 AM at NOAA gauge Pe
+ nsacola (8729840). Water there has been running about 0.52 ft above pred
+ ictions. Flood level used 2.3 ft MLLW. Check the National Weather Servic
+ e water level forecast for Pensacola before you go: https://water.noaa.g
+ ov/gauges/pclf1 . Map flooding with the Sea Level Rise app for Catch the
+  King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-PENS-20271019@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/Chicago:20271019T002200
+DTEND;TZID=America/Chicago:20271019T022200
+SUMMARY:King tide near Pensacola (61% chance of flooding)
+DESCRIPTION:Predicted high tide 1.87 ft MLLW at 1:22 AM at NOAA gauge Pen
+ sacola (8729840). Water there has been running about 0.52 ft above predi
+ ctions. Flood level used 2.3 ft MLLW. Check the National Weather Service
+  water level forecast for Pensacola before you go: https://water.noaa.go
+ v/gauges/pclf1 . Map flooding with the Sea Level Rise app for Catch the 
+ King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-PENS-20271020@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/Chicago:20271020T011900
+DTEND;TZID=America/Chicago:20271020T031900
+SUMMARY:King tide near Pensacola (67% chance of flooding)
+DESCRIPTION:Predicted high tide 1.91 ft MLLW at 2:19 AM at NOAA gauge Pen
+ sacola (8729840). Water there has been running about 0.52 ft above predi
+ ctions. Flood level used 2.3 ft MLLW. Check the National Weather Service
+  water level forecast for Pensacola before you go: https://water.noaa.go
+ v/gauges/pclf1 . Map flooding with the Sea Level Rise app for Catch the 
+ King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-PENS-20271021@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/Chicago:20271021T021800
+DTEND;TZID=America/Chicago:20271021T041800
+SUMMARY:King tide near Pensacola (66% chance of flooding)
+DESCRIPTION:Predicted high tide 1.91 ft MLLW at 3:18 AM at NOAA gauge Pen
+ sacola (8729840). Water there has been running about 0.52 ft above predi
+ ctions. Flood level used 2.3 ft MLLW. Check the National Weather Service
+  water level forecast for Pensacola before you go: https://water.noaa.go
+ v/gauges/pclf1 . Map flooding with the Sea Level Rise app for Catch the 
+ King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-PENS-20271022@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/Chicago:20271022T032000
+DTEND;TZID=America/Chicago:20271022T052000
+SUMMARY:King tide near Pensacola (58% chance of flooding)
+DESCRIPTION:Predicted high tide 1.85 ft MLLW at 4:20 AM at NOAA gauge Pen
+ sacola (8729840). Water there has been running about 0.52 ft above predi
+ ctions. Flood level used 2.3 ft MLLW. Check the National Weather Service
+  water level forecast for Pensacola before you go: https://water.noaa.go
+ v/gauges/pclf1 . Map flooding with the Sea Level Rise app for Catch the 
+ King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-PENS-20271023@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/Chicago:20271023T042900
+DTEND;TZID=America/Chicago:20271023T062900
+SUMMARY:Amplified tide near Pensacola (39% chance of flooding)
+DESCRIPTION:Predicted high tide 1.71 ft MLLW at 5:29 AM at NOAA gauge Pen
+ sacola (8729840). Water there has been running about 0.52 ft above predi
+ ctions. Flood level used 2.3 ft MLLW. Check the National Weather Service
+  water level forecast for Pensacola before you go: https://water.noaa.go
+ v/gauges/pclf1 . Map flooding with the Sea Level Rise app for Catch the 
+ King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-PENS-20271029@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/Chicago:20271029T215800
+DTEND;TZID=America/Chicago:20271029T235800
+SUMMARY:Amplified tide near Pensacola (41% chance of flooding)
+DESCRIPTION:Predicted high tide 1.73 ft MLLW at 10:58 PM at NOAA gauge Pe
+ nsacola (8729840). Water there has been running about 0.52 ft above pred
+ ictions. Flood level used 2.3 ft MLLW. Check the National Weather Servic
+ e water level forecast for Pensacola before you go: https://water.noaa.g
+ ov/gauges/pclf1 . Map flooding with the Sea Level Rise app for Catch the
+  King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-PENS-20271030@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/Chicago:20271030T224000
+DTEND;TZID=America/Chicago:20271031T004000
+SUMMARY:Amplified tide near Pensacola (48% chance of flooding)
+DESCRIPTION:Predicted high tide 1.78 ft MLLW at 11:40 PM at NOAA gauge Pe
+ nsacola (8729840). Water there has been running about 0.52 ft above pred
+ ictions. Flood level used 2.3 ft MLLW. Check the National Weather Servic
+ e water level forecast for Pensacola before you go: https://water.noaa.g
+ ov/gauges/pclf1 . Map flooding with the Sea Level Rise app for Catch the
+  King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-PENS-20271101@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/Chicago:20271031T232800
+DTEND;TZID=America/Chicago:20271101T012800
+SUMMARY:Amplified tide near Pensacola (48% chance of flooding)
+DESCRIPTION:Predicted high tide 1.78 ft MLLW at 12:28 AM at NOAA gauge Pe
+ nsacola (8729840). Water there has been running about 0.52 ft above pred
+ ictions. Flood level used 2.3 ft MLLW. Check the National Weather Servic
+ e water level forecast for Pensacola before you go: https://water.noaa.g
+ ov/gauges/pclf1 . Map flooding with the Sea Level Rise app for Catch the
+  King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-PENS-20271102@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/Chicago:20271102T001800
+DTEND;TZID=America/Chicago:20271102T021800
+SUMMARY:Amplified tide near Pensacola (45% chance of flooding)
+DESCRIPTION:Predicted high tide 1.75 ft MLLW at 1:18 AM at NOAA gauge Pen
+ sacola (8729840). Water there has been running about 0.52 ft above predi
+ ctions. Flood level used 2.3 ft MLLW. Check the National Weather Service
+  water level forecast for Pensacola before you go: https://water.noaa.go
+ v/gauges/pclf1 . Map flooding with the Sea Level Rise app for Catch the 
+ King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-PENS-20271103@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/Chicago:20271103T010600
+DTEND;TZID=America/Chicago:20271103T030600
+SUMMARY:Amplified tide near Pensacola (38% chance of flooding)
+DESCRIPTION:Predicted high tide 1.70 ft MLLW at 2:06 AM at NOAA gauge Pen
+ sacola (8729840). Water there has been running about 0.52 ft above predi
+ ctions. Flood level used 2.3 ft MLLW. Check the National Weather Service
+  water level forecast for Pensacola before you go: https://water.noaa.go
+ v/gauges/pclf1 . Map flooding with the Sea Level Rise app for Catch the 
+ King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-PENS-20271114@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/Chicago:20271114T212700
+DTEND;TZID=America/Chicago:20271114T232700
+SUMMARY:Amplified tide near Pensacola (37% chance of flooding)
+DESCRIPTION:Predicted high tide 1.70 ft MLLW at 10:27 PM at NOAA gauge Pe
+ nsacola (8729840). Water there has been running about 0.52 ft above pred
+ ictions. Flood level used 2.3 ft MLLW. Check the National Weather Servic
+ e water level forecast for Pensacola before you go: https://water.noaa.g
+ ov/gauges/pclf1 . Map flooding with the Sea Level Rise app for Catch the
+  King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-PENS-20271115@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/Chicago:20271115T222400
+DTEND;TZID=America/Chicago:20271116T002400
+SUMMARY:Amplified tide near Pensacola (45% chance of flooding)
+DESCRIPTION:Predicted high tide 1.75 ft MLLW at 11:24 PM at NOAA gauge Pe
+ nsacola (8729840). Water there has been running about 0.52 ft above pred
+ ictions. Flood level used 2.3 ft MLLW. Check the National Weather Servic
+ e water level forecast for Pensacola before you go: https://water.noaa.g
+ ov/gauges/pclf1 . Map flooding with the Sea Level Rise app for Catch the
+  King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-PENS-20271117@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/Chicago:20271116T232000
+DTEND;TZID=America/Chicago:20271117T012000
+SUMMARY:Amplified tide near Pensacola (47% chance of flooding)
+DESCRIPTION:Predicted high tide 1.77 ft MLLW at 12:20 AM at NOAA gauge Pe
+ nsacola (8729840). Water there has been running about 0.52 ft above pred
+ ictions. Flood level used 2.3 ft MLLW. Check the National Weather Servic
+ e water level forecast for Pensacola before you go: https://water.noaa.g
+ ov/gauges/pclf1 . Map flooding with the Sea Level Rise app for Catch the
+  King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-PENS-20271118@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/Chicago:20271118T001300
+DTEND;TZID=America/Chicago:20271118T021300
+SUMMARY:Amplified tide near Pensacola (43% chance of flooding)
+DESCRIPTION:Predicted high tide 1.74 ft MLLW at 1:13 AM at NOAA gauge Pen
+ sacola (8729840). Water there has been running about 0.52 ft above predi
+ ctions. Flood level used 2.3 ft MLLW. Check the National Weather Service
+  water level forecast for Pensacola before you go: https://water.noaa.go
+ v/gauges/pclf1 . Map flooding with the Sea Level Rise app for Catch the 
+ King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-PENS-20271212@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/Chicago:20271212T203400
+DTEND;TZID=America/Chicago:20271212T223400
+SUMMARY:Highest tides of the month near Pensacola (15% chance of flooding)
+DESCRIPTION:Predicted high tide 1.44 ft MLLW at 9:34 PM at NOAA gauge Pen
+ sacola (8729840). Water there has been running about 0.52 ft above predi
+ ctions. Flood level used 2.3 ft MLLW. Check the National Weather Service
+  water level forecast for Pensacola before you go: https://water.noaa.go
+ v/gauges/pclf1 . Map flooding with the Sea Level Rise app for Catch the 
+ King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-PENS-20271213@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/Chicago:20271213T213000
+DTEND;TZID=America/Chicago:20271213T233000
+SUMMARY:Highest tides of the month near Pensacola (19% chance of flooding)
+DESCRIPTION:Predicted high tide 1.50 ft MLLW at 10:30 PM at NOAA gauge Pe
+ nsacola (8729840). Water there has been running about 0.52 ft above pred
+ ictions. Flood level used 2.3 ft MLLW. Check the National Weather Servic
+ e water level forecast for Pensacola before you go: https://water.noaa.g
+ ov/gauges/pclf1 . Map flooding with the Sea Level Rise app for Catch the
+  King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-PENS-20271214@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/Chicago:20271214T222600
+DTEND;TZID=America/Chicago:20271215T002600
+SUMMARY:Highest tides of the month near Pensacola (20% chance of flooding)
+DESCRIPTION:Predicted high tide 1.52 ft MLLW at 11:26 PM at NOAA gauge Pe
+ nsacola (8729840). Water there has been running about 0.52 ft above pred
+ ictions. Flood level used 2.3 ft MLLW. Check the National Weather Servic
+ e water level forecast for Pensacola before you go: https://water.noaa.g
+ ov/gauges/pclf1 . Map flooding with the Sea Level Rise app for Catch the
+  King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,1230 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//VIMS CCRM//Florida Tidal Flooding Calendar 2027//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:2027 high tides (FL) - Port Manatee
+X-WR-TIMEZONE:America/New_York
+REFRESH-INTERVAL;VALUE=DURATION:P7D
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:ctk2027-fl-PTMN-20270119@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270119T204700
+DTEND;TZID=America/New_York:20270119T224700
+SUMMARY:Highest tides of the month near Port Manatee (8% chance of floodi
+ ng)
+DESCRIPTION:Predicted high tide 2.17 ft MLLW at 9:47 PM at NOAA gauge Por
+ t Manatee (8726384). Water there has been running about 0.54 ft above pr
+ edictions. Flood level used 3.2 ft MLLW. Check the National Weather Serv
+ ice water level forecast for Port Manatee before you go: https://water.n
+ oaa.gov/gauges/pmaf1 . Map flooding with the Sea Level Rise app for Catc
+ h the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-PTMN-20270120@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270120T214800
+DTEND;TZID=America/New_York:20270120T234800
+SUMMARY:Highest tides of the month near Port Manatee (13% chance of flood
+ ing)
+DESCRIPTION:Predicted high tide 2.26 ft MLLW at 10:48 PM at NOAA gauge Po
+ rt Manatee (8726384). Water there has been running about 0.54 ft above p
+ redictions. Flood level used 3.2 ft MLLW. Check the National Weather Ser
+ vice water level forecast for Port Manatee before you go: https://water.
+ noaa.gov/gauges/pmaf1 . Map flooding with the Sea Level Rise app for Cat
+ ch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-PTMN-20270121@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270121T224500
+DTEND;TZID=America/New_York:20270122T004500
+SUMMARY:Highest tides of the month near Port Manatee (14% chance of flood
+ ing)
+DESCRIPTION:Predicted high tide 2.29 ft MLLW at 11:45 PM at NOAA gauge Po
+ rt Manatee (8726384). Water there has been running about 0.54 ft above p
+ redictions. Flood level used 3.2 ft MLLW. Check the National Weather Ser
+ vice water level forecast for Port Manatee before you go: https://water.
+ noaa.gov/gauges/pmaf1 . Map flooding with the Sea Level Rise app for Cat
+ ch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-PTMN-20270217@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270217T205200
+DTEND;TZID=America/New_York:20270217T225200
+SUMMARY:Highest tides of the month near Port Manatee (5% chance of floodi
+ ng)
+DESCRIPTION:Predicted high tide 2.03 ft MLLW at 9:52 PM at NOAA gauge Por
+ t Manatee (8726384). Water there has been running about 0.54 ft above pr
+ edictions. Flood level used 3.2 ft MLLW. Check the National Weather Serv
+ ice water level forecast for Port Manatee before you go: https://water.n
+ oaa.gov/gauges/pmaf1 . Map flooding with the Sea Level Rise app for Catc
+ h the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-PTMN-20270218@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270218T215700
+DTEND;TZID=America/New_York:20270218T235700
+SUMMARY:Highest tides of the month near Port Manatee (6% chance of floodi
+ ng)
+DESCRIPTION:Predicted high tide 2.09 ft MLLW at 10:57 PM at NOAA gauge Po
+ rt Manatee (8726384). Water there has been running about 0.54 ft above p
+ redictions. Flood level used 3.2 ft MLLW. Check the National Weather Ser
+ vice water level forecast for Port Manatee before you go: https://water.
+ noaa.gov/gauges/pmaf1 . Map flooding with the Sea Level Rise app for Cat
+ ch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-PTMN-20270219@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270219T225500
+DTEND;TZID=America/New_York:20270220T005500
+SUMMARY:Highest tides of the month near Port Manatee (6% chance of floodi
+ ng)
+DESCRIPTION:Predicted high tide 2.08 ft MLLW at 11:55 PM at NOAA gauge Po
+ rt Manatee (8726384). Water there has been running about 0.54 ft above p
+ redictions. Flood level used 3.2 ft MLLW. Check the National Weather Ser
+ vice water level forecast for Port Manatee before you go: https://water.
+ noaa.gov/gauges/pmaf1 . Map flooding with the Sea Level Rise app for Cat
+ ch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-PTMN-20270325@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270325T140900
+DTEND;TZID=America/New_York:20270325T160900
+SUMMARY:Highest tides of the month near Port Manatee (6% chance of floodi
+ ng)
+DESCRIPTION:Predicted high tide 2.08 ft MLLW at 3:09 PM at NOAA gauge Por
+ t Manatee (8726384). Water there has been running about 0.54 ft above pr
+ edictions. Flood level used 3.2 ft MLLW. Check the National Weather Serv
+ ice water level forecast for Port Manatee before you go: https://water.n
+ oaa.gov/gauges/pmaf1 . Map flooding with the Sea Level Rise app for Catc
+ h the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-PTMN-20270326@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270326T143600
+DTEND;TZID=America/New_York:20270326T163600
+SUMMARY:Highest tides of the month near Port Manatee (6% chance of floodi
+ ng)
+DESCRIPTION:Predicted high tide 2.09 ft MLLW at 3:36 PM at NOAA gauge Por
+ t Manatee (8726384). Water there has been running about 0.54 ft above pr
+ edictions. Flood level used 3.2 ft MLLW. Check the National Weather Serv
+ ice water level forecast for Port Manatee before you go: https://water.n
+ oaa.gov/gauges/pmaf1 . Map flooding with the Sea Level Rise app for Catc
+ h the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-PTMN-20270327@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270327T150400
+DTEND;TZID=America/New_York:20270327T170400
+SUMMARY:Highest tides of the month near Port Manatee (5% chance of floodi
+ ng)
+DESCRIPTION:Predicted high tide 2.05 ft MLLW at 4:04 PM at NOAA gauge Por
+ t Manatee (8726384). Water there has been running about 0.54 ft above pr
+ edictions. Flood level used 3.2 ft MLLW. Check the National Weather Serv
+ ice water level forecast for Port Manatee before you go: https://water.n
+ oaa.gov/gauges/pmaf1 . Map flooding with the Sea Level Rise app for Catc
+ h the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-PTMN-20270409@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270409T133400
+DTEND;TZID=America/New_York:20270409T153400
+SUMMARY:Highest tides of the month near Port Manatee (17% chance of flood
+ ing)
+DESCRIPTION:Predicted high tide 2.34 ft MLLW at 2:34 PM at NOAA gauge Por
+ t Manatee (8726384). Water there has been running about 0.54 ft above pr
+ edictions. Flood level used 3.2 ft MLLW. Check the National Weather Serv
+ ice water level forecast for Port Manatee before you go: https://water.n
+ oaa.gov/gauges/pmaf1 . Map flooding with the Sea Level Rise app for Catc
+ h the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-PTMN-20270410@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270410T140700
+DTEND;TZID=America/New_York:20270410T160700
+SUMMARY:Highest tides of the month near Port Manatee (23% chance of flood
+ ing)
+DESCRIPTION:Predicted high tide 2.40 ft MLLW at 3:07 PM at NOAA gauge Por
+ t Manatee (8726384). Water there has been running about 0.54 ft above pr
+ edictions. Flood level used 3.2 ft MLLW. Check the National Weather Serv
+ ice water level forecast for Port Manatee before you go: https://water.n
+ oaa.gov/gauges/pmaf1 . Map flooding with the Sea Level Rise app for Catc
+ h the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-PTMN-20270411@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270411T144800
+DTEND;TZID=America/New_York:20270411T164800
+SUMMARY:Highest tides of the month near Port Manatee (21% chance of flood
+ ing)
+DESCRIPTION:Predicted high tide 2.38 ft MLLW at 3:48 PM at NOAA gauge Por
+ t Manatee (8726384). Water there has been running about 0.54 ft above pr
+ edictions. Flood level used 3.2 ft MLLW. Check the National Weather Serv
+ ice water level forecast for Port Manatee before you go: https://water.n
+ oaa.gov/gauges/pmaf1 . Map flooding with the Sea Level Rise app for Catc
+ h the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-PTMN-20270507@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270507T122800
+DTEND;TZID=America/New_York:20270507T142800
+SUMMARY:Amplified tide near Port Manatee (47% chance of flooding)
+DESCRIPTION:Predicted high tide 2.61 ft MLLW at 1:28 PM at NOAA gauge Por
+ t Manatee (8726384). Water there has been running about 0.54 ft above pr
+ edictions. Flood level used 3.2 ft MLLW. Check the National Weather Serv
+ ice water level forecast for Port Manatee before you go: https://water.n
+ oaa.gov/gauges/pmaf1 . Map flooding with the Sea Level Rise app for Catc
+ h the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-PTMN-20270508@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270508T130400
+DTEND;TZID=America/New_York:20270508T150400
+SUMMARY:King tide near Port Manatee (57% chance of flooding)
+DESCRIPTION:Predicted high tide 2.68 ft MLLW at 2:04 PM at NOAA gauge Por
+ t Manatee (8726384). Water there has been running about 0.54 ft above pr
+ edictions. Flood level used 3.2 ft MLLW. Check the National Weather Serv
+ ice water level forecast for Port Manatee before you go: https://water.n
+ oaa.gov/gauges/pmaf1 . Map flooding with the Sea Level Rise app for Catc
+ h the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-PTMN-20270509@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270509T134900
+DTEND;TZID=America/New_York:20270509T154900
+SUMMARY:King tide near Port Manatee (53% chance of flooding)
+DESCRIPTION:Predicted high tide 2.65 ft MLLW at 2:49 PM at NOAA gauge Por
+ t Manatee (8726384). Water there has been running about 0.54 ft above pr
+ edictions. Flood level used 3.2 ft MLLW. Check the National Weather Serv
+ ice water level forecast for Port Manatee before you go: https://water.n
+ oaa.gov/gauges/pmaf1 . Map flooding with the Sea Level Rise app for Catc
+ h the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-PTMN-20270510@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270510T144300
+DTEND;TZID=America/New_York:20270510T164300
+SUMMARY:Amplified tide near Port Manatee (38% chance of flooding)
+DESCRIPTION:Predicted high tide 2.54 ft MLLW at 3:43 PM at NOAA gauge Por
+ t Manatee (8726384). Water there has been running about 0.54 ft above pr
+ edictions. Flood level used 3.2 ft MLLW. Check the National Weather Serv
+ ice water level forecast for Port Manatee before you go: https://water.n
+ oaa.gov/gauges/pmaf1 . Map flooding with the Sea Level Rise app for Catc
+ h the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-PTMN-20270520@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270520T115100
+DTEND;TZID=America/New_York:20270520T135100
+SUMMARY:Amplified tide near Port Manatee (35% chance of flooding)
+DESCRIPTION:Predicted high tide 2.51 ft MLLW at 12:51 PM at NOAA gauge Po
+ rt Manatee (8726384). Water there has been running about 0.54 ft above p
+ redictions. Flood level used 3.2 ft MLLW. Check the National Weather Ser
+ vice water level forecast for Port Manatee before you go: https://water.
+ noaa.gov/gauges/pmaf1 . Map flooding with the Sea Level Rise app for Cat
+ ch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-PTMN-20270521@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270521T121800
+DTEND;TZID=America/New_York:20270521T141800
+SUMMARY:Amplified tide near Port Manatee (36% chance of flooding)
+DESCRIPTION:Predicted high tide 2.52 ft MLLW at 1:18 PM at NOAA gauge Por
+ t Manatee (8726384). Water there has been running about 0.54 ft above pr
+ edictions. Flood level used 3.2 ft MLLW. Check the National Weather Serv
+ ice water level forecast for Port Manatee before you go: https://water.n
+ oaa.gov/gauges/pmaf1 . Map flooding with the Sea Level Rise app for Catc
+ h the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-PTMN-20270603@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270603T105300
+DTEND;TZID=America/New_York:20270603T125300
+SUMMARY:Amplified tide near Port Manatee (45% chance of flooding)
+DESCRIPTION:Predicted high tide 2.60 ft MLLW at 11:53 AM at NOAA gauge Po
+ rt Manatee (8726384). Water there has been running about 0.54 ft above p
+ redictions. Flood level used 3.2 ft MLLW. Check the National Weather Ser
+ vice water level forecast for Port Manatee before you go: https://water.
+ noaa.gov/gauges/pmaf1 . Map flooding with the Sea Level Rise app for Cat
+ ch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-PTMN-20270604@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270604T112900
+DTEND;TZID=America/New_York:20270604T132900
+SUMMARY:King tide near Port Manatee (66% chance of flooding)
+DESCRIPTION:Predicted high tide 2.75 ft MLLW at 12:29 PM at NOAA gauge Po
+ rt Manatee (8726384). Water there has been running about 0.54 ft above p
+ redictions. Flood level used 3.2 ft MLLW. Check the National Weather Ser
+ vice water level forecast for Port Manatee before you go: https://water.
+ noaa.gov/gauges/pmaf1 . Map flooding with the Sea Level Rise app for Cat
+ ch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-PTMN-20270605@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270605T121100
+DTEND;TZID=America/New_York:20270605T141100
+SUMMARY:King tide near Port Manatee (76% chance of flooding)
+DESCRIPTION:Predicted high tide 2.83 ft MLLW at 1:11 PM at NOAA gauge Por
+ t Manatee (8726384). Water there has been running about 0.54 ft above pr
+ edictions. Flood level used 3.2 ft MLLW. Check the National Weather Serv
+ ice water level forecast for Port Manatee before you go: https://water.n
+ oaa.gov/gauges/pmaf1 . Map flooding with the Sea Level Rise app for Catc
+ h the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-PTMN-20270606@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270606T130000
+DTEND;TZID=America/New_York:20270606T150000
+SUMMARY:King tide near Port Manatee (76% chance of flooding)
+DESCRIPTION:Predicted high tide 2.83 ft MLLW at 2:00 PM at NOAA gauge Por
+ t Manatee (8726384). Water there has been running about 0.54 ft above pr
+ edictions. Flood level used 3.2 ft MLLW. Check the National Weather Serv
+ ice water level forecast for Port Manatee before you go: https://water.n
+ oaa.gov/gauges/pmaf1 . Map flooding with the Sea Level Rise app for Catc
+ h the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-PTMN-20270607@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270607T135600
+DTEND;TZID=America/New_York:20270607T155600
+SUMMARY:King tide near Port Manatee (65% chance of flooding)
+DESCRIPTION:Predicted high tide 2.74 ft MLLW at 2:56 PM at NOAA gauge Por
+ t Manatee (8726384). Water there has been running about 0.54 ft above pr
+ edictions. Flood level used 3.2 ft MLLW. Check the National Weather Serv
+ ice water level forecast for Port Manatee before you go: https://water.n
+ oaa.gov/gauges/pmaf1 . Map flooding with the Sea Level Rise app for Catc
+ h the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-PTMN-20270608@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270608T150000
+DTEND;TZID=America/New_York:20270608T170000
+SUMMARY:Amplified tide near Port Manatee (39% chance of flooding)
+DESCRIPTION:Predicted high tide 2.55 ft MLLW at 4:00 PM at NOAA gauge Por
+ t Manatee (8726384). Water there has been running about 0.54 ft above pr
+ edictions. Flood level used 3.2 ft MLLW. Check the National Weather Serv
+ ice water level forecast for Port Manatee before you go: https://water.n
+ oaa.gov/gauges/pmaf1 . Map flooding with the Sea Level Rise app for Catc
+ h the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-PTMN-20270617@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270617T105700
+DTEND;TZID=America/New_York:20270617T125700
+SUMMARY:Amplified tide near Port Manatee (36% chance of flooding)
+DESCRIPTION:Predicted high tide 2.52 ft MLLW at 11:57 AM at NOAA gauge Po
+ rt Manatee (8726384). Water there has been running about 0.54 ft above p
+ redictions. Flood level used 3.2 ft MLLW. Check the National Weather Ser
+ vice water level forecast for Port Manatee before you go: https://water.
+ noaa.gov/gauges/pmaf1 . Map flooding with the Sea Level Rise app for Cat
+ ch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-PTMN-20270618@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270618T113100
+DTEND;TZID=America/New_York:20270618T133100
+SUMMARY:Amplified tide near Port Manatee (37% chance of flooding)
+DESCRIPTION:Predicted high tide 2.53 ft MLLW at 12:31 PM at NOAA gauge Po
+ rt Manatee (8726384). Water there has been running about 0.54 ft above p
+ redictions. Flood level used 3.2 ft MLLW. Check the National Weather Ser
+ vice water level forecast for Port Manatee before you go: https://water.
+ noaa.gov/gauges/pmaf1 . Map flooding with the Sea Level Rise app for Cat
+ ch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-PTMN-20270619@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270619T120500
+DTEND;TZID=America/New_York:20270619T140500
+SUMMARY:Amplified tide near Port Manatee (35% chance of flooding)
+DESCRIPTION:Predicted high tide 2.52 ft MLLW at 1:05 PM at NOAA gauge Por
+ t Manatee (8726384). Water there has been running about 0.54 ft above pr
+ edictions. Flood level used 3.2 ft MLLW. Check the National Weather Serv
+ ice water level forecast for Port Manatee before you go: https://water.n
+ oaa.gov/gauges/pmaf1 . Map flooding with the Sea Level Rise app for Catc
+ h the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-PTMN-20270701@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270701T094500
+DTEND;TZID=America/New_York:20270701T114500
+SUMMARY:Amplified tide near Port Manatee (44% chance of flooding)
+DESCRIPTION:Predicted high tide 2.59 ft MLLW at 10:45 AM at NOAA gauge Po
+ rt Manatee (8726384). Water there has been running about 0.54 ft above p
+ redictions. Flood level used 3.2 ft MLLW. Check the National Weather Ser
+ vice water level forecast for Port Manatee before you go: https://water.
+ noaa.gov/gauges/pmaf1 . Map flooding with the Sea Level Rise app for Cat
+ ch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-PTMN-20270702@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270702T103300
+DTEND;TZID=America/New_York:20270702T123300
+SUMMARY:King tide near Port Manatee (66% chance of flooding)
+DESCRIPTION:Predicted high tide 2.75 ft MLLW at 11:33 AM at NOAA gauge Po
+ rt Manatee (8726384). Water there has been running about 0.54 ft above p
+ redictions. Flood level used 3.2 ft MLLW. Check the National Weather Ser
+ vice water level forecast for Port Manatee before you go: https://water.
+ noaa.gov/gauges/pmaf1 . Map flooding with the Sea Level Rise app for Cat
+ ch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-PTMN-20270703@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270703T112300
+DTEND;TZID=America/New_York:20270703T132300
+SUMMARY:King tide near Port Manatee (80% chance of flooding)
+DESCRIPTION:Predicted high tide 2.86 ft MLLW at 12:23 PM at NOAA gauge Po
+ rt Manatee (8726384). Water there has been running about 0.54 ft above p
+ redictions. Flood level used 3.2 ft MLLW. Check the National Weather Ser
+ vice water level forecast for Port Manatee before you go: https://water.
+ noaa.gov/gauges/pmaf1 . Map flooding with the Sea Level Rise app for Cat
+ ch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-PTMN-20270704@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270704T121600
+DTEND;TZID=America/New_York:20270704T141600
+SUMMARY:King tide near Port Manatee (83% chance of flooding)
+DESCRIPTION:Predicted high tide 2.90 ft MLLW at 1:16 PM at NOAA gauge Por
+ t Manatee (8726384). Water there has been running about 0.54 ft above pr
+ edictions. Flood level used 3.2 ft MLLW. Check the National Weather Serv
+ ice water level forecast for Port Manatee before you go: https://water.n
+ oaa.gov/gauges/pmaf1 . Map flooding with the Sea Level Rise app for Catc
+ h the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-PTMN-20270705@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270705T131200
+DTEND;TZID=America/New_York:20270705T151200
+SUMMARY:King tide near Port Manatee (79% chance of flooding)
+DESCRIPTION:Predicted high tide 2.86 ft MLLW at 2:12 PM at NOAA gauge Por
+ t Manatee (8726384). Water there has been running about 0.54 ft above pr
+ edictions. Flood level used 3.2 ft MLLW. Check the National Weather Serv
+ ice water level forecast for Port Manatee before you go: https://water.n
+ oaa.gov/gauges/pmaf1 . Map flooding with the Sea Level Rise app for Catc
+ h the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-PTMN-20270706@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270706T141000
+DTEND;TZID=America/New_York:20270706T161000
+SUMMARY:King tide near Port Manatee (61% chance of flooding)
+DESCRIPTION:Predicted high tide 2.71 ft MLLW at 3:10 PM at NOAA gauge Por
+ t Manatee (8726384). Water there has been running about 0.54 ft above pr
+ edictions. Flood level used 3.2 ft MLLW. Check the National Weather Serv
+ ice water level forecast for Port Manatee before you go: https://water.n
+ oaa.gov/gauges/pmaf1 . Map flooding with the Sea Level Rise app for Catc
+ h the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-PTMN-20270729@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270729T082400
+DTEND;TZID=America/New_York:20270729T102400
+SUMMARY:Amplified tide near Port Manatee (36% chance of flooding)
+DESCRIPTION:Predicted high tide 2.53 ft MLLW at 9:24 AM at NOAA gauge Por
+ t Manatee (8726384). Water there has been running about 0.54 ft above pr
+ edictions. Flood level used 3.2 ft MLLW. Check the National Weather Serv
+ ice water level forecast for Port Manatee before you go: https://water.n
+ oaa.gov/gauges/pmaf1 . Map flooding with the Sea Level Rise app for Catc
+ h the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-PTMN-20270730@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270730T093000
+DTEND;TZID=America/New_York:20270730T113000
+SUMMARY:King tide near Port Manatee (56% chance of flooding)
+DESCRIPTION:Predicted high tide 2.67 ft MLLW at 10:30 AM at NOAA gauge Po
+ rt Manatee (8726384). Water there has been running about 0.54 ft above p
+ redictions. Flood level used 3.2 ft MLLW. Check the National Weather Ser
+ vice water level forecast for Port Manatee before you go: https://water.
+ noaa.gov/gauges/pmaf1 . Map flooding with the Sea Level Rise app for Cat
+ ch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-PTMN-20270731@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270731T103200
+DTEND;TZID=America/New_York:20270731T123200
+SUMMARY:King tide near Port Manatee (74% chance of flooding)
+DESCRIPTION:Predicted high tide 2.81 ft MLLW at 11:32 AM at NOAA gauge Po
+ rt Manatee (8726384). Water there has been running about 0.54 ft above p
+ redictions. Flood level used 3.2 ft MLLW. Check the National Weather Ser
+ vice water level forecast for Port Manatee before you go: https://water.
+ noaa.gov/gauges/pmaf1 . Map flooding with the Sea Level Rise app for Cat
+ ch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-PTMN-20270801@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270801T113000
+DTEND;TZID=America/New_York:20270801T133000
+SUMMARY:King tide near Port Manatee (82% chance of flooding)
+DESCRIPTION:Predicted high tide 2.90 ft MLLW at 12:30 PM at NOAA gauge Po
+ rt Manatee (8726384). Water there has been running about 0.54 ft above p
+ redictions. Flood level used 3.2 ft MLLW. Check the National Weather Ser
+ vice water level forecast for Port Manatee before you go: https://water.
+ noaa.gov/gauges/pmaf1 . Map flooding with the Sea Level Rise app for Cat
+ ch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-PTMN-20270802@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270802T122600
+DTEND;TZID=America/New_York:20270802T142600
+SUMMARY:King tide near Port Manatee (82% chance of flooding)
+DESCRIPTION:Predicted high tide 2.90 ft MLLW at 1:26 PM at NOAA gauge Por
+ t Manatee (8726384). Water there has been running about 0.54 ft above pr
+ edictions. Flood level used 3.2 ft MLLW. Check the National Weather Serv
+ ice water level forecast for Port Manatee before you go: https://water.n
+ oaa.gov/gauges/pmaf1 . Map flooding with the Sea Level Rise app for Catc
+ h the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-PTMN-20270803@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270803T132000
+DTEND;TZID=America/New_York:20270803T152000
+SUMMARY:King tide near Port Manatee (73% chance of flooding)
+DESCRIPTION:Predicted high tide 2.80 ft MLLW at 2:20 PM at NOAA gauge Por
+ t Manatee (8726384). Water there has been running about 0.54 ft above pr
+ edictions. Flood level used 3.2 ft MLLW. Check the National Weather Serv
+ ice water level forecast for Port Manatee before you go: https://water.n
+ oaa.gov/gauges/pmaf1 . Map flooding with the Sea Level Rise app for Catc
+ h the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-PTMN-20270804@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270804T141600
+DTEND;TZID=America/New_York:20270804T161600
+SUMMARY:Amplified tide near Port Manatee (45% chance of flooding)
+DESCRIPTION:Predicted high tide 2.60 ft MLLW at 3:16 PM at NOAA gauge Por
+ t Manatee (8726384). Water there has been running about 0.54 ft above pr
+ edictions. Flood level used 3.2 ft MLLW. Check the National Weather Serv
+ ice water level forecast for Port Manatee before you go: https://water.n
+ oaa.gov/gauges/pmaf1 . Map flooding with the Sea Level Rise app for Catc
+ h the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-PTMN-20270826@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270826T063600
+DTEND;TZID=America/New_York:20270826T083600
+SUMMARY:Amplified tide near Port Manatee (34% chance of flooding)
+DESCRIPTION:Predicted high tide 2.51 ft MLLW at 7:36 AM at NOAA gauge Por
+ t Manatee (8726384). Water there has been running about 0.54 ft above pr
+ edictions. Flood level used 3.2 ft MLLW. Check the National Weather Serv
+ ice water level forecast for Port Manatee before you go: https://water.n
+ oaa.gov/gauges/pmaf1 . Map flooding with the Sea Level Rise app for Catc
+ h the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-PTMN-20270827@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270827T081000
+DTEND;TZID=America/New_York:20270827T101000
+SUMMARY:Amplified tide near Port Manatee (42% chance of flooding)
+DESCRIPTION:Predicted high tide 2.58 ft MLLW at 9:10 AM at NOAA gauge Por
+ t Manatee (8726384). Water there has been running about 0.54 ft above pr
+ edictions. Flood level used 3.2 ft MLLW. Check the National Weather Serv
+ ice water level forecast for Port Manatee before you go: https://water.n
+ oaa.gov/gauges/pmaf1 . Map flooding with the Sea Level Rise app for Catc
+ h the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-PTMN-20270828@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270828T093100
+DTEND;TZID=America/New_York:20270828T113100
+SUMMARY:King tide near Port Manatee (58% chance of flooding)
+DESCRIPTION:Predicted high tide 2.69 ft MLLW at 10:31 AM at NOAA gauge Po
+ rt Manatee (8726384). Water there has been running about 0.54 ft above p
+ redictions. Flood level used 3.2 ft MLLW. Check the National Weather Ser
+ vice water level forecast for Port Manatee before you go: https://water.
+ noaa.gov/gauges/pmaf1 . Map flooding with the Sea Level Rise app for Cat
+ ch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-PTMN-20270829@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270829T103800
+DTEND;TZID=America/New_York:20270829T123800
+SUMMARY:King tide near Port Manatee (71% chance of flooding)
+DESCRIPTION:Predicted high tide 2.78 ft MLLW at 11:38 AM at NOAA gauge Po
+ rt Manatee (8726384). Water there has been running about 0.54 ft above p
+ redictions. Flood level used 3.2 ft MLLW. Check the National Weather Ser
+ vice water level forecast for Port Manatee before you go: https://water.
+ noaa.gov/gauges/pmaf1 . Map flooding with the Sea Level Rise app for Cat
+ ch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-PTMN-20270830@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270830T113700
+DTEND;TZID=America/New_York:20270830T133700
+SUMMARY:King tide near Port Manatee (75% chance of flooding)
+DESCRIPTION:Predicted high tide 2.82 ft MLLW at 12:37 PM at NOAA gauge Po
+ rt Manatee (8726384). Water there has been running about 0.54 ft above p
+ redictions. Flood level used 3.2 ft MLLW. Check the National Weather Ser
+ vice water level forecast for Port Manatee before you go: https://water.
+ noaa.gov/gauges/pmaf1 . Map flooding with the Sea Level Rise app for Cat
+ ch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-PTMN-20270831@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270831T123100
+DTEND;TZID=America/New_York:20270831T143100
+SUMMARY:King tide near Port Manatee (69% chance of flooding)
+DESCRIPTION:Predicted high tide 2.76 ft MLLW at 1:31 PM at NOAA gauge Por
+ t Manatee (8726384). Water there has been running about 0.54 ft above pr
+ edictions. Flood level used 3.2 ft MLLW. Check the National Weather Serv
+ ice water level forecast for Port Manatee before you go: https://water.n
+ oaa.gov/gauges/pmaf1 . Map flooding with the Sea Level Rise app for Catc
+ h the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-PTMN-20270901@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270901T132300
+DTEND;TZID=America/New_York:20270901T152300
+SUMMARY:Amplified tide near Port Manatee (47% chance of flooding)
+DESCRIPTION:Predicted high tide 2.61 ft MLLW at 2:23 PM at NOAA gauge Por
+ t Manatee (8726384). Water there has been running about 0.54 ft above pr
+ edictions. Flood level used 3.2 ft MLLW. Check the National Weather Serv
+ ice water level forecast for Port Manatee before you go: https://water.n
+ oaa.gov/gauges/pmaf1 . Map flooding with the Sea Level Rise app for Catc
+ h the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-PTMN-20270906@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270906T034500
+DTEND;TZID=America/New_York:20270906T054500
+SUMMARY:Amplified tide near Port Manatee (34% chance of flooding)
+DESCRIPTION:Predicted high tide 2.50 ft MLLW at 4:45 AM at NOAA gauge Por
+ t Manatee (8726384). Water there has been running about 0.54 ft above pr
+ edictions. Flood level used 3.2 ft MLLW. Check the National Weather Serv
+ ice water level forecast for Port Manatee before you go: https://water.n
+ oaa.gov/gauges/pmaf1 . Map flooding with the Sea Level Rise app for Catc
+ h the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-PTMN-20270920@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270920T021700
+DTEND;TZID=America/New_York:20270920T041700
+SUMMARY:Amplified tide near Port Manatee (45% chance of flooding)
+DESCRIPTION:Predicted high tide 2.60 ft MLLW at 3:17 AM at NOAA gauge Por
+ t Manatee (8726384). Water there has been running about 0.54 ft above pr
+ edictions. Flood level used 3.2 ft MLLW. Check the National Weather Serv
+ ice water level forecast for Port Manatee before you go: https://water.n
+ oaa.gov/gauges/pmaf1 . Map flooding with the Sea Level Rise app for Catc
+ h the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-PTMN-20270921@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270921T025000
+DTEND;TZID=America/New_York:20270921T045000
+SUMMARY:Amplified tide near Port Manatee (52% chance of flooding)
+DESCRIPTION:Predicted high tide 2.65 ft MLLW at 3:50 AM at NOAA gauge Por
+ t Manatee (8726384). Water there has been running about 0.54 ft above pr
+ edictions. Flood level used 3.2 ft MLLW. Check the National Weather Serv
+ ice water level forecast for Port Manatee before you go: https://water.n
+ oaa.gov/gauges/pmaf1 . Map flooding with the Sea Level Rise app for Catc
+ h the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-PTMN-20270922@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270922T033300
+DTEND;TZID=America/New_York:20270922T053300
+SUMMARY:Amplified tide near Port Manatee (51% chance of flooding)
+DESCRIPTION:Predicted high tide 2.64 ft MLLW at 4:33 AM at NOAA gauge Por
+ t Manatee (8726384). Water there has been running about 0.54 ft above pr
+ edictions. Flood level used 3.2 ft MLLW. Check the National Weather Serv
+ ice water level forecast for Port Manatee before you go: https://water.n
+ oaa.gov/gauges/pmaf1 . Map flooding with the Sea Level Rise app for Catc
+ h the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-PTMN-20270923@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270923T043500
+DTEND;TZID=America/New_York:20270923T063500
+SUMMARY:Amplified tide near Port Manatee (43% chance of flooding)
+DESCRIPTION:Predicted high tide 2.58 ft MLLW at 5:35 AM at NOAA gauge Por
+ t Manatee (8726384). Water there has been running about 0.54 ft above pr
+ edictions. Flood level used 3.2 ft MLLW. Check the National Weather Serv
+ ice water level forecast for Port Manatee before you go: https://water.n
+ oaa.gov/gauges/pmaf1 . Map flooding with the Sea Level Rise app for Catc
+ h the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-PTMN-20270924@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270924T062000
+DTEND;TZID=America/New_York:20270924T082000
+SUMMARY:Amplified tide near Port Manatee (34% chance of flooding)
+DESCRIPTION:Predicted high tide 2.51 ft MLLW at 7:20 AM at NOAA gauge Por
+ t Manatee (8726384). Water there has been running about 0.54 ft above pr
+ edictions. Flood level used 3.2 ft MLLW. Check the National Weather Serv
+ ice water level forecast for Port Manatee before you go: https://water.n
+ oaa.gov/gauges/pmaf1 . Map flooding with the Sea Level Rise app for Catc
+ h the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-PTMN-20270925@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270925T081100
+DTEND;TZID=America/New_York:20270925T101100
+SUMMARY:Amplified tide near Port Manatee (33% chance of flooding)
+DESCRIPTION:Predicted high tide 2.50 ft MLLW at 9:11 AM at NOAA gauge Por
+ t Manatee (8726384). Water there has been running about 0.54 ft above pr
+ edictions. Flood level used 3.2 ft MLLW. Check the National Weather Serv
+ ice water level forecast for Port Manatee before you go: https://water.n
+ oaa.gov/gauges/pmaf1 . Map flooding with the Sea Level Rise app for Catc
+ h the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-PTMN-20270926@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270926T093500
+DTEND;TZID=America/New_York:20270926T113500
+SUMMARY:Amplified tide near Port Manatee (39% chance of flooding)
+DESCRIPTION:Predicted high tide 2.55 ft MLLW at 10:35 AM at NOAA gauge Po
+ rt Manatee (8726384). Water there has been running about 0.54 ft above p
+ redictions. Flood level used 3.2 ft MLLW. Check the National Weather Ser
+ vice water level forecast for Port Manatee before you go: https://water.
+ noaa.gov/gauges/pmaf1 . Map flooding with the Sea Level Rise app for Cat
+ ch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-PTMN-20270927@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270927T104300
+DTEND;TZID=America/New_York:20270927T124300
+SUMMARY:Amplified tide near Port Manatee (42% chance of flooding)
+DESCRIPTION:Predicted high tide 2.58 ft MLLW at 11:43 AM at NOAA gauge Po
+ rt Manatee (8726384). Water there has been running about 0.54 ft above p
+ redictions. Flood level used 3.2 ft MLLW. Check the National Weather Ser
+ vice water level forecast for Port Manatee before you go: https://water.
+ noaa.gov/gauges/pmaf1 . Map flooding with the Sea Level Rise app for Cat
+ ch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-PTMN-20270928@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270928T114100
+DTEND;TZID=America/New_York:20270928T134100
+SUMMARY:Amplified tide near Port Manatee (38% chance of flooding)
+DESCRIPTION:Predicted high tide 2.54 ft MLLW at 12:41 PM at NOAA gauge Po
+ rt Manatee (8726384). Water there has been running about 0.54 ft above p
+ redictions. Flood level used 3.2 ft MLLW. Check the National Weather Ser
+ vice water level forecast for Port Manatee before you go: https://water.
+ noaa.gov/gauges/pmaf1 . Map flooding with the Sea Level Rise app for Cat
+ ch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-PTMN-20271002@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271002T011100
+DTEND;TZID=America/New_York:20271002T031100
+SUMMARY:Amplified tide near Port Manatee (48% chance of flooding)
+DESCRIPTION:Predicted high tide 2.62 ft MLLW at 2:11 AM at NOAA gauge Por
+ t Manatee (8726384). Water there has been running about 0.54 ft above pr
+ edictions. Flood level used 3.2 ft MLLW. Check the National Weather Serv
+ ice water level forecast for Port Manatee before you go: https://water.n
+ oaa.gov/gauges/pmaf1 . Map flooding with the Sea Level Rise app for Catc
+ h the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-PTMN-20271003@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271003T013700
+DTEND;TZID=America/New_York:20271003T033700
+SUMMARY:King tide near Port Manatee (59% chance of flooding)
+DESCRIPTION:Predicted high tide 2.69 ft MLLW at 2:37 AM at NOAA gauge Por
+ t Manatee (8726384). Water there has been running about 0.54 ft above pr
+ edictions. Flood level used 3.2 ft MLLW. Check the National Weather Serv
+ ice water level forecast for Port Manatee before you go: https://water.n
+ oaa.gov/gauges/pmaf1 . Map flooding with the Sea Level Rise app for Catc
+ h the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-PTMN-20271004@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271004T020600
+DTEND;TZID=America/New_York:20271004T040600
+SUMMARY:King tide near Port Manatee (58% chance of flooding)
+DESCRIPTION:Predicted high tide 2.69 ft MLLW at 3:06 AM at NOAA gauge Por
+ t Manatee (8726384). Water there has been running about 0.54 ft above pr
+ edictions. Flood level used 3.2 ft MLLW. Check the National Weather Serv
+ ice water level forecast for Port Manatee before you go: https://water.n
+ oaa.gov/gauges/pmaf1 . Map flooding with the Sea Level Rise app for Catc
+ h the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-PTMN-20271005@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271005T023900
+DTEND;TZID=America/New_York:20271005T043900
+SUMMARY:Amplified tide near Port Manatee (48% chance of flooding)
+DESCRIPTION:Predicted high tide 2.62 ft MLLW at 3:39 AM at NOAA gauge Por
+ t Manatee (8726384). Water there has been running about 0.54 ft above pr
+ edictions. Flood level used 3.2 ft MLLW. Check the National Weather Serv
+ ice water level forecast for Port Manatee before you go: https://water.n
+ oaa.gov/gauges/pmaf1 . Map flooding with the Sea Level Rise app for Catc
+ h the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-PTMN-20271016@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271016T001400
+DTEND;TZID=America/New_York:20271016T021400
+SUMMARY:Amplified tide near Port Manatee (36% chance of flooding)
+DESCRIPTION:Predicted high tide 2.53 ft MLLW at 1:14 AM at NOAA gauge Por
+ t Manatee (8726384). Water there has been running about 0.54 ft above pr
+ edictions. Flood level used 3.2 ft MLLW. Check the National Weather Serv
+ ice water level forecast for Port Manatee before you go: https://water.n
+ oaa.gov/gauges/pmaf1 . Map flooding with the Sea Level Rise app for Catc
+ h the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-PTMN-20271017@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271017T003300
+DTEND;TZID=America/New_York:20271017T023300
+SUMMARY:King tide near Port Manatee (54% chance of flooding)
+DESCRIPTION:Predicted high tide 2.66 ft MLLW at 1:33 AM at NOAA gauge Por
+ t Manatee (8726384). Water there has been running about 0.54 ft above pr
+ edictions. Flood level used 3.2 ft MLLW. Check the National Weather Serv
+ ice water level forecast for Port Manatee before you go: https://water.n
+ oaa.gov/gauges/pmaf1 . Map flooding with the Sea Level Rise app for Catc
+ h the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-PTMN-20271018@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271018T005900
+DTEND;TZID=America/New_York:20271018T025900
+SUMMARY:King tide near Port Manatee (68% chance of flooding)
+DESCRIPTION:Predicted high tide 2.76 ft MLLW at 1:59 AM at NOAA gauge Por
+ t Manatee (8726384). Water there has been running about 0.54 ft above pr
+ edictions. Flood level used 3.2 ft MLLW. Check the National Weather Serv
+ ice water level forecast for Port Manatee before you go: https://water.n
+ oaa.gov/gauges/pmaf1 . Map flooding with the Sea Level Rise app for Catc
+ h the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-PTMN-20271019@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271019T013200
+DTEND;TZID=America/New_York:20271019T033200
+SUMMARY:King tide near Port Manatee (73% chance of flooding)
+DESCRIPTION:Predicted high tide 2.80 ft MLLW at 2:32 AM at NOAA gauge Por
+ t Manatee (8726384). Water there has been running about 0.54 ft above pr
+ edictions. Flood level used 3.2 ft MLLW. Check the National Weather Serv
+ ice water level forecast for Port Manatee before you go: https://water.n
+ oaa.gov/gauges/pmaf1 . Map flooding with the Sea Level Rise app for Catc
+ h the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-PTMN-20271020@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271020T021400
+DTEND;TZID=America/New_York:20271020T041400
+SUMMARY:King tide near Port Manatee (69% chance of flooding)
+DESCRIPTION:Predicted high tide 2.76 ft MLLW at 3:14 AM at NOAA gauge Por
+ t Manatee (8726384). Water there has been running about 0.54 ft above pr
+ edictions. Flood level used 3.2 ft MLLW. Check the National Weather Serv
+ ice water level forecast for Port Manatee before you go: https://water.n
+ oaa.gov/gauges/pmaf1 . Map flooding with the Sea Level Rise app for Catc
+ h the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-PTMN-20271021@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271021T030600
+DTEND;TZID=America/New_York:20271021T050600
+SUMMARY:King tide near Port Manatee (53% chance of flooding)
+DESCRIPTION:Predicted high tide 2.65 ft MLLW at 4:06 AM at NOAA gauge Por
+ t Manatee (8726384). Water there has been running about 0.54 ft above pr
+ edictions. Flood level used 3.2 ft MLLW. Check the National Weather Serv
+ ice water level forecast for Port Manatee before you go: https://water.n
+ oaa.gov/gauges/pmaf1 . Map flooding with the Sea Level Rise app for Catc
+ h the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-PTMN-20271029@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271028T233400
+DTEND;TZID=America/New_York:20271029T013400
+SUMMARY:Amplified tide near Port Manatee (41% chance of flooding)
+DESCRIPTION:Predicted high tide 2.57 ft MLLW at 12:34 AM at NOAA gauge Po
+ rt Manatee (8726384). Water there has been running about 0.54 ft above p
+ redictions. Flood level used 3.2 ft MLLW. Check the National Weather Ser
+ vice water level forecast for Port Manatee before you go: https://water.
+ noaa.gov/gauges/pmaf1 . Map flooding with the Sea Level Rise app for Cat
+ ch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-PTMN-20271030@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271029T235800
+DTEND;TZID=America/New_York:20271030T015800
+SUMMARY:King tide near Port Manatee (58% chance of flooding)
+DESCRIPTION:Predicted high tide 2.69 ft MLLW at 12:58 AM at NOAA gauge Po
+ rt Manatee (8726384). Water there has been running about 0.54 ft above p
+ redictions. Flood level used 3.2 ft MLLW. Check the National Weather Ser
+ vice water level forecast for Port Manatee before you go: https://water.
+ noaa.gov/gauges/pmaf1 . Map flooding with the Sea Level Rise app for Cat
+ ch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-PTMN-20271031@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271031T002400
+DTEND;TZID=America/New_York:20271031T022400
+SUMMARY:King tide near Port Manatee (65% chance of flooding)
+DESCRIPTION:Predicted high tide 2.74 ft MLLW at 1:24 AM at NOAA gauge Por
+ t Manatee (8726384). Water there has been running about 0.54 ft above pr
+ edictions. Flood level used 3.2 ft MLLW. Check the National Weather Serv
+ ice water level forecast for Port Manatee before you go: https://water.n
+ oaa.gov/gauges/pmaf1 . Map flooding with the Sea Level Rise app for Catc
+ h the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-PTMN-20271101@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271101T005200
+DTEND;TZID=America/New_York:20271101T025200
+SUMMARY:King tide near Port Manatee (63% chance of flooding)
+DESCRIPTION:Predicted high tide 2.72 ft MLLW at 1:52 AM at NOAA gauge Por
+ t Manatee (8726384). Water there has been running about 0.54 ft above pr
+ edictions. Flood level used 3.2 ft MLLW. Check the National Weather Serv
+ ice water level forecast for Port Manatee before you go: https://water.n
+ oaa.gov/gauges/pmaf1 . Map flooding with the Sea Level Rise app for Catc
+ h the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-PTMN-20271102@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271102T012300
+DTEND;TZID=America/New_York:20271102T032300
+SUMMARY:Amplified tide near Port Manatee (51% chance of flooding)
+DESCRIPTION:Predicted high tide 2.64 ft MLLW at 2:23 AM at NOAA gauge Por
+ t Manatee (8726384). Water there has been running about 0.54 ft above pr
+ edictions. Flood level used 3.2 ft MLLW. Check the National Weather Serv
+ ice water level forecast for Port Manatee before you go: https://water.n
+ oaa.gov/gauges/pmaf1 . Map flooding with the Sea Level Rise app for Catc
+ h the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-PTMN-20271103@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271103T015900
+DTEND;TZID=America/New_York:20271103T035900
+SUMMARY:Amplified tide near Port Manatee (34% chance of flooding)
+DESCRIPTION:Predicted high tide 2.51 ft MLLW at 2:59 AM at NOAA gauge Por
+ t Manatee (8726384). Water there has been running about 0.54 ft above pr
+ edictions. Flood level used 3.2 ft MLLW. Check the National Weather Serv
+ ice water level forecast for Port Manatee before you go: https://water.n
+ oaa.gov/gauges/pmaf1 . Map flooding with the Sea Level Rise app for Catc
+ h the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-PTMN-20271113@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271113T222800
+DTEND;TZID=America/New_York:20271114T002800
+SUMMARY:Amplified tide near Port Manatee (48% chance of flooding)
+DESCRIPTION:Predicted high tide 2.62 ft MLLW at 11:28 PM at NOAA gauge Po
+ rt Manatee (8726384). Water there has been running about 0.54 ft above p
+ redictions. Flood level used 3.2 ft MLLW. Check the National Weather Ser
+ vice water level forecast for Port Manatee before you go: https://water.
+ noaa.gov/gauges/pmaf1 . Map flooding with the Sea Level Rise app for Cat
+ ch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-PTMN-20271114@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271114T225600
+DTEND;TZID=America/New_York:20271115T005600
+SUMMARY:King tide near Port Manatee (63% chance of flooding)
+DESCRIPTION:Predicted high tide 2.72 ft MLLW at 11:56 PM at NOAA gauge Po
+ rt Manatee (8726384). Water there has been running about 0.54 ft above p
+ redictions. Flood level used 3.2 ft MLLW. Check the National Weather Ser
+ vice water level forecast for Port Manatee before you go: https://water.
+ noaa.gov/gauges/pmaf1 . Map flooding with the Sea Level Rise app for Cat
+ ch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-PTMN-20271116@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271115T233200
+DTEND;TZID=America/New_York:20271116T013200
+SUMMARY:King tide near Port Manatee (69% chance of flooding)
+DESCRIPTION:Predicted high tide 2.76 ft MLLW at 12:32 AM at NOAA gauge Po
+ rt Manatee (8726384). Water there has been running about 0.54 ft above p
+ redictions. Flood level used 3.2 ft MLLW. Check the National Weather Ser
+ vice water level forecast for Port Manatee before you go: https://water.
+ noaa.gov/gauges/pmaf1 . Map flooding with the Sea Level Rise app for Cat
+ ch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-PTMN-20271117@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271117T001600
+DTEND;TZID=America/New_York:20271117T021600
+SUMMARY:King tide near Port Manatee (64% chance of flooding)
+DESCRIPTION:Predicted high tide 2.73 ft MLLW at 1:16 AM at NOAA gauge Por
+ t Manatee (8726384). Water there has been running about 0.54 ft above pr
+ edictions. Flood level used 3.2 ft MLLW. Check the National Weather Serv
+ ice water level forecast for Port Manatee before you go: https://water.n
+ oaa.gov/gauges/pmaf1 . Map flooding with the Sea Level Rise app for Catc
+ h the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-PTMN-20271118@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271118T010800
+DTEND;TZID=America/New_York:20271118T030800
+SUMMARY:Amplified tide near Port Manatee (46% chance of flooding)
+DESCRIPTION:Predicted high tide 2.61 ft MLLW at 2:08 AM at NOAA gauge Por
+ t Manatee (8726384). Water there has been running about 0.54 ft above pr
+ edictions. Flood level used 3.2 ft MLLW. Check the National Weather Serv
+ ice water level forecast for Port Manatee before you go: https://water.n
+ oaa.gov/gauges/pmaf1 . Map flooding with the Sea Level Rise app for Catc
+ h the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-PTMN-20271126@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271126T215600
+DTEND;TZID=America/New_York:20271126T235600
+SUMMARY:Amplified tide near Port Manatee (35% chance of flooding)
+DESCRIPTION:Predicted high tide 2.51 ft MLLW at 10:56 PM at NOAA gauge Po
+ rt Manatee (8726384). Water there has been running about 0.54 ft above p
+ redictions. Flood level used 3.2 ft MLLW. Check the National Weather Ser
+ vice water level forecast for Port Manatee before you go: https://water.
+ noaa.gov/gauges/pmaf1 . Map flooding with the Sea Level Rise app for Cat
+ ch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-PTMN-20271127@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271127T222600
+DTEND;TZID=America/New_York:20271128T002600
+SUMMARY:Amplified tide near Port Manatee (40% chance of flooding)
+DESCRIPTION:Predicted high tide 2.55 ft MLLW at 11:26 PM at NOAA gauge Po
+ rt Manatee (8726384). Water there has been running about 0.54 ft above p
+ redictions. Flood level used 3.2 ft MLLW. Check the National Weather Ser
+ vice water level forecast for Port Manatee before you go: https://water.
+ noaa.gov/gauges/pmaf1 . Map flooding with the Sea Level Rise app for Cat
+ ch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-PTMN-20271128@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271128T225700
+DTEND;TZID=America/New_York:20271129T005700
+SUMMARY:Amplified tide near Port Manatee (37% chance of flooding)
+DESCRIPTION:Predicted high tide 2.53 ft MLLW at 11:57 PM at NOAA gauge Po
+ rt Manatee (8726384). Water there has been running about 0.54 ft above p
+ redictions. Flood level used 3.2 ft MLLW. Check the National Weather Ser
+ vice water level forecast for Port Manatee before you go: https://water.
+ noaa.gov/gauges/pmaf1 . Map flooding with the Sea Level Rise app for Cat
+ ch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-PTMN-20271211@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271211T212600
+DTEND;TZID=America/New_York:20271211T232600
+SUMMARY:Highest tides of the month near Port Manatee (20% chance of flood
+ ing)
+DESCRIPTION:Predicted high tide 2.37 ft MLLW at 10:26 PM at NOAA gauge Po
+ rt Manatee (8726384). Water there has been running about 0.54 ft above p
+ redictions. Flood level used 3.2 ft MLLW. Check the National Weather Ser
+ vice water level forecast for Port Manatee before you go: https://water.
+ noaa.gov/gauges/pmaf1 . Map flooding with the Sea Level Rise app for Cat
+ ch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-PTMN-20271212@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271212T220200
+DTEND;TZID=America/New_York:20271213T000200
+SUMMARY:Highest tides of the month near Port Manatee (33% chance of flood
+ ing)
+DESCRIPTION:Predicted high tide 2.49 ft MLLW at 11:02 PM at NOAA gauge Po
+ rt Manatee (8726384). Water there has been running about 0.54 ft above p
+ redictions. Flood level used 3.2 ft MLLW. Check the National Weather Ser
+ vice water level forecast for Port Manatee before you go: https://water.
+ noaa.gov/gauges/pmaf1 . Map flooding with the Sea Level Rise app for Cat
+ ch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-PTMN-20271213@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271213T224500
+DTEND;TZID=America/New_York:20271214T004500
+SUMMARY:Amplified tide near Port Manatee (40% chance of flooding)
+DESCRIPTION:Predicted high tide 2.56 ft MLLW at 11:45 PM at NOAA gauge Po
+ rt Manatee (8726384). Water there has been running about 0.54 ft above p
+ redictions. Flood level used 3.2 ft MLLW. Check the National Weather Ser
+ vice water level forecast for Port Manatee before you go: https://water.
+ noaa.gov/gauges/pmaf1 . Map flooding with the Sea Level Rise app for Cat
+ ch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-PTMN-20271215@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271214T233300
+DTEND;TZID=America/New_York:20271215T013300
+SUMMARY:Amplified tide near Port Manatee (40% chance of flooding)
+DESCRIPTION:Predicted high tide 2.56 ft MLLW at 12:33 AM at NOAA gauge Po
+ rt Manatee (8726384). Water there has been running about 0.54 ft above p
+ redictions. Flood level used 3.2 ft MLLW. Check the National Weather Ser
+ vice water level forecast for Port Manatee before you go: https://water.
+ noaa.gov/gauges/pmaf1 . Map flooding with the Sea Level Rise app for Cat
+ ch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,716 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//VIMS CCRM//Florida Tidal Flooding Calendar 2027//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:2027 high tides (FL) - Chokoloskee (Everglades City)
+X-WR-TIMEZONE:America/New_York
+REFRESH-INTERVAL;VALUE=DURATION:P7D
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:ctk2027-fl-CHOK-20270122@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270122T001600
+DTEND;TZID=America/New_York:20270122T021600
+SUMMARY:Highest tides of the month near Chokoloskee (Everglades City) (9%
+  chance of flooding)
+DESCRIPTION:Predicted high tide 3.44 ft MLLW at 1:16 AM at NOAA tide stat
+ ion Chokoloskee (Everglades City) (8724919). Predicted only: no water le
+ vel sensor here\, so the chance comes from the NOAA gauge at Naples Bay.
+  Check the National Weather Service water level forecast for Naples Bay 
+ before you go: https://water.noaa.gov/gauges/nbnf1 . Map flooding with t
+ he Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-CHOK-20270123@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270123T010700
+DTEND;TZID=America/New_York:20270123T030700
+SUMMARY:Highest tides of the month near Chokoloskee (Everglades City) (10
+ % chance of flooding)
+DESCRIPTION:Predicted high tide 3.45 ft MLLW at 2:07 AM at NOAA tide stat
+ ion Chokoloskee (Everglades City) (8724919). Predicted only: no water le
+ vel sensor here\, so the chance comes from the NOAA gauge at Naples Bay.
+  Check the National Weather Service water level forecast for Naples Bay 
+ before you go: https://water.noaa.gov/gauges/nbnf1 . Map flooding with t
+ he Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-CHOK-20270124@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270124T020000
+DTEND;TZID=America/New_York:20270124T040000
+SUMMARY:Highest tides of the month near Chokoloskee (Everglades City) (3%
+  chance of flooding)
+DESCRIPTION:Predicted high tide 3.31 ft MLLW at 3:00 AM at NOAA tide stat
+ ion Chokoloskee (Everglades City) (8724919). Predicted only: no water le
+ vel sensor here\, so the chance comes from the NOAA gauge at Naples Bay.
+  Check the National Weather Service water level forecast for Naples Bay 
+ before you go: https://water.noaa.gov/gauges/nbnf1 . Map flooding with t
+ he Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-CHOK-20270219@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270218T232900
+DTEND;TZID=America/New_York:20270219T012900
+SUMMARY:Highest tides of the month near Chokoloskee (Everglades City) (3%
+  chance of flooding)
+DESCRIPTION:Predicted high tide 3.28 ft MLLW at 12:29 AM at NOAA tide sta
+ tion Chokoloskee (Everglades City) (8724919). Predicted only: no water l
+ evel sensor here\, so the chance comes from the NOAA gauge at Naples Bay
+ . Check the National Weather Service water level forecast for Naples Bay
+  before you go: https://water.noaa.gov/gauges/nbnf1 . Map flooding with 
+ the Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-CHOK-20270220@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270220T002100
+DTEND;TZID=America/New_York:20270220T022100
+SUMMARY:Highest tides of the month near Chokoloskee (Everglades City) (5%
+  chance of flooding)
+DESCRIPTION:Predicted high tide 3.39 ft MLLW at 1:21 AM at NOAA tide stat
+ ion Chokoloskee (Everglades City) (8724919). Predicted only: no water le
+ vel sensor here\, so the chance comes from the NOAA gauge at Naples Bay.
+  Check the National Weather Service water level forecast for Naples Bay 
+ before you go: https://water.noaa.gov/gauges/nbnf1 . Map flooding with t
+ he Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-CHOK-20270221@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270221T011000
+DTEND;TZID=America/New_York:20270221T031000
+SUMMARY:Highest tides of the month near Chokoloskee (Everglades City) (4%
+  chance of flooding)
+DESCRIPTION:Predicted high tide 3.36 ft MLLW at 2:10 AM at NOAA tide stat
+ ion Chokoloskee (Everglades City) (8724919). Predicted only: no water le
+ vel sensor here\, so the chance comes from the NOAA gauge at Naples Bay.
+  Check the National Weather Service water level forecast for Naples Bay 
+ before you go: https://water.noaa.gov/gauges/nbnf1 . Map flooding with t
+ he Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-CHOK-20270320@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270320T003200
+DTEND;TZID=America/New_York:20270320T023200
+SUMMARY:Highest tides of the month near Chokoloskee (Everglades City) (3%
+  chance of flooding)
+DESCRIPTION:Predicted high tide 3.24 ft MLLW at 1:32 AM at NOAA tide stat
+ ion Chokoloskee (Everglades City) (8724919). Predicted only: no water le
+ vel sensor here\, so the chance comes from the NOAA gauge at Naples Bay.
+  Check the National Weather Service water level forecast for Naples Bay 
+ before you go: https://water.noaa.gov/gauges/nbnf1 . Map flooding with t
+ he Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-CHOK-20270321@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270321T012200
+DTEND;TZID=America/New_York:20270321T032200
+SUMMARY:Highest tides of the month near Chokoloskee (Everglades City) (3%
+  chance of flooding)
+DESCRIPTION:Predicted high tide 3.28 ft MLLW at 2:22 AM at NOAA tide stat
+ ion Chokoloskee (Everglades City) (8724919). Predicted only: no water le
+ vel sensor here\, so the chance comes from the NOAA gauge at Naples Bay.
+  Check the National Weather Service water level forecast for Naples Bay 
+ before you go: https://water.noaa.gov/gauges/nbnf1 . Map flooding with t
+ he Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-CHOK-20270322@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270322T140900
+DTEND;TZID=America/New_York:20270322T160900
+SUMMARY:Highest tides of the month near Chokoloskee (Everglades City) (2%
+  chance of flooding)
+DESCRIPTION:Predicted high tide 3.06 ft MLLW at 3:09 PM at NOAA tide stat
+ ion Chokoloskee (Everglades City) (8724919). Predicted only: no water le
+ vel sensor here\, so the chance comes from the NOAA gauge at Naples Bay.
+  Check the National Weather Service water level forecast for Naples Bay 
+ before you go: https://water.noaa.gov/gauges/nbnf1 . Map flooding with t
+ he Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-CHOK-20270420@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270420T132700
+DTEND;TZID=America/New_York:20270420T152700
+SUMMARY:Highest tides of the month near Chokoloskee (Everglades City) (4%
+  chance of flooding)
+DESCRIPTION:Predicted high tide 3.33 ft MLLW at 2:27 PM at NOAA tide stat
+ ion Chokoloskee (Everglades City) (8724919). Predicted only: no water le
+ vel sensor here\, so the chance comes from the NOAA gauge at Naples Bay.
+  Check the National Weather Service water level forecast for Naples Bay 
+ before you go: https://water.noaa.gov/gauges/nbnf1 . Map flooding with t
+ he Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-CHOK-20270421@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270421T135400
+DTEND;TZID=America/New_York:20270421T155400
+SUMMARY:Highest tides of the month near Chokoloskee (Everglades City) (4%
+  chance of flooding)
+DESCRIPTION:Predicted high tide 3.38 ft MLLW at 2:54 PM at NOAA tide stat
+ ion Chokoloskee (Everglades City) (8724919). Predicted only: no water le
+ vel sensor here\, so the chance comes from the NOAA gauge at Naples Bay.
+  Check the National Weather Service water level forecast for Naples Bay 
+ before you go: https://water.noaa.gov/gauges/nbnf1 . Map flooding with t
+ he Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-CHOK-20270422@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270422T142200
+DTEND;TZID=America/New_York:20270422T162200
+SUMMARY:Highest tides of the month near Chokoloskee (Everglades City) (4%
+  chance of flooding)
+DESCRIPTION:Predicted high tide 3.35 ft MLLW at 3:22 PM at NOAA tide stat
+ ion Chokoloskee (Everglades City) (8724919). Predicted only: no water le
+ vel sensor here\, so the chance comes from the NOAA gauge at Naples Bay.
+  Check the National Weather Service water level forecast for Naples Bay 
+ before you go: https://water.noaa.gov/gauges/nbnf1 . Map flooding with t
+ he Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-CHOK-20270507@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270507T134600
+DTEND;TZID=America/New_York:20270507T154600
+SUMMARY:Highest tides of the month near Chokoloskee (Everglades City) (16
+ % chance of flooding)
+DESCRIPTION:Predicted high tide 3.54 ft MLLW at 2:46 PM at NOAA tide stat
+ ion Chokoloskee (Everglades City) (8724919). Predicted only: no water le
+ vel sensor here\, so the chance comes from the NOAA gauge at Naples Bay.
+  Check the National Weather Service water level forecast for Naples Bay 
+ before you go: https://water.noaa.gov/gauges/nbnf1 . Map flooding with t
+ he Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-CHOK-20270508@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270508T142100
+DTEND;TZID=America/New_York:20270508T162100
+SUMMARY:Highest tides of the month near Chokoloskee (Everglades City) (17
+ % chance of flooding)
+DESCRIPTION:Predicted high tide 3.58 ft MLLW at 3:21 PM at NOAA tide stat
+ ion Chokoloskee (Everglades City) (8724919). Predicted only: no water le
+ vel sensor here\, so the chance comes from the NOAA gauge at Naples Bay.
+  Check the National Weather Service water level forecast for Naples Bay 
+ before you go: https://water.noaa.gov/gauges/nbnf1 . Map flooding with t
+ he Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-CHOK-20270509@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270509T150400
+DTEND;TZID=America/New_York:20270509T170400
+SUMMARY:Highest tides of the month near Chokoloskee (Everglades City) (15
+ % chance of flooding)
+DESCRIPTION:Predicted high tide 3.53 ft MLLW at 4:04 PM at NOAA tide stat
+ ion Chokoloskee (Everglades City) (8724919). Predicted only: no water le
+ vel sensor here\, so the chance comes from the NOAA gauge at Naples Bay.
+  Check the National Weather Service water level forecast for Naples Bay 
+ before you go: https://water.noaa.gov/gauges/nbnf1 . Map flooding with t
+ he Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-CHOK-20270604@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270604T125400
+DTEND;TZID=America/New_York:20270604T145400
+SUMMARY:Highest tides of the month near Chokoloskee (Everglades City) (24
+ % chance of flooding)
+DESCRIPTION:Predicted high tide 3.65 ft MLLW at 1:54 PM at NOAA tide stat
+ ion Chokoloskee (Everglades City) (8724919). Predicted only: no water le
+ vel sensor here\, so the chance comes from the NOAA gauge at Naples Bay.
+  Check the National Weather Service water level forecast for Naples Bay 
+ before you go: https://water.noaa.gov/gauges/nbnf1 . Map flooding with t
+ he Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-CHOK-20270605@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270605T133300
+DTEND;TZID=America/New_York:20270605T153300
+SUMMARY:Amplified tide near Chokoloskee (Everglades City) (40% chance of 
+ flooding)
+DESCRIPTION:Predicted high tide 3.76 ft MLLW at 2:33 PM at NOAA tide stat
+ ion Chokoloskee (Everglades City) (8724919). Predicted only: no water le
+ vel sensor here\, so the chance comes from the NOAA gauge at Naples Bay.
+  Check the National Weather Service water level forecast for Naples Bay 
+ before you go: https://water.noaa.gov/gauges/nbnf1 . Map flooding with t
+ he Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-CHOK-20270606@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270606T141900
+DTEND;TZID=America/New_York:20270606T161900
+SUMMARY:Amplified tide near Chokoloskee (Everglades City) (40% chance of 
+ flooding)
+DESCRIPTION:Predicted high tide 3.76 ft MLLW at 3:19 PM at NOAA tide stat
+ ion Chokoloskee (Everglades City) (8724919). Predicted only: no water le
+ vel sensor here\, so the chance comes from the NOAA gauge at Naples Bay.
+  Check the National Weather Service water level forecast for Naples Bay 
+ before you go: https://water.noaa.gov/gauges/nbnf1 . Map flooding with t
+ he Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-CHOK-20270703@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270703T125000
+DTEND;TZID=America/New_York:20270703T145000
+SUMMARY:King tide near Chokoloskee (Everglades City) (51% chance of flood
+ ing)
+DESCRIPTION:Predicted high tide 3.84 ft MLLW at 1:50 PM at NOAA tide stat
+ ion Chokoloskee (Everglades City) (8724919). Predicted only: no water le
+ vel sensor here\, so the chance comes from the NOAA gauge at Naples Bay.
+  Check the National Weather Service water level forecast for Naples Bay 
+ before you go: https://water.noaa.gov/gauges/nbnf1 . Map flooding with t
+ he Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-CHOK-20270704@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270704T133800
+DTEND;TZID=America/New_York:20270704T153800
+SUMMARY:King tide near Chokoloskee (Everglades City) (64% chance of flood
+ ing)
+DESCRIPTION:Predicted high tide 3.95 ft MLLW at 2:38 PM at NOAA tide stat
+ ion Chokoloskee (Everglades City) (8724919). Predicted only: no water le
+ vel sensor here\, so the chance comes from the NOAA gauge at Naples Bay.
+  Check the National Weather Service water level forecast for Naples Bay 
+ before you go: https://water.noaa.gov/gauges/nbnf1 . Map flooding with t
+ he Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-CHOK-20270705@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270705T143200
+DTEND;TZID=America/New_York:20270705T163200
+SUMMARY:King tide near Chokoloskee (Everglades City) (62% chance of flood
+ ing)
+DESCRIPTION:Predicted high tide 3.92 ft MLLW at 3:32 PM at NOAA tide stat
+ ion Chokoloskee (Everglades City) (8724919). Predicted only: no water le
+ vel sensor here\, so the chance comes from the NOAA gauge at Naples Bay.
+  Check the National Weather Service water level forecast for Naples Bay 
+ before you go: https://water.noaa.gov/gauges/nbnf1 . Map flooding with t
+ he Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-CHOK-20270706@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270706T153200
+DTEND;TZID=America/New_York:20270706T173200
+SUMMARY:Amplified tide near Chokoloskee (Everglades City) (40% chance of 
+ flooding)
+DESCRIPTION:Predicted high tide 3.76 ft MLLW at 4:32 PM at NOAA tide stat
+ ion Chokoloskee (Everglades City) (8724919). Predicted only: no water le
+ vel sensor here\, so the chance comes from the NOAA gauge at Naples Bay.
+  Check the National Weather Service water level forecast for Naples Bay 
+ before you go: https://water.noaa.gov/gauges/nbnf1 . Map flooding with t
+ he Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-CHOK-20270731@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270731T120100
+DTEND;TZID=America/New_York:20270731T140100
+SUMMARY:King tide near Chokoloskee (Everglades City) (49% chance of flood
+ ing)
+DESCRIPTION:Predicted high tide 3.84 ft MLLW at 1:01 PM at NOAA tide stat
+ ion Chokoloskee (Everglades City) (8724919). Predicted only: no water le
+ vel sensor here\, so the chance comes from the NOAA gauge at Naples Bay.
+  Check the National Weather Service water level forecast for Naples Bay 
+ before you go: https://water.noaa.gov/gauges/nbnf1 . Map flooding with t
+ he Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-CHOK-20270801@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270801T125500
+DTEND;TZID=America/New_York:20270801T145500
+SUMMARY:King tide near Chokoloskee (Everglades City) (78% chance of flood
+ ing)
+DESCRIPTION:Predicted high tide 4.04 ft MLLW at 1:55 PM at NOAA tide stat
+ ion Chokoloskee (Everglades City) (8724919). Predicted only: no water le
+ vel sensor here\, so the chance comes from the NOAA gauge at Naples Bay.
+  Check the National Weather Service water level forecast for Naples Bay 
+ before you go: https://water.noaa.gov/gauges/nbnf1 . Map flooding with t
+ he Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-CHOK-20270802@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270802T134600
+DTEND;TZID=America/New_York:20270802T154600
+SUMMARY:King tide near Chokoloskee (Everglades City) (86% chance of flood
+ ing)
+DESCRIPTION:Predicted high tide 4.13 ft MLLW at 2:46 PM at NOAA tide stat
+ ion Chokoloskee (Everglades City) (8724919). Predicted only: no water le
+ vel sensor here\, so the chance comes from the NOAA gauge at Naples Bay.
+  Check the National Weather Service water level forecast for Naples Bay 
+ before you go: https://water.noaa.gov/gauges/nbnf1 . Map flooding with t
+ he Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-CHOK-20270803@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270803T143900
+DTEND;TZID=America/New_York:20270803T163900
+SUMMARY:King tide near Chokoloskee (Everglades City) (78% chance of flood
+ ing)
+DESCRIPTION:Predicted high tide 4.06 ft MLLW at 3:39 PM at NOAA tide stat
+ ion Chokoloskee (Everglades City) (8724919). Predicted only: no water le
+ vel sensor here\, so the chance comes from the NOAA gauge at Naples Bay.
+  Check the National Weather Service water level forecast for Naples Bay 
+ before you go: https://water.noaa.gov/gauges/nbnf1 . Map flooding with t
+ he Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-CHOK-20270804@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270804T153500
+DTEND;TZID=America/New_York:20270804T173500
+SUMMARY:King tide near Chokoloskee (Everglades City) (52% chance of flood
+ ing)
+DESCRIPTION:Predicted high tide 3.84 ft MLLW at 4:35 PM at NOAA tide stat
+ ion Chokoloskee (Everglades City) (8724919). Predicted only: no water le
+ vel sensor here\, so the chance comes from the NOAA gauge at Naples Bay.
+  Check the National Weather Service water level forecast for Naples Bay 
+ before you go: https://water.noaa.gov/gauges/nbnf1 . Map flooding with t
+ he Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-CHOK-20270829@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270829T120500
+DTEND;TZID=America/New_York:20270829T140500
+SUMMARY:King tide near Chokoloskee (Everglades City) (68% chance of flood
+ ing)
+DESCRIPTION:Predicted high tide 3.98 ft MLLW at 1:05 PM at NOAA tide stat
+ ion Chokoloskee (Everglades City) (8724919). Predicted only: no water le
+ vel sensor here\, so the chance comes from the NOAA gauge at Naples Bay.
+  Check the National Weather Service water level forecast for Naples Bay 
+ before you go: https://water.noaa.gov/gauges/nbnf1 . Map flooding with t
+ he Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-CHOK-20270830@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270830T125900
+DTEND;TZID=America/New_York:20270830T145900
+SUMMARY:King tide near Chokoloskee (Everglades City) (86% chance of flood
+ ing)
+DESCRIPTION:Predicted high tide 4.15 ft MLLW at 1:59 PM at NOAA tide stat
+ ion Chokoloskee (Everglades City) (8724919). Predicted only: no water le
+ vel sensor here\, so the chance comes from the NOAA gauge at Naples Bay.
+  Check the National Weather Service water level forecast for Naples Bay 
+ before you go: https://water.noaa.gov/gauges/nbnf1 . Map flooding with t
+ he Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-CHOK-20270831@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270831T134800
+DTEND;TZID=America/New_York:20270831T154800
+SUMMARY:King tide near Chokoloskee (Everglades City) (87% chance of flood
+ ing)
+DESCRIPTION:Predicted high tide 4.17 ft MLLW at 2:48 PM at NOAA tide stat
+ ion Chokoloskee (Everglades City) (8724919). Predicted only: no water le
+ vel sensor here\, so the chance comes from the NOAA gauge at Naples Bay.
+  Check the National Weather Service water level forecast for Naples Bay 
+ before you go: https://water.noaa.gov/gauges/nbnf1 . Map flooding with t
+ he Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-CHOK-20270901@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270901T143800
+DTEND;TZID=America/New_York:20270901T163800
+SUMMARY:King tide near Chokoloskee (Everglades City) (78% chance of flood
+ ing)
+DESCRIPTION:Predicted high tide 4.05 ft MLLW at 3:38 PM at NOAA tide stat
+ ion Chokoloskee (Everglades City) (8724919). Predicted only: no water le
+ vel sensor here\, so the chance comes from the NOAA gauge at Naples Bay.
+  Check the National Weather Service water level forecast for Naples Bay 
+ before you go: https://water.noaa.gov/gauges/nbnf1 . Map flooding with t
+ he Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-CHOK-20270902@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270902T153000
+DTEND;TZID=America/New_York:20270902T173000
+SUMMARY:Amplified tide near Chokoloskee (Everglades City) (45% chance of 
+ flooding)
+DESCRIPTION:Predicted high tide 3.80 ft MLLW at 4:30 PM at NOAA tide stat
+ ion Chokoloskee (Everglades City) (8724919). Predicted only: no water le
+ vel sensor here\, so the chance comes from the NOAA gauge at Naples Bay.
+  Check the National Weather Service water level forecast for Naples Bay 
+ before you go: https://water.noaa.gov/gauges/nbnf1 . Map flooding with t
+ he Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-CHOK-20270927@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270927T120700
+DTEND;TZID=America/New_York:20270927T140700
+SUMMARY:King tide near Chokoloskee (Everglades City) (56% chance of flood
+ ing)
+DESCRIPTION:Predicted high tide 3.88 ft MLLW at 1:07 PM at NOAA tide stat
+ ion Chokoloskee (Everglades City) (8724919). Predicted only: no water le
+ vel sensor here\, so the chance comes from the NOAA gauge at Naples Bay.
+  Check the National Weather Service water level forecast for Naples Bay 
+ before you go: https://water.noaa.gov/gauges/nbnf1 . Map flooding with t
+ he Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-CHOK-20270928@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270928T130000
+DTEND;TZID=America/New_York:20270928T150000
+SUMMARY:King tide near Chokoloskee (Everglades City) (67% chance of flood
+ ing)
+DESCRIPTION:Predicted high tide 3.97 ft MLLW at 2:00 PM at NOAA tide stat
+ ion Chokoloskee (Everglades City) (8724919). Predicted only: no water le
+ vel sensor here\, so the chance comes from the NOAA gauge at Naples Bay.
+  Check the National Weather Service water level forecast for Naples Bay 
+ before you go: https://water.noaa.gov/gauges/nbnf1 . Map flooding with t
+ he Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-CHOK-20270929@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270929T134800
+DTEND;TZID=America/New_York:20270929T154800
+SUMMARY:King tide near Chokoloskee (Everglades City) (62% chance of flood
+ ing)
+DESCRIPTION:Predicted high tide 3.93 ft MLLW at 2:48 PM at NOAA tide stat
+ ion Chokoloskee (Everglades City) (8724919). Predicted only: no water le
+ vel sensor here\, so the chance comes from the NOAA gauge at Naples Bay.
+  Check the National Weather Service water level forecast for Naples Bay 
+ before you go: https://water.noaa.gov/gauges/nbnf1 . Map flooding with t
+ he Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-CHOK-20270930@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270930T143500
+DTEND;TZID=America/New_York:20270930T163500
+SUMMARY:Amplified tide near Chokoloskee (Everglades City) (42% chance of 
+ flooding)
+DESCRIPTION:Predicted high tide 3.77 ft MLLW at 3:35 PM at NOAA tide stat
+ ion Chokoloskee (Everglades City) (8724919). Predicted only: no water le
+ vel sensor here\, so the chance comes from the NOAA gauge at Naples Bay.
+  Check the National Weather Service water level forecast for Naples Bay 
+ before you go: https://water.noaa.gov/gauges/nbnf1 . Map flooding with t
+ he Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-CHOK-20271001@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271001T020400
+DTEND;TZID=America/New_York:20271001T040400
+SUMMARY:Amplified tide near Chokoloskee (Everglades City) (41% chance of 
+ flooding)
+DESCRIPTION:Predicted high tide 3.77 ft MLLW at 3:04 AM at NOAA tide stat
+ ion Chokoloskee (Everglades City) (8724919). Predicted only: no water le
+ vel sensor here\, so the chance comes from the NOAA gauge at Naples Bay.
+  Check the National Weather Service water level forecast for Naples Bay 
+ before you go: https://water.noaa.gov/gauges/nbnf1 . Map flooding with t
+ he Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-CHOK-20271002@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271002T023300
+DTEND;TZID=America/New_York:20271002T043300
+SUMMARY:Amplified tide near Chokoloskee (Everglades City) (44% chance of 
+ flooding)
+DESCRIPTION:Predicted high tide 3.79 ft MLLW at 3:33 AM at NOAA tide stat
+ ion Chokoloskee (Everglades City) (8724919). Predicted only: no water le
+ vel sensor here\, so the chance comes from the NOAA gauge at Naples Bay.
+  Check the National Weather Service water level forecast for Naples Bay 
+ before you go: https://water.noaa.gov/gauges/nbnf1 . Map flooding with t
+ he Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-CHOK-20271003@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271003T030500
+DTEND;TZID=America/New_York:20271003T050500
+SUMMARY:Highest tides of the month near Chokoloskee (Everglades City) (35
+ % chance of flooding)
+DESCRIPTION:Predicted high tide 3.73 ft MLLW at 4:05 AM at NOAA tide stat
+ ion Chokoloskee (Everglades City) (8724919). Predicted only: no water le
+ vel sensor here\, so the chance comes from the NOAA gauge at Naples Bay.
+  Check the National Weather Service water level forecast for Naples Bay 
+ before you go: https://water.noaa.gov/gauges/nbnf1 . Map flooding with t
+ he Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-CHOK-20271030@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271030T012700
+DTEND;TZID=America/New_York:20271030T032700
+SUMMARY:Amplified tide near Chokoloskee (Everglades City) (40% chance of 
+ flooding)
+DESCRIPTION:Predicted high tide 3.76 ft MLLW at 2:27 AM at NOAA tide stat
+ ion Chokoloskee (Everglades City) (8724919). Predicted only: no water le
+ vel sensor here\, so the chance comes from the NOAA gauge at Naples Bay.
+  Check the National Weather Service water level forecast for Naples Bay 
+ before you go: https://water.noaa.gov/gauges/nbnf1 . Map flooding with t
+ he Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-CHOK-20271115@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271115T002200
+DTEND;TZID=America/New_York:20271115T022200
+SUMMARY:Highest tides of the month near Chokoloskee (Everglades City) (21
+ % chance of flooding)
+DESCRIPTION:Predicted high tide 3.61 ft MLLW at 1:22 AM at NOAA tide stat
+ ion Chokoloskee (Everglades City) (8724919). Predicted only: no water le
+ vel sensor here\, so the chance comes from the NOAA gauge at Naples Bay.
+  Check the National Weather Service water level forecast for Naples Bay 
+ before you go: https://water.noaa.gov/gauges/nbnf1 . Map flooding with t
+ he Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-CHOK-20271116@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271116T005400
+DTEND;TZID=America/New_York:20271116T025400
+SUMMARY:Highest tides of the month near Chokoloskee (Everglades City) (24
+ % chance of flooding)
+DESCRIPTION:Predicted high tide 3.65 ft MLLW at 1:54 AM at NOAA tide stat
+ ion Chokoloskee (Everglades City) (8724919). Predicted only: no water le
+ vel sensor here\, so the chance comes from the NOAA gauge at Naples Bay.
+  Check the National Weather Service water level forecast for Naples Bay 
+ before you go: https://water.noaa.gov/gauges/nbnf1 . Map flooding with t
+ he Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-CHOK-20271117@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271117T013400
+DTEND;TZID=America/New_York:20271117T033400
+SUMMARY:Highest tides of the month near Chokoloskee (Everglades City) (21
+ % chance of flooding)
+DESCRIPTION:Predicted high tide 3.61 ft MLLW at 2:34 AM at NOAA tide stat
+ ion Chokoloskee (Everglades City) (8724919). Predicted only: no water le
+ vel sensor here\, so the chance comes from the NOAA gauge at Naples Bay.
+  Check the National Weather Service water level forecast for Naples Bay 
+ before you go: https://water.noaa.gov/gauges/nbnf1 . Map flooding with t
+ he Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-CHOK-20271214@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271214T001300
+DTEND;TZID=America/New_York:20271214T021300
+SUMMARY:Highest tides of the month near Chokoloskee (Everglades City) (12
+ % chance of flooding)
+DESCRIPTION:Predicted high tide 3.48 ft MLLW at 1:13 AM at NOAA tide stat
+ ion Chokoloskee (Everglades City) (8724919). Predicted only: no water le
+ vel sensor here\, so the chance comes from the NOAA gauge at Naples Bay.
+  Check the National Weather Service water level forecast for Naples Bay 
+ before you go: https://water.noaa.gov/gauges/nbnf1 . Map flooding with t
+ he Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-CHOK-20271215@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271215T005500
+DTEND;TZID=America/New_York:20271215T025500
+SUMMARY:Highest tides of the month near Chokoloskee (Everglades City) (14
+ % chance of flooding)
+DESCRIPTION:Predicted high tide 3.52 ft MLLW at 1:55 AM at NOAA tide stat
+ ion Chokoloskee (Everglades City) (8724919). Predicted only: no water le
+ vel sensor here\, so the chance comes from the NOAA gauge at Naples Bay.
+  Check the National Weather Service water level forecast for Naples Bay 
+ before you go: https://water.noaa.gov/gauges/nbnf1 . Map flooding with t
+ he Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-CHOK-20271216@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271216T014500
+DTEND;TZID=America/New_York:20271216T034500
+SUMMARY:Highest tides of the month near Chokoloskee (Everglades City) (9%
+  chance of flooding)
+DESCRIPTION:Predicted high tide 3.44 ft MLLW at 2:45 AM at NOAA tide stat
+ ion Chokoloskee (Everglades City) (8724919). Predicted only: no water le
+ vel sensor here\, so the chance comes from the NOAA gauge at Naples Bay.
+  Check the National Weather Service water level forecast for Naples Bay 
+ before you go: https://water.noaa.gov/gauges/nbnf1 . Map flooding with t
+ he Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

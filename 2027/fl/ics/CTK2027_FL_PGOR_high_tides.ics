@@ -1,0 +1,1676 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//VIMS CCRM//Florida Tidal Flooding Calendar 2027//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:2027 high tides (FL) - Punta Gorda (Charlotte Harbor)
+X-WR-TIMEZONE:America/New_York
+REFRESH-INTERVAL;VALUE=DURATION:P7D
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:ctk2027-fl-PGOR-20270121@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270120T233300
+DTEND;TZID=America/New_York:20270121T013300
+SUMMARY:Highest tides of the month near Punta Gorda (Charlotte Harbor) (2
+ 0% chance of flooding)
+DESCRIPTION:Predicted high tide 1.96 ft MLLW at 12:33 AM at NOAA tide sta
+ tion Punta Gorda (Charlotte Harbor) (8725744). Predicted only: no water 
+ level sensor here\, so the chance comes from the NOAA gauge at Fort Myer
+ s. Check the National Weather Service water level forecast for Fort Myer
+ s before you go: https://water.noaa.gov/gauges/fmrf1 . Map flooding with
+  the Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-PGOR-20270122@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270122T003200
+DTEND;TZID=America/New_York:20270122T023200
+SUMMARY:Highest tides of the month near Punta Gorda (Charlotte Harbor) (2
+ 3% chance of flooding)
+DESCRIPTION:Predicted high tide 1.99 ft MLLW at 1:32 AM at NOAA tide stat
+ ion Punta Gorda (Charlotte Harbor) (8725744). Predicted only: no water l
+ evel sensor here\, so the chance comes from the NOAA gauge at Fort Myers
+ . Check the National Weather Service water level forecast for Fort Myers
+  before you go: https://water.noaa.gov/gauges/fmrf1 . Map flooding with 
+ the Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-PGOR-20270123@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270123T012900
+DTEND;TZID=America/New_York:20270123T032900
+SUMMARY:Highest tides of the month near Punta Gorda (Charlotte Harbor) (1
+ 9% chance of flooding)
+DESCRIPTION:Predicted high tide 1.95 ft MLLW at 2:29 AM at NOAA tide stat
+ ion Punta Gorda (Charlotte Harbor) (8725744). Predicted only: no water l
+ evel sensor here\, so the chance comes from the NOAA gauge at Fort Myers
+ . Check the National Weather Service water level forecast for Fort Myers
+  before you go: https://water.noaa.gov/gauges/fmrf1 . Map flooding with 
+ the Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-PGOR-20270219@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270218T234400
+DTEND;TZID=America/New_York:20270219T014400
+SUMMARY:Highest tides of the month near Punta Gorda (Charlotte Harbor) (9
+ % chance of flooding)
+DESCRIPTION:Predicted high tide 1.82 ft MLLW at 12:44 AM at NOAA tide sta
+ tion Punta Gorda (Charlotte Harbor) (8725744). Predicted only: no water 
+ level sensor here\, so the chance comes from the NOAA gauge at Fort Myer
+ s. Check the National Weather Service water level forecast for Fort Myer
+ s before you go: https://water.noaa.gov/gauges/fmrf1 . Map flooding with
+  the Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-PGOR-20270220@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270220T004300
+DTEND;TZID=America/New_York:20270220T024300
+SUMMARY:Highest tides of the month near Punta Gorda (Charlotte Harbor) (9
+ % chance of flooding)
+DESCRIPTION:Predicted high tide 1.82 ft MLLW at 1:43 AM at NOAA tide stat
+ ion Punta Gorda (Charlotte Harbor) (8725744). Predicted only: no water l
+ evel sensor here\, so the chance comes from the NOAA gauge at Fort Myers
+ . Check the National Weather Service water level forecast for Fort Myers
+  before you go: https://water.noaa.gov/gauges/fmrf1 . Map flooding with 
+ the Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-PGOR-20270221@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270221T013700
+DTEND;TZID=America/New_York:20270221T033700
+SUMMARY:Highest tides of the month near Punta Gorda (Charlotte Harbor) (6
+ % chance of flooding)
+DESCRIPTION:Predicted high tide 1.74 ft MLLW at 2:37 AM at NOAA tide stat
+ ion Punta Gorda (Charlotte Harbor) (8725744). Predicted only: no water l
+ evel sensor here\, so the chance comes from the NOAA gauge at Fort Myers
+ . Check the National Weather Service water level forecast for Fort Myers
+  before you go: https://water.noaa.gov/gauges/fmrf1 . Map flooding with 
+ the Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-PGOR-20270325@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270325T160000
+DTEND;TZID=America/New_York:20270325T180000
+SUMMARY:Highest tides of the month near Punta Gorda (Charlotte Harbor) (1
+ 0% chance of flooding)
+DESCRIPTION:Predicted high tide 1.84 ft MLLW at 5:00 PM at NOAA tide stat
+ ion Punta Gorda (Charlotte Harbor) (8725744). Predicted only: no water l
+ evel sensor here\, so the chance comes from the NOAA gauge at Fort Myers
+ . Check the National Weather Service water level forecast for Fort Myers
+  before you go: https://water.noaa.gov/gauges/fmrf1 . Map flooding with 
+ the Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-PGOR-20270326@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270326T163000
+DTEND;TZID=America/New_York:20270326T183000
+SUMMARY:Highest tides of the month near Punta Gorda (Charlotte Harbor) (1
+ 1% chance of flooding)
+DESCRIPTION:Predicted high tide 1.85 ft MLLW at 5:30 PM at NOAA tide stat
+ ion Punta Gorda (Charlotte Harbor) (8725744). Predicted only: no water l
+ evel sensor here\, so the chance comes from the NOAA gauge at Fort Myers
+ . Check the National Weather Service water level forecast for Fort Myers
+  before you go: https://water.noaa.gov/gauges/fmrf1 . Map flooding with 
+ the Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-PGOR-20270327@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270327T170400
+DTEND;TZID=America/New_York:20270327T190400
+SUMMARY:Highest tides of the month near Punta Gorda (Charlotte Harbor) (8
+ % chance of flooding)
+DESCRIPTION:Predicted high tide 1.81 ft MLLW at 6:04 PM at NOAA tide stat
+ ion Punta Gorda (Charlotte Harbor) (8725744). Predicted only: no water l
+ evel sensor here\, so the chance comes from the NOAA gauge at Fort Myers
+ . Check the National Weather Service water level forecast for Fort Myers
+  before you go: https://water.noaa.gov/gauges/fmrf1 . Map flooding with 
+ the Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-PGOR-20270409@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270409T153200
+DTEND;TZID=America/New_York:20270409T173200
+SUMMARY:Highest tides of the month near Punta Gorda (Charlotte Harbor) (2
+ 8% chance of flooding)
+DESCRIPTION:Predicted high tide 2.05 ft MLLW at 4:32 PM at NOAA tide stat
+ ion Punta Gorda (Charlotte Harbor) (8725744). Predicted only: no water l
+ evel sensor here\, so the chance comes from the NOAA gauge at Fort Myers
+ . Check the National Weather Service water level forecast for Fort Myers
+  before you go: https://water.noaa.gov/gauges/fmrf1 . Map flooding with 
+ the Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-PGOR-20270410@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270410T160800
+DTEND;TZID=America/New_York:20270410T180800
+SUMMARY:Highest tides of the month near Punta Gorda (Charlotte Harbor) (3
+ 3% chance of flooding)
+DESCRIPTION:Predicted high tide 2.10 ft MLLW at 5:08 PM at NOAA tide stat
+ ion Punta Gorda (Charlotte Harbor) (8725744). Predicted only: no water l
+ evel sensor here\, so the chance comes from the NOAA gauge at Fort Myers
+ . Check the National Weather Service water level forecast for Fort Myers
+  before you go: https://water.noaa.gov/gauges/fmrf1 . Map flooding with 
+ the Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-PGOR-20270411@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270411T165100
+DTEND;TZID=America/New_York:20270411T185100
+SUMMARY:Highest tides of the month near Punta Gorda (Charlotte Harbor) (2
+ 9% chance of flooding)
+DESCRIPTION:Predicted high tide 2.07 ft MLLW at 5:51 PM at NOAA tide stat
+ ion Punta Gorda (Charlotte Harbor) (8725744). Predicted only: no water l
+ evel sensor here\, so the chance comes from the NOAA gauge at Fort Myers
+ . Check the National Weather Service water level forecast for Fort Myers
+  before you go: https://water.noaa.gov/gauges/fmrf1 . Map flooding with 
+ the Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-PGOR-20270506@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270506T135000
+DTEND;TZID=America/New_York:20270506T155000
+SUMMARY:Amplified tide near Punta Gorda (Charlotte Harbor) (38% chance of
+  flooding)
+DESCRIPTION:Predicted high tide 2.17 ft MLLW at 2:50 PM at NOAA tide stat
+ ion Punta Gorda (Charlotte Harbor) (8725744). Predicted only: no water l
+ evel sensor here\, so the chance comes from the NOAA gauge at Fort Myers
+ . Check the National Weather Service water level forecast for Fort Myers
+  before you go: https://water.noaa.gov/gauges/fmrf1 . Map flooding with 
+ the Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-PGOR-20270507@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270507T142200
+DTEND;TZID=America/New_York:20270507T162200
+SUMMARY:Amplified tide near Punta Gorda (Charlotte Harbor) (50% chance of
+  flooding)
+DESCRIPTION:Predicted high tide 2.28 ft MLLW at 3:22 PM at NOAA tide stat
+ ion Punta Gorda (Charlotte Harbor) (8725744). Predicted only: no water l
+ evel sensor here\, so the chance comes from the NOAA gauge at Fort Myers
+ . Check the National Weather Service water level forecast for Fort Myers
+  before you go: https://water.noaa.gov/gauges/fmrf1 . Map flooding with 
+ the Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-PGOR-20270508@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270508T150200
+DTEND;TZID=America/New_York:20270508T170200
+SUMMARY:King tide near Punta Gorda (Charlotte Harbor) (56% chance of floo
+ ding)
+DESCRIPTION:Predicted high tide 2.33 ft MLLW at 4:02 PM at NOAA tide stat
+ ion Punta Gorda (Charlotte Harbor) (8725744). Predicted only: no water l
+ evel sensor here\, so the chance comes from the NOAA gauge at Fort Myers
+ . Check the National Weather Service water level forecast for Fort Myers
+  before you go: https://water.noaa.gov/gauges/fmrf1 . Map flooding with 
+ the Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-PGOR-20270509@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270509T154900
+DTEND;TZID=America/New_York:20270509T174900
+SUMMARY:Amplified tide near Punta Gorda (Charlotte Harbor) (54% chance of
+  flooding)
+DESCRIPTION:Predicted high tide 2.30 ft MLLW at 4:49 PM at NOAA tide stat
+ ion Punta Gorda (Charlotte Harbor) (8725744). Predicted only: no water l
+ evel sensor here\, so the chance comes from the NOAA gauge at Fort Myers
+ . Check the National Weather Service water level forecast for Fort Myers
+  before you go: https://water.noaa.gov/gauges/fmrf1 . Map flooding with 
+ the Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-PGOR-20270510@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270510T164500
+DTEND;TZID=America/New_York:20270510T184500
+SUMMARY:Amplified tide near Punta Gorda (Charlotte Harbor) (41% chance of
+  flooding)
+DESCRIPTION:Predicted high tide 2.19 ft MLLW at 5:45 PM at NOAA tide stat
+ ion Punta Gorda (Charlotte Harbor) (8725744). Predicted only: no water l
+ evel sensor here\, so the chance comes from the NOAA gauge at Fort Myers
+ . Check the National Weather Service water level forecast for Fort Myers
+  before you go: https://water.noaa.gov/gauges/fmrf1 . Map flooding with 
+ the Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-PGOR-20270519@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270519T131200
+DTEND;TZID=America/New_York:20270519T151200
+SUMMARY:Amplified tide near Punta Gorda (Charlotte Harbor) (35% chance of
+  flooding)
+DESCRIPTION:Predicted high tide 2.13 ft MLLW at 2:12 PM at NOAA tide stat
+ ion Punta Gorda (Charlotte Harbor) (8725744). Predicted only: no water l
+ evel sensor here\, so the chance comes from the NOAA gauge at Fort Myers
+ . Check the National Weather Service water level forecast for Fort Myers
+  before you go: https://water.noaa.gov/gauges/fmrf1 . Map flooding with 
+ the Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-PGOR-20270520@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270520T134000
+DTEND;TZID=America/New_York:20270520T154000
+SUMMARY:Amplified tide near Punta Gorda (Charlotte Harbor) (41% chance of
+  flooding)
+DESCRIPTION:Predicted high tide 2.19 ft MLLW at 2:40 PM at NOAA tide stat
+ ion Punta Gorda (Charlotte Harbor) (8725744). Predicted only: no water l
+ evel sensor here\, so the chance comes from the NOAA gauge at Fort Myers
+ . Check the National Weather Service water level forecast for Fort Myers
+  before you go: https://water.noaa.gov/gauges/fmrf1 . Map flooding with 
+ the Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-PGOR-20270521@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270521T141100
+DTEND;TZID=America/New_York:20270521T161100
+SUMMARY:Amplified tide near Punta Gorda (Charlotte Harbor) (42% chance of
+  flooding)
+DESCRIPTION:Predicted high tide 2.20 ft MLLW at 3:11 PM at NOAA tide stat
+ ion Punta Gorda (Charlotte Harbor) (8725744). Predicted only: no water l
+ evel sensor here\, so the chance comes from the NOAA gauge at Fort Myers
+ . Check the National Weather Service water level forecast for Fort Myers
+  before you go: https://water.noaa.gov/gauges/fmrf1 . Map flooding with 
+ the Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-PGOR-20270522@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270522T144600
+DTEND;TZID=America/New_York:20270522T164600
+SUMMARY:Amplified tide near Punta Gorda (Charlotte Harbor) (39% chance of
+  flooding)
+DESCRIPTION:Predicted high tide 2.18 ft MLLW at 3:46 PM at NOAA tide stat
+ ion Punta Gorda (Charlotte Harbor) (8725744). Predicted only: no water l
+ evel sensor here\, so the chance comes from the NOAA gauge at Fort Myers
+ . Check the National Weather Service water level forecast for Fort Myers
+  before you go: https://water.noaa.gov/gauges/fmrf1 . Map flooding with 
+ the Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-PGOR-20270523@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270523T152600
+DTEND;TZID=America/New_York:20270523T172600
+SUMMARY:Amplified tide near Punta Gorda (Charlotte Harbor) (34% chance of
+  flooding)
+DESCRIPTION:Predicted high tide 2.12 ft MLLW at 4:26 PM at NOAA tide stat
+ ion Punta Gorda (Charlotte Harbor) (8725744). Predicted only: no water l
+ evel sensor here\, so the chance comes from the NOAA gauge at Fort Myers
+ . Check the National Weather Service water level forecast for Fort Myers
+  before you go: https://water.noaa.gov/gauges/fmrf1 . Map flooding with 
+ the Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-PGOR-20270603@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270603T124200
+DTEND;TZID=America/New_York:20270603T144200
+SUMMARY:Amplified tide near Punta Gorda (Charlotte Harbor) (49% chance of
+  flooding)
+DESCRIPTION:Predicted high tide 2.26 ft MLLW at 1:42 PM at NOAA tide stat
+ ion Punta Gorda (Charlotte Harbor) (8725744). Predicted only: no water l
+ evel sensor here\, so the chance comes from the NOAA gauge at Fort Myers
+ . Check the National Weather Service water level forecast for Fort Myers
+  before you go: https://water.noaa.gov/gauges/fmrf1 . Map flooding with 
+ the Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-PGOR-20270604@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270604T132000
+DTEND;TZID=America/New_York:20270604T152000
+SUMMARY:King tide near Punta Gorda (Charlotte Harbor) (62% chance of floo
+ ding)
+DESCRIPTION:Predicted high tide 2.39 ft MLLW at 2:20 PM at NOAA tide stat
+ ion Punta Gorda (Charlotte Harbor) (8725744). Predicted only: no water l
+ evel sensor here\, so the chance comes from the NOAA gauge at Fort Myers
+ . Check the National Weather Service water level forecast for Fort Myers
+  before you go: https://water.noaa.gov/gauges/fmrf1 . Map flooding with 
+ the Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-PGOR-20270605@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270605T140400
+DTEND;TZID=America/New_York:20270605T160400
+SUMMARY:King tide near Punta Gorda (Charlotte Harbor) (69% chance of floo
+ ding)
+DESCRIPTION:Predicted high tide 2.45 ft MLLW at 3:04 PM at NOAA tide stat
+ ion Punta Gorda (Charlotte Harbor) (8725744). Predicted only: no water l
+ evel sensor here\, so the chance comes from the NOAA gauge at Fort Myers
+ . Check the National Weather Service water level forecast for Fort Myers
+  before you go: https://water.noaa.gov/gauges/fmrf1 . Map flooding with 
+ the Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-PGOR-20270606@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270606T145500
+DTEND;TZID=America/New_York:20270606T165500
+SUMMARY:King tide near Punta Gorda (Charlotte Harbor) (68% chance of floo
+ ding)
+DESCRIPTION:Predicted high tide 2.45 ft MLLW at 3:55 PM at NOAA tide stat
+ ion Punta Gorda (Charlotte Harbor) (8725744). Predicted only: no water l
+ evel sensor here\, so the chance comes from the NOAA gauge at Fort Myers
+ . Check the National Weather Service water level forecast for Fort Myers
+  before you go: https://water.noaa.gov/gauges/fmrf1 . Map flooding with 
+ the Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-PGOR-20270607@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270607T155200
+DTEND;TZID=America/New_York:20270607T175200
+SUMMARY:King tide near Punta Gorda (Charlotte Harbor) (60% chance of floo
+ ding)
+DESCRIPTION:Predicted high tide 2.36 ft MLLW at 4:52 PM at NOAA tide stat
+ ion Punta Gorda (Charlotte Harbor) (8725744). Predicted only: no water l
+ evel sensor here\, so the chance comes from the NOAA gauge at Fort Myers
+ . Check the National Weather Service water level forecast for Fort Myers
+  before you go: https://water.noaa.gov/gauges/fmrf1 . Map flooding with 
+ the Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-PGOR-20270608@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270608T165400
+DTEND;TZID=America/New_York:20270608T185400
+SUMMARY:Amplified tide near Punta Gorda (Charlotte Harbor) (41% chance of
+  flooding)
+DESCRIPTION:Predicted high tide 2.19 ft MLLW at 5:54 PM at NOAA tide stat
+ ion Punta Gorda (Charlotte Harbor) (8725744). Predicted only: no water l
+ evel sensor here\, so the chance comes from the NOAA gauge at Fort Myers
+ . Check the National Weather Service water level forecast for Fort Myers
+  before you go: https://water.noaa.gov/gauges/fmrf1 . Map flooding with 
+ the Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-PGOR-20270616@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270616T120900
+DTEND;TZID=America/New_York:20270616T140900
+SUMMARY:Amplified tide near Punta Gorda (Charlotte Harbor) (35% chance of
+  flooding)
+DESCRIPTION:Predicted high tide 2.13 ft MLLW at 1:09 PM at NOAA tide stat
+ ion Punta Gorda (Charlotte Harbor) (8725744). Predicted only: no water l
+ evel sensor here\, so the chance comes from the NOAA gauge at Fort Myers
+ . Check the National Weather Service water level forecast for Fort Myers
+  before you go: https://water.noaa.gov/gauges/fmrf1 . Map flooding with 
+ the Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-PGOR-20270617@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270617T124300
+DTEND;TZID=America/New_York:20270617T144300
+SUMMARY:Amplified tide near Punta Gorda (Charlotte Harbor) (41% chance of
+  flooding)
+DESCRIPTION:Predicted high tide 2.19 ft MLLW at 1:43 PM at NOAA tide stat
+ ion Punta Gorda (Charlotte Harbor) (8725744). Predicted only: no water l
+ evel sensor here\, so the chance comes from the NOAA gauge at Fort Myers
+ . Check the National Weather Service water level forecast for Fort Myers
+  before you go: https://water.noaa.gov/gauges/fmrf1 . Map flooding with 
+ the Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-PGOR-20270618@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270618T131900
+DTEND;TZID=America/New_York:20270618T151900
+SUMMARY:Amplified tide near Punta Gorda (Charlotte Harbor) (43% chance of
+  flooding)
+DESCRIPTION:Predicted high tide 2.21 ft MLLW at 2:19 PM at NOAA tide stat
+ ion Punta Gorda (Charlotte Harbor) (8725744). Predicted only: no water l
+ evel sensor here\, so the chance comes from the NOAA gauge at Fort Myers
+ . Check the National Weather Service water level forecast for Fort Myers
+  before you go: https://water.noaa.gov/gauges/fmrf1 . Map flooding with 
+ the Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-PGOR-20270619@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270619T135700
+DTEND;TZID=America/New_York:20270619T155700
+SUMMARY:Amplified tide near Punta Gorda (Charlotte Harbor) (43% chance of
+  flooding)
+DESCRIPTION:Predicted high tide 2.21 ft MLLW at 2:57 PM at NOAA tide stat
+ ion Punta Gorda (Charlotte Harbor) (8725744). Predicted only: no water l
+ evel sensor here\, so the chance comes from the NOAA gauge at Fort Myers
+ . Check the National Weather Service water level forecast for Fort Myers
+  before you go: https://water.noaa.gov/gauges/fmrf1 . Map flooding with 
+ the Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-PGOR-20270620@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270620T143700
+DTEND;TZID=America/New_York:20270620T163700
+SUMMARY:Amplified tide near Punta Gorda (Charlotte Harbor) (39% chance of
+  flooding)
+DESCRIPTION:Predicted high tide 2.18 ft MLLW at 3:37 PM at NOAA tide stat
+ ion Punta Gorda (Charlotte Harbor) (8725744). Predicted only: no water l
+ evel sensor here\, so the chance comes from the NOAA gauge at Fort Myers
+ . Check the National Weather Service water level forecast for Fort Myers
+  before you go: https://water.noaa.gov/gauges/fmrf1 . Map flooding with 
+ the Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-PGOR-20270621@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270621T152100
+DTEND;TZID=America/New_York:20270621T172100
+SUMMARY:Amplified tide near Punta Gorda (Charlotte Harbor) (34% chance of
+  flooding)
+DESCRIPTION:Predicted high tide 2.12 ft MLLW at 4:21 PM at NOAA tide stat
+ ion Punta Gorda (Charlotte Harbor) (8725744). Predicted only: no water l
+ evel sensor here\, so the chance comes from the NOAA gauge at Fort Myers
+ . Check the National Weather Service water level forecast for Fort Myers
+  before you go: https://water.noaa.gov/gauges/fmrf1 . Map flooding with 
+ the Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-PGOR-20270701@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270701T113100
+DTEND;TZID=America/New_York:20270701T133100
+SUMMARY:Amplified tide near Punta Gorda (Charlotte Harbor) (47% chance of
+  flooding)
+DESCRIPTION:Predicted high tide 2.24 ft MLLW at 12:31 PM at NOAA tide sta
+ tion Punta Gorda (Charlotte Harbor) (8725744). Predicted only: no water 
+ level sensor here\, so the chance comes from the NOAA gauge at Fort Myer
+ s. Check the National Weather Service water level forecast for Fort Myer
+ s before you go: https://water.noaa.gov/gauges/fmrf1 . Map flooding with
+  the Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-PGOR-20270702@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270702T121900
+DTEND;TZID=America/New_York:20270702T141900
+SUMMARY:King tide near Punta Gorda (Charlotte Harbor) (61% chance of floo
+ ding)
+DESCRIPTION:Predicted high tide 2.38 ft MLLW at 1:19 PM at NOAA tide stat
+ ion Punta Gorda (Charlotte Harbor) (8725744). Predicted only: no water l
+ evel sensor here\, so the chance comes from the NOAA gauge at Fort Myers
+ . Check the National Weather Service water level forecast for Fort Myers
+  before you go: https://water.noaa.gov/gauges/fmrf1 . Map flooding with 
+ the Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-PGOR-20270703@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270703T131000
+DTEND;TZID=America/New_York:20270703T151000
+SUMMARY:King tide near Punta Gorda (Charlotte Harbor) (70% chance of floo
+ ding)
+DESCRIPTION:Predicted high tide 2.48 ft MLLW at 2:10 PM at NOAA tide stat
+ ion Punta Gorda (Charlotte Harbor) (8725744). Predicted only: no water l
+ evel sensor here\, so the chance comes from the NOAA gauge at Fort Myers
+ . Check the National Weather Service water level forecast for Fort Myers
+  before you go: https://water.noaa.gov/gauges/fmrf1 . Map flooding with 
+ the Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-PGOR-20270704@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270704T140400
+DTEND;TZID=America/New_York:20270704T160400
+SUMMARY:King tide near Punta Gorda (Charlotte Harbor) (73% chance of floo
+ ding)
+DESCRIPTION:Predicted high tide 2.51 ft MLLW at 3:04 PM at NOAA tide stat
+ ion Punta Gorda (Charlotte Harbor) (8725744). Predicted only: no water l
+ evel sensor here\, so the chance comes from the NOAA gauge at Fort Myers
+ . Check the National Weather Service water level forecast for Fort Myers
+  before you go: https://water.noaa.gov/gauges/fmrf1 . Map flooding with 
+ the Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-PGOR-20270705@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270705T150100
+DTEND;TZID=America/New_York:20270705T170100
+SUMMARY:King tide near Punta Gorda (Charlotte Harbor) (69% chance of floo
+ ding)
+DESCRIPTION:Predicted high tide 2.46 ft MLLW at 4:01 PM at NOAA tide stat
+ ion Punta Gorda (Charlotte Harbor) (8725744). Predicted only: no water l
+ evel sensor here\, so the chance comes from the NOAA gauge at Fort Myers
+ . Check the National Weather Service water level forecast for Fort Myers
+  before you go: https://water.noaa.gov/gauges/fmrf1 . Map flooding with 
+ the Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-PGOR-20270706@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270706T160100
+DTEND;TZID=America/New_York:20270706T180100
+SUMMARY:King tide near Punta Gorda (Charlotte Harbor) (57% chance of floo
+ ding)
+DESCRIPTION:Predicted high tide 2.33 ft MLLW at 5:01 PM at NOAA tide stat
+ ion Punta Gorda (Charlotte Harbor) (8725744). Predicted only: no water l
+ evel sensor here\, so the chance comes from the NOAA gauge at Fort Myers
+ . Check the National Weather Service water level forecast for Fort Myers
+  before you go: https://water.noaa.gov/gauges/fmrf1 . Map flooding with 
+ the Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-PGOR-20270707@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270707T170200
+DTEND;TZID=America/New_York:20270707T190200
+SUMMARY:Amplified tide near Punta Gorda (Charlotte Harbor) (34% chance of
+  flooding)
+DESCRIPTION:Predicted high tide 2.12 ft MLLW at 6:02 PM at NOAA tide stat
+ ion Punta Gorda (Charlotte Harbor) (8725744). Predicted only: no water l
+ evel sensor here\, so the chance comes from the NOAA gauge at Fort Myers
+ . Check the National Weather Service water level forecast for Fort Myers
+  before you go: https://water.noaa.gov/gauges/fmrf1 . Map flooding with 
+ the Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-PGOR-20270715@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270715T114700
+DTEND;TZID=America/New_York:20270715T134700
+SUMMARY:Amplified tide near Punta Gorda (Charlotte Harbor) (33% chance of
+  flooding)
+DESCRIPTION:Predicted high tide 2.11 ft MLLW at 12:47 PM at NOAA tide sta
+ tion Punta Gorda (Charlotte Harbor) (8725744). Predicted only: no water 
+ level sensor here\, so the chance comes from the NOAA gauge at Fort Myer
+ s. Check the National Weather Service water level forecast for Fort Myer
+ s before you go: https://water.noaa.gov/gauges/fmrf1 . Map flooding with
+  the Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-PGOR-20270716@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270716T123400
+DTEND;TZID=America/New_York:20270716T143400
+SUMMARY:Amplified tide near Punta Gorda (Charlotte Harbor) (37% chance of
+  flooding)
+DESCRIPTION:Predicted high tide 2.15 ft MLLW at 1:34 PM at NOAA tide stat
+ ion Punta Gorda (Charlotte Harbor) (8725744). Predicted only: no water l
+ evel sensor here\, so the chance comes from the NOAA gauge at Fort Myers
+ . Check the National Weather Service water level forecast for Fort Myers
+  before you go: https://water.noaa.gov/gauges/fmrf1 . Map flooding with 
+ the Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-PGOR-20270717@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270717T131700
+DTEND;TZID=America/New_York:20270717T151700
+SUMMARY:Amplified tide near Punta Gorda (Charlotte Harbor) (39% chance of
+  flooding)
+DESCRIPTION:Predicted high tide 2.17 ft MLLW at 2:17 PM at NOAA tide stat
+ ion Punta Gorda (Charlotte Harbor) (8725744). Predicted only: no water l
+ evel sensor here\, so the chance comes from the NOAA gauge at Fort Myers
+ . Check the National Weather Service water level forecast for Fort Myers
+  before you go: https://water.noaa.gov/gauges/fmrf1 . Map flooding with 
+ the Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-PGOR-20270718@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270718T135800
+DTEND;TZID=America/New_York:20270718T155800
+SUMMARY:Amplified tide near Punta Gorda (Charlotte Harbor) (39% chance of
+  flooding)
+DESCRIPTION:Predicted high tide 2.18 ft MLLW at 2:58 PM at NOAA tide stat
+ ion Punta Gorda (Charlotte Harbor) (8725744). Predicted only: no water l
+ evel sensor here\, so the chance comes from the NOAA gauge at Fort Myers
+ . Check the National Weather Service water level forecast for Fort Myers
+  before you go: https://water.noaa.gov/gauges/fmrf1 . Map flooding with 
+ the Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-PGOR-20270719@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270719T143900
+DTEND;TZID=America/New_York:20270719T163900
+SUMMARY:Amplified tide near Punta Gorda (Charlotte Harbor) (37% chance of
+  flooding)
+DESCRIPTION:Predicted high tide 2.16 ft MLLW at 3:39 PM at NOAA tide stat
+ ion Punta Gorda (Charlotte Harbor) (8725744). Predicted only: no water l
+ evel sensor here\, so the chance comes from the NOAA gauge at Fort Myers
+ . Check the National Weather Service water level forecast for Fort Myers
+  before you go: https://water.noaa.gov/gauges/fmrf1 . Map flooding with 
+ the Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-PGOR-20270720@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270720T152000
+DTEND;TZID=America/New_York:20270720T172000
+SUMMARY:Amplified tide near Punta Gorda (Charlotte Harbor) (33% chance of
+  flooding)
+DESCRIPTION:Predicted high tide 2.11 ft MLLW at 4:20 PM at NOAA tide stat
+ ion Punta Gorda (Charlotte Harbor) (8725744). Predicted only: no water l
+ evel sensor here\, so the chance comes from the NOAA gauge at Fort Myers
+ . Check the National Weather Service water level forecast for Fort Myers
+  before you go: https://water.noaa.gov/gauges/fmrf1 . Map flooding with 
+ the Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-PGOR-20270729@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270729T100800
+DTEND;TZID=America/New_York:20270729T120800
+SUMMARY:Amplified tide near Punta Gorda (Charlotte Harbor) (38% chance of
+  flooding)
+DESCRIPTION:Predicted high tide 2.17 ft MLLW at 11:08 AM at NOAA tide sta
+ tion Punta Gorda (Charlotte Harbor) (8725744). Predicted only: no water 
+ level sensor here\, so the chance comes from the NOAA gauge at Fort Myer
+ s. Check the National Weather Service water level forecast for Fort Myer
+ s before you go: https://water.noaa.gov/gauges/fmrf1 . Map flooding with
+  the Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-PGOR-20270730@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270730T111300
+DTEND;TZID=America/New_York:20270730T131300
+SUMMARY:Amplified tide near Punta Gorda (Charlotte Harbor) (54% chance of
+  flooding)
+DESCRIPTION:Predicted high tide 2.30 ft MLLW at 12:13 PM at NOAA tide sta
+ tion Punta Gorda (Charlotte Harbor) (8725744). Predicted only: no water 
+ level sensor here\, so the chance comes from the NOAA gauge at Fort Myer
+ s. Check the National Weather Service water level forecast for Fort Myer
+ s before you go: https://water.noaa.gov/gauges/fmrf1 . Map flooding with
+  the Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-PGOR-20270731@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270731T121600
+DTEND;TZID=America/New_York:20270731T141600
+SUMMARY:King tide near Punta Gorda (Charlotte Harbor) (65% chance of floo
+ ding)
+DESCRIPTION:Predicted high tide 2.42 ft MLLW at 1:16 PM at NOAA tide stat
+ ion Punta Gorda (Charlotte Harbor) (8725744). Predicted only: no water l
+ evel sensor here\, so the chance comes from the NOAA gauge at Fort Myers
+ . Check the National Weather Service water level forecast for Fort Myers
+  before you go: https://water.noaa.gov/gauges/fmrf1 . Map flooding with 
+ the Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-PGOR-20270801@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270801T131600
+DTEND;TZID=America/New_York:20270801T151600
+SUMMARY:King tide near Punta Gorda (Charlotte Harbor) (71% chance of floo
+ ding)
+DESCRIPTION:Predicted high tide 2.49 ft MLLW at 2:16 PM at NOAA tide stat
+ ion Punta Gorda (Charlotte Harbor) (8725744). Predicted only: no water l
+ evel sensor here\, so the chance comes from the NOAA gauge at Fort Myers
+ . Check the National Weather Service water level forecast for Fort Myers
+  before you go: https://water.noaa.gov/gauges/fmrf1 . Map flooding with 
+ the Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-PGOR-20270802@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270802T141300
+DTEND;TZID=America/New_York:20270802T161300
+SUMMARY:King tide near Punta Gorda (Charlotte Harbor) (71% chance of floo
+ ding)
+DESCRIPTION:Predicted high tide 2.49 ft MLLW at 3:13 PM at NOAA tide stat
+ ion Punta Gorda (Charlotte Harbor) (8725744). Predicted only: no water l
+ evel sensor here\, so the chance comes from the NOAA gauge at Fort Myers
+ . Check the National Weather Service water level forecast for Fort Myers
+  before you go: https://water.noaa.gov/gauges/fmrf1 . Map flooding with 
+ the Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-PGOR-20270803@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270803T150900
+DTEND;TZID=America/New_York:20270803T170900
+SUMMARY:King tide near Punta Gorda (Charlotte Harbor) (63% chance of floo
+ ding)
+DESCRIPTION:Predicted high tide 2.40 ft MLLW at 4:09 PM at NOAA tide stat
+ ion Punta Gorda (Charlotte Harbor) (8725744). Predicted only: no water l
+ evel sensor here\, so the chance comes from the NOAA gauge at Fort Myers
+ . Check the National Weather Service water level forecast for Fort Myers
+  before you go: https://water.noaa.gov/gauges/fmrf1 . Map flooding with 
+ the Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-PGOR-20270804@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270804T160600
+DTEND;TZID=America/New_York:20270804T180600
+SUMMARY:Amplified tide near Punta Gorda (Charlotte Harbor) (46% chance of
+  flooding)
+DESCRIPTION:Predicted high tide 2.23 ft MLLW at 5:06 PM at NOAA tide stat
+ ion Punta Gorda (Charlotte Harbor) (8725744). Predicted only: no water l
+ evel sensor here\, so the chance comes from the NOAA gauge at Fort Myers
+ . Check the National Weather Service water level forecast for Fort Myers
+  before you go: https://water.noaa.gov/gauges/fmrf1 . Map flooding with 
+ the Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-PGOR-20270814@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270814T123800
+DTEND;TZID=America/New_York:20270814T143800
+SUMMARY:Amplified tide near Punta Gorda (Charlotte Harbor) (34% chance of
+  flooding)
+DESCRIPTION:Predicted high tide 2.11 ft MLLW at 1:38 PM at NOAA tide stat
+ ion Punta Gorda (Charlotte Harbor) (8725744). Predicted only: no water l
+ evel sensor here\, so the chance comes from the NOAA gauge at Fort Myers
+ . Check the National Weather Service water level forecast for Fort Myers
+  before you go: https://water.noaa.gov/gauges/fmrf1 . Map flooding with 
+ the Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-PGOR-20270815@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270815T132200
+DTEND;TZID=America/New_York:20270815T152200
+SUMMARY:Amplified tide near Punta Gorda (Charlotte Harbor) (37% chance of
+  flooding)
+DESCRIPTION:Predicted high tide 2.15 ft MLLW at 2:22 PM at NOAA tide stat
+ ion Punta Gorda (Charlotte Harbor) (8725744). Predicted only: no water l
+ evel sensor here\, so the chance comes from the NOAA gauge at Fort Myers
+ . Check the National Weather Service water level forecast for Fort Myers
+  before you go: https://water.noaa.gov/gauges/fmrf1 . Map flooding with 
+ the Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-PGOR-20270816@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270816T140100
+DTEND;TZID=America/New_York:20270816T160100
+SUMMARY:Amplified tide near Punta Gorda (Charlotte Harbor) (37% chance of
+  flooding)
+DESCRIPTION:Predicted high tide 2.16 ft MLLW at 3:01 PM at NOAA tide stat
+ ion Punta Gorda (Charlotte Harbor) (8725744). Predicted only: no water l
+ evel sensor here\, so the chance comes from the NOAA gauge at Fort Myers
+ . Check the National Weather Service water level forecast for Fort Myers
+  before you go: https://water.noaa.gov/gauges/fmrf1 . Map flooding with 
+ the Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-PGOR-20270817@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270817T143900
+DTEND;TZID=America/New_York:20270817T163900
+SUMMARY:Amplified tide near Punta Gorda (Charlotte Harbor) (35% chance of
+  flooding)
+DESCRIPTION:Predicted high tide 2.13 ft MLLW at 3:39 PM at NOAA tide stat
+ ion Punta Gorda (Charlotte Harbor) (8725744). Predicted only: no water l
+ evel sensor here\, so the chance comes from the NOAA gauge at Fort Myers
+ . Check the National Weather Service water level forecast for Fort Myers
+  before you go: https://water.noaa.gov/gauges/fmrf1 . Map flooding with 
+ the Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-PGOR-20270825@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270825T071500
+DTEND;TZID=America/New_York:20270825T091500
+SUMMARY:Amplified tide near Punta Gorda (Charlotte Harbor) (34% chance of
+  flooding)
+DESCRIPTION:Predicted high tide 2.11 ft MLLW at 8:15 AM at NOAA tide stat
+ ion Punta Gorda (Charlotte Harbor) (8725744). Predicted only: no water l
+ evel sensor here\, so the chance comes from the NOAA gauge at Fort Myers
+ . Check the National Weather Service water level forecast for Fort Myers
+  before you go: https://water.noaa.gov/gauges/fmrf1 . Map flooding with 
+ the Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-PGOR-20270826@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270826T082400
+DTEND;TZID=America/New_York:20270826T102400
+SUMMARY:Amplified tide near Punta Gorda (Charlotte Harbor) (35% chance of
+  flooding)
+DESCRIPTION:Predicted high tide 2.14 ft MLLW at 9:24 AM at NOAA tide stat
+ ion Punta Gorda (Charlotte Harbor) (8725744). Predicted only: no water l
+ evel sensor here\, so the chance comes from the NOAA gauge at Fort Myers
+ . Check the National Weather Service water level forecast for Fort Myers
+  before you go: https://water.noaa.gov/gauges/fmrf1 . Map flooding with 
+ the Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-PGOR-20270827@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270827T095100
+DTEND;TZID=America/New_York:20270827T115100
+SUMMARY:Amplified tide near Punta Gorda (Charlotte Harbor) (41% chance of
+  flooding)
+DESCRIPTION:Predicted high tide 2.19 ft MLLW at 10:51 AM at NOAA tide sta
+ tion Punta Gorda (Charlotte Harbor) (8725744). Predicted only: no water 
+ level sensor here\, so the chance comes from the NOAA gauge at Fort Myer
+ s. Check the National Weather Service water level forecast for Fort Myer
+ s before you go: https://water.noaa.gov/gauges/fmrf1 . Map flooding with
+  the Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-PGOR-20270828@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270828T111400
+DTEND;TZID=America/New_York:20270828T131400
+SUMMARY:Amplified tide near Punta Gorda (Charlotte Harbor) (51% chance of
+  flooding)
+DESCRIPTION:Predicted high tide 2.28 ft MLLW at 12:14 PM at NOAA tide sta
+ tion Punta Gorda (Charlotte Harbor) (8725744). Predicted only: no water 
+ level sensor here\, so the chance comes from the NOAA gauge at Fort Myer
+ s. Check the National Weather Service water level forecast for Fort Myer
+ s before you go: https://water.noaa.gov/gauges/fmrf1 . Map flooding with
+  the Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-PGOR-20270829@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270829T122400
+DTEND;TZID=America/New_York:20270829T142400
+SUMMARY:King tide near Punta Gorda (Charlotte Harbor) (61% chance of floo
+ ding)
+DESCRIPTION:Predicted high tide 2.37 ft MLLW at 1:24 PM at NOAA tide stat
+ ion Punta Gorda (Charlotte Harbor) (8725744). Predicted only: no water l
+ evel sensor here\, so the chance comes from the NOAA gauge at Fort Myers
+ . Check the National Weather Service water level forecast for Fort Myers
+  before you go: https://water.noaa.gov/gauges/fmrf1 . Map flooding with 
+ the Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-PGOR-20270830@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270830T132400
+DTEND;TZID=America/New_York:20270830T152400
+SUMMARY:King tide near Punta Gorda (Charlotte Harbor) (64% chance of floo
+ ding)
+DESCRIPTION:Predicted high tide 2.41 ft MLLW at 2:24 PM at NOAA tide stat
+ ion Punta Gorda (Charlotte Harbor) (8725744). Predicted only: no water l
+ evel sensor here\, so the chance comes from the NOAA gauge at Fort Myers
+ . Check the National Weather Service water level forecast for Fort Myers
+  before you go: https://water.noaa.gov/gauges/fmrf1 . Map flooding with 
+ the Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-PGOR-20270831@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270831T142000
+DTEND;TZID=America/New_York:20270831T162000
+SUMMARY:King tide near Punta Gorda (Charlotte Harbor) (61% chance of floo
+ ding)
+DESCRIPTION:Predicted high tide 2.36 ft MLLW at 3:20 PM at NOAA tide stat
+ ion Punta Gorda (Charlotte Harbor) (8725744). Predicted only: no water l
+ evel sensor here\, so the chance comes from the NOAA gauge at Fort Myers
+ . Check the National Weather Service water level forecast for Fort Myers
+  before you go: https://water.noaa.gov/gauges/fmrf1 . Map flooding with 
+ the Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-PGOR-20270901@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270901T151400
+DTEND;TZID=America/New_York:20270901T171400
+SUMMARY:Amplified tide near Punta Gorda (Charlotte Harbor) (47% chance of
+  flooding)
+DESCRIPTION:Predicted high tide 2.24 ft MLLW at 4:14 PM at NOAA tide stat
+ ion Punta Gorda (Charlotte Harbor) (8725744). Predicted only: no water l
+ evel sensor here\, so the chance comes from the NOAA gauge at Fort Myers
+ . Check the National Weather Service water level forecast for Fort Myers
+  before you go: https://water.noaa.gov/gauges/fmrf1 . Map flooding with 
+ the Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-PGOR-20270905@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270905T045900
+DTEND;TZID=America/New_York:20270905T065900
+SUMMARY:Amplified tide near Punta Gorda (Charlotte Harbor) (35% chance of
+  flooding)
+DESCRIPTION:Predicted high tide 2.12 ft MLLW at 5:59 AM at NOAA tide stat
+ ion Punta Gorda (Charlotte Harbor) (8725744). Predicted only: no water l
+ evel sensor here\, so the chance comes from the NOAA gauge at Fort Myers
+ . Check the National Weather Service water level forecast for Fort Myers
+  before you go: https://water.noaa.gov/gauges/fmrf1 . Map flooding with 
+ the Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-PGOR-20270906@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270906T053500
+DTEND;TZID=America/New_York:20270906T073500
+SUMMARY:Amplified tide near Punta Gorda (Charlotte Harbor) (36% chance of
+  flooding)
+DESCRIPTION:Predicted high tide 2.14 ft MLLW at 6:35 AM at NOAA tide stat
+ ion Punta Gorda (Charlotte Harbor) (8725744). Predicted only: no water l
+ evel sensor here\, so the chance comes from the NOAA gauge at Fort Myers
+ . Check the National Weather Service water level forecast for Fort Myers
+  before you go: https://water.noaa.gov/gauges/fmrf1 . Map flooding with 
+ the Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-PGOR-20270907@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270907T061800
+DTEND;TZID=America/New_York:20270907T081800
+SUMMARY:Amplified tide near Punta Gorda (Charlotte Harbor) (33% chance of
+  flooding)
+DESCRIPTION:Predicted high tide 2.10 ft MLLW at 7:18 AM at NOAA tide stat
+ ion Punta Gorda (Charlotte Harbor) (8725744). Predicted only: no water l
+ evel sensor here\, so the chance comes from the NOAA gauge at Fort Myers
+ . Check the National Weather Service water level forecast for Fort Myers
+  before you go: https://water.noaa.gov/gauges/fmrf1 . Map flooding with 
+ the Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-PGOR-20270919@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270919T034900
+DTEND;TZID=America/New_York:20270919T054900
+SUMMARY:Amplified tide near Punta Gorda (Charlotte Harbor) (37% chance of
+  flooding)
+DESCRIPTION:Predicted high tide 2.16 ft MLLW at 4:49 AM at NOAA tide stat
+ ion Punta Gorda (Charlotte Harbor) (8725744). Predicted only: no water l
+ evel sensor here\, so the chance comes from the NOAA gauge at Fort Myers
+ . Check the National Weather Service water level forecast for Fort Myers
+  before you go: https://water.noaa.gov/gauges/fmrf1 . Map flooding with 
+ the Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-PGOR-20270920@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270920T041800
+DTEND;TZID=America/New_York:20270920T061800
+SUMMARY:Amplified tide near Punta Gorda (Charlotte Harbor) (46% chance of
+  flooding)
+DESCRIPTION:Predicted high tide 2.23 ft MLLW at 5:18 AM at NOAA tide stat
+ ion Punta Gorda (Charlotte Harbor) (8725744). Predicted only: no water l
+ evel sensor here\, so the chance comes from the NOAA gauge at Fort Myers
+ . Check the National Weather Service water level forecast for Fort Myers
+  before you go: https://water.noaa.gov/gauges/fmrf1 . Map flooding with 
+ the Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-PGOR-20270921@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270921T045200
+DTEND;TZID=America/New_York:20270921T065200
+SUMMARY:Amplified tide near Punta Gorda (Charlotte Harbor) (49% chance of
+  flooding)
+DESCRIPTION:Predicted high tide 2.26 ft MLLW at 5:52 AM at NOAA tide stat
+ ion Punta Gorda (Charlotte Harbor) (8725744). Predicted only: no water l
+ evel sensor here\, so the chance comes from the NOAA gauge at Fort Myers
+ . Check the National Weather Service water level forecast for Fort Myers
+  before you go: https://water.noaa.gov/gauges/fmrf1 . Map flooding with 
+ the Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-PGOR-20270922@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270922T053600
+DTEND;TZID=America/New_York:20270922T073600
+SUMMARY:Amplified tide near Punta Gorda (Charlotte Harbor) (47% chance of
+  flooding)
+DESCRIPTION:Predicted high tide 2.24 ft MLLW at 6:36 AM at NOAA tide stat
+ ion Punta Gorda (Charlotte Harbor) (8725744). Predicted only: no water l
+ evel sensor here\, so the chance comes from the NOAA gauge at Fort Myers
+ . Check the National Weather Service water level forecast for Fort Myers
+  before you go: https://water.noaa.gov/gauges/fmrf1 . Map flooding with 
+ the Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-PGOR-20270923@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270923T063700
+DTEND;TZID=America/New_York:20270923T083700
+SUMMARY:Amplified tide near Punta Gorda (Charlotte Harbor) (40% chance of
+  flooding)
+DESCRIPTION:Predicted high tide 2.18 ft MLLW at 7:37 AM at NOAA tide stat
+ ion Punta Gorda (Charlotte Harbor) (8725744). Predicted only: no water l
+ evel sensor here\, so the chance comes from the NOAA gauge at Fort Myers
+ . Check the National Weather Service water level forecast for Fort Myers
+  before you go: https://water.noaa.gov/gauges/fmrf1 . Map flooding with 
+ the Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-PGOR-20270924@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270924T080800
+DTEND;TZID=America/New_York:20270924T100800
+SUMMARY:Amplified tide near Punta Gorda (Charlotte Harbor) (34% chance of
+  flooding)
+DESCRIPTION:Predicted high tide 2.11 ft MLLW at 9:08 AM at NOAA tide stat
+ ion Punta Gorda (Charlotte Harbor) (8725744). Predicted only: no water l
+ evel sensor here\, so the chance comes from the NOAA gauge at Fort Myers
+ . Check the National Weather Service water level forecast for Fort Myers
+  before you go: https://water.noaa.gov/gauges/fmrf1 . Map flooding with 
+ the Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-PGOR-20270926@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270926T112200
+DTEND;TZID=America/New_York:20270926T132200
+SUMMARY:Amplified tide near Punta Gorda (Charlotte Harbor) (35% chance of
+  flooding)
+DESCRIPTION:Predicted high tide 2.14 ft MLLW at 12:22 PM at NOAA tide sta
+ tion Punta Gorda (Charlotte Harbor) (8725744). Predicted only: no water 
+ level sensor here\, so the chance comes from the NOAA gauge at Fort Myer
+ s. Check the National Weather Service water level forecast for Fort Myer
+ s before you go: https://water.noaa.gov/gauges/fmrf1 . Map flooding with
+  the Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-PGOR-20270927@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270927T123300
+DTEND;TZID=America/New_York:20270927T143300
+SUMMARY:Amplified tide near Punta Gorda (Charlotte Harbor) (39% chance of
+  flooding)
+DESCRIPTION:Predicted high tide 2.18 ft MLLW at 1:33 PM at NOAA tide stat
+ ion Punta Gorda (Charlotte Harbor) (8725744). Predicted only: no water l
+ evel sensor here\, so the chance comes from the NOAA gauge at Fort Myers
+ . Check the National Weather Service water level forecast for Fort Myers
+  before you go: https://water.noaa.gov/gauges/fmrf1 . Map flooding with 
+ the Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-PGOR-20270928@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270928T133300
+DTEND;TZID=America/New_York:20270928T153300
+SUMMARY:Amplified tide near Punta Gorda (Charlotte Harbor) (37% chance of
+  flooding)
+DESCRIPTION:Predicted high tide 2.16 ft MLLW at 2:33 PM at NOAA tide stat
+ ion Punta Gorda (Charlotte Harbor) (8725744). Predicted only: no water l
+ evel sensor here\, so the chance comes from the NOAA gauge at Fort Myers
+ . Check the National Weather Service water level forecast for Fort Myers
+  before you go: https://water.noaa.gov/gauges/fmrf1 . Map flooding with 
+ the Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-PGOR-20271001@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271001T023600
+DTEND;TZID=America/New_York:20271001T043600
+SUMMARY:Amplified tide near Punta Gorda (Charlotte Harbor) (35% chance of
+  flooding)
+DESCRIPTION:Predicted high tide 2.13 ft MLLW at 3:36 AM at NOAA tide stat
+ ion Punta Gorda (Charlotte Harbor) (8725744). Predicted only: no water l
+ evel sensor here\, so the chance comes from the NOAA gauge at Fort Myers
+ . Check the National Weather Service water level forecast for Fort Myers
+  before you go: https://water.noaa.gov/gauges/fmrf1 . Map flooding with 
+ the Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-PGOR-20271002@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271002T030000
+DTEND;TZID=America/New_York:20271002T050000
+SUMMARY:Amplified tide near Punta Gorda (Charlotte Harbor) (47% chance of
+  flooding)
+DESCRIPTION:Predicted high tide 2.24 ft MLLW at 4:00 AM at NOAA tide stat
+ ion Punta Gorda (Charlotte Harbor) (8725744). Predicted only: no water l
+ evel sensor here\, so the chance comes from the NOAA gauge at Fort Myers
+ . Check the National Weather Service water level forecast for Fort Myers
+  before you go: https://water.noaa.gov/gauges/fmrf1 . Map flooding with 
+ the Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-PGOR-20271003@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271003T032900
+DTEND;TZID=America/New_York:20271003T052900
+SUMMARY:King tide near Punta Gorda (Charlotte Harbor) (54% chance of floo
+ ding)
+DESCRIPTION:Predicted high tide 2.30 ft MLLW at 4:29 AM at NOAA tide stat
+ ion Punta Gorda (Charlotte Harbor) (8725744). Predicted only: no water l
+ evel sensor here\, so the chance comes from the NOAA gauge at Fort Myers
+ . Check the National Weather Service water level forecast for Fort Myers
+  before you go: https://water.noaa.gov/gauges/fmrf1 . Map flooding with 
+ the Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-PGOR-20271004@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271004T040200
+DTEND;TZID=America/New_York:20271004T060200
+SUMMARY:Amplified tide near Punta Gorda (Charlotte Harbor) (53% chance of
+  flooding)
+DESCRIPTION:Predicted high tide 2.29 ft MLLW at 5:02 AM at NOAA tide stat
+ ion Punta Gorda (Charlotte Harbor) (8725744). Predicted only: no water l
+ evel sensor here\, so the chance comes from the NOAA gauge at Fort Myers
+ . Check the National Weather Service water level forecast for Fort Myers
+  before you go: https://water.noaa.gov/gauges/fmrf1 . Map flooding with 
+ the Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-PGOR-20271005@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271005T043900
+DTEND;TZID=America/New_York:20271005T063900
+SUMMARY:Amplified tide near Punta Gorda (Charlotte Harbor) (46% chance of
+  flooding)
+DESCRIPTION:Predicted high tide 2.23 ft MLLW at 5:39 AM at NOAA tide stat
+ ion Punta Gorda (Charlotte Harbor) (8725744). Predicted only: no water l
+ evel sensor here\, so the chance comes from the NOAA gauge at Fort Myers
+ . Check the National Weather Service water level forecast for Fort Myers
+  before you go: https://water.noaa.gov/gauges/fmrf1 . Map flooding with 
+ the Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-PGOR-20271006@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271006T052500
+DTEND;TZID=America/New_York:20271006T072500
+SUMMARY:Amplified tide near Punta Gorda (Charlotte Harbor) (33% chance of
+  flooding)
+DESCRIPTION:Predicted high tide 2.11 ft MLLW at 6:25 AM at NOAA tide stat
+ ion Punta Gorda (Charlotte Harbor) (8725744). Predicted only: no water l
+ evel sensor here\, so the chance comes from the NOAA gauge at Fort Myers
+ . Check the National Weather Service water level forecast for Fort Myers
+  before you go: https://water.noaa.gov/gauges/fmrf1 . Map flooding with 
+ the Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-PGOR-20271016@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271016T020600
+DTEND;TZID=America/New_York:20271016T040600
+SUMMARY:Amplified tide near Punta Gorda (Charlotte Harbor) (40% chance of
+  flooding)
+DESCRIPTION:Predicted high tide 2.18 ft MLLW at 3:06 AM at NOAA tide stat
+ ion Punta Gorda (Charlotte Harbor) (8725744). Predicted only: no water l
+ evel sensor here\, so the chance comes from the NOAA gauge at Fort Myers
+ . Check the National Weather Service water level forecast for Fort Myers
+  before you go: https://water.noaa.gov/gauges/fmrf1 . Map flooding with 
+ the Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-PGOR-20271017@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271017T022900
+DTEND;TZID=America/New_York:20271017T042900
+SUMMARY:Amplified tide near Punta Gorda (Charlotte Harbor) (51% chance of
+  flooding)
+DESCRIPTION:Predicted high tide 2.29 ft MLLW at 3:29 AM at NOAA tide stat
+ ion Punta Gorda (Charlotte Harbor) (8725744). Predicted only: no water l
+ evel sensor here\, so the chance comes from the NOAA gauge at Fort Myers
+ . Check the National Weather Service water level forecast for Fort Myers
+  before you go: https://water.noaa.gov/gauges/fmrf1 . Map flooding with 
+ the Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-PGOR-20271018@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271018T025800
+DTEND;TZID=America/New_York:20271018T045800
+SUMMARY:King tide near Punta Gorda (Charlotte Harbor) (59% chance of floo
+ ding)
+DESCRIPTION:Predicted high tide 2.35 ft MLLW at 3:58 AM at NOAA tide stat
+ ion Punta Gorda (Charlotte Harbor) (8725744). Predicted only: no water l
+ evel sensor here\, so the chance comes from the NOAA gauge at Fort Myers
+ . Check the National Weather Service water level forecast for Fort Myers
+  before you go: https://water.noaa.gov/gauges/fmrf1 . Map flooding with 
+ the Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-PGOR-20271019@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271019T033300
+DTEND;TZID=America/New_York:20271019T053300
+SUMMARY:King tide near Punta Gorda (Charlotte Harbor) (61% chance of floo
+ ding)
+DESCRIPTION:Predicted high tide 2.37 ft MLLW at 4:33 AM at NOAA tide stat
+ ion Punta Gorda (Charlotte Harbor) (8725744). Predicted only: no water l
+ evel sensor here\, so the chance comes from the NOAA gauge at Fort Myers
+ . Check the National Weather Service water level forecast for Fort Myers
+  before you go: https://water.noaa.gov/gauges/fmrf1 . Map flooding with 
+ the Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-PGOR-20271020@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271020T041700
+DTEND;TZID=America/New_York:20271020T061700
+SUMMARY:King tide near Punta Gorda (Charlotte Harbor) (57% chance of floo
+ ding)
+DESCRIPTION:Predicted high tide 2.33 ft MLLW at 5:17 AM at NOAA tide stat
+ ion Punta Gorda (Charlotte Harbor) (8725744). Predicted only: no water l
+ evel sensor here\, so the chance comes from the NOAA gauge at Fort Myers
+ . Check the National Weather Service water level forecast for Fort Myers
+  before you go: https://water.noaa.gov/gauges/fmrf1 . Map flooding with 
+ the Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-PGOR-20271021@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271021T051300
+DTEND;TZID=America/New_York:20271021T071300
+SUMMARY:Amplified tide near Punta Gorda (Charlotte Harbor) (46% chance of
+  flooding)
+DESCRIPTION:Predicted high tide 2.23 ft MLLW at 6:13 AM at NOAA tide stat
+ ion Punta Gorda (Charlotte Harbor) (8725744). Predicted only: no water l
+ evel sensor here\, so the chance comes from the NOAA gauge at Fort Myers
+ . Check the National Weather Service water level forecast for Fort Myers
+  before you go: https://water.noaa.gov/gauges/fmrf1 . Map flooding with 
+ the Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-PGOR-20271029@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271029T012300
+DTEND;TZID=America/New_York:20271029T032300
+SUMMARY:Amplified tide near Punta Gorda (Charlotte Harbor) (41% chance of
+  flooding)
+DESCRIPTION:Predicted high tide 2.19 ft MLLW at 2:23 AM at NOAA tide stat
+ ion Punta Gorda (Charlotte Harbor) (8725744). Predicted only: no water l
+ evel sensor here\, so the chance comes from the NOAA gauge at Fort Myers
+ . Check the National Weather Service water level forecast for Fort Myers
+  before you go: https://water.noaa.gov/gauges/fmrf1 . Map flooding with 
+ the Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-PGOR-20271030@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271030T014700
+DTEND;TZID=America/New_York:20271030T034700
+SUMMARY:Amplified tide near Punta Gorda (Charlotte Harbor) (52% chance of
+  flooding)
+DESCRIPTION:Predicted high tide 2.29 ft MLLW at 2:47 AM at NOAA tide stat
+ ion Punta Gorda (Charlotte Harbor) (8725744). Predicted only: no water l
+ evel sensor here\, so the chance comes from the NOAA gauge at Fort Myers
+ . Check the National Weather Service water level forecast for Fort Myers
+  before you go: https://water.noaa.gov/gauges/fmrf1 . Map flooding with 
+ the Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-PGOR-20271031@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271031T021500
+DTEND;TZID=America/New_York:20271031T041500
+SUMMARY:King tide near Punta Gorda (Charlotte Harbor) (58% chance of floo
+ ding)
+DESCRIPTION:Predicted high tide 2.34 ft MLLW at 3:15 AM at NOAA tide stat
+ ion Punta Gorda (Charlotte Harbor) (8725744). Predicted only: no water l
+ evel sensor here\, so the chance comes from the NOAA gauge at Fort Myers
+ . Check the National Weather Service water level forecast for Fort Myers
+  before you go: https://water.noaa.gov/gauges/fmrf1 . Map flooding with 
+ the Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-PGOR-20271101@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271101T024600
+DTEND;TZID=America/New_York:20271101T044600
+SUMMARY:King tide near Punta Gorda (Charlotte Harbor) (56% chance of floo
+ ding)
+DESCRIPTION:Predicted high tide 2.32 ft MLLW at 3:46 AM at NOAA tide stat
+ ion Punta Gorda (Charlotte Harbor) (8725744). Predicted only: no water l
+ evel sensor here\, so the chance comes from the NOAA gauge at Fort Myers
+ . Check the National Weather Service water level forecast for Fort Myers
+  before you go: https://water.noaa.gov/gauges/fmrf1 . Map flooding with 
+ the Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-PGOR-20271102@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271102T032200
+DTEND;TZID=America/New_York:20271102T052200
+SUMMARY:Amplified tide near Punta Gorda (Charlotte Harbor) (48% chance of
+  flooding)
+DESCRIPTION:Predicted high tide 2.25 ft MLLW at 4:22 AM at NOAA tide stat
+ ion Punta Gorda (Charlotte Harbor) (8725744). Predicted only: no water l
+ evel sensor here\, so the chance comes from the NOAA gauge at Fort Myers
+ . Check the National Weather Service water level forecast for Fort Myers
+  before you go: https://water.noaa.gov/gauges/fmrf1 . Map flooding with 
+ the Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-PGOR-20271103@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271103T040500
+DTEND;TZID=America/New_York:20271103T060500
+SUMMARY:Amplified tide near Punta Gorda (Charlotte Harbor) (35% chance of
+  flooding)
+DESCRIPTION:Predicted high tide 2.14 ft MLLW at 5:05 AM at NOAA tide stat
+ ion Punta Gorda (Charlotte Harbor) (8725744). Predicted only: no water l
+ evel sensor here\, so the chance comes from the NOAA gauge at Fort Myers
+ . Check the National Weather Service water level forecast for Fort Myers
+  before you go: https://water.noaa.gov/gauges/fmrf1 . Map flooding with 
+ the Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-PGOR-20271113@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271112T235500
+DTEND;TZID=America/New_York:20271113T015500
+SUMMARY:Amplified tide near Punta Gorda (Charlotte Harbor) (35% chance of
+  flooding)
+DESCRIPTION:Predicted high tide 2.13 ft MLLW at 12:55 AM at NOAA tide sta
+ tion Punta Gorda (Charlotte Harbor) (8725744). Predicted only: no water 
+ level sensor here\, so the chance comes from the NOAA gauge at Fort Myer
+ s. Check the National Weather Service water level forecast for Fort Myer
+ s before you go: https://water.noaa.gov/gauges/fmrf1 . Map flooding with
+  the Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-PGOR-20271114@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271114T002100
+DTEND;TZID=America/New_York:20271114T022100
+SUMMARY:Amplified tide near Punta Gorda (Charlotte Harbor) (48% chance of
+  flooding)
+DESCRIPTION:Predicted high tide 2.25 ft MLLW at 1:21 AM at NOAA tide stat
+ ion Punta Gorda (Charlotte Harbor) (8725744). Predicted only: no water l
+ evel sensor here\, so the chance comes from the NOAA gauge at Fort Myers
+ . Check the National Weather Service water level forecast for Fort Myers
+  before you go: https://water.noaa.gov/gauges/fmrf1 . Map flooding with 
+ the Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-PGOR-20271115@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271115T005200
+DTEND;TZID=America/New_York:20271115T025200
+SUMMARY:King tide near Punta Gorda (Charlotte Harbor) (56% chance of floo
+ ding)
+DESCRIPTION:Predicted high tide 2.33 ft MLLW at 1:52 AM at NOAA tide stat
+ ion Punta Gorda (Charlotte Harbor) (8725744). Predicted only: no water l
+ evel sensor here\, so the chance comes from the NOAA gauge at Fort Myers
+ . Check the National Weather Service water level forecast for Fort Myers
+  before you go: https://water.noaa.gov/gauges/fmrf1 . Map flooding with 
+ the Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-PGOR-20271116@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271116T013000
+DTEND;TZID=America/New_York:20271116T033000
+SUMMARY:King tide near Punta Gorda (Charlotte Harbor) (59% chance of floo
+ ding)
+DESCRIPTION:Predicted high tide 2.35 ft MLLW at 2:30 AM at NOAA tide stat
+ ion Punta Gorda (Charlotte Harbor) (8725744). Predicted only: no water l
+ evel sensor here\, so the chance comes from the NOAA gauge at Fort Myers
+ . Check the National Weather Service water level forecast for Fort Myers
+  before you go: https://water.noaa.gov/gauges/fmrf1 . Map flooding with 
+ the Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-PGOR-20271117@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271117T021600
+DTEND;TZID=America/New_York:20271117T041600
+SUMMARY:King tide near Punta Gorda (Charlotte Harbor) (55% chance of floo
+ ding)
+DESCRIPTION:Predicted high tide 2.31 ft MLLW at 3:16 AM at NOAA tide stat
+ ion Punta Gorda (Charlotte Harbor) (8725744). Predicted only: no water l
+ evel sensor here\, so the chance comes from the NOAA gauge at Fort Myers
+ . Check the National Weather Service water level forecast for Fort Myers
+  before you go: https://water.noaa.gov/gauges/fmrf1 . Map flooding with 
+ the Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-PGOR-20271118@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271118T031100
+DTEND;TZID=America/New_York:20271118T051100
+SUMMARY:Amplified tide near Punta Gorda (Charlotte Harbor) (42% chance of
+  flooding)
+DESCRIPTION:Predicted high tide 2.20 ft MLLW at 4:11 AM at NOAA tide stat
+ ion Punta Gorda (Charlotte Harbor) (8725744). Predicted only: no water l
+ evel sensor here\, so the chance comes from the NOAA gauge at Fort Myers
+ . Check the National Weather Service water level forecast for Fort Myers
+  before you go: https://water.noaa.gov/gauges/fmrf1 . Map flooding with 
+ the Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-PGOR-20271127@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271126T234400
+DTEND;TZID=America/New_York:20271127T014400
+SUMMARY:Amplified tide near Punta Gorda (Charlotte Harbor) (36% chance of
+  flooding)
+DESCRIPTION:Predicted high tide 2.15 ft MLLW at 12:44 AM at NOAA tide sta
+ tion Punta Gorda (Charlotte Harbor) (8725744). Predicted only: no water 
+ level sensor here\, so the chance comes from the NOAA gauge at Fort Myer
+ s. Check the National Weather Service water level forecast for Fort Myer
+ s before you go: https://water.noaa.gov/gauges/fmrf1 . Map flooding with
+  the Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-PGOR-20271128@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271128T001400
+DTEND;TZID=America/New_York:20271128T021400
+SUMMARY:Amplified tide near Punta Gorda (Charlotte Harbor) (40% chance of
+  flooding)
+DESCRIPTION:Predicted high tide 2.19 ft MLLW at 1:14 AM at NOAA tide stat
+ ion Punta Gorda (Charlotte Harbor) (8725744). Predicted only: no water l
+ evel sensor here\, so the chance comes from the NOAA gauge at Fort Myers
+ . Check the National Weather Service water level forecast for Fort Myers
+  before you go: https://water.noaa.gov/gauges/fmrf1 . Map flooding with 
+ the Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-PGOR-20271129@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271129T004800
+DTEND;TZID=America/New_York:20271129T024800
+SUMMARY:Amplified tide near Punta Gorda (Charlotte Harbor) (39% chance of
+  flooding)
+DESCRIPTION:Predicted high tide 2.18 ft MLLW at 1:48 AM at NOAA tide stat
+ ion Punta Gorda (Charlotte Harbor) (8725744). Predicted only: no water l
+ evel sensor here\, so the chance comes from the NOAA gauge at Fort Myers
+ . Check the National Weather Service water level forecast for Fort Myers
+  before you go: https://water.noaa.gov/gauges/fmrf1 . Map flooding with 
+ the Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-PGOR-20271130@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271130T012500
+DTEND;TZID=America/New_York:20271130T032500
+SUMMARY:Amplified tide near Punta Gorda (Charlotte Harbor) (34% chance of
+  flooding)
+DESCRIPTION:Predicted high tide 2.12 ft MLLW at 2:25 AM at NOAA tide stat
+ ion Punta Gorda (Charlotte Harbor) (8725744). Predicted only: no water l
+ evel sensor here\, so the chance comes from the NOAA gauge at Fort Myers
+ . Check the National Weather Service water level forecast for Fort Myers
+  before you go: https://water.noaa.gov/gauges/fmrf1 . Map flooding with 
+ the Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-PGOR-20271213@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271212T235400
+DTEND;TZID=America/New_York:20271213T015400
+SUMMARY:Amplified tide near Punta Gorda (Charlotte Harbor) (37% chance of
+  flooding)
+DESCRIPTION:Predicted high tide 2.15 ft MLLW at 12:54 AM at NOAA tide sta
+ tion Punta Gorda (Charlotte Harbor) (8725744). Predicted only: no water 
+ level sensor here\, so the chance comes from the NOAA gauge at Fort Myer
+ s. Check the National Weather Service water level forecast for Fort Myer
+ s before you go: https://water.noaa.gov/gauges/fmrf1 . Map flooding with
+  the Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-PGOR-20271214@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271214T003700
+DTEND;TZID=America/New_York:20271214T023700
+SUMMARY:Amplified tide near Punta Gorda (Charlotte Harbor) (42% chance of
+  flooding)
+DESCRIPTION:Predicted high tide 2.20 ft MLLW at 1:37 AM at NOAA tide stat
+ ion Punta Gorda (Charlotte Harbor) (8725744). Predicted only: no water l
+ evel sensor here\, so the chance comes from the NOAA gauge at Fort Myers
+ . Check the National Weather Service water level forecast for Fort Myers
+  before you go: https://water.noaa.gov/gauges/fmrf1 . Map flooding with 
+ the Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-PGOR-20271215@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271215T012700
+DTEND;TZID=America/New_York:20271215T032700
+SUMMARY:Amplified tide near Punta Gorda (Charlotte Harbor) (41% chance of
+  flooding)
+DESCRIPTION:Predicted high tide 2.19 ft MLLW at 2:27 AM at NOAA tide stat
+ ion Punta Gorda (Charlotte Harbor) (8725744). Predicted only: no water l
+ evel sensor here\, so the chance comes from the NOAA gauge at Fort Myers
+ . Check the National Weather Service water level forecast for Fort Myers
+  before you go: https://water.noaa.gov/gauges/fmrf1 . Map flooding with 
+ the Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-PGOR-20271216@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271216T022300
+DTEND;TZID=America/New_York:20271216T042300
+SUMMARY:Amplified tide near Punta Gorda (Charlotte Harbor) (33% chance of
+  flooding)
+DESCRIPTION:Predicted high tide 2.11 ft MLLW at 3:23 AM at NOAA tide stat
+ ion Punta Gorda (Charlotte Harbor) (8725744). Predicted only: no water l
+ evel sensor here\, so the chance comes from the NOAA gauge at Fort Myers
+ . Check the National Weather Service water level forecast for Fort Myers
+  before you go: https://water.noaa.gov/gauges/fmrf1 . Map flooding with 
+ the Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR
