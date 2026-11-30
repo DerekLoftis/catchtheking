@@ -1,0 +1,746 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//VIMS CCRM//South Carolina Tidal Flooding Calendar 2027//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:2027 high tides (SC) - Myrtle Beach (Springmaid Pier)
+X-WR-TIMEZONE:America/New_York
+REFRESH-INTERVAL;VALUE=DURATION:P7D
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:ctk2027-sc-SPMP-20270121@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270121T045900
+DTEND;TZID=America/New_York:20270121T065900
+SUMMARY:Highest tides of the month near Myrtle Beach (Springmaid Pier) (1
+ 0% chance of flooding)
+DESCRIPTION:Predicted high tide 6.11 ft MLLW at 5:59 AM at NOAA gauge Myr
+ tle Beach (Springmaid Pier) (8661070). Water there has been running abou
+ t 0.47 ft above predictions. Flood level used 7.2 ft MLLW. Check the Nat
+ ional Weather Service water level forecast for Myrtle Beach (Springmaid 
+ Pier) before you go: https://water.noaa.gov/gauges/mros1 . Map flooding 
+ with the Sea Level Rise app for Catch the King: https://www.vims.edu/kin
+ gtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-sc-SPMP-20270122@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270122T055300
+DTEND;TZID=America/New_York:20270122T075300
+SUMMARY:Highest tides of the month near Myrtle Beach (Springmaid Pier) (1
+ 8% chance of flooding)
+DESCRIPTION:Predicted high tide 6.28 ft MLLW at 6:53 AM at NOAA gauge Myr
+ tle Beach (Springmaid Pier) (8661070). Water there has been running abou
+ t 0.47 ft above predictions. Flood level used 7.2 ft MLLW. Check the Nat
+ ional Weather Service water level forecast for Myrtle Beach (Springmaid 
+ Pier) before you go: https://water.noaa.gov/gauges/mros1 . Map flooding 
+ with the Sea Level Rise app for Catch the King: https://www.vims.edu/kin
+ gtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-sc-SPMP-20270123@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270123T064400
+DTEND;TZID=America/New_York:20270123T084400
+SUMMARY:Highest tides of the month near Myrtle Beach (Springmaid Pier) (1
+ 7% chance of flooding)
+DESCRIPTION:Predicted high tide 6.27 ft MLLW at 7:44 AM at NOAA gauge Myr
+ tle Beach (Springmaid Pier) (8661070). Water there has been running abou
+ t 0.47 ft above predictions. Flood level used 7.2 ft MLLW. Check the Nat
+ ional Weather Service water level forecast for Myrtle Beach (Springmaid 
+ Pier) before you go: https://water.noaa.gov/gauges/mros1 . Map flooding 
+ with the Sea Level Rise app for Catch the King: https://www.vims.edu/kin
+ gtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-sc-SPMP-20270219@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270219T044400
+DTEND;TZID=America/New_York:20270219T064400
+SUMMARY:Highest tides of the month near Myrtle Beach (Springmaid Pier) (4
+ % chance of flooding)
+DESCRIPTION:Predicted high tide 5.87 ft MLLW at 5:44 AM at NOAA gauge Myr
+ tle Beach (Springmaid Pier) (8661070). Water there has been running abou
+ t 0.47 ft above predictions. Flood level used 7.2 ft MLLW. Check the Nat
+ ional Weather Service water level forecast for Myrtle Beach (Springmaid 
+ Pier) before you go: https://water.noaa.gov/gauges/mros1 . Map flooding 
+ with the Sea Level Rise app for Catch the King: https://www.vims.edu/kin
+ gtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-sc-SPMP-20270220@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270220T053700
+DTEND;TZID=America/New_York:20270220T073700
+SUMMARY:Highest tides of the month near Myrtle Beach (Springmaid Pier) (7
+ % chance of flooding)
+DESCRIPTION:Predicted high tide 6.00 ft MLLW at 6:37 AM at NOAA gauge Myr
+ tle Beach (Springmaid Pier) (8661070). Water there has been running abou
+ t 0.47 ft above predictions. Flood level used 7.2 ft MLLW. Check the Nat
+ ional Weather Service water level forecast for Myrtle Beach (Springmaid 
+ Pier) before you go: https://water.noaa.gov/gauges/mros1 . Map flooding 
+ with the Sea Level Rise app for Catch the King: https://www.vims.edu/kin
+ gtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-sc-SPMP-20270221@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270221T062500
+DTEND;TZID=America/New_York:20270221T082500
+SUMMARY:Highest tides of the month near Myrtle Beach (Springmaid Pier) (7
+ % chance of flooding)
+DESCRIPTION:Predicted high tide 5.97 ft MLLW at 7:25 AM at NOAA gauge Myr
+ tle Beach (Springmaid Pier) (8661070). Water there has been running abou
+ t 0.47 ft above predictions. Flood level used 7.2 ft MLLW. Check the Nat
+ ional Weather Service water level forecast for Myrtle Beach (Springmaid 
+ Pier) before you go: https://water.noaa.gov/gauges/mros1 . Map flooding 
+ with the Sea Level Rise app for Catch the King: https://www.vims.edu/kin
+ gtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-sc-SPMP-20270321@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270321T184500
+DTEND;TZID=America/New_York:20270321T204500
+SUMMARY:Highest tides of the month near Myrtle Beach (Springmaid Pier) (6
+ % chance of flooding)
+DESCRIPTION:Predicted high tide 5.96 ft MLLW at 7:45 PM at NOAA gauge Myr
+ tle Beach (Springmaid Pier) (8661070). Water there has been running abou
+ t 0.47 ft above predictions. Flood level used 7.2 ft MLLW. Check the Nat
+ ional Weather Service water level forecast for Myrtle Beach (Springmaid 
+ Pier) before you go: https://water.noaa.gov/gauges/mros1 . Map flooding 
+ with the Sea Level Rise app for Catch the King: https://www.vims.edu/kin
+ gtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-sc-SPMP-20270322@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270322T193000
+DTEND;TZID=America/New_York:20270322T213000
+SUMMARY:Highest tides of the month near Myrtle Beach (Springmaid Pier) (1
+ 1% chance of flooding)
+DESCRIPTION:Predicted high tide 6.12 ft MLLW at 8:30 PM at NOAA gauge Myr
+ tle Beach (Springmaid Pier) (8661070). Water there has been running abou
+ t 0.47 ft above predictions. Flood level used 7.2 ft MLLW. Check the Nat
+ ional Weather Service water level forecast for Myrtle Beach (Springmaid 
+ Pier) before you go: https://water.noaa.gov/gauges/mros1 . Map flooding 
+ with the Sea Level Rise app for Catch the King: https://www.vims.edu/kin
+ gtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-sc-SPMP-20270323@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270323T201400
+DTEND;TZID=America/New_York:20270323T221400
+SUMMARY:Highest tides of the month near Myrtle Beach (Springmaid Pier) (1
+ 0% chance of flooding)
+DESCRIPTION:Predicted high tide 6.10 ft MLLW at 9:14 PM at NOAA gauge Myr
+ tle Beach (Springmaid Pier) (8661070). Water there has been running abou
+ t 0.47 ft above predictions. Flood level used 7.2 ft MLLW. Check the Nat
+ ional Weather Service water level forecast for Myrtle Beach (Springmaid 
+ Pier) before you go: https://water.noaa.gov/gauges/mros1 . Map flooding 
+ with the Sea Level Rise app for Catch the King: https://www.vims.edu/kin
+ gtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-sc-SPMP-20270419@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270419T182300
+DTEND;TZID=America/New_York:20270419T202300
+SUMMARY:Highest tides of the month near Myrtle Beach (Springmaid Pier) (1
+ 2% chance of flooding)
+DESCRIPTION:Predicted high tide 6.16 ft MLLW at 7:23 PM at NOAA gauge Myr
+ tle Beach (Springmaid Pier) (8661070). Water there has been running abou
+ t 0.47 ft above predictions. Flood level used 7.2 ft MLLW. Check the Nat
+ ional Weather Service water level forecast for Myrtle Beach (Springmaid 
+ Pier) before you go: https://water.noaa.gov/gauges/mros1 . Map flooding 
+ with the Sea Level Rise app for Catch the King: https://www.vims.edu/kin
+ gtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-sc-SPMP-20270420@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270420T190700
+DTEND;TZID=America/New_York:20270420T210700
+SUMMARY:Highest tides of the month near Myrtle Beach (Springmaid Pier) (1
+ 6% chance of flooding)
+DESCRIPTION:Predicted high tide 6.24 ft MLLW at 8:07 PM at NOAA gauge Myr
+ tle Beach (Springmaid Pier) (8661070). Water there has been running abou
+ t 0.47 ft above predictions. Flood level used 7.2 ft MLLW. Check the Nat
+ ional Weather Service water level forecast for Myrtle Beach (Springmaid 
+ Pier) before you go: https://water.noaa.gov/gauges/mros1 . Map flooding 
+ with the Sea Level Rise app for Catch the King: https://www.vims.edu/kin
+ gtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-sc-SPMP-20270421@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270421T194900
+DTEND;TZID=America/New_York:20270421T214900
+SUMMARY:Highest tides of the month near Myrtle Beach (Springmaid Pier) (1
+ 2% chance of flooding)
+DESCRIPTION:Predicted high tide 6.16 ft MLLW at 8:49 PM at NOAA gauge Myr
+ tle Beach (Springmaid Pier) (8661070). Water there has been running abou
+ t 0.47 ft above predictions. Flood level used 7.2 ft MLLW. Check the Nat
+ ional Weather Service water level forecast for Myrtle Beach (Springmaid 
+ Pier) before you go: https://water.noaa.gov/gauges/mros1 . Map flooding 
+ with the Sea Level Rise app for Catch the King: https://www.vims.edu/kin
+ gtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-sc-SPMP-20270506@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270506T191300
+DTEND;TZID=America/New_York:20270506T211300
+SUMMARY:Highest tides of the month near Myrtle Beach (Springmaid Pier) (1
+ 8% chance of flooding)
+DESCRIPTION:Predicted high tide 6.28 ft MLLW at 8:13 PM at NOAA gauge Myr
+ tle Beach (Springmaid Pier) (8661070). Water there has been running abou
+ t 0.47 ft above predictions. Flood level used 7.2 ft MLLW. Check the Nat
+ ional Weather Service water level forecast for Myrtle Beach (Springmaid 
+ Pier) before you go: https://water.noaa.gov/gauges/mros1 . Map flooding 
+ with the Sea Level Rise app for Catch the King: https://www.vims.edu/kin
+ gtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-sc-SPMP-20270507@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270507T195900
+DTEND;TZID=America/New_York:20270507T215900
+SUMMARY:Highest tides of the month near Myrtle Beach (Springmaid Pier) (2
+ 2% chance of flooding)
+DESCRIPTION:Predicted high tide 6.35 ft MLLW at 8:59 PM at NOAA gauge Myr
+ tle Beach (Springmaid Pier) (8661070). Water there has been running abou
+ t 0.47 ft above predictions. Flood level used 7.2 ft MLLW. Check the Nat
+ ional Weather Service water level forecast for Myrtle Beach (Springmaid 
+ Pier) before you go: https://water.noaa.gov/gauges/mros1 . Map flooding 
+ with the Sea Level Rise app for Catch the King: https://www.vims.edu/kin
+ gtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-sc-SPMP-20270508@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270508T204800
+DTEND;TZID=America/New_York:20270508T224800
+SUMMARY:Highest tides of the month near Myrtle Beach (Springmaid Pier) (1
+ 8% chance of flooding)
+DESCRIPTION:Predicted high tide 6.28 ft MLLW at 9:48 PM at NOAA gauge Myr
+ tle Beach (Springmaid Pier) (8661070). Water there has been running abou
+ t 0.47 ft above predictions. Flood level used 7.2 ft MLLW. Check the Nat
+ ional Weather Service water level forecast for Myrtle Beach (Springmaid 
+ Pier) before you go: https://water.noaa.gov/gauges/mros1 . Map flooding 
+ with the Sea Level Rise app for Catch the King: https://www.vims.edu/kin
+ gtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-sc-SPMP-20270604@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270604T185300
+DTEND;TZID=America/New_York:20270604T205300
+SUMMARY:Highest tides of the month near Myrtle Beach (Springmaid Pier) (3
+ 0% chance of flooding)
+DESCRIPTION:Predicted high tide 6.46 ft MLLW at 7:53 PM at NOAA gauge Myr
+ tle Beach (Springmaid Pier) (8661070). Water there has been running abou
+ t 0.47 ft above predictions. Flood level used 7.2 ft MLLW. Check the Nat
+ ional Weather Service water level forecast for Myrtle Beach (Springmaid 
+ Pier) before you go: https://water.noaa.gov/gauges/mros1 . Map flooding 
+ with the Sea Level Rise app for Catch the King: https://www.vims.edu/kin
+ gtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-sc-SPMP-20270605@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270605T194400
+DTEND;TZID=America/New_York:20270605T214400
+SUMMARY:Amplified tide near Myrtle Beach (Springmaid Pier) (36% chance of
+  flooding)
+DESCRIPTION:Predicted high tide 6.54 ft MLLW at 8:44 PM at NOAA gauge Myr
+ tle Beach (Springmaid Pier) (8661070). Water there has been running abou
+ t 0.47 ft above predictions. Flood level used 7.2 ft MLLW. Check the Nat
+ ional Weather Service water level forecast for Myrtle Beach (Springmaid 
+ Pier) before you go: https://water.noaa.gov/gauges/mros1 . Map flooding 
+ with the Sea Level Rise app for Catch the King: https://www.vims.edu/kin
+ gtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-sc-SPMP-20270606@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270606T203600
+DTEND;TZID=America/New_York:20270606T223600
+SUMMARY:Highest tides of the month near Myrtle Beach (Springmaid Pier) (2
+ 9% chance of flooding)
+DESCRIPTION:Predicted high tide 6.45 ft MLLW at 9:36 PM at NOAA gauge Myr
+ tle Beach (Springmaid Pier) (8661070). Water there has been running abou
+ t 0.47 ft above predictions. Flood level used 7.2 ft MLLW. Check the Nat
+ ional Weather Service water level forecast for Myrtle Beach (Springmaid 
+ Pier) before you go: https://water.noaa.gov/gauges/mros1 . Map flooding 
+ with the Sea Level Rise app for Catch the King: https://www.vims.edu/kin
+ gtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-sc-SPMP-20270703@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270703T183700
+DTEND;TZID=America/New_York:20270703T203700
+SUMMARY:Amplified tide near Myrtle Beach (Springmaid Pier) (37% chance of
+  flooding)
+DESCRIPTION:Predicted high tide 6.55 ft MLLW at 7:37 PM at NOAA gauge Myr
+ tle Beach (Springmaid Pier) (8661070). Water there has been running abou
+ t 0.47 ft above predictions. Flood level used 7.2 ft MLLW. Check the Nat
+ ional Weather Service water level forecast for Myrtle Beach (Springmaid 
+ Pier) before you go: https://water.noaa.gov/gauges/mros1 . Map flooding 
+ with the Sea Level Rise app for Catch the King: https://www.vims.edu/kin
+ gtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-sc-SPMP-20270704@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270704T193000
+DTEND;TZID=America/New_York:20270704T213000
+SUMMARY:Amplified tide near Myrtle Beach (Springmaid Pier) (44% chance of
+  flooding)
+DESCRIPTION:Predicted high tide 6.63 ft MLLW at 8:30 PM at NOAA gauge Myr
+ tle Beach (Springmaid Pier) (8661070). Water there has been running abou
+ t 0.47 ft above predictions. Flood level used 7.2 ft MLLW. Check the Nat
+ ional Weather Service water level forecast for Myrtle Beach (Springmaid 
+ Pier) before you go: https://water.noaa.gov/gauges/mros1 . Map flooding 
+ with the Sea Level Rise app for Catch the King: https://www.vims.edu/kin
+ gtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-sc-SPMP-20270705@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270705T202200
+DTEND;TZID=America/New_York:20270705T222200
+SUMMARY:Amplified tide near Myrtle Beach (Springmaid Pier) (36% chance of
+  flooding)
+DESCRIPTION:Predicted high tide 6.54 ft MLLW at 9:22 PM at NOAA gauge Myr
+ tle Beach (Springmaid Pier) (8661070). Water there has been running abou
+ t 0.47 ft above predictions. Flood level used 7.2 ft MLLW. Check the Nat
+ ional Weather Service water level forecast for Myrtle Beach (Springmaid 
+ Pier) before you go: https://water.noaa.gov/gauges/mros1 . Map flooding 
+ with the Sea Level Rise app for Catch the King: https://www.vims.edu/kin
+ gtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-sc-SPMP-20270801@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270801T182100
+DTEND;TZID=America/New_York:20270801T202100
+SUMMARY:Amplified tide near Myrtle Beach (Springmaid Pier) (44% chance of
+  flooding)
+DESCRIPTION:Predicted high tide 6.64 ft MLLW at 7:21 PM at NOAA gauge Myr
+ tle Beach (Springmaid Pier) (8661070). Water there has been running abou
+ t 0.47 ft above predictions. Flood level used 7.2 ft MLLW. Check the Nat
+ ional Weather Service water level forecast for Myrtle Beach (Springmaid 
+ Pier) before you go: https://water.noaa.gov/gauges/mros1 . Map flooding 
+ with the Sea Level Rise app for Catch the King: https://www.vims.edu/kin
+ gtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-sc-SPMP-20270802@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270802T191300
+DTEND;TZID=America/New_York:20270802T211300
+SUMMARY:King tide near Myrtle Beach (Springmaid Pier) (50% chance of floo
+ ding)
+DESCRIPTION:Predicted high tide 6.71 ft MLLW at 8:13 PM at NOAA gauge Myr
+ tle Beach (Springmaid Pier) (8661070). Water there has been running abou
+ t 0.47 ft above predictions. Flood level used 7.2 ft MLLW. Check the Nat
+ ional Weather Service water level forecast for Myrtle Beach (Springmaid 
+ Pier) before you go: https://water.noaa.gov/gauges/mros1 . Map flooding 
+ with the Sea Level Rise app for Catch the King: https://www.vims.edu/kin
+ gtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-sc-SPMP-20270803@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270803T200400
+DTEND;TZID=America/New_York:20270803T220400
+SUMMARY:Amplified tide near Myrtle Beach (Springmaid Pier) (39% chance of
+  flooding)
+DESCRIPTION:Predicted high tide 6.58 ft MLLW at 9:04 PM at NOAA gauge Myr
+ tle Beach (Springmaid Pier) (8661070). Water there has been running abou
+ t 0.47 ft above predictions. Flood level used 7.2 ft MLLW. Check the Nat
+ ional Weather Service water level forecast for Myrtle Beach (Springmaid 
+ Pier) before you go: https://water.noaa.gov/gauges/mros1 . Map flooding 
+ with the Sea Level Rise app for Catch the King: https://www.vims.edu/kin
+ gtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-sc-SPMP-20270829@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270829T170800
+DTEND;TZID=America/New_York:20270829T190800
+SUMMARY:Amplified tide near Myrtle Beach (Springmaid Pier) (34% chance of
+  flooding)
+DESCRIPTION:Predicted high tide 6.52 ft MLLW at 6:08 PM at NOAA gauge Myr
+ tle Beach (Springmaid Pier) (8661070). Water there has been running abou
+ t 0.47 ft above predictions. Flood level used 7.2 ft MLLW. Check the Nat
+ ional Weather Service water level forecast for Myrtle Beach (Springmaid 
+ Pier) before you go: https://water.noaa.gov/gauges/mros1 . Map flooding 
+ with the Sea Level Rise app for Catch the King: https://www.vims.edu/kin
+ gtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-sc-SPMP-20270830@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270830T180300
+DTEND;TZID=America/New_York:20270830T200300
+SUMMARY:Amplified tide near Myrtle Beach (Springmaid Pier) (47% chance of
+  flooding)
+DESCRIPTION:Predicted high tide 6.67 ft MLLW at 7:03 PM at NOAA gauge Myr
+ tle Beach (Springmaid Pier) (8661070). Water there has been running abou
+ t 0.47 ft above predictions. Flood level used 7.2 ft MLLW. Check the Nat
+ ional Weather Service water level forecast for Myrtle Beach (Springmaid 
+ Pier) before you go: https://water.noaa.gov/gauges/mros1 . Map flooding 
+ with the Sea Level Rise app for Catch the King: https://www.vims.edu/kin
+ gtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-sc-SPMP-20270831@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270831T185400
+DTEND;TZID=America/New_York:20270831T205400
+SUMMARY:Amplified tide near Myrtle Beach (Springmaid Pier) (48% chance of
+  flooding)
+DESCRIPTION:Predicted high tide 6.67 ft MLLW at 7:54 PM at NOAA gauge Myr
+ tle Beach (Springmaid Pier) (8661070). Water there has been running abou
+ t 0.47 ft above predictions. Flood level used 7.2 ft MLLW. Check the Nat
+ ional Weather Service water level forecast for Myrtle Beach (Springmaid 
+ Pier) before you go: https://water.noaa.gov/gauges/mros1 . Map flooding 
+ with the Sea Level Rise app for Catch the King: https://www.vims.edu/kin
+ gtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-sc-SPMP-20270901@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270901T072500
+DTEND;TZID=America/New_York:20270901T092500
+SUMMARY:Amplified tide near Myrtle Beach (Springmaid Pier) (33% chance of
+  flooding)
+DESCRIPTION:Predicted high tide 6.42 ft MLLW at 8:25 AM at NOAA gauge Myr
+ tle Beach (Springmaid Pier) (8661070). Water there has been running abou
+ t 0.47 ft above predictions. Flood level used 7.2 ft MLLW. Check the Nat
+ ional Weather Service water level forecast for Myrtle Beach (Springmaid 
+ Pier) before you go: https://water.noaa.gov/gauges/mros1 . Map flooding 
+ with the Sea Level Rise app for Catch the King: https://www.vims.edu/kin
+ gtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-sc-SPMP-20270902@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270902T081500
+DTEND;TZID=America/New_York:20270902T101500
+SUMMARY:Amplified tide near Myrtle Beach (Springmaid Pier) (37% chance of
+  flooding)
+DESCRIPTION:Predicted high tide 6.55 ft MLLW at 9:15 AM at NOAA gauge Myr
+ tle Beach (Springmaid Pier) (8661070). Water there has been running abou
+ t 0.47 ft above predictions. Flood level used 7.2 ft MLLW. Check the Nat
+ ional Weather Service water level forecast for Myrtle Beach (Springmaid 
+ Pier) before you go: https://water.noaa.gov/gauges/mros1 . Map flooding 
+ with the Sea Level Rise app for Catch the King: https://www.vims.edu/kin
+ gtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-sc-SPMP-20270903@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270903T090500
+DTEND;TZID=America/New_York:20270903T110500
+SUMMARY:Amplified tide near Myrtle Beach (Springmaid Pier) (34% chance of
+  flooding)
+DESCRIPTION:Predicted high tide 6.51 ft MLLW at 10:05 AM at NOAA gauge My
+ rtle Beach (Springmaid Pier) (8661070). Water there has been running abo
+ ut 0.47 ft above predictions. Flood level used 7.2 ft MLLW. Check the Na
+ tional Weather Service water level forecast for Myrtle Beach (Springmaid
+  Pier) before you go: https://water.noaa.gov/gauges/mros1 . Map flooding
+  with the Sea Level Rise app for Catch the King: https://www.vims.edu/ki
+ ngtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-sc-SPMP-20270928@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270928T174200
+DTEND;TZID=America/New_York:20270928T194200
+SUMMARY:Highest tides of the month near Myrtle Beach (Springmaid Pier) (2
+ 9% chance of flooding)
+DESCRIPTION:Predicted high tide 6.44 ft MLLW at 6:42 PM at NOAA gauge Myr
+ tle Beach (Springmaid Pier) (8661070). Water there has been running abou
+ t 0.47 ft above predictions. Flood level used 7.2 ft MLLW. Check the Nat
+ ional Weather Service water level forecast for Myrtle Beach (Springmaid 
+ Pier) before you go: https://water.noaa.gov/gauges/mros1 . Map flooding 
+ with the Sea Level Rise app for Catch the King: https://www.vims.edu/kin
+ gtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-sc-SPMP-20270929@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270929T061500
+DTEND;TZID=America/New_York:20270929T081500
+SUMMARY:Amplified tide near Myrtle Beach (Springmaid Pier) (43% chance of
+  flooding)
+DESCRIPTION:Predicted high tide 6.63 ft MLLW at 7:15 AM at NOAA gauge Myr
+ tle Beach (Springmaid Pier) (8661070). Water there has been running abou
+ t 0.47 ft above predictions. Flood level used 7.2 ft MLLW. Check the Nat
+ ional Weather Service water level forecast for Myrtle Beach (Springmaid 
+ Pier) before you go: https://water.noaa.gov/gauges/mros1 . Map flooding 
+ with the Sea Level Rise app for Catch the King: https://www.vims.edu/kin
+ gtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-sc-SPMP-20270930@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270930T070400
+DTEND;TZID=America/New_York:20270930T090400
+SUMMARY:King tide near Myrtle Beach (Springmaid Pier) (65% chance of floo
+ ding)
+DESCRIPTION:Predicted high tide 6.86 ft MLLW at 8:04 AM at NOAA gauge Myr
+ tle Beach (Springmaid Pier) (8661070). Water there has been running abou
+ t 0.47 ft above predictions. Flood level used 7.2 ft MLLW. Check the Nat
+ ional Weather Service water level forecast for Myrtle Beach (Springmaid 
+ Pier) before you go: https://water.noaa.gov/gauges/mros1 . Map flooding 
+ with the Sea Level Rise app for Catch the King: https://www.vims.edu/kin
+ gtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-sc-SPMP-20271001@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271001T075100
+DTEND;TZID=America/New_York:20271001T095100
+SUMMARY:King tide near Myrtle Beach (Springmaid Pier) (69% chance of floo
+ ding)
+DESCRIPTION:Predicted high tide 6.91 ft MLLW at 8:51 AM at NOAA gauge Myr
+ tle Beach (Springmaid Pier) (8661070). Water there has been running abou
+ t 0.47 ft above predictions. Flood level used 7.2 ft MLLW. Check the Nat
+ ional Weather Service water level forecast for Myrtle Beach (Springmaid 
+ Pier) before you go: https://water.noaa.gov/gauges/mros1 . Map flooding 
+ with the Sea Level Rise app for Catch the King: https://www.vims.edu/kin
+ gtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-sc-SPMP-20271002@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271002T083700
+DTEND;TZID=America/New_York:20271002T103700
+SUMMARY:King tide near Myrtle Beach (Springmaid Pier) (55% chance of floo
+ ding)
+DESCRIPTION:Predicted high tide 6.76 ft MLLW at 9:37 AM at NOAA gauge Myr
+ tle Beach (Springmaid Pier) (8661070). Water there has been running abou
+ t 0.47 ft above predictions. Flood level used 7.2 ft MLLW. Check the Nat
+ ional Weather Service water level forecast for Myrtle Beach (Springmaid 
+ Pier) before you go: https://water.noaa.gov/gauges/mros1 . Map flooding 
+ with the Sea Level Rise app for Catch the King: https://www.vims.edu/kin
+ gtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-sc-SPMP-20271028@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271028T055600
+DTEND;TZID=America/New_York:20271028T075600
+SUMMARY:Amplified tide near Myrtle Beach (Springmaid Pier) (49% chance of
+  flooding)
+DESCRIPTION:Predicted high tide 6.70 ft MLLW at 6:56 AM at NOAA gauge Myr
+ tle Beach (Springmaid Pier) (8661070). Water there has been running abou
+ t 0.47 ft above predictions. Flood level used 7.2 ft MLLW. Check the Nat
+ ional Weather Service water level forecast for Myrtle Beach (Springmaid 
+ Pier) before you go: https://water.noaa.gov/gauges/mros1 . Map flooding 
+ with the Sea Level Rise app for Catch the King: https://www.vims.edu/kin
+ gtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-sc-SPMP-20271029@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271029T064300
+DTEND;TZID=America/New_York:20271029T084300
+SUMMARY:King tide near Myrtle Beach (Springmaid Pier) (61% chance of floo
+ ding)
+DESCRIPTION:Predicted high tide 6.82 ft MLLW at 7:43 AM at NOAA gauge Myr
+ tle Beach (Springmaid Pier) (8661070). Water there has been running abou
+ t 0.47 ft above predictions. Flood level used 7.2 ft MLLW. Check the Nat
+ ional Weather Service water level forecast for Myrtle Beach (Springmaid 
+ Pier) before you go: https://water.noaa.gov/gauges/mros1 . Map flooding 
+ with the Sea Level Rise app for Catch the King: https://www.vims.edu/kin
+ gtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-sc-SPMP-20271030@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271030T072800
+DTEND;TZID=America/New_York:20271030T092800
+SUMMARY:King tide near Myrtle Beach (Springmaid Pier) (57% chance of floo
+ ding)
+DESCRIPTION:Predicted high tide 6.79 ft MLLW at 8:28 AM at NOAA gauge Myr
+ tle Beach (Springmaid Pier) (8661070). Water there has been running abou
+ t 0.47 ft above predictions. Flood level used 7.2 ft MLLW. Check the Nat
+ ional Weather Service water level forecast for Myrtle Beach (Springmaid 
+ Pier) before you go: https://water.noaa.gov/gauges/mros1 . Map flooding 
+ with the Sea Level Rise app for Catch the King: https://www.vims.edu/kin
+ gtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-sc-SPMP-20271031@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271031T081200
+DTEND;TZID=America/New_York:20271031T101200
+SUMMARY:Amplified tide near Myrtle Beach (Springmaid Pier) (40% chance of
+  flooding)
+DESCRIPTION:Predicted high tide 6.59 ft MLLW at 9:12 AM at NOAA gauge Myr
+ tle Beach (Springmaid Pier) (8661070). Water there has been running abou
+ t 0.47 ft above predictions. Flood level used 7.2 ft MLLW. Check the Nat
+ ional Weather Service water level forecast for Myrtle Beach (Springmaid 
+ Pier) before you go: https://water.noaa.gov/gauges/mros1 . Map flooding 
+ with the Sea Level Rise app for Catch the King: https://www.vims.edu/kin
+ gtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-sc-SPMP-20271114@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271114T055300
+DTEND;TZID=America/New_York:20271114T075300
+SUMMARY:Highest tides of the month near Myrtle Beach (Springmaid Pier) (2
+ 1% chance of flooding)
+DESCRIPTION:Predicted high tide 6.32 ft MLLW at 6:53 AM at NOAA gauge Myr
+ tle Beach (Springmaid Pier) (8661070). Water there has been running abou
+ t 0.47 ft above predictions. Flood level used 7.2 ft MLLW. Check the Nat
+ ional Weather Service water level forecast for Myrtle Beach (Springmaid 
+ Pier) before you go: https://water.noaa.gov/gauges/mros1 . Map flooding 
+ with the Sea Level Rise app for Catch the King: https://www.vims.edu/kin
+ gtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-sc-SPMP-20271115@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271115T063700
+DTEND;TZID=America/New_York:20271115T083700
+SUMMARY:Highest tides of the month near Myrtle Beach (Springmaid Pier) (2
+ 8% chance of flooding)
+DESCRIPTION:Predicted high tide 6.43 ft MLLW at 7:37 AM at NOAA gauge Myr
+ tle Beach (Springmaid Pier) (8661070). Water there has been running abou
+ t 0.47 ft above predictions. Flood level used 7.2 ft MLLW. Check the Nat
+ ional Weather Service water level forecast for Myrtle Beach (Springmaid 
+ Pier) before you go: https://water.noaa.gov/gauges/mros1 . Map flooding 
+ with the Sea Level Rise app for Catch the King: https://www.vims.edu/kin
+ gtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-sc-SPMP-20271116@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271116T072300
+DTEND;TZID=America/New_York:20271116T092300
+SUMMARY:Highest tides of the month near Myrtle Beach (Springmaid Pier) (2
+ 7% chance of flooding)
+DESCRIPTION:Predicted high tide 6.42 ft MLLW at 8:23 AM at NOAA gauge Myr
+ tle Beach (Springmaid Pier) (8661070). Water there has been running abou
+ t 0.47 ft above predictions. Flood level used 7.2 ft MLLW. Check the Nat
+ ional Weather Service water level forecast for Myrtle Beach (Springmaid 
+ Pier) before you go: https://water.noaa.gov/gauges/mros1 . Map flooding 
+ with the Sea Level Rise app for Catch the King: https://www.vims.edu/kin
+ gtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-sc-SPMP-20271214@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271214T062100
+DTEND;TZID=America/New_York:20271214T082100
+SUMMARY:Highest tides of the month near Myrtle Beach (Springmaid Pier) (2
+ 1% chance of flooding)
+DESCRIPTION:Predicted high tide 6.33 ft MLLW at 7:21 AM at NOAA gauge Myr
+ tle Beach (Springmaid Pier) (8661070). Water there has been running abou
+ t 0.47 ft above predictions. Flood level used 7.2 ft MLLW. Check the Nat
+ ional Weather Service water level forecast for Myrtle Beach (Springmaid 
+ Pier) before you go: https://water.noaa.gov/gauges/mros1 . Map flooding 
+ with the Sea Level Rise app for Catch the King: https://www.vims.edu/kin
+ gtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-sc-SPMP-20271215@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271215T071100
+DTEND;TZID=America/New_York:20271215T091100
+SUMMARY:Highest tides of the month near Myrtle Beach (Springmaid Pier) (2
+ 2% chance of flooding)
+DESCRIPTION:Predicted high tide 6.35 ft MLLW at 8:11 AM at NOAA gauge Myr
+ tle Beach (Springmaid Pier) (8661070). Water there has been running abou
+ t 0.47 ft above predictions. Flood level used 7.2 ft MLLW. Check the Nat
+ ional Weather Service water level forecast for Myrtle Beach (Springmaid 
+ Pier) before you go: https://water.noaa.gov/gauges/mros1 . Map flooding 
+ with the Sea Level Rise app for Catch the King: https://www.vims.edu/kin
+ gtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-sc-SPMP-20271216@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271216T080200
+DTEND;TZID=America/New_York:20271216T100200
+SUMMARY:Highest tides of the month near Myrtle Beach (Springmaid Pier) (1
+ 5% chance of flooding)
+DESCRIPTION:Predicted high tide 6.22 ft MLLW at 9:02 AM at NOAA gauge Myr
+ tle Beach (Springmaid Pier) (8661070). Water there has been running abou
+ t 0.47 ft above predictions. Flood level used 7.2 ft MLLW. Check the Nat
+ ional Weather Service water level forecast for Myrtle Beach (Springmaid 
+ Pier) before you go: https://water.noaa.gov/gauges/mros1 . Map flooding 
+ with the Sea Level Rise app for Catch the King: https://www.vims.edu/kin
+ gtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR
