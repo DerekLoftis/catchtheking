@@ -21,9 +21,9 @@ def P(e,need):  # need = T - pred - off
 # well above the lowest ground volunteers map (Derek, 2026-11-11): Yorktown / Gloucester Point (bluffs; VIMS boat basin
 # and beach flood below action) and CBBT (man-made island). There the level is chosen so King/Amplified days occur about
 # as often as at Sewells Point (matching exceedance frequency of predicted daily highs, 2019-2027).
-# South Carolina 2027: NWS action level at Fort Pulaski (9.2, same as the GA calendar). Local level (VA Yorktown/CBBT rule, Sewells-matched
-# frequency, freqmatch.py, 0.1 ft) at Springmaid Pier and Charleston: action 6.5 is reached on 23% / 35% of 2019-2026 days and would shade 82 / 114 King days.
-LEVEL_OVERRIDE={"SPMP":7.2,"CHTN":7.3}
+# South Carolina 2027 (Derek 2026-11-30): NWS action level at Springmaid Pier and Fort Pulaski (9.2, same as the GA calendar).
+# Charleston 7.0 = NWS minor (action 6.5 is reached on 35% of 2019-2026 days; South Charleston near the gauge floods at 7.0). Amplified = King - 0.25 ft.
+LEVEL_OVERRIDE={"CHTN":7.0}
 def level(st):
     if st in LEVEL_OVERRIDE: return LEVEL_OVERRIDE[st]
     a=m[st]["cats"]["action"]

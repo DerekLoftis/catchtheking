@@ -18,5 +18,5 @@ pip install ephem astral pandas openpyxl scipy scikit-image shapely pyproj
 9. `python3 printpdf.py S S/web/print.html`, then `node print_to_pdf.js <abs path>/print.html <out>.pdf`
 10. `python3 xlsx.py S <out_dir>/SC_Tidal_Flooding_Calendar_2027_data.xlsx`
 
-Flood levels: NWS action at Fort Pulaski (9.2, same as the GA calendar). Local (Sewells-matched frequency, 0.1 ft) at SPMP 7.2, CHTN 7.3.
+Flood levels (Derek 2026-11-30): NWS action at Springmaid Pier 6.5 and Fort Pulaski 9.2; Charleston 7.0 (NWS minor). Amplified = King - 0.25 ft.
 All-SC dark = 2+ of 3 gauges at King.

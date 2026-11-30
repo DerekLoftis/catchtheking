@@ -124,6 +124,10 @@ tbody tr{cursor:pointer} tbody tr:hover{background:var(--watch)}
 svg text{fill:var(--muted);font-family:var(--body)}
 .map circle{cursor:pointer}
 @media (prefers-reduced-motion:no-preference){.day{transition:background .15s}}
+/* today: bold border that grows and shrinks */
+.day.today::before{content:"";position:absolute;inset:-3px;border:3px solid var(--ink);border-radius:5px;pointer-events:none;z-index:4;animation:ctkpulse 1.6s ease-in-out infinite}
+@keyframes ctkpulse{0%,100%{inset:-2px;border-width:3px}50%{inset:-6px;border-width:5px}}
+@media (prefers-reduced-motion:reduce){.day.today::before{animation:none;inset:-4px;border-width:4px}}
 </style>
 
 <div class="wrap">
@@ -141,7 +145,7 @@ svg text{fill:var(--muted);font-family:var(--body)}
     <div class="links"><a href="https://tidesandcurrents.noaa.gov/high-tide-flooding/monthly-outlook.html" target="_blank" rel="noopener">NOAA | Monthly High Tide Flooding Outlook</a><a href="https://water.noaa.gov/" target="_blank" rel="noopener">NWS | Water level forecasts</a><a href="https://www.vims.edu/kingtide/" target="_blank" rel="noopener">VIMS | Catch the King</a><a href="https://www.wetlandswatch.org/what-is-a-king-tide" target="_blank" rel="noopener">Wetlands Watch | What is a King Tide?</a></div>
   </div>
   <div>
-    <p><b>3 NOAA tide gauges, one calendar.</b> South Carolina has two NOAA tide gauges, Springmaid Pier in Myrtle Beach and Charleston Harbor. Fort Pulaski, at the mouth of the Savannah River across from Hilton Head, covers Beaufort County. Each gauge has its own King and Amplified tide heights, set from the water level where flooding starts on low ground near it (the National Weather Service action level at Fort Pulaski, a local level at the other two). Pick the gauge nearest you.</p>
+    <p><b>3 NOAA tide gauges, one calendar.</b> South Carolina has two NOAA tide gauges, Springmaid Pier in Myrtle Beach and Charleston Harbor. Fort Pulaski, at the mouth of the Savannah River across from Hilton Head, covers Beaufort County. Each gauge's King tide is keyed to the National Weather Service action level (7.0 ft, the NWS minor flood level, at Charleston), and its Amplified tide is 0.25 ft lower. Pick the gauge nearest you.</p>
     <div class="subs" id="subs"></div>
   </div>
 </div>
@@ -180,11 +184,11 @@ svg text{fill:var(--muted);font-family:var(--body)}
 <div class="cols">
   <div>
     <h3>How to read a day</h3>
-    <p class="note"><b>King tide</b> (dark blue): the predicted high tide is high enough that water is about as likely as not (roughly 50% or more) to reach the gauge's flood level. <b>Amplified tide</b> (light blue): about a 1 in 3 chance. Each gauge has its own two heights in feet above MLLW, rounded to the nearest 0.05 ft so they are easy to remember, listed in the table below. The flood level is the NWS <b>action</b> level, except at two gauges where a local level is used (see the table below). The chance adds how far water has been running above NOAA's predictions at that gauge (2024–2026 average) and the gauge's day-to-day weather spread (2019–2026). Because the heights follow real water levels, shaded days increase as sea level rises. A gold underline marks each month's three highest predicted tides.</p>
+    <p class="note"><b>King tide</b> (dark blue): the predicted high tide is high enough that water is about as likely as not (roughly 50% or more) to reach the gauge's flood level. <b>Amplified tide</b> (light blue): a predicted high up to 0.25 ft below the King height, about a 1 in 3 chance. Each gauge has its own two heights in feet above MLLW, rounded to the nearest 0.05 ft so they are easy to remember, listed in the table below. The flood level is the NWS <b>action</b> level, except at Charleston, which uses the NWS minor level (see the table below). The chance adds how far water has been running above NOAA's predictions at that gauge (2024–2026 average) and the gauge's day-to-day weather spread (2019–2026). Because the heights follow real water levels, shaded days increase as sea level rises. A gold underline marks each month's three highest predicted tides.</p>
   </div>
   <div>
     <h3>How good was this method?</h3>
-    <p class="note">Hindcast 2019–2026 at all 3 gauges, each year predicted without seeing itself: on King tide days water reached the flood level <b>69%</b> of the time, on Amplified days <b>44%</b>, and on unshaded days <b>3%</b>. South Carolina's large tides (5–7 ft range) make the astronomical tide a strong guide. The rest came from wind and storms that no annual calendar can see, so check the <a href="https://water.noaa.gov/" target="_blank" rel="noopener">National Weather Service water level forecast</a> for your gauge before heading out.</p>
+    <p class="note">Hindcast 2019–2026 at all 3 gauges, each year predicted without seeing itself: on King tide days water reached the flood level <b>75%</b> of the time, on Amplified days <b>32%</b>, and on unshaded days <b>5%</b>. South Carolina's large tides (5–7 ft range) make the astronomical tide a strong guide. Wind and storms are what no annual calendar can see, so check the <a href="https://water.noaa.gov/" target="_blank" rel="noopener">National Weather Service water level forecast</a> for your gauge before heading out.</p>
   </div>
   <div>
     <h3>Units</h3>
@@ -193,7 +197,7 @@ svg text{fill:var(--muted);font-family:var(--body)}
 </div>
 <section style="margin-top:22px"><h3 style="font-family:var(--display);font-size:20px;margin:0 0 6px;color:var(--navy)">Each gauge's King and Amplified tide heights (ft above MLLW)</h3>
 <div class="tablewrap"><table id="gtab"></table></div>
-<p class="note">A predicted high tide at or above the King height is shaded dark; at or above the Amplified height, light. Fort Pulaski uses the NWS action level (9.2 ft), as in the 2027 Georgia calendar. Springmaid Pier and Charleston use a local level, chosen the way Virginia's calendar set Yorktown and CBBT, so their King days come about as often as at Sewells Point: Springmaid Pier 7.2 ft and Charleston 7.3 ft (both action levels are 6.5 ft, which water reached on 23% and 35% of 2019–2026 days; NWS minor flooding begins at 7.0 ft at both). Calendar feeds are posted at derekloftis.github.io/catchtheking/2027/sc/ics/. Subscribe once and your calendar picks up any updates.</p></section>
+<p class="note">A predicted high tide at or above the King height is shaded dark; from 0.25 ft below it up to the King height, light. Springmaid Pier (6.5 ft) and Fort Pulaski (9.2 ft, as in the 2027 Georgia calendar) use the NWS action level. Charleston uses 7.0 ft, the NWS minor flood level: the 6.5 ft action level is reached on 35% of days, while 7.0 ft is where streets near the gauge in South Charleston flood. Calendar feeds are posted at derekloftis.github.io/catchtheking/2027/sc/ics/. Subscribe once and your calendar picks up any updates.</p></section>
 
 </div>
 
@@ -209,6 +213,7 @@ const F={}; D.fields.forEach((f,i)=>F[f]=i);
 const ST={}; D.stations.forEach(s=>ST[s.id]=s);
 const days=[]; for(let d=new Date(Date.UTC(2027,0,1));d.getUTCFullYear()==2027;d=new Date(d.getTime()+864e5)) days.push(d);
 const iso=d=>d.toISOString().slice(0,10);
+const TODAY=new Intl.DateTimeFormat("en-CA",{timeZone:"America/New_York",year:"numeric",month:"2-digit",day:"2-digit"}).format(new Date());
 let state={st:"VA",sel:null,fDay:false,fWe:false,val:"pct",curve:false};
 try{const s=JSON.parse(localStorage.getItem("ctk27sc")||"{}"); if(s.st&&(s.st=="VA"||ST[s.st])) state.st=s.st;}catch(e){}
 function save(){try{localStorage.setItem("ctk27sc",JSON.stringify({st:state.st}))}catch(e){}}
@@ -257,6 +262,7 @@ function render(){
         title+=": "+p+"% chance of reaching "+lvlName(ST[state.st])+", peak "+r[F.pred_max].toFixed(2)+" ft MLLW";}
       if(state.fWe && !we) cls+=" dim";
       if(state.sel==i) cls+=" sel";
+      if(ds===TODAY) cls+=" today";
       const me=D.moon[ds]||[]; const ctk=false;
       if(ctk){cls+=" ctkday";inner='<img class="bgi crown" src="'+A.logos.crown+'" alt="">'+inner; title+=" · Catch the King 2027";}
       else if(me.length){const ph=me.includes("full")?"full":me.includes("new")?"new":""; const pg=me.includes("perigee");

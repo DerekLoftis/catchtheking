@@ -4,12 +4,13 @@ exec(open(os.path.join(os.path.dirname(__file__),'model.py')).read())
 # King: expected peak (pred + offset) reaches action level on a median-weather day -> P(action) >= 50%
 # Amplified: reaches action level with upper-quartile weather -> P(action) >= 25%
 AQ=float(os.environ.get("AQ","0.667"))
+AMP_DROP=float(os.environ.get("AMP_DROP","-1"))   # -1 = Amplified at the 67th-percentile residual (about 1 in 3): NC keeps it, higher hindcast CSI than King - 0.25 ft (0.389 vs 0.383)
 def thr(st,y,excl=None):
     pool=d[(d.st==st)&(d.y>=2019)&d.e.notna()]
     if excl: pool=pool[pool.y!=excl]
     A=level(st); off=offset(st,y)
     return dict(st=st,y=y,nws_action=m[st]["cats"]["action"],action=A,offset=off,e50=pool.e.quantile(.5),e75=pool.e.quantile(AQ),
-                king=A-off-pool.e.quantile(.5),amp=A-off-pool.e.quantile(AQ))
+                king=A-off-pool.e.quantile(.5),amp=(A-off-pool.e.quantile(AQ)) if AMP_DROP<0 else (A-off-pool.e.quantile(.5)-AMP_DROP))   # NC/SC (Derek 2026-11-30): Amplified = King - 0.25 ft
 rows=[]
 for st in m:
     for y in range(2019,2028):
