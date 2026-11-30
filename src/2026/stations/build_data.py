@@ -1,17 +1,20 @@
 """Build 2026/va-stations/data/ (calendar.json, curves_*.json, chance.json, map.json, scores) from the live 2026 VA
 data plus the analysis outputs in WORK (see analysis/README.md). Prediction-only stations borrow their gauge's measured
 surge (observed minus predicted daily high) and weather; their 30-min curves are the gauge's, shifted by the median
-high-tide lag and rescaled by the high-tide line fit. Usage: WORK=<dir> python src/2026/stations/build_data.py"""
+high-tide lag and rescaled by the high-tide line fit. Runs every day in .github/workflows/update-2026.yml after update.py.
+Inputs: src/2026/stations/inputs/ (stations, 2026 hi/lo predictions, CTK mark station-days) and 2026/va/data/.
+The fall 2026 mark analysis tables (analysis.json, *.csv in the data folder) only change when WORK=<analysis dir> is set.
+Usage: python src/2026/stations/build_data.py"""
 import json,os,pathlib,sys,numpy as np,pandas as pd
-HERE=pathlib.Path(__file__).resolve().parent; ROOT=HERE.parents[2]; W=pathlib.Path(os.environ.get('WORK','/tmp/w'))
+HERE=pathlib.Path(__file__).resolve().parent; ROOT=HERE.parents[2]; IN=HERE/'inputs'; W=pathlib.Path(os.environ['WORK']) if os.environ.get('WORK') else None
 sys.path.insert(0,str(ROOT/'src/2026/live')); import update as U; import stations as LS
 OUT=ROOT/'2026/va-stations/data'; OUT.mkdir(parents=True,exist_ok=True)
 live=json.load(open(ROOT/'2026/va/data/calendar.json')); F={k:j for j,k in enumerate(live['fields'])}
-CS=pd.DataFrame(json.load(open(W/'calendar_stations.json'))['stations']).set_index('id')
+CS=pd.DataFrame(json.load(open(IN/'calendar_stations.json'))['stations']).set_index('id')
 days=pd.date_range('2026-01-01','2026-12-31').strftime('%Y-%m-%d'); last=live['graded_through']
 def clean(n): return n.replace(', Va.','').replace(' (Coast Guard Station)','').strip()
 def hilo(noaa):
-    p=pd.read_csv(W/f'pred/{noaa}.csv',skipinitialspace=True); p.columns=[c.strip() for c in p.columns]
+    p=pd.read_csv(IN/f'pred/{noaa}.csv',skipinitialspace=True); p.columns=[c.strip() for c in p.columns]
     p=p[p.Type.str.strip()=='H']; p['d']=p['Date Time'].str[:10]; i=p.groupby('d').Prediction.idxmax(); return p.loc[i].set_index('d')
 gauges=[]; D=dict(live['days']); stats=dict(live['stats'])
 for g in live['gauges']: gauges.append(dict(g,kind='gauge',ref='',lag_min=0))
@@ -57,7 +60,7 @@ for sid,r in CS[CS.kind=='pred'].iterrows():
 for g in live['gauges']:
     (OUT/f"curves_{g['id']}.json").write_bytes((ROOT/f"2026/va/data/curves_{g['id']}.json").read_bytes())
 # CTK marks on observed station-days (counts only; no volunteer names)
-MD=pd.read_csv(W/'days_calendar_stations.csv'); MD=MD[MD.observed==True]
+MD=pd.read_csv(IN/'mark_station_days.csv')
 marks={}
 for r in MD.itertuples():
     marks.setdefault(r.station,{})[r.date]=[int(r.n),int(r.vols),round(float(r.wse),2),int(bool(r.hw_marks)),r.static_marks,r.dynamic_marks,r.event]
@@ -78,14 +81,16 @@ out['pooled']={k:pool(aid,k) for k in ('static_fm','dynamic_fm','static_L','dyna
 out['pooled_gauges']=live['pooled']
 json.dump(out,open(OUT/'calendar.json','w'),separators=(',',':'))
 # chance: prediction-only stations use the gauge's anomaly quantiles scaled by the line-fit slope
-ch=json.load(open(W/'chance_va.json'))
+ch=json.load(open(ROOT/'2026/va/data/chance.json'))
 for g in gauges:
     if g['kind']!='pred': continue
     c=ch['gauges'][g['ref']]; k=g['fit_k']
     ch['gauges'][g['id']]=dict(c,offset=round(k*c['offset'],3),flood_level=g['flood_level'],q=[[round(k*v,3) for v in m] for m in c['q']])
 json.dump(ch,open(OUT/'chance.json','w'),separators=(',',':'))
-mp=json.load(open(W/'map_va.json')); json.dump(mp,open(OUT/'map.json','w'),separators=(',',':'))
-# analysis tables for the page
+(OUT/'map.json').write_bytes((ROOT/'2026/va/data/map.json').read_bytes())
+# analysis tables for the page (only rebuilt from an analysis folder)
+if W is None:
+    print('wrote',OUT,len(gauges),'stations (analysis tables unchanged)'); sys.exit(0)
 A={}
 T=pd.read_csv(W/'scores_calendar_stations.csv'); S=pd.read_csv(W/'scores_sensors.csv'); X=pd.read_csv(W/'crosscheck_sensors.csv'); B=pd.read_csv(W/'sub_vs_sensor.csv')
 num=['days','hits','misses','false_alarms','correct_neg']
