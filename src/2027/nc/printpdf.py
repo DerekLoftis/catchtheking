@@ -42,8 +42,8 @@ def page(st):
        f'<div class="brand"><img class="k" src="{A["king"]}"><img class="v" src="{A["vims"]}"></div></header>'
        '<div class="intro"><p><b>Catch the King</b> is a king tide flood mapping effort, started in Virginia by VIMS and Wetlands Watch, that invites community volunteers to use the "Sea Level Rise" mobile app to collect inundation data in their neighborhoods. '
        f'This calendar shows when the highest tides of 2027 are most likely to put water over low ground, so you can plan flood mapping all year on the North Carolina coast.</p>'
-       '<p><b>6 NOAA tide gauges.</b> Each gauge has its own King and Amplified tide heights, set from the water level where flooding starts on the lowest ground near it (the National Weather Service action level at Duck, a local level at the other five): '
-       '<b>King tide</b> = about a 50% or better chance the day\'s high water reaches that level; <b>Amplified</b> = about 1 in 3. Chances add how far water has run above NOAA predictions (2024–2026) and the gauge\'s weather spread (2019–2026).'
+       '<p><b>6 NOAA tide gauges.</b> Each gauge has its own King and Amplified tide heights, set from the water level where flooding starts on the lowest ground near it (the National Weather Service action level at Duck, Beaufort and Wrightsville Beach, a local level matched to Beaufort at Oregon Inlet, Hatteras and Wilmington): '
+       '<b>King tide</b> = about a 50% or better chance the day\'s high water reaches that level; <b>Amplified</b> = up to 0.25 ft below King, about 1 in 3. Chances add how far water has run above NOAA predictions (2024–2026) and the gauge\'s weather spread (2019–2026).'
        f'{thr}</p></div><div class="yr">')
     for mo in range(1,13):
         h+=f'<div class="mo"><h3>{calendar.month_name[mo]}</h3><div class="g">'+"".join(f'<div class="w">{x}</div>' for x in "SMTWTFS")

@@ -21,10 +21,10 @@ def P(e,need):  # need = T - pred - off
 # well above the lowest ground volunteers map (Derek, 2026-11-11): Yorktown / Gloucester Point (bluffs; VIMS boat basin
 # and beach flood below action) and CBBT (man-made island). There the level is chosen so King/Amplified days occur about
 # as often as at Sewells Point (matching exceedance frequency of predicted daily highs, 2019-2027).
-# North Carolina 2027: NWS action level at Duck. Local level (VA Yorktown/CBBT rule, Sewells-matched frequency, freqmatch.py, 0.1 ft) where
-#  - predicted tides cannot reach action: Oregon Inlet Marina (action 2.5, max 2019-2027 pred 1.62), Hatteras (action 2.0, max pred 1.03)
-#  - action would shade far more King days than Sewells Point (10): Beaufort 65, Wrightsville Beach 86, Wilmington 248 (obs >= action on 70% of days)
-LEVEL_OVERRIDE={"ORIN":2.1,"HATT":1.5,"BFT":4.9,"WRBB":6.1,"WILM":5.9}
+# North Carolina 2027 (Derek 2026-11-30): NWS action level at Duck, Beaufort, Wrightsville Beach. Local level matched to Beaufort's King-day
+# frequency (freqmatch_bft.py, 0.1 ft) where action cannot work: Oregon Inlet Marina and Hatteras (predicted tides never reach action),
+# Wilmington (obs >= action 5.0 on 70% of days; 248 King days). Amplified = King - 0.25 ft (thresholds.py AMP_DROP).
+LEVEL_OVERRIDE={"ORIN":1.9,"HATT":1.3,"WILM":5.6}
 def level(st):
     if st in LEVEL_OVERRIDE: return LEVEL_OVERRIDE[st]
     a=m[st]["cats"]["action"]
