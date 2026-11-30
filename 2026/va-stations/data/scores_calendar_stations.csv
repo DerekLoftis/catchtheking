@@ -1,0 +1,319 @@
+station,name,kind,gauge,calendar,truth,flood_level,days,hits,misses,false_alarms,correct_neg,right_pct,CSI,shaded_pct,hw_pct
+SWPT,Sewells Point,gauge,SWPT,static,"sensor, all days",4.0,89,19,9,35,26,50.6,30.2,60.7,31.5
+SWPT,Sewells Point,gauge,SWPT,static,"sensor, observed days",4.0,14,6,1,5,2,57.1,50.0,78.6,50.0
+SWPT,Sewells Point,gauge,SWPT,static,"marks, observed days",4.0,14,7,2,4,1,57.1,53.8,78.6,64.3
+SWPT,Sewells Point,gauge,SWPT,dynamic,"sensor, all days",4.0,89,15,13,27,34,55.1,27.3,47.2,31.5
+SWPT,Sewells Point,gauge,SWPT,dynamic,"sensor, observed days",4.0,14,5,2,6,1,42.9,38.5,78.6,50.0
+SWPT,Sewells Point,gauge,SWPT,dynamic,"marks, observed days",4.0,14,7,2,4,1,57.1,53.8,78.6,64.3
+MNPT,Money Point,gauge,MNPT,static,"sensor, all days",4.5,89,17,8,37,27,49.4,27.4,60.7,28.1
+MNPT,Money Point,gauge,MNPT,static,"sensor, observed days",4.5,12,6,1,5,0,50.0,50.0,91.7,58.3
+MNPT,Money Point,gauge,MNPT,static,"marks, observed days",4.5,12,4,1,7,0,33.3,33.3,91.7,41.7
+MNPT,Money Point,gauge,MNPT,dynamic,"sensor, all days",4.5,89,10,15,14,50,67.4,25.6,27.0,28.1
+MNPT,Money Point,gauge,MNPT,dynamic,"sensor, observed days",4.5,12,5,2,5,0,41.7,41.7,83.3,58.3
+MNPT,Money Point,gauge,MNPT,dynamic,"marks, observed days",4.5,12,3,2,7,0,25.0,25.0,83.3,41.7
+CBBT,CBBT Chesapeake Channel,gauge,CBBT,static,"sensor, all days",4.1,89,23,9,31,26,55.1,36.5,60.7,36.0
+CBBT,CBBT Chesapeake Channel,gauge,CBBT,static,"sensor, observed days",4.1,0,0,0,0,0,,,,
+CBBT,CBBT Chesapeake Channel,gauge,CBBT,static,"marks, observed days",4.1,0,0,0,0,0,,,,
+CBBT,CBBT Chesapeake Channel,gauge,CBBT,dynamic,"sensor, all days",4.1,89,16,16,9,48,71.9,39.0,28.1,36.0
+CBBT,CBBT Chesapeake Channel,gauge,CBBT,dynamic,"sensor, observed days",4.1,0,0,0,0,0,,,,
+CBBT,CBBT Chesapeake Channel,gauge,CBBT,dynamic,"marks, observed days",4.1,0,0,0,0,0,,,,
+YRCG,Yorktown,gauge,YRCG,static,"sensor, all days",3.8,89,18,8,36,27,50.6,29.0,60.7,29.2
+YRCG,Yorktown,gauge,YRCG,static,"sensor, observed days",3.8,14,7,1,4,2,64.3,58.3,78.6,57.1
+YRCG,Yorktown,gauge,YRCG,static,"marks, observed days",3.8,14,9,3,2,0,64.3,64.3,78.6,85.7
+YRCG,Yorktown,gauge,YRCG,dynamic,"sensor, all days",3.8,89,12,14,23,40,58.4,24.5,39.3,29.2
+YRCG,Yorktown,gauge,YRCG,dynamic,"sensor, observed days",3.8,14,4,4,5,1,35.7,30.8,64.3,57.1
+YRCG,Yorktown,gauge,YRCG,dynamic,"marks, observed days",3.8,14,7,5,2,0,50.0,50.0,64.3,85.7
+WMPT,Windmill Point,gauge,WMPT,static,"sensor, all days",2.5,89,26,12,28,23,55.1,39.4,60.7,42.7
+WMPT,Windmill Point,gauge,WMPT,static,"sensor, observed days",2.5,10,6,2,2,0,60.0,60.0,80.0,80.0
+WMPT,Windmill Point,gauge,WMPT,static,"marks, observed days",2.5,10,8,2,0,0,80.0,80.0,80.0,100.0
+WMPT,Windmill Point,gauge,WMPT,dynamic,"sensor, all days",2.5,89,31,7,34,17,53.9,43.1,73.0,42.7
+WMPT,Windmill Point,gauge,WMPT,dynamic,"sensor, observed days",2.5,10,7,1,2,0,70.0,70.0,90.0,80.0
+WMPT,Windmill Point,gauge,WMPT,dynamic,"marks, observed days",2.5,10,9,1,0,0,90.0,90.0,90.0,100.0
+LEWI,Lewisetta,gauge,LEWI,static,"sensor, all days",2.5,89,32,16,22,19,57.3,45.7,60.7,53.9
+LEWI,Lewisetta,gauge,LEWI,static,"sensor, observed days",2.5,0,0,0,0,0,,,,
+LEWI,Lewisetta,gauge,LEWI,static,"marks, observed days",2.5,0,0,0,0,0,,,,
+LEWI,Lewisetta,gauge,LEWI,dynamic,"sensor, all days",2.5,89,43,5,29,12,61.8,55.8,80.9,53.9
+LEWI,Lewisetta,gauge,LEWI,dynamic,"sensor, observed days",2.5,0,0,0,0,0,,,,
+LEWI,Lewisetta,gauge,LEWI,dynamic,"marks, observed days",2.5,0,0,0,0,0,,,,
+DAHL,Dahlgren,gauge,DAHL,static,"sensor, all days",3.0,89,25,12,29,23,53.9,37.9,60.7,41.6
+DAHL,Dahlgren,gauge,DAHL,static,"sensor, observed days",3.0,6,3,2,1,0,50.0,50.0,66.7,83.3
+DAHL,Dahlgren,gauge,DAHL,static,"marks, observed days",3.0,6,3,2,1,0,50.0,50.0,66.7,83.3
+DAHL,Dahlgren,gauge,DAHL,dynamic,"sensor, all days",3.0,89,25,12,31,21,51.7,36.8,62.9,41.6
+DAHL,Dahlgren,gauge,DAHL,dynamic,"sensor, observed days",3.0,6,5,0,1,0,83.3,83.3,100.0,83.3
+DAHL,Dahlgren,gauge,DAHL,dynamic,"marks, observed days",3.0,6,5,0,1,0,83.3,83.3,100.0,83.3
+WADC,Washington DC,gauge,WADC,static,"sensor, all days",4.2,89,20,8,34,27,52.8,32.3,60.7,31.5
+WADC,Washington DC,gauge,WADC,static,"sensor, observed days",4.2,1,1,0,0,0,100.0,100.0,100.0,100.0
+WADC,Washington DC,gauge,WADC,static,"marks, observed days",4.2,1,1,0,0,0,100.0,100.0,100.0,100.0
+WADC,Washington DC,gauge,WADC,dynamic,"sensor, all days",4.2,89,15,13,21,40,61.8,30.6,40.4,31.5
+WADC,Washington DC,gauge,WADC,dynamic,"sensor, observed days",4.2,1,1,0,0,0,100.0,100.0,100.0,100.0
+WADC,Washington DC,gauge,WADC,dynamic,"marks, observed days",4.2,1,1,0,0,0,100.0,100.0,100.0,100.0
+KIPT,Kiptopeke,gauge,KIPT,static,"sensor, all days",4.0,89,24,10,30,25,55.1,37.5,60.7,38.2
+KIPT,Kiptopeke,gauge,KIPT,static,"sensor, observed days",4.0,6,2,0,3,1,50.0,40.0,83.3,33.3
+KIPT,Kiptopeke,gauge,KIPT,static,"marks, observed days",4.0,6,3,0,2,1,66.7,60.0,83.3,50.0
+KIPT,Kiptopeke,gauge,KIPT,dynamic,"sensor, all days",4.0,89,21,13,26,29,56.2,35.0,52.8,38.2
+KIPT,Kiptopeke,gauge,KIPT,dynamic,"sensor, observed days",4.0,6,1,1,4,0,16.7,16.7,83.3,33.3
+KIPT,Kiptopeke,gauge,KIPT,dynamic,"marks, observed days",4.0,6,2,1,3,0,33.3,33.3,83.3,50.0
+WACH,Wachapreague,gauge,WACH,static,"sensor, all days",6.0,89,11,7,43,28,43.8,18.0,60.7,20.2
+WACH,Wachapreague,gauge,WACH,static,"sensor, observed days",6.0,1,0,0,1,0,0.0,0.0,100.0,0.0
+WACH,Wachapreague,gauge,WACH,static,"marks, observed days",6.0,1,0,0,1,0,0.0,0.0,100.0,0.0
+WACH,Wachapreague,gauge,WACH,dynamic,"sensor, all days",6.0,89,5,13,3,68,82.0,23.8,9.0,20.2
+WACH,Wachapreague,gauge,WACH,dynamic,"sensor, observed days",6.0,1,0,0,0,1,100.0,,0.0,0.0
+WACH,Wachapreague,gauge,WACH,dynamic,"marks, observed days",6.0,1,0,0,0,1,100.0,,0.0,0.0
+BISH,Bishops Head MD,gauge,BISH,static,"sensor, all days",3.0,89,27,11,27,24,57.3,41.5,60.7,42.7
+BISH,Bishops Head MD,gauge,BISH,static,"sensor, observed days",3.0,0,0,0,0,0,,,,
+BISH,Bishops Head MD,gauge,BISH,static,"marks, observed days",3.0,0,0,0,0,0,,,,
+BISH,Bishops Head MD,gauge,BISH,dynamic,"sensor, all days",3.0,89,27,11,23,28,61.8,44.3,56.2,42.7
+BISH,Bishops Head MD,gauge,BISH,dynamic,"sensor, observed days",3.0,0,0,0,0,0,,,,
+BISH,Bishops Head MD,gauge,BISH,dynamic,"marks, observed days",3.0,0,0,0,0,0,,,,
+SLIM,Solomons Island MD,gauge,SLIM,static,"sensor, all days",2.5,89,13,7,41,28,46.1,21.3,60.7,22.5
+SLIM,Solomons Island MD,gauge,SLIM,static,"sensor, observed days",2.5,0,0,0,0,0,,,,
+SLIM,Solomons Island MD,gauge,SLIM,static,"marks, observed days",2.5,0,0,0,0,0,,,,
+SLIM,Solomons Island MD,gauge,SLIM,dynamic,"sensor, all days",2.5,89,11,9,42,27,42.7,17.7,59.6,22.5
+SLIM,Solomons Island MD,gauge,SLIM,dynamic,"sensor, observed days",2.5,0,0,0,0,0,,,,
+SLIM,Solomons Island MD,gauge,SLIM,dynamic,"marks, observed days",2.5,0,0,0,0,0,,,,
+P8638916,Long Creek,pred,CBBT,static,"sensor, all days",2.77,89,35,15,19,20,61.8,50.7,60.7,56.2
+P8638916,Long Creek,pred,CBBT,static,"sensor, observed days",2.77,2,0,0,2,0,0.0,0.0,100.0,0.0
+P8638916,Long Creek,pred,CBBT,static,"marks, observed days",2.77,2,2,0,0,0,100.0,100.0,100.0,100.0
+P8638916,Long Creek,pred,CBBT,dynamic,"sensor, all days",2.77,89,22,28,8,31,59.6,37.9,33.7,56.2
+P8638916,Long Creek,pred,CBBT,dynamic,"sensor, observed days",2.77,2,0,0,2,0,0.0,0.0,100.0,0.0
+P8638916,Long Creek,pred,CBBT,dynamic,"marks, observed days",2.77,2,2,0,0,0,100.0,100.0,100.0,100.0
+P8638888,"Lynnhaven Inlet, Virginia Pilots Dock",pred,CBBT,static,"sensor, all days",3.58,89,27,13,27,22,55.1,40.3,60.7,44.9
+P8638888,"Lynnhaven Inlet, Virginia Pilots Dock",pred,CBBT,static,"sensor, observed days",3.58,9,4,1,3,1,55.6,50.0,77.8,55.6
+P8638888,"Lynnhaven Inlet, Virginia Pilots Dock",pred,CBBT,static,"marks, observed days",3.58,9,5,2,2,0,55.6,55.6,77.8,77.8
+P8638888,"Lynnhaven Inlet, Virginia Pilots Dock",pred,CBBT,dynamic,"sensor, all days",3.58,89,18,22,12,37,61.8,34.6,33.7,44.9
+P8638888,"Lynnhaven Inlet, Virginia Pilots Dock",pred,CBBT,dynamic,"sensor, observed days",3.58,9,3,2,4,0,33.3,33.3,77.8,55.6
+P8638888,"Lynnhaven Inlet, Virginia Pilots Dock",pred,CBBT,dynamic,"marks, observed days",3.58,9,5,2,2,0,55.6,55.6,77.8,77.8
+P8638923,Broad Bay Canal,pred,CBBT,static,"sensor, all days",2.28,89,38,17,16,18,62.9,53.5,60.7,61.8
+P8638923,Broad Bay Canal,pred,CBBT,static,"sensor, observed days",2.28,4,2,1,1,0,50.0,50.0,75.0,75.0
+P8638923,Broad Bay Canal,pred,CBBT,static,"marks, observed days",2.28,4,3,0,0,1,100.0,100.0,75.0,75.0
+P8638923,Broad Bay Canal,pred,CBBT,dynamic,"sensor, all days",2.28,89,23,32,7,27,56.2,37.1,33.7,61.8
+P8638923,Broad Bay Canal,pred,CBBT,dynamic,"sensor, observed days",2.28,4,2,1,1,0,50.0,50.0,75.0,75.0
+P8638923,Broad Bay Canal,pred,CBBT,dynamic,"marks, observed days",2.28,4,3,0,0,1,100.0,100.0,75.0,75.0
+P8639428,Sandbridge,pred,CBBT,static,"sensor, all days",5.43,89,14,6,40,29,48.3,23.3,60.7,22.5
+P8639428,Sandbridge,pred,CBBT,static,"sensor, observed days",5.43,3,0,1,2,0,0.0,0.0,66.7,33.3
+P8639428,Sandbridge,pred,CBBT,static,"marks, observed days",5.43,3,2,1,0,0,66.7,66.7,66.7,100.0
+P8639428,Sandbridge,pred,CBBT,dynamic,"sensor, all days",5.43,89,11,9,18,51,69.7,28.9,32.6,22.5
+P8639428,Sandbridge,pred,CBBT,dynamic,"sensor, observed days",5.43,3,0,1,2,0,0.0,0.0,66.7,33.3
+P8639428,Sandbridge,pred,CBBT,dynamic,"marks, observed days",5.43,3,2,1,0,0,66.7,66.7,66.7,100.0
+P8630225,"Chincoteague Island, Oyster Bay",pred,WACH,static,"sensor, all days",2.74,89,29,13,25,22,57.3,43.3,60.7,47.2
+P8630225,"Chincoteague Island, Oyster Bay",pred,WACH,static,"sensor, observed days",2.74,8,6,2,0,0,75.0,75.0,75.0,100.0
+P8630225,"Chincoteague Island, Oyster Bay",pred,WACH,static,"marks, observed days",2.74,8,6,2,0,0,75.0,75.0,75.0,100.0
+P8630225,"Chincoteague Island, Oyster Bay",pred,WACH,dynamic,"sensor, all days",2.74,89,9,33,1,46,61.8,20.9,11.2,47.2
+P8630225,"Chincoteague Island, Oyster Bay",pred,WACH,dynamic,"sensor, observed days",2.74,8,0,8,0,0,0.0,0.0,0.0,100.0
+P8630225,"Chincoteague Island, Oyster Bay",pred,WACH,dynamic,"marks, observed days",2.74,8,0,8,0,0,0.0,0.0,0.0,100.0
+P8636654,Mill Creek (Grey Point),pred,WMPT,static,"sensor, all days",2.51,89,27,14,27,21,53.9,39.7,60.7,46.1
+P8636654,Mill Creek (Grey Point),pred,WMPT,static,"sensor, observed days",2.51,8,5,1,2,0,62.5,62.5,87.5,75.0
+P8636654,Mill Creek (Grey Point),pred,WMPT,static,"marks, observed days",2.51,8,5,0,2,1,75.0,71.4,87.5,62.5
+P8636654,Mill Creek (Grey Point),pred,WMPT,dynamic,"sensor, all days",2.51,89,34,7,34,14,53.9,45.3,76.4,46.1
+P8636654,Mill Creek (Grey Point),pred,WMPT,dynamic,"sensor, observed days",2.51,8,5,1,2,0,62.5,62.5,87.5,75.0
+P8636654,Mill Creek (Grey Point),pred,WMPT,dynamic,"marks, observed days",2.51,8,5,0,2,1,75.0,71.4,87.5,62.5
+P8638424,Kingsmill,pred,SWPT,static,"sensor, all days",3.67,89,25,12,29,23,53.9,37.9,60.7,41.6
+P8638424,Kingsmill,pred,SWPT,static,"sensor, observed days",3.67,12,4,4,3,1,41.7,36.4,58.3,66.7
+P8638424,Kingsmill,pred,SWPT,static,"marks, observed days",3.67,12,6,5,1,0,50.0,50.0,58.3,91.7
+P8638424,Kingsmill,pred,SWPT,dynamic,"sensor, all days",3.67,89,17,20,10,42,66.3,36.2,30.3,41.6
+P8638424,Kingsmill,pred,SWPT,dynamic,"sensor, observed days",3.67,12,3,5,4,0,25.0,25.0,58.3,66.7
+P8638424,Kingsmill,pred,SWPT,dynamic,"marks, observed days",3.67,12,6,5,1,0,50.0,50.0,58.3,91.7
+P8636769,West Point,pred,YRCG,static,"sensor, all days",4.57,89,14,7,40,28,47.2,23.0,60.7,23.6
+P8636769,West Point,pred,YRCG,static,"sensor, observed days",4.57,7,2,0,5,0,28.6,28.6,100.0,28.6
+P8636769,West Point,pred,YRCG,static,"marks, observed days",4.57,7,5,0,2,0,71.4,71.4,100.0,71.4
+P8636769,West Point,pred,YRCG,dynamic,"sensor, all days",4.57,89,13,8,31,37,56.2,25.0,49.4,23.6
+P8636769,West Point,pred,YRCG,dynamic,"sensor, observed days",4.57,7,2,0,5,0,28.6,28.6,100.0,28.6
+P8636769,West Point,pred,YRCG,dynamic,"marks, observed days",4.57,7,5,0,2,0,71.4,71.4,100.0,71.4
+P8630839,"Folly Creek, Metompkin Inlet",pred,WACH,static,"sensor, all days",5.78,89,8,4,46,31,43.8,13.8,60.7,13.5
+P8630839,"Folly Creek, Metompkin Inlet",pred,WACH,static,"sensor, observed days",5.78,0,0,0,0,0,,,,
+P8630839,"Folly Creek, Metompkin Inlet",pred,WACH,static,"marks, observed days",5.78,0,0,0,0,0,,,,
+P8630839,"Folly Creek, Metompkin Inlet",pred,WACH,dynamic,"sensor, all days",5.78,89,3,9,6,71,83.1,16.7,10.1,13.5
+P8630839,"Folly Creek, Metompkin Inlet",pred,WACH,dynamic,"sensor, observed days",5.78,0,0,0,0,0,,,,
+P8630839,"Folly Creek, Metompkin Inlet",pred,WACH,dynamic,"marks, observed days",5.78,0,0,0,0,0,,,,
+P8630194,"Chincoteague Island, Blake Cove",pred,WACH,static,"sensor, all days",1.67,89,41,23,13,12,59.6,53.2,60.7,71.9
+P8630194,"Chincoteague Island, Blake Cove",pred,WACH,static,"sensor, observed days",1.67,2,1,1,0,0,50.0,50.0,50.0,100.0
+P8630194,"Chincoteague Island, Blake Cove",pred,WACH,static,"marks, observed days",1.67,2,1,1,0,0,50.0,50.0,50.0,100.0
+P8630194,"Chincoteague Island, Blake Cove",pred,WACH,dynamic,"sensor, all days",1.67,89,10,54,0,25,39.3,15.6,11.2,71.9
+P8630194,"Chincoteague Island, Blake Cove",pred,WACH,dynamic,"sensor, observed days",1.67,2,0,2,0,0,0.0,0.0,0.0,100.0
+P8630194,"Chincoteague Island, Blake Cove",pred,WACH,dynamic,"marks, observed days",1.67,2,0,2,0,0,0.0,0.0,0.0,100.0
+P8635485,"Ragged Point, Coles Neck, Va.",pred,LEWI,static,"sensor, all days",2.52,89,38,17,16,18,62.9,53.5,60.7,61.8
+P8635485,"Ragged Point, Coles Neck, Va.",pred,LEWI,static,"sensor, observed days",2.52,2,2,0,0,0,100.0,100.0,100.0,100.0
+P8635485,"Ragged Point, Coles Neck, Va.",pred,LEWI,static,"marks, observed days",2.52,2,2,0,0,0,100.0,100.0,100.0,100.0
+P8635485,"Ragged Point, Coles Neck, Va.",pred,LEWI,dynamic,"sensor, all days",2.52,89,46,9,21,13,66.3,60.5,75.3,61.8
+P8635485,"Ragged Point, Coles Neck, Va.",pred,LEWI,dynamic,"sensor, observed days",2.52,2,2,0,0,0,100.0,100.0,100.0,100.0
+P8635485,"Ragged Point, Coles Neck, Va.",pred,LEWI,dynamic,"marks, observed days",2.52,2,2,0,0,0,100.0,100.0,100.0,100.0
+P8630637,Gargathy Neck,pred,WACH,static,"sensor, all days",5.24,89,9,5,45,30,43.8,15.3,60.7,15.7
+P8630637,Gargathy Neck,pred,WACH,static,"sensor, observed days",5.24,5,1,1,3,0,20.0,20.0,80.0,40.0
+P8630637,Gargathy Neck,pred,WACH,static,"marks, observed days",5.24,5,1,1,3,0,20.0,20.0,80.0,40.0
+P8630637,Gargathy Neck,pred,WACH,dynamic,"sensor, all days",5.24,89,4,10,6,69,82.0,20.0,11.2,15.7
+P8630637,Gargathy Neck,pred,WACH,dynamic,"sensor, observed days",5.24,5,0,2,0,3,60.0,0.0,0.0,40.0
+P8630637,Gargathy Neck,pred,WACH,dynamic,"marks, observed days",5.24,5,0,2,0,3,60.0,0.0,0.0,40.0
+P8633214,"Onancock, Onancock Creek",pred,WMPT,static,"sensor, all days",3.35,89,18,7,36,28,51.7,29.5,60.7,28.1
+P8633214,"Onancock, Onancock Creek",pred,WMPT,static,"sensor, observed days",3.35,1,1,0,0,0,100.0,100.0,100.0,100.0
+P8633214,"Onancock, Onancock Creek",pred,WMPT,static,"marks, observed days",3.35,1,1,0,0,0,100.0,100.0,100.0,100.0
+P8633214,"Onancock, Onancock Creek",pred,WMPT,dynamic,"sensor, all days",3.35,89,21,4,44,20,46.1,30.4,73.0,28.1
+P8633214,"Onancock, Onancock Creek",pred,WMPT,dynamic,"sensor, observed days",3.35,1,1,0,0,0,100.0,100.0,100.0,100.0
+P8633214,"Onancock, Onancock Creek",pred,WMPT,dynamic,"marks, observed days",3.35,1,1,0,0,0,100.0,100.0,100.0,100.0
+P8638401,Huntington Park,pred,SWPT,static,"sensor, all days",4.28,89,15,8,39,27,47.2,24.2,60.7,25.8
+P8638401,Huntington Park,pred,SWPT,static,"sensor, observed days",4.28,8,5,2,1,0,62.5,62.5,75.0,87.5
+P8638401,Huntington Park,pred,SWPT,static,"marks, observed days",4.28,8,4,2,2,0,50.0,50.0,75.0,75.0
+P8638401,Huntington Park,pred,SWPT,dynamic,"sensor, all days",4.28,89,13,10,30,36,55.1,24.5,48.3,25.8
+P8638401,Huntington Park,pred,SWPT,dynamic,"sensor, observed days",4.28,8,5,2,1,0,62.5,62.5,75.0,87.5
+P8638401,Huntington Park,pred,SWPT,dynamic,"marks, observed days",4.28,8,4,2,2,0,50.0,50.0,75.0,75.0
+P8636499,"Wakema (Fraziers Ferry), Mattaponi River",pred,YRCG,static,"sensor, all days",5.66,89,8,6,46,29,41.6,13.3,60.7,15.7
+P8636499,"Wakema (Fraziers Ferry), Mattaponi River",pred,YRCG,static,"sensor, observed days",5.66,4,1,0,3,0,25.0,25.0,100.0,25.0
+P8636499,"Wakema (Fraziers Ferry), Mattaponi River",pred,YRCG,static,"marks, observed days",5.66,4,1,0,3,0,25.0,25.0,100.0,25.0
+P8636499,"Wakema (Fraziers Ferry), Mattaponi River",pred,YRCG,dynamic,"sensor, all days",5.66,89,7,7,34,41,53.9,14.6,46.1,15.7
+P8636499,"Wakema (Fraziers Ferry), Mattaponi River",pred,YRCG,dynamic,"sensor, observed days",5.66,4,1,0,3,0,25.0,25.0,100.0,25.0
+P8636499,"Wakema (Fraziers Ferry), Mattaponi River",pred,YRCG,dynamic,"marks, observed days",5.66,4,1,0,3,0,25.0,25.0,100.0,25.0
+P8637712,Jamestown,pred,SWPT,static,"sensor, all days",3.04,89,36,15,18,20,62.9,52.2,60.7,57.3
+P8637712,Jamestown,pred,SWPT,static,"sensor, observed days",3.04,1,1,0,0,0,100.0,100.0,100.0,100.0
+P8637712,Jamestown,pred,SWPT,static,"marks, observed days",3.04,1,1,0,0,0,100.0,100.0,100.0,100.0
+P8637712,Jamestown,pred,SWPT,dynamic,"sensor, all days",3.04,89,32,19,17,21,59.6,47.1,55.1,57.3
+P8637712,Jamestown,pred,SWPT,dynamic,"sensor, observed days",3.04,1,1,0,0,0,100.0,100.0,100.0,100.0
+P8637712,Jamestown,pred,SWPT,dynamic,"marks, observed days",3.04,1,1,0,0,0,100.0,100.0,100.0,100.0
+P8636653,Lester Manor,pred,YRCG,static,"sensor, all days",4.23,89,13,8,41,27,44.9,21.0,60.7,23.6
+P8636653,Lester Manor,pred,YRCG,static,"sensor, observed days",4.23,1,0,0,1,0,0.0,0.0,100.0,0.0
+P8636653,Lester Manor,pred,YRCG,static,"marks, observed days",4.23,1,0,0,1,0,0.0,0.0,100.0,0.0
+P8636653,Lester Manor,pred,YRCG,dynamic,"sensor, all days",4.23,89,12,9,19,49,68.5,30.0,34.8,23.6
+P8636653,Lester Manor,pred,YRCG,dynamic,"sensor, observed days",4.23,1,0,0,1,0,0.0,0.0,100.0,0.0
+P8636653,Lester Manor,pred,YRCG,dynamic,"marks, observed days",4.23,1,0,0,1,0,0.0,0.0,100.0,0.0
+P8632085,Fishermans Island,pred,KIPT,static,"sensor, all days",4.76,89,15,7,39,28,48.3,24.6,60.7,24.7
+P8632085,Fishermans Island,pred,KIPT,static,"sensor, observed days",4.76,2,1,0,1,0,50.0,50.0,100.0,50.0
+P8632085,Fishermans Island,pred,KIPT,static,"marks, observed days",4.76,2,2,0,0,0,100.0,100.0,100.0,100.0
+P8632085,Fishermans Island,pred,KIPT,dynamic,"sensor, all days",4.76,89,13,9,35,32,50.6,22.8,53.9,24.7
+P8632085,Fishermans Island,pred,KIPT,dynamic,"sensor, observed days",4.76,2,1,0,1,0,50.0,50.0,100.0,50.0
+P8632085,Fishermans Island,pred,KIPT,dynamic,"marks, observed days",4.76,2,2,0,0,0,100.0,100.0,100.0,100.0
+P8634892,"Mathias Point, Va.",pred,DAHL,static,"sensor, all days",1.94,89,42,25,12,10,58.4,53.2,60.7,75.3
+P8634892,"Mathias Point, Va.",pred,DAHL,static,"sensor, observed days",1.94,0,0,0,0,0,,,,
+P8634892,"Mathias Point, Va.",pred,DAHL,static,"marks, observed days",1.94,0,0,0,0,0,,,,
+P8634892,"Mathias Point, Va.",pred,DAHL,dynamic,"sensor, all days",1.94,89,36,31,8,14,56.2,48.0,49.4,75.3
+P8634892,"Mathias Point, Va.",pred,DAHL,dynamic,"sensor, observed days",1.94,0,0,0,0,0,,,,
+P8634892,"Mathias Point, Va.",pred,DAHL,dynamic,"marks, observed days",1.94,0,0,0,0,0,,,,
+P8631234,"Revel Creek, Revel Island",pred,WACH,static,"sensor, all days",7.09,89,6,1,48,34,44.9,10.9,60.7,7.9
+P8631234,"Revel Creek, Revel Island",pred,WACH,static,"sensor, observed days",7.09,0,0,0,0,0,,,,
+P8631234,"Revel Creek, Revel Island",pred,WACH,static,"marks, observed days",7.09,0,0,0,0,0,,,,
+P8631234,"Revel Creek, Revel Island",pred,WACH,dynamic,"sensor, all days",7.09,89,2,5,6,76,87.6,15.4,9.0,7.9
+P8631234,"Revel Creek, Revel Island",pred,WACH,dynamic,"sensor, observed days",7.09,0,0,0,0,0,,,,
+P8631234,"Revel Creek, Revel Island",pred,WACH,dynamic,"marks, observed days",7.09,0,0,0,0,0,,,,
+P8637472,Cheatham Annex,pred,YRCG,static,"sensor, all days",4.09,89,15,8,39,27,47.2,24.2,60.7,25.8
+P8637472,Cheatham Annex,pred,YRCG,static,"sensor, observed days",4.09,6,2,1,3,0,33.3,33.3,83.3,50.0
+P8637472,Cheatham Annex,pred,YRCG,static,"marks, observed days",4.09,6,2,1,3,0,33.3,33.3,83.3,50.0
+P8637472,Cheatham Annex,pred,YRCG,dynamic,"sensor, all days",4.09,89,14,9,29,37,57.3,26.9,48.3,25.8
+P8637472,Cheatham Annex,pred,YRCG,dynamic,"sensor, observed days",4.09,6,2,1,3,0,33.3,33.3,83.3,50.0
+P8637472,Cheatham Annex,pred,YRCG,dynamic,"marks, observed days",4.09,6,2,1,3,0,33.3,33.3,83.3,50.0
+P8638406,Town Point,pred,SWPT,static,"sensor, all days",4.88,89,10,8,44,27,41.6,16.1,60.7,20.2
+P8638406,Town Point,pred,SWPT,static,"sensor, observed days",4.88,0,0,0,0,0,,,,
+P8638406,Town Point,pred,SWPT,static,"marks, observed days",4.88,0,0,0,0,0,,,,
+P8638406,Town Point,pred,SWPT,dynamic,"sensor, all days",4.88,89,9,9,35,36,50.6,17.0,49.4,20.2
+P8638406,Town Point,pred,SWPT,dynamic,"sensor, observed days",4.88,0,0,0,0,0,,,,
+P8638406,Town Point,pred,SWPT,dynamic,"marks, observed days",4.88,0,0,0,0,0,,,,
+P8631287,"Upshur Neck, south end",pred,WACH,static,"sensor, all days",7.81,89,6,1,48,34,44.9,10.9,60.7,7.9
+P8631287,"Upshur Neck, south end",pred,WACH,static,"sensor, observed days",7.81,3,1,0,2,0,33.3,33.3,100.0,33.3
+P8631287,"Upshur Neck, south end",pred,WACH,static,"marks, observed days",7.81,3,0,0,3,0,0.0,0.0,100.0,0.0
+P8631287,"Upshur Neck, south end",pred,WACH,dynamic,"sensor, all days",7.81,89,2,5,7,75,86.5,14.3,10.1,7.9
+P8631287,"Upshur Neck, south end",pred,WACH,dynamic,"sensor, observed days",7.81,3,0,1,0,2,66.7,0.0,0.0,33.3
+P8631287,"Upshur Neck, south end",pred,WACH,dynamic,"marks, observed days",7.81,3,0,0,0,3,100.0,,0.0,0.0
+P8635959,"Sunnybank, Little Wicomico River",pred,LEWI,static,"sensor, all days",1.57,89,43,25,11,10,59.6,54.4,60.7,76.4
+P8635959,"Sunnybank, Little Wicomico River",pred,LEWI,static,"sensor, observed days",1.57,0,0,0,0,0,,,,
+P8635959,"Sunnybank, Little Wicomico River",pred,LEWI,static,"marks, observed days",1.57,0,0,0,0,0,,,,
+P8635959,"Sunnybank, Little Wicomico River",pred,LEWI,dynamic,"sensor, all days",1.57,89,67,1,18,3,78.7,77.9,95.5,76.4
+P8635959,"Sunnybank, Little Wicomico River",pred,LEWI,dynamic,"sensor, observed days",1.57,0,0,0,0,0,,,,
+P8635959,"Sunnybank, Little Wicomico River",pred,LEWI,dynamic,"marks, observed days",1.57,0,0,0,0,0,,,,
+P8634858,"Aquia Creek, Va.",pred,DAHL,static,"sensor, all days",2.1,89,41,24,13,11,58.4,52.6,60.7,73.0
+P8634858,"Aquia Creek, Va.",pred,DAHL,static,"sensor, observed days",2.1,0,0,0,0,0,,,,
+P8634858,"Aquia Creek, Va.",pred,DAHL,static,"marks, observed days",2.1,0,0,0,0,0,,,,
+P8634858,"Aquia Creek, Va.",pred,DAHL,dynamic,"sensor, all days",2.1,89,42,23,10,14,62.9,56.0,58.4,73.0
+P8634858,"Aquia Creek, Va.",pred,DAHL,dynamic,"sensor, observed days",2.1,0,0,0,0,0,,,,
+P8634858,"Aquia Creek, Va.",pred,DAHL,dynamic,"marks, observed days",2.1,0,0,0,0,0,,,,
+P8630440,Wallops Island,pred,WACH,static,"sensor, all days",6.31,89,6,1,48,34,44.9,10.9,60.7,7.9
+P8630440,Wallops Island,pred,WACH,static,"sensor, observed days",6.31,0,0,0,0,0,,,,
+P8630440,Wallops Island,pred,WACH,static,"marks, observed days",6.31,0,0,0,0,0,,,,
+P8630440,Wallops Island,pred,WACH,dynamic,"sensor, all days",6.31,89,2,5,8,74,85.4,13.3,11.2,7.9
+P8630440,Wallops Island,pred,WACH,dynamic,"sensor, observed days",6.31,0,0,0,0,0,,,,
+P8630440,Wallops Island,pred,WACH,dynamic,"marks, observed days",6.31,0,0,0,0,0,,,,
+P8632869,"Gaskins Point, Occohannock Creek",pred,WMPT,static,"sensor, all days",2.69,89,38,19,16,16,60.7,52.1,60.7,64.0
+P8632869,"Gaskins Point, Occohannock Creek",pred,WMPT,static,"sensor, observed days",2.69,10,6,2,2,0,60.0,60.0,80.0,80.0
+P8632869,"Gaskins Point, Occohannock Creek",pred,WMPT,static,"marks, observed days",2.69,10,6,1,2,1,70.0,66.7,80.0,70.0
+P8632869,"Gaskins Point, Occohannock Creek",pred,WMPT,dynamic,"sensor, all days",2.69,89,38,19,16,16,60.7,52.1,60.7,64.0
+P8632869,"Gaskins Point, Occohannock Creek",pred,WMPT,dynamic,"sensor, observed days",2.69,10,6,2,2,0,60.0,60.0,80.0,80.0
+P8632869,"Gaskins Point, Occohannock Creek",pred,WMPT,dynamic,"marks, observed days",2.69,10,6,1,2,1,70.0,66.7,80.0,70.0
+P8633532,Tangier Island,pred,WMPT,static,"sensor, all days",2.17,89,46,26,8,9,61.8,57.5,60.7,80.9
+P8633532,Tangier Island,pred,WMPT,static,"sensor, observed days",2.17,0,0,0,0,0,,,,
+P8633532,Tangier Island,pred,WMPT,static,"marks, observed days",2.17,0,0,0,0,0,,,,
+P8633532,Tangier Island,pred,WMPT,dynamic,"sensor, all days",2.17,89,41,31,5,12,59.6,53.2,51.7,80.9
+P8633532,Tangier Island,pred,WMPT,dynamic,"sensor, observed days",2.17,0,0,0,0,0,,,,
+P8633532,Tangier Island,pred,WMPT,dynamic,"marks, observed days",2.17,0,0,0,0,0,,,,
+P8630371,"Wishart Point, Bogues Bay",pred,WACH,static,"sensor, all days",4.59,89,10,6,44,29,43.8,16.7,60.7,18.0
+P8630371,"Wishart Point, Bogues Bay",pred,WACH,static,"sensor, observed days",4.59,0,0,0,0,0,,,,
+P8630371,"Wishart Point, Bogues Bay",pred,WACH,static,"marks, observed days",4.59,0,0,0,0,0,,,,
+P8630371,"Wishart Point, Bogues Bay",pred,WACH,dynamic,"sensor, all days",4.59,89,4,12,5,68,80.9,19.0,10.1,18.0
+P8630371,"Wishart Point, Bogues Bay",pred,WACH,dynamic,"sensor, observed days",4.59,0,0,0,0,0,,,,
+P8630371,"Wishart Point, Bogues Bay",pred,WACH,dynamic,"marks, observed days",4.59,0,0,0,0,0,,,,
+P8630308,Chincoteague Channel (south end),pred,WACH,static,"sensor, all days",3.43,89,29,13,25,22,57.3,43.3,60.7,47.2
+P8630308,Chincoteague Channel (south end),pred,WACH,static,"sensor, observed days",3.43,0,0,0,0,0,,,,
+P8630308,Chincoteague Channel (south end),pred,WACH,static,"marks, observed days",3.43,0,0,0,0,0,,,,
+P8630308,Chincoteague Channel (south end),pred,WACH,dynamic,"sensor, all days",3.43,89,6,36,0,47,59.6,14.3,6.7,47.2
+P8630308,Chincoteague Channel (south end),pred,WACH,dynamic,"sensor, observed days",3.43,0,0,0,0,0,,,,
+P8630308,Chincoteague Channel (south end),pred,WACH,dynamic,"marks, observed days",3.43,0,0,0,0,0,,,,
+P8633777,"Saxis, Starling Creek",pred,BISH,static,"sensor, all days",3.4,89,31,11,23,24,61.8,47.7,60.7,47.2
+P8633777,"Saxis, Starling Creek",pred,BISH,static,"sensor, observed days",3.4,0,0,0,0,0,,,,
+P8633777,"Saxis, Starling Creek",pred,BISH,static,"marks, observed days",3.4,0,0,0,0,0,,,,
+P8633777,"Saxis, Starling Creek",pred,BISH,dynamic,"sensor, all days",3.4,89,27,15,13,34,68.5,49.1,44.9,47.2
+P8633777,"Saxis, Starling Creek",pred,BISH,dynamic,"sensor, observed days",3.4,0,0,0,0,0,,,,
+P8633777,"Saxis, Starling Creek",pred,BISH,dynamic,"marks, observed days",3.4,0,0,0,0,0,,,,
+P8635985,Wares Wharf,pred,WMPT,static,"sensor, all days",3.23,89,22,9,32,26,53.9,34.9,60.7,34.8
+P8635985,Wares Wharf,pred,WMPT,static,"sensor, observed days",3.23,3,2,0,1,0,66.7,66.7,100.0,66.7
+P8635985,Wares Wharf,pred,WMPT,static,"marks, observed days",3.23,3,3,0,0,0,100.0,100.0,100.0,100.0
+P8635985,Wares Wharf,pred,WMPT,dynamic,"sensor, all days",3.23,89,26,5,41,17,48.3,36.1,75.3,34.8
+P8635985,Wares Wharf,pred,WMPT,dynamic,"sensor, observed days",3.23,3,2,0,1,0,66.7,66.7,100.0,66.7
+P8635985,Wares Wharf,pred,WMPT,dynamic,"marks, observed days",3.23,3,3,0,0,0,100.0,100.0,100.0,100.0
+P8638442,Ferry Point (bridge),pred,SWPT,static,"sensor, all days",3.12,89,27,13,27,22,55.1,40.3,60.7,44.9
+P8638442,Ferry Point (bridge),pred,SWPT,static,"sensor, observed days",3.12,0,0,0,0,0,,,,
+P8638442,Ferry Point (bridge),pred,SWPT,static,"marks, observed days",3.12,0,0,0,0,0,,,,
+P8638442,Ferry Point (bridge),pred,SWPT,dynamic,"sensor, all days",3.12,89,22,18,17,32,60.7,38.6,43.8,44.9
+P8638442,Ferry Point (bridge),pred,SWPT,dynamic,"sensor, observed days",3.12,0,0,0,0,0,,,,
+P8638442,Ferry Point (bridge),pred,SWPT,dynamic,"marks, observed days",3.12,0,0,0,0,0,,,,
+P8636558,Northbury,pred,YRCG,static,"sensor, all days",5.5,89,8,5,46,30,42.7,13.6,60.7,14.6
+P8636558,Northbury,pred,YRCG,static,"sensor, observed days",5.5,0,0,0,0,0,,,,
+P8636558,Northbury,pred,YRCG,static,"marks, observed days",5.5,0,0,0,0,0,,,,
+P8636558,Northbury,pred,YRCG,dynamic,"sensor, all days",5.5,89,7,6,36,40,52.8,14.3,48.3,14.6
+P8636558,Northbury,pred,YRCG,dynamic,"sensor, observed days",5.5,0,0,0,0,0,,,,
+P8636558,Northbury,pred,YRCG,dynamic,"marks, observed days",5.5,0,0,0,0,0,,,,
+P8638445,"Lanexa, Chicahomny River",pred,SWPT,static,"sensor, all days",3.33,89,44,21,10,14,65.2,58.7,60.7,73.0
+P8638445,"Lanexa, Chicahomny River",pred,SWPT,static,"sensor, observed days",3.33,0,0,0,0,0,,,,
+P8638445,"Lanexa, Chicahomny River",pred,SWPT,static,"marks, observed days",3.33,0,0,0,0,0,,,,
+P8638445,"Lanexa, Chicahomny River",pred,SWPT,dynamic,"sensor, all days",3.33,89,26,39,4,20,51.7,37.7,33.7,73.0
+P8638445,"Lanexa, Chicahomny River",pred,SWPT,dynamic,"sensor, observed days",3.33,0,0,0,0,0,,,,
+P8638445,"Lanexa, Chicahomny River",pred,SWPT,dynamic,"marks, observed days",3.33,0,0,0,0,0,,,,
+P8635554,Saunders Wharf,pred,WMPT,static,"sensor, all days",2.31,89,40,20,14,15,61.8,54.1,60.7,67.4
+P8635554,Saunders Wharf,pred,WMPT,static,"sensor, observed days",2.31,0,0,0,0,0,,,,
+P8635554,Saunders Wharf,pred,WMPT,static,"marks, observed days",2.31,0,0,0,0,0,,,,
+P8635554,Saunders Wharf,pred,WMPT,dynamic,"sensor, all days",2.31,89,37,23,12,17,60.7,51.4,55.1,67.4
+P8635554,Saunders Wharf,pred,WMPT,dynamic,"sensor, observed days",2.31,0,0,0,0,0,,,,
+P8635554,Saunders Wharf,pred,WMPT,dynamic,"marks, observed days",2.31,0,0,0,0,0,,,,
+P8638476,Jordan Point,pred,SWPT,static,"sensor, all days",4.08,89,15,9,39,26,46.1,23.8,60.7,27.0
+P8638476,Jordan Point,pred,SWPT,static,"sensor, observed days",4.08,0,0,0,0,0,,,,
+P8638476,Jordan Point,pred,SWPT,static,"marks, observed days",4.08,0,0,0,0,0,,,,
+P8638476,Jordan Point,pred,SWPT,dynamic,"sensor, all days",4.08,89,13,11,29,36,55.1,24.5,47.2,27.0
+P8638476,Jordan Point,pred,SWPT,dynamic,"sensor, observed days",4.08,0,0,0,0,0,,,,
+P8638476,Jordan Point,pred,SWPT,dynamic,"marks, observed days",4.08,0,0,0,0,0,,,,
+P8638486,Meadowville,pred,SWPT,static,"sensor, all days",4.17,89,23,13,31,22,50.6,34.3,60.7,40.4
+P8638486,Meadowville,pred,SWPT,static,"sensor, observed days",4.17,0,0,0,0,0,,,,
+P8638486,Meadowville,pred,SWPT,static,"marks, observed days",4.17,0,0,0,0,0,,,,
+P8638486,Meadowville,pred,SWPT,dynamic,"sensor, all days",4.17,89,13,23,12,41,60.7,27.1,28.1,40.4
+P8638486,Meadowville,pred,SWPT,dynamic,"sensor, observed days",4.17,0,0,0,0,0,,,,
+P8638486,Meadowville,pred,SWPT,dynamic,"marks, observed days",4.17,0,0,0,0,0,,,,
+P8635299,Port Royal,pred,WMPT,static,"sensor, all days",2.91,89,35,17,19,18,59.6,49.3,60.7,58.4
+P8635299,Port Royal,pred,WMPT,static,"sensor, observed days",2.91,0,0,0,0,0,,,,
+P8635299,Port Royal,pred,WMPT,static,"marks, observed days",2.91,0,0,0,0,0,,,,
+P8635299,Port Royal,pred,WMPT,dynamic,"sensor, all days",2.91,89,31,21,18,19,56.2,44.3,55.1,58.4
+P8635299,Port Royal,pred,WMPT,dynamic,"sensor, observed days",2.91,0,0,0,0,0,,,,
+P8635299,Port Royal,pred,WMPT,dynamic,"marks, observed days",2.91,0,0,0,0,0,,,,
+P8635171,Hopyard Landing,pred,WMPT,static,"sensor, all days",3.03,89,38,19,16,16,60.7,52.1,60.7,64.0
+P8635171,Hopyard Landing,pred,WMPT,static,"sensor, observed days",3.03,0,0,0,0,0,,,,
+P8635171,Hopyard Landing,pred,WMPT,static,"marks, observed days",3.03,0,0,0,0,0,,,,
+P8635171,Hopyard Landing,pred,WMPT,dynamic,"sensor, all days",3.03,89,57,0,25,7,71.9,69.5,92.1,64.0
+P8635171,Hopyard Landing,pred,WMPT,dynamic,"sensor, observed days",3.03,0,0,0,0,0,,,,
+P8635171,Hopyard Landing,pred,WMPT,dynamic,"marks, observed days",3.03,0,0,0,0,0,,,,
+P8635154,Massaponax,pred,WMPT,static,"sensor, all days",3.3,89,45,22,9,13,65.2,59.2,60.7,75.3
+P8635154,Massaponax,pred,WMPT,static,"sensor, observed days",3.3,0,0,0,0,0,,,,
+P8635154,Massaponax,pred,WMPT,static,"marks, observed days",3.3,0,0,0,0,0,,,,
+P8635154,Massaponax,pred,WMPT,dynamic,"sensor, all days",3.3,89,62,5,11,11,82.0,79.5,82.0,75.3
+P8635154,Massaponax,pred,WMPT,dynamic,"sensor, observed days",3.3,0,0,0,0,0,,,,
+P8635154,Massaponax,pred,WMPT,dynamic,"marks, observed days",3.3,0,0,0,0,0,,,,
