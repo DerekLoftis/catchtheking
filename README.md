@@ -10,6 +10,7 @@ It is published with GitHub Pages at **https://derekloftis.github.io/catchthekin
 | Virginia 2027 interactive calendar, print PDF, data workbook, 12 `.ics` feeds | `2027/va/` |
 | Maryland 2027 (12 gauges incl. DC, Dahlgren, Lewes, Delaware City) | `2027/md/` |
 | Georgia 2027 (Skidaway Island, 5 stations + Fort Pulaski) | `2027/ga/` |
+| Virginia and North Carolina 2026, graded live every day (original and dynamic calendars) | `2026/va/`, `2026/nc/` |
 
 Feed addresses look like `https://derekloftis.github.io/catchtheking/2027/va/ics/CTK2027_SWPT_high_tides.ics`.
 Keep these paths stable once people subscribe: a renamed or moved file breaks every subscription to it.
@@ -26,6 +27,7 @@ tools/site_config.py        the site's public address (BASE_URL)
 tools/repoint_links.py      rewrites a built calendar's feed links to this site
 tools/build_index.py        rebuilds index.html and subscribe/index.html
 tools/check_site.py         checks feeds and links; runs on every push (GitHub Actions)
+src/2026/live/              daily grading of the 2026 calendars (.github/workflows/update-2026.yml, 12:30 pm ET)
 ```
 
 ## Updating a calendar
