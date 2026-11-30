@@ -98,15 +98,18 @@ tb+=row(sn['sensor, all days'],'Sensor, every day Sept 1–Nov 28')+row(sn['sens
 X=A['crosscheck']; xd=sum(r['days'] for r in X); xa=sum(r['agree'] for r in X); so=sum(r['sensor_only'] for r in X); mo=sum(r['marks_only'] for r in X)
 B=A['borrowed_vs_sensor']
 brow=''.join(f"<tr><td>{html.escape(b['name'])}</td><td>{html.escape(b['sensor_name'])}</td><td>{b['km']}</td><td>{b['bias_ft']:+.2f}</td><td>{b['r']:.2f}</td><td>{b['flag_agree_pct']:.0f}%</td></tr>" for b in B)
+W='style="max-width:none"'
 card=f'''<div class="card" style="margin-top:20px" id="marksCard">
-  <h2>How the Original 2026 Calendar Did Where Volunteers Mapped</h2>
-  <p class="note">Fall 2026 (Sept 1 to Nov 28): the Wet Run, both full moon events, Catch the King weekend and the Fall Storm Tides. A station-day counts as observed when 10 or more Catch the King high water marks, within 2 hours of that station's predicted high tide, fall nearest to it along the water. Each mark's water level is the 2016 USGS CoNED 1 m topobathymetric DEM elevation at the mark; marks below the station's mean sea level or more than 4 ft above its mean higher high water are dropped. The day reached the flood level when the median mark did. Graded against the original statewide calendar and each station's flood level.</p>
+  <h2>Original 2026 Tidal Flooding Calendar Performance at Places Where Volunteers Mapped</h2>
+  <p class="note" {W}>Fall 2026 (Sept 1 to Nov 28): the Wet Run, both full moon events, Catch the King weekend and the Fall Storm Tides. A station-day counts as observed when 10 or more Catch the King high water marks, within 2 hours of that station's predicted high tide, fall nearest to it along the water. Each mark's water level is the 2016 USGS CoNED 1 m topobathymetric DEM elevation at the mark; marks below the station's mean sea level or more than 4 ft above its mean higher high water are dropped. The day reached the flood level when the median mark did. Graded against the original statewide calendar and each station's flood level.</p>
   <div class="tablewrap"><table class="mtab">{hdr}<tbody>{tb}</tbody></table></div>
-  <p class="note"><b>Cross-check.</b> At the {ntw} Tidewatch sensors with fall 2026 marks within 10 km along the water, marks and sensor agreed on whether the flood level was reached on {xa} of {xd} observed days ({100*xa/xd:.0f}%); the sensor alone said yes on {so}, the marks alone on {mo}. Mark elevations ran a median 0.15 ft below the sensor's daily peak (0.07 ft below the sensor at the moment each mark was taken), with a typical day-to-day scatter of 0.4 ft.</p>
-  <p class="note"><b>Circular by design.</b> Volunteers are sent out on shaded days, so about 4 in 5 observed days were shaded. Marks can confirm hits and catch commissions, but they rarely see a miss, and "calendar right" on observed days mostly measures how often shaded days really flooded.</p>
-  <h4>Borrowed Gauge Water vs a Nearby Sensor</h4>
-  <div class="tablewrap"><table class="mtab"><thead><tr><th>Prediction-only station</th><th>Sensor</th><th>km</th><th>Bias (ft)</th><th>Correlation</th><th>Same flood call</th></tr></thead><tbody>{brow}</tbody></table></div>
-  <p class="note">Where a Tidewatch sensor sits within 6 km, the estimated daily high (prediction here plus the gauge's measured surge) is compared with the sensor's measured high over Sept 1–Nov 28. Datum ties at prediction-only stations are approximate.</p>
+  <p class="note" {W}><b>Cross-Check.</b> At the {ntw} Tidewatch sensors with fall 2026 high water marks within 10 km along the water, the marks and sensor agreed on whether the flood level was reached on {xa} of {xd} observed days ({100*xa/xd:.0f}%); the sensor alone said yes on {so}, the marks alone on {mo}. High water mark elevations ran a median 0.15 ft below the sensor's daily peak (0.07 ft below the sensor at the moment each mark was taken), with a typical day-to-day scatter of 0.4 ft.</p>
+  <p class="note" {W}><b>Circular by Design.</b> Volunteers are sent out on shaded king tide and amplified tide days, so about 4 in 5 observed days were shaded. Marks can confirm hits and catch commissions, but they rarely observe a miss, and the calendar being correct on observed days mostly measures how often shaded days really flooded.</p>
+</div>
+<div class="card" style="margin-top:20px" id="borrowedCard">
+  <h2>Borrowed Gauge Water vs a Nearby Sensor</h2>
+  <div class="tablewrap"><table class="mtab"><thead><tr><th>Prediction-Only Station</th><th>Sensor</th><th>km</th><th>Bias (ft)</th><th>Correlation</th><th>Same Flood Call</th></tr></thead><tbody>{brow}</tbody></table></div>
+  <p class="note" {W}>Where a Tidewatch sensor sits within 6 km, the estimated daily high (prediction here plus the gauge's measured surge) is compared with the sensor's measured high over Sept 1–Nov 28. Datum ties at prediction-only stations are approximate.</p>
 </div>'''
 rep('<div class="legend" id="legend"></div>\n  </div>','<div class="legend" id="legend"></div>\n'+card+'\n  </div>')
 (ROOT/'2026/va-stations/index.html').write_text(T,encoding='utf-8'); print('wrote 2026/va-stations/index.html',len(T))
