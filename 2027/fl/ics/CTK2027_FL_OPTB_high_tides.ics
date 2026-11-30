@@ -1,0 +1,1245 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//VIMS CCRM//Florida Tidal Flooding Calendar 2027//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:2027 high tides (FL) - Old Port Tampa
+X-WR-TIMEZONE:America/New_York
+REFRESH-INTERVAL;VALUE=DURATION:P7D
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:ctk2027-fl-OPTB-20270121@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270120T230300
+DTEND;TZID=America/New_York:20270121T010300
+SUMMARY:Highest tides of the month near Old Port Tampa (8% chance of floo
+ ding)
+DESCRIPTION:Predicted high tide 2.47 ft MLLW at 12:03 AM at NOAA gauge Ol
+ d Port Tampa (8726607). Water there has been running about 0.49 ft above
+  predictions. Flood level used 3.5 ft MLLW. Check the National Weather S
+ ervice water level forecast for Old Port Tampa before you go: https://wa
+ ter.noaa.gov/gauges/optf1 . Map flooding with the Sea Level Rise app for
+  Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-OPTB-20270122@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270122T000500
+DTEND;TZID=America/New_York:20270122T020500
+SUMMARY:Highest tides of the month near Old Port Tampa (9% chance of floo
+ ding)
+DESCRIPTION:Predicted high tide 2.51 ft MLLW at 1:05 AM at NOAA gauge Old
+  Port Tampa (8726607). Water there has been running about 0.49 ft above 
+ predictions. Flood level used 3.5 ft MLLW. Check the National Weather Se
+ rvice water level forecast for Old Port Tampa before you go: https://wat
+ er.noaa.gov/gauges/optf1 . Map flooding with the Sea Level Rise app for 
+ Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-OPTB-20270123@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270123T010400
+DTEND;TZID=America/New_York:20270123T030400
+SUMMARY:Highest tides of the month near Old Port Tampa (8% chance of floo
+ ding)
+DESCRIPTION:Predicted high tide 2.48 ft MLLW at 2:04 AM at NOAA gauge Old
+  Port Tampa (8726607). Water there has been running about 0.49 ft above 
+ predictions. Flood level used 3.5 ft MLLW. Check the National Weather Se
+ rvice water level forecast for Old Port Tampa before you go: https://wat
+ er.noaa.gov/gauges/optf1 . Map flooding with the Sea Level Rise app for 
+ Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-OPTB-20270219@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270218T231800
+DTEND;TZID=America/New_York:20270219T011800
+SUMMARY:Highest tides of the month near Old Port Tampa (4% chance of floo
+ ding)
+DESCRIPTION:Predicted high tide 2.30 ft MLLW at 12:18 AM at NOAA gauge Ol
+ d Port Tampa (8726607). Water there has been running about 0.49 ft above
+  predictions. Flood level used 3.5 ft MLLW. Check the National Weather S
+ ervice water level forecast for Old Port Tampa before you go: https://wa
+ ter.noaa.gov/gauges/optf1 . Map flooding with the Sea Level Rise app for
+  Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-OPTB-20270220@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270220T001800
+DTEND;TZID=America/New_York:20270220T021800
+SUMMARY:Highest tides of the month near Old Port Tampa (5% chance of floo
+ ding)
+DESCRIPTION:Predicted high tide 2.33 ft MLLW at 1:18 AM at NOAA gauge Old
+  Port Tampa (8726607). Water there has been running about 0.49 ft above 
+ predictions. Flood level used 3.5 ft MLLW. Check the National Weather Se
+ rvice water level forecast for Old Port Tampa before you go: https://wat
+ er.noaa.gov/gauges/optf1 . Map flooding with the Sea Level Rise app for 
+ Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-OPTB-20270221@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270221T011200
+DTEND;TZID=America/New_York:20270221T031200
+SUMMARY:Highest tides of the month near Old Port Tampa (3% chance of floo
+ ding)
+DESCRIPTION:Predicted high tide 2.26 ft MLLW at 2:12 AM at NOAA gauge Old
+  Port Tampa (8726607). Water there has been running about 0.49 ft above 
+ predictions. Flood level used 3.5 ft MLLW. Check the National Weather Se
+ rvice water level forecast for Old Port Tampa before you go: https://wat
+ er.noaa.gov/gauges/optf1 . Map flooding with the Sea Level Rise app for 
+ Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-OPTB-20270325@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270325T152900
+DTEND;TZID=America/New_York:20270325T172900
+SUMMARY:Highest tides of the month near Old Port Tampa (8% chance of floo
+ ding)
+DESCRIPTION:Predicted high tide 2.48 ft MLLW at 4:29 PM at NOAA gauge Old
+  Port Tampa (8726607). Water there has been running about 0.49 ft above 
+ predictions. Flood level used 3.5 ft MLLW. Check the National Weather Se
+ rvice water level forecast for Old Port Tampa before you go: https://wat
+ er.noaa.gov/gauges/optf1 . Map flooding with the Sea Level Rise app for 
+ Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-OPTB-20270326@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270326T155700
+DTEND;TZID=America/New_York:20270326T175700
+SUMMARY:Highest tides of the month near Old Port Tampa (9% chance of floo
+ ding)
+DESCRIPTION:Predicted high tide 2.50 ft MLLW at 4:57 PM at NOAA gauge Old
+  Port Tampa (8726607). Water there has been running about 0.49 ft above 
+ predictions. Flood level used 3.5 ft MLLW. Check the National Weather Se
+ rvice water level forecast for Old Port Tampa before you go: https://wat
+ er.noaa.gov/gauges/optf1 . Map flooding with the Sea Level Rise app for 
+ Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-OPTB-20270327@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270327T163000
+DTEND;TZID=America/New_York:20270327T183000
+SUMMARY:Highest tides of the month near Old Port Tampa (7% chance of floo
+ ding)
+DESCRIPTION:Predicted high tide 2.44 ft MLLW at 5:30 PM at NOAA gauge Old
+  Port Tampa (8726607). Water there has been running about 0.49 ft above 
+ predictions. Flood level used 3.5 ft MLLW. Check the National Weather Se
+ rvice water level forecast for Old Port Tampa before you go: https://wat
+ er.noaa.gov/gauges/optf1 . Map flooding with the Sea Level Rise app for 
+ Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-OPTB-20270409@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270409T150000
+DTEND;TZID=America/New_York:20270409T170000
+SUMMARY:Highest tides of the month near Old Port Tampa (25% chance of flo
+ oding)
+DESCRIPTION:Predicted high tide 2.76 ft MLLW at 4:00 PM at NOAA gauge Old
+  Port Tampa (8726607). Water there has been running about 0.49 ft above 
+ predictions. Flood level used 3.5 ft MLLW. Check the National Weather Se
+ rvice water level forecast for Old Port Tampa before you go: https://wat
+ er.noaa.gov/gauges/optf1 . Map flooding with the Sea Level Rise app for 
+ Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-OPTB-20270410@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270410T153700
+DTEND;TZID=America/New_York:20270410T173700
+SUMMARY:Highest tides of the month near Old Port Tampa (29% chance of flo
+ oding)
+DESCRIPTION:Predicted high tide 2.81 ft MLLW at 4:37 PM at NOAA gauge Old
+  Port Tampa (8726607). Water there has been running about 0.49 ft above 
+ predictions. Flood level used 3.5 ft MLLW. Check the National Weather Se
+ rvice water level forecast for Old Port Tampa before you go: https://wat
+ er.noaa.gov/gauges/optf1 . Map flooding with the Sea Level Rise app for 
+ Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-OPTB-20270411@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270411T162100
+DTEND;TZID=America/New_York:20270411T182100
+SUMMARY:Highest tides of the month near Old Port Tampa (24% chance of flo
+ oding)
+DESCRIPTION:Predicted high tide 2.76 ft MLLW at 5:21 PM at NOAA gauge Old
+  Port Tampa (8726607). Water there has been running about 0.49 ft above 
+ predictions. Flood level used 3.5 ft MLLW. Check the National Weather Se
+ rvice water level forecast for Old Port Tampa before you go: https://wat
+ er.noaa.gov/gauges/optf1 . Map flooding with the Sea Level Rise app for 
+ Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-OPTB-20270506@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270506T131900
+DTEND;TZID=America/New_York:20270506T151900
+SUMMARY:Amplified tide near Old Port Tampa (36% chance of flooding)
+DESCRIPTION:Predicted high tide 2.89 ft MLLW at 2:19 PM at NOAA gauge Old
+  Port Tampa (8726607). Water there has been running about 0.49 ft above 
+ predictions. Flood level used 3.5 ft MLLW. Check the National Weather Se
+ rvice water level forecast for Old Port Tampa before you go: https://wat
+ er.noaa.gov/gauges/optf1 . Map flooding with the Sea Level Rise app for 
+ Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-OPTB-20270507@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270507T135200
+DTEND;TZID=America/New_York:20270507T155200
+SUMMARY:King tide near Old Port Tampa (54% chance of flooding)
+DESCRIPTION:Predicted high tide 3.03 ft MLLW at 2:52 PM at NOAA gauge Old
+  Port Tampa (8726607). Water there has been running about 0.49 ft above 
+ predictions. Flood level used 3.5 ft MLLW. Check the National Weather Se
+ rvice water level forecast for Old Port Tampa before you go: https://wat
+ er.noaa.gov/gauges/optf1 . Map flooding with the Sea Level Rise app for 
+ Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-OPTB-20270508@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270508T143200
+DTEND;TZID=America/New_York:20270508T163200
+SUMMARY:King tide near Old Port Tampa (62% chance of flooding)
+DESCRIPTION:Predicted high tide 3.09 ft MLLW at 3:32 PM at NOAA gauge Old
+  Port Tampa (8726607). Water there has been running about 0.49 ft above 
+ predictions. Flood level used 3.5 ft MLLW. Check the National Weather Se
+ rvice water level forecast for Old Port Tampa before you go: https://wat
+ er.noaa.gov/gauges/optf1 . Map flooding with the Sea Level Rise app for 
+ Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-OPTB-20270509@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270509T151900
+DTEND;TZID=America/New_York:20270509T171900
+SUMMARY:King tide near Old Port Tampa (56% chance of flooding)
+DESCRIPTION:Predicted high tide 3.04 ft MLLW at 4:19 PM at NOAA gauge Old
+  Port Tampa (8726607). Water there has been running about 0.49 ft above 
+ predictions. Flood level used 3.5 ft MLLW. Check the National Weather Se
+ rvice water level forecast for Old Port Tampa before you go: https://wat
+ er.noaa.gov/gauges/optf1 . Map flooding with the Sea Level Rise app for 
+ Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-OPTB-20270510@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270510T161300
+DTEND;TZID=America/New_York:20270510T181300
+SUMMARY:Amplified tide near Old Port Tampa (37% chance of flooding)
+DESCRIPTION:Predicted high tide 2.90 ft MLLW at 5:13 PM at NOAA gauge Old
+  Port Tampa (8726607). Water there has been running about 0.49 ft above 
+ predictions. Flood level used 3.5 ft MLLW. Check the National Weather Se
+ rvice water level forecast for Old Port Tampa before you go: https://wat
+ er.noaa.gov/gauges/optf1 . Map flooding with the Sea Level Rise app for 
+ Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-OPTB-20270519@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270519T124200
+DTEND;TZID=America/New_York:20270519T144200
+SUMMARY:Amplified tide near Old Port Tampa (34% chance of flooding)
+DESCRIPTION:Predicted high tide 2.86 ft MLLW at 1:42 PM at NOAA gauge Old
+  Port Tampa (8726607). Water there has been running about 0.49 ft above 
+ predictions. Flood level used 3.5 ft MLLW. Check the National Weather Se
+ rvice water level forecast for Old Port Tampa before you go: https://wat
+ er.noaa.gov/gauges/optf1 . Map flooding with the Sea Level Rise app for 
+ Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-OPTB-20270520@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270520T130800
+DTEND;TZID=America/New_York:20270520T150800
+SUMMARY:Amplified tide near Old Port Tampa (41% chance of flooding)
+DESCRIPTION:Predicted high tide 2.93 ft MLLW at 2:08 PM at NOAA gauge Old
+  Port Tampa (8726607). Water there has been running about 0.49 ft above 
+ predictions. Flood level used 3.5 ft MLLW. Check the National Weather Se
+ rvice water level forecast for Old Port Tampa before you go: https://wat
+ er.noaa.gov/gauges/optf1 . Map flooding with the Sea Level Rise app for 
+ Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-OPTB-20270521@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270521T133800
+DTEND;TZID=America/New_York:20270521T153800
+SUMMARY:Amplified tide near Old Port Tampa (42% chance of flooding)
+DESCRIPTION:Predicted high tide 2.94 ft MLLW at 2:38 PM at NOAA gauge Old
+  Port Tampa (8726607). Water there has been running about 0.49 ft above 
+ predictions. Flood level used 3.5 ft MLLW. Check the National Weather Se
+ rvice water level forecast for Old Port Tampa before you go: https://wat
+ er.noaa.gov/gauges/optf1 . Map flooding with the Sea Level Rise app for 
+ Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-OPTB-20270522@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270522T141300
+DTEND;TZID=America/New_York:20270522T161300
+SUMMARY:Amplified tide near Old Port Tampa (36% chance of flooding)
+DESCRIPTION:Predicted high tide 2.89 ft MLLW at 3:13 PM at NOAA gauge Old
+  Port Tampa (8726607). Water there has been running about 0.49 ft above 
+ predictions. Flood level used 3.5 ft MLLW. Check the National Weather Se
+ rvice water level forecast for Old Port Tampa before you go: https://wat
+ er.noaa.gov/gauges/optf1 . Map flooding with the Sea Level Rise app for 
+ Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-OPTB-20270603@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270603T121100
+DTEND;TZID=America/New_York:20270603T141100
+SUMMARY:King tide near Old Port Tampa (50% chance of flooding)
+DESCRIPTION:Predicted high tide 3.00 ft MLLW at 1:11 PM at NOAA gauge Old
+  Port Tampa (8726607). Water there has been running about 0.49 ft above 
+ predictions. Flood level used 3.5 ft MLLW. Check the National Weather Se
+ rvice water level forecast for Old Port Tampa before you go: https://wat
+ er.noaa.gov/gauges/optf1 . Map flooding with the Sea Level Rise app for 
+ Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-OPTB-20270604@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270604T124900
+DTEND;TZID=America/New_York:20270604T144900
+SUMMARY:King tide near Old Port Tampa (70% chance of flooding)
+DESCRIPTION:Predicted high tide 3.15 ft MLLW at 1:49 PM at NOAA gauge Old
+  Port Tampa (8726607). Water there has been running about 0.49 ft above 
+ predictions. Flood level used 3.5 ft MLLW. Check the National Weather Se
+ rvice water level forecast for Old Port Tampa before you go: https://wat
+ er.noaa.gov/gauges/optf1 . Map flooding with the Sea Level Rise app for 
+ Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-OPTB-20270605@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270605T133400
+DTEND;TZID=America/New_York:20270605T153400
+SUMMARY:King tide near Old Port Tampa (77% chance of flooding)
+DESCRIPTION:Predicted high tide 3.23 ft MLLW at 2:34 PM at NOAA gauge Old
+  Port Tampa (8726607). Water there has been running about 0.49 ft above 
+ predictions. Flood level used 3.5 ft MLLW. Check the National Weather Se
+ rvice water level forecast for Old Port Tampa before you go: https://wat
+ er.noaa.gov/gauges/optf1 . Map flooding with the Sea Level Rise app for 
+ Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-OPTB-20270606@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270606T142500
+DTEND;TZID=America/New_York:20270606T162500
+SUMMARY:King tide near Old Port Tampa (76% chance of flooding)
+DESCRIPTION:Predicted high tide 3.21 ft MLLW at 3:25 PM at NOAA gauge Old
+  Port Tampa (8726607). Water there has been running about 0.49 ft above 
+ predictions. Flood level used 3.5 ft MLLW. Check the National Weather Se
+ rvice water level forecast for Old Port Tampa before you go: https://wat
+ er.noaa.gov/gauges/optf1 . Map flooding with the Sea Level Rise app for 
+ Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-OPTB-20270607@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270607T152200
+DTEND;TZID=America/New_York:20270607T172200
+SUMMARY:King tide near Old Port Tampa (64% chance of flooding)
+DESCRIPTION:Predicted high tide 3.10 ft MLLW at 4:22 PM at NOAA gauge Old
+  Port Tampa (8726607). Water there has been running about 0.49 ft above 
+ predictions. Flood level used 3.5 ft MLLW. Check the National Weather Se
+ rvice water level forecast for Old Port Tampa before you go: https://wat
+ er.noaa.gov/gauges/optf1 . Map flooding with the Sea Level Rise app for 
+ Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-OPTB-20270608@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270608T162300
+DTEND;TZID=America/New_York:20270608T182300
+SUMMARY:Amplified tide near Old Port Tampa (38% chance of flooding)
+DESCRIPTION:Predicted high tide 2.90 ft MLLW at 5:23 PM at NOAA gauge Old
+  Port Tampa (8726607). Water there has been running about 0.49 ft above 
+ predictions. Flood level used 3.5 ft MLLW. Check the National Weather Se
+ rvice water level forecast for Old Port Tampa before you go: https://wat
+ er.noaa.gov/gauges/optf1 . Map flooding with the Sea Level Rise app for 
+ Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-OPTB-20270616@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270616T113600
+DTEND;TZID=America/New_York:20270616T133600
+SUMMARY:Amplified tide near Old Port Tampa (33% chance of flooding)
+DESCRIPTION:Predicted high tide 2.86 ft MLLW at 12:36 PM at NOAA gauge Ol
+ d Port Tampa (8726607). Water there has been running about 0.49 ft above
+  predictions. Flood level used 3.5 ft MLLW. Check the National Weather S
+ ervice water level forecast for Old Port Tampa before you go: https://wa
+ ter.noaa.gov/gauges/optf1 . Map flooding with the Sea Level Rise app for
+  Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-OPTB-20270617@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270617T121000
+DTEND;TZID=America/New_York:20270617T141000
+SUMMARY:Amplified tide near Old Port Tampa (39% chance of flooding)
+DESCRIPTION:Predicted high tide 2.91 ft MLLW at 1:10 PM at NOAA gauge Old
+  Port Tampa (8726607). Water there has been running about 0.49 ft above 
+ predictions. Flood level used 3.5 ft MLLW. Check the National Weather Se
+ rvice water level forecast for Old Port Tampa before you go: https://wat
+ er.noaa.gov/gauges/optf1 . Map flooding with the Sea Level Rise app for 
+ Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-OPTB-20270618@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270618T124500
+DTEND;TZID=America/New_York:20270618T144500
+SUMMARY:Amplified tide near Old Port Tampa (40% chance of flooding)
+DESCRIPTION:Predicted high tide 2.92 ft MLLW at 1:45 PM at NOAA gauge Old
+  Port Tampa (8726607). Water there has been running about 0.49 ft above 
+ predictions. Flood level used 3.5 ft MLLW. Check the National Weather Se
+ rvice water level forecast for Old Port Tampa before you go: https://wat
+ er.noaa.gov/gauges/optf1 . Map flooding with the Sea Level Rise app for 
+ Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-OPTB-20270619@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270619T132400
+DTEND;TZID=America/New_York:20270619T152400
+SUMMARY:Amplified tide near Old Port Tampa (37% chance of flooding)
+DESCRIPTION:Predicted high tide 2.90 ft MLLW at 2:24 PM at NOAA gauge Old
+  Port Tampa (8726607). Water there has been running about 0.49 ft above 
+ predictions. Flood level used 3.5 ft MLLW. Check the National Weather Se
+ rvice water level forecast for Old Port Tampa before you go: https://wat
+ er.noaa.gov/gauges/optf1 . Map flooding with the Sea Level Rise app for 
+ Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-OPTB-20270620@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270620T140500
+DTEND;TZID=America/New_York:20270620T160500
+SUMMARY:Amplified tide near Old Port Tampa (33% chance of flooding)
+DESCRIPTION:Predicted high tide 2.85 ft MLLW at 3:05 PM at NOAA gauge Old
+  Port Tampa (8726607). Water there has been running about 0.49 ft above 
+ predictions. Flood level used 3.5 ft MLLW. Check the National Weather Se
+ rvice water level forecast for Old Port Tampa before you go: https://wat
+ er.noaa.gov/gauges/optf1 . Map flooding with the Sea Level Rise app for 
+ Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-OPTB-20270701@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270701T105800
+DTEND;TZID=America/New_York:20270701T125800
+SUMMARY:Amplified tide near Old Port Tampa (46% chance of flooding)
+DESCRIPTION:Predicted high tide 2.97 ft MLLW at 11:58 AM at NOAA gauge Ol
+ d Port Tampa (8726607). Water there has been running about 0.49 ft above
+  predictions. Flood level used 3.5 ft MLLW. Check the National Weather S
+ ervice water level forecast for Old Port Tampa before you go: https://wa
+ ter.noaa.gov/gauges/optf1 . Map flooding with the Sea Level Rise app for
+  Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-OPTB-20270702@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270702T114800
+DTEND;TZID=America/New_York:20270702T134800
+SUMMARY:King tide near Old Port Tampa (67% chance of flooding)
+DESCRIPTION:Predicted high tide 3.13 ft MLLW at 12:48 PM at NOAA gauge Ol
+ d Port Tampa (8726607). Water there has been running about 0.49 ft above
+  predictions. Flood level used 3.5 ft MLLW. Check the National Weather S
+ ervice water level forecast for Old Port Tampa before you go: https://wa
+ ter.noaa.gov/gauges/optf1 . Map flooding with the Sea Level Rise app for
+  Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-OPTB-20270703@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270703T124100
+DTEND;TZID=America/New_York:20270703T144100
+SUMMARY:King tide near Old Port Tampa (78% chance of flooding)
+DESCRIPTION:Predicted high tide 3.24 ft MLLW at 1:41 PM at NOAA gauge Old
+  Port Tampa (8726607). Water there has been running about 0.49 ft above 
+ predictions. Flood level used 3.5 ft MLLW. Check the National Weather Se
+ rvice water level forecast for Old Port Tampa before you go: https://wat
+ er.noaa.gov/gauges/optf1 . Map flooding with the Sea Level Rise app for 
+ Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-OPTB-20270704@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270704T133700
+DTEND;TZID=America/New_York:20270704T153700
+SUMMARY:King tide near Old Port Tampa (81% chance of flooding)
+DESCRIPTION:Predicted high tide 3.28 ft MLLW at 2:37 PM at NOAA gauge Old
+  Port Tampa (8726607). Water there has been running about 0.49 ft above 
+ predictions. Flood level used 3.5 ft MLLW. Check the National Weather Se
+ rvice water level forecast for Old Port Tampa before you go: https://wat
+ er.noaa.gov/gauges/optf1 . Map flooding with the Sea Level Rise app for 
+ Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-OPTB-20270705@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270705T143400
+DTEND;TZID=America/New_York:20270705T163400
+SUMMARY:King tide near Old Port Tampa (78% chance of flooding)
+DESCRIPTION:Predicted high tide 3.23 ft MLLW at 3:34 PM at NOAA gauge Old
+  Port Tampa (8726607). Water there has been running about 0.49 ft above 
+ predictions. Flood level used 3.5 ft MLLW. Check the National Weather Se
+ rvice water level forecast for Old Port Tampa before you go: https://wat
+ er.noaa.gov/gauges/optf1 . Map flooding with the Sea Level Rise app for 
+ Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-OPTB-20270706@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270706T153200
+DTEND;TZID=America/New_York:20270706T173200
+SUMMARY:King tide near Old Port Tampa (62% chance of flooding)
+DESCRIPTION:Predicted high tide 3.09 ft MLLW at 4:32 PM at NOAA gauge Old
+  Port Tampa (8726607). Water there has been running about 0.49 ft above 
+ predictions. Flood level used 3.5 ft MLLW. Check the National Weather Se
+ rvice water level forecast for Old Port Tampa before you go: https://wat
+ er.noaa.gov/gauges/optf1 . Map flooding with the Sea Level Rise app for 
+ Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-OPTB-20270729@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270729T093100
+DTEND;TZID=America/New_York:20270729T113100
+SUMMARY:Amplified tide near Old Port Tampa (35% chance of flooding)
+DESCRIPTION:Predicted high tide 2.88 ft MLLW at 10:31 AM at NOAA gauge Ol
+ d Port Tampa (8726607). Water there has been running about 0.49 ft above
+  predictions. Flood level used 3.5 ft MLLW. Check the National Weather S
+ ervice water level forecast for Old Port Tampa before you go: https://wa
+ ter.noaa.gov/gauges/optf1 . Map flooding with the Sea Level Rise app for
+  Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-OPTB-20270730@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270730T104100
+DTEND;TZID=America/New_York:20270730T124100
+SUMMARY:King tide near Old Port Tampa (52% chance of flooding)
+DESCRIPTION:Predicted high tide 3.01 ft MLLW at 11:41 AM at NOAA gauge Ol
+ d Port Tampa (8726607). Water there has been running about 0.49 ft above
+  predictions. Flood level used 3.5 ft MLLW. Check the National Weather S
+ ervice water level forecast for Old Port Tampa before you go: https://wa
+ ter.noaa.gov/gauges/optf1 . Map flooding with the Sea Level Rise app for
+  Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-OPTB-20270731@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270731T114800
+DTEND;TZID=America/New_York:20270731T134800
+SUMMARY:King tide near Old Port Tampa (70% chance of flooding)
+DESCRIPTION:Predicted high tide 3.15 ft MLLW at 12:48 PM at NOAA gauge Ol
+ d Port Tampa (8726607). Water there has been running about 0.49 ft above
+  predictions. Flood level used 3.5 ft MLLW. Check the National Weather S
+ ervice water level forecast for Old Port Tampa before you go: https://wa
+ ter.noaa.gov/gauges/optf1 . Map flooding with the Sea Level Rise app for
+  Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-OPTB-20270801@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270801T124900
+DTEND;TZID=America/New_York:20270801T144900
+SUMMARY:King tide near Old Port Tampa (80% chance of flooding)
+DESCRIPTION:Predicted high tide 3.25 ft MLLW at 1:49 PM at NOAA gauge Old
+  Port Tampa (8726607). Water there has been running about 0.49 ft above 
+ predictions. Flood level used 3.5 ft MLLW. Check the National Weather Se
+ rvice water level forecast for Old Port Tampa before you go: https://wat
+ er.noaa.gov/gauges/optf1 . Map flooding with the Sea Level Rise app for 
+ Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-OPTB-20270802@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270802T134700
+DTEND;TZID=America/New_York:20270802T154700
+SUMMARY:King tide near Old Port Tampa (81% chance of flooding)
+DESCRIPTION:Predicted high tide 3.27 ft MLLW at 2:47 PM at NOAA gauge Old
+  Port Tampa (8726607). Water there has been running about 0.49 ft above 
+ predictions. Flood level used 3.5 ft MLLW. Check the National Weather Se
+ rvice water level forecast for Old Port Tampa before you go: https://wat
+ er.noaa.gov/gauges/optf1 . Map flooding with the Sea Level Rise app for 
+ Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-OPTB-20270803@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270803T144200
+DTEND;TZID=America/New_York:20270803T164200
+SUMMARY:King tide near Old Port Tampa (74% chance of flooding)
+DESCRIPTION:Predicted high tide 3.18 ft MLLW at 3:42 PM at NOAA gauge Old
+  Port Tampa (8726607). Water there has been running about 0.49 ft above 
+ predictions. Flood level used 3.5 ft MLLW. Check the National Weather Se
+ rvice water level forecast for Old Port Tampa before you go: https://wat
+ er.noaa.gov/gauges/optf1 . Map flooding with the Sea Level Rise app for 
+ Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-OPTB-20270804@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270804T153700
+DTEND;TZID=America/New_York:20270804T173700
+SUMMARY:Amplified tide near Old Port Tampa (48% chance of flooding)
+DESCRIPTION:Predicted high tide 2.98 ft MLLW at 4:37 PM at NOAA gauge Old
+  Port Tampa (8726607). Water there has been running about 0.49 ft above 
+ predictions. Flood level used 3.5 ft MLLW. Check the National Weather Se
+ rvice water level forecast for Old Port Tampa before you go: https://wat
+ er.noaa.gov/gauges/optf1 . Map flooding with the Sea Level Rise app for 
+ Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-OPTB-20270816@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270816T133300
+DTEND;TZID=America/New_York:20270816T153300
+SUMMARY:Amplified tide near Old Port Tampa (33% chance of flooding)
+DESCRIPTION:Predicted high tide 2.85 ft MLLW at 2:33 PM at NOAA gauge Old
+  Port Tampa (8726607). Water there has been running about 0.49 ft above 
+ predictions. Flood level used 3.5 ft MLLW. Check the National Weather Se
+ rvice water level forecast for Old Port Tampa before you go: https://wat
+ er.noaa.gov/gauges/optf1 . Map flooding with the Sea Level Rise app for 
+ Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-OPTB-20270825@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270825T064100
+DTEND;TZID=America/New_York:20270825T084100
+SUMMARY:Amplified tide near Old Port Tampa (32% chance of flooding)
+DESCRIPTION:Predicted high tide 2.85 ft MLLW at 7:41 AM at NOAA gauge Old
+  Port Tampa (8726607). Water there has been running about 0.49 ft above 
+ predictions. Flood level used 3.5 ft MLLW. Check the National Weather Se
+ rvice water level forecast for Old Port Tampa before you go: https://wat
+ er.noaa.gov/gauges/optf1 . Map flooding with the Sea Level Rise app for 
+ Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-OPTB-20270827@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270827T091700
+DTEND;TZID=America/New_York:20270827T111700
+SUMMARY:Amplified tide near Old Port Tampa (35% chance of flooding)
+DESCRIPTION:Predicted high tide 2.88 ft MLLW at 10:17 AM at NOAA gauge Ol
+ d Port Tampa (8726607). Water there has been running about 0.49 ft above
+  predictions. Flood level used 3.5 ft MLLW. Check the National Weather S
+ ervice water level forecast for Old Port Tampa before you go: https://wa
+ ter.noaa.gov/gauges/optf1 . Map flooding with the Sea Level Rise app for
+  Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-OPTB-20270828@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270828T104500
+DTEND;TZID=America/New_York:20270828T124500
+SUMMARY:Amplified tide near Old Port Tampa (48% chance of flooding)
+DESCRIPTION:Predicted high tide 2.99 ft MLLW at 11:45 AM at NOAA gauge Ol
+ d Port Tampa (8726607). Water there has been running about 0.49 ft above
+  predictions. Flood level used 3.5 ft MLLW. Check the National Weather S
+ ervice water level forecast for Old Port Tampa before you go: https://wa
+ ter.noaa.gov/gauges/optf1 . Map flooding with the Sea Level Rise app for
+  Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-OPTB-20270829@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270829T115800
+DTEND;TZID=America/New_York:20270829T135800
+SUMMARY:King tide near Old Port Tampa (66% chance of flooding)
+DESCRIPTION:Predicted high tide 3.12 ft MLLW at 12:58 PM at NOAA gauge Ol
+ d Port Tampa (8726607). Water there has been running about 0.49 ft above
+  predictions. Flood level used 3.5 ft MLLW. Check the National Weather S
+ ervice water level forecast for Old Port Tampa before you go: https://wa
+ ter.noaa.gov/gauges/optf1 . Map flooding with the Sea Level Rise app for
+  Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-OPTB-20270830@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270830T125800
+DTEND;TZID=America/New_York:20270830T145800
+SUMMARY:King tide near Old Port Tampa (74% chance of flooding)
+DESCRIPTION:Predicted high tide 3.18 ft MLLW at 1:58 PM at NOAA gauge Old
+  Port Tampa (8726607). Water there has been running about 0.49 ft above 
+ predictions. Flood level used 3.5 ft MLLW. Check the National Weather Se
+ rvice water level forecast for Old Port Tampa before you go: https://wat
+ er.noaa.gov/gauges/optf1 . Map flooding with the Sea Level Rise app for 
+ Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-OPTB-20270831@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270831T135200
+DTEND;TZID=America/New_York:20270831T155200
+SUMMARY:King tide near Old Port Tampa (69% chance of flooding)
+DESCRIPTION:Predicted high tide 3.14 ft MLLW at 2:52 PM at NOAA gauge Old
+  Port Tampa (8726607). Water there has been running about 0.49 ft above 
+ predictions. Flood level used 3.5 ft MLLW. Check the National Weather Se
+ rvice water level forecast for Old Port Tampa before you go: https://wat
+ er.noaa.gov/gauges/optf1 . Map flooding with the Sea Level Rise app for 
+ Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-OPTB-20270901@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270901T144500
+DTEND;TZID=America/New_York:20270901T164500
+SUMMARY:Amplified tide near Old Port Tampa (49% chance of flooding)
+DESCRIPTION:Predicted high tide 2.99 ft MLLW at 3:45 PM at NOAA gauge Old
+  Port Tampa (8726607). Water there has been running about 0.49 ft above 
+ predictions. Flood level used 3.5 ft MLLW. Check the National Weather Se
+ rvice water level forecast for Old Port Tampa before you go: https://wat
+ er.noaa.gov/gauges/optf1 . Map flooding with the Sea Level Rise app for 
+ Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-OPTB-20270905@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270905T042700
+DTEND;TZID=America/New_York:20270905T062700
+SUMMARY:Amplified tide near Old Port Tampa (34% chance of flooding)
+DESCRIPTION:Predicted high tide 2.86 ft MLLW at 5:27 AM at NOAA gauge Old
+  Port Tampa (8726607). Water there has been running about 0.49 ft above 
+ predictions. Flood level used 3.5 ft MLLW. Check the National Weather Se
+ rvice water level forecast for Old Port Tampa before you go: https://wat
+ er.noaa.gov/gauges/optf1 . Map flooding with the Sea Level Rise app for 
+ Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-OPTB-20270906@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270906T050000
+DTEND;TZID=America/New_York:20270906T070000
+SUMMARY:Amplified tide near Old Port Tampa (37% chance of flooding)
+DESCRIPTION:Predicted high tide 2.90 ft MLLW at 6:00 AM at NOAA gauge Old
+  Port Tampa (8726607). Water there has been running about 0.49 ft above 
+ predictions. Flood level used 3.5 ft MLLW. Check the National Weather Se
+ rvice water level forecast for Old Port Tampa before you go: https://wat
+ er.noaa.gov/gauges/optf1 . Map flooding with the Sea Level Rise app for 
+ Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-OPTB-20270919@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270919T031300
+DTEND;TZID=America/New_York:20270919T051300
+SUMMARY:Amplified tide near Old Port Tampa (39% chance of flooding)
+DESCRIPTION:Predicted high tide 2.91 ft MLLW at 4:13 AM at NOAA gauge Old
+  Port Tampa (8726607). Water there has been running about 0.49 ft above 
+ predictions. Flood level used 3.5 ft MLLW. Check the National Weather Se
+ rvice water level forecast for Old Port Tampa before you go: https://wat
+ er.noaa.gov/gauges/optf1 . Map flooding with the Sea Level Rise app for 
+ Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-OPTB-20270920@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270920T034300
+DTEND;TZID=America/New_York:20270920T054300
+SUMMARY:King tide near Old Port Tampa (53% chance of flooding)
+DESCRIPTION:Predicted high tide 3.02 ft MLLW at 4:43 AM at NOAA gauge Old
+  Port Tampa (8726607). Water there has been running about 0.49 ft above 
+ predictions. Flood level used 3.5 ft MLLW. Check the National Weather Se
+ rvice water level forecast for Old Port Tampa before you go: https://wat
+ er.noaa.gov/gauges/optf1 . Map flooding with the Sea Level Rise app for 
+ Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-OPTB-20270921@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270921T042100
+DTEND;TZID=America/New_York:20270921T062100
+SUMMARY:King tide near Old Port Tampa (57% chance of flooding)
+DESCRIPTION:Predicted high tide 3.06 ft MLLW at 5:21 AM at NOAA gauge Old
+  Port Tampa (8726607). Water there has been running about 0.49 ft above 
+ predictions. Flood level used 3.5 ft MLLW. Check the National Weather Se
+ rvice water level forecast for Old Port Tampa before you go: https://wat
+ er.noaa.gov/gauges/optf1 . Map flooding with the Sea Level Rise app for 
+ Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-OPTB-20270922@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270922T050700
+DTEND;TZID=America/New_York:20270922T070700
+SUMMARY:King tide near Old Port Tampa (52% chance of flooding)
+DESCRIPTION:Predicted high tide 3.01 ft MLLW at 6:07 AM at NOAA gauge Old
+  Port Tampa (8726607). Water there has been running about 0.49 ft above 
+ predictions. Flood level used 3.5 ft MLLW. Check the National Weather Se
+ rvice water level forecast for Old Port Tampa before you go: https://wat
+ er.noaa.gov/gauges/optf1 . Map flooding with the Sea Level Rise app for 
+ Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-OPTB-20270923@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270923T060800
+DTEND;TZID=America/New_York:20270923T080800
+SUMMARY:Amplified tide near Old Port Tampa (38% chance of flooding)
+DESCRIPTION:Predicted high tide 2.90 ft MLLW at 7:08 AM at NOAA gauge Old
+  Port Tampa (8726607). Water there has been running about 0.49 ft above 
+ predictions. Flood level used 3.5 ft MLLW. Check the National Weather Se
+ rvice water level forecast for Old Port Tampa before you go: https://wat
+ er.noaa.gov/gauges/optf1 . Map flooding with the Sea Level Rise app for 
+ Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-OPTB-20270927@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270927T120400
+DTEND;TZID=America/New_York:20270927T140400
+SUMMARY:Amplified tide near Old Port Tampa (38% chance of flooding)
+DESCRIPTION:Predicted high tide 2.91 ft MLLW at 1:04 PM at NOAA gauge Old
+  Port Tampa (8726607). Water there has been running about 0.49 ft above 
+ predictions. Flood level used 3.5 ft MLLW. Check the National Weather Se
+ rvice water level forecast for Old Port Tampa before you go: https://wat
+ er.noaa.gov/gauges/optf1 . Map flooding with the Sea Level Rise app for 
+ Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-OPTB-20270928@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270928T130200
+DTEND;TZID=America/New_York:20270928T150200
+SUMMARY:Amplified tide near Old Port Tampa (37% chance of flooding)
+DESCRIPTION:Predicted high tide 2.89 ft MLLW at 2:02 PM at NOAA gauge Old
+  Port Tampa (8726607). Water there has been running about 0.49 ft above 
+ predictions. Flood level used 3.5 ft MLLW. Check the National Weather Se
+ rvice water level forecast for Old Port Tampa before you go: https://wat
+ er.noaa.gov/gauges/optf1 . Map flooding with the Sea Level Rise app for 
+ Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-OPTB-20271002@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271002T023300
+DTEND;TZID=America/New_York:20271002T043300
+SUMMARY:Amplified tide near Old Port Tampa (49% chance of flooding)
+DESCRIPTION:Predicted high tide 2.99 ft MLLW at 3:33 AM at NOAA gauge Old
+  Port Tampa (8726607). Water there has been running about 0.49 ft above 
+ predictions. Flood level used 3.5 ft MLLW. Check the National Weather Se
+ rvice water level forecast for Old Port Tampa before you go: https://wat
+ er.noaa.gov/gauges/optf1 . Map flooding with the Sea Level Rise app for 
+ Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-OPTB-20271003@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271003T025900
+DTEND;TZID=America/New_York:20271003T045900
+SUMMARY:King tide near Old Port Tampa (61% chance of flooding)
+DESCRIPTION:Predicted high tide 3.08 ft MLLW at 3:59 AM at NOAA gauge Old
+  Port Tampa (8726607). Water there has been running about 0.49 ft above 
+ predictions. Flood level used 3.5 ft MLLW. Check the National Weather Se
+ rvice water level forecast for Old Port Tampa before you go: https://wat
+ er.noaa.gov/gauges/optf1 . Map flooding with the Sea Level Rise app for 
+ Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-OPTB-20271004@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271004T033000
+DTEND;TZID=America/New_York:20271004T053000
+SUMMARY:King tide near Old Port Tampa (61% chance of flooding)
+DESCRIPTION:Predicted high tide 3.08 ft MLLW at 4:30 AM at NOAA gauge Old
+  Port Tampa (8726607). Water there has been running about 0.49 ft above 
+ predictions. Flood level used 3.5 ft MLLW. Check the National Weather Se
+ rvice water level forecast for Old Port Tampa before you go: https://wat
+ er.noaa.gov/gauges/optf1 . Map flooding with the Sea Level Rise app for 
+ Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-OPTB-20271005@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271005T040700
+DTEND;TZID=America/New_York:20271005T060700
+SUMMARY:Amplified tide near Old Port Tampa (49% chance of flooding)
+DESCRIPTION:Predicted high tide 2.99 ft MLLW at 5:07 AM at NOAA gauge Old
+  Port Tampa (8726607). Water there has been running about 0.49 ft above 
+ predictions. Flood level used 3.5 ft MLLW. Check the National Weather Se
+ rvice water level forecast for Old Port Tampa before you go: https://wat
+ er.noaa.gov/gauges/optf1 . Map flooding with the Sea Level Rise app for 
+ Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-OPTB-20271016@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271016T013400
+DTEND;TZID=America/New_York:20271016T033400
+SUMMARY:Amplified tide near Old Port Tampa (36% chance of flooding)
+DESCRIPTION:Predicted high tide 2.89 ft MLLW at 2:34 AM at NOAA gauge Old
+  Port Tampa (8726607). Water there has been running about 0.49 ft above 
+ predictions. Flood level used 3.5 ft MLLW. Check the National Weather Se
+ rvice water level forecast for Old Port Tampa before you go: https://wat
+ er.noaa.gov/gauges/optf1 . Map flooding with the Sea Level Rise app for 
+ Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-OPTB-20271017@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271017T015600
+DTEND;TZID=America/New_York:20271017T035600
+SUMMARY:King tide near Old Port Tampa (56% chance of flooding)
+DESCRIPTION:Predicted high tide 3.05 ft MLLW at 2:56 AM at NOAA gauge Old
+  Port Tampa (8726607). Water there has been running about 0.49 ft above 
+ predictions. Flood level used 3.5 ft MLLW. Check the National Weather Se
+ rvice water level forecast for Old Port Tampa before you go: https://wat
+ er.noaa.gov/gauges/optf1 . Map flooding with the Sea Level Rise app for 
+ Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-OPTB-20271018@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271018T022700
+DTEND;TZID=America/New_York:20271018T042700
+SUMMARY:King tide near Old Port Tampa (70% chance of flooding)
+DESCRIPTION:Predicted high tide 3.15 ft MLLW at 3:27 AM at NOAA gauge Old
+  Port Tampa (8726607). Water there has been running about 0.49 ft above 
+ predictions. Flood level used 3.5 ft MLLW. Check the National Weather Se
+ rvice water level forecast for Old Port Tampa before you go: https://wat
+ er.noaa.gov/gauges/optf1 . Map flooding with the Sea Level Rise app for 
+ Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-OPTB-20271019@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271019T030500
+DTEND;TZID=America/New_York:20271019T050500
+SUMMARY:King tide near Old Port Tampa (73% chance of flooding)
+DESCRIPTION:Predicted high tide 3.17 ft MLLW at 4:05 AM at NOAA gauge Old
+  Port Tampa (8726607). Water there has been running about 0.49 ft above 
+ predictions. Flood level used 3.5 ft MLLW. Check the National Weather Se
+ rvice water level forecast for Old Port Tampa before you go: https://wat
+ er.noaa.gov/gauges/optf1 . Map flooding with the Sea Level Rise app for 
+ Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-OPTB-20271020@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271020T035100
+DTEND;TZID=America/New_York:20271020T055100
+SUMMARY:King tide near Old Port Tampa (64% chance of flooding)
+DESCRIPTION:Predicted high tide 3.10 ft MLLW at 4:51 AM at NOAA gauge Old
+  Port Tampa (8726607). Water there has been running about 0.49 ft above 
+ predictions. Flood level used 3.5 ft MLLW. Check the National Weather Se
+ rvice water level forecast for Old Port Tampa before you go: https://wat
+ er.noaa.gov/gauges/optf1 . Map flooding with the Sea Level Rise app for 
+ Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-OPTB-20271021@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271021T044800
+DTEND;TZID=America/New_York:20271021T064800
+SUMMARY:Amplified tide near Old Port Tampa (43% chance of flooding)
+DESCRIPTION:Predicted high tide 2.95 ft MLLW at 5:48 AM at NOAA gauge Old
+  Port Tampa (8726607). Water there has been running about 0.49 ft above 
+ predictions. Flood level used 3.5 ft MLLW. Check the National Weather Se
+ rvice water level forecast for Old Port Tampa before you go: https://wat
+ er.noaa.gov/gauges/optf1 . Map flooding with the Sea Level Rise app for 
+ Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-OPTB-20271029@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271029T005700
+DTEND;TZID=America/New_York:20271029T025700
+SUMMARY:Amplified tide near Old Port Tampa (38% chance of flooding)
+DESCRIPTION:Predicted high tide 2.90 ft MLLW at 1:57 AM at NOAA gauge Old
+  Port Tampa (8726607). Water there has been running about 0.49 ft above 
+ predictions. Flood level used 3.5 ft MLLW. Check the National Weather Se
+ rvice water level forecast for Old Port Tampa before you go: https://wat
+ er.noaa.gov/gauges/optf1 . Map flooding with the Sea Level Rise app for 
+ Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-OPTB-20271030@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271030T011800
+DTEND;TZID=America/New_York:20271030T031800
+SUMMARY:King tide near Old Port Tampa (55% chance of flooding)
+DESCRIPTION:Predicted high tide 3.04 ft MLLW at 2:18 AM at NOAA gauge Old
+  Port Tampa (8726607). Water there has been running about 0.49 ft above 
+ predictions. Flood level used 3.5 ft MLLW. Check the National Weather Se
+ rvice water level forecast for Old Port Tampa before you go: https://wat
+ er.noaa.gov/gauges/optf1 . Map flooding with the Sea Level Rise app for 
+ Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-OPTB-20271031@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271031T014400
+DTEND;TZID=America/New_York:20271031T034400
+SUMMARY:King tide near Old Port Tampa (64% chance of flooding)
+DESCRIPTION:Predicted high tide 3.10 ft MLLW at 2:44 AM at NOAA gauge Old
+  Port Tampa (8726607). Water there has been running about 0.49 ft above 
+ predictions. Flood level used 3.5 ft MLLW. Check the National Weather Se
+ rvice water level forecast for Old Port Tampa before you go: https://wat
+ er.noaa.gov/gauges/optf1 . Map flooding with the Sea Level Rise app for 
+ Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-OPTB-20271101@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271101T021500
+DTEND;TZID=America/New_York:20271101T041500
+SUMMARY:King tide near Old Port Tampa (61% chance of flooding)
+DESCRIPTION:Predicted high tide 3.08 ft MLLW at 3:15 AM at NOAA gauge Old
+  Port Tampa (8726607). Water there has been running about 0.49 ft above 
+ predictions. Flood level used 3.5 ft MLLW. Check the National Weather Se
+ rvice water level forecast for Old Port Tampa before you go: https://wat
+ er.noaa.gov/gauges/optf1 . Map flooding with the Sea Level Rise app for 
+ Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-OPTB-20271102@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271102T025100
+DTEND;TZID=America/New_York:20271102T045100
+SUMMARY:Amplified tide near Old Port Tampa (48% chance of flooding)
+DESCRIPTION:Predicted high tide 2.98 ft MLLW at 3:51 AM at NOAA gauge Old
+  Port Tampa (8726607). Water there has been running about 0.49 ft above 
+ predictions. Flood level used 3.5 ft MLLW. Check the National Weather Se
+ rvice water level forecast for Old Port Tampa before you go: https://wat
+ er.noaa.gov/gauges/optf1 . Map flooding with the Sea Level Rise app for 
+ Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-OPTB-20271114@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271113T234800
+DTEND;TZID=America/New_York:20271114T014800
+SUMMARY:Amplified tide near Old Port Tampa (45% chance of flooding)
+DESCRIPTION:Predicted high tide 2.96 ft MLLW at 12:48 AM at NOAA gauge Ol
+ d Port Tampa (8726607). Water there has been running about 0.49 ft above
+  predictions. Flood level used 3.5 ft MLLW. Check the National Weather S
+ ervice water level forecast for Old Port Tampa before you go: https://wa
+ ter.noaa.gov/gauges/optf1 . Map flooding with the Sea Level Rise app for
+  Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-OPTB-20271115@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271115T002100
+DTEND;TZID=America/New_York:20271115T022100
+SUMMARY:King tide near Old Port Tampa (58% chance of flooding)
+DESCRIPTION:Predicted high tide 3.06 ft MLLW at 1:21 AM at NOAA gauge Old
+  Port Tampa (8726607). Water there has been running about 0.49 ft above 
+ predictions. Flood level used 3.5 ft MLLW. Check the National Weather Se
+ rvice water level forecast for Old Port Tampa before you go: https://wat
+ er.noaa.gov/gauges/optf1 . Map flooding with the Sea Level Rise app for 
+ Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-OPTB-20271116@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271116T010100
+DTEND;TZID=America/New_York:20271116T030100
+SUMMARY:King tide near Old Port Tampa (62% chance of flooding)
+DESCRIPTION:Predicted high tide 3.09 ft MLLW at 2:01 AM at NOAA gauge Old
+  Port Tampa (8726607). Water there has been running about 0.49 ft above 
+ predictions. Flood level used 3.5 ft MLLW. Check the National Weather Se
+ rvice water level forecast for Old Port Tampa before you go: https://wat
+ er.noaa.gov/gauges/optf1 . Map flooding with the Sea Level Rise app for 
+ Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-OPTB-20271117@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271117T015000
+DTEND;TZID=America/New_York:20271117T035000
+SUMMARY:King tide near Old Port Tampa (54% chance of flooding)
+DESCRIPTION:Predicted high tide 3.03 ft MLLW at 2:50 AM at NOAA gauge Old
+  Port Tampa (8726607). Water there has been running about 0.49 ft above 
+ predictions. Flood level used 3.5 ft MLLW. Check the National Weather Se
+ rvice water level forecast for Old Port Tampa before you go: https://wat
+ er.noaa.gov/gauges/optf1 . Map flooding with the Sea Level Rise app for 
+ Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-OPTB-20271118@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271118T024600
+DTEND;TZID=America/New_York:20271118T044600
+SUMMARY:Amplified tide near Old Port Tampa (35% chance of flooding)
+DESCRIPTION:Predicted high tide 2.88 ft MLLW at 3:46 AM at NOAA gauge Old
+  Port Tampa (8726607). Water there has been running about 0.49 ft above 
+ predictions. Flood level used 3.5 ft MLLW. Check the National Weather Se
+ rvice water level forecast for Old Port Tampa before you go: https://wat
+ er.noaa.gov/gauges/optf1 . Map flooding with the Sea Level Rise app for 
+ Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-OPTB-20271128@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271127T234100
+DTEND;TZID=America/New_York:20271128T014100
+SUMMARY:Amplified tide near Old Port Tampa (34% chance of flooding)
+DESCRIPTION:Predicted high tide 2.87 ft MLLW at 12:41 AM at NOAA gauge Ol
+ d Port Tampa (8726607). Water there has been running about 0.49 ft above
+  predictions. Flood level used 3.5 ft MLLW. Check the National Weather S
+ ervice water level forecast for Old Port Tampa before you go: https://wa
+ ter.noaa.gov/gauges/optf1 . Map flooding with the Sea Level Rise app for
+  Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-OPTB-20271213@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271212T232100
+DTEND;TZID=America/New_York:20271213T012100
+SUMMARY:Highest tides of the month near Old Port Tampa (26% chance of flo
+ oding)
+DESCRIPTION:Predicted high tide 2.78 ft MLLW at 12:21 AM at NOAA gauge Ol
+ d Port Tampa (8726607). Water there has been running about 0.49 ft above
+  predictions. Flood level used 3.5 ft MLLW. Check the National Weather S
+ ervice water level forecast for Old Port Tampa before you go: https://wa
+ ter.noaa.gov/gauges/optf1 . Map flooding with the Sea Level Rise app for
+  Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-OPTB-20271214@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271214T000800
+DTEND;TZID=America/New_York:20271214T020800
+SUMMARY:Highest tides of the month near Old Port Tampa (31% chance of flo
+ oding)
+DESCRIPTION:Predicted high tide 2.84 ft MLLW at 1:08 AM at NOAA gauge Old
+  Port Tampa (8726607). Water there has been running about 0.49 ft above 
+ predictions. Flood level used 3.5 ft MLLW. Check the National Weather Se
+ rvice water level forecast for Old Port Tampa before you go: https://wat
+ er.noaa.gov/gauges/optf1 . Map flooding with the Sea Level Rise app for 
+ Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-OPTB-20271215@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271215T010000
+DTEND;TZID=America/New_York:20271215T030000
+SUMMARY:Highest tides of the month near Old Port Tampa (30% chance of flo
+ oding)
+DESCRIPTION:Predicted high tide 2.82 ft MLLW at 2:00 AM at NOAA gauge Old
+  Port Tampa (8726607). Water there has been running about 0.49 ft above 
+ predictions. Flood level used 3.5 ft MLLW. Check the National Weather Se
+ rvice water level forecast for Old Port Tampa before you go: https://wat
+ er.noaa.gov/gauges/optf1 . Map flooding with the Sea Level Rise app for 
+ Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,768 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//VIMS CCRM//Florida Tidal Flooding Calendar 2027//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:2027 high tides (FL) - Mayport
+X-WR-TIMEZONE:America/New_York
+REFRESH-INTERVAL;VALUE=DURATION:P7D
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:ctk2027-fl-MAYP-20270122@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270122T071500
+DTEND;TZID=America/New_York:20270122T091500
+SUMMARY:Highest tides of the month near Mayport (16% chance of flooding)
+DESCRIPTION:Predicted high tide 5.42 ft MLLW at 8:15 AM at NOAA gauge May
+ port (8720218). Water there has been running about 0.37 ft above predict
+ ions. Flood level used 6.2 ft MLLW. Check the National Weather Service w
+ ater level forecast for Mayport before you go: https://water.noaa.gov/ga
+ uges/mypf1 . Map flooding with the Sea Level Rise app for Catch the King
+ : https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-MAYP-20270123@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270123T080500
+DTEND;TZID=America/New_York:20270123T100500
+SUMMARY:Highest tides of the month near Mayport (16% chance of flooding)
+DESCRIPTION:Predicted high tide 5.43 ft MLLW at 9:05 AM at NOAA gauge May
+ port (8720218). Water there has been running about 0.37 ft above predict
+ ions. Flood level used 6.2 ft MLLW. Check the National Weather Service w
+ ater level forecast for Mayport before you go: https://water.noaa.gov/ga
+ uges/mypf1 . Map flooding with the Sea Level Rise app for Catch the King
+ : https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-MAYP-20270124@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270124T085400
+DTEND;TZID=America/New_York:20270124T105400
+SUMMARY:Highest tides of the month near Mayport (11% chance of flooding)
+DESCRIPTION:Predicted high tide 5.31 ft MLLW at 9:54 AM at NOAA gauge May
+ port (8720218). Water there has been running about 0.37 ft above predict
+ ions. Flood level used 6.2 ft MLLW. Check the National Weather Service w
+ ater level forecast for Mayport before you go: https://water.noaa.gov/ga
+ uges/mypf1 . Map flooding with the Sea Level Rise app for Catch the King
+ : https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-MAYP-20270219@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270219T060600
+DTEND;TZID=America/New_York:20270219T080600
+SUMMARY:Highest tides of the month near Mayport (5% chance of flooding)
+DESCRIPTION:Predicted high tide 5.13 ft MLLW at 7:06 AM at NOAA gauge May
+ port (8720218). Water there has been running about 0.37 ft above predict
+ ions. Flood level used 6.2 ft MLLW. Check the National Weather Service w
+ ater level forecast for Mayport before you go: https://water.noaa.gov/ga
+ uges/mypf1 . Map flooding with the Sea Level Rise app for Catch the King
+ : https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-MAYP-20270220@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270220T065700
+DTEND;TZID=America/New_York:20270220T085700
+SUMMARY:Highest tides of the month near Mayport (9% chance of flooding)
+DESCRIPTION:Predicted high tide 5.26 ft MLLW at 7:57 AM at NOAA gauge May
+ port (8720218). Water there has been running about 0.37 ft above predict
+ ions. Flood level used 6.2 ft MLLW. Check the National Weather Service w
+ ater level forecast for Mayport before you go: https://water.noaa.gov/ga
+ uges/mypf1 . Map flooding with the Sea Level Rise app for Catch the King
+ : https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-MAYP-20270221@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270221T074500
+DTEND;TZID=America/New_York:20270221T094500
+SUMMARY:Highest tides of the month near Mayport (9% chance of flooding)
+DESCRIPTION:Predicted high tide 5.25 ft MLLW at 8:45 AM at NOAA gauge May
+ port (8720218). Water there has been running about 0.37 ft above predict
+ ions. Flood level used 6.2 ft MLLW. Check the National Weather Service w
+ ater level forecast for Mayport before you go: https://water.noaa.gov/ga
+ uges/mypf1 . Map flooding with the Sea Level Rise app for Catch the King
+ : https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-MAYP-20270321@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270321T073500
+DTEND;TZID=America/New_York:20270321T093500
+SUMMARY:Highest tides of the month near Mayport (9% chance of flooding)
+DESCRIPTION:Predicted high tide 5.12 ft MLLW at 8:35 AM at NOAA gauge May
+ port (8720218). Water there has been running about 0.37 ft above predict
+ ions. Flood level used 6.2 ft MLLW. Check the National Weather Service w
+ ater level forecast for Mayport before you go: https://water.noaa.gov/ga
+ uges/mypf1 . Map flooding with the Sea Level Rise app for Catch the King
+ : https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-MAYP-20270322@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270322T204800
+DTEND;TZID=America/New_York:20270322T224800
+SUMMARY:Highest tides of the month near Mayport (13% chance of flooding)
+DESCRIPTION:Predicted high tide 5.37 ft MLLW at 9:48 PM at NOAA gauge May
+ port (8720218). Water there has been running about 0.37 ft above predict
+ ions. Flood level used 6.2 ft MLLW. Check the National Weather Service w
+ ater level forecast for Mayport before you go: https://water.noaa.gov/ga
+ uges/mypf1 . Map flooding with the Sea Level Rise app for Catch the King
+ : https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-MAYP-20270323@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270323T213300
+DTEND;TZID=America/New_York:20270323T233300
+SUMMARY:Highest tides of the month near Mayport (12% chance of flooding)
+DESCRIPTION:Predicted high tide 5.34 ft MLLW at 10:33 PM at NOAA gauge Ma
+ yport (8720218). Water there has been running about 0.37 ft above predic
+ tions. Flood level used 6.2 ft MLLW. Check the National Weather Service 
+ water level forecast for Mayport before you go: https://water.noaa.gov/g
+ auges/mypf1 . Map flooding with the Sea Level Rise app for Catch the Kin
+ g: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-MAYP-20270419@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270419T194100
+DTEND;TZID=America/New_York:20270419T214100
+SUMMARY:Highest tides of the month near Mayport (16% chance of flooding)
+DESCRIPTION:Predicted high tide 5.43 ft MLLW at 8:41 PM at NOAA gauge May
+ port (8720218). Water there has been running about 0.37 ft above predict
+ ions. Flood level used 6.2 ft MLLW. Check the National Weather Service w
+ ater level forecast for Mayport before you go: https://water.noaa.gov/ga
+ uges/mypf1 . Map flooding with the Sea Level Rise app for Catch the King
+ : https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-MAYP-20270420@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270420T202600
+DTEND;TZID=America/New_York:20270420T222600
+SUMMARY:Highest tides of the month near Mayport (18% chance of flooding)
+DESCRIPTION:Predicted high tide 5.47 ft MLLW at 9:26 PM at NOAA gauge May
+ port (8720218). Water there has been running about 0.37 ft above predict
+ ions. Flood level used 6.2 ft MLLW. Check the National Weather Service w
+ ater level forecast for Mayport before you go: https://water.noaa.gov/ga
+ uges/mypf1 . Map flooding with the Sea Level Rise app for Catch the King
+ : https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-MAYP-20270421@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270421T210900
+DTEND;TZID=America/New_York:20270421T230900
+SUMMARY:Highest tides of the month near Mayport (14% chance of flooding)
+DESCRIPTION:Predicted high tide 5.39 ft MLLW at 10:09 PM at NOAA gauge Ma
+ yport (8720218). Water there has been running about 0.37 ft above predic
+ tions. Flood level used 6.2 ft MLLW. Check the National Weather Service 
+ water level forecast for Mayport before you go: https://water.noaa.gov/g
+ auges/mypf1 . Map flooding with the Sea Level Rise app for Catch the Kin
+ g: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-MAYP-20270506@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270506T203700
+DTEND;TZID=America/New_York:20270506T223700
+SUMMARY:Highest tides of the month near Mayport (17% chance of flooding)
+DESCRIPTION:Predicted high tide 5.44 ft MLLW at 9:37 PM at NOAA gauge May
+ port (8720218). Water there has been running about 0.37 ft above predict
+ ions. Flood level used 6.2 ft MLLW. Check the National Weather Service w
+ ater level forecast for Mayport before you go: https://water.noaa.gov/ga
+ uges/mypf1 . Map flooding with the Sea Level Rise app for Catch the King
+ : https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-MAYP-20270507@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270507T212500
+DTEND;TZID=America/New_York:20270507T232500
+SUMMARY:Highest tides of the month near Mayport (19% chance of flooding)
+DESCRIPTION:Predicted high tide 5.48 ft MLLW at 10:25 PM at NOAA gauge Ma
+ yport (8720218). Water there has been running about 0.37 ft above predic
+ tions. Flood level used 6.2 ft MLLW. Check the National Weather Service 
+ water level forecast for Mayport before you go: https://water.noaa.gov/g
+ auges/mypf1 . Map flooding with the Sea Level Rise app for Catch the Kin
+ g: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-MAYP-20270508@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270508T221500
+DTEND;TZID=America/New_York:20270509T001500
+SUMMARY:Highest tides of the month near Mayport (17% chance of flooding)
+DESCRIPTION:Predicted high tide 5.44 ft MLLW at 11:15 PM at NOAA gauge Ma
+ yport (8720218). Water there has been running about 0.37 ft above predic
+ tions. Flood level used 6.2 ft MLLW. Check the National Weather Service 
+ water level forecast for Mayport before you go: https://water.noaa.gov/g
+ auges/mypf1 . Map flooding with the Sea Level Rise app for Catch the Kin
+ g: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-MAYP-20270604@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270604T201700
+DTEND;TZID=America/New_York:20270604T221700
+SUMMARY:Highest tides of the month near Mayport (19% chance of flooding)
+DESCRIPTION:Predicted high tide 5.48 ft MLLW at 9:17 PM at NOAA gauge May
+ port (8720218). Water there has been running about 0.37 ft above predict
+ ions. Flood level used 6.2 ft MLLW. Check the National Weather Service w
+ ater level forecast for Mayport before you go: https://water.noaa.gov/ga
+ uges/mypf1 . Map flooding with the Sea Level Rise app for Catch the King
+ : https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-MAYP-20270605@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270605T211000
+DTEND;TZID=America/New_York:20270605T231000
+SUMMARY:Highest tides of the month near Mayport (22% chance of flooding)
+DESCRIPTION:Predicted high tide 5.54 ft MLLW at 10:10 PM at NOAA gauge Ma
+ yport (8720218). Water there has been running about 0.37 ft above predic
+ tions. Flood level used 6.2 ft MLLW. Check the National Weather Service 
+ water level forecast for Mayport before you go: https://water.noaa.gov/g
+ auges/mypf1 . Map flooding with the Sea Level Rise app for Catch the Kin
+ g: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-MAYP-20270606@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270606T220300
+DTEND;TZID=America/New_York:20270607T000300
+SUMMARY:Highest tides of the month near Mayport (20% chance of flooding)
+DESCRIPTION:Predicted high tide 5.51 ft MLLW at 11:03 PM at NOAA gauge Ma
+ yport (8720218). Water there has been running about 0.37 ft above predic
+ tions. Flood level used 6.2 ft MLLW. Check the National Weather Service 
+ water level forecast for Mayport before you go: https://water.noaa.gov/g
+ auges/mypf1 . Map flooding with the Sea Level Rise app for Catch the Kin
+ g: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-MAYP-20270703@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270703T200000
+DTEND;TZID=America/New_York:20270703T220000
+SUMMARY:Highest tides of the month near Mayport (20% chance of flooding)
+DESCRIPTION:Predicted high tide 5.50 ft MLLW at 9:00 PM at NOAA gauge May
+ port (8720218). Water there has been running about 0.37 ft above predict
+ ions. Flood level used 6.2 ft MLLW. Check the National Weather Service w
+ ater level forecast for Mayport before you go: https://water.noaa.gov/ga
+ uges/mypf1 . Map flooding with the Sea Level Rise app for Catch the King
+ : https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-MAYP-20270704@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270704T205400
+DTEND;TZID=America/New_York:20270704T225400
+SUMMARY:Highest tides of the month near Mayport (25% chance of flooding)
+DESCRIPTION:Predicted high tide 5.58 ft MLLW at 9:54 PM at NOAA gauge May
+ port (8720218). Water there has been running about 0.37 ft above predict
+ ions. Flood level used 6.2 ft MLLW. Check the National Weather Service w
+ ater level forecast for Mayport before you go: https://water.noaa.gov/ga
+ uges/mypf1 . Map flooding with the Sea Level Rise app for Catch the King
+ : https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-MAYP-20270705@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270705T214700
+DTEND;TZID=America/New_York:20270705T234700
+SUMMARY:Highest tides of the month near Mayport (23% chance of flooding)
+DESCRIPTION:Predicted high tide 5.56 ft MLLW at 10:47 PM at NOAA gauge Ma
+ yport (8720218). Water there has been running about 0.37 ft above predic
+ tions. Flood level used 6.2 ft MLLW. Check the National Weather Service 
+ water level forecast for Mayport before you go: https://water.noaa.gov/g
+ auges/mypf1 . Map flooding with the Sea Level Rise app for Catch the Kin
+ g: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-MAYP-20270802@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270802T203600
+DTEND;TZID=America/New_York:20270802T223600
+SUMMARY:Amplified tide near Mayport (38% chance of flooding)
+DESCRIPTION:Predicted high tide 5.75 ft MLLW at 9:36 PM at NOAA gauge May
+ port (8720218). Water there has been running about 0.37 ft above predict
+ ions. Flood level used 6.2 ft MLLW. Check the National Weather Service w
+ ater level forecast for Mayport before you go: https://water.noaa.gov/ga
+ uges/mypf1 . Map flooding with the Sea Level Rise app for Catch the King
+ : https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-MAYP-20270829@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270829T183100
+DTEND;TZID=America/New_York:20270829T203100
+SUMMARY:Amplified tide near Mayport (39% chance of flooding)
+DESCRIPTION:Predicted high tide 5.76 ft MLLW at 7:31 PM at NOAA gauge May
+ port (8720218). Water there has been running about 0.37 ft above predict
+ ions. Flood level used 6.2 ft MLLW. Check the National Weather Service w
+ ater level forecast for Mayport before you go: https://water.noaa.gov/ga
+ uges/mypf1 . Map flooding with the Sea Level Rise app for Catch the King
+ : https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-MAYP-20270830@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270830T192400
+DTEND;TZID=America/New_York:20270830T212400
+SUMMARY:King tide near Mayport (53% chance of flooding)
+DESCRIPTION:Predicted high tide 5.91 ft MLLW at 8:24 PM at NOAA gauge May
+ port (8720218). Water there has been running about 0.37 ft above predict
+ ions. Flood level used 6.2 ft MLLW. Check the National Weather Service w
+ ater level forecast for Mayport before you go: https://water.noaa.gov/ga
+ uges/mypf1 . Map flooding with the Sea Level Rise app for Catch the King
+ : https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-MAYP-20270831@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270831T201400
+DTEND;TZID=America/New_York:20270831T221400
+SUMMARY:King tide near Mayport (56% chance of flooding)
+DESCRIPTION:Predicted high tide 5.94 ft MLLW at 9:14 PM at NOAA gauge May
+ port (8720218). Water there has been running about 0.37 ft above predict
+ ions. Flood level used 6.2 ft MLLW. Check the National Weather Service w
+ ater level forecast for Mayport before you go: https://water.noaa.gov/ga
+ uges/mypf1 . Map flooding with the Sea Level Rise app for Catch the King
+ : https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-MAYP-20270901@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270901T210300
+DTEND;TZID=America/New_York:20270901T230300
+SUMMARY:Amplified tide near Mayport (48% chance of flooding)
+DESCRIPTION:Predicted high tide 5.85 ft MLLW at 10:03 PM at NOAA gauge Ma
+ yport (8720218). Water there has been running about 0.37 ft above predic
+ tions. Flood level used 6.2 ft MLLW. Check the National Weather Service 
+ water level forecast for Mayport before you go: https://water.noaa.gov/g
+ auges/mypf1 . Map flooding with the Sea Level Rise app for Catch the Kin
+ g: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-MAYP-20270902@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270902T093300
+DTEND;TZID=America/New_York:20270902T113300
+SUMMARY:Amplified tide near Mayport (43% chance of flooding)
+DESCRIPTION:Predicted high tide 5.80 ft MLLW at 10:33 AM at NOAA gauge Ma
+ yport (8720218). Water there has been running about 0.37 ft above predic
+ tions. Flood level used 6.2 ft MLLW. Check the National Weather Service 
+ water level forecast for Mayport before you go: https://water.noaa.gov/g
+ auges/mypf1 . Map flooding with the Sea Level Rise app for Catch the Kin
+ g: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-MAYP-20270903@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270903T102300
+DTEND;TZID=America/New_York:20270903T122300
+SUMMARY:Amplified tide near Mayport (41% chance of flooding)
+DESCRIPTION:Predicted high tide 5.78 ft MLLW at 11:23 AM at NOAA gauge Ma
+ yport (8720218). Water there has been running about 0.37 ft above predic
+ tions. Flood level used 6.2 ft MLLW. Check the National Weather Service 
+ water level forecast for Mayport before you go: https://water.noaa.gov/g
+ auges/mypf1 . Map flooding with the Sea Level Rise app for Catch the Kin
+ g: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-MAYP-20270926@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270926T171700
+DTEND;TZID=America/New_York:20270926T191700
+SUMMARY:Amplified tide near Mayport (35% chance of flooding)
+DESCRIPTION:Predicted high tide 5.72 ft MLLW at 6:17 PM at NOAA gauge May
+ port (8720218). Water there has been running about 0.37 ft above predict
+ ions. Flood level used 6.2 ft MLLW. Check the National Weather Service w
+ ater level forecast for Mayport before you go: https://water.noaa.gov/ga
+ uges/mypf1 . Map flooding with the Sea Level Rise app for Catch the King
+ : https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-MAYP-20270927@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270927T181100
+DTEND;TZID=America/New_York:20270927T201100
+SUMMARY:King tide near Mayport (50% chance of flooding)
+DESCRIPTION:Predicted high tide 5.87 ft MLLW at 7:11 PM at NOAA gauge May
+ port (8720218). Water there has been running about 0.37 ft above predict
+ ions. Flood level used 6.2 ft MLLW. Check the National Weather Service w
+ ater level forecast for Mayport before you go: https://water.noaa.gov/ga
+ uges/mypf1 . Map flooding with the Sea Level Rise app for Catch the King
+ : https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-MAYP-20270928@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270928T190200
+DTEND;TZID=America/New_York:20270928T210200
+SUMMARY:King tide near Mayport (56% chance of flooding)
+DESCRIPTION:Predicted high tide 5.94 ft MLLW at 8:02 PM at NOAA gauge May
+ port (8720218). Water there has been running about 0.37 ft above predict
+ ions. Flood level used 6.2 ft MLLW. Check the National Weather Service w
+ ater level forecast for Mayport before you go: https://water.noaa.gov/ga
+ uges/mypf1 . Map flooding with the Sea Level Rise app for Catch the King
+ : https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-MAYP-20270929@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270929T073100
+DTEND;TZID=America/New_York:20270929T093100
+SUMMARY:King tide near Mayport (64% chance of flooding)
+DESCRIPTION:Predicted high tide 6.03 ft MLLW at 8:31 AM at NOAA gauge May
+ port (8720218). Water there has been running about 0.37 ft above predict
+ ions. Flood level used 6.2 ft MLLW. Check the National Weather Service w
+ ater level forecast for Mayport before you go: https://water.noaa.gov/ga
+ uges/mypf1 . Map flooding with the Sea Level Rise app for Catch the King
+ : https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-MAYP-20270930@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270930T082100
+DTEND;TZID=America/New_York:20270930T102100
+SUMMARY:King tide near Mayport (79% chance of flooding)
+DESCRIPTION:Predicted high tide 6.19 ft MLLW at 9:21 AM at NOAA gauge May
+ port (8720218). Water there has been running about 0.37 ft above predict
+ ions. Flood level used 6.2 ft MLLW. Check the National Weather Service w
+ ater level forecast for Mayport before you go: https://water.noaa.gov/ga
+ uges/mypf1 . Map flooding with the Sea Level Rise app for Catch the King
+ : https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-MAYP-20271001@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271001T090900
+DTEND;TZID=America/New_York:20271001T110900
+SUMMARY:King tide near Mayport (81% chance of flooding)
+DESCRIPTION:Predicted high tide 6.22 ft MLLW at 10:09 AM at NOAA gauge Ma
+ yport (8720218). Water there has been running about 0.37 ft above predic
+ tions. Flood level used 6.2 ft MLLW. Check the National Weather Service 
+ water level forecast for Mayport before you go: https://water.noaa.gov/g
+ auges/mypf1 . Map flooding with the Sea Level Rise app for Catch the Kin
+ g: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-MAYP-20271002@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271002T095700
+DTEND;TZID=America/New_York:20271002T115700
+SUMMARY:King tide near Mayport (71% chance of flooding)
+DESCRIPTION:Predicted high tide 6.11 ft MLLW at 10:57 AM at NOAA gauge Ma
+ yport (8720218). Water there has been running about 0.37 ft above predic
+ tions. Flood level used 6.2 ft MLLW. Check the National Weather Service 
+ water level forecast for Mayport before you go: https://water.noaa.gov/g
+ auges/mypf1 . Map flooding with the Sea Level Rise app for Catch the Kin
+ g: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-MAYP-20271003@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271003T104500
+DTEND;TZID=America/New_York:20271003T124500
+SUMMARY:King tide near Mayport (52% chance of flooding)
+DESCRIPTION:Predicted high tide 5.90 ft MLLW at 11:45 AM at NOAA gauge Ma
+ yport (8720218). Water there has been running about 0.37 ft above predic
+ tions. Flood level used 6.2 ft MLLW. Check the National Weather Service 
+ water level forecast for Mayport before you go: https://water.noaa.gov/g
+ auges/mypf1 . Map flooding with the Sea Level Rise app for Catch the Kin
+ g: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-MAYP-20271016@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271016T084000
+DTEND;TZID=America/New_York:20271016T104000
+SUMMARY:Amplified tide near Mayport (35% chance of flooding)
+DESCRIPTION:Predicted high tide 5.71 ft MLLW at 9:40 AM at NOAA gauge May
+ port (8720218). Water there has been running about 0.37 ft above predict
+ ions. Flood level used 6.2 ft MLLW. Check the National Weather Service w
+ ater level forecast for Mayport before you go: https://water.noaa.gov/ga
+ uges/mypf1 . Map flooding with the Sea Level Rise app for Catch the King
+ : https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-MAYP-20271017@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271017T092100
+DTEND;TZID=America/New_York:20271017T112100
+SUMMARY:Amplified tide near Mayport (39% chance of flooding)
+DESCRIPTION:Predicted high tide 5.76 ft MLLW at 10:21 AM at NOAA gauge Ma
+ yport (8720218). Water there has been running about 0.37 ft above predic
+ tions. Flood level used 6.2 ft MLLW. Check the National Weather Service 
+ water level forecast for Mayport before you go: https://water.noaa.gov/g
+ auges/mypf1 . Map flooding with the Sea Level Rise app for Catch the Kin
+ g: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-MAYP-20271018@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271018T100400
+DTEND;TZID=America/New_York:20271018T120400
+SUMMARY:Amplified tide near Mayport (38% chance of flooding)
+DESCRIPTION:Predicted high tide 5.74 ft MLLW at 11:04 AM at NOAA gauge Ma
+ yport (8720218). Water there has been running about 0.37 ft above predic
+ tions. Flood level used 6.2 ft MLLW. Check the National Weather Service 
+ water level forecast for Mayport before you go: https://water.noaa.gov/g
+ auges/mypf1 . Map flooding with the Sea Level Rise app for Catch the Kin
+ g: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-MAYP-20271027@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271027T062300
+DTEND;TZID=America/New_York:20271027T082300
+SUMMARY:King tide near Mayport (55% chance of flooding)
+DESCRIPTION:Predicted high tide 5.92 ft MLLW at 7:23 AM at NOAA gauge May
+ port (8720218). Water there has been running about 0.37 ft above predict
+ ions. Flood level used 6.2 ft MLLW. Check the National Weather Service w
+ ater level forecast for Mayport before you go: https://water.noaa.gov/ga
+ uges/mypf1 . Map flooding with the Sea Level Rise app for Catch the King
+ : https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-MAYP-20271028@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271028T071300
+DTEND;TZID=America/New_York:20271028T091300
+SUMMARY:King tide near Mayport (73% chance of flooding)
+DESCRIPTION:Predicted high tide 6.12 ft MLLW at 8:13 AM at NOAA gauge May
+ port (8720218). Water there has been running about 0.37 ft above predict
+ ions. Flood level used 6.2 ft MLLW. Check the National Weather Service w
+ ater level forecast for Mayport before you go: https://water.noaa.gov/ga
+ uges/mypf1 . Map flooding with the Sea Level Rise app for Catch the King
+ : https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-MAYP-20271029@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271029T080100
+DTEND;TZID=America/New_York:20271029T100100
+SUMMARY:King tide near Mayport (80% chance of flooding)
+DESCRIPTION:Predicted high tide 6.20 ft MLLW at 9:01 AM at NOAA gauge May
+ port (8720218). Water there has been running about 0.37 ft above predict
+ ions. Flood level used 6.2 ft MLLW. Check the National Weather Service w
+ ater level forecast for Mayport before you go: https://water.noaa.gov/ga
+ uges/mypf1 . Map flooding with the Sea Level Rise app for Catch the King
+ : https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-MAYP-20271030@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271030T084800
+DTEND;TZID=America/New_York:20271030T104800
+SUMMARY:King tide near Mayport (75% chance of flooding)
+DESCRIPTION:Predicted high tide 6.15 ft MLLW at 9:48 AM at NOAA gauge May
+ port (8720218). Water there has been running about 0.37 ft above predict
+ ions. Flood level used 6.2 ft MLLW. Check the National Weather Service w
+ ater level forecast for Mayport before you go: https://water.noaa.gov/ga
+ uges/mypf1 . Map flooding with the Sea Level Rise app for Catch the King
+ : https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-MAYP-20271031@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271031T093300
+DTEND;TZID=America/New_York:20271031T113300
+SUMMARY:King tide near Mayport (61% chance of flooding)
+DESCRIPTION:Predicted high tide 5.99 ft MLLW at 10:33 AM at NOAA gauge Ma
+ yport (8720218). Water there has been running about 0.37 ft above predic
+ tions. Flood level used 6.2 ft MLLW. Check the National Weather Service 
+ water level forecast for Mayport before you go: https://water.noaa.gov/g
+ auges/mypf1 . Map flooding with the Sea Level Rise app for Catch the Kin
+ g: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-MAYP-20271101@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271101T101800
+DTEND;TZID=America/New_York:20271101T121800
+SUMMARY:Amplified tide near Mayport (38% chance of flooding)
+DESCRIPTION:Predicted high tide 5.75 ft MLLW at 11:18 AM at NOAA gauge Ma
+ yport (8720218). Water there has been running about 0.37 ft above predic
+ tions. Flood level used 6.2 ft MLLW. Check the National Weather Service 
+ water level forecast for Mayport before you go: https://water.noaa.gov/g
+ auges/mypf1 . Map flooding with the Sea Level Rise app for Catch the Kin
+ g: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-MAYP-20271114@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271114T071600
+DTEND;TZID=America/New_York:20271114T091600
+SUMMARY:Amplified tide near Mayport (38% chance of flooding)
+DESCRIPTION:Predicted high tide 5.74 ft MLLW at 8:16 AM at NOAA gauge May
+ port (8720218). Water there has been running about 0.37 ft above predict
+ ions. Flood level used 6.2 ft MLLW. Check the National Weather Service w
+ ater level forecast for Mayport before you go: https://water.noaa.gov/ga
+ uges/mypf1 . Map flooding with the Sea Level Rise app for Catch the King
+ : https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-MAYP-20271115@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271115T080200
+DTEND;TZID=America/New_York:20271115T100200
+SUMMARY:Amplified tide near Mayport (43% chance of flooding)
+DESCRIPTION:Predicted high tide 5.80 ft MLLW at 9:02 AM at NOAA gauge May
+ port (8720218). Water there has been running about 0.37 ft above predict
+ ions. Flood level used 6.2 ft MLLW. Check the National Weather Service w
+ ater level forecast for Mayport before you go: https://water.noaa.gov/ga
+ uges/mypf1 . Map flooding with the Sea Level Rise app for Catch the King
+ : https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-MAYP-20271116@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271116T085000
+DTEND;TZID=America/New_York:20271116T105000
+SUMMARY:Amplified tide near Mayport (41% chance of flooding)
+DESCRIPTION:Predicted high tide 5.78 ft MLLW at 9:50 AM at NOAA gauge May
+ port (8720218). Water there has been running about 0.37 ft above predict
+ ions. Flood level used 6.2 ft MLLW. Check the National Weather Service w
+ ater level forecast for Mayport before you go: https://water.noaa.gov/ga
+ uges/mypf1 . Map flooding with the Sea Level Rise app for Catch the King
+ : https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-MAYP-20271117@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271117T094000
+DTEND;TZID=America/New_York:20271117T114000
+SUMMARY:Amplified tide near Mayport (34% chance of flooding)
+DESCRIPTION:Predicted high tide 5.70 ft MLLW at 10:40 AM at NOAA gauge Ma
+ yport (8720218). Water there has been running about 0.37 ft above predic
+ tions. Flood level used 6.2 ft MLLW. Check the National Weather Service 
+ water level forecast for Mayport before you go: https://water.noaa.gov/g
+ auges/mypf1 . Map flooding with the Sea Level Rise app for Catch the Kin
+ g: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-MAYP-20271127@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271127T064400
+DTEND;TZID=America/New_York:20271127T084400
+SUMMARY:Amplified tide near Mayport (35% chance of flooding)
+DESCRIPTION:Predicted high tide 5.71 ft MLLW at 7:44 AM at NOAA gauge May
+ port (8720218). Water there has been running about 0.37 ft above predict
+ ions. Flood level used 6.2 ft MLLW. Check the National Weather Service w
+ ater level forecast for Mayport before you go: https://water.noaa.gov/ga
+ uges/mypf1 . Map flooding with the Sea Level Rise app for Catch the King
+ : https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-MAYP-20271214@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271214T074600
+DTEND;TZID=America/New_York:20271214T094600
+SUMMARY:Highest tides of the month near Mayport (24% chance of flooding)
+DESCRIPTION:Predicted high tide 5.57 ft MLLW at 8:46 AM at NOAA gauge May
+ port (8720218). Water there has been running about 0.37 ft above predict
+ ions. Flood level used 6.2 ft MLLW. Check the National Weather Service w
+ ater level forecast for Mayport before you go: https://water.noaa.gov/ga
+ uges/mypf1 . Map flooding with the Sea Level Rise app for Catch the King
+ : https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-MAYP-20271215@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271215T083600
+DTEND;TZID=America/New_York:20271215T103600
+SUMMARY:Highest tides of the month near Mayport (25% chance of flooding)
+DESCRIPTION:Predicted high tide 5.59 ft MLLW at 9:36 AM at NOAA gauge May
+ port (8720218). Water there has been running about 0.37 ft above predict
+ ions. Flood level used 6.2 ft MLLW. Check the National Weather Service w
+ ater level forecast for Mayport before you go: https://water.noaa.gov/ga
+ uges/mypf1 . Map flooding with the Sea Level Rise app for Catch the King
+ : https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-MAYP-20271216@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271216T092700
+DTEND;TZID=America/New_York:20271216T112700
+SUMMARY:Highest tides of the month near Mayport (20% chance of flooding)
+DESCRIPTION:Predicted high tide 5.51 ft MLLW at 10:27 AM at NOAA gauge Ma
+ yport (8720218). Water there has been running about 0.37 ft above predic
+ tions. Flood level used 6.2 ft MLLW. Check the National Weather Service 
+ water level forecast for Mayport before you go: https://water.noaa.gov/g
+ auges/mypf1 . Map flooding with the Sea Level Rise app for Catch the Kin
+ g: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

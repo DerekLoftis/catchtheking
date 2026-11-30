@@ -1,0 +1,1026 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//VIMS CCRM//Florida Tidal Flooding Calendar 2027//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:2027 high tides (FL) - Panama City
+X-WR-TIMEZONE:America/Chicago
+REFRESH-INTERVAL;VALUE=DURATION:P7D
+BEGIN:VTIMEZONE
+TZID:America/Chicago
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0600
+TZOFFSETTO:-0500
+TZNAME:CDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0600
+TZNAME:CST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:ctk2027-fl-PNCY-20270119@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/Chicago:20270119T174700
+DTEND;TZID=America/Chicago:20270119T194700
+SUMMARY:Highest tides of the month near Panama City (6% chance of flooding)
+DESCRIPTION:Predicted high tide 1.42 ft MLLW at 6:47 PM at NOAA gauge Pan
+ ama City (8729108). Water there has been running about 0.40 ft above pre
+ dictions. Flood level used 2.3 ft MLLW. Check the National Weather Servi
+ ce water level forecast for Panama City before you go: https://water.noa
+ a.gov/gauges/pacf1 . Map flooding with the Sea Level Rise app for Catch 
+ the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-PNCY-20270120@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/Chicago:20270120T185200
+DTEND;TZID=America/Chicago:20270120T205200
+SUMMARY:Highest tides of the month near Panama City (8% chance of flooding)
+DESCRIPTION:Predicted high tide 1.48 ft MLLW at 7:52 PM at NOAA gauge Pan
+ ama City (8729108). Water there has been running about 0.40 ft above pre
+ dictions. Flood level used 2.3 ft MLLW. Check the National Weather Servi
+ ce water level forecast for Panama City before you go: https://water.noa
+ a.gov/gauges/pacf1 . Map flooding with the Sea Level Rise app for Catch 
+ the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-PNCY-20270121@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/Chicago:20270121T195600
+DTEND;TZID=America/Chicago:20270121T215600
+SUMMARY:Highest tides of the month near Panama City (7% chance of flooding)
+DESCRIPTION:Predicted high tide 1.46 ft MLLW at 8:56 PM at NOAA gauge Pan
+ ama City (8729108). Water there has been running about 0.40 ft above pre
+ dictions. Flood level used 2.3 ft MLLW. Check the National Weather Servi
+ ce water level forecast for Panama City before you go: https://water.noa
+ a.gov/gauges/pacf1 . Map flooding with the Sea Level Rise app for Catch 
+ the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-PNCY-20270216@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/Chicago:20270216T163800
+DTEND;TZID=America/Chicago:20270216T183800
+SUMMARY:Highest tides of the month near Panama City (5% chance of flooding)
+DESCRIPTION:Predicted high tide 1.33 ft MLLW at 5:38 PM at NOAA gauge Pan
+ ama City (8729108). Water there has been running about 0.40 ft above pre
+ dictions. Flood level used 2.3 ft MLLW. Check the National Weather Servi
+ ce water level forecast for Panama City before you go: https://water.noa
+ a.gov/gauges/pacf1 . Map flooding with the Sea Level Rise app for Catch 
+ the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-PNCY-20270217@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/Chicago:20270217T175700
+DTEND;TZID=America/Chicago:20270217T195700
+SUMMARY:Highest tides of the month near Panama City (6% chance of flooding)
+DESCRIPTION:Predicted high tide 1.38 ft MLLW at 6:57 PM at NOAA gauge Pan
+ ama City (8729108). Water there has been running about 0.40 ft above pre
+ dictions. Flood level used 2.3 ft MLLW. Check the National Weather Servi
+ ce water level forecast for Panama City before you go: https://water.noa
+ a.gov/gauges/pacf1 . Map flooding with the Sea Level Rise app for Catch 
+ the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-PNCY-20270218@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/Chicago:20270218T190700
+DTEND;TZID=America/Chicago:20270218T210700
+SUMMARY:Highest tides of the month near Panama City (5% chance of flooding)
+DESCRIPTION:Predicted high tide 1.34 ft MLLW at 8:07 PM at NOAA gauge Pan
+ ama City (8729108). Water there has been running about 0.40 ft above pre
+ dictions. Flood level used 2.3 ft MLLW. Check the National Weather Servi
+ ce water level forecast for Panama City before you go: https://water.noa
+ a.gov/gauges/pacf1 . Map flooding with the Sea Level Rise app for Catch 
+ the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-PNCY-20270315@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/Chicago:20270315T142400
+DTEND;TZID=America/Chicago:20270315T162400
+SUMMARY:Highest tides of the month near Panama City (6% chance of flooding)
+DESCRIPTION:Predicted high tide 1.39 ft MLLW at 3:24 PM at NOAA gauge Pan
+ ama City (8729108). Water there has been running about 0.40 ft above pre
+ dictions. Flood level used 2.3 ft MLLW. Check the National Weather Servi
+ ce water level forecast for Panama City before you go: https://water.noa
+ a.gov/gauges/pacf1 . Map flooding with the Sea Level Rise app for Catch 
+ the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-PNCY-20270316@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/Chicago:20270316T154900
+DTEND;TZID=America/Chicago:20270316T174900
+SUMMARY:Highest tides of the month near Panama City (6% chance of flooding)
+DESCRIPTION:Predicted high tide 1.39 ft MLLW at 4:49 PM at NOAA gauge Pan
+ ama City (8729108). Water there has been running about 0.40 ft above pre
+ dictions. Flood level used 2.3 ft MLLW. Check the National Weather Servi
+ ce water level forecast for Panama City before you go: https://water.noa
+ a.gov/gauges/pacf1 . Map flooding with the Sea Level Rise app for Catch 
+ the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-PNCY-20270317@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/Chicago:20270317T173600
+DTEND;TZID=America/Chicago:20270317T193600
+SUMMARY:Highest tides of the month near Panama City (5% chance of flooding)
+DESCRIPTION:Predicted high tide 1.36 ft MLLW at 6:36 PM at NOAA gauge Pan
+ ama City (8729108). Water there has been running about 0.40 ft above pre
+ dictions. Flood level used 2.3 ft MLLW. Check the National Weather Servi
+ ce water level forecast for Panama City before you go: https://water.noa
+ a.gov/gauges/pacf1 . Map flooding with the Sea Level Rise app for Catch 
+ the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-PNCY-20270410@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/Chicago:20270410T110900
+DTEND;TZID=America/Chicago:20270410T130900
+SUMMARY:Highest tides of the month near Panama City (12% chance of floodi
+ ng)
+DESCRIPTION:Predicted high tide 1.57 ft MLLW at 12:09 PM at NOAA gauge Pa
+ nama City (8729108). Water there has been running about 0.40 ft above pr
+ edictions. Flood level used 2.3 ft MLLW. Check the National Weather Serv
+ ice water level forecast for Panama City before you go: https://water.no
+ aa.gov/gauges/pacf1 . Map flooding with the Sea Level Rise app for Catch
+  the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-PNCY-20270411@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/Chicago:20270411T120400
+DTEND;TZID=America/Chicago:20270411T140400
+SUMMARY:Highest tides of the month near Panama City (16% chance of floodi
+ ng)
+DESCRIPTION:Predicted high tide 1.63 ft MLLW at 1:04 PM at NOAA gauge Pan
+ ama City (8729108). Water there has been running about 0.40 ft above pre
+ dictions. Flood level used 2.3 ft MLLW. Check the National Weather Servi
+ ce water level forecast for Panama City before you go: https://water.noa
+ a.gov/gauges/pacf1 . Map flooding with the Sea Level Rise app for Catch 
+ the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-PNCY-20270412@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/Chicago:20270412T130100
+DTEND;TZID=America/Chicago:20270412T150100
+SUMMARY:Highest tides of the month near Panama City (16% chance of floodi
+ ng)
+DESCRIPTION:Predicted high tide 1.63 ft MLLW at 2:01 PM at NOAA gauge Pan
+ ama City (8729108). Water there has been running about 0.40 ft above pre
+ dictions. Flood level used 2.3 ft MLLW. Check the National Weather Servi
+ ce water level forecast for Panama City before you go: https://water.noa
+ a.gov/gauges/pacf1 . Map flooding with the Sea Level Rise app for Catch 
+ the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-PNCY-20270508@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/Chicago:20270508T100500
+DTEND;TZID=America/Chicago:20270508T120500
+SUMMARY:Amplified tide near Panama City (34% chance of flooding)
+DESCRIPTION:Predicted high tide 1.83 ft MLLW at 11:05 AM at NOAA gauge Pa
+ nama City (8729108). Water there has been running about 0.40 ft above pr
+ edictions. Flood level used 2.3 ft MLLW. Check the National Weather Serv
+ ice water level forecast for Panama City before you go: https://water.no
+ aa.gov/gauges/pacf1 . Map flooding with the Sea Level Rise app for Catch
+  the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-PNCY-20270509@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/Chicago:20270509T110200
+DTEND;TZID=America/Chicago:20270509T130200
+SUMMARY:Amplified tide near Panama City (38% chance of flooding)
+DESCRIPTION:Predicted high tide 1.87 ft MLLW at 12:02 PM at NOAA gauge Pa
+ nama City (8729108). Water there has been running about 0.40 ft above pr
+ edictions. Flood level used 2.3 ft MLLW. Check the National Weather Serv
+ ice water level forecast for Panama City before you go: https://water.no
+ aa.gov/gauges/pacf1 . Map flooding with the Sea Level Rise app for Catch
+  the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-PNCY-20270510@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/Chicago:20270510T115800
+DTEND;TZID=America/Chicago:20270510T135800
+SUMMARY:Amplified tide near Panama City (34% chance of flooding)
+DESCRIPTION:Predicted high tide 1.83 ft MLLW at 12:58 PM at NOAA gauge Pa
+ nama City (8729108). Water there has been running about 0.40 ft above pr
+ edictions. Flood level used 2.3 ft MLLW. Check the National Weather Serv
+ ice water level forecast for Panama City before you go: https://water.no
+ aa.gov/gauges/pacf1 . Map flooding with the Sea Level Rise app for Catch
+  the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-PNCY-20270604@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/Chicago:20270604T081400
+DTEND;TZID=America/Chicago:20270604T101400
+SUMMARY:Amplified tide near Panama City (44% chance of flooding)
+DESCRIPTION:Predicted high tide 1.91 ft MLLW at 9:14 AM at NOAA gauge Pan
+ ama City (8729108). Water there has been running about 0.40 ft above pre
+ dictions. Flood level used 2.3 ft MLLW. Check the National Weather Servi
+ ce water level forecast for Panama City before you go: https://water.noa
+ a.gov/gauges/pacf1 . Map flooding with the Sea Level Rise app for Catch 
+ the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-PNCY-20270605@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/Chicago:20270605T091200
+DTEND;TZID=America/Chicago:20270605T111200
+SUMMARY:King tide near Panama City (55% chance of flooding)
+DESCRIPTION:Predicted high tide 1.98 ft MLLW at 10:12 AM at NOAA gauge Pa
+ nama City (8729108). Water there has been running about 0.40 ft above pr
+ edictions. Flood level used 2.3 ft MLLW. Check the National Weather Serv
+ ice water level forecast for Panama City before you go: https://water.no
+ aa.gov/gauges/pacf1 . Map flooding with the Sea Level Rise app for Catch
+  the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-PNCY-20270606@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/Chicago:20270606T101300
+DTEND;TZID=America/Chicago:20270606T121300
+SUMMARY:King tide near Panama City (57% chance of flooding)
+DESCRIPTION:Predicted high tide 2.00 ft MLLW at 11:13 AM at NOAA gauge Pa
+ nama City (8729108). Water there has been running about 0.40 ft above pr
+ edictions. Flood level used 2.3 ft MLLW. Check the National Weather Serv
+ ice water level forecast for Panama City before you go: https://water.no
+ aa.gov/gauges/pacf1 . Map flooding with the Sea Level Rise app for Catch
+  the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-PNCY-20270607@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/Chicago:20270607T111200
+DTEND;TZID=America/Chicago:20270607T131200
+SUMMARY:Amplified tide near Panama City (48% chance of flooding)
+DESCRIPTION:Predicted high tide 1.93 ft MLLW at 12:12 PM at NOAA gauge Pa
+ nama City (8729108). Water there has been running about 0.40 ft above pr
+ edictions. Flood level used 2.3 ft MLLW. Check the National Weather Serv
+ ice water level forecast for Panama City before you go: https://water.no
+ aa.gov/gauges/pacf1 . Map flooding with the Sea Level Rise app for Catch
+  the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-PNCY-20270701@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/Chicago:20270701T062500
+DTEND;TZID=America/Chicago:20270701T082500
+SUMMARY:Amplified tide near Panama City (34% chance of flooding)
+DESCRIPTION:Predicted high tide 1.83 ft MLLW at 7:25 AM at NOAA gauge Pan
+ ama City (8729108). Water there has been running about 0.40 ft above pre
+ dictions. Flood level used 2.3 ft MLLW. Check the National Weather Servi
+ ce water level forecast for Panama City before you go: https://water.noa
+ a.gov/gauges/pacf1 . Map flooding with the Sea Level Rise app for Catch 
+ the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-PNCY-20270702@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/Chicago:20270702T072300
+DTEND;TZID=America/Chicago:20270702T092300
+SUMMARY:King tide near Panama City (52% chance of flooding)
+DESCRIPTION:Predicted high tide 1.97 ft MLLW at 8:23 AM at NOAA gauge Pan
+ ama City (8729108). Water there has been running about 0.40 ft above pre
+ dictions. Flood level used 2.3 ft MLLW. Check the National Weather Servi
+ ce water level forecast for Panama City before you go: https://water.noa
+ a.gov/gauges/pacf1 . Map flooding with the Sea Level Rise app for Catch 
+ the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-PNCY-20270703@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/Chicago:20270703T082500
+DTEND;TZID=America/Chicago:20270703T102500
+SUMMARY:King tide near Panama City (64% chance of flooding)
+DESCRIPTION:Predicted high tide 2.05 ft MLLW at 9:25 AM at NOAA gauge Pan
+ ama City (8729108). Water there has been running about 0.40 ft above pre
+ dictions. Flood level used 2.3 ft MLLW. Check the National Weather Servi
+ ce water level forecast for Panama City before you go: https://water.noa
+ a.gov/gauges/pacf1 . Map flooding with the Sea Level Rise app for Catch 
+ the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-PNCY-20270704@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/Chicago:20270704T093000
+DTEND;TZID=America/Chicago:20270704T113000
+SUMMARY:King tide near Panama City (65% chance of flooding)
+DESCRIPTION:Predicted high tide 2.06 ft MLLW at 10:30 AM at NOAA gauge Pa
+ nama City (8729108). Water there has been running about 0.40 ft above pr
+ edictions. Flood level used 2.3 ft MLLW. Check the National Weather Serv
+ ice water level forecast for Panama City before you go: https://water.no
+ aa.gov/gauges/pacf1 . Map flooding with the Sea Level Rise app for Catch
+  the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-PNCY-20270705@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/Chicago:20270705T103300
+DTEND;TZID=America/Chicago:20270705T123300
+SUMMARY:King tide near Panama City (55% chance of flooding)
+DESCRIPTION:Predicted high tide 1.98 ft MLLW at 11:33 AM at NOAA gauge Pa
+ nama City (8729108). Water there has been running about 0.40 ft above pr
+ edictions. Flood level used 2.3 ft MLLW. Check the National Weather Serv
+ ice water level forecast for Panama City before you go: https://water.no
+ aa.gov/gauges/pacf1 . Map flooding with the Sea Level Rise app for Catch
+  the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-PNCY-20270706@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/Chicago:20270706T113200
+DTEND;TZID=America/Chicago:20270706T133200
+SUMMARY:Amplified tide near Panama City (32% chance of flooding)
+DESCRIPTION:Predicted high tide 1.80 ft MLLW at 12:32 PM at NOAA gauge Pa
+ nama City (8729108). Water there has been running about 0.40 ft above pr
+ edictions. Flood level used 2.3 ft MLLW. Check the National Weather Serv
+ ice water level forecast for Panama City before you go: https://water.no
+ aa.gov/gauges/pacf1 . Map flooding with the Sea Level Rise app for Catch
+  the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-PNCY-20270729@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/Chicago:20270729T050900
+DTEND;TZID=America/Chicago:20270729T070900
+SUMMARY:Amplified tide near Panama City (38% chance of flooding)
+DESCRIPTION:Predicted high tide 1.86 ft MLLW at 6:09 AM at NOAA gauge Pan
+ ama City (8729108). Water there has been running about 0.40 ft above pre
+ dictions. Flood level used 2.3 ft MLLW. Check the National Weather Servi
+ ce water level forecast for Panama City before you go: https://water.noa
+ a.gov/gauges/pacf1 . Map flooding with the Sea Level Rise app for Catch 
+ the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-PNCY-20270730@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/Chicago:20270730T062400
+DTEND;TZID=America/Chicago:20270730T082400
+SUMMARY:King tide near Panama City (57% chance of flooding)
+DESCRIPTION:Predicted high tide 2.00 ft MLLW at 7:24 AM at NOAA gauge Pan
+ ama City (8729108). Water there has been running about 0.40 ft above pre
+ dictions. Flood level used 2.3 ft MLLW. Check the National Weather Servi
+ ce water level forecast for Panama City before you go: https://water.noa
+ a.gov/gauges/pacf1 . Map flooding with the Sea Level Rise app for Catch 
+ the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-PNCY-20270731@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/Chicago:20270731T073500
+DTEND;TZID=America/Chicago:20270731T093500
+SUMMARY:King tide near Panama City (68% chance of flooding)
+DESCRIPTION:Predicted high tide 2.08 ft MLLW at 8:35 AM at NOAA gauge Pan
+ ama City (8729108). Water there has been running about 0.40 ft above pre
+ dictions. Flood level used 2.3 ft MLLW. Check the National Weather Servi
+ ce water level forecast for Panama City before you go: https://water.noa
+ a.gov/gauges/pacf1 . Map flooding with the Sea Level Rise app for Catch 
+ the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-PNCY-20270801@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/Chicago:20270801T084300
+DTEND;TZID=America/Chicago:20270801T104300
+SUMMARY:King tide near Panama City (69% chance of flooding)
+DESCRIPTION:Predicted high tide 2.09 ft MLLW at 9:43 AM at NOAA gauge Pan
+ ama City (8729108). Water there has been running about 0.40 ft above pre
+ dictions. Flood level used 2.3 ft MLLW. Check the National Weather Servi
+ ce water level forecast for Panama City before you go: https://water.noa
+ a.gov/gauges/pacf1 . Map flooding with the Sea Level Rise app for Catch 
+ the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-PNCY-20270802@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/Chicago:20270802T095000
+DTEND;TZID=America/Chicago:20270802T115000
+SUMMARY:King tide near Panama City (57% chance of flooding)
+DESCRIPTION:Predicted high tide 2.00 ft MLLW at 10:50 AM at NOAA gauge Pa
+ nama City (8729108). Water there has been running about 0.40 ft above pr
+ edictions. Flood level used 2.3 ft MLLW. Check the National Weather Serv
+ ice water level forecast for Panama City before you go: https://water.no
+ aa.gov/gauges/pacf1 . Map flooding with the Sea Level Rise app for Catch
+  the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-PNCY-20270803@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/Chicago:20270803T105600
+DTEND;TZID=America/Chicago:20270803T125600
+SUMMARY:Amplified tide near Panama City (33% chance of flooding)
+DESCRIPTION:Predicted high tide 1.82 ft MLLW at 11:56 AM at NOAA gauge Pa
+ nama City (8729108). Water there has been running about 0.40 ft above pr
+ edictions. Flood level used 2.3 ft MLLW. Check the National Weather Serv
+ ice water level forecast for Panama City before you go: https://water.no
+ aa.gov/gauges/pacf1 . Map flooding with the Sea Level Rise app for Catch
+  the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-PNCY-20270825@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/Chicago:20270825T021100
+DTEND;TZID=America/Chicago:20270825T041100
+SUMMARY:Amplified tide near Panama City (36% chance of flooding)
+DESCRIPTION:Predicted high tide 1.85 ft MLLW at 3:11 AM at NOAA gauge Pan
+ ama City (8729108). Water there has been running about 0.40 ft above pre
+ dictions. Flood level used 2.3 ft MLLW. Check the National Weather Servi
+ ce water level forecast for Panama City before you go: https://water.noa
+ a.gov/gauges/pacf1 . Map flooding with the Sea Level Rise app for Catch 
+ the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-PNCY-20270826@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/Chicago:20270826T032200
+DTEND;TZID=America/Chicago:20270826T052200
+SUMMARY:Amplified tide near Panama City (49% chance of flooding)
+DESCRIPTION:Predicted high tide 1.94 ft MLLW at 4:22 AM at NOAA gauge Pan
+ ama City (8729108). Water there has been running about 0.40 ft above pre
+ dictions. Flood level used 2.3 ft MLLW. Check the National Weather Servi
+ ce water level forecast for Panama City before you go: https://water.noa
+ a.gov/gauges/pacf1 . Map flooding with the Sea Level Rise app for Catch 
+ the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-PNCY-20270827@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/Chicago:20270827T045700
+DTEND;TZID=America/Chicago:20270827T065700
+SUMMARY:King tide near Panama City (59% chance of flooding)
+DESCRIPTION:Predicted high tide 2.02 ft MLLW at 5:57 AM at NOAA gauge Pan
+ ama City (8729108). Water there has been running about 0.40 ft above pre
+ dictions. Flood level used 2.3 ft MLLW. Check the National Weather Servi
+ ce water level forecast for Panama City before you go: https://water.noa
+ a.gov/gauges/pacf1 . Map flooding with the Sea Level Rise app for Catch 
+ the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-PNCY-20270828@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/Chicago:20270828T062900
+DTEND;TZID=America/Chicago:20270828T082900
+SUMMARY:King tide near Panama City (65% chance of flooding)
+DESCRIPTION:Predicted high tide 2.06 ft MLLW at 7:29 AM at NOAA gauge Pan
+ ama City (8729108). Water there has been running about 0.40 ft above pre
+ dictions. Flood level used 2.3 ft MLLW. Check the National Weather Servi
+ ce water level forecast for Panama City before you go: https://water.noa
+ a.gov/gauges/pacf1 . Map flooding with the Sea Level Rise app for Catch 
+ the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-PNCY-20270829@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/Chicago:20270829T074500
+DTEND;TZID=America/Chicago:20270829T094500
+SUMMARY:King tide near Panama City (63% chance of flooding)
+DESCRIPTION:Predicted high tide 2.04 ft MLLW at 8:45 AM at NOAA gauge Pan
+ ama City (8729108). Water there has been running about 0.40 ft above pre
+ dictions. Flood level used 2.3 ft MLLW. Check the National Weather Servi
+ ce water level forecast for Panama City before you go: https://water.noa
+ a.gov/gauges/pacf1 . Map flooding with the Sea Level Rise app for Catch 
+ the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-PNCY-20270830@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/Chicago:20270830T085800
+DTEND;TZID=America/Chicago:20270830T105800
+SUMMARY:Amplified tide near Panama City (49% chance of flooding)
+DESCRIPTION:Predicted high tide 1.94 ft MLLW at 9:58 AM at NOAA gauge Pan
+ ama City (8729108). Water there has been running about 0.40 ft above pre
+ dictions. Flood level used 2.3 ft MLLW. Check the National Weather Servi
+ ce water level forecast for Panama City before you go: https://water.noa
+ a.gov/gauges/pacf1 . Map flooding with the Sea Level Rise app for Catch 
+ the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-PNCY-20270906@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/Chicago:20270906T001800
+DTEND;TZID=America/Chicago:20270906T021800
+SUMMARY:Amplified tide near Panama City (36% chance of flooding)
+DESCRIPTION:Predicted high tide 1.85 ft MLLW at 1:18 AM at NOAA gauge Pan
+ ama City (8729108). Water there has been running about 0.40 ft above pre
+ dictions. Flood level used 2.3 ft MLLW. Check the National Weather Servi
+ ce water level forecast for Panama City before you go: https://water.noa
+ a.gov/gauges/pacf1 . Map flooding with the Sea Level Rise app for Catch 
+ the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-PNCY-20270907@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/Chicago:20270907T010700
+DTEND;TZID=America/Chicago:20270907T030700
+SUMMARY:Amplified tide near Panama City (40% chance of flooding)
+DESCRIPTION:Predicted high tide 1.87 ft MLLW at 2:07 AM at NOAA gauge Pan
+ ama City (8729108). Water there has been running about 0.40 ft above pre
+ dictions. Flood level used 2.3 ft MLLW. Check the National Weather Servi
+ ce water level forecast for Panama City before you go: https://water.noa
+ a.gov/gauges/pacf1 . Map flooding with the Sea Level Rise app for Catch 
+ the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-PNCY-20270908@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/Chicago:20270908T020400
+DTEND;TZID=America/Chicago:20270908T040400
+SUMMARY:Amplified tide near Panama City (36% chance of flooding)
+DESCRIPTION:Predicted high tide 1.85 ft MLLW at 3:04 AM at NOAA gauge Pan
+ ama City (8729108). Water there has been running about 0.40 ft above pre
+ dictions. Flood level used 2.3 ft MLLW. Check the National Weather Servi
+ ce water level forecast for Panama City before you go: https://water.noa
+ a.gov/gauges/pacf1 . Map flooding with the Sea Level Rise app for Catch 
+ the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-PNCY-20270920@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/Chicago:20270919T230300
+DTEND;TZID=America/Chicago:20270920T010300
+SUMMARY:Amplified tide near Panama City (33% chance of flooding)
+DESCRIPTION:Predicted high tide 1.82 ft MLLW at 12:03 AM at NOAA gauge Pa
+ nama City (8729108). Water there has been running about 0.40 ft above pr
+ edictions. Flood level used 2.3 ft MLLW. Check the National Weather Serv
+ ice water level forecast for Panama City before you go: https://water.no
+ aa.gov/gauges/pacf1 . Map flooding with the Sea Level Rise app for Catch
+  the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-PNCY-20270921@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/Chicago:20270920T234800
+DTEND;TZID=America/Chicago:20270921T014800
+SUMMARY:Amplified tide near Panama City (47% chance of flooding)
+DESCRIPTION:Predicted high tide 1.93 ft MLLW at 12:48 AM at NOAA gauge Pa
+ nama City (8729108). Water there has been running about 0.40 ft above pr
+ edictions. Flood level used 2.3 ft MLLW. Check the National Weather Serv
+ ice water level forecast for Panama City before you go: https://water.no
+ aa.gov/gauges/pacf1 . Map flooding with the Sea Level Rise app for Catch
+  the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-PNCY-20270922@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/Chicago:20270922T004000
+DTEND;TZID=America/Chicago:20270922T024000
+SUMMARY:King tide near Panama City (57% chance of flooding)
+DESCRIPTION:Predicted high tide 2.00 ft MLLW at 1:40 AM at NOAA gauge Pan
+ ama City (8729108). Water there has been running about 0.40 ft above pre
+ dictions. Flood level used 2.3 ft MLLW. Check the National Weather Servi
+ ce water level forecast for Panama City before you go: https://water.noa
+ a.gov/gauges/pacf1 . Map flooding with the Sea Level Rise app for Catch 
+ the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-PNCY-20270923@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/Chicago:20270923T014100
+DTEND;TZID=America/Chicago:20270923T034100
+SUMMARY:King tide near Panama City (61% chance of flooding)
+DESCRIPTION:Predicted high tide 2.03 ft MLLW at 2:41 AM at NOAA gauge Pan
+ ama City (8729108). Water there has been running about 0.40 ft above pre
+ dictions. Flood level used 2.3 ft MLLW. Check the National Weather Servi
+ ce water level forecast for Panama City before you go: https://water.noa
+ a.gov/gauges/pacf1 . Map flooding with the Sea Level Rise app for Catch 
+ the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-PNCY-20270924@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/Chicago:20270924T025500
+DTEND;TZID=America/Chicago:20270924T045500
+SUMMARY:King tide near Panama City (59% chance of flooding)
+DESCRIPTION:Predicted high tide 2.01 ft MLLW at 3:55 AM at NOAA gauge Pan
+ ama City (8729108). Water there has been running about 0.40 ft above pre
+ dictions. Flood level used 2.3 ft MLLW. Check the National Weather Servi
+ ce water level forecast for Panama City before you go: https://water.noa
+ a.gov/gauges/pacf1 . Map flooding with the Sea Level Rise app for Catch 
+ the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-PNCY-20270925@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/Chicago:20270925T044100
+DTEND;TZID=America/Chicago:20270925T064100
+SUMMARY:King tide near Panama City (51% chance of flooding)
+DESCRIPTION:Predicted high tide 1.95 ft MLLW at 5:41 AM at NOAA gauge Pan
+ ama City (8729108). Water there has been running about 0.40 ft above pre
+ dictions. Flood level used 2.3 ft MLLW. Check the National Weather Servi
+ ce water level forecast for Panama City before you go: https://water.noa
+ a.gov/gauges/pacf1 . Map flooding with the Sea Level Rise app for Catch 
+ the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-PNCY-20270926@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/Chicago:20270926T063000
+DTEND;TZID=America/Chicago:20270926T083000
+SUMMARY:Amplified tide near Panama City (37% chance of flooding)
+DESCRIPTION:Predicted high tide 1.86 ft MLLW at 7:30 AM at NOAA gauge Pan
+ ama City (8729108). Water there has been running about 0.40 ft above pre
+ dictions. Flood level used 2.3 ft MLLW. Check the National Weather Servi
+ ce water level forecast for Panama City before you go: https://water.noa
+ a.gov/gauges/pacf1 . Map flooding with the Sea Level Rise app for Catch 
+ the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-PNCY-20271001@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/Chicago:20271001T211800
+DTEND;TZID=America/Chicago:20271001T231800
+SUMMARY:Amplified tide near Panama City (33% chance of flooding)
+DESCRIPTION:Predicted high tide 1.82 ft MLLW at 10:18 PM at NOAA gauge Pa
+ nama City (8729108). Water there has been running about 0.40 ft above pr
+ edictions. Flood level used 2.3 ft MLLW. Check the National Weather Serv
+ ice water level forecast for Panama City before you go: https://water.no
+ aa.gov/gauges/pacf1 . Map flooding with the Sea Level Rise app for Catch
+  the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-PNCY-20271002@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/Chicago:20271002T215900
+DTEND;TZID=America/Chicago:20271002T235900
+SUMMARY:Amplified tide near Panama City (49% chance of flooding)
+DESCRIPTION:Predicted high tide 1.94 ft MLLW at 10:59 PM at NOAA gauge Pa
+ nama City (8729108). Water there has been running about 0.40 ft above pr
+ edictions. Flood level used 2.3 ft MLLW. Check the National Weather Serv
+ ice water level forecast for Panama City before you go: https://water.no
+ aa.gov/gauges/pacf1 . Map flooding with the Sea Level Rise app for Catch
+  the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-PNCY-20271003@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/Chicago:20271003T224500
+DTEND;TZID=America/Chicago:20271004T004500
+SUMMARY:King tide near Panama City (55% chance of flooding)
+DESCRIPTION:Predicted high tide 1.99 ft MLLW at 11:45 PM at NOAA gauge Pa
+ nama City (8729108). Water there has been running about 0.40 ft above pr
+ edictions. Flood level used 2.3 ft MLLW. Check the National Weather Serv
+ ice water level forecast for Panama City before you go: https://water.no
+ aa.gov/gauges/pacf1 . Map flooding with the Sea Level Rise app for Catch
+  the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-PNCY-20271005@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/Chicago:20271004T233400
+DTEND;TZID=America/Chicago:20271005T013400
+SUMMARY:King tide near Panama City (53% chance of flooding)
+DESCRIPTION:Predicted high tide 1.97 ft MLLW at 12:34 AM at NOAA gauge Pa
+ nama City (8729108). Water there has been running about 0.40 ft above pr
+ edictions. Flood level used 2.3 ft MLLW. Check the National Weather Serv
+ ice water level forecast for Panama City before you go: https://water.no
+ aa.gov/gauges/pacf1 . Map flooding with the Sea Level Rise app for Catch
+  the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-PNCY-20271006@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/Chicago:20271006T002600
+DTEND;TZID=America/Chicago:20271006T022600
+SUMMARY:Amplified tide near Panama City (45% chance of flooding)
+DESCRIPTION:Predicted high tide 1.91 ft MLLW at 1:26 AM at NOAA gauge Pan
+ ama City (8729108). Water there has been running about 0.40 ft above pre
+ dictions. Flood level used 2.3 ft MLLW. Check the National Weather Servi
+ ce water level forecast for Panama City before you go: https://water.noa
+ a.gov/gauges/pacf1 . Map flooding with the Sea Level Rise app for Catch 
+ the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-PNCY-20271007@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/Chicago:20271007T011900
+DTEND;TZID=America/Chicago:20271007T031900
+SUMMARY:Amplified tide near Panama City (34% chance of flooding)
+DESCRIPTION:Predicted high tide 1.82 ft MLLW at 2:19 AM at NOAA gauge Pan
+ ama City (8729108). Water there has been running about 0.40 ft above pre
+ dictions. Flood level used 2.3 ft MLLW. Check the National Weather Servi
+ ce water level forecast for Panama City before you go: https://water.noa
+ a.gov/gauges/pacf1 . Map flooding with the Sea Level Rise app for Catch 
+ the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-PNCY-20271016@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/Chicago:20271016T210300
+DTEND;TZID=America/Chicago:20271016T230300
+SUMMARY:Amplified tide near Panama City (34% chance of flooding)
+DESCRIPTION:Predicted high tide 1.83 ft MLLW at 10:03 PM at NOAA gauge Pa
+ nama City (8729108). Water there has been running about 0.40 ft above pr
+ edictions. Flood level used 2.3 ft MLLW. Check the National Weather Serv
+ ice water level forecast for Panama City before you go: https://water.no
+ aa.gov/gauges/pacf1 . Map flooding with the Sea Level Rise app for Catch
+  the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-PNCY-20271017@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/Chicago:20271017T214400
+DTEND;TZID=America/Chicago:20271017T234400
+SUMMARY:Amplified tide near Panama City (49% chance of flooding)
+DESCRIPTION:Predicted high tide 1.94 ft MLLW at 10:44 PM at NOAA gauge Pa
+ nama City (8729108). Water there has been running about 0.40 ft above pr
+ edictions. Flood level used 2.3 ft MLLW. Check the National Weather Serv
+ ice water level forecast for Panama City before you go: https://water.no
+ aa.gov/gauges/pacf1 . Map flooding with the Sea Level Rise app for Catch
+  the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-PNCY-20271018@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/Chicago:20271018T223300
+DTEND;TZID=America/Chicago:20271019T003300
+SUMMARY:King tide near Panama City (58% chance of flooding)
+DESCRIPTION:Predicted high tide 2.01 ft MLLW at 11:33 PM at NOAA gauge Pa
+ nama City (8729108). Water there has been running about 0.40 ft above pr
+ edictions. Flood level used 2.3 ft MLLW. Check the National Weather Serv
+ ice water level forecast for Panama City before you go: https://water.no
+ aa.gov/gauges/pacf1 . Map flooding with the Sea Level Rise app for Catch
+  the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-PNCY-20271020@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/Chicago:20271019T232500
+DTEND;TZID=America/Chicago:20271020T012500
+SUMMARY:King tide near Panama City (63% chance of flooding)
+DESCRIPTION:Predicted high tide 2.04 ft MLLW at 12:25 AM at NOAA gauge Pa
+ nama City (8729108). Water there has been running about 0.40 ft above pr
+ edictions. Flood level used 2.3 ft MLLW. Check the National Weather Serv
+ ice water level forecast for Panama City before you go: https://water.no
+ aa.gov/gauges/pacf1 . Map flooding with the Sea Level Rise app for Catch
+  the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-PNCY-20271021@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/Chicago:20271021T002100
+DTEND;TZID=America/Chicago:20271021T022100
+SUMMARY:King tide near Panama City (61% chance of flooding)
+DESCRIPTION:Predicted high tide 2.03 ft MLLW at 1:21 AM at NOAA gauge Pan
+ ama City (8729108). Water there has been running about 0.40 ft above pre
+ dictions. Flood level used 2.3 ft MLLW. Check the National Weather Servi
+ ce water level forecast for Panama City before you go: https://water.noa
+ a.gov/gauges/pacf1 . Map flooding with the Sea Level Rise app for Catch 
+ the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-PNCY-20271022@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/Chicago:20271022T011800
+DTEND;TZID=America/Chicago:20271022T031800
+SUMMARY:Amplified tide near Panama City (49% chance of flooding)
+DESCRIPTION:Predicted high tide 1.94 ft MLLW at 2:18 AM at NOAA gauge Pan
+ ama City (8729108). Water there has been running about 0.40 ft above pre
+ dictions. Flood level used 2.3 ft MLLW. Check the National Weather Servi
+ ce water level forecast for Panama City before you go: https://water.noa
+ a.gov/gauges/pacf1 . Map flooding with the Sea Level Rise app for Catch 
+ the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-PNCY-20271029@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/Chicago:20271029T201200
+DTEND;TZID=America/Chicago:20271029T221200
+SUMMARY:Amplified tide near Panama City (37% chance of flooding)
+DESCRIPTION:Predicted high tide 1.85 ft MLLW at 9:12 PM at NOAA gauge Pan
+ ama City (8729108). Water there has been running about 0.40 ft above pre
+ dictions. Flood level used 2.3 ft MLLW. Check the National Weather Servi
+ ce water level forecast for Panama City before you go: https://water.noa
+ a.gov/gauges/pacf1 . Map flooding with the Sea Level Rise app for Catch 
+ the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-PNCY-20271030@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/Chicago:20271030T204800
+DTEND;TZID=America/Chicago:20271030T224800
+SUMMARY:Amplified tide near Panama City (48% chance of flooding)
+DESCRIPTION:Predicted high tide 1.93 ft MLLW at 9:48 PM at NOAA gauge Pan
+ ama City (8729108). Water there has been running about 0.40 ft above pre
+ dictions. Flood level used 2.3 ft MLLW. Check the National Weather Servi
+ ce water level forecast for Panama City before you go: https://water.noa
+ a.gov/gauges/pacf1 . Map flooding with the Sea Level Rise app for Catch 
+ the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-PNCY-20271031@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/Chicago:20271031T213200
+DTEND;TZID=America/Chicago:20271031T233200
+SUMMARY:Amplified tide near Panama City (49% chance of flooding)
+DESCRIPTION:Predicted high tide 1.94 ft MLLW at 10:32 PM at NOAA gauge Pa
+ nama City (8729108). Water there has been running about 0.40 ft above pr
+ edictions. Flood level used 2.3 ft MLLW. Check the National Weather Serv
+ ice water level forecast for Panama City before you go: https://water.no
+ aa.gov/gauges/pacf1 . Map flooding with the Sea Level Rise app for Catch
+  the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-PNCY-20271101@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/Chicago:20271101T221900
+DTEND;TZID=America/Chicago:20271102T001900
+SUMMARY:Amplified tide near Panama City (43% chance of flooding)
+DESCRIPTION:Predicted high tide 1.90 ft MLLW at 11:19 PM at NOAA gauge Pa
+ nama City (8729108). Water there has been running about 0.40 ft above pr
+ edictions. Flood level used 2.3 ft MLLW. Check the National Weather Serv
+ ice water level forecast for Panama City before you go: https://water.no
+ aa.gov/gauges/pacf1 . Map flooding with the Sea Level Rise app for Catch
+  the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-PNCY-20271103@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/Chicago:20271102T230800
+DTEND;TZID=America/Chicago:20271103T010800
+SUMMARY:Amplified tide near Panama City (34% chance of flooding)
+DESCRIPTION:Predicted high tide 1.83 ft MLLW at 12:08 AM at NOAA gauge Pa
+ nama City (8729108). Water there has been running about 0.40 ft above pr
+ edictions. Flood level used 2.3 ft MLLW. Check the National Weather Serv
+ ice water level forecast for Panama City before you go: https://water.no
+ aa.gov/gauges/pacf1 . Map flooding with the Sea Level Rise app for Catch
+  the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-PNCY-20271114@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/Chicago:20271114T194300
+DTEND;TZID=America/Chicago:20271114T214300
+SUMMARY:Amplified tide near Panama City (38% chance of flooding)
+DESCRIPTION:Predicted high tide 1.86 ft MLLW at 8:43 PM at NOAA gauge Pan
+ ama City (8729108). Water there has been running about 0.40 ft above pre
+ dictions. Flood level used 2.3 ft MLLW. Check the National Weather Servi
+ ce water level forecast for Panama City before you go: https://water.noa
+ a.gov/gauges/pacf1 . Map flooding with the Sea Level Rise app for Catch 
+ the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-PNCY-20271115@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/Chicago:20271115T203200
+DTEND;TZID=America/Chicago:20271115T223200
+SUMMARY:Amplified tide near Panama City (45% chance of flooding)
+DESCRIPTION:Predicted high tide 1.91 ft MLLW at 9:32 PM at NOAA gauge Pan
+ ama City (8729108). Water there has been running about 0.40 ft above pre
+ dictions. Flood level used 2.3 ft MLLW. Check the National Weather Servi
+ ce water level forecast for Panama City before you go: https://water.noa
+ a.gov/gauges/pacf1 . Map flooding with the Sea Level Rise app for Catch 
+ the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-PNCY-20271116@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/Chicago:20271116T212600
+DTEND;TZID=America/Chicago:20271116T232600
+SUMMARY:Amplified tide near Panama City (46% chance of flooding)
+DESCRIPTION:Predicted high tide 1.92 ft MLLW at 10:26 PM at NOAA gauge Pa
+ nama City (8729108). Water there has been running about 0.40 ft above pr
+ edictions. Flood level used 2.3 ft MLLW. Check the National Weather Serv
+ ice water level forecast for Panama City before you go: https://water.no
+ aa.gov/gauges/pacf1 . Map flooding with the Sea Level Rise app for Catch
+  the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-PNCY-20271117@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/Chicago:20271117T221900
+DTEND;TZID=America/Chicago:20271118T001900
+SUMMARY:Amplified tide near Panama City (39% chance of flooding)
+DESCRIPTION:Predicted high tide 1.87 ft MLLW at 11:19 PM at NOAA gauge Pa
+ nama City (8729108). Water there has been running about 0.40 ft above pr
+ edictions. Flood level used 2.3 ft MLLW. Check the National Weather Serv
+ ice water level forecast for Panama City before you go: https://water.no
+ aa.gov/gauges/pacf1 . Map flooding with the Sea Level Rise app for Catch
+  the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-PNCY-20271212@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/Chicago:20271212T185200
+DTEND;TZID=America/Chicago:20271212T205200
+SUMMARY:Highest tides of the month near Panama City (16% chance of floodi
+ ng)
+DESCRIPTION:Predicted high tide 1.63 ft MLLW at 7:52 PM at NOAA gauge Pan
+ ama City (8729108). Water there has been running about 0.40 ft above pre
+ dictions. Flood level used 2.3 ft MLLW. Check the National Weather Servi
+ ce water level forecast for Panama City before you go: https://water.noa
+ a.gov/gauges/pacf1 . Map flooding with the Sea Level Rise app for Catch 
+ the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-PNCY-20271213@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/Chicago:20271213T194400
+DTEND;TZID=America/Chicago:20271213T214400
+SUMMARY:Highest tides of the month near Panama City (21% chance of floodi
+ ng)
+DESCRIPTION:Predicted high tide 1.69 ft MLLW at 8:44 PM at NOAA gauge Pan
+ ama City (8729108). Water there has been running about 0.40 ft above pre
+ dictions. Flood level used 2.3 ft MLLW. Check the National Weather Servi
+ ce water level forecast for Panama City before you go: https://water.noa
+ a.gov/gauges/pacf1 . Map flooding with the Sea Level Rise app for Catch 
+ the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-PNCY-20271214@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/Chicago:20271214T203900
+DTEND;TZID=America/Chicago:20271214T223900
+SUMMARY:Highest tides of the month near Panama City (21% chance of floodi
+ ng)
+DESCRIPTION:Predicted high tide 1.69 ft MLLW at 9:39 PM at NOAA gauge Pan
+ ama City (8729108). Water there has been running about 0.40 ft above pre
+ dictions. Flood level used 2.3 ft MLLW. Check the National Weather Servi
+ ce water level forecast for Panama City before you go: https://water.noa
+ a.gov/gauges/pacf1 . Map flooding with the Sea Level Rise app for Catch 
+ the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,1204 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//VIMS CCRM//Florida Tidal Flooding Calendar 2027//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:2027 high tides (FL) - Apalachicola
+X-WR-TIMEZONE:America/New_York
+REFRESH-INTERVAL;VALUE=DURATION:P7D
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:ctk2027-fl-APAL-20270122@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270122T005600
+DTEND;TZID=America/New_York:20270122T025600
+SUMMARY:Highest tides of the month near Apalachicola (7% chance of floodi
+ ng)
+DESCRIPTION:Predicted high tide 1.46 ft MLLW at 1:56 AM at NOAA gauge Apa
+ lachicola (8728690). Water there has been running about 0.45 ft above pr
+ edictions. Flood level used 2.5 ft MLLW. Check the National Weather Serv
+ ice water level forecast for Apalachicola before you go: https://water.n
+ oaa.gov/gauges/apcf1 . Map flooding with the Sea Level Rise app for Catc
+ h the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-APAL-20270123@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270123T015900
+DTEND;TZID=America/New_York:20270123T035900
+SUMMARY:Highest tides of the month near Apalachicola (7% chance of floodi
+ ng)
+DESCRIPTION:Predicted high tide 1.48 ft MLLW at 2:59 AM at NOAA gauge Apa
+ lachicola (8728690). Water there has been running about 0.45 ft above pr
+ edictions. Flood level used 2.5 ft MLLW. Check the National Weather Serv
+ ice water level forecast for Apalachicola before you go: https://water.n
+ oaa.gov/gauges/apcf1 . Map flooding with the Sea Level Rise app for Catc
+ h the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-APAL-20270124@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270124T030100
+DTEND;TZID=America/New_York:20270124T050100
+SUMMARY:Highest tides of the month near Apalachicola (6% chance of floodi
+ ng)
+DESCRIPTION:Predicted high tide 1.42 ft MLLW at 4:01 AM at NOAA gauge Apa
+ lachicola (8728690). Water there has been running about 0.45 ft above pr
+ edictions. Flood level used 2.5 ft MLLW. Check the National Weather Serv
+ ice water level forecast for Apalachicola before you go: https://water.n
+ oaa.gov/gauges/apcf1 . Map flooding with the Sea Level Rise app for Catc
+ h the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-APAL-20270220@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270220T011400
+DTEND;TZID=America/New_York:20270220T031400
+SUMMARY:Highest tides of the month near Apalachicola (6% chance of floodi
+ ng)
+DESCRIPTION:Predicted high tide 1.44 ft MLLW at 2:14 AM at NOAA gauge Apa
+ lachicola (8728690). Water there has been running about 0.45 ft above pr
+ edictions. Flood level used 2.5 ft MLLW. Check the National Weather Serv
+ ice water level forecast for Apalachicola before you go: https://water.n
+ oaa.gov/gauges/apcf1 . Map flooding with the Sea Level Rise app for Catc
+ h the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-APAL-20270221@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270221T021800
+DTEND;TZID=America/New_York:20270221T041800
+SUMMARY:Highest tides of the month near Apalachicola (6% chance of floodi
+ ng)
+DESCRIPTION:Predicted high tide 1.44 ft MLLW at 3:18 AM at NOAA gauge Apa
+ lachicola (8728690). Water there has been running about 0.45 ft above pr
+ edictions. Flood level used 2.5 ft MLLW. Check the National Weather Serv
+ ice water level forecast for Apalachicola before you go: https://water.n
+ oaa.gov/gauges/apcf1 . Map flooding with the Sea Level Rise app for Catc
+ h the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-APAL-20270222@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270222T031900
+DTEND;TZID=America/New_York:20270222T051900
+SUMMARY:Highest tides of the month near Apalachicola (5% chance of floodi
+ ng)
+DESCRIPTION:Predicted high tide 1.38 ft MLLW at 4:19 AM at NOAA gauge Apa
+ lachicola (8728690). Water there has been running about 0.45 ft above pr
+ edictions. Flood level used 2.5 ft MLLW. Check the National Weather Serv
+ ice water level forecast for Apalachicola before you go: https://water.n
+ oaa.gov/gauges/apcf1 . Map flooding with the Sea Level Rise app for Catc
+ h the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-APAL-20270325@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270325T162800
+DTEND;TZID=America/New_York:20270325T182800
+SUMMARY:Highest tides of the month near Apalachicola (11% chance of flood
+ ing)
+DESCRIPTION:Predicted high tide 1.60 ft MLLW at 5:28 PM at NOAA gauge Apa
+ lachicola (8728690). Water there has been running about 0.45 ft above pr
+ edictions. Flood level used 2.5 ft MLLW. Check the National Weather Serv
+ ice water level forecast for Apalachicola before you go: https://water.n
+ oaa.gov/gauges/apcf1 . Map flooding with the Sea Level Rise app for Catc
+ h the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-APAL-20270326@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270326T165400
+DTEND;TZID=America/New_York:20270326T185400
+SUMMARY:Highest tides of the month near Apalachicola (12% chance of flood
+ ing)
+DESCRIPTION:Predicted high tide 1.61 ft MLLW at 5:54 PM at NOAA gauge Apa
+ lachicola (8728690). Water there has been running about 0.45 ft above pr
+ edictions. Flood level used 2.5 ft MLLW. Check the National Weather Serv
+ ice water level forecast for Apalachicola before you go: https://water.n
+ oaa.gov/gauges/apcf1 . Map flooding with the Sea Level Rise app for Catc
+ h the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-APAL-20270327@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270327T172400
+DTEND;TZID=America/New_York:20270327T192400
+SUMMARY:Highest tides of the month near Apalachicola (10% chance of flood
+ ing)
+DESCRIPTION:Predicted high tide 1.56 ft MLLW at 6:24 PM at NOAA gauge Apa
+ lachicola (8728690). Water there has been running about 0.45 ft above pr
+ edictions. Flood level used 2.5 ft MLLW. Check the National Weather Serv
+ ice water level forecast for Apalachicola before you go: https://water.n
+ oaa.gov/gauges/apcf1 . Map flooding with the Sea Level Rise app for Catc
+ h the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-APAL-20270409@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270409T155800
+DTEND;TZID=America/New_York:20270409T175800
+SUMMARY:Highest tides of the month near Apalachicola (21% chance of flood
+ ing)
+DESCRIPTION:Predicted high tide 1.79 ft MLLW at 4:58 PM at NOAA gauge Apa
+ lachicola (8728690). Water there has been running about 0.45 ft above pr
+ edictions. Flood level used 2.5 ft MLLW. Check the National Weather Serv
+ ice water level forecast for Apalachicola before you go: https://water.n
+ oaa.gov/gauges/apcf1 . Map flooding with the Sea Level Rise app for Catc
+ h the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-APAL-20270410@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270410T163500
+DTEND;TZID=America/New_York:20270410T183500
+SUMMARY:Highest tides of the month near Apalachicola (23% chance of flood
+ ing)
+DESCRIPTION:Predicted high tide 1.82 ft MLLW at 5:35 PM at NOAA gauge Apa
+ lachicola (8728690). Water there has been running about 0.45 ft above pr
+ edictions. Flood level used 2.5 ft MLLW. Check the National Weather Serv
+ ice water level forecast for Apalachicola before you go: https://water.n
+ oaa.gov/gauges/apcf1 . Map flooding with the Sea Level Rise app for Catc
+ h the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-APAL-20270411@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270411T171700
+DTEND;TZID=America/New_York:20270411T191700
+SUMMARY:Highest tides of the month near Apalachicola (22% chance of flood
+ ing)
+DESCRIPTION:Predicted high tide 1.80 ft MLLW at 6:17 PM at NOAA gauge Apa
+ lachicola (8728690). Water there has been running about 0.45 ft above pr
+ edictions. Flood level used 2.5 ft MLLW. Check the National Weather Serv
+ ice water level forecast for Apalachicola before you go: https://water.n
+ oaa.gov/gauges/apcf1 . Map flooding with the Sea Level Rise app for Catc
+ h the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-APAL-20270507@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270507T144100
+DTEND;TZID=America/New_York:20270507T164100
+SUMMARY:Amplified tide near Apalachicola (36% chance of flooding)
+DESCRIPTION:Predicted high tide 1.97 ft MLLW at 3:41 PM at NOAA gauge Apa
+ lachicola (8728690). Water there has been running about 0.45 ft above pr
+ edictions. Flood level used 2.5 ft MLLW. Check the National Weather Serv
+ ice water level forecast for Apalachicola before you go: https://water.n
+ oaa.gov/gauges/apcf1 . Map flooding with the Sea Level Rise app for Catc
+ h the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-APAL-20270508@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270508T152300
+DTEND;TZID=America/New_York:20270508T172300
+SUMMARY:Amplified tide near Apalachicola (41% chance of flooding)
+DESCRIPTION:Predicted high tide 2.01 ft MLLW at 4:23 PM at NOAA gauge Apa
+ lachicola (8728690). Water there has been running about 0.45 ft above pr
+ edictions. Flood level used 2.5 ft MLLW. Check the National Weather Serv
+ ice water level forecast for Apalachicola before you go: https://water.n
+ oaa.gov/gauges/apcf1 . Map flooding with the Sea Level Rise app for Catc
+ h the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-APAL-20270509@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270509T161200
+DTEND;TZID=America/New_York:20270509T181200
+SUMMARY:Amplified tide near Apalachicola (39% chance of flooding)
+DESCRIPTION:Predicted high tide 1.99 ft MLLW at 5:12 PM at NOAA gauge Apa
+ lachicola (8728690). Water there has been running about 0.45 ft above pr
+ edictions. Flood level used 2.5 ft MLLW. Check the National Weather Serv
+ ice water level forecast for Apalachicola before you go: https://water.n
+ oaa.gov/gauges/apcf1 . Map flooding with the Sea Level Rise app for Catc
+ h the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-APAL-20270604@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270604T133100
+DTEND;TZID=America/New_York:20270604T153100
+SUMMARY:Amplified tide near Apalachicola (44% chance of flooding)
+DESCRIPTION:Predicted high tide 2.04 ft MLLW at 2:31 PM at NOAA gauge Apa
+ lachicola (8728690). Water there has been running about 0.45 ft above pr
+ edictions. Flood level used 2.5 ft MLLW. Check the National Weather Serv
+ ice water level forecast for Apalachicola before you go: https://water.n
+ oaa.gov/gauges/apcf1 . Map flooding with the Sea Level Rise app for Catc
+ h the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-APAL-20270605@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270605T141900
+DTEND;TZID=America/New_York:20270605T161900
+SUMMARY:Amplified tide near Apalachicola (51% chance of flooding)
+DESCRIPTION:Predicted high tide 2.09 ft MLLW at 3:19 PM at NOAA gauge Apa
+ lachicola (8728690). Water there has been running about 0.45 ft above pr
+ edictions. Flood level used 2.5 ft MLLW. Check the National Weather Serv
+ ice water level forecast for Apalachicola before you go: https://water.n
+ oaa.gov/gauges/apcf1 . Map flooding with the Sea Level Rise app for Catc
+ h the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-APAL-20270606@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270606T151200
+DTEND;TZID=America/New_York:20270606T171200
+SUMMARY:Amplified tide near Apalachicola (52% chance of flooding)
+DESCRIPTION:Predicted high tide 2.10 ft MLLW at 4:12 PM at NOAA gauge Apa
+ lachicola (8728690). Water there has been running about 0.45 ft above pr
+ edictions. Flood level used 2.5 ft MLLW. Check the National Weather Serv
+ ice water level forecast for Apalachicola before you go: https://water.n
+ oaa.gov/gauges/apcf1 . Map flooding with the Sea Level Rise app for Catc
+ h the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-APAL-20270607@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270607T161100
+DTEND;TZID=America/New_York:20270607T181100
+SUMMARY:Amplified tide near Apalachicola (44% chance of flooding)
+DESCRIPTION:Predicted high tide 2.03 ft MLLW at 5:11 PM at NOAA gauge Apa
+ lachicola (8728690). Water there has been running about 0.45 ft above pr
+ edictions. Flood level used 2.5 ft MLLW. Check the National Weather Serv
+ ice water level forecast for Apalachicola before you go: https://water.n
+ oaa.gov/gauges/apcf1 . Map flooding with the Sea Level Rise app for Catc
+ h the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-APAL-20270702@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270702T121900
+DTEND;TZID=America/New_York:20270702T141900
+SUMMARY:Amplified tide near Apalachicola (44% chance of flooding)
+DESCRIPTION:Predicted high tide 2.03 ft MLLW at 1:19 PM at NOAA gauge Apa
+ lachicola (8728690). Water there has been running about 0.45 ft above pr
+ edictions. Flood level used 2.5 ft MLLW. Check the National Weather Serv
+ ice water level forecast for Apalachicola before you go: https://water.n
+ oaa.gov/gauges/apcf1 . Map flooding with the Sea Level Rise app for Catc
+ h the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-APAL-20270703@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270703T132100
+DTEND;TZID=America/New_York:20270703T152100
+SUMMARY:King tide near Apalachicola (54% chance of flooding)
+DESCRIPTION:Predicted high tide 2.11 ft MLLW at 2:21 PM at NOAA gauge Apa
+ lachicola (8728690). Water there has been running about 0.45 ft above pr
+ edictions. Flood level used 2.5 ft MLLW. Check the National Weather Serv
+ ice water level forecast for Apalachicola before you go: https://water.n
+ oaa.gov/gauges/apcf1 . Map flooding with the Sea Level Rise app for Catc
+ h the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-APAL-20270704@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270704T142000
+DTEND;TZID=America/New_York:20270704T162000
+SUMMARY:King tide near Apalachicola (59% chance of flooding)
+DESCRIPTION:Predicted high tide 2.16 ft MLLW at 3:20 PM at NOAA gauge Apa
+ lachicola (8728690). Water there has been running about 0.45 ft above pr
+ edictions. Flood level used 2.5 ft MLLW. Check the National Weather Serv
+ ice water level forecast for Apalachicola before you go: https://water.n
+ oaa.gov/gauges/apcf1 . Map flooding with the Sea Level Rise app for Catc
+ h the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-APAL-20270705@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270705T152000
+DTEND;TZID=America/New_York:20270705T172000
+SUMMARY:King tide near Apalachicola (56% chance of flooding)
+DESCRIPTION:Predicted high tide 2.14 ft MLLW at 4:20 PM at NOAA gauge Apa
+ lachicola (8728690). Water there has been running about 0.45 ft above pr
+ edictions. Flood level used 2.5 ft MLLW. Check the National Weather Serv
+ ice water level forecast for Apalachicola before you go: https://water.n
+ oaa.gov/gauges/apcf1 . Map flooding with the Sea Level Rise app for Catc
+ h the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-APAL-20270706@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270706T162200
+DTEND;TZID=America/New_York:20270706T182200
+SUMMARY:Amplified tide near Apalachicola (44% chance of flooding)
+DESCRIPTION:Predicted high tide 2.03 ft MLLW at 5:22 PM at NOAA gauge Apa
+ lachicola (8728690). Water there has been running about 0.45 ft above pr
+ edictions. Flood level used 2.5 ft MLLW. Check the National Weather Serv
+ ice water level forecast for Apalachicola before you go: https://water.n
+ oaa.gov/gauges/apcf1 . Map flooding with the Sea Level Rise app for Catc
+ h the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-APAL-20270729@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270729T100000
+DTEND;TZID=America/New_York:20270729T120000
+SUMMARY:Amplified tide near Apalachicola (36% chance of flooding)
+DESCRIPTION:Predicted high tide 1.96 ft MLLW at 11:00 AM at NOAA gauge Ap
+ alachicola (8728690). Water there has been running about 0.45 ft above p
+ redictions. Flood level used 2.5 ft MLLW. Check the National Weather Ser
+ vice water level forecast for Apalachicola before you go: https://water.
+ noaa.gov/gauges/apcf1 . Map flooding with the Sea Level Rise app for Cat
+ ch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-APAL-20270730@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270730T110400
+DTEND;TZID=America/New_York:20270730T130400
+SUMMARY:Amplified tide near Apalachicola (44% chance of flooding)
+DESCRIPTION:Predicted high tide 2.03 ft MLLW at 12:04 PM at NOAA gauge Ap
+ alachicola (8728690). Water there has been running about 0.45 ft above p
+ redictions. Flood level used 2.5 ft MLLW. Check the National Weather Ser
+ vice water level forecast for Apalachicola before you go: https://water.
+ noaa.gov/gauges/apcf1 . Map flooding with the Sea Level Rise app for Cat
+ ch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-APAL-20270731@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270731T122000
+DTEND;TZID=America/New_York:20270731T142000
+SUMMARY:King tide near Apalachicola (53% chance of flooding)
+DESCRIPTION:Predicted high tide 2.11 ft MLLW at 1:20 PM at NOAA gauge Apa
+ lachicola (8728690). Water there has been running about 0.45 ft above pr
+ edictions. Flood level used 2.5 ft MLLW. Check the National Weather Serv
+ ice water level forecast for Apalachicola before you go: https://water.n
+ oaa.gov/gauges/apcf1 . Map flooding with the Sea Level Rise app for Catc
+ h the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-APAL-20270801@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270801T133100
+DTEND;TZID=America/New_York:20270801T153100
+SUMMARY:King tide near Apalachicola (63% chance of flooding)
+DESCRIPTION:Predicted high tide 2.19 ft MLLW at 2:31 PM at NOAA gauge Apa
+ lachicola (8728690). Water there has been running about 0.45 ft above pr
+ edictions. Flood level used 2.5 ft MLLW. Check the National Weather Serv
+ ice water level forecast for Apalachicola before you go: https://water.n
+ oaa.gov/gauges/apcf1 . Map flooding with the Sea Level Rise app for Catc
+ h the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-APAL-20270802@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270802T143300
+DTEND;TZID=America/New_York:20270802T163300
+SUMMARY:King tide near Apalachicola (67% chance of flooding)
+DESCRIPTION:Predicted high tide 2.22 ft MLLW at 3:33 PM at NOAA gauge Apa
+ lachicola (8728690). Water there has been running about 0.45 ft above pr
+ edictions. Flood level used 2.5 ft MLLW. Check the National Weather Serv
+ ice water level forecast for Apalachicola before you go: https://water.n
+ oaa.gov/gauges/apcf1 . Map flooding with the Sea Level Rise app for Catc
+ h the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-APAL-20270803@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270803T153400
+DTEND;TZID=America/New_York:20270803T173400
+SUMMARY:King tide near Apalachicola (61% chance of flooding)
+DESCRIPTION:Predicted high tide 2.18 ft MLLW at 4:34 PM at NOAA gauge Apa
+ lachicola (8728690). Water there has been running about 0.45 ft above pr
+ edictions. Flood level used 2.5 ft MLLW. Check the National Weather Serv
+ ice water level forecast for Apalachicola before you go: https://water.n
+ oaa.gov/gauges/apcf1 . Map flooding with the Sea Level Rise app for Catc
+ h the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-APAL-20270804@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270804T163700
+DTEND;TZID=America/New_York:20270804T183700
+SUMMARY:Amplified tide near Apalachicola (46% chance of flooding)
+DESCRIPTION:Predicted high tide 2.05 ft MLLW at 5:37 PM at NOAA gauge Apa
+ lachicola (8728690). Water there has been running about 0.45 ft above pr
+ edictions. Flood level used 2.5 ft MLLW. Check the National Weather Serv
+ ice water level forecast for Apalachicola before you go: https://water.n
+ oaa.gov/gauges/apcf1 . Map flooding with the Sea Level Rise app for Catc
+ h the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-APAL-20270822@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270822T054700
+DTEND;TZID=America/New_York:20270822T074700
+SUMMARY:Amplified tide near Apalachicola (35% chance of flooding)
+DESCRIPTION:Predicted high tide 1.96 ft MLLW at 6:47 AM at NOAA gauge Apa
+ lachicola (8728690). Water there has been running about 0.45 ft above pr
+ edictions. Flood level used 2.5 ft MLLW. Check the National Weather Serv
+ ice water level forecast for Apalachicola before you go: https://water.n
+ oaa.gov/gauges/apcf1 . Map flooding with the Sea Level Rise app for Catc
+ h the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-APAL-20270823@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270823T061200
+DTEND;TZID=America/New_York:20270823T081200
+SUMMARY:Amplified tide near Apalachicola (40% chance of flooding)
+DESCRIPTION:Predicted high tide 2.00 ft MLLW at 7:12 AM at NOAA gauge Apa
+ lachicola (8728690). Water there has been running about 0.45 ft above pr
+ edictions. Flood level used 2.5 ft MLLW. Check the National Weather Serv
+ ice water level forecast for Apalachicola before you go: https://water.n
+ oaa.gov/gauges/apcf1 . Map flooding with the Sea Level Rise app for Catc
+ h the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-APAL-20270824@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270824T064300
+DTEND;TZID=America/New_York:20270824T084300
+SUMMARY:Amplified tide near Apalachicola (43% chance of flooding)
+DESCRIPTION:Predicted high tide 2.02 ft MLLW at 7:43 AM at NOAA gauge Apa
+ lachicola (8728690). Water there has been running about 0.45 ft above pr
+ edictions. Flood level used 2.5 ft MLLW. Check the National Weather Serv
+ ice water level forecast for Apalachicola before you go: https://water.n
+ oaa.gov/gauges/apcf1 . Map flooding with the Sea Level Rise app for Catc
+ h the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-APAL-20270825@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270825T072600
+DTEND;TZID=America/New_York:20270825T092600
+SUMMARY:Amplified tide near Apalachicola (43% chance of flooding)
+DESCRIPTION:Predicted high tide 2.02 ft MLLW at 8:26 AM at NOAA gauge Apa
+ lachicola (8728690). Water there has been running about 0.45 ft above pr
+ edictions. Flood level used 2.5 ft MLLW. Check the National Weather Serv
+ ice water level forecast for Apalachicola before you go: https://water.n
+ oaa.gov/gauges/apcf1 . Map flooding with the Sea Level Rise app for Catc
+ h the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-APAL-20270826@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270826T083000
+DTEND;TZID=America/New_York:20270826T103000
+SUMMARY:Amplified tide near Apalachicola (42% chance of flooding)
+DESCRIPTION:Predicted high tide 2.02 ft MLLW at 9:30 AM at NOAA gauge Apa
+ lachicola (8728690). Water there has been running about 0.45 ft above pr
+ edictions. Flood level used 2.5 ft MLLW. Check the National Weather Serv
+ ice water level forecast for Apalachicola before you go: https://water.n
+ oaa.gov/gauges/apcf1 . Map flooding with the Sea Level Rise app for Catc
+ h the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-APAL-20270827@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270827T094700
+DTEND;TZID=America/New_York:20270827T114700
+SUMMARY:Amplified tide near Apalachicola (44% chance of flooding)
+DESCRIPTION:Predicted high tide 2.03 ft MLLW at 10:47 AM at NOAA gauge Ap
+ alachicola (8728690). Water there has been running about 0.45 ft above p
+ redictions. Flood level used 2.5 ft MLLW. Check the National Weather Ser
+ vice water level forecast for Apalachicola before you go: https://water.
+ noaa.gov/gauges/apcf1 . Map flooding with the Sea Level Rise app for Cat
+ ch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-APAL-20270828@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270828T110900
+DTEND;TZID=America/New_York:20270828T130900
+SUMMARY:Amplified tide near Apalachicola (49% chance of flooding)
+DESCRIPTION:Predicted high tide 2.08 ft MLLW at 12:09 PM at NOAA gauge Ap
+ alachicola (8728690). Water there has been running about 0.45 ft above p
+ redictions. Flood level used 2.5 ft MLLW. Check the National Weather Ser
+ vice water level forecast for Apalachicola before you go: https://water.
+ noaa.gov/gauges/apcf1 . Map flooding with the Sea Level Rise app for Cat
+ ch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-APAL-20270829@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270829T123600
+DTEND;TZID=America/New_York:20270829T143600
+SUMMARY:King tide near Apalachicola (58% chance of flooding)
+DESCRIPTION:Predicted high tide 2.15 ft MLLW at 1:36 PM at NOAA gauge Apa
+ lachicola (8728690). Water there has been running about 0.45 ft above pr
+ edictions. Flood level used 2.5 ft MLLW. Check the National Weather Serv
+ ice water level forecast for Apalachicola before you go: https://water.n
+ oaa.gov/gauges/apcf1 . Map flooding with the Sea Level Rise app for Catc
+ h the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-APAL-20270830@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270830T134900
+DTEND;TZID=America/New_York:20270830T154900
+SUMMARY:King tide near Apalachicola (67% chance of flooding)
+DESCRIPTION:Predicted high tide 2.22 ft MLLW at 2:49 PM at NOAA gauge Apa
+ lachicola (8728690). Water there has been running about 0.45 ft above pr
+ edictions. Flood level used 2.5 ft MLLW. Check the National Weather Serv
+ ice water level forecast for Apalachicola before you go: https://water.n
+ oaa.gov/gauges/apcf1 . Map flooding with the Sea Level Rise app for Catc
+ h the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-APAL-20270831@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270831T145100
+DTEND;TZID=America/New_York:20270831T165100
+SUMMARY:King tide near Apalachicola (68% chance of flooding)
+DESCRIPTION:Predicted high tide 2.24 ft MLLW at 3:51 PM at NOAA gauge Apa
+ lachicola (8728690). Water there has been running about 0.45 ft above pr
+ edictions. Flood level used 2.5 ft MLLW. Check the National Weather Serv
+ ice water level forecast for Apalachicola before you go: https://water.n
+ oaa.gov/gauges/apcf1 . Map flooding with the Sea Level Rise app for Catc
+ h the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-APAL-20270901@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270901T155300
+DTEND;TZID=America/New_York:20270901T175300
+SUMMARY:King tide near Apalachicola (61% chance of flooding)
+DESCRIPTION:Predicted high tide 2.17 ft MLLW at 4:53 PM at NOAA gauge Apa
+ lachicola (8728690). Water there has been running about 0.45 ft above pr
+ edictions. Flood level used 2.5 ft MLLW. Check the National Weather Serv
+ ice water level forecast for Apalachicola before you go: https://water.n
+ oaa.gov/gauges/apcf1 . Map flooding with the Sea Level Rise app for Catc
+ h the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-APAL-20270902@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270902T165500
+DTEND;TZID=America/New_York:20270902T185500
+SUMMARY:Amplified tide near Apalachicola (47% chance of flooding)
+DESCRIPTION:Predicted high tide 2.06 ft MLLW at 5:55 PM at NOAA gauge Apa
+ lachicola (8728690). Water there has been running about 0.45 ft above pr
+ edictions. Flood level used 2.5 ft MLLW. Check the National Weather Serv
+ ice water level forecast for Apalachicola before you go: https://water.n
+ oaa.gov/gauges/apcf1 . Map flooding with the Sea Level Rise app for Catc
+ h the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-APAL-20270904@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270904T050300
+DTEND;TZID=America/New_York:20270904T070300
+SUMMARY:Amplified tide near Apalachicola (40% chance of flooding)
+DESCRIPTION:Predicted high tide 1.99 ft MLLW at 6:03 AM at NOAA gauge Apa
+ lachicola (8728690). Water there has been running about 0.45 ft above pr
+ edictions. Flood level used 2.5 ft MLLW. Check the National Weather Serv
+ ice water level forecast for Apalachicola before you go: https://water.n
+ oaa.gov/gauges/apcf1 . Map flooding with the Sea Level Rise app for Catc
+ h the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-APAL-20270905@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270905T052400
+DTEND;TZID=America/New_York:20270905T072400
+SUMMARY:Amplified tide near Apalachicola (48% chance of flooding)
+DESCRIPTION:Predicted high tide 2.07 ft MLLW at 6:24 AM at NOAA gauge Apa
+ lachicola (8728690). Water there has been running about 0.45 ft above pr
+ edictions. Flood level used 2.5 ft MLLW. Check the National Weather Serv
+ ice water level forecast for Apalachicola before you go: https://water.n
+ oaa.gov/gauges/apcf1 . Map flooding with the Sea Level Rise app for Catc
+ h the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-APAL-20270906@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270906T055000
+DTEND;TZID=America/New_York:20270906T075000
+SUMMARY:Amplified tide near Apalachicola (50% chance of flooding)
+DESCRIPTION:Predicted high tide 2.09 ft MLLW at 6:50 AM at NOAA gauge Apa
+ lachicola (8728690). Water there has been running about 0.45 ft above pr
+ edictions. Flood level used 2.5 ft MLLW. Check the National Weather Serv
+ ice water level forecast for Apalachicola before you go: https://water.n
+ oaa.gov/gauges/apcf1 . Map flooding with the Sea Level Rise app for Catc
+ h the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-APAL-20270907@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270907T062000
+DTEND;TZID=America/New_York:20270907T082000
+SUMMARY:Amplified tide near Apalachicola (45% chance of flooding)
+DESCRIPTION:Predicted high tide 2.04 ft MLLW at 7:20 AM at NOAA gauge Apa
+ lachicola (8728690). Water there has been running about 0.45 ft above pr
+ edictions. Flood level used 2.5 ft MLLW. Check the National Weather Serv
+ ice water level forecast for Apalachicola before you go: https://water.n
+ oaa.gov/gauges/apcf1 . Map flooding with the Sea Level Rise app for Catc
+ h the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-APAL-20270918@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270918T040100
+DTEND;TZID=America/New_York:20270918T060100
+SUMMARY:Amplified tide near Apalachicola (42% chance of flooding)
+DESCRIPTION:Predicted high tide 2.02 ft MLLW at 5:01 AM at NOAA gauge Apa
+ lachicola (8728690). Water there has been running about 0.45 ft above pr
+ edictions. Flood level used 2.5 ft MLLW. Check the National Weather Serv
+ ice water level forecast for Apalachicola before you go: https://water.n
+ oaa.gov/gauges/apcf1 . Map flooding with the Sea Level Rise app for Catc
+ h the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-APAL-20270919@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270919T042300
+DTEND;TZID=America/New_York:20270919T062300
+SUMMARY:King tide near Apalachicola (52% chance of flooding)
+DESCRIPTION:Predicted high tide 2.10 ft MLLW at 5:23 AM at NOAA gauge Apa
+ lachicola (8728690). Water there has been running about 0.45 ft above pr
+ edictions. Flood level used 2.5 ft MLLW. Check the National Weather Serv
+ ice water level forecast for Apalachicola before you go: https://water.n
+ oaa.gov/gauges/apcf1 . Map flooding with the Sea Level Rise app for Catc
+ h the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-APAL-20270920@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270920T045000
+DTEND;TZID=America/New_York:20270920T065000
+SUMMARY:King tide near Apalachicola (58% chance of flooding)
+DESCRIPTION:Predicted high tide 2.15 ft MLLW at 5:50 AM at NOAA gauge Apa
+ lachicola (8728690). Water there has been running about 0.45 ft above pr
+ edictions. Flood level used 2.5 ft MLLW. Check the National Weather Serv
+ ice water level forecast for Apalachicola before you go: https://water.n
+ oaa.gov/gauges/apcf1 . Map flooding with the Sea Level Rise app for Catc
+ h the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-APAL-20270921@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270921T052300
+DTEND;TZID=America/New_York:20270921T072300
+SUMMARY:King tide near Apalachicola (60% chance of flooding)
+DESCRIPTION:Predicted high tide 2.17 ft MLLW at 6:23 AM at NOAA gauge Apa
+ lachicola (8728690). Water there has been running about 0.45 ft above pr
+ edictions. Flood level used 2.5 ft MLLW. Check the National Weather Serv
+ ice water level forecast for Apalachicola before you go: https://water.n
+ oaa.gov/gauges/apcf1 . Map flooding with the Sea Level Rise app for Catc
+ h the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-APAL-20270922@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270922T060100
+DTEND;TZID=America/New_York:20270922T080100
+SUMMARY:King tide near Apalachicola (57% chance of flooding)
+DESCRIPTION:Predicted high tide 2.15 ft MLLW at 7:01 AM at NOAA gauge Apa
+ lachicola (8728690). Water there has been running about 0.45 ft above pr
+ edictions. Flood level used 2.5 ft MLLW. Check the National Weather Serv
+ ice water level forecast for Apalachicola before you go: https://water.n
+ oaa.gov/gauges/apcf1 . Map flooding with the Sea Level Rise app for Catc
+ h the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-APAL-20270923@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270923T065200
+DTEND;TZID=America/New_York:20270923T085200
+SUMMARY:Amplified tide near Apalachicola (50% chance of flooding)
+DESCRIPTION:Predicted high tide 2.08 ft MLLW at 7:52 AM at NOAA gauge Apa
+ lachicola (8728690). Water there has been running about 0.45 ft above pr
+ edictions. Flood level used 2.5 ft MLLW. Check the National Weather Serv
+ ice water level forecast for Apalachicola before you go: https://water.n
+ oaa.gov/gauges/apcf1 . Map flooding with the Sea Level Rise app for Catc
+ h the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-APAL-20270924@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270924T081500
+DTEND;TZID=America/New_York:20270924T101500
+SUMMARY:Amplified tide near Apalachicola (40% chance of flooding)
+DESCRIPTION:Predicted high tide 2.00 ft MLLW at 9:15 AM at NOAA gauge Apa
+ lachicola (8728690). Water there has been running about 0.45 ft above pr
+ edictions. Flood level used 2.5 ft MLLW. Check the National Weather Serv
+ ice water level forecast for Apalachicola before you go: https://water.n
+ oaa.gov/gauges/apcf1 . Map flooding with the Sea Level Rise app for Catc
+ h the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-APAL-20270925@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270925T095200
+DTEND;TZID=America/New_York:20270925T115200
+SUMMARY:Amplified tide near Apalachicola (36% chance of flooding)
+DESCRIPTION:Predicted high tide 1.97 ft MLLW at 10:52 AM at NOAA gauge Ap
+ alachicola (8728690). Water there has been running about 0.45 ft above p
+ redictions. Flood level used 2.5 ft MLLW. Check the National Weather Ser
+ vice water level forecast for Apalachicola before you go: https://water.
+ noaa.gov/gauges/apcf1 . Map flooding with the Sea Level Rise app for Cat
+ ch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-APAL-20270926@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270926T112700
+DTEND;TZID=America/New_York:20270926T132700
+SUMMARY:Amplified tide near Apalachicola (38% chance of flooding)
+DESCRIPTION:Predicted high tide 1.98 ft MLLW at 12:27 PM at NOAA gauge Ap
+ alachicola (8728690). Water there has been running about 0.45 ft above p
+ redictions. Flood level used 2.5 ft MLLW. Check the National Weather Ser
+ vice water level forecast for Apalachicola before you go: https://water.
+ noaa.gov/gauges/apcf1 . Map flooding with the Sea Level Rise app for Cat
+ ch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-APAL-20270927@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270927T130000
+DTEND;TZID=America/New_York:20270927T150000
+SUMMARY:Amplified tide near Apalachicola (44% chance of flooding)
+DESCRIPTION:Predicted high tide 2.04 ft MLLW at 2:00 PM at NOAA gauge Apa
+ lachicola (8728690). Water there has been running about 0.45 ft above pr
+ edictions. Flood level used 2.5 ft MLLW. Check the National Weather Serv
+ ice water level forecast for Apalachicola before you go: https://water.n
+ oaa.gov/gauges/apcf1 . Map flooding with the Sea Level Rise app for Catc
+ h the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-APAL-20270928@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270928T141200
+DTEND;TZID=America/New_York:20270928T161200
+SUMMARY:Amplified tide near Apalachicola (51% chance of flooding)
+DESCRIPTION:Predicted high tide 2.09 ft MLLW at 3:12 PM at NOAA gauge Apa
+ lachicola (8728690). Water there has been running about 0.45 ft above pr
+ edictions. Flood level used 2.5 ft MLLW. Check the National Weather Serv
+ ice water level forecast for Apalachicola before you go: https://water.n
+ oaa.gov/gauges/apcf1 . Map flooding with the Sea Level Rise app for Catc
+ h the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-APAL-20270929@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270929T151500
+DTEND;TZID=America/New_York:20270929T171500
+SUMMARY:Amplified tide near Apalachicola (52% chance of flooding)
+DESCRIPTION:Predicted high tide 2.10 ft MLLW at 4:15 PM at NOAA gauge Apa
+ lachicola (8728690). Water there has been running about 0.45 ft above pr
+ edictions. Flood level used 2.5 ft MLLW. Check the National Weather Serv
+ ice water level forecast for Apalachicola before you go: https://water.n
+ oaa.gov/gauges/apcf1 . Map flooding with the Sea Level Rise app for Catc
+ h the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-APAL-20270930@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270930T161800
+DTEND;TZID=America/New_York:20270930T181800
+SUMMARY:Amplified tide near Apalachicola (47% chance of flooding)
+DESCRIPTION:Predicted high tide 2.06 ft MLLW at 5:18 PM at NOAA gauge Apa
+ lachicola (8728690). Water there has been running about 0.45 ft above pr
+ edictions. Flood level used 2.5 ft MLLW. Check the National Weather Serv
+ ice water level forecast for Apalachicola before you go: https://water.n
+ oaa.gov/gauges/apcf1 . Map flooding with the Sea Level Rise app for Catc
+ h the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-APAL-20271001@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271001T172000
+DTEND;TZID=America/New_York:20271001T192000
+SUMMARY:Amplified tide near Apalachicola (39% chance of flooding)
+DESCRIPTION:Predicted high tide 1.99 ft MLLW at 6:20 PM at NOAA gauge Apa
+ lachicola (8728690). Water there has been running about 0.45 ft above pr
+ edictions. Flood level used 2.5 ft MLLW. Check the National Weather Serv
+ ice water level forecast for Apalachicola before you go: https://water.n
+ oaa.gov/gauges/apcf1 . Map flooding with the Sea Level Rise app for Catc
+ h the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-APAL-20271002@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271002T033700
+DTEND;TZID=America/New_York:20271002T053700
+SUMMARY:Amplified tide near Apalachicola (51% chance of flooding)
+DESCRIPTION:Predicted high tide 2.09 ft MLLW at 4:37 AM at NOAA gauge Apa
+ lachicola (8728690). Water there has been running about 0.45 ft above pr
+ edictions. Flood level used 2.5 ft MLLW. Check the National Weather Serv
+ ice water level forecast for Apalachicola before you go: https://water.n
+ oaa.gov/gauges/apcf1 . Map flooding with the Sea Level Rise app for Catc
+ h the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-APAL-20271003@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271003T040100
+DTEND;TZID=America/New_York:20271003T060100
+SUMMARY:King tide near Apalachicola (59% chance of flooding)
+DESCRIPTION:Predicted high tide 2.16 ft MLLW at 5:01 AM at NOAA gauge Apa
+ lachicola (8728690). Water there has been running about 0.45 ft above pr
+ edictions. Flood level used 2.5 ft MLLW. Check the National Weather Serv
+ ice water level forecast for Apalachicola before you go: https://water.n
+ oaa.gov/gauges/apcf1 . Map flooding with the Sea Level Rise app for Catc
+ h the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-APAL-20271004@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271004T043100
+DTEND;TZID=America/New_York:20271004T063100
+SUMMARY:King tide near Apalachicola (60% chance of flooding)
+DESCRIPTION:Predicted high tide 2.17 ft MLLW at 5:31 AM at NOAA gauge Apa
+ lachicola (8728690). Water there has been running about 0.45 ft above pr
+ edictions. Flood level used 2.5 ft MLLW. Check the National Weather Serv
+ ice water level forecast for Apalachicola before you go: https://water.n
+ oaa.gov/gauges/apcf1 . Map flooding with the Sea Level Rise app for Catc
+ h the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-APAL-20271005@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271005T050500
+DTEND;TZID=America/New_York:20271005T070500
+SUMMARY:King tide near Apalachicola (53% chance of flooding)
+DESCRIPTION:Predicted high tide 2.11 ft MLLW at 6:05 AM at NOAA gauge Apa
+ lachicola (8728690). Water there has been running about 0.45 ft above pr
+ edictions. Flood level used 2.5 ft MLLW. Check the National Weather Serv
+ ice water level forecast for Apalachicola before you go: https://water.n
+ oaa.gov/gauges/apcf1 . Map flooding with the Sea Level Rise app for Catc
+ h the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-APAL-20271006@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271006T054300
+DTEND;TZID=America/New_York:20271006T074300
+SUMMARY:Amplified tide near Apalachicola (40% chance of flooding)
+DESCRIPTION:Predicted high tide 2.00 ft MLLW at 6:43 AM at NOAA gauge Apa
+ lachicola (8728690). Water there has been running about 0.45 ft above pr
+ edictions. Flood level used 2.5 ft MLLW. Check the National Weather Serv
+ ice water level forecast for Apalachicola before you go: https://water.n
+ oaa.gov/gauges/apcf1 . Map flooding with the Sea Level Rise app for Catc
+ h the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-APAL-20271016@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271016T023700
+DTEND;TZID=America/New_York:20271016T043700
+SUMMARY:Amplified tide near Apalachicola (40% chance of flooding)
+DESCRIPTION:Predicted high tide 2.00 ft MLLW at 3:37 AM at NOAA gauge Apa
+ lachicola (8728690). Water there has been running about 0.45 ft above pr
+ edictions. Flood level used 2.5 ft MLLW. Check the National Weather Serv
+ ice water level forecast for Apalachicola before you go: https://water.n
+ oaa.gov/gauges/apcf1 . Map flooding with the Sea Level Rise app for Catc
+ h the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-APAL-20271017@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271017T030000
+DTEND;TZID=America/New_York:20271017T050000
+SUMMARY:Amplified tide near Apalachicola (51% chance of flooding)
+DESCRIPTION:Predicted high tide 2.09 ft MLLW at 4:00 AM at NOAA gauge Apa
+ lachicola (8728690). Water there has been running about 0.45 ft above pr
+ edictions. Flood level used 2.5 ft MLLW. Check the National Weather Serv
+ ice water level forecast for Apalachicola before you go: https://water.n
+ oaa.gov/gauges/apcf1 . Map flooding with the Sea Level Rise app for Catc
+ h the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-APAL-20271018@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271018T033100
+DTEND;TZID=America/New_York:20271018T053100
+SUMMARY:King tide near Apalachicola (58% chance of flooding)
+DESCRIPTION:Predicted high tide 2.15 ft MLLW at 4:31 AM at NOAA gauge Apa
+ lachicola (8728690). Water there has been running about 0.45 ft above pr
+ edictions. Flood level used 2.5 ft MLLW. Check the National Weather Serv
+ ice water level forecast for Apalachicola before you go: https://water.n
+ oaa.gov/gauges/apcf1 . Map flooding with the Sea Level Rise app for Catc
+ h the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-APAL-20271019@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271019T040900
+DTEND;TZID=America/New_York:20271019T060900
+SUMMARY:King tide near Apalachicola (60% chance of flooding)
+DESCRIPTION:Predicted high tide 2.17 ft MLLW at 5:09 AM at NOAA gauge Apa
+ lachicola (8728690). Water there has been running about 0.45 ft above pr
+ edictions. Flood level used 2.5 ft MLLW. Check the National Weather Serv
+ ice water level forecast for Apalachicola before you go: https://water.n
+ oaa.gov/gauges/apcf1 . Map flooding with the Sea Level Rise app for Catc
+ h the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-APAL-20271020@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271020T045200
+DTEND;TZID=America/New_York:20271020T065200
+SUMMARY:King tide near Apalachicola (57% chance of flooding)
+DESCRIPTION:Predicted high tide 2.14 ft MLLW at 5:52 AM at NOAA gauge Apa
+ lachicola (8728690). Water there has been running about 0.45 ft above pr
+ edictions. Flood level used 2.5 ft MLLW. Check the National Weather Serv
+ ice water level forecast for Apalachicola before you go: https://water.n
+ oaa.gov/gauges/apcf1 . Map flooding with the Sea Level Rise app for Catc
+ h the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-APAL-20271021@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271021T054200
+DTEND;TZID=America/New_York:20271021T074200
+SUMMARY:Amplified tide near Apalachicola (47% chance of flooding)
+DESCRIPTION:Predicted high tide 2.06 ft MLLW at 6:42 AM at NOAA gauge Apa
+ lachicola (8728690). Water there has been running about 0.45 ft above pr
+ edictions. Flood level used 2.5 ft MLLW. Check the National Weather Serv
+ ice water level forecast for Apalachicola before you go: https://water.n
+ oaa.gov/gauges/apcf1 . Map flooding with the Sea Level Rise app for Catc
+ h the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-APAL-20271030@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271030T021700
+DTEND;TZID=America/New_York:20271030T041700
+SUMMARY:Amplified tide near Apalachicola (39% chance of flooding)
+DESCRIPTION:Predicted high tide 1.99 ft MLLW at 3:17 AM at NOAA gauge Apa
+ lachicola (8728690). Water there has been running about 0.45 ft above pr
+ edictions. Flood level used 2.5 ft MLLW. Check the National Weather Serv
+ ice water level forecast for Apalachicola before you go: https://water.n
+ oaa.gov/gauges/apcf1 . Map flooding with the Sea Level Rise app for Catc
+ h the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-APAL-20271031@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271031T024500
+DTEND;TZID=America/New_York:20271031T044500
+SUMMARY:Amplified tide near Apalachicola (45% chance of flooding)
+DESCRIPTION:Predicted high tide 2.04 ft MLLW at 3:45 AM at NOAA gauge Apa
+ lachicola (8728690). Water there has been running about 0.45 ft above pr
+ edictions. Flood level used 2.5 ft MLLW. Check the National Weather Serv
+ ice water level forecast for Apalachicola before you go: https://water.n
+ oaa.gov/gauges/apcf1 . Map flooding with the Sea Level Rise app for Catc
+ h the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-APAL-20271101@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271101T031700
+DTEND;TZID=America/New_York:20271101T051700
+SUMMARY:Amplified tide near Apalachicola (45% chance of flooding)
+DESCRIPTION:Predicted high tide 2.04 ft MLLW at 4:17 AM at NOAA gauge Apa
+ lachicola (8728690). Water there has been running about 0.45 ft above pr
+ edictions. Flood level used 2.5 ft MLLW. Check the National Weather Serv
+ ice water level forecast for Apalachicola before you go: https://water.n
+ oaa.gov/gauges/apcf1 . Map flooding with the Sea Level Rise app for Catc
+ h the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-APAL-20271102@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271102T035600
+DTEND;TZID=America/New_York:20271102T055600
+SUMMARY:Amplified tide near Apalachicola (38% chance of flooding)
+DESCRIPTION:Predicted high tide 1.98 ft MLLW at 4:56 AM at NOAA gauge Apa
+ lachicola (8728690). Water there has been running about 0.45 ft above pr
+ edictions. Flood level used 2.5 ft MLLW. Check the National Weather Serv
+ ice water level forecast for Apalachicola before you go: https://water.n
+ oaa.gov/gauges/apcf1 . Map flooding with the Sea Level Rise app for Catc
+ h the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-APAL-20271103@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271103T043900
+DTEND;TZID=America/New_York:20271103T063900
+SUMMARY:Highest tides of the month near Apalachicola (28% chance of flood
+ ing)
+DESCRIPTION:Predicted high tide 1.88 ft MLLW at 5:39 AM at NOAA gauge Apa
+ lachicola (8728690). Water there has been running about 0.45 ft above pr
+ edictions. Flood level used 2.5 ft MLLW. Check the National Weather Serv
+ ice water level forecast for Apalachicola before you go: https://water.n
+ oaa.gov/gauges/apcf1 . Map flooding with the Sea Level Rise app for Catc
+ h the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-APAL-20271115@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271115T011900
+DTEND;TZID=America/New_York:20271115T031900
+SUMMARY:Amplified tide near Apalachicola (35% chance of flooding)
+DESCRIPTION:Predicted high tide 1.95 ft MLLW at 2:19 AM at NOAA gauge Apa
+ lachicola (8728690). Water there has been running about 0.45 ft above pr
+ edictions. Flood level used 2.5 ft MLLW. Check the National Weather Serv
+ ice water level forecast for Apalachicola before you go: https://water.n
+ oaa.gov/gauges/apcf1 . Map flooding with the Sea Level Rise app for Catc
+ h the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-APAL-20271116@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271116T020100
+DTEND;TZID=America/New_York:20271116T040100
+SUMMARY:Amplified tide near Apalachicola (38% chance of flooding)
+DESCRIPTION:Predicted high tide 1.99 ft MLLW at 3:01 AM at NOAA gauge Apa
+ lachicola (8728690). Water there has been running about 0.45 ft above pr
+ edictions. Flood level used 2.5 ft MLLW. Check the National Weather Serv
+ ice water level forecast for Apalachicola before you go: https://water.n
+ oaa.gov/gauges/apcf1 . Map flooding with the Sea Level Rise app for Catc
+ h the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-APAL-20271117@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271117T025000
+DTEND;TZID=America/New_York:20271117T045000
+SUMMARY:Amplified tide near Apalachicola (36% chance of flooding)
+DESCRIPTION:Predicted high tide 1.97 ft MLLW at 3:50 AM at NOAA gauge Apa
+ lachicola (8728690). Water there has been running about 0.45 ft above pr
+ edictions. Flood level used 2.5 ft MLLW. Check the National Weather Serv
+ ice water level forecast for Apalachicola before you go: https://water.n
+ oaa.gov/gauges/apcf1 . Map flooding with the Sea Level Rise app for Catc
+ h the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-APAL-20271214@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271214T010000
+DTEND;TZID=America/New_York:20271214T030000
+SUMMARY:Highest tides of the month near Apalachicola (15% chance of flood
+ ing)
+DESCRIPTION:Predicted high tide 1.69 ft MLLW at 2:00 AM at NOAA gauge Apa
+ lachicola (8728690). Water there has been running about 0.45 ft above pr
+ edictions. Flood level used 2.5 ft MLLW. Check the National Weather Serv
+ ice water level forecast for Apalachicola before you go: https://water.n
+ oaa.gov/gauges/apcf1 . Map flooding with the Sea Level Rise app for Catc
+ h the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-APAL-20271215@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271215T015500
+DTEND;TZID=America/New_York:20271215T035500
+SUMMARY:Highest tides of the month near Apalachicola (16% chance of flood
+ ing)
+DESCRIPTION:Predicted high tide 1.71 ft MLLW at 2:55 AM at NOAA gauge Apa
+ lachicola (8728690). Water there has been running about 0.45 ft above pr
+ edictions. Flood level used 2.5 ft MLLW. Check the National Weather Serv
+ ice water level forecast for Apalachicola before you go: https://water.n
+ oaa.gov/gauges/apcf1 . Map flooding with the Sea Level Rise app for Catc
+ h the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-fl-APAL-20271216@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271216T025300
+DTEND;TZID=America/New_York:20271216T045300
+SUMMARY:Highest tides of the month near Apalachicola (14% chance of flood
+ ing)
+DESCRIPTION:Predicted high tide 1.67 ft MLLW at 3:53 AM at NOAA gauge Apa
+ lachicola (8728690). Water there has been running about 0.45 ft above pr
+ edictions. Flood level used 2.5 ft MLLW. Check the National Weather Serv
+ ice water level forecast for Apalachicola before you go: https://water.n
+ oaa.gov/gauges/apcf1 . Map flooding with the Sea Level Rise app for Catc
+ h the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR
