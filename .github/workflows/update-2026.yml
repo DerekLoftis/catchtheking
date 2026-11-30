@@ -1,0 +1,42 @@
+name: Grade 2026 calendars daily
+# Runs at 12:30 pm America/New_York. GitHub cron is in UTC and ignores daylight saving, so two times are listed
+# (16:30 UTC = 12:30 EDT, 17:30 UTC = 12:30 EST) plus a late retry. update.py does the work once per day, only
+# after 12:30 pm Eastern, and exits straight away on the other runs. GitHub can start scheduled runs some minutes late.
+on:
+  schedule:
+    - cron: "30 16 * * *"
+    - cron: "30 17 * * *"
+    - cron: "30 20 * * *"
+  workflow_dispatch:
+    inputs:
+      force:
+        description: "Run now even if today's update is done"
+        type: boolean
+        default: false
+permissions:
+  contents: write
+concurrency:
+  group: update-2026
+  cancel-in-progress: false
+jobs:
+  grade:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install numpy pandas
+      - name: Fetch yesterday's data and grade
+        run: python src/2026/live/update.py ${{ inputs.force && '--force' || '' }}
+      - name: Check the site
+        run: python tools/check_site.py
+      - name: Commit updated grades
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add 2026 src/2026/live/cache
+          if git diff --cached --quiet; then echo "no changes"; exit 0; fi
+          git commit -m "Grade 2026 calendars through $(python -c 'import json;print(json.load(open("src/2026/live/cache/last_run.json"))["graded_through"])')"
+          for i in 1 2 3; do git pull --rebase origin "${GITHUB_REF_NAME}" && git push && break; sleep 10; done

@@ -1,0 +1,10 @@
+{
+ "_about": "Weak/strong Gulf Stream days from the Lake Worth Pier (NOAA 8722670) sea-level proxy, frozen from the 2026-11-29 rescoring (calendar_rescoring_weather/code/gs_proxy.py and gs_index.py). daily mean sea level (m, MSL, GMT days) -> minus harmonic fit (1, t, sin/cos annual, sin/cos semiannual; t = days since 2017-01-01) -> centred 3-day mean a3 -> anomaly (Sv) = slope*a3 + intercept. Weak if anomaly <= weak_sv, strong if >= strong_sv (thresholds matched to the cable's +-1 SD day frequencies). Reproduces the rescoring's proxy series exactly (r = -1.0).",
+ "station": "8722670",
+ "harmonic": [0.0947408913, 2.15078186e-05, -0.0966799485, 0.0261099611, -0.0469496207, -0.0590640965],
+ "epoch": "2017-01-01",
+ "slope": -19.70102965,
+ "intercept": 0.0582858,
+ "weak_sv": -2.27,
+ "strong_sv": 2.155
+}

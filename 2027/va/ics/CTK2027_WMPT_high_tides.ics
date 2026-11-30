@@ -1,0 +1,1675 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//VIMS CCRM//CTK Tidal Flooding Calendar 2027//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:CTK 2027 high tides - Windmill Point
+X-WR-TIMEZONE:America/New_York
+REFRESH-INTERVAL;VALUE=DURATION:P7D
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:ctk2027-WMPT-20270121@vims.edu
+DTSTAMP:20261110T000000Z
+DTSTART;TZID=America/New_York:20270121T082900
+DTEND;TZID=America/New_York:20270121T102900
+SUMMARY:Highest tides of the month near Windmill Point (11% chance of flo
+ oding)
+DESCRIPTION:Predicted high tide 1.13 ft MLLW at 9:29 AM at NOAA gauge Win
+ dmill Point (8636580). Water there has been running about 0.73 ft above 
+ predictions. Flood level used 2.5 ft MLLW. Check the VIMS Tidewatch 36-h
+ our forecast (MLLW) before you go: https://www.vims.edu/bayinfo/tidewatc
+ h/locations/noaa/wmpt/ . Map flooding with the Sea Level Rise app for Ca
+ tch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-WMPT-20270122@vims.edu
+DTSTAMP:20261110T000000Z
+DTSTART;TZID=America/New_York:20270122T092400
+DTEND;TZID=America/New_York:20270122T112400
+SUMMARY:Highest tides of the month near Windmill Point (12% chance of flo
+ oding)
+DESCRIPTION:Predicted high tide 1.15 ft MLLW at 10:24 AM at NOAA gauge Wi
+ ndmill Point (8636580). Water there has been running about 0.73 ft above
+  predictions. Flood level used 2.5 ft MLLW. Check the VIMS Tidewatch 36-
+ hour forecast (MLLW) before you go: https://www.vims.edu/bayinfo/tidewat
+ ch/locations/noaa/wmpt/ . Map flooding with the Sea Level Rise app for C
+ atch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-WMPT-20270123@vims.edu
+DTSTAMP:20261110T000000Z
+DTSTART;TZID=America/New_York:20270123T101600
+DTEND;TZID=America/New_York:20270123T121600
+SUMMARY:Highest tides of the month near Windmill Point (11% chance of flo
+ oding)
+DESCRIPTION:Predicted high tide 1.12 ft MLLW at 11:16 AM at NOAA gauge Wi
+ ndmill Point (8636580). Water there has been running about 0.73 ft above
+  predictions. Flood level used 2.5 ft MLLW. Check the VIMS Tidewatch 36-
+ hour forecast (MLLW) before you go: https://www.vims.edu/bayinfo/tidewat
+ ch/locations/noaa/wmpt/ . Map flooding with the Sea Level Rise app for C
+ atch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-WMPT-20270219@vims.edu
+DTSTAMP:20261110T000000Z
+DTSTART;TZID=America/New_York:20270219T082000
+DTEND;TZID=America/New_York:20270219T102000
+SUMMARY:Highest tides of the month near Windmill Point (12% chance of flo
+ oding)
+DESCRIPTION:Predicted high tide 1.15 ft MLLW at 9:20 AM at NOAA gauge Win
+ dmill Point (8636580). Water there has been running about 0.73 ft above 
+ predictions. Flood level used 2.5 ft MLLW. Check the VIMS Tidewatch 36-h
+ our forecast (MLLW) before you go: https://www.vims.edu/bayinfo/tidewatc
+ h/locations/noaa/wmpt/ . Map flooding with the Sea Level Rise app for Ca
+ tch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-WMPT-20270220@vims.edu
+DTSTAMP:20261110T000000Z
+DTSTART;TZID=America/New_York:20270220T091100
+DTEND;TZID=America/New_York:20270220T111100
+SUMMARY:Highest tides of the month near Windmill Point (12% chance of flo
+ oding)
+DESCRIPTION:Predicted high tide 1.16 ft MLLW at 10:11 AM at NOAA gauge Wi
+ ndmill Point (8636580). Water there has been running about 0.73 ft above
+  predictions. Flood level used 2.5 ft MLLW. Check the VIMS Tidewatch 36-
+ hour forecast (MLLW) before you go: https://www.vims.edu/bayinfo/tidewat
+ ch/locations/noaa/wmpt/ . Map flooding with the Sea Level Rise app for C
+ atch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-WMPT-20270221@vims.edu
+DTSTAMP:20261110T000000Z
+DTSTART;TZID=America/New_York:20270221T100000
+DTEND;TZID=America/New_York:20270221T120000
+SUMMARY:Highest tides of the month near Windmill Point (12% chance of flo
+ oding)
+DESCRIPTION:Predicted high tide 1.14 ft MLLW at 11:00 AM at NOAA gauge Wi
+ ndmill Point (8636580). Water there has been running about 0.73 ft above
+  predictions. Flood level used 2.5 ft MLLW. Check the VIMS Tidewatch 36-
+ hour forecast (MLLW) before you go: https://www.vims.edu/bayinfo/tidewat
+ ch/locations/noaa/wmpt/ . Map flooding with the Sea Level Rise app for C
+ atch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-WMPT-20270323@vims.edu
+DTSTAMP:20261110T000000Z
+DTSTART;TZID=America/New_York:20270322T230000
+DTEND;TZID=America/New_York:20270323T010000
+SUMMARY:Highest tides of the month near Windmill Point (23% chance of flo
+ oding)
+DESCRIPTION:Predicted high tide 1.41 ft MLLW at 12:00 AM at NOAA gauge Wi
+ ndmill Point (8636580). Water there has been running about 0.73 ft above
+  predictions. Flood level used 2.5 ft MLLW. Check the VIMS Tidewatch 36-
+ hour forecast (MLLW) before you go: https://www.vims.edu/bayinfo/tidewat
+ ch/locations/noaa/wmpt/ . Map flooding with the Sea Level Rise app for C
+ atch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-WMPT-20270324@vims.edu
+DTSTAMP:20261110T000000Z
+DTSTART;TZID=America/New_York:20270323T234400
+DTEND;TZID=America/New_York:20270324T014400
+SUMMARY:Highest tides of the month near Windmill Point (23% chance of flo
+ oding)
+DESCRIPTION:Predicted high tide 1.41 ft MLLW at 12:44 AM at NOAA gauge Wi
+ ndmill Point (8636580). Water there has been running about 0.73 ft above
+  predictions. Flood level used 2.5 ft MLLW. Check the VIMS Tidewatch 36-
+ hour forecast (MLLW) before you go: https://www.vims.edu/bayinfo/tidewat
+ ch/locations/noaa/wmpt/ . Map flooding with the Sea Level Rise app for C
+ atch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-WMPT-20270325@vims.edu
+DTSTAMP:20261110T000000Z
+DTSTART;TZID=America/New_York:20270325T002700
+DTEND;TZID=America/New_York:20270325T022700
+SUMMARY:Highest tides of the month near Windmill Point (21% chance of flo
+ oding)
+DESCRIPTION:Predicted high tide 1.38 ft MLLW at 1:27 AM at NOAA gauge Win
+ dmill Point (8636580). Water there has been running about 0.73 ft above 
+ predictions. Flood level used 2.5 ft MLLW. Check the VIMS Tidewatch 36-h
+ our forecast (MLLW) before you go: https://www.vims.edu/bayinfo/tidewatc
+ h/locations/noaa/wmpt/ . Map flooding with the Sea Level Rise app for Ca
+ tch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-WMPT-20270418@vims.edu
+DTSTAMP:20261110T000000Z
+DTSTART;TZID=America/New_York:20270418T210800
+DTEND;TZID=America/New_York:20270418T230800
+SUMMARY:Highest tides of the month near Windmill Point (28% chance of flo
+ oding)
+DESCRIPTION:Predicted high tide 1.50 ft MLLW at 10:08 PM at NOAA gauge Wi
+ ndmill Point (8636580). Water there has been running about 0.73 ft above
+  predictions. Flood level used 2.5 ft MLLW. Check the VIMS Tidewatch 36-
+ hour forecast (MLLW) before you go: https://www.vims.edu/bayinfo/tidewat
+ ch/locations/noaa/wmpt/ . Map flooding with the Sea Level Rise app for C
+ atch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-WMPT-20270419@vims.edu
+DTSTAMP:20261110T000000Z
+DTSTART;TZID=America/New_York:20270419T215300
+DTEND;TZID=America/New_York:20270419T235300
+SUMMARY:Amplified tide near Windmill Point (32% chance of flooding)
+DESCRIPTION:Predicted high tide 1.55 ft MLLW at 10:53 PM at NOAA gauge Wi
+ ndmill Point (8636580). Water there has been running about 0.73 ft above
+  predictions. Flood level used 2.5 ft MLLW. Check the VIMS Tidewatch 36-
+ hour forecast (MLLW) before you go: https://www.vims.edu/bayinfo/tidewat
+ ch/locations/noaa/wmpt/ . Map flooding with the Sea Level Rise app for C
+ atch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-WMPT-20270420@vims.edu
+DTSTAMP:20261110T000000Z
+DTSTART;TZID=America/New_York:20270420T223600
+DTEND;TZID=America/New_York:20270421T003600
+SUMMARY:Amplified tide near Windmill Point (33% chance of flooding)
+DESCRIPTION:Predicted high tide 1.56 ft MLLW at 11:36 PM at NOAA gauge Wi
+ ndmill Point (8636580). Water there has been running about 0.73 ft above
+  predictions. Flood level used 2.5 ft MLLW. Check the VIMS Tidewatch 36-
+ hour forecast (MLLW) before you go: https://www.vims.edu/bayinfo/tidewat
+ ch/locations/noaa/wmpt/ . Map flooding with the Sea Level Rise app for C
+ atch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-WMPT-20270505@vims.edu
+DTSTAMP:20261110T000000Z
+DTSTART;TZID=America/New_York:20270505T215500
+DTEND;TZID=America/New_York:20270505T235500
+SUMMARY:Amplified tide near Windmill Point (32% chance of flooding)
+DESCRIPTION:Predicted high tide 1.55 ft MLLW at 10:55 PM at NOAA gauge Wi
+ ndmill Point (8636580). Water there has been running about 0.73 ft above
+  predictions. Flood level used 2.5 ft MLLW. Check the VIMS Tidewatch 36-
+ hour forecast (MLLW) before you go: https://www.vims.edu/bayinfo/tidewat
+ ch/locations/noaa/wmpt/ . Map flooding with the Sea Level Rise app for C
+ atch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-WMPT-20270506@vims.edu
+DTSTAMP:20261110T000000Z
+DTSTART;TZID=America/New_York:20270506T223800
+DTEND;TZID=America/New_York:20270507T003800
+SUMMARY:Amplified tide near Windmill Point (35% chance of flooding)
+DESCRIPTION:Predicted high tide 1.60 ft MLLW at 11:38 PM at NOAA gauge Wi
+ ndmill Point (8636580). Water there has been running about 0.73 ft above
+  predictions. Flood level used 2.5 ft MLLW. Check the VIMS Tidewatch 36-
+ hour forecast (MLLW) before you go: https://www.vims.edu/bayinfo/tidewat
+ ch/locations/noaa/wmpt/ . Map flooding with the Sea Level Rise app for C
+ atch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-WMPT-20270508@vims.edu
+DTSTAMP:20261110T000000Z
+DTSTART;TZID=America/New_York:20270507T232400
+DTEND;TZID=America/New_York:20270508T012400
+SUMMARY:Amplified tide near Windmill Point (36% chance of flooding)
+DESCRIPTION:Predicted high tide 1.61 ft MLLW at 12:24 AM at NOAA gauge Wi
+ ndmill Point (8636580). Water there has been running about 0.73 ft above
+  predictions. Flood level used 2.5 ft MLLW. Check the VIMS Tidewatch 36-
+ hour forecast (MLLW) before you go: https://www.vims.edu/bayinfo/tidewat
+ ch/locations/noaa/wmpt/ . Map flooding with the Sea Level Rise app for C
+ atch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-WMPT-20270509@vims.edu
+DTSTAMP:20261110T000000Z
+DTSTART;TZID=America/New_York:20270509T001400
+DTEND;TZID=America/New_York:20270509T021400
+SUMMARY:Amplified tide near Windmill Point (36% chance of flooding)
+DESCRIPTION:Predicted high tide 1.60 ft MLLW at 1:14 AM at NOAA gauge Win
+ dmill Point (8636580). Water there has been running about 0.73 ft above 
+ predictions. Flood level used 2.5 ft MLLW. Check the VIMS Tidewatch 36-h
+ our forecast (MLLW) before you go: https://www.vims.edu/bayinfo/tidewatc
+ h/locations/noaa/wmpt/ . Map flooding with the Sea Level Rise app for Ca
+ tch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-WMPT-20270510@vims.edu
+DTSTAMP:20261110T000000Z
+DTSTART;TZID=America/New_York:20270510T010800
+DTEND;TZID=America/New_York:20270510T030800
+SUMMARY:Amplified tide near Windmill Point (33% chance of flooding)
+DESCRIPTION:Predicted high tide 1.56 ft MLLW at 2:08 AM at NOAA gauge Win
+ dmill Point (8636580). Water there has been running about 0.73 ft above 
+ predictions. Flood level used 2.5 ft MLLW. Check the VIMS Tidewatch 36-h
+ our forecast (MLLW) before you go: https://www.vims.edu/bayinfo/tidewatc
+ h/locations/noaa/wmpt/ . Map flooding with the Sea Level Rise app for Ca
+ tch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-WMPT-20270517@vims.edu
+DTSTAMP:20261110T000000Z
+DTSTART;TZID=America/New_York:20270517T204800
+DTEND;TZID=America/New_York:20270517T224800
+SUMMARY:Amplified tide near Windmill Point (32% chance of flooding)
+DESCRIPTION:Predicted high tide 1.55 ft MLLW at 9:48 PM at NOAA gauge Win
+ dmill Point (8636580). Water there has been running about 0.73 ft above 
+ predictions. Flood level used 2.5 ft MLLW. Check the VIMS Tidewatch 36-h
+ our forecast (MLLW) before you go: https://www.vims.edu/bayinfo/tidewatc
+ h/locations/noaa/wmpt/ . Map flooding with the Sea Level Rise app for Ca
+ tch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-WMPT-20270518@vims.edu
+DTSTAMP:20261110T000000Z
+DTSTART;TZID=America/New_York:20270518T213200
+DTEND;TZID=America/New_York:20270518T233200
+SUMMARY:Amplified tide near Windmill Point (34% chance of flooding)
+DESCRIPTION:Predicted high tide 1.57 ft MLLW at 10:32 PM at NOAA gauge Wi
+ ndmill Point (8636580). Water there has been running about 0.73 ft above
+  predictions. Flood level used 2.5 ft MLLW. Check the VIMS Tidewatch 36-
+ hour forecast (MLLW) before you go: https://www.vims.edu/bayinfo/tidewat
+ ch/locations/noaa/wmpt/ . Map flooding with the Sea Level Rise app for C
+ atch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-WMPT-20270519@vims.edu
+DTSTAMP:20261110T000000Z
+DTSTART;TZID=America/New_York:20270519T221400
+DTEND;TZID=America/New_York:20270520T001400
+SUMMARY:Amplified tide near Windmill Point (32% chance of flooding)
+DESCRIPTION:Predicted high tide 1.55 ft MLLW at 11:14 PM at NOAA gauge Wi
+ ndmill Point (8636580). Water there has been running about 0.73 ft above
+  predictions. Flood level used 2.5 ft MLLW. Check the VIMS Tidewatch 36-
+ hour forecast (MLLW) before you go: https://www.vims.edu/bayinfo/tidewat
+ ch/locations/noaa/wmpt/ . Map flooding with the Sea Level Rise app for C
+ atch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-WMPT-20270603@vims.edu
+DTSTAMP:20261110T000000Z
+DTSTART;TZID=America/New_York:20270603T212900
+DTEND;TZID=America/New_York:20270603T232900
+SUMMARY:Amplified tide near Windmill Point (36% chance of flooding)
+DESCRIPTION:Predicted high tide 1.60 ft MLLW at 10:29 PM at NOAA gauge Wi
+ ndmill Point (8636580). Water there has been running about 0.73 ft above
+  predictions. Flood level used 2.5 ft MLLW. Check the VIMS Tidewatch 36-
+ hour forecast (MLLW) before you go: https://www.vims.edu/bayinfo/tidewat
+ ch/locations/noaa/wmpt/ . Map flooding with the Sea Level Rise app for C
+ atch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-WMPT-20270604@vims.edu
+DTSTAMP:20261110T000000Z
+DTSTART;TZID=America/New_York:20270604T221800
+DTEND;TZID=America/New_York:20270605T001800
+SUMMARY:Amplified tide near Windmill Point (39% chance of flooding)
+DESCRIPTION:Predicted high tide 1.64 ft MLLW at 11:18 PM at NOAA gauge Wi
+ ndmill Point (8636580). Water there has been running about 0.73 ft above
+  predictions. Flood level used 2.5 ft MLLW. Check the VIMS Tidewatch 36-
+ hour forecast (MLLW) before you go: https://www.vims.edu/bayinfo/tidewat
+ ch/locations/noaa/wmpt/ . Map flooding with the Sea Level Rise app for C
+ atch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-WMPT-20270606@vims.edu
+DTSTAMP:20261110T000000Z
+DTSTART;TZID=America/New_York:20270605T231100
+DTEND;TZID=America/New_York:20270606T011100
+SUMMARY:Amplified tide near Windmill Point (40% chance of flooding)
+DESCRIPTION:Predicted high tide 1.65 ft MLLW at 12:11 AM at NOAA gauge Wi
+ ndmill Point (8636580). Water there has been running about 0.73 ft above
+  predictions. Flood level used 2.5 ft MLLW. Check the VIMS Tidewatch 36-
+ hour forecast (MLLW) before you go: https://www.vims.edu/bayinfo/tidewat
+ ch/locations/noaa/wmpt/ . Map flooding with the Sea Level Rise app for C
+ atch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-WMPT-20270607@vims.edu
+DTSTAMP:20261110T000000Z
+DTSTART;TZID=America/New_York:20270607T000500
+DTEND;TZID=America/New_York:20270607T020500
+SUMMARY:Amplified tide near Windmill Point (38% chance of flooding)
+DESCRIPTION:Predicted high tide 1.63 ft MLLW at 1:05 AM at NOAA gauge Win
+ dmill Point (8636580). Water there has been running about 0.73 ft above 
+ predictions. Flood level used 2.5 ft MLLW. Check the VIMS Tidewatch 36-h
+ our forecast (MLLW) before you go: https://www.vims.edu/bayinfo/tidewatc
+ h/locations/noaa/wmpt/ . Map flooding with the Sea Level Rise app for Ca
+ tch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-WMPT-20270608@vims.edu
+DTSTAMP:20261110T000000Z
+DTSTART;TZID=America/New_York:20270608T010100
+DTEND;TZID=America/New_York:20270608T030100
+SUMMARY:Amplified tide near Windmill Point (34% chance of flooding)
+DESCRIPTION:Predicted high tide 1.57 ft MLLW at 2:01 AM at NOAA gauge Win
+ dmill Point (8636580). Water there has been running about 0.73 ft above 
+ predictions. Flood level used 2.5 ft MLLW. Check the VIMS Tidewatch 36-h
+ our forecast (MLLW) before you go: https://www.vims.edu/bayinfo/tidewatc
+ h/locations/noaa/wmpt/ . Map flooding with the Sea Level Rise app for Ca
+ tch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-WMPT-20270701@vims.edu
+DTSTAMP:20261110T000000Z
+DTSTART;TZID=America/New_York:20270701T201500
+DTEND;TZID=America/New_York:20270701T221500
+SUMMARY:Amplified tide near Windmill Point (34% chance of flooding)
+DESCRIPTION:Predicted high tide 1.57 ft MLLW at 9:15 PM at NOAA gauge Win
+ dmill Point (8636580). Water there has been running about 0.73 ft above 
+ predictions. Flood level used 2.5 ft MLLW. Check the VIMS Tidewatch 36-h
+ our forecast (MLLW) before you go: https://www.vims.edu/bayinfo/tidewatc
+ h/locations/noaa/wmpt/ . Map flooding with the Sea Level Rise app for Ca
+ tch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-WMPT-20270702@vims.edu
+DTSTAMP:20261110T000000Z
+DTSTART;TZID=America/New_York:20270702T211000
+DTEND;TZID=America/New_York:20270702T231000
+SUMMARY:Amplified tide near Windmill Point (38% chance of flooding)
+DESCRIPTION:Predicted high tide 1.63 ft MLLW at 10:10 PM at NOAA gauge Wi
+ ndmill Point (8636580). Water there has been running about 0.73 ft above
+  predictions. Flood level used 2.5 ft MLLW. Check the VIMS Tidewatch 36-
+ hour forecast (MLLW) before you go: https://www.vims.edu/bayinfo/tidewat
+ ch/locations/noaa/wmpt/ . Map flooding with the Sea Level Rise app for C
+ atch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-WMPT-20270703@vims.edu
+DTSTAMP:20261110T000000Z
+DTSTART;TZID=America/New_York:20270703T220500
+DTEND;TZID=America/New_York:20270704T000500
+SUMMARY:Amplified tide near Windmill Point (42% chance of flooding)
+DESCRIPTION:Predicted high tide 1.67 ft MLLW at 11:05 PM at NOAA gauge Wi
+ ndmill Point (8636580). Water there has been running about 0.73 ft above
+  predictions. Flood level used 2.5 ft MLLW. Check the VIMS Tidewatch 36-
+ hour forecast (MLLW) before you go: https://www.vims.edu/bayinfo/tidewat
+ ch/locations/noaa/wmpt/ . Map flooding with the Sea Level Rise app for C
+ atch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-WMPT-20270705@vims.edu
+DTSTAMP:20261110T000000Z
+DTSTART;TZID=America/New_York:20270704T230000
+DTEND;TZID=America/New_York:20270705T010000
+SUMMARY:Amplified tide near Windmill Point (42% chance of flooding)
+DESCRIPTION:Predicted high tide 1.68 ft MLLW at 12:00 AM at NOAA gauge Wi
+ ndmill Point (8636580). Water there has been running about 0.73 ft above
+  predictions. Flood level used 2.5 ft MLLW. Check the VIMS Tidewatch 36-
+ hour forecast (MLLW) before you go: https://www.vims.edu/bayinfo/tidewat
+ ch/locations/noaa/wmpt/ . Map flooding with the Sea Level Rise app for C
+ atch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-WMPT-20270706@vims.edu
+DTSTAMP:20261110T000000Z
+DTSTART;TZID=America/New_York:20270705T235500
+DTEND;TZID=America/New_York:20270706T015500
+SUMMARY:Amplified tide near Windmill Point (39% chance of flooding)
+DESCRIPTION:Predicted high tide 1.65 ft MLLW at 12:55 AM at NOAA gauge Wi
+ ndmill Point (8636580). Water there has been running about 0.73 ft above
+  predictions. Flood level used 2.5 ft MLLW. Check the VIMS Tidewatch 36-
+ hour forecast (MLLW) before you go: https://www.vims.edu/bayinfo/tidewat
+ ch/locations/noaa/wmpt/ . Map flooding with the Sea Level Rise app for C
+ atch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-WMPT-20270707@vims.edu
+DTSTAMP:20261110T000000Z
+DTSTART;TZID=America/New_York:20270707T005000
+DTEND;TZID=America/New_York:20270707T025000
+SUMMARY:Amplified tide near Windmill Point (35% chance of flooding)
+DESCRIPTION:Predicted high tide 1.58 ft MLLW at 1:50 AM at NOAA gauge Win
+ dmill Point (8636580). Water there has been running about 0.73 ft above 
+ predictions. Flood level used 2.5 ft MLLW. Check the VIMS Tidewatch 36-h
+ our forecast (MLLW) before you go: https://www.vims.edu/bayinfo/tidewatc
+ h/locations/noaa/wmpt/ . Map flooding with the Sea Level Rise app for Ca
+ tch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-WMPT-20270729@vims.edu
+DTSTAMP:20261110T000000Z
+DTSTART;TZID=America/New_York:20270729T185400
+DTEND;TZID=America/New_York:20270729T205400
+SUMMARY:Amplified tide near Windmill Point (34% chance of flooding)
+DESCRIPTION:Predicted high tide 1.57 ft MLLW at 7:54 PM at NOAA gauge Win
+ dmill Point (8636580). Water there has been running about 0.73 ft above 
+ predictions. Flood level used 2.5 ft MLLW. Check the VIMS Tidewatch 36-h
+ our forecast (MLLW) before you go: https://www.vims.edu/bayinfo/tidewatc
+ h/locations/noaa/wmpt/ . Map flooding with the Sea Level Rise app for Ca
+ tch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-WMPT-20270730@vims.edu
+DTSTAMP:20261110T000000Z
+DTSTART;TZID=America/New_York:20270730T195700
+DTEND;TZID=America/New_York:20270730T215700
+SUMMARY:Amplified tide near Windmill Point (39% chance of flooding)
+DESCRIPTION:Predicted high tide 1.65 ft MLLW at 8:57 PM at NOAA gauge Win
+ dmill Point (8636580). Water there has been running about 0.73 ft above 
+ predictions. Flood level used 2.5 ft MLLW. Check the VIMS Tidewatch 36-h
+ our forecast (MLLW) before you go: https://www.vims.edu/bayinfo/tidewatc
+ h/locations/noaa/wmpt/ . Map flooding with the Sea Level Rise app for Ca
+ tch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-WMPT-20270731@vims.edu
+DTSTAMP:20261110T000000Z
+DTSTART;TZID=America/New_York:20270731T205700
+DTEND;TZID=America/New_York:20270731T225700
+SUMMARY:Amplified tide near Windmill Point (44% chance of flooding)
+DESCRIPTION:Predicted high tide 1.71 ft MLLW at 9:57 PM at NOAA gauge Win
+ dmill Point (8636580). Water there has been running about 0.73 ft above 
+ predictions. Flood level used 2.5 ft MLLW. Check the VIMS Tidewatch 36-h
+ our forecast (MLLW) before you go: https://www.vims.edu/bayinfo/tidewatc
+ h/locations/noaa/wmpt/ . Map flooding with the Sea Level Rise app for Ca
+ tch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-WMPT-20270801@vims.edu
+DTSTAMP:20261110T000000Z
+DTSTART;TZID=America/New_York:20270801T215300
+DTEND;TZID=America/New_York:20270801T235300
+SUMMARY:Amplified tide near Windmill Point (48% chance of flooding)
+DESCRIPTION:Predicted high tide 1.74 ft MLLW at 10:53 PM at NOAA gauge Wi
+ ndmill Point (8636580). Water there has been running about 0.73 ft above
+  predictions. Flood level used 2.5 ft MLLW. Check the VIMS Tidewatch 36-
+ hour forecast (MLLW) before you go: https://www.vims.edu/bayinfo/tidewat
+ ch/locations/noaa/wmpt/ . Map flooding with the Sea Level Rise app for C
+ atch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-WMPT-20270802@vims.edu
+DTSTAMP:20261110T000000Z
+DTSTART;TZID=America/New_York:20270802T224700
+DTEND;TZID=America/New_York:20270803T004700
+SUMMARY:Amplified tide near Windmill Point (48% chance of flooding)
+DESCRIPTION:Predicted high tide 1.74 ft MLLW at 11:47 PM at NOAA gauge Wi
+ ndmill Point (8636580). Water there has been running about 0.73 ft above
+  predictions. Flood level used 2.5 ft MLLW. Check the VIMS Tidewatch 36-
+ hour forecast (MLLW) before you go: https://www.vims.edu/bayinfo/tidewat
+ ch/locations/noaa/wmpt/ . Map flooding with the Sea Level Rise app for C
+ atch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-WMPT-20270803@vims.edu
+DTSTAMP:20261110T000000Z
+DTSTART;TZID=America/New_York:20270803T111100
+DTEND;TZID=America/New_York:20270803T131100
+SUMMARY:Amplified tide near Windmill Point (33% chance of flooding)
+DESCRIPTION:Predicted high tide 1.56 ft MLLW at 12:11 PM at NOAA gauge Wi
+ ndmill Point (8636580). Water there has been running about 0.73 ft above
+  predictions. Flood level used 2.5 ft MLLW. Check the VIMS Tidewatch 36-
+ hour forecast (MLLW) before you go: https://www.vims.edu/bayinfo/tidewat
+ ch/locations/noaa/wmpt/ . Map flooding with the Sea Level Rise app for C
+ atch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-WMPT-20270804@vims.edu
+DTSTAMP:20261110T000000Z
+DTSTART;TZID=America/New_York:20270804T120500
+DTEND;TZID=America/New_York:20270804T140500
+SUMMARY:Amplified tide near Windmill Point (44% chance of flooding)
+DESCRIPTION:Predicted high tide 1.62 ft MLLW at 1:05 PM at NOAA gauge Win
+ dmill Point (8636580). Water there has been running about 0.73 ft above 
+ predictions. Flood level used 2.5 ft MLLW. Check the VIMS Tidewatch 36-h
+ our forecast (MLLW) before you go: https://www.vims.edu/bayinfo/tidewatc
+ h/locations/noaa/wmpt/ . Map flooding with the Sea Level Rise app for Ca
+ tch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-WMPT-20270805@vims.edu
+DTSTAMP:20261110T000000Z
+DTSTART;TZID=America/New_York:20270805T125800
+DTEND;TZID=America/New_York:20270805T145800
+SUMMARY:Amplified tide near Windmill Point (40% chance of flooding)
+DESCRIPTION:Predicted high tide 1.66 ft MLLW at 1:58 PM at NOAA gauge Win
+ dmill Point (8636580). Water there has been running about 0.73 ft above 
+ predictions. Flood level used 2.5 ft MLLW. Check the VIMS Tidewatch 36-h
+ our forecast (MLLW) before you go: https://www.vims.edu/bayinfo/tidewatc
+ h/locations/noaa/wmpt/ . Map flooding with the Sea Level Rise app for Ca
+ tch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-WMPT-20270806@vims.edu
+DTSTAMP:20261110T000000Z
+DTSTART;TZID=America/New_York:20270806T135200
+DTEND;TZID=America/New_York:20270806T155200
+SUMMARY:Amplified tide near Windmill Point (41% chance of flooding)
+DESCRIPTION:Predicted high tide 1.66 ft MLLW at 2:52 PM at NOAA gauge Win
+ dmill Point (8636580). Water there has been running about 0.73 ft above 
+ predictions. Flood level used 2.5 ft MLLW. Check the VIMS Tidewatch 36-h
+ our forecast (MLLW) before you go: https://www.vims.edu/bayinfo/tidewatc
+ h/locations/noaa/wmpt/ . Map flooding with the Sea Level Rise app for Ca
+ tch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-WMPT-20270807@vims.edu
+DTSTAMP:20261110T000000Z
+DTSTART;TZID=America/New_York:20270807T144700
+DTEND;TZID=America/New_York:20270807T164700
+SUMMARY:Amplified tide near Windmill Point (39% chance of flooding)
+DESCRIPTION:Predicted high tide 1.64 ft MLLW at 3:47 PM at NOAA gauge Win
+ dmill Point (8636580). Water there has been running about 0.73 ft above 
+ predictions. Flood level used 2.5 ft MLLW. Check the VIMS Tidewatch 36-h
+ our forecast (MLLW) before you go: https://www.vims.edu/bayinfo/tidewatc
+ h/locations/noaa/wmpt/ . Map flooding with the Sea Level Rise app for Ca
+ tch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-WMPT-20270808@vims.edu
+DTSTAMP:20261110T000000Z
+DTSTART;TZID=America/New_York:20270808T154600
+DTEND;TZID=America/New_York:20270808T174600
+SUMMARY:Amplified tide near Windmill Point (35% chance of flooding)
+DESCRIPTION:Predicted high tide 1.60 ft MLLW at 4:46 PM at NOAA gauge Win
+ dmill Point (8636580). Water there has been running about 0.73 ft above 
+ predictions. Flood level used 2.5 ft MLLW. Check the VIMS Tidewatch 36-h
+ our forecast (MLLW) before you go: https://www.vims.edu/bayinfo/tidewatc
+ h/locations/noaa/wmpt/ . Map flooding with the Sea Level Rise app for Ca
+ tch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-WMPT-20270809@vims.edu
+DTSTAMP:20261110T000000Z
+DTSTART;TZID=America/New_York:20270809T164900
+DTEND;TZID=America/New_York:20270809T184900
+SUMMARY:Amplified tide near Windmill Point (32% chance of flooding)
+DESCRIPTION:Predicted high tide 1.55 ft MLLW at 5:49 PM at NOAA gauge Win
+ dmill Point (8636580). Water there has been running about 0.73 ft above 
+ predictions. Flood level used 2.5 ft MLLW. Check the VIMS Tidewatch 36-h
+ our forecast (MLLW) before you go: https://www.vims.edu/bayinfo/tidewatc
+ h/locations/noaa/wmpt/ . Map flooding with the Sea Level Rise app for Ca
+ tch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-WMPT-20270815@vims.edu
+DTSTAMP:20261110T000000Z
+DTSTART;TZID=America/New_York:20270815T215400
+DTEND;TZID=America/New_York:20270815T235400
+SUMMARY:Amplified tide near Windmill Point (33% chance of flooding)
+DESCRIPTION:Predicted high tide 1.56 ft MLLW at 10:54 PM at NOAA gauge Wi
+ ndmill Point (8636580). Water there has been running about 0.73 ft above
+  predictions. Flood level used 2.5 ft MLLW. Check the VIMS Tidewatch 36-
+ hour forecast (MLLW) before you go: https://www.vims.edu/bayinfo/tidewat
+ ch/locations/noaa/wmpt/ . Map flooding with the Sea Level Rise app for C
+ atch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-WMPT-20270816@vims.edu
+DTSTAMP:20261110T000000Z
+DTSTART;TZID=America/New_York:20270816T223000
+DTEND;TZID=America/New_York:20270817T003000
+SUMMARY:Amplified tide near Windmill Point (33% chance of flooding)
+DESCRIPTION:Predicted high tide 1.57 ft MLLW at 11:30 PM at NOAA gauge Wi
+ ndmill Point (8636580). Water there has been running about 0.73 ft above
+  predictions. Flood level used 2.5 ft MLLW. Check the VIMS Tidewatch 36-
+ hour forecast (MLLW) before you go: https://www.vims.edu/bayinfo/tidewat
+ ch/locations/noaa/wmpt/ . Map flooding with the Sea Level Rise app for C
+ atch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-WMPT-20270818@vims.edu
+DTSTAMP:20261110T000000Z
+DTSTART;TZID=America/New_York:20270818T112200
+DTEND;TZID=America/New_York:20270818T132200
+SUMMARY:Amplified tide near Windmill Point (32% chance of flooding)
+DESCRIPTION:Predicted high tide 1.49 ft MLLW at 12:22 PM at NOAA gauge Wi
+ ndmill Point (8636580). Water there has been running about 0.73 ft above
+  predictions. Flood level used 2.5 ft MLLW. Check the VIMS Tidewatch 36-
+ hour forecast (MLLW) before you go: https://www.vims.edu/bayinfo/tidewat
+ ch/locations/noaa/wmpt/ . Map flooding with the Sea Level Rise app for C
+ atch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-WMPT-20270820@vims.edu
+DTSTAMP:20261110T000000Z
+DTSTART;TZID=America/New_York:20270820T122500
+DTEND;TZID=America/New_York:20270820T142500
+SUMMARY:Amplified tide near Windmill Point (32% chance of flooding)
+DESCRIPTION:Predicted high tide 1.55 ft MLLW at 1:25 PM at NOAA gauge Win
+ dmill Point (8636580). Water there has been running about 0.73 ft above 
+ predictions. Flood level used 2.5 ft MLLW. Check the VIMS Tidewatch 36-h
+ our forecast (MLLW) before you go: https://www.vims.edu/bayinfo/tidewatc
+ h/locations/noaa/wmpt/ . Map flooding with the Sea Level Rise app for Ca
+ tch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-WMPT-20270821@vims.edu
+DTSTAMP:20261110T000000Z
+DTSTART;TZID=America/New_York:20270821T125900
+DTEND;TZID=America/New_York:20270821T145900
+SUMMARY:Amplified tide near Windmill Point (34% chance of flooding)
+DESCRIPTION:Predicted high tide 1.58 ft MLLW at 1:59 PM at NOAA gauge Win
+ dmill Point (8636580). Water there has been running about 0.73 ft above 
+ predictions. Flood level used 2.5 ft MLLW. Check the VIMS Tidewatch 36-h
+ our forecast (MLLW) before you go: https://www.vims.edu/bayinfo/tidewatc
+ h/locations/noaa/wmpt/ . Map flooding with the Sea Level Rise app for Ca
+ tch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-WMPT-20270822@vims.edu
+DTSTAMP:20261110T000000Z
+DTSTART;TZID=America/New_York:20270822T133800
+DTEND;TZID=America/New_York:20270822T153800
+SUMMARY:Amplified tide near Windmill Point (35% chance of flooding)
+DESCRIPTION:Predicted high tide 1.59 ft MLLW at 2:38 PM at NOAA gauge Win
+ dmill Point (8636580). Water there has been running about 0.73 ft above 
+ predictions. Flood level used 2.5 ft MLLW. Check the VIMS Tidewatch 36-h
+ our forecast (MLLW) before you go: https://www.vims.edu/bayinfo/tidewatc
+ h/locations/noaa/wmpt/ . Map flooding with the Sea Level Rise app for Ca
+ tch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-WMPT-20270823@vims.edu
+DTSTAMP:20261110T000000Z
+DTSTART;TZID=America/New_York:20270823T142100
+DTEND;TZID=America/New_York:20270823T162100
+SUMMARY:Amplified tide near Windmill Point (36% chance of flooding)
+DESCRIPTION:Predicted high tide 1.60 ft MLLW at 3:21 PM at NOAA gauge Win
+ dmill Point (8636580). Water there has been running about 0.73 ft above 
+ predictions. Flood level used 2.5 ft MLLW. Check the VIMS Tidewatch 36-h
+ our forecast (MLLW) before you go: https://www.vims.edu/bayinfo/tidewatc
+ h/locations/noaa/wmpt/ . Map flooding with the Sea Level Rise app for Ca
+ tch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-WMPT-20270824@vims.edu
+DTSTAMP:20261110T000000Z
+DTSTART;TZID=America/New_York:20270824T151300
+DTEND;TZID=America/New_York:20270824T171300
+SUMMARY:Amplified tide near Windmill Point (36% chance of flooding)
+DESCRIPTION:Predicted high tide 1.61 ft MLLW at 4:13 PM at NOAA gauge Win
+ dmill Point (8636580). Water there has been running about 0.73 ft above 
+ predictions. Flood level used 2.5 ft MLLW. Check the VIMS Tidewatch 36-h
+ our forecast (MLLW) before you go: https://www.vims.edu/bayinfo/tidewatc
+ h/locations/noaa/wmpt/ . Map flooding with the Sea Level Rise app for Ca
+ tch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-WMPT-20270825@vims.edu
+DTSTAMP:20261110T000000Z
+DTSTART;TZID=America/New_York:20270825T161400
+DTEND;TZID=America/New_York:20270825T181400
+SUMMARY:Amplified tide near Windmill Point (37% chance of flooding)
+DESCRIPTION:Predicted high tide 1.62 ft MLLW at 5:14 PM at NOAA gauge Win
+ dmill Point (8636580). Water there has been running about 0.73 ft above 
+ predictions. Flood level used 2.5 ft MLLW. Check the VIMS Tidewatch 36-h
+ our forecast (MLLW) before you go: https://www.vims.edu/bayinfo/tidewatc
+ h/locations/noaa/wmpt/ . Map flooding with the Sea Level Rise app for Ca
+ tch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-WMPT-20270826@vims.edu
+DTSTAMP:20261110T000000Z
+DTSTART;TZID=America/New_York:20270826T172500
+DTEND;TZID=America/New_York:20270826T192500
+SUMMARY:Amplified tide near Windmill Point (39% chance of flooding)
+DESCRIPTION:Predicted high tide 1.64 ft MLLW at 6:25 PM at NOAA gauge Win
+ dmill Point (8636580). Water there has been running about 0.73 ft above 
+ predictions. Flood level used 2.5 ft MLLW. Check the VIMS Tidewatch 36-h
+ our forecast (MLLW) before you go: https://www.vims.edu/bayinfo/tidewatc
+ h/locations/noaa/wmpt/ . Map flooding with the Sea Level Rise app for Ca
+ tch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-WMPT-20270827@vims.edu
+DTSTAMP:20261110T000000Z
+DTSTART;TZID=America/New_York:20270827T183900
+DTEND;TZID=America/New_York:20270827T203900
+SUMMARY:Amplified tide near Windmill Point (42% chance of flooding)
+DESCRIPTION:Predicted high tide 1.68 ft MLLW at 7:39 PM at NOAA gauge Win
+ dmill Point (8636580). Water there has been running about 0.73 ft above 
+ predictions. Flood level used 2.5 ft MLLW. Check the VIMS Tidewatch 36-h
+ our forecast (MLLW) before you go: https://www.vims.edu/bayinfo/tidewatc
+ h/locations/noaa/wmpt/ . Map flooding with the Sea Level Rise app for Ca
+ tch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-WMPT-20270828@vims.edu
+DTSTAMP:20261110T000000Z
+DTSTART;TZID=America/New_York:20270828T194600
+DTEND;TZID=America/New_York:20270828T214600
+SUMMARY:Amplified tide near Windmill Point (47% chance of flooding)
+DESCRIPTION:Predicted high tide 1.74 ft MLLW at 8:46 PM at NOAA gauge Win
+ dmill Point (8636580). Water there has been running about 0.73 ft above 
+ predictions. Flood level used 2.5 ft MLLW. Check the VIMS Tidewatch 36-h
+ our forecast (MLLW) before you go: https://www.vims.edu/bayinfo/tidewatc
+ h/locations/noaa/wmpt/ . Map flooding with the Sea Level Rise app for Ca
+ tch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-WMPT-20270829@vims.edu
+DTSTAMP:20261110T000000Z
+DTSTART;TZID=America/New_York:20270829T204500
+DTEND;TZID=America/New_York:20270829T224500
+SUMMARY:King tide near Windmill Point (52% chance of flooding)
+DESCRIPTION:Predicted high tide 1.78 ft MLLW at 9:45 PM at NOAA gauge Win
+ dmill Point (8636580). Water there has been running about 0.73 ft above 
+ predictions. Flood level used 2.5 ft MLLW. Check the VIMS Tidewatch 36-h
+ our forecast (MLLW) before you go: https://www.vims.edu/bayinfo/tidewatc
+ h/locations/noaa/wmpt/ . Map flooding with the Sea Level Rise app for Ca
+ tch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-WMPT-20270830@vims.edu
+DTSTAMP:20261110T000000Z
+DTSTART;TZID=America/New_York:20270830T213900
+DTEND;TZID=America/New_York:20270830T233900
+SUMMARY:King tide near Windmill Point (54% chance of flooding)
+DESCRIPTION:Predicted high tide 1.80 ft MLLW at 10:39 PM at NOAA gauge Wi
+ ndmill Point (8636580). Water there has been running about 0.73 ft above
+  predictions. Flood level used 2.5 ft MLLW. Check the VIMS Tidewatch 36-
+ hour forecast (MLLW) before you go: https://www.vims.edu/bayinfo/tidewat
+ ch/locations/noaa/wmpt/ . Map flooding with the Sea Level Rise app for C
+ atch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-WMPT-20270831@vims.edu
+DTSTAMP:20261110T000000Z
+DTSTART;TZID=America/New_York:20270831T100100
+DTEND;TZID=America/New_York:20270831T120100
+SUMMARY:King tide near Windmill Point (53% chance of flooding)
+DESCRIPTION:Predicted high tide 1.73 ft MLLW at 11:01 AM at NOAA gauge Wi
+ ndmill Point (8636580). Water there has been running about 0.73 ft above
+  predictions. Flood level used 2.5 ft MLLW. Check the VIMS Tidewatch 36-
+ hour forecast (MLLW) before you go: https://www.vims.edu/bayinfo/tidewat
+ ch/locations/noaa/wmpt/ . Map flooding with the Sea Level Rise app for C
+ atch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-WMPT-20270901@vims.edu
+DTSTAMP:20261110T000000Z
+DTSTART;TZID=America/New_York:20270901T105200
+DTEND;TZID=America/New_York:20270901T125200
+SUMMARY:King tide near Windmill Point (56% chance of flooding)
+DESCRIPTION:Predicted high tide 1.82 ft MLLW at 11:52 AM at NOAA gauge Wi
+ ndmill Point (8636580). Water there has been running about 0.73 ft above
+  predictions. Flood level used 2.5 ft MLLW. Check the VIMS Tidewatch 36-
+ hour forecast (MLLW) before you go: https://www.vims.edu/bayinfo/tidewat
+ ch/locations/noaa/wmpt/ . Map flooding with the Sea Level Rise app for C
+ atch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-WMPT-20270902@vims.edu
+DTSTAMP:20261110T000000Z
+DTSTART;TZID=America/New_York:20270902T114200
+DTEND;TZID=America/New_York:20270902T134200
+SUMMARY:King tide near Windmill Point (59% chance of flooding)
+DESCRIPTION:Predicted high tide 1.86 ft MLLW at 12:42 PM at NOAA gauge Wi
+ ndmill Point (8636580). Water there has been running about 0.73 ft above
+  predictions. Flood level used 2.5 ft MLLW. Check the VIMS Tidewatch 36-
+ hour forecast (MLLW) before you go: https://www.vims.edu/bayinfo/tidewat
+ ch/locations/noaa/wmpt/ . Map flooding with the Sea Level Rise app for C
+ atch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-WMPT-20270903@vims.edu
+DTSTAMP:20261110T000000Z
+DTSTART;TZID=America/New_York:20270903T123100
+DTEND;TZID=America/New_York:20270903T143100
+SUMMARY:King tide near Windmill Point (59% chance of flooding)
+DESCRIPTION:Predicted high tide 1.86 ft MLLW at 1:31 PM at NOAA gauge Win
+ dmill Point (8636580). Water there has been running about 0.73 ft above 
+ predictions. Flood level used 2.5 ft MLLW. Check the VIMS Tidewatch 36-h
+ our forecast (MLLW) before you go: https://www.vims.edu/bayinfo/tidewatc
+ h/locations/noaa/wmpt/ . Map flooding with the Sea Level Rise app for Ca
+ tch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-WMPT-20270904@vims.edu
+DTSTAMP:20261110T000000Z
+DTSTART;TZID=America/New_York:20270904T132100
+DTEND;TZID=America/New_York:20270904T152100
+SUMMARY:King tide near Windmill Point (56% chance of flooding)
+DESCRIPTION:Predicted high tide 1.82 ft MLLW at 2:21 PM at NOAA gauge Win
+ dmill Point (8636580). Water there has been running about 0.73 ft above 
+ predictions. Flood level used 2.5 ft MLLW. Check the VIMS Tidewatch 36-h
+ our forecast (MLLW) before you go: https://www.vims.edu/bayinfo/tidewatc
+ h/locations/noaa/wmpt/ . Map flooding with the Sea Level Rise app for Ca
+ tch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-WMPT-20270905@vims.edu
+DTSTAMP:20261110T000000Z
+DTSTART;TZID=America/New_York:20270905T141300
+DTEND;TZID=America/New_York:20270905T161300
+SUMMARY:King tide near Windmill Point (49% chance of flooding)
+DESCRIPTION:Predicted high tide 1.76 ft MLLW at 3:13 PM at NOAA gauge Win
+ dmill Point (8636580). Water there has been running about 0.73 ft above 
+ predictions. Flood level used 2.5 ft MLLW. Check the VIMS Tidewatch 36-h
+ our forecast (MLLW) before you go: https://www.vims.edu/bayinfo/tidewatc
+ h/locations/noaa/wmpt/ . Map flooding with the Sea Level Rise app for Ca
+ tch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-WMPT-20270906@vims.edu
+DTSTAMP:20261110T000000Z
+DTSTART;TZID=America/New_York:20270906T150900
+DTEND;TZID=America/New_York:20270906T170900
+SUMMARY:Amplified tide near Windmill Point (42% chance of flooding)
+DESCRIPTION:Predicted high tide 1.68 ft MLLW at 4:09 PM at NOAA gauge Win
+ dmill Point (8636580). Water there has been running about 0.73 ft above 
+ predictions. Flood level used 2.5 ft MLLW. Check the VIMS Tidewatch 36-h
+ our forecast (MLLW) before you go: https://www.vims.edu/bayinfo/tidewatc
+ h/locations/noaa/wmpt/ . Map flooding with the Sea Level Rise app for Ca
+ tch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-WMPT-20270907@vims.edu
+DTSTAMP:20261110T000000Z
+DTSTART;TZID=America/New_York:20270907T161000
+DTEND;TZID=America/New_York:20270907T181000
+SUMMARY:Amplified tide near Windmill Point (36% chance of flooding)
+DESCRIPTION:Predicted high tide 1.60 ft MLLW at 5:10 PM at NOAA gauge Win
+ dmill Point (8636580). Water there has been running about 0.73 ft above 
+ predictions. Flood level used 2.5 ft MLLW. Check the VIMS Tidewatch 36-h
+ our forecast (MLLW) before you go: https://www.vims.edu/bayinfo/tidewatc
+ h/locations/noaa/wmpt/ . Map flooding with the Sea Level Rise app for Ca
+ tch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-WMPT-20270908@vims.edu
+DTSTAMP:20261110T000000Z
+DTSTART;TZID=America/New_York:20270908T171700
+DTEND;TZID=America/New_York:20270908T191700
+SUMMARY:Amplified tide near Windmill Point (33% chance of flooding)
+DESCRIPTION:Predicted high tide 1.56 ft MLLW at 6:17 PM at NOAA gauge Win
+ dmill Point (8636580). Water there has been running about 0.73 ft above 
+ predictions. Flood level used 2.5 ft MLLW. Check the VIMS Tidewatch 36-h
+ our forecast (MLLW) before you go: https://www.vims.edu/bayinfo/tidewatc
+ h/locations/noaa/wmpt/ . Map flooding with the Sea Level Rise app for Ca
+ tch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-WMPT-20270910@vims.edu
+DTSTAMP:20261110T000000Z
+DTSTART;TZID=America/New_York:20270910T191600
+DTEND;TZID=America/New_York:20270910T211600
+SUMMARY:Amplified tide near Windmill Point (32% chance of flooding)
+DESCRIPTION:Predicted high tide 1.55 ft MLLW at 8:16 PM at NOAA gauge Win
+ dmill Point (8636580). Water there has been running about 0.73 ft above 
+ predictions. Flood level used 2.5 ft MLLW. Check the VIMS Tidewatch 36-h
+ our forecast (MLLW) before you go: https://www.vims.edu/bayinfo/tidewatc
+ h/locations/noaa/wmpt/ . Map flooding with the Sea Level Rise app for Ca
+ tch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-WMPT-20270911@vims.edu
+DTSTAMP:20261110T000000Z
+DTSTART;TZID=America/New_York:20270911T200400
+DTEND;TZID=America/New_York:20270911T220400
+SUMMARY:Amplified tide near Windmill Point (34% chance of flooding)
+DESCRIPTION:Predicted high tide 1.58 ft MLLW at 9:04 PM at NOAA gauge Win
+ dmill Point (8636580). Water there has been running about 0.73 ft above 
+ predictions. Flood level used 2.5 ft MLLW. Check the VIMS Tidewatch 36-h
+ our forecast (MLLW) before you go: https://www.vims.edu/bayinfo/tidewatc
+ h/locations/noaa/wmpt/ . Map flooding with the Sea Level Rise app for Ca
+ tch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-WMPT-20270912@vims.edu
+DTSTAMP:20261110T000000Z
+DTSTART;TZID=America/New_York:20270912T082500
+DTEND;TZID=America/New_York:20270912T102500
+SUMMARY:Amplified tide near Windmill Point (35% chance of flooding)
+DESCRIPTION:Predicted high tide 1.46 ft MLLW at 9:25 AM at NOAA gauge Win
+ dmill Point (8636580). Water there has been running about 0.73 ft above 
+ predictions. Flood level used 2.5 ft MLLW. Check the VIMS Tidewatch 36-h
+ our forecast (MLLW) before you go: https://www.vims.edu/bayinfo/tidewatc
+ h/locations/noaa/wmpt/ . Map flooding with the Sea Level Rise app for Ca
+ tch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-WMPT-20270913@vims.edu
+DTSTAMP:20261110T000000Z
+DTSTART;TZID=America/New_York:20270913T090500
+DTEND;TZID=America/New_York:20270913T110500
+SUMMARY:Amplified tide near Windmill Point (36% chance of flooding)
+DESCRIPTION:Predicted high tide 1.52 ft MLLW at 10:05 AM at NOAA gauge Wi
+ ndmill Point (8636580). Water there has been running about 0.73 ft above
+  predictions. Flood level used 2.5 ft MLLW. Check the VIMS Tidewatch 36-
+ hour forecast (MLLW) before you go: https://www.vims.edu/bayinfo/tidewat
+ ch/locations/noaa/wmpt/ . Map flooding with the Sea Level Rise app for C
+ atch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-WMPT-20270914@vims.edu
+DTSTAMP:20261110T000000Z
+DTSTART;TZID=America/New_York:20270914T094100
+DTEND;TZID=America/New_York:20270914T114100
+SUMMARY:Amplified tide near Windmill Point (36% chance of flooding)
+DESCRIPTION:Predicted high tide 1.59 ft MLLW at 10:41 AM at NOAA gauge Wi
+ ndmill Point (8636580). Water there has been running about 0.73 ft above
+  predictions. Flood level used 2.5 ft MLLW. Check the VIMS Tidewatch 36-
+ hour forecast (MLLW) before you go: https://www.vims.edu/bayinfo/tidewat
+ ch/locations/noaa/wmpt/ . Map flooding with the Sea Level Rise app for C
+ atch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-WMPT-20270915@vims.edu
+DTSTAMP:20261110T000000Z
+DTSTART;TZID=America/New_York:20270915T101500
+DTEND;TZID=America/New_York:20270915T121500
+SUMMARY:Amplified tide near Windmill Point (39% chance of flooding)
+DESCRIPTION:Predicted high tide 1.64 ft MLLW at 11:15 AM at NOAA gauge Wi
+ ndmill Point (8636580). Water there has been running about 0.73 ft above
+  predictions. Flood level used 2.5 ft MLLW. Check the VIMS Tidewatch 36-
+ hour forecast (MLLW) before you go: https://www.vims.edu/bayinfo/tidewat
+ ch/locations/noaa/wmpt/ . Map flooding with the Sea Level Rise app for C
+ atch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-WMPT-20270916@vims.edu
+DTSTAMP:20261110T000000Z
+DTSTART;TZID=America/New_York:20270916T104600
+DTEND;TZID=America/New_York:20270916T124600
+SUMMARY:Amplified tide near Windmill Point (43% chance of flooding)
+DESCRIPTION:Predicted high tide 1.69 ft MLLW at 11:46 AM at NOAA gauge Wi
+ ndmill Point (8636580). Water there has been running about 0.73 ft above
+  predictions. Flood level used 2.5 ft MLLW. Check the VIMS Tidewatch 36-
+ hour forecast (MLLW) before you go: https://www.vims.edu/bayinfo/tidewat
+ ch/locations/noaa/wmpt/ . Map flooding with the Sea Level Rise app for C
+ atch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-WMPT-20270917@vims.edu
+DTSTAMP:20261110T000000Z
+DTSTART;TZID=America/New_York:20270917T111700
+DTEND;TZID=America/New_York:20270917T131700
+SUMMARY:Amplified tide near Windmill Point (46% chance of flooding)
+DESCRIPTION:Predicted high tide 1.72 ft MLLW at 12:17 PM at NOAA gauge Wi
+ ndmill Point (8636580). Water there has been running about 0.73 ft above
+  predictions. Flood level used 2.5 ft MLLW. Check the VIMS Tidewatch 36-
+ hour forecast (MLLW) before you go: https://www.vims.edu/bayinfo/tidewat
+ ch/locations/noaa/wmpt/ . Map flooding with the Sea Level Rise app for C
+ atch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-WMPT-20270918@vims.edu
+DTSTAMP:20261110T000000Z
+DTSTART;TZID=America/New_York:20270918T115000
+DTEND;TZID=America/New_York:20270918T135000
+SUMMARY:Amplified tide near Windmill Point (47% chance of flooding)
+DESCRIPTION:Predicted high tide 1.74 ft MLLW at 12:50 PM at NOAA gauge Wi
+ ndmill Point (8636580). Water there has been running about 0.73 ft above
+  predictions. Flood level used 2.5 ft MLLW. Check the VIMS Tidewatch 36-
+ hour forecast (MLLW) before you go: https://www.vims.edu/bayinfo/tidewat
+ ch/locations/noaa/wmpt/ . Map flooding with the Sea Level Rise app for C
+ atch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-WMPT-20270919@vims.edu
+DTSTAMP:20261110T000000Z
+DTSTART;TZID=America/New_York:20270919T122700
+DTEND;TZID=America/New_York:20270919T142700
+SUMMARY:Amplified tide near Windmill Point (48% chance of flooding)
+DESCRIPTION:Predicted high tide 1.75 ft MLLW at 1:27 PM at NOAA gauge Win
+ dmill Point (8636580). Water there has been running about 0.73 ft above 
+ predictions. Flood level used 2.5 ft MLLW. Check the VIMS Tidewatch 36-h
+ our forecast (MLLW) before you go: https://www.vims.edu/bayinfo/tidewatc
+ h/locations/noaa/wmpt/ . Map flooding with the Sea Level Rise app for Ca
+ tch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-WMPT-20270920@vims.edu
+DTSTAMP:20261110T000000Z
+DTSTART;TZID=America/New_York:20270920T130800
+DTEND;TZID=America/New_York:20270920T150800
+SUMMARY:Amplified tide near Windmill Point (48% chance of flooding)
+DESCRIPTION:Predicted high tide 1.74 ft MLLW at 2:08 PM at NOAA gauge Win
+ dmill Point (8636580). Water there has been running about 0.73 ft above 
+ predictions. Flood level used 2.5 ft MLLW. Check the VIMS Tidewatch 36-h
+ our forecast (MLLW) before you go: https://www.vims.edu/bayinfo/tidewatc
+ h/locations/noaa/wmpt/ . Map flooding with the Sea Level Rise app for Ca
+ tch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-WMPT-20270921@vims.edu
+DTSTAMP:20261110T000000Z
+DTSTART;TZID=America/New_York:20270921T135600
+DTEND;TZID=America/New_York:20270921T155600
+SUMMARY:Amplified tide near Windmill Point (46% chance of flooding)
+DESCRIPTION:Predicted high tide 1.73 ft MLLW at 2:56 PM at NOAA gauge Win
+ dmill Point (8636580). Water there has been running about 0.73 ft above 
+ predictions. Flood level used 2.5 ft MLLW. Check the VIMS Tidewatch 36-h
+ our forecast (MLLW) before you go: https://www.vims.edu/bayinfo/tidewatc
+ h/locations/noaa/wmpt/ . Map flooding with the Sea Level Rise app for Ca
+ tch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-WMPT-20270922@vims.edu
+DTSTAMP:20261110T000000Z
+DTSTART;TZID=America/New_York:20270922T145100
+DTEND;TZID=America/New_York:20270922T165100
+SUMMARY:Amplified tide near Windmill Point (44% chance of flooding)
+DESCRIPTION:Predicted high tide 1.71 ft MLLW at 3:51 PM at NOAA gauge Win
+ dmill Point (8636580). Water there has been running about 0.73 ft above 
+ predictions. Flood level used 2.5 ft MLLW. Check the VIMS Tidewatch 36-h
+ our forecast (MLLW) before you go: https://www.vims.edu/bayinfo/tidewatc
+ h/locations/noaa/wmpt/ . Map flooding with the Sea Level Rise app for Ca
+ tch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-WMPT-20270923@vims.edu
+DTSTAMP:20261110T000000Z
+DTSTART;TZID=America/New_York:20270923T155600
+DTEND;TZID=America/New_York:20270923T175600
+SUMMARY:Amplified tide near Windmill Point (42% chance of flooding)
+DESCRIPTION:Predicted high tide 1.68 ft MLLW at 4:56 PM at NOAA gauge Win
+ dmill Point (8636580). Water there has been running about 0.73 ft above 
+ predictions. Flood level used 2.5 ft MLLW. Check the VIMS Tidewatch 36-h
+ our forecast (MLLW) before you go: https://www.vims.edu/bayinfo/tidewatc
+ h/locations/noaa/wmpt/ . Map flooding with the Sea Level Rise app for Ca
+ tch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-WMPT-20270924@vims.edu
+DTSTAMP:20261110T000000Z
+DTSTART;TZID=America/New_York:20270924T171200
+DTEND;TZID=America/New_York:20270924T191200
+SUMMARY:Amplified tide near Windmill Point (42% chance of flooding)
+DESCRIPTION:Predicted high tide 1.67 ft MLLW at 6:12 PM at NOAA gauge Win
+ dmill Point (8636580). Water there has been running about 0.73 ft above 
+ predictions. Flood level used 2.5 ft MLLW. Check the VIMS Tidewatch 36-h
+ our forecast (MLLW) before you go: https://www.vims.edu/bayinfo/tidewatc
+ h/locations/noaa/wmpt/ . Map flooding with the Sea Level Rise app for Ca
+ tch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-WMPT-20270925@vims.edu
+DTSTAMP:20261110T000000Z
+DTSTART;TZID=America/New_York:20270925T182900
+DTEND;TZID=America/New_York:20270925T202900
+SUMMARY:Amplified tide near Windmill Point (43% chance of flooding)
+DESCRIPTION:Predicted high tide 1.69 ft MLLW at 7:29 PM at NOAA gauge Win
+ dmill Point (8636580). Water there has been running about 0.73 ft above 
+ predictions. Flood level used 2.5 ft MLLW. Check the VIMS Tidewatch 36-h
+ our forecast (MLLW) before you go: https://www.vims.edu/bayinfo/tidewatc
+ h/locations/noaa/wmpt/ . Map flooding with the Sea Level Rise app for Ca
+ tch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-WMPT-20270926@vims.edu
+DTSTAMP:20261110T000000Z
+DTSTART;TZID=America/New_York:20270926T193400
+DTEND;TZID=America/New_York:20270926T213400
+SUMMARY:Amplified tide near Windmill Point (45% chance of flooding)
+DESCRIPTION:Predicted high tide 1.72 ft MLLW at 8:34 PM at NOAA gauge Win
+ dmill Point (8636580). Water there has been running about 0.73 ft above 
+ predictions. Flood level used 2.5 ft MLLW. Check the VIMS Tidewatch 36-h
+ our forecast (MLLW) before you go: https://www.vims.edu/bayinfo/tidewatc
+ h/locations/noaa/wmpt/ . Map flooding with the Sea Level Rise app for Ca
+ tch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-WMPT-20270927@vims.edu
+DTSTAMP:20261110T000000Z
+DTSTART;TZID=America/New_York:20270927T080100
+DTEND;TZID=America/New_York:20270927T100100
+SUMMARY:Amplified tide near Windmill Point (47% chance of flooding)
+DESCRIPTION:Predicted high tide 1.66 ft MLLW at 9:01 AM at NOAA gauge Win
+ dmill Point (8636580). Water there has been running about 0.73 ft above 
+ predictions. Flood level used 2.5 ft MLLW. Check the VIMS Tidewatch 36-h
+ our forecast (MLLW) before you go: https://www.vims.edu/bayinfo/tidewatc
+ h/locations/noaa/wmpt/ . Map flooding with the Sea Level Rise app for Ca
+ tch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-WMPT-20270928@vims.edu
+DTSTAMP:20261110T000000Z
+DTSTART;TZID=America/New_York:20270928T085300
+DTEND;TZID=America/New_York:20270928T105300
+SUMMARY:King tide near Windmill Point (52% chance of flooding)
+DESCRIPTION:Predicted high tide 1.78 ft MLLW at 9:53 AM at NOAA gauge Win
+ dmill Point (8636580). Water there has been running about 0.73 ft above 
+ predictions. Flood level used 2.5 ft MLLW. Check the VIMS Tidewatch 36-h
+ our forecast (MLLW) before you go: https://www.vims.edu/bayinfo/tidewatc
+ h/locations/noaa/wmpt/ . Map flooding with the Sea Level Rise app for Ca
+ tch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-WMPT-20270929@vims.edu
+DTSTAMP:20261110T000000Z
+DTSTART;TZID=America/New_York:20270929T094300
+DTEND;TZID=America/New_York:20270929T114300
+SUMMARY:King tide near Windmill Point (61% chance of flooding)
+DESCRIPTION:Predicted high tide 1.88 ft MLLW at 10:43 AM at NOAA gauge Wi
+ ndmill Point (8636580). Water there has been running about 0.73 ft above
+  predictions. Flood level used 2.5 ft MLLW. Check the VIMS Tidewatch 36-
+ hour forecast (MLLW) before you go: https://www.vims.edu/bayinfo/tidewat
+ ch/locations/noaa/wmpt/ . Map flooding with the Sea Level Rise app for C
+ atch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-WMPT-20270930@vims.edu
+DTSTAMP:20261110T000000Z
+DTSTART;TZID=America/New_York:20270930T103000
+DTEND;TZID=America/New_York:20270930T123000
+SUMMARY:King tide near Windmill Point (65% chance of flooding)
+DESCRIPTION:Predicted high tide 1.93 ft MLLW at 11:30 AM at NOAA gauge Wi
+ ndmill Point (8636580). Water there has been running about 0.73 ft above
+  predictions. Flood level used 2.5 ft MLLW. Check the VIMS Tidewatch 36-
+ hour forecast (MLLW) before you go: https://www.vims.edu/bayinfo/tidewat
+ ch/locations/noaa/wmpt/ . Map flooding with the Sea Level Rise app for C
+ atch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-WMPT-20271001@vims.edu
+DTSTAMP:20261110T000000Z
+DTSTART;TZID=America/New_York:20271001T111700
+DTEND;TZID=America/New_York:20271001T131700
+SUMMARY:King tide near Windmill Point (66% chance of flooding)
+DESCRIPTION:Predicted high tide 1.94 ft MLLW at 12:17 PM at NOAA gauge Wi
+ ndmill Point (8636580). Water there has been running about 0.73 ft above
+  predictions. Flood level used 2.5 ft MLLW. Check the VIMS Tidewatch 36-
+ hour forecast (MLLW) before you go: https://www.vims.edu/bayinfo/tidewat
+ ch/locations/noaa/wmpt/ . Map flooding with the Sea Level Rise app for C
+ atch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-WMPT-20271002@vims.edu
+DTSTAMP:20261110T000000Z
+DTSTART;TZID=America/New_York:20271002T120400
+DTEND;TZID=America/New_York:20271002T140400
+SUMMARY:King tide near Windmill Point (62% chance of flooding)
+DESCRIPTION:Predicted high tide 1.90 ft MLLW at 1:04 PM at NOAA gauge Win
+ dmill Point (8636580). Water there has been running about 0.73 ft above 
+ predictions. Flood level used 2.5 ft MLLW. Check the VIMS Tidewatch 36-h
+ our forecast (MLLW) before you go: https://www.vims.edu/bayinfo/tidewatc
+ h/locations/noaa/wmpt/ . Map flooding with the Sea Level Rise app for Ca
+ tch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-WMPT-20271003@vims.edu
+DTSTAMP:20261110T000000Z
+DTSTART;TZID=America/New_York:20271003T125100
+DTEND;TZID=America/New_York:20271003T145100
+SUMMARY:King tide near Windmill Point (56% chance of flooding)
+DESCRIPTION:Predicted high tide 1.82 ft MLLW at 1:51 PM at NOAA gauge Win
+ dmill Point (8636580). Water there has been running about 0.73 ft above 
+ predictions. Flood level used 2.5 ft MLLW. Check the VIMS Tidewatch 36-h
+ our forecast (MLLW) before you go: https://www.vims.edu/bayinfo/tidewatc
+ h/locations/noaa/wmpt/ . Map flooding with the Sea Level Rise app for Ca
+ tch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-WMPT-20271004@vims.edu
+DTSTAMP:20261110T000000Z
+DTSTART;TZID=America/New_York:20271004T133900
+DTEND;TZID=America/New_York:20271004T153900
+SUMMARY:Amplified tide near Windmill Point (46% chance of flooding)
+DESCRIPTION:Predicted high tide 1.73 ft MLLW at 2:39 PM at NOAA gauge Win
+ dmill Point (8636580). Water there has been running about 0.73 ft above 
+ predictions. Flood level used 2.5 ft MLLW. Check the VIMS Tidewatch 36-h
+ our forecast (MLLW) before you go: https://www.vims.edu/bayinfo/tidewatc
+ h/locations/noaa/wmpt/ . Map flooding with the Sea Level Rise app for Ca
+ tch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-WMPT-20271005@vims.edu
+DTSTAMP:20261110T000000Z
+DTSTART;TZID=America/New_York:20271005T143000
+DTEND;TZID=America/New_York:20271005T163000
+SUMMARY:Amplified tide near Windmill Point (38% chance of flooding)
+DESCRIPTION:Predicted high tide 1.64 ft MLLW at 3:30 PM at NOAA gauge Win
+ dmill Point (8636580). Water there has been running about 0.73 ft above 
+ predictions. Flood level used 2.5 ft MLLW. Check the VIMS Tidewatch 36-h
+ our forecast (MLLW) before you go: https://www.vims.edu/bayinfo/tidewatc
+ h/locations/noaa/wmpt/ . Map flooding with the Sea Level Rise app for Ca
+ tch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-WMPT-20271006@vims.edu
+DTSTAMP:20261110T000000Z
+DTSTART;TZID=America/New_York:20271006T152800
+DTEND;TZID=America/New_York:20271006T172800
+SUMMARY:Amplified tide near Windmill Point (32% chance of flooding)
+DESCRIPTION:Predicted high tide 1.55 ft MLLW at 4:28 PM at NOAA gauge Win
+ dmill Point (8636580). Water there has been running about 0.73 ft above 
+ predictions. Flood level used 2.5 ft MLLW. Check the VIMS Tidewatch 36-h
+ our forecast (MLLW) before you go: https://www.vims.edu/bayinfo/tidewatc
+ h/locations/noaa/wmpt/ . Map flooding with the Sea Level Rise app for Ca
+ tch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-WMPT-20271013@vims.edu
+DTSTAMP:20261110T000000Z
+DTSTART;TZID=America/New_York:20271013T090500
+DTEND;TZID=America/New_York:20271013T110500
+SUMMARY:Amplified tide near Windmill Point (36% chance of flooding)
+DESCRIPTION:Predicted high tide 1.60 ft MLLW at 10:05 AM at NOAA gauge Wi
+ ndmill Point (8636580). Water there has been running about 0.73 ft above
+  predictions. Flood level used 2.5 ft MLLW. Check the VIMS Tidewatch 36-
+ hour forecast (MLLW) before you go: https://www.vims.edu/bayinfo/tidewat
+ ch/locations/noaa/wmpt/ . Map flooding with the Sea Level Rise app for C
+ atch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-WMPT-20271014@vims.edu
+DTSTAMP:20261110T000000Z
+DTSTART;TZID=America/New_York:20271014T093800
+DTEND;TZID=America/New_York:20271014T113800
+SUMMARY:Amplified tide near Windmill Point (41% chance of flooding)
+DESCRIPTION:Predicted high tide 1.66 ft MLLW at 10:38 AM at NOAA gauge Wi
+ ndmill Point (8636580). Water there has been running about 0.73 ft above
+  predictions. Flood level used 2.5 ft MLLW. Check the VIMS Tidewatch 36-
+ hour forecast (MLLW) before you go: https://www.vims.edu/bayinfo/tidewat
+ ch/locations/noaa/wmpt/ . Map flooding with the Sea Level Rise app for C
+ atch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-WMPT-20271015@vims.edu
+DTSTAMP:20261110T000000Z
+DTSTART;TZID=America/New_York:20271015T101000
+DTEND;TZID=America/New_York:20271015T121000
+SUMMARY:Amplified tide near Windmill Point (44% chance of flooding)
+DESCRIPTION:Predicted high tide 1.71 ft MLLW at 11:10 AM at NOAA gauge Wi
+ ndmill Point (8636580). Water there has been running about 0.73 ft above
+  predictions. Flood level used 2.5 ft MLLW. Check the VIMS Tidewatch 36-
+ hour forecast (MLLW) before you go: https://www.vims.edu/bayinfo/tidewat
+ ch/locations/noaa/wmpt/ . Map flooding with the Sea Level Rise app for C
+ atch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-WMPT-20271016@vims.edu
+DTSTAMP:20261110T000000Z
+DTSTART;TZID=America/New_York:20271016T104400
+DTEND;TZID=America/New_York:20271016T124400
+SUMMARY:Amplified tide near Windmill Point (47% chance of flooding)
+DESCRIPTION:Predicted high tide 1.74 ft MLLW at 11:44 AM at NOAA gauge Wi
+ ndmill Point (8636580). Water there has been running about 0.73 ft above
+  predictions. Flood level used 2.5 ft MLLW. Check the VIMS Tidewatch 36-
+ hour forecast (MLLW) before you go: https://www.vims.edu/bayinfo/tidewat
+ ch/locations/noaa/wmpt/ . Map flooding with the Sea Level Rise app for C
+ atch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-WMPT-20271017@vims.edu
+DTSTAMP:20261110T000000Z
+DTSTART;TZID=America/New_York:20271017T112100
+DTEND;TZID=America/New_York:20271017T132100
+SUMMARY:Amplified tide near Windmill Point (48% chance of flooding)
+DESCRIPTION:Predicted high tide 1.75 ft MLLW at 12:21 PM at NOAA gauge Wi
+ ndmill Point (8636580). Water there has been running about 0.73 ft above
+  predictions. Flood level used 2.5 ft MLLW. Check the VIMS Tidewatch 36-
+ hour forecast (MLLW) before you go: https://www.vims.edu/bayinfo/tidewat
+ ch/locations/noaa/wmpt/ . Map flooding with the Sea Level Rise app for C
+ atch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-WMPT-20271018@vims.edu
+DTSTAMP:20261110T000000Z
+DTSTART;TZID=America/New_York:20271018T120200
+DTEND;TZID=America/New_York:20271018T140200
+SUMMARY:Amplified tide near Windmill Point (47% chance of flooding)
+DESCRIPTION:Predicted high tide 1.74 ft MLLW at 1:02 PM at NOAA gauge Win
+ dmill Point (8636580). Water there has been running about 0.73 ft above 
+ predictions. Flood level used 2.5 ft MLLW. Check the VIMS Tidewatch 36-h
+ our forecast (MLLW) before you go: https://www.vims.edu/bayinfo/tidewatc
+ h/locations/noaa/wmpt/ . Map flooding with the Sea Level Rise app for Ca
+ tch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-WMPT-20271019@vims.edu
+DTSTAMP:20261110T000000Z
+DTSTART;TZID=America/New_York:20271019T124800
+DTEND;TZID=America/New_York:20271019T144800
+SUMMARY:Amplified tide near Windmill Point (45% chance of flooding)
+DESCRIPTION:Predicted high tide 1.71 ft MLLW at 1:48 PM at NOAA gauge Win
+ dmill Point (8636580). Water there has been running about 0.73 ft above 
+ predictions. Flood level used 2.5 ft MLLW. Check the VIMS Tidewatch 36-h
+ our forecast (MLLW) before you go: https://www.vims.edu/bayinfo/tidewatc
+ h/locations/noaa/wmpt/ . Map flooding with the Sea Level Rise app for Ca
+ tch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-WMPT-20271020@vims.edu
+DTSTAMP:20261110T000000Z
+DTSTART;TZID=America/New_York:20271020T134000
+DTEND;TZID=America/New_York:20271020T154000
+SUMMARY:Amplified tide near Windmill Point (41% chance of flooding)
+DESCRIPTION:Predicted high tide 1.67 ft MLLW at 2:40 PM at NOAA gauge Win
+ dmill Point (8636580). Water there has been running about 0.73 ft above 
+ predictions. Flood level used 2.5 ft MLLW. Check the VIMS Tidewatch 36-h
+ our forecast (MLLW) before you go: https://www.vims.edu/bayinfo/tidewatc
+ h/locations/noaa/wmpt/ . Map flooding with the Sea Level Rise app for Ca
+ tch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-WMPT-20271021@vims.edu
+DTSTAMP:20261110T000000Z
+DTSTART;TZID=America/New_York:20271021T143800
+DTEND;TZID=America/New_York:20271021T163800
+SUMMARY:Amplified tide near Windmill Point (37% chance of flooding)
+DESCRIPTION:Predicted high tide 1.62 ft MLLW at 3:38 PM at NOAA gauge Win
+ dmill Point (8636580). Water there has been running about 0.73 ft above 
+ predictions. Flood level used 2.5 ft MLLW. Check the VIMS Tidewatch 36-h
+ our forecast (MLLW) before you go: https://www.vims.edu/bayinfo/tidewatc
+ h/locations/noaa/wmpt/ . Map flooding with the Sea Level Rise app for Ca
+ tch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-WMPT-20271022@vims.edu
+DTSTAMP:20261110T000000Z
+DTSTART;TZID=America/New_York:20271022T154600
+DTEND;TZID=America/New_York:20271022T174600
+SUMMARY:Amplified tide near Windmill Point (33% chance of flooding)
+DESCRIPTION:Predicted high tide 1.56 ft MLLW at 4:46 PM at NOAA gauge Win
+ dmill Point (8636580). Water there has been running about 0.73 ft above 
+ predictions. Flood level used 2.5 ft MLLW. Check the VIMS Tidewatch 36-h
+ our forecast (MLLW) before you go: https://www.vims.edu/bayinfo/tidewatc
+ h/locations/noaa/wmpt/ . Map flooding with the Sea Level Rise app for Ca
+ tch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-WMPT-20271026@vims.edu
+DTSTAMP:20261110T000000Z
+DTSTART;TZID=America/New_York:20271026T074700
+DTEND;TZID=America/New_York:20271026T094700
+SUMMARY:Amplified tide near Windmill Point (38% chance of flooding)
+DESCRIPTION:Predicted high tide 1.63 ft MLLW at 8:47 AM at NOAA gauge Win
+ dmill Point (8636580). Water there has been running about 0.73 ft above 
+ predictions. Flood level used 2.5 ft MLLW. Check the VIMS Tidewatch 36-h
+ our forecast (MLLW) before you go: https://www.vims.edu/bayinfo/tidewatc
+ h/locations/noaa/wmpt/ . Map flooding with the Sea Level Rise app for Ca
+ tch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-WMPT-20271027@vims.edu
+DTSTAMP:20261110T000000Z
+DTSTART;TZID=America/New_York:20271027T083700
+DTEND;TZID=America/New_York:20271027T103700
+SUMMARY:Amplified tide near Windmill Point (45% chance of flooding)
+DESCRIPTION:Predicted high tide 1.72 ft MLLW at 9:37 AM at NOAA gauge Win
+ dmill Point (8636580). Water there has been running about 0.73 ft above 
+ predictions. Flood level used 2.5 ft MLLW. Check the VIMS Tidewatch 36-h
+ our forecast (MLLW) before you go: https://www.vims.edu/bayinfo/tidewatc
+ h/locations/noaa/wmpt/ . Map flooding with the Sea Level Rise app for Ca
+ tch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-WMPT-20271028@vims.edu
+DTSTAMP:20261110T000000Z
+DTSTART;TZID=America/New_York:20271028T092500
+DTEND;TZID=America/New_York:20271028T112500
+SUMMARY:King tide near Windmill Point (52% chance of flooding)
+DESCRIPTION:Predicted high tide 1.77 ft MLLW at 10:25 AM at NOAA gauge Wi
+ ndmill Point (8636580). Water there has been running about 0.73 ft above
+  predictions. Flood level used 2.5 ft MLLW. Check the VIMS Tidewatch 36-
+ hour forecast (MLLW) before you go: https://www.vims.edu/bayinfo/tidewat
+ ch/locations/noaa/wmpt/ . Map flooding with the Sea Level Rise app for C
+ atch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-WMPT-20271029@vims.edu
+DTSTAMP:20261110T000000Z
+DTSTART;TZID=America/New_York:20271029T101000
+DTEND;TZID=America/New_York:20271029T121000
+SUMMARY:King tide near Windmill Point (53% chance of flooding)
+DESCRIPTION:Predicted high tide 1.79 ft MLLW at 11:10 AM at NOAA gauge Wi
+ ndmill Point (8636580). Water there has been running about 0.73 ft above
+  predictions. Flood level used 2.5 ft MLLW. Check the VIMS Tidewatch 36-
+ hour forecast (MLLW) before you go: https://www.vims.edu/bayinfo/tidewat
+ ch/locations/noaa/wmpt/ . Map flooding with the Sea Level Rise app for C
+ atch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-WMPT-20271030@vims.edu
+DTSTAMP:20261110T000000Z
+DTSTART;TZID=America/New_York:20271030T105500
+DTEND;TZID=America/New_York:20271030T125500
+SUMMARY:King tide near Windmill Point (49% chance of flooding)
+DESCRIPTION:Predicted high tide 1.76 ft MLLW at 11:55 AM at NOAA gauge Wi
+ ndmill Point (8636580). Water there has been running about 0.73 ft above
+  predictions. Flood level used 2.5 ft MLLW. Check the VIMS Tidewatch 36-
+ hour forecast (MLLW) before you go: https://www.vims.edu/bayinfo/tidewat
+ ch/locations/noaa/wmpt/ . Map flooding with the Sea Level Rise app for C
+ atch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-WMPT-20271031@vims.edu
+DTSTAMP:20261110T000000Z
+DTSTART;TZID=America/New_York:20271031T113900
+DTEND;TZID=America/New_York:20271031T133900
+SUMMARY:Amplified tide near Windmill Point (43% chance of flooding)
+DESCRIPTION:Predicted high tide 1.69 ft MLLW at 12:39 PM at NOAA gauge Wi
+ ndmill Point (8636580). Water there has been running about 0.73 ft above
+  predictions. Flood level used 2.5 ft MLLW. Check the VIMS Tidewatch 36-
+ hour forecast (MLLW) before you go: https://www.vims.edu/bayinfo/tidewat
+ ch/locations/noaa/wmpt/ . Map flooding with the Sea Level Rise app for C
+ atch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-WMPT-20271101@vims.edu
+DTSTAMP:20261110T000000Z
+DTSTART;TZID=America/New_York:20271101T122300
+DTEND;TZID=America/New_York:20271101T142300
+SUMMARY:Amplified tide near Windmill Point (36% chance of flooding)
+DESCRIPTION:Predicted high tide 1.61 ft MLLW at 1:23 PM at NOAA gauge Win
+ dmill Point (8636580). Water there has been running about 0.73 ft above 
+ predictions. Flood level used 2.5 ft MLLW. Check the VIMS Tidewatch 36-h
+ our forecast (MLLW) before you go: https://www.vims.edu/bayinfo/tidewatc
+ h/locations/noaa/wmpt/ . Map flooding with the Sea Level Rise app for Ca
+ tch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-WMPT-20271114@vims.edu
+DTSTAMP:20261110T000000Z
+DTSTART;TZID=America/New_York:20271114T091700
+DTEND;TZID=America/New_York:20271114T111700
+SUMMARY:Highest tides of the month near Windmill Point (32% chance of flo
+ oding)
+DESCRIPTION:Predicted high tide 1.55 ft MLLW at 10:17 AM at NOAA gauge Wi
+ ndmill Point (8636580). Water there has been running about 0.73 ft above
+  predictions. Flood level used 2.5 ft MLLW. Check the VIMS Tidewatch 36-
+ hour forecast (MLLW) before you go: https://www.vims.edu/bayinfo/tidewat
+ ch/locations/noaa/wmpt/ . Map flooding with the Sea Level Rise app for C
+ atch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-WMPT-20271115@vims.edu
+DTSTAMP:20261110T000000Z
+DTSTART;TZID=America/New_York:20271115T100000
+DTEND;TZID=America/New_York:20271115T120000
+SUMMARY:Amplified tide near Windmill Point (32% chance of flooding)
+DESCRIPTION:Predicted high tide 1.56 ft MLLW at 11:00 AM at NOAA gauge Wi
+ ndmill Point (8636580). Water there has been running about 0.73 ft above
+  predictions. Flood level used 2.5 ft MLLW. Check the VIMS Tidewatch 36-
+ hour forecast (MLLW) before you go: https://www.vims.edu/bayinfo/tidewat
+ ch/locations/noaa/wmpt/ . Map flooding with the Sea Level Rise app for C
+ atch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-WMPT-20271116@vims.edu
+DTSTAMP:20261110T000000Z
+DTSTART;TZID=America/New_York:20271116T104600
+DTEND;TZID=America/New_York:20271116T124600
+SUMMARY:Highest tides of the month near Windmill Point (31% chance of flo
+ oding)
+DESCRIPTION:Predicted high tide 1.54 ft MLLW at 11:46 AM at NOAA gauge Wi
+ ndmill Point (8636580). Water there has been running about 0.73 ft above
+  predictions. Flood level used 2.5 ft MLLW. Check the VIMS Tidewatch 36-
+ hour forecast (MLLW) before you go: https://www.vims.edu/bayinfo/tidewat
+ ch/locations/noaa/wmpt/ . Map flooding with the Sea Level Rise app for C
+ atch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-WMPT-20271213@vims.edu
+DTSTAMP:20261110T000000Z
+DTSTART;TZID=America/New_York:20271213T085700
+DTEND;TZID=America/New_York:20271213T105700
+SUMMARY:Highest tides of the month near Windmill Point (16% chance of flo
+ oding)
+DESCRIPTION:Predicted high tide 1.28 ft MLLW at 9:57 AM at NOAA gauge Win
+ dmill Point (8636580). Water there has been running about 0.73 ft above 
+ predictions. Flood level used 2.5 ft MLLW. Check the VIMS Tidewatch 36-h
+ our forecast (MLLW) before you go: https://www.vims.edu/bayinfo/tidewatc
+ h/locations/noaa/wmpt/ . Map flooding with the Sea Level Rise app for Ca
+ tch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-WMPT-20271214@vims.edu
+DTSTAMP:20261110T000000Z
+DTSTART;TZID=America/New_York:20271214T094500
+DTEND;TZID=America/New_York:20271214T114500
+SUMMARY:Highest tides of the month near Windmill Point (17% chance of flo
+ oding)
+DESCRIPTION:Predicted high tide 1.30 ft MLLW at 10:45 AM at NOAA gauge Wi
+ ndmill Point (8636580). Water there has been running about 0.73 ft above
+  predictions. Flood level used 2.5 ft MLLW. Check the VIMS Tidewatch 36-
+ hour forecast (MLLW) before you go: https://www.vims.edu/bayinfo/tidewat
+ ch/locations/noaa/wmpt/ . Map flooding with the Sea Level Rise app for C
+ atch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-WMPT-20271215@vims.edu
+DTSTAMP:20261110T000000Z
+DTSTART;TZID=America/New_York:20271215T103600
+DTEND;TZID=America/New_York:20271215T123600
+SUMMARY:Highest tides of the month near Windmill Point (16% chance of flo
+ oding)
+DESCRIPTION:Predicted high tide 1.28 ft MLLW at 11:36 AM at NOAA gauge Wi
+ ndmill Point (8636580). Water there has been running about 0.73 ft above
+  predictions. Flood level used 2.5 ft MLLW. Check the VIMS Tidewatch 36-
+ hour forecast (MLLW) before you go: https://www.vims.edu/bayinfo/tidewat
+ ch/locations/noaa/wmpt/ . Map flooding with the Sea Level Rise app for C
+ atch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-WMPT-weekend@vims.edu
+DTSTAMP:20261110T000000Z
+DTSTART;VALUE=DATE:20271001
+DTEND;VALUE=DATE:20271004
+SUMMARY:Catch the King 2027 flood mapping weekend
+DESCRIPTION:Map the king tide with the Sea Level Rise app: https://www.vi
+ ms.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

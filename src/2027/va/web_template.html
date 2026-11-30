@@ -1,0 +1,396 @@
+<title>Virginia Tidal Flooding Calendar 2027</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700&family=Source+Sans+3:wght@400;600;700&display=swap">
+<style>
+/* Layout: almanac page. Controls on top, 12-month year grid left, sticky day card + station map right; stacks on phones. */
+:root{
+  --bg:#f3f6f8; --paper:#ffffff; --ink:#14263a; --muted:#5b6b7c; --line:#d5dee6;
+  --navy:#3b608d; --king:#1f6fa8; --king-ink:#ffffff; --amp:#a9d3ec; --amp-ink:#0f3550; --watch:#e3f0f8;
+  --flood:#c8372d; --sun:#d99a1e; --chip:#e8eef4;
+  --full:#f7e96e; --newm:#a7adb3; --moonline:#3c4248; --moonink:#14263a; --peri:#1b8a8f; --land:#f4f2ee; --water:#e6eff5; --reg:rgba(95,104,112,.38); --regline:#4d5760; --regsel:#d6dadd;
+  --display:"Barlow Condensed","Arial Narrow",Arial,sans-serif; --body:"Source Sans 3","Segoe UI",Arial,sans-serif;
+  color-scheme:light;
+}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){
+  --bg:#0e1822; --paper:#152331; --ink:#e4edf5; --muted:#93a6b8; --line:#2a3d50;
+  --navy:#7fa6d4; --king:#3b8fd0; --king-ink:#ffffff; --amp:#2c5a7c; --amp-ink:#e4f2fc; --watch:#1b3044;
+  --flood:#ff7a6e; --sun:#f0b742; --chip:#21354a; --land:#1e2a36; --water:#122030; --reg:rgba(150,160,170,.38); --regline:#aeb8c2; --regsel:#56606a; color-scheme:dark}}
+:root[data-theme="dark"]{
+  --bg:#0e1822; --paper:#152331; --ink:#e4edf5; --muted:#93a6b8; --line:#2a3d50;
+  --navy:#7fa6d4; --king:#3b8fd0; --king-ink:#ffffff; --amp:#2c5a7c; --amp-ink:#e4f2fc; --watch:#1b3044;
+  --flood:#ff7a6e; --sun:#f0b742; --chip:#21354a; --land:#1e2a36; --water:#122030; --reg:rgba(150,160,170,.38); --regline:#aeb8c2; --regsel:#56606a; color-scheme:dark}
+body{background:var(--bg);color:var(--ink);font-family:var(--body);font-size:15px;line-height:1.45}
+.wrap{max-width:1280px;margin:0 auto;padding-block:20px 40px;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+header{display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:12px;border-bottom:3px solid var(--navy);padding-bottom:10px}
+h1{font-family:var(--display);font-weight:700;font-size:clamp(28px,4.4vw,44px);line-height:1;margin:0;letter-spacing:.01em;text-wrap:balance}
+h1 span{color:var(--navy)}
+.sub{color:var(--muted);margin:4px 0 0;max-width:62ch}
+.brand{display:flex;align-items:center;gap:14px;flex-wrap:wrap;justify-content:flex-end}
+.brand img{display:block;height:auto}
+.brand .king{width:86px}.brand .ccrfr{width:118px}.brand .vims{width:190px}
+@media (max-width:640px){.brand .king{width:60px}.brand .ccrfr{width:84px}.brand .vims{width:132px}}
+.logobg{background:#fff;border-radius:4px;padding:4px 6px}
+.intro{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:16px;margin:14px 0 4px}
+@media (max-width:860px){.intro{grid-template-columns:minmax(0,1fr)}}
+.intro p{margin:0 0 6px;max-width:70ch}
+.intro .links{display:flex;flex-wrap:wrap;gap:4px 16px;font-size:14px}
+.intro a{color:var(--navy)}
+.ctk{display:inline-flex;align-items:center;gap:6px;font-weight:700}
+.ctk img{width:20px}
+.day>span,.day>svg{position:relative;z-index:1}
+.day .bgi{position:absolute;z-index:0;left:50%;top:50%;width:84%;aspect-ratio:1;transform:translate(-50%,-50%);border-radius:50%;box-sizing:border-box;pointer-events:none}
+.day .bgi.full{background:var(--full);border:1.5px solid var(--moonline)}
+.day .bgi.new{background:var(--newm);border:1.5px solid var(--moonline)}
+.day .bgi.peri{border:2.5px solid var(--peri);background:transparent}
+.day .bgi.super{outline:3px dotted var(--peri);outline-offset:0;border:1.5px solid var(--peri)}
+.day.moon,.day.moon.t2,.day.moon.t1{color:var(--moonink)}
+.day img.bgi.crown{border-radius:0;width:70%;aspect-ratio:auto;height:auto;opacity:.95;filter:drop-shadow(0 0 1.5px #fff) drop-shadow(0 0 1px #fff)}
+.day.ctkday .n,.day.ctkday .p{color:#fff;text-shadow:0 0 2px #06202f,0 0 3px #06202f,0 1px 2px #06202f;font-weight:700}
+.day .tc{position:absolute!important;left:0;right:0;bottom:1px;width:100%;height:42%;z-index:1}
+.day .tc path{fill:none;stroke:currentColor;stroke-width:1.6;vector-effect:non-scaling-stroke;opacity:.9}
+.day.curve{aspect-ratio:1/1.15}
+.year.curves{grid-template-columns:repeat(3,minmax(0,1fr))}
+@media (max-width:640px){.year.curves{grid-template-columns:minmax(0,1fr)}}
+.seg button:disabled{opacity:.45;cursor:not-allowed}
+.sw.moon{border-radius:50%;width:14px}
+.subs{display:flex;flex-wrap:wrap;gap:6px 14px;font-size:14px;align-items:center}
+.subs a{color:var(--navy);font-weight:600}
+.btn{display:inline-block;border:1px solid var(--navy);border-radius:4px;padding:4px 10px;text-decoration:none}
+.sponsors{margin-top:26px;border-top:3px solid var(--navy);padding-top:10px}
+.sponsors h3{font-family:var(--display);font-size:20px;margin:0 0 8px;color:var(--navy);text-transform:uppercase;letter-spacing:.05em}
+.garden{background:#fff;border-radius:4px;padding:8px 10px;display:flex;flex-wrap:wrap;align-items:center;gap:10px 18px}
+.garden img{height:auto;max-width:100%}
+.garden .strip26{width:100%}
+.map .reg{fill:var(--reg);stroke:var(--regline);stroke-width:1;stroke-dasharray:4 3;cursor:pointer}
+.map .reg.on{fill:var(--regsel);stroke:var(--flood);stroke-width:2;stroke-dasharray:5 3}
+.map .land{fill:var(--land);stroke:var(--line);stroke-width:.6}
+.map text{paint-order:stroke;stroke:var(--paper);stroke-width:3px;stroke-linejoin:round;fill:var(--ink)}
+.map .water{fill:var(--water)}
+.tag{font-family:var(--display);text-transform:uppercase;letter-spacing:.08em;font-size:13px;background:var(--chip);padding:3px 8px;border-radius:3px;color:var(--muted)}
+.controls{display:flex;flex-wrap:wrap;gap:10px 18px;align-items:center;margin:14px 0}
+.controls label{font-weight:600;font-size:14px;display:flex;gap:6px;align-items:center}
+select{font:inherit;padding:6px 8px;border:1px solid var(--line);border-radius:4px;background:var(--paper);color:var(--ink);max-width:100%}
+.seg{display:inline-flex;border:1px solid var(--line);border-radius:4px;overflow:hidden}
+.seg button{font:inherit;font-size:14px;border:0;background:var(--paper);color:var(--ink);padding:6px 10px;cursor:pointer}
+.seg button[aria-pressed="true"]{background:var(--navy);color:#fff}
+button:focus-visible,select:focus-visible,input:focus-visible,.day:focus-visible{outline:2px solid var(--flood);outline-offset:1px}
+.main{display:grid;grid-template-columns:minmax(0,1fr) 340px;gap:20px;align-items:start}
+@media (max-width:960px){.main{grid-template-columns:minmax(0,1fr)}}
+.year{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}
+@media (max-width:1180px){.year{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media (max-width:640px){.year{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}}
+@media (max-width:400px){.year{grid-template-columns:minmax(0,1fr)}}
+.month{background:var(--paper);border:1px solid var(--line);border-radius:4px;padding:8px}
+.month h3{font-family:var(--display);font-weight:600;font-size:18px;margin:0 0 4px;display:flex;justify-content:space-between;align-items:baseline;color:var(--navy);text-transform:uppercase;letter-spacing:.05em}
+.month h3 small{font-family:var(--body);font-size:11px;color:var(--muted);text-transform:none;letter-spacing:0}
+.grid{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:2px}
+.dow{font-size:10px;text-align:center;color:var(--muted);font-weight:600}
+.day{position:relative;aspect-ratio:1/1.05;border-radius:3px;font-variant-numeric:tabular-nums;font-size:12px;display:flex;flex-direction:column;align-items:center;justify-content:flex-start;padding-top:2px;cursor:pointer;color:var(--ink);background:transparent;border:1px solid transparent;min-width:0}
+.day .n{font-weight:600;line-height:1.1}
+.day .p{font-size:9px;line-height:1;margin-top:1px;opacity:.95}
+.day.t1{background:var(--amp);color:var(--amp-ink)}
+.day.t2{background:var(--king);color:var(--king-ink)}
+.day.best{box-shadow:inset 0 -3px 0 var(--sun)}
+.day.dim{opacity:.28}
+.day.sel{border-color:var(--flood);border-width:2px}
+.day .m{display:none}
+.strip{position:absolute;left:2px;right:2px;bottom:2px;display:grid;grid-template-columns:repeat(5,1fr);gap:1px;height:4px}
+.strip i{border-radius:1px;background:var(--line)}
+.strip i.r1{background:var(--amp)} .strip i.r2{background:var(--king)}
+.day.t2 .strip i{outline:1px solid rgba(255,255,255,.5)}
+aside{position:sticky;top:calc(env(safe-area-inset-top,0px) + 10px);display:flex;flex-direction:column;gap:14px;min-width:0}
+@media (max-width:960px){aside{position:static}}
+.card{background:var(--paper);border:1px solid var(--line);border-radius:4px;padding:14px}
+.card h2{font-family:var(--display);font-size:22px;margin:0;line-height:1.1}
+.card h4{font-family:var(--display);font-size:15px;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin:10px 0 4px}
+.big{font-family:var(--display);font-size:46px;font-weight:700;line-height:1;color:var(--navy)}
+.chip{display:inline-block;font-size:12px;font-weight:700;padding:2px 7px;border-radius:10px;background:var(--chip);color:var(--ink)}
+.chip.t2{background:var(--king);color:var(--king-ink)} .chip.t1{background:var(--amp);color:var(--amp-ink)}
+dl{display:grid;grid-template-columns:auto 1fr;gap:3px 12px;margin:6px 0 0;font-variant-numeric:tabular-nums}
+dt{color:var(--muted)} dd{margin:0;font-weight:600}
+table{border-collapse:collapse;width:100%;font-size:13px;font-variant-numeric:tabular-nums}
+th,td{text-align:left;padding:4px 4px;border-bottom:1px solid var(--line)}
+th{color:var(--muted);font-weight:600;font-size:12px}
+tbody tr{cursor:pointer} tbody tr:hover{background:var(--watch)}
+.tablewrap{overflow-x:auto}
+.legend{display:flex;flex-wrap:wrap;gap:8px 16px;font-size:13px;color:var(--muted);margin:14px 0 0}
+.legend span{display:inline-flex;gap:6px;align-items:center}
+.sw{width:16px;height:14px;border-radius:2px;display:inline-block;border:1px solid var(--line)}
+.note{font-size:13px;color:var(--muted);max-width:75ch}
+.note a,.card a{color:var(--navy)}
+.cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:16px;margin-top:22px}
+.cols h3{font-family:var(--display);font-size:20px;margin:0 0 6px;color:var(--navy)}
+svg text{fill:var(--muted);font-family:var(--body)}
+.map circle{cursor:pointer}
+@media (prefers-reduced-motion:no-preference){.day{transition:background .15s}}
+/* today: bold border that grows and shrinks */
+.day.today::before{content:"";position:absolute;inset:-3px;border:3px solid var(--ink);border-radius:5px;pointer-events:none;z-index:4;animation:ctkpulse 1.6s ease-in-out infinite}
+@keyframes ctkpulse{0%,100%{inset:-2px;border-width:3px}50%{inset:-6px;border-width:5px}}
+@media (prefers-reduced-motion:reduce){.day.today::before{animation:none;inset:-4px;border-width:4px}}
+</style>
+
+<div class="wrap">
+<header>
+  <div>
+    <h1>2027 Virginia <span>Tidal Flooding</span> Calendar</h1>
+    <p class="sub">Chance of tidal flooding by day at 12 NOAA tide gauges in and near Virginia</p>
+  </div>
+  <div class="brand" id="brand"></div>
+</header>
+
+<div class="intro">
+  <div>
+    <p><b>Catch the King</b> is an annual king tide flood mapping event in Virginia that invites community volunteers to use Wetlands Watch's "Sea Level Rise" mobile app to collect inundation data in their neighborhoods. This calendar shows when the highest tides of 2027 are most likely to put water over low ground, so you can plan flood mapping all year and for this year's Catch the King, <span class="ctk"><img id="ctkCrown" alt="">October 1–3, 2027</span>.</p>
+    <div class="links"><a href="https://www.vims.edu/kingtide/" target="_blank" rel="noopener">VIMS | Catch the King</a><a href="https://cmap22.vims.edu/SCHISM/TidewatchViewer.html" target="_blank" rel="noopener">VIMS | Tidewatch Map Viewer</a><a href="https://wetlandswatch.org/catchtheking" target="_blank" rel="noopener">Wetlands Watch | Catch the King</a><a href="https://www.wetlandswatch.org/what-is-a-king-tide" target="_blank" rel="noopener">Wetlands Watch | What is a King Tide?</a></div>
+  </div>
+  <div>
+    <p><b>12 NOAA tide gauges, one calendar.</b> Earlier calendars were built from Sewells Point in Norfolk. This one follows 12 NOAA gauges in and near Virginia, from Washington DC and the Potomac to the Eastern Shore and Hampton Roads. Each gauge has its own King and Amplified tide heights, set from the water level where flooding starts on the lowest ground near it (the National Weather Service action level at most gauges). Pick the gauge nearest you.</p>
+    <div class="subs" id="subs"></div>
+  </div>
+</div>
+
+<div class="controls">
+  <label for="stSel">Gauge
+    <select id="stSel"></select>
+  </label>
+  <div class="seg" role="group" aria-label="Filter">
+    <button id="fDay" aria-pressed="false" type="button">Daylight high tides only</button>
+    <button id="fWe" aria-pressed="false" type="button">Weekends only</button>
+  </div>
+  <div class="seg" role="group" aria-label="Number shown on each day">
+    <button id="vPct" aria-pressed="true" type="button">Flood chance %</button>
+    <button id="vFt" aria-pressed="false" type="button">Peak tide (ft MLLW)</button>
+  </div>
+  <div class="seg" role="group" aria-label="Tide curves">
+    <button id="vCurve" aria-pressed="false" type="button">Daily tide curves</button>
+  </div>
+</div>
+
+<div class="main">
+  <section>
+    <div class="year" id="year"></div>
+    <div class="legend" id="legend"></div>
+  </section>
+  <aside>
+    <div class="card" id="detail"></div>
+    <div class="card">
+      <h4 style="margin-top:0">Nearest-gauge regions</h4>
+      <svg class="map" id="map" viewBox="-60 0 420 368" width="100%" role="img" aria-label="Map of the 12 tide gauges"></svg>
+    </div>
+  </aside>
+</div>
+
+<div class="cols">
+  <div>
+    <h3>How to read a day</h3>
+    <p class="note"><b>King tide</b> (dark blue): the predicted high tide is high enough that water is about as likely as not (roughly 50% or more) to reach the gauge's flood level. <b>Amplified tide</b> (light blue): about a 1 in 3 chance. Each gauge has its own two heights in feet above MLLW, rounded to the nearest 0.05 ft so they are easy to remember, listed in the table below. The flood level is the NWS <b>action</b> level, except at Yorktown and CBBT, where a lower local level is used. The chance adds how far water has been running above NOAA's predictions at that gauge (2024–2026 average) and the gauge's day-to-day weather spread (2019–2026). Because the heights follow real water levels, shaded days increase as sea level rises. A gold underline marks each month's three highest predicted tides.</p>
+  </div>
+  <div>
+    <h3>How good was this method?</h3>
+    <p class="note">Hindcast 2019–2026 at all 12 gauges, each year predicted without seeing itself: on King tide days water reached the flood level <b>51%</b> of the time, on Amplified days <b>32%</b>, and on unshaded days <b>12%</b>, in line with the stated chances. The rest came from wind and storms that no annual calendar can see, so check the <a href="https://www.vims.edu/bayinfo/tidewatch/" target="_blank" rel="noopener">Tidewatch 36-hour forecast</a> before heading out.</p>
+  </div>
+  <div>
+    <h3>Units</h3>
+    <p class="note">Heights are feet above MLLW at that gauge, the same datum NWS flood levels use. Each gauge has its own tide range and flood levels, so the same height means different things at Washington DC and Wachapreague. Times are local (EST/EDT). Predictions from NOAA CO-OPS; flood levels from NOAA NWPS.</p>
+  </div>
+</div>
+<section style="margin-top:22px"><h3 style="font-family:var(--display);font-size:20px;margin:0 0 6px;color:var(--navy)">Each gauge's King and Amplified tide heights (ft above MLLW)</h3>
+<div class="tablewrap"><table id="gtab"></table></div>
+<p class="note">A predicted high tide at or above the King height is shaded dark; at or above the Amplified height, light. At Yorktown (which also covers Gloucester Point) and CBBT, NWS sets the action level well above the low ground where tidal flooding is actually mapped, so those two calendars use a lower local flood level, chosen so their King and Amplified days come about as often as at Sewells Point. Calendar feeds are posted at derekloftis.github.io/catchtheking/2027/va/ics/. Subscribe once and your calendar picks up any updates.</p></section>
+<div class="sponsors"><h3>Catch the King 2027 Community Partners</h3><div class="garden" id="garden"></div></div>
+</div>
+
+<script>
+const A=/*ASSETS*/null; const SUBS=/*SUBS*/null;
+const D=/*DATA*/null;
+const MON=["January","February","March","April","May","June","July","August","September","October","November","December"];
+const REG=["Hampton Roads","Middle Peninsula","Northern Neck & Potomac","Eastern Shore","Western Shore MD"];
+const LAB={WADC:[8,4,"start"],DAHL:[-8,4,"end"],SLIM:[8,-6,"start"],BISH:[-6,18,"end"],LEWI:[-8,10,"end"],WMPT:[-8,4,"end"],WACH:[-6,20,"end"],YRCG:[-8,4,"end"],KIPT:[8,4,"start"],CBBT:[8,8,"start"],SWPT:[-8,-4,"end"],MNPT:[8,8,"start"]};
+const MAPNAME={CBBT:"CBBT",BISH:"Bishops Head",SLIM:"Solomons",WADC:"Washington DC"};
+const REGS=["HR","MP","NN","ES","MD"];
+const F={}; D.fields.forEach((f,i)=>F[f]=i);
+const ST={}; D.stations.forEach(s=>ST[s.id]=s);
+const days=[]; for(let d=new Date(Date.UTC(2027,0,1));d.getUTCFullYear()==2027;d=new Date(d.getTime()+864e5)) days.push(d);
+const iso=d=>d.toISOString().slice(0,10);
+const TODAY=new Intl.DateTimeFormat("en-CA",{timeZone:"America/New_York",year:"numeric",month:"2-digit",day:"2-digit"}).format(new Date());
+let state={st:"VA",sel:null,fDay:false,fWe:false,val:"pct",curve:false};
+try{const s=JSON.parse(localStorage.getItem("ctk27")||"{}"); if(s.st&&(s.st=="VA"||ST[s.st])) state.st=s.st;}catch(e){}
+function save(){try{localStorage.setItem("ctk27",JSON.stringify({st:state.st}))}catch(e){}}
+function t12(hm){if(!hm)return"—";let[h,m]=hm.split(":").map(Number);const ap=h>=12?"pm":"am";h=h%12||12;return h+":"+String(m).padStart(2,"0")+" "+ap}
+function rec(st,i){return D.data[st][i]}
+function pOf(st,i){const r=rec(st,i);return state.fDay?r[F.p_action_daylight]:r[F.p_action]}
+function vaDay(i){ // per region max tier, count of King/Amp
+  const reg=REG.map(()=>0); let k=0,a=0;
+  D.stations.forEach(s=>{const t=rec(s.id,i)[F.tier]; if(t==2)k++; else if(t==1)a++; const j=REG.indexOf(s.region); reg[j]=Math.max(reg[j],t)});
+  return {reg,k,a};
+}
+function moonGlyph(ds){const e=D.moon[ds]||[]; let g=""; if(e.includes("full"))g="○"; if(e.includes("new"))g="●"; if(e.includes("perigee"))g=g?(g=="○"?"☆":"★"):"◦"; return g}
+function moonText(ds){const e=D.moon[ds]||[]; const m={full:"Full moon",new:"New moon",perigee:"Lunar perigee"}; let t=e.map(x=>m[x]).join(", "); if(e.includes("perigee")&&(e.includes("full")||e.includes("new")))t+=" (supermoon)"; return t}
+function build(){
+  const sel=document.getElementById("stSel");
+  sel.innerHTML='<option value="VA">All of Virginia (12 gauges)</option>'+REG.map(r=>'<optgroup label="'+r+'">'+D.stations.filter(s=>s.region==r).map(s=>'<option value="'+s.id+'">'+s.name+'</option>').join("")+'</optgroup>').join("");
+  sel.value=state.st;
+  sel.onchange=()=>{state.st=sel.value;save();render()};
+  for(const [id,k] of [["fDay","fDay"],["fWe","fWe"],["vCurve","curve"]]){const b=document.getElementById(id); b.onclick=()=>{state[k]=!state[k];b.setAttribute("aria-pressed",state[k]);render()}}
+  for(const [id,v] of [["vPct","pct"],["vFt","ft"]]){document.getElementById(id).onclick=()=>{state.val=v;document.getElementById("vPct").setAttribute("aria-pressed",v=="pct");document.getElementById("vFt").setAttribute("aria-pressed",v=="ft");render()}}
+  drawMap();
+}
+function render(){
+  const y=document.getElementById("year"); let h="";
+  const va=state.st=="VA";
+  ["vPct","vFt","vCurve"].forEach(id=>{const b=document.getElementById(id); b.disabled=va; b.title=va?"Pick a gauge to use this":""});
+  y.classList.toggle("curves",state.curve&&!va);
+  for(let mo=0;mo<12;mo++){
+    const first=days.findIndex(d=>d.getUTCMonth()==mo); const n=days.filter(d=>d.getUTCMonth()==mo).length;
+    let kc=0; for(let i=first;i<first+n;i++){ if(va){if(vaDay(i).k>0)kc++} else if(rec(state.st,i)[F.tier]==2)kc++ }
+    h+='<div class="month"><h3>'+MON[mo]+'<small>'+(kc?kc+" king-tide day"+(kc>1?"s":""):"")+'</small></h3><div class="grid">'+["S","M","T","W","T","F","S"].map(x=>'<div class="dow">'+x+'</div>').join("");
+    for(let k=0;k<days[first].getUTCDay();k++) h+='<div></div>';
+    for(let i=first;i<first+n;i++){
+      const d=days[i], ds=iso(d), we=d.getUTCDay()==0||d.getUTCDay()==6;
+      let cls="day"+(we?" we":""), inner='<span class="n">'+d.getUTCDate()+'</span>', title=MON[mo]+" "+d.getUTCDate();
+      if(va){const v=vaDay(i); if(v.k>=6)cls+=" t2"; else if(v.k>0||v.a>=6)cls+=" t1";
+        inner+='<span class="strip">'+v.reg.map(t=>'<i class="r'+t+'"></i>').join("")+'</span>';
+        title+=": king tide at "+v.k+" of 12 gauges";
+        if(state.fDay){const any=D.stations.some(s=>rec(s.id,i)[F.tier]>0 && rec(s.id,i)[F.p_action_daylight]>=rec(s.id,i)[F.p_action]-5); if(!any&&(v.k||v.a)) cls+=" dim"}
+      } else {const r=rec(state.st,i); const p=pOf(state.st,i);
+        if(r[F.tier]==2)cls+=" t2"; else if(r[F.tier]==1)cls+=" t1";
+        if(r[F.best_window])cls+=" best";
+        if(state.curve){cls+=" curve"; inner+=cellCurve(state.st,i);}
+        if(state.val=="ft") inner+='<span class="p">'+r[F.pred_max].toFixed(1)+'</span>'; else if(r[F.tier]>0) inner+='<span class="p">'+p+'%</span>';
+        if(state.fDay && r[F.tier]>0 && r[F.p_action_daylight]<r[F.p_action]-5) cls+=" dim";
+        title+=": "+p+"% chance of reaching "+lvlName(ST[state.st])+", peak "+r[F.pred_max].toFixed(2)+" ft MLLW";}
+      if(state.fWe && !we) cls+=" dim";
+      if(state.sel==i) cls+=" sel";
+      if(ds===TODAY) cls+=" today";
+      const me=D.moon[ds]||[]; const ctk=ds>="2027-10-01"&&ds<="2027-10-03";
+      if(ctk){cls+=" ctkday";inner='<img class="bgi crown" src="'+A.logos.crown+'" alt="">'+inner; title+=" · Catch the King 2027";}
+      else if(me.length){const ph=me.includes("full")?"full":me.includes("new")?"new":""; const pg=me.includes("perigee");
+        inner='<i class="bgi '+(ph||"peri")+(ph&&pg?" super":"")+'"></i>'+inner; if(ph)cls+=" moon"; title+=" · "+moonText(ds);}
+      h+='<div class="'+cls+'" tabindex="0" role="button" data-i="'+i+'" title="'+title+'" aria-label="'+title+'">'+inner+'</div>';
+    }
+    h+='</div></div>';
+  }
+  y.innerHTML=h;
+  y.querySelectorAll(".day").forEach(el=>{const f=()=>{state.sel=+el.dataset.i;render()}; el.onclick=f; el.onkeydown=e=>{if(e.key=="Enter"||e.key==" "){e.preventDefault();f()}}});
+  legend(); detail(); drawMap(); subs();
+}
+function legend(){
+  const va=state.st=="VA";
+  document.getElementById("legend").innerHTML= va?
+   '<span><i class="sw" style="background:var(--king)"></i>King tide at 6 or more gauges</span><span><i class="sw" style="background:var(--amp)"></i>King tide at 1–5 gauges</span><span><i class="sw" style="background:linear-gradient(90deg,var(--king) 0 20%,var(--amp) 20% 40%,var(--line) 40%)"></i>Bottom strip: '+REGS.map((r,i)=>r+" = "+REG[i]).join(", ")+'</span><span><i class="sw moon" style="background:var(--full);border-color:var(--moonline)"></i>Full moon</span><span><i class="sw moon" style="background:var(--newm);border-color:var(--moonline)"></i>New moon</span><span><i class="sw moon" style="border:2px solid var(--peri)"></i>Lunar perigee</span><span><i class="sw moon" style="background:var(--full);border:1px solid var(--peri);outline:2px dotted var(--peri)"></i>Supermoon (perigee with full or new moon)</span><span><img src="'+A.logos.crown+'" alt="" style="width:14px;vertical-align:-2px"> Catch the King 2027</span>'
+   :'<span><i class="sw" style="background:var(--king)"></i>King tide: about 50%+ chance of reaching the gauge\'s flood level</span><span><i class="sw" style="background:var(--amp)"></i>Amplified tide: about 1 in 3</span><span><i class="sw" style="box-shadow:inset 0 -3px 0 var(--sun)"></i>Highest tides of the month</span><span>% = chance of reaching the flood level</span><span><i class="sw moon" style="background:var(--full);border-color:var(--moonline)"></i>Full moon</span><span><i class="sw moon" style="background:var(--newm);border-color:var(--moonline)"></i>New moon</span><span><i class="sw moon" style="border:2px solid var(--peri)"></i>Lunar perigee</span><span><i class="sw moon" style="background:var(--full);border:1px solid var(--peri);outline:2px dotted var(--peri)"></i>Supermoon (perigee with full or new moon)</span><span><img src="'+A.logos.crown+'" alt="" style="width:14px;vertical-align:-2px"> Catch the King 2027</span>';
+}
+function gauge(s,r){ // horizontal scale: 0..moderate+0.5
+  const max=Math.max(s.moderate,r[F.pred_max]+s.offset)+0.4, W=300, x=v=>12+v/max*(W-24);
+  const exp=r[F.pred_max]+s.offset;
+  return '<svg viewBox="0 0 300 64" width="100%" role="img" aria-label="Water level scale">'+
+   '<rect x="12" y="26" width="'+(W-24)+'" height="8" rx="2" fill="var(--chip)"/>'+
+   '<rect x="12" y="26" width="'+(x(r[F.pred_max])-12)+'" height="8" rx="2" fill="var(--amp)"/>'+
+   '<rect x="'+x(r[F.pred_max])+'" y="26" width="'+(x(exp)-x(r[F.pred_max]))+'" height="8" fill="var(--king)"/>'+
+   [[s.action!=s.nws_action?"local":"action",s.action,"var(--sun)"],["minor",s.minor,"var(--flood)"]].map(([l,v,c])=>'<line x1="'+x(v)+'" x2="'+x(v)+'" y1="18" y2="42" stroke="'+c+'" stroke-width="2"/><text x="'+(l!="minor"?x(v)-3:x(v)+3)+'" y="14" font-size="10" text-anchor="'+(l!="minor"?"end":"start")+'">'+l+' '+v.toFixed(1)+'</text>').join("")+
+   '<text x="12" y="56" font-size="10">0 ft MLLW</text><text x="'+x(exp)+'" y="56" font-size="10" text-anchor="middle">likely '+exp.toFixed(1)+'</text></svg>';
+}
+function fmtDate(i){return days[i].toLocaleDateString("en-US",{weekday:"long",month:"long",day:"numeric",timeZone:"UTC"})}
+function detail(){
+  const el=document.getElementById("detail"); const va=state.st=="VA";
+  let i=state.sel; if(i==null){ // default: best day of year for the view
+    let best=0,bv=-1; for(let j=0;j<days.length;j++){const v=va?vaDay(j).k*100+D.stations.reduce((a,s)=>a+rec(s.id,j)[F.p_action],0)/12:rec(state.st,j)[F.p_action]; if(v>bv){bv=v;best=j}} i=best; state.sel=i;
+    document.querySelectorAll('.day[data-i="'+i+'"]').forEach(e=>e.classList.add("sel"));
+  }
+  const ds=iso(days[i]); const mt=moonText(ds);
+  if(va){
+    const rows=D.stations.map(s=>({s,r:rec(s.id,i)})).sort((a,b)=>b.r[F.p_action]-a.r[F.p_action]);
+    const v=vaDay(i);
+    el.innerHTML='<h2>'+fmtDate(i)+'</h2><p class="note" style="margin:4px 0 0">King tide at <b>'+v.k+'</b> of 12 gauges'+(mt?' · '+mt:'')+'</p>'+
+     '<h4>Chance of reaching flood level</h4><div class="tablewrap"><table><thead><tr><th>Gauge</th><th>High tide</th><th>ft</th><th>Chance</th></tr></thead><tbody>'+
+     rows.map(({s,r})=>'<tr data-st="'+s.id+'"><td>'+s.name+'</td><td>'+t12(r[F.pred_time])+'</td><td>'+r[F.pred_max].toFixed(1)+'</td><td><span class="chip t'+r[F.tier]+'">'+r[F.p_action]+'%</span></td></tr>').join("")+
+     '</tbody></table></div><p class="note">Tap a gauge to open its calendar.</p>';
+    el.querySelectorAll("tr[data-st]").forEach(tr=>tr.onclick=()=>{state.st=tr.dataset.st;document.getElementById("stSel").value=state.st;save();render()});
+  } else {
+    const s=ST[state.st], r=rec(state.st,i); const lab=["Ordinary tide","Amplified tide","King tide"][r[F.tier]];
+    const dayHigh=r[F.day_high]!=null && r[F.day_high_time]!=r[F.pred_time];
+    el.innerHTML='<h2>'+fmtDate(i)+'</h2><p class="note" style="margin:4px 0 8px">'+s.name+' · <span class="chip t'+r[F.tier]+'">'+lab+'</span>'+(mt?' · '+mt:'')+'</p>'+
+     '<div class="big">'+r[F.p_action]+'%</div><div class="note">chance water reaches '+lvlName(s)+' ('+s.action.toFixed(1)+' ft'+(s.action!=s.nws_action?'; NWS action is '+s.nws_action.toFixed(1)+' ft':'')+') · '+r[F.p_minor]+'% chance of minor flooding ('+s.minor.toFixed(1)+' ft)</div>'+
+     gauge(s,r)+dayCurve(s,i)+
+     '<dl><dt>Highest tide</dt><dd>'+r[F.pred_max].toFixed(2)+' ft at '+t12(r[F.pred_time])+'</dd>'+
+     (dayHigh?'<dt>Best daylight tide</dt><dd>'+r[F.day_high].toFixed(2)+' ft at '+t12(r[F.day_high_time])+'</dd>':'')+
+     '<dt>Running above prediction</dt><dd>+'+s.offset.toFixed(2)+' ft (2024–26 average)</dd>'+
+     '<dt>Daylight</dt><dd>'+t12(r[F.sunrise])+' – '+t12(r[F.sunset])+'</dd>'+
+     '<dt>King tide here</dt><dd>predicted ≥ '+s.king_ft.toFixed(2)+' ft</dd><dt>Amplified here</dt><dd>'+s.amp_ft.toFixed(2)+' ft up to '+s.king_ft.toFixed(2)+' ft</dd></dl>'+
+     (r[F.tier]>0||r[F.best_window]?'<p style="margin:8px 0 0"><a class="btn" target="_blank" rel="noopener" href="'+gcalDay(s,i)+'">Add this day to Google Calendar</a></p>':'')+
+     '<p class="note">Map from about an hour before to an hour after the high tide. <a href="'+s.tw+'" target="_blank" rel="noopener">Tidewatch 36-hour forecast for '+s.name+' (MLLW)</a> · <a href="https://tidesandcurrents.noaa.gov/stationhome.html?id='+s.nos+'" target="_blank" rel="noopener">NOAA '+s.nos+'</a></p>';
+  }
+}
+function drawMap(){
+  const svg=document.getElementById("map"), M=A.map;
+  svg.setAttribute("viewBox","0 0 "+M.W+" "+M.H);
+  const mer=y=>Math.asinh(Math.tan(y*Math.PI/180));
+  const X=v=>(v-M.LON0)/(M.LON1-M.LON0)*M.W, Y=v=>(mer(M.LAT1)-mer(v))/(mer(M.LAT1)-mer(M.LAT0))*M.H;
+  const i=state.sel??0;
+  let h='<rect class="water" x="0" y="0" width="'+M.W+'" height="'+M.H+'"/><image href="'+M.base+'" x="0" y="0" width="'+M.W+'" height="'+M.H+'" preserveAspectRatio="none"/>';
+  h+=D.stations.map(s=>'<path class="reg'+(state.st==s.id?' on':'')+'" data-st="'+s.id+'" d="'+(M.regions[s.id]||"")+'"><title>'+s.name+' region</title></path>').join("");
+  h+='<image href="'+M.water+'" x="0" y="0" width="'+M.W+'" height="'+M.H+'" preserveAspectRatio="none" style="pointer-events:none"/>';
+  if(M.regions[state.st])h+='<path class="reg on" style="fill:none;pointer-events:none" d="'+M.regions[state.st]+'"/>';
+  h+=D.stations.map(s=>{const r=rec(s.id,i); const on=state.st==s.id; const f=r[F.tier]==2?"var(--king)":r[F.tier]==1?"var(--amp)":"var(--paper)";
+    const L=LAB[s.id]||[10,4,"start"];
+    return '<g data-st="'+s.id+'" tabindex="0" role="button" aria-label="'+s.name+'"><circle cx="'+X(s.lon)+'" cy="'+Y(s.lat)+'" r="'+(on?8:6)+'" fill="'+f+'" stroke="'+(on?"var(--flood)":"var(--navy)")+'" stroke-width="'+(on?3:1.5)+'"/><text x="'+(X(s.lon)+L[0])+'" y="'+(Y(s.lat)+L[1])+'" font-size="11" font-weight="'+(on?700:400)+'" text-anchor="'+L[2]+'">'+(MAPNAME[s.id]||s.name)+' '+r[F.p_action]+'%</text></g>'}).join("");
+  svg.innerHTML=h;
+  svg.querySelectorAll("[data-st]").forEach(g=>{const f=()=>{state.st=g.dataset.st;document.getElementById("stSel").value=state.st;save();render()};g.onclick=f;g.onkeydown=e=>{if(e.key=="Enter")f()}});
+}
+const EV=/*EVENTS*/null;
+function lvlName(s){return s.action!=s.nws_action?"the local flood level":"NWS action level"}
+function tideAt(id,t){ // cosine interpolation between high/low events; t = minutes since Jan 1
+  const e=EV[id]; let lo=0,hi=e.length/2-1; if(t<=e[0])return e[1]/100; if(t>=e[hi*2])return e[hi*2+1]/100;
+  while(hi-lo>1){const m=(lo+hi)>>1; if(e[m*2]<=t)lo=m; else hi=m}
+  const t0=e[lo*2],h0=e[lo*2+1]/100,t1=e[hi*2],h1=e[hi*2+1]/100; return h0+(h1-h0)*(1-Math.cos(Math.PI*(t-t0)/(t1-t0)))/2;
+}
+const RNG={}; function rng(id){if(!RNG[id]){let a=1e9,b=-1e9;const e=EV[id];for(let k=1;k<e.length;k+=2){a=Math.min(a,e[k]);b=Math.max(b,e[k])}RNG[id]=[a/100,b/100]}return RNG[id]}
+function cellCurve(id,i){const [a,b]=rng(id); let d="";
+  for(let k=0;k<=24;k++){const h=tideAt(id,i*1440+k*60); d+=(k?"L":"M")+(k/24*100).toFixed(1)+","+(38-(h-a)/(b-a)*36).toFixed(1)}
+  return '<svg class="tc" viewBox="0 0 100 40" preserveAspectRatio="none" aria-hidden="true"><path d="'+d+'"/></svg>'}
+function dayCurve(s,i){ // NOAA-style daily curve with high/low labels
+  const id=s.id,[a0,b0]=rng(id); const a=Math.min(a0,0)-0.2, b=Math.max(b0,s.king_ft)+0.5, W=300,H=120,L=8,Rr=8,T=16,B=18;
+  const x=m=>L+m/1440*(W-L-Rr), y=h=>T+(b-h)/(b-a)*(H-T-B); const r=rec(id,i);
+  const hm=t=>{const [p,q]=t.split(":").map(Number);return p*60+q}; const sr=hm(r[F.sunrise]), ss=hm(r[F.sunset]);
+  let d=""; for(let k=0;k<=96;k++){const m=k*15; d+=(k?"L":"M")+x(m).toFixed(1)+","+y(tideAt(id,i*1440+m)).toFixed(1)}
+  let out='<h4>Predicted tide this day</h4><svg viewBox="0 0 '+W+' '+H+'" width="100%" role="img" aria-label="Predicted tide curve for the day">'+
+    '<rect x="'+L+'" y="'+T+'" width="'+(x(sr)-L)+'" height="'+(H-T-B)+'" fill="var(--chip)"/><rect x="'+x(ss)+'" y="'+T+'" width="'+(W-Rr-x(ss))+'" height="'+(H-T-B)+'" fill="var(--chip)"/>'+
+    '<line x1="'+L+'" x2="'+(W-Rr)+'" y1="'+y(s.king_ft)+'" y2="'+y(s.king_ft)+'" stroke="var(--king)" stroke-dasharray="4 3"/><text x="'+(L+2)+'" y="'+(y(s.king_ft)-3)+'" font-size="9" text-anchor="start">King '+s.king_ft.toFixed(2)+'</text>'+
+    '<line x1="'+L+'" x2="'+(W-Rr)+'" y1="'+y(s.amp_ft)+'" y2="'+y(s.amp_ft)+'" stroke="var(--amp)" stroke-dasharray="4 3"/>'+
+    '<path d="'+d+'L'+x(1440)+','+(H-B)+'L'+x(0)+','+(H-B)+'Z" fill="var(--watch)" stroke="none"/><path d="'+d+'" fill="none" stroke="var(--navy)" stroke-width="2"/>';
+  const e=EV[id]; for(let k=0;k<e.length;k+=2){const m=e[k]-i*1440; if(m<0||m>=1440)continue; const h=e[k+1]/100; const up=tideAt(id,e[k]-30)<h; const hh=Math.floor(m/60),mm=m%60;
+    const xx=Math.min(Math.max(x(m),L+22),W-Rr-22);
+    out+='<circle cx="'+x(m)+'" cy="'+y(h)+'" r="2.5" fill="var(--navy)"/><text x="'+xx+'" y="'+(up?y(h)-5:y(h)+11)+'" font-size="9.5" text-anchor="middle" style="fill:var(--ink)">'+h.toFixed(1)+' ft · '+t12(String(hh).padStart(2,"0")+":"+String(mm).padStart(2,"0")).replace(" ","")+'</text>'}
+  out+=[0,6,12,18,24].map(hh=>'<text x="'+x(hh*60)+'" y="'+(H-5)+'" font-size="9" text-anchor="'+(hh==0?"start":hh==24?"end":"middle")+'">'+(hh==0||hh==24?"12am":hh==12?"noon":hh>12?(hh-12)+"pm":hh+"am")+'</text>').join("");
+  return out+'</svg>';
+}
+function gcalDay(s,i){
+  const r=rec(s.id,i), d=iso(days[i]).replace(/-/g,"");
+  const useDay=r[F.day_high]!=null && r[F.day_high]>=r[F.pred_max]-0.15;
+  const tm=(useDay?r[F.day_high_time]:r[F.pred_time]), ht=(useDay?r[F.day_high]:r[F.pred_max]);
+  let [hh,mm]=tm.split(":").map(Number); const st=hh*60+mm-60, en=hh*60+mm+60;
+  const f=m=>{const dd=new Date(days[i].getTime()+Math.floor(m/1440)*864e5); m=((m%1440)+1440)%1440; return iso(dd).replace(/-/g,"")+"T"+String(Math.floor(m/60)).padStart(2,"0")+String(m%60).padStart(2,"0")+"00"};
+  const lab=["Highest tides of the month","Amplified tide","King tide"][r[F.tier]];
+  const p=new URLSearchParams({action:"TEMPLATE",text:lab+" near "+s.name+" ("+r[F.p_action]+"% chance of flooding)",dates:f(st)+"/"+f(en),ctz:"America/New_York",
+    details:"Predicted high tide "+ht.toFixed(2)+" ft MLLW at "+t12(tm)+" at NOAA gauge "+s.name+" ("+s.nos+"). Check the VIMS Tidewatch 36-hour forecast (MLLW) before you go: "+s.tw,
+    location:"Near NOAA tide gauge "+s.name});
+  return "https://calendar.google.com/calendar/render?"+p.toString();
+}
+function chrome(){
+  document.getElementById("brand").innerHTML='<img class="king" src="'+A.logos.king+'" alt="Catch the King 2027 king mapping flooding with a phone"><span class="logobg"><img class="ccrfr" src="'+A.logos.ccrfr+'" alt="Commonwealth Center for Recurrent Flooding Resiliency"></span><span class="logobg"><img class="vims" src="'+A.logos.vims+'" alt="William &amp; Mary Virginia Institute of Marine Science, Center for Coastal Resources Management"></span>';
+  document.getElementById("ctkCrown").src=A.logos.crown;
+  document.getElementById("garden").innerHTML='<img class="strip26" src="'+A.logos.partners+'" alt="Wetlands Watch, Environmental Defense Fund, CCRFR, VIMS, Old Dominion University, MARACOOS, Virginia Department of Health, Virginia Sea Grant, The Blocker Foundation, AECOM, HRSD, WHRO Public Media">';
+  const cnt=id=>{let k=0,a=0; D.data[id].forEach(r=>{if(r[F.tier]==2)k++; else if(r[F.tier]==1)a++}); return [k,a]};
+  document.getElementById("gtab").innerHTML='<thead><tr><th>Gauge</th><th>Region</th><th>NWS action</th><th>Flood level used</th><th>King tide ≥</th><th>Amplified ≥</th><th>Running above prediction</th><th>2027 King days</th><th>2027 Amplified days</th><th>Forecast</th></tr></thead><tbody>'+
+    D.stations.map(s=>{const [k,a]=cnt(s.id); return '<tr data-st="'+s.id+'"><td>'+s.name+'</td><td>'+s.region+'</td><td>'+s.nws_action.toFixed(1)+'</td><td>'+s.action.toFixed(1)+(s.action!=s.nws_action?' (local)':'')+'</td><td>'+s.king_ft.toFixed(2)+'</td><td>'+s.amp_ft.toFixed(2)+'</td><td>+'+s.offset.toFixed(2)+'</td><td>'+k+'</td><td>'+a+'</td><td><a href="'+s.tw+'" target="_blank" rel="noopener">Tidewatch</a></td></tr>'}).join("")+'</tbody>';
+  document.querySelectorAll("#gtab tr[data-st]").forEach(tr=>tr.onclick=e=>{if(e.target.closest("a"))return;state.st=tr.dataset.st;document.getElementById("stSel").value=state.st;save();render();window.scrollTo({top:0,behavior:"smooth"})});
+}
+function subs(){
+  const el=document.getElementById("subs");
+  if(state.st=="VA"){el.innerHTML='<span>Phone calendars: pick a gauge above to get its Google Calendar and .ics links.</span>';return}
+  const u=SUBS.find(x=>x.Gauge==state.st);
+  el.innerHTML='<span>Add '+ST[state.st].name+' to your phone:</span><a class="btn" href="'+u.google_subscribe+'" target="_blank" rel="noopener">Google Calendar (Android)</a><a class="btn" href="'+u.ics_url+'" target="_blank" rel="noopener">Apple / Outlook (.ics)</a>';
+}
+chrome(); build(); render();
+</script>

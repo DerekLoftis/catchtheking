@@ -1,0 +1,344 @@
+{
+ "SWPT": {
+  "king_ft": 3.25,
+  "amp_ft": 3.05,
+  "flood_level_ft": 4.0,
+  "nws_action_ft": 4.0,
+  "level_source": "NWS action",
+  "offset_ft": 0.729,
+  "nws": {
+   "major": 6.5,
+   "moderate": 5.5,
+   "minor": 4.5,
+   "action": 4
+  },
+  "mhhw_mllw": 2.76,
+  "lat": 36.94278,
+  "lon": -76.32861,
+  "nwps": "SWPV2",
+  "nws_name": "James River (VA) at Sewell's Point (IN MLLW)"
+ },
+ "MNPT": {
+  "king_ft": 3.8,
+  "amp_ft": 3.6,
+  "flood_level_ft": 4.5,
+  "nws_action_ft": 4.5,
+  "level_source": "NWS action",
+  "offset_ft": 0.687,
+  "nws": {
+   "major": 7,
+   "moderate": 6,
+   "minor": 5,
+   "action": 4.5
+  },
+  "mhhw_mllw": 3.1999999999999993,
+  "lat": 36.778194,
+  "lon": -76.301865,
+  "nwps": "MNPV2",
+  "nws_name": "Elizabeth River near Money Point (IN MLLW)"
+ },
+ "CBBT": {
+  "king_ft": 3.55,
+  "amp_ft": 3.35,
+  "flood_level_ft": 4.1,
+  "nws_action_ft": 4.5,
+  "level_source": "local level (see model.py)",
+  "offset_ft": 0.565,
+  "nws": {
+   "major": 6,
+   "moderate": 5.5,
+   "minor": 5,
+   "action": 4.5
+  },
+  "mhhw_mllw": 3.01,
+  "lat": 37.0329,
+  "lon": -76.0833,
+  "nwps": "CHBV2",
+  "nws_name": "Chesapeake Bay at Chesapeake Bay Bridge Tunnel (IN MLLW)"
+ },
+ "YRCG": {
+  "king_ft": 3.1,
+  "amp_ft": 2.9,
+  "flood_level_ft": 3.8,
+  "nws_action_ft": 4.0,
+  "level_source": "local level (see model.py)",
+  "offset_ft": 0.67,
+  "nws": {
+   "major": 5.5,
+   "moderate": 5,
+   "minor": 4.5,
+   "action": 4
+  },
+  "mhhw_mllw": 2.58,
+  "lat": 37.2265,
+  "lon": -76.478806,
+  "nwps": "YKTV2",
+  "nws_name": "Chesapeake Bay near Yorktown (IN MLLW)"
+ },
+ "WMPT": {
+  "king_ft": 1.7,
+  "amp_ft": 1.5,
+  "flood_level_ft": 2.5,
+  "nws_action_ft": 2.5,
+  "level_source": "NWS action",
+  "offset_ft": 0.771,
+  "nws": {
+   "major": 4,
+   "moderate": 3.5,
+   "minor": 3,
+   "action": 2.5
+  },
+  "mhhw_mllw": 1.3900000000000001,
+  "lat": 37.6155,
+  "lon": -76.28978,
+  "nwps": "WNDV2",
+  "nws_name": "Chesapeake Bay at Windmill Point (IN MLLW)"
+ },
+ "LEWI": {
+  "king_ft": 1.65,
+  "amp_ft": 1.45,
+  "flood_level_ft": 2.5,
+  "nws_action_ft": 2.5,
+  "level_source": "NWS action",
+  "offset_ft": 0.801,
+  "nws": {
+   "major": 4,
+   "moderate": 3.5,
+   "minor": 3,
+   "action": 2.5
+  },
+  "mhhw_mllw": 1.5100000000000007,
+  "lat": 37.9961,
+  "lon": -76.4644,
+  "nwps": "LWTV2",
+  "nws_name": "Potomac River at Lewisetta (IN MLLW)"
+ },
+ "DAHL": {
+  "king_ft": 2.15,
+  "amp_ft": 1.95,
+  "flood_level_ft": 3.0,
+  "nws_action_ft": 3.0,
+  "level_source": "NWS action",
+  "offset_ft": 0.795,
+  "nws": {
+   "major": 7,
+   "moderate": 5,
+   "minor": 3.5,
+   "action": 3
+  },
+  "mhhw_mllw": 1.9099999999999966,
+  "lat": 38.31975,
+  "lon": -77.0366,
+  "nwps": "NCDV2",
+  "nws_name": "Upper Machodoc Creek near Dahlgren (IN MLLW)"
+ },
+ "WADC": {
+  "king_ft": 3.45,
+  "amp_ft": 3.25,
+  "flood_level_ft": 4.2,
+  "nws_action_ft": 4.2,
+  "level_source": "NWS action",
+  "offset_ft": 0.703,
+  "nws": {
+   "major": 7,
+   "moderate": 6.5,
+   "minor": 5.3,
+   "action": 4.2
+  },
+  "mhhw_mllw": 3.17,
+  "lat": 38.873333,
+  "lon": -77.02167,
+  "nwps": "WASD2",
+  "nws_name": "Washington Channel at SW Waterfront (IN MLLW)"
+ },
+ "KIPT": {
+  "king_ft": 3.4,
+  "amp_ft": 3.2,
+  "flood_level_ft": 4.0,
+  "nws_action_ft": 4.0,
+  "level_source": "NWS action",
+  "offset_ft": 0.581,
+  "nws": {
+   "major": 5.5,
+   "moderate": 5,
+   "minor": 4.5,
+   "action": 4
+  },
+  "mhhw_mllw": 2.9400000000000004,
+  "lat": 37.1652,
+  "lon": -75.9884,
+  "nwps": "KPTV2",
+  "nws_name": "Chesapeake Bay near Kiptopeke (IN MLLW)"
+ },
+ "WACH": {
+  "king_ft": 5.25,
+  "amp_ft": 5.05,
+  "flood_level_ft": 6.0,
+  "nws_action_ft": 6.0,
+  "level_source": "NWS action",
+  "offset_ft": 0.72,
+  "nws": {
+   "major": 8,
+   "moderate": 7.5,
+   "minor": 6.5,
+   "action": 6
+  },
+  "mhhw_mllw": 4.48,
+  "lat": 37.607777,
+  "lon": -75.68584,
+  "nwps": "WAHV2",
+  "nws_name": "Atlantic Coast at Wachapreague (IN MLLW)"
+ },
+ "BISH": {
+  "king_ft": 2.35,
+  "amp_ft": 2.2,
+  "flood_level_ft": 3.0,
+  "nws_action_ft": 3.0,
+  "level_source": "NWS action",
+  "offset_ft": 0.623,
+  "nws": {
+   "major": 4.2,
+   "moderate": 3.7,
+   "minor": 3.2,
+   "action": 3
+  },
+  "mhhw_mllw": 2.0600000000000023,
+  "lat": 38.22,
+  "lon": -76.0383,
+  "nwps": "BISM2",
+  "nws_name": "Chesapeake Bay at Bishops Head (IN MLLW)"
+ },
+ "SLIM": {
+  "king_ft": 1.7,
+  "amp_ft": 1.55,
+  "flood_level_ft": 2.5,
+  "nws_action_ft": 2.5,
+  "level_source": "NWS action",
+  "offset_ft": 0.743,
+  "nws": {
+   "major": 5,
+   "moderate": 4,
+   "minor": 3,
+   "action": 2.5
+  },
+  "mhhw_mllw": 1.48,
+  "lat": 38.3167,
+  "lon": -76.4517,
+  "nwps": "SLIM2",
+  "nws_name": "Patuxent River at Solomons Island (IN MLLW)"
+ },
+ "BFT": {
+  "king_ft": 3.85,
+  "amp_ft": 3.7,
+  "flood_level_ft": 4.5,
+  "nws_action_ft": 4.5,
+  "level_source": "NWS action",
+  "offset_ft": 0.633,
+  "nws": {
+   "major": 6.5,
+   "moderate": 5.5,
+   "minor": 5,
+   "action": 4.5
+  },
+  "mhhw_mllw": 3.54,
+  "lat": 34.71733,
+  "lon": -76.67066,
+  "nwps": "BFTN7",
+  "nws_name": "Atlantic Coast at Beaufort Marine Lab (in MLLW)"
+ },
+ "DUCK": {
+  "king_ft": 4.4,
+  "amp_ft": 4.2,
+  "flood_level_ft": 5.0,
+  "nws_action_ft": 5.0,
+  "level_source": "NWS action",
+  "offset_ft": 0.595,
+  "nws": {
+   "major": 6.5,
+   "moderate": 6,
+   "minor": 5.5,
+   "action": 5
+  },
+  "mhhw_mllw": 3.6900000000000013,
+  "lat": 36.1833,
+  "lon": -75.7467,
+  "nwps": "DUKN7",
+  "nws_name": "Atlantic Coast at Duck (in MLLW)"
+ },
+ "ORIN": {
+  "king_ft": 1.35,
+  "amp_ft": 1.2,
+  "flood_level_ft": 2.0,
+  "nws_action_ft": 2.5,
+  "level_source": "local level (see model.py)",
+  "offset_ft": 0.647,
+  "nws": {
+   "major": 5.5,
+   "moderate": 4.5,
+   "minor": 3,
+   "action": 2.5
+  },
+  "mhhw_mllw": 1.1800000000000002,
+  "lat": 35.795696,
+  "lon": -75.548195,
+  "nwps": "ORIN7",
+  "nws_name": "Pamlico Sound at Oregon Inlet Marina (in MLLW)"
+ },
+ "HATT": {
+  "king_ft": 0.8,
+  "amp_ft": 0.6,
+  "flood_level_ft": 1.4,
+  "nws_action_ft": 2.0,
+  "level_source": "local level (see model.py)",
+  "offset_ft": 0.656,
+  "nws": {
+   "major": 4.5,
+   "moderate": 3.5,
+   "minor": 2.5,
+   "action": 2
+  },
+  "mhhw_mllw": 0.6500000000000021,
+  "lat": 35.2086,
+  "lon": -75.7042,
+  "nwps": "HCGN7",
+  "nws_name": "Pamlico Sound at Coast Guard Hatteras (in MLLW)"
+ },
+ "WRBB": {
+  "king_ft": 4.85,
+  "amp_ft": 4.65,
+  "flood_level_ft": 5.5,
+  "nws_action_ft": 5.5,
+  "level_source": "NWS action",
+  "offset_ft": 0.615,
+  "nws": {
+   "major": 10,
+   "moderate": 8,
+   "minor": 6,
+   "action": 5.5
+  },
+  "mhhw_mllw": 4.48,
+  "lat": 34.213306,
+  "lon": -77.7867,
+  "nwps": "JMPN7",
+  "nws_name": "Atlantic Coast at Johnnie Mercers Pier at Wrightsville Beach (MLLW)"
+ },
+ "WILM": {
+  "king_ft": 5.1,
+  "amp_ft": 4.9,
+  "flood_level_ft": 5.7,
+  "nws_action_ft": 5.0,
+  "level_source": "local level (see model.py)",
+  "offset_ft": 0.59,
+  "nws": {
+   "major": 10,
+   "moderate": 6.75,
+   "minor": 5.5,
+   "action": 5
+  },
+  "mhhw_mllw": 4.68,
+  "lat": 34.2267,
+  "lon": -77.9533,
+  "nwps": "WLON7",
+  "nws_name": "Cape Fear River at Wilmington (IN MLLW)"
+ }
+}

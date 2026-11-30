@@ -1,0 +1,778 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//VIMS CCRM//CTK Tidal Flooding Calendar 2027//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:CTK 2027 high tides - CBBT Chesapeake Channel
+X-WR-TIMEZONE:America/New_York
+REFRESH-INTERVAL;VALUE=DURATION:P7D
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:ctk2027-CBBT-20270121@vims.edu
+DTSTAMP:20261110T000000Z
+DTSTART;TZID=America/New_York:20270121T055400
+DTEND;TZID=America/New_York:20270121T075400
+SUMMARY:Highest tides of the month near CBBT Chesapeake Channel (21% chan
+ ce of flooding)
+DESCRIPTION:Predicted high tide 3.21 ft MLLW at 6:54 AM at NOAA gauge CBB
+ T Chesapeake Channel (8638901). Water there has been running about 0.53 
+ ft above predictions. Flood level used 4.1 ft MLLW. Check the VIMS Tidew
+ atch 36-hour forecast (MLLW) before you go: https://www.vims.edu/bayinfo
+ /tidewatch/locations/noaa/cbbt/ . Map flooding with the Sea Level Rise a
+ pp for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-CBBT-20270122@vims.edu
+DTSTAMP:20261110T000000Z
+DTSTART;TZID=America/New_York:20270122T065000
+DTEND;TZID=America/New_York:20270122T085000
+SUMMARY:Highest tides of the month near CBBT Chesapeake Channel (25% chan
+ ce of flooding)
+DESCRIPTION:Predicted high tide 3.28 ft MLLW at 7:50 AM at NOAA gauge CBB
+ T Chesapeake Channel (8638901). Water there has been running about 0.53 
+ ft above predictions. Flood level used 4.1 ft MLLW. Check the VIMS Tidew
+ atch 36-hour forecast (MLLW) before you go: https://www.vims.edu/bayinfo
+ /tidewatch/locations/noaa/cbbt/ . Map flooding with the Sea Level Rise a
+ pp for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-CBBT-20270123@vims.edu
+DTSTAMP:20261110T000000Z
+DTSTART;TZID=America/New_York:20270123T074200
+DTEND;TZID=America/New_York:20270123T094200
+SUMMARY:Highest tides of the month near CBBT Chesapeake Channel (24% chan
+ ce of flooding)
+DESCRIPTION:Predicted high tide 3.26 ft MLLW at 8:42 AM at NOAA gauge CBB
+ T Chesapeake Channel (8638901). Water there has been running about 0.53 
+ ft above predictions. Flood level used 4.1 ft MLLW. Check the VIMS Tidew
+ atch 36-hour forecast (MLLW) before you go: https://www.vims.edu/bayinfo
+ /tidewatch/locations/noaa/cbbt/ . Map flooding with the Sea Level Rise a
+ pp for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-CBBT-20270220@vims.edu
+DTSTAMP:20261110T000000Z
+DTSTART;TZID=America/New_York:20270220T063500
+DTEND;TZID=America/New_York:20270220T083500
+SUMMARY:Highest tides of the month near CBBT Chesapeake Channel (20% chan
+ ce of flooding)
+DESCRIPTION:Predicted high tide 3.19 ft MLLW at 7:35 AM at NOAA gauge CBB
+ T Chesapeake Channel (8638901). Water there has been running about 0.53 
+ ft above predictions. Flood level used 4.1 ft MLLW. Check the VIMS Tidew
+ atch 36-hour forecast (MLLW) before you go: https://www.vims.edu/bayinfo
+ /tidewatch/locations/noaa/cbbt/ . Map flooding with the Sea Level Rise a
+ pp for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-CBBT-20270221@vims.edu
+DTSTAMP:20261110T000000Z
+DTSTART;TZID=America/New_York:20270221T072400
+DTEND;TZID=America/New_York:20270221T092400
+SUMMARY:Highest tides of the month near CBBT Chesapeake Channel (19% chan
+ ce of flooding)
+DESCRIPTION:Predicted high tide 3.16 ft MLLW at 8:24 AM at NOAA gauge CBB
+ T Chesapeake Channel (8638901). Water there has been running about 0.53 
+ ft above predictions. Flood level used 4.1 ft MLLW. Check the VIMS Tidew
+ atch 36-hour forecast (MLLW) before you go: https://www.vims.edu/bayinfo
+ /tidewatch/locations/noaa/cbbt/ . Map flooding with the Sea Level Rise a
+ pp for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-CBBT-20270222@vims.edu
+DTSTAMP:20261110T000000Z
+DTSTART;TZID=America/New_York:20270222T080900
+DTEND;TZID=America/New_York:20270222T100900
+SUMMARY:Highest tides of the month near CBBT Chesapeake Channel (19% chan
+ ce of flooding)
+DESCRIPTION:Predicted high tide 3.05 ft MLLW at 9:09 AM at NOAA gauge CBB
+ T Chesapeake Channel (8638901). Water there has been running about 0.53 
+ ft above predictions. Flood level used 4.1 ft MLLW. Check the VIMS Tidew
+ atch 36-hour forecast (MLLW) before you go: https://www.vims.edu/bayinfo
+ /tidewatch/locations/noaa/cbbt/ . Map flooding with the Sea Level Rise a
+ pp for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-CBBT-20270322@vims.edu
+DTSTAMP:20261110T000000Z
+DTSTART;TZID=America/New_York:20270322T202400
+DTEND;TZID=America/New_York:20270322T222400
+SUMMARY:Highest tides of the month near CBBT Chesapeake Channel (29% chan
+ ce of flooding)
+DESCRIPTION:Predicted high tide 3.34 ft MLLW at 9:24 PM at NOAA gauge CBB
+ T Chesapeake Channel (8638901). Water there has been running about 0.53 
+ ft above predictions. Flood level used 4.1 ft MLLW. Check the VIMS Tidew
+ atch 36-hour forecast (MLLW) before you go: https://www.vims.edu/bayinfo
+ /tidewatch/locations/noaa/cbbt/ . Map flooding with the Sea Level Rise a
+ pp for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-CBBT-20270323@vims.edu
+DTSTAMP:20261110T000000Z
+DTSTART;TZID=America/New_York:20270323T210700
+DTEND;TZID=America/New_York:20270323T230700
+SUMMARY:Highest tides of the month near CBBT Chesapeake Channel (29% chan
+ ce of flooding)
+DESCRIPTION:Predicted high tide 3.34 ft MLLW at 10:07 PM at NOAA gauge CB
+ BT Chesapeake Channel (8638901). Water there has been running about 0.53
+  ft above predictions. Flood level used 4.1 ft MLLW. Check the VIMS Tide
+ watch 36-hour forecast (MLLW) before you go: https://www.vims.edu/bayinf
+ o/tidewatch/locations/noaa/cbbt/ . Map flooding with the Sea Level Rise 
+ app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-CBBT-20270324@vims.edu
+DTSTAMP:20261110T000000Z
+DTSTART;TZID=America/New_York:20270324T214900
+DTEND;TZID=America/New_York:20270324T234900
+SUMMARY:Highest tides of the month near CBBT Chesapeake Channel (24% chan
+ ce of flooding)
+DESCRIPTION:Predicted high tide 3.25 ft MLLW at 10:49 PM at NOAA gauge CB
+ BT Chesapeake Channel (8638901). Water there has been running about 0.53
+  ft above predictions. Flood level used 4.1 ft MLLW. Check the VIMS Tide
+ watch 36-hour forecast (MLLW) before you go: https://www.vims.edu/bayinf
+ o/tidewatch/locations/noaa/cbbt/ . Map flooding with the Sea Level Rise 
+ app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-CBBT-20270419@vims.edu
+DTSTAMP:20261110T000000Z
+DTSTART;TZID=America/New_York:20270419T191600
+DTEND;TZID=America/New_York:20270419T211600
+SUMMARY:Highest tides of the month near CBBT Chesapeake Channel (31% chan
+ ce of flooding)
+DESCRIPTION:Predicted high tide 3.37 ft MLLW at 8:16 PM at NOAA gauge CBB
+ T Chesapeake Channel (8638901). Water there has been running about 0.53 
+ ft above predictions. Flood level used 4.1 ft MLLW. Check the VIMS Tidew
+ atch 36-hour forecast (MLLW) before you go: https://www.vims.edu/bayinfo
+ /tidewatch/locations/noaa/cbbt/ . Map flooding with the Sea Level Rise a
+ pp for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-CBBT-20270420@vims.edu
+DTSTAMP:20261110T000000Z
+DTSTART;TZID=America/New_York:20270420T195900
+DTEND;TZID=America/New_York:20270420T215900
+SUMMARY:Highest tides of the month near CBBT Chesapeake Channel (33% chan
+ ce of flooding)
+DESCRIPTION:Predicted high tide 3.39 ft MLLW at 8:59 PM at NOAA gauge CBB
+ T Chesapeake Channel (8638901). Water there has been running about 0.53 
+ ft above predictions. Flood level used 4.1 ft MLLW. Check the VIMS Tidew
+ atch 36-hour forecast (MLLW) before you go: https://www.vims.edu/bayinfo
+ /tidewatch/locations/noaa/cbbt/ . Map flooding with the Sea Level Rise a
+ pp for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-CBBT-20270421@vims.edu
+DTSTAMP:20261110T000000Z
+DTSTART;TZID=America/New_York:20270421T204000
+DTEND;TZID=America/New_York:20270421T224000
+SUMMARY:Highest tides of the month near CBBT Chesapeake Channel (29% chan
+ ce of flooding)
+DESCRIPTION:Predicted high tide 3.34 ft MLLW at 9:40 PM at NOAA gauge CBB
+ T Chesapeake Channel (8638901). Water there has been running about 0.53 
+ ft above predictions. Flood level used 4.1 ft MLLW. Check the VIMS Tidew
+ atch 36-hour forecast (MLLW) before you go: https://www.vims.edu/bayinfo
+ /tidewatch/locations/noaa/cbbt/ . Map flooding with the Sea Level Rise a
+ pp for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-CBBT-20270506@vims.edu
+DTSTAMP:20261110T000000Z
+DTSTART;TZID=America/New_York:20270506T200600
+DTEND;TZID=America/New_York:20270506T220600
+SUMMARY:Amplified tide near CBBT Chesapeake Channel (33% chance of floodi
+ ng)
+DESCRIPTION:Predicted high tide 3.40 ft MLLW at 9:06 PM at NOAA gauge CBB
+ T Chesapeake Channel (8638901). Water there has been running about 0.53 
+ ft above predictions. Flood level used 4.1 ft MLLW. Check the VIMS Tidew
+ atch 36-hour forecast (MLLW) before you go: https://www.vims.edu/bayinfo
+ /tidewatch/locations/noaa/cbbt/ . Map flooding with the Sea Level Rise a
+ pp for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-CBBT-20270507@vims.edu
+DTSTAMP:20261110T000000Z
+DTSTART;TZID=America/New_York:20270507T205400
+DTEND;TZID=America/New_York:20270507T225400
+SUMMARY:Amplified tide near CBBT Chesapeake Channel (36% chance of floodi
+ ng)
+DESCRIPTION:Predicted high tide 3.43 ft MLLW at 9:54 PM at NOAA gauge CBB
+ T Chesapeake Channel (8638901). Water there has been running about 0.53 
+ ft above predictions. Flood level used 4.1 ft MLLW. Check the VIMS Tidew
+ atch 36-hour forecast (MLLW) before you go: https://www.vims.edu/bayinfo
+ /tidewatch/locations/noaa/cbbt/ . Map flooding with the Sea Level Rise a
+ pp for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-CBBT-20270508@vims.edu
+DTSTAMP:20261110T000000Z
+DTSTART;TZID=America/New_York:20270508T214400
+DTEND;TZID=America/New_York:20270508T234400
+SUMMARY:Highest tides of the month near CBBT Chesapeake Channel (33% chan
+ ce of flooding)
+DESCRIPTION:Predicted high tide 3.39 ft MLLW at 10:44 PM at NOAA gauge CB
+ BT Chesapeake Channel (8638901). Water there has been running about 0.53
+  ft above predictions. Flood level used 4.1 ft MLLW. Check the VIMS Tide
+ watch 36-hour forecast (MLLW) before you go: https://www.vims.edu/bayinf
+ o/tidewatch/locations/noaa/cbbt/ . Map flooding with the Sea Level Rise 
+ app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-CBBT-20270604@vims.edu
+DTSTAMP:20261110T000000Z
+DTSTART;TZID=America/New_York:20270604T194600
+DTEND;TZID=America/New_York:20270604T214600
+SUMMARY:Amplified tide near CBBT Chesapeake Channel (37% chance of floodi
+ ng)
+DESCRIPTION:Predicted high tide 3.45 ft MLLW at 8:46 PM at NOAA gauge CBB
+ T Chesapeake Channel (8638901). Water there has been running about 0.53 
+ ft above predictions. Flood level used 4.1 ft MLLW. Check the VIMS Tidew
+ atch 36-hour forecast (MLLW) before you go: https://www.vims.edu/bayinfo
+ /tidewatch/locations/noaa/cbbt/ . Map flooding with the Sea Level Rise a
+ pp for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-CBBT-20270605@vims.edu
+DTSTAMP:20261110T000000Z
+DTSTART;TZID=America/New_York:20270605T204000
+DTEND;TZID=America/New_York:20270605T224000
+SUMMARY:Amplified tide near CBBT Chesapeake Channel (39% chance of floodi
+ ng)
+DESCRIPTION:Predicted high tide 3.47 ft MLLW at 9:40 PM at NOAA gauge CBB
+ T Chesapeake Channel (8638901). Water there has been running about 0.53 
+ ft above predictions. Flood level used 4.1 ft MLLW. Check the VIMS Tidew
+ atch 36-hour forecast (MLLW) before you go: https://www.vims.edu/bayinfo
+ /tidewatch/locations/noaa/cbbt/ . Map flooding with the Sea Level Rise a
+ pp for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-CBBT-20270606@vims.edu
+DTSTAMP:20261110T000000Z
+DTSTART;TZID=America/New_York:20270606T213300
+DTEND;TZID=America/New_York:20270606T233300
+SUMMARY:Amplified tide near CBBT Chesapeake Channel (36% chance of floodi
+ ng)
+DESCRIPTION:Predicted high tide 3.43 ft MLLW at 10:33 PM at NOAA gauge CB
+ BT Chesapeake Channel (8638901). Water there has been running about 0.53
+  ft above predictions. Flood level used 4.1 ft MLLW. Check the VIMS Tide
+ watch 36-hour forecast (MLLW) before you go: https://www.vims.edu/bayinf
+ o/tidewatch/locations/noaa/cbbt/ . Map flooding with the Sea Level Rise 
+ app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-CBBT-20270703@vims.edu
+DTSTAMP:20261110T000000Z
+DTSTART;TZID=America/New_York:20270703T193100
+DTEND;TZID=America/New_York:20270703T213100
+SUMMARY:Amplified tide near CBBT Chesapeake Channel (39% chance of floodi
+ ng)
+DESCRIPTION:Predicted high tide 3.47 ft MLLW at 8:31 PM at NOAA gauge CBB
+ T Chesapeake Channel (8638901). Water there has been running about 0.53 
+ ft above predictions. Flood level used 4.1 ft MLLW. Check the VIMS Tidew
+ atch 36-hour forecast (MLLW) before you go: https://www.vims.edu/bayinfo
+ /tidewatch/locations/noaa/cbbt/ . Map flooding with the Sea Level Rise a
+ pp for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-CBBT-20270704@vims.edu
+DTSTAMP:20261110T000000Z
+DTSTART;TZID=America/New_York:20270704T202700
+DTEND;TZID=America/New_York:20270704T222700
+SUMMARY:Amplified tide near CBBT Chesapeake Channel (42% chance of floodi
+ ng)
+DESCRIPTION:Predicted high tide 3.50 ft MLLW at 9:27 PM at NOAA gauge CBB
+ T Chesapeake Channel (8638901). Water there has been running about 0.53 
+ ft above predictions. Flood level used 4.1 ft MLLW. Check the VIMS Tidew
+ atch 36-hour forecast (MLLW) before you go: https://www.vims.edu/bayinfo
+ /tidewatch/locations/noaa/cbbt/ . Map flooding with the Sea Level Rise a
+ pp for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-CBBT-20270705@vims.edu
+DTSTAMP:20261110T000000Z
+DTSTART;TZID=America/New_York:20270705T212100
+DTEND;TZID=America/New_York:20270705T232100
+SUMMARY:Amplified tide near CBBT Chesapeake Channel (38% chance of floodi
+ ng)
+DESCRIPTION:Predicted high tide 3.46 ft MLLW at 10:21 PM at NOAA gauge CB
+ BT Chesapeake Channel (8638901). Water there has been running about 0.53
+  ft above predictions. Flood level used 4.1 ft MLLW. Check the VIMS Tide
+ watch 36-hour forecast (MLLW) before you go: https://www.vims.edu/bayinf
+ o/tidewatch/locations/noaa/cbbt/ . Map flooding with the Sea Level Rise 
+ app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-CBBT-20270731@vims.edu
+DTSTAMP:20261110T000000Z
+DTSTART;TZID=America/New_York:20270731T181900
+DTEND;TZID=America/New_York:20270731T201900
+SUMMARY:Amplified tide near CBBT Chesapeake Channel (36% chance of floodi
+ ng)
+DESCRIPTION:Predicted high tide 3.43 ft MLLW at 7:19 PM at NOAA gauge CBB
+ T Chesapeake Channel (8638901). Water there has been running about 0.53 
+ ft above predictions. Flood level used 4.1 ft MLLW. Check the VIMS Tidew
+ atch 36-hour forecast (MLLW) before you go: https://www.vims.edu/bayinfo
+ /tidewatch/locations/noaa/cbbt/ . Map flooding with the Sea Level Rise a
+ pp for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-CBBT-20270801@vims.edu
+DTSTAMP:20261110T000000Z
+DTSTART;TZID=America/New_York:20270801T191600
+DTEND;TZID=America/New_York:20270801T211600
+SUMMARY:Amplified tide near CBBT Chesapeake Channel (43% chance of floodi
+ ng)
+DESCRIPTION:Predicted high tide 3.52 ft MLLW at 8:16 PM at NOAA gauge CBB
+ T Chesapeake Channel (8638901). Water there has been running about 0.53 
+ ft above predictions. Flood level used 4.1 ft MLLW. Check the VIMS Tidew
+ atch 36-hour forecast (MLLW) before you go: https://www.vims.edu/bayinfo
+ /tidewatch/locations/noaa/cbbt/ . Map flooding with the Sea Level Rise a
+ pp for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-CBBT-20270802@vims.edu
+DTSTAMP:20261110T000000Z
+DTSTART;TZID=America/New_York:20270802T201100
+DTEND;TZID=America/New_York:20270802T221100
+SUMMARY:Amplified tide near CBBT Chesapeake Channel (45% chance of floodi
+ ng)
+DESCRIPTION:Predicted high tide 3.54 ft MLLW at 9:11 PM at NOAA gauge CBB
+ T Chesapeake Channel (8638901). Water there has been running about 0.53 
+ ft above predictions. Flood level used 4.1 ft MLLW. Check the VIMS Tidew
+ atch 36-hour forecast (MLLW) before you go: https://www.vims.edu/bayinfo
+ /tidewatch/locations/noaa/cbbt/ . Map flooding with the Sea Level Rise a
+ pp for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-CBBT-20270803@vims.edu
+DTSTAMP:20261110T000000Z
+DTSTART;TZID=America/New_York:20270803T210300
+DTEND;TZID=America/New_York:20270803T230300
+SUMMARY:Amplified tide near CBBT Chesapeake Channel (40% chance of floodi
+ ng)
+DESCRIPTION:Predicted high tide 3.48 ft MLLW at 10:03 PM at NOAA gauge CB
+ BT Chesapeake Channel (8638901). Water there has been running about 0.53
+  ft above predictions. Flood level used 4.1 ft MLLW. Check the VIMS Tide
+ watch 36-hour forecast (MLLW) before you go: https://www.vims.edu/bayinf
+ o/tidewatch/locations/noaa/cbbt/ . Map flooding with the Sea Level Rise 
+ app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-CBBT-20270829@vims.edu
+DTSTAMP:20261110T000000Z
+DTSTART;TZID=America/New_York:20270829T180500
+DTEND;TZID=America/New_York:20270829T200500
+SUMMARY:Amplified tide near CBBT Chesapeake Channel (39% chance of floodi
+ ng)
+DESCRIPTION:Predicted high tide 3.46 ft MLLW at 7:05 PM at NOAA gauge CBB
+ T Chesapeake Channel (8638901). Water there has been running about 0.53 
+ ft above predictions. Flood level used 4.1 ft MLLW. Check the VIMS Tidew
+ atch 36-hour forecast (MLLW) before you go: https://www.vims.edu/bayinfo
+ /tidewatch/locations/noaa/cbbt/ . Map flooding with the Sea Level Rise a
+ pp for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-CBBT-20270830@vims.edu
+DTSTAMP:20261110T000000Z
+DTSTART;TZID=America/New_York:20270830T190000
+DTEND;TZID=America/New_York:20270830T210000
+SUMMARY:Amplified tide near CBBT Chesapeake Channel (44% chance of floodi
+ ng)
+DESCRIPTION:Predicted high tide 3.53 ft MLLW at 8:00 PM at NOAA gauge CBB
+ T Chesapeake Channel (8638901). Water there has been running about 0.53 
+ ft above predictions. Flood level used 4.1 ft MLLW. Check the VIMS Tidew
+ atch 36-hour forecast (MLLW) before you go: https://www.vims.edu/bayinfo
+ /tidewatch/locations/noaa/cbbt/ . Map flooding with the Sea Level Rise a
+ pp for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-CBBT-20270831@vims.edu
+DTSTAMP:20261110T000000Z
+DTSTART;TZID=America/New_York:20270831T195100
+DTEND;TZID=America/New_York:20270831T215100
+SUMMARY:Amplified tide near CBBT Chesapeake Channel (43% chance of floodi
+ ng)
+DESCRIPTION:Predicted high tide 3.52 ft MLLW at 8:51 PM at NOAA gauge CBB
+ T Chesapeake Channel (8638901). Water there has been running about 0.53 
+ ft above predictions. Flood level used 4.1 ft MLLW. Check the VIMS Tidew
+ atch 36-hour forecast (MLLW) before you go: https://www.vims.edu/bayinfo
+ /tidewatch/locations/noaa/cbbt/ . Map flooding with the Sea Level Rise a
+ pp for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-CBBT-20270901@vims.edu
+DTSTAMP:20261110T000000Z
+DTSTART;TZID=America/New_York:20270901T081800
+DTEND;TZID=America/New_York:20270901T101800
+SUMMARY:Amplified tide near CBBT Chesapeake Channel (43% chance of floodi
+ ng)
+DESCRIPTION:Predicted high tide 3.52 ft MLLW at 9:18 AM at NOAA gauge CBB
+ T Chesapeake Channel (8638901). Water there has been running about 0.53 
+ ft above predictions. Flood level used 4.1 ft MLLW. Check the VIMS Tidew
+ atch 36-hour forecast (MLLW) before you go: https://www.vims.edu/bayinfo
+ /tidewatch/locations/noaa/cbbt/ . Map flooding with the Sea Level Rise a
+ pp for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-CBBT-20270902@vims.edu
+DTSTAMP:20261110T000000Z
+DTSTART;TZID=America/New_York:20270902T090800
+DTEND;TZID=America/New_York:20270902T110800
+SUMMARY:King tide near CBBT Chesapeake Channel (53% chance of flooding)
+DESCRIPTION:Predicted high tide 3.63 ft MLLW at 10:08 AM at NOAA gauge CB
+ BT Chesapeake Channel (8638901). Water there has been running about 0.53
+  ft above predictions. Flood level used 4.1 ft MLLW. Check the VIMS Tide
+ watch 36-hour forecast (MLLW) before you go: https://www.vims.edu/bayinf
+ o/tidewatch/locations/noaa/cbbt/ . Map flooding with the Sea Level Rise 
+ app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-CBBT-20270903@vims.edu
+DTSTAMP:20261110T000000Z
+DTSTART;TZID=America/New_York:20270903T095600
+DTEND;TZID=America/New_York:20270903T115600
+SUMMARY:King tide near CBBT Chesapeake Channel (53% chance of flooding)
+DESCRIPTION:Predicted high tide 3.63 ft MLLW at 10:56 AM at NOAA gauge CB
+ BT Chesapeake Channel (8638901). Water there has been running about 0.53
+  ft above predictions. Flood level used 4.1 ft MLLW. Check the VIMS Tide
+ watch 36-hour forecast (MLLW) before you go: https://www.vims.edu/bayinf
+ o/tidewatch/locations/noaa/cbbt/ . Map flooding with the Sea Level Rise 
+ app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-CBBT-20270904@vims.edu
+DTSTAMP:20261110T000000Z
+DTSTART;TZID=America/New_York:20270904T104500
+DTEND;TZID=America/New_York:20270904T124500
+SUMMARY:Amplified tide near CBBT Chesapeake Channel (45% chance of floodi
+ ng)
+DESCRIPTION:Predicted high tide 3.54 ft MLLW at 11:45 AM at NOAA gauge CB
+ BT Chesapeake Channel (8638901). Water there has been running about 0.53
+  ft above predictions. Flood level used 4.1 ft MLLW. Check the VIMS Tide
+ watch 36-hour forecast (MLLW) before you go: https://www.vims.edu/bayinf
+ o/tidewatch/locations/noaa/cbbt/ . Map flooding with the Sea Level Rise 
+ app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-CBBT-20270929@vims.edu
+DTSTAMP:20261110T000000Z
+DTSTART;TZID=America/New_York:20270929T070800
+DTEND;TZID=America/New_York:20270929T090800
+SUMMARY:King tide near CBBT Chesapeake Channel (51% chance of flooding)
+DESCRIPTION:Predicted high tide 3.61 ft MLLW at 8:08 AM at NOAA gauge CBB
+ T Chesapeake Channel (8638901). Water there has been running about 0.53 
+ ft above predictions. Flood level used 4.1 ft MLLW. Check the VIMS Tidew
+ atch 36-hour forecast (MLLW) before you go: https://www.vims.edu/bayinfo
+ /tidewatch/locations/noaa/cbbt/ . Map flooding with the Sea Level Rise a
+ pp for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-CBBT-20270930@vims.edu
+DTSTAMP:20261110T000000Z
+DTSTART;TZID=America/New_York:20270930T075600
+DTEND;TZID=America/New_York:20270930T095600
+SUMMARY:King tide near CBBT Chesapeake Channel (64% chance of flooding)
+DESCRIPTION:Predicted high tide 3.74 ft MLLW at 8:56 AM at NOAA gauge CBB
+ T Chesapeake Channel (8638901). Water there has been running about 0.53 
+ ft above predictions. Flood level used 4.1 ft MLLW. Check the VIMS Tidew
+ atch 36-hour forecast (MLLW) before you go: https://www.vims.edu/bayinfo
+ /tidewatch/locations/noaa/cbbt/ . Map flooding with the Sea Level Rise a
+ pp for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-CBBT-20271001@vims.edu
+DTSTAMP:20261110T000000Z
+DTSTART;TZID=America/New_York:20271001T084300
+DTEND;TZID=America/New_York:20271001T104300
+SUMMARY:King tide near CBBT Chesapeake Channel (66% chance of flooding)
+DESCRIPTION:Predicted high tide 3.77 ft MLLW at 9:43 AM at NOAA gauge CBB
+ T Chesapeake Channel (8638901). Water there has been running about 0.53 
+ ft above predictions. Flood level used 4.1 ft MLLW. Check the VIMS Tidew
+ atch 36-hour forecast (MLLW) before you go: https://www.vims.edu/bayinfo
+ /tidewatch/locations/noaa/cbbt/ . Map flooding with the Sea Level Rise a
+ pp for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-CBBT-20271002@vims.edu
+DTSTAMP:20261110T000000Z
+DTSTART;TZID=America/New_York:20271002T092800
+DTEND;TZID=America/New_York:20271002T112800
+SUMMARY:King tide near CBBT Chesapeake Channel (59% chance of flooding)
+DESCRIPTION:Predicted high tide 3.70 ft MLLW at 10:28 AM at NOAA gauge CB
+ BT Chesapeake Channel (8638901). Water there has been running about 0.53
+  ft above predictions. Flood level used 4.1 ft MLLW. Check the VIMS Tide
+ watch 36-hour forecast (MLLW) before you go: https://www.vims.edu/bayinf
+ o/tidewatch/locations/noaa/cbbt/ . Map flooding with the Sea Level Rise 
+ app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-CBBT-20271003@vims.edu
+DTSTAMP:20261110T000000Z
+DTSTART;TZID=America/New_York:20271003T101400
+DTEND;TZID=America/New_York:20271003T121400
+SUMMARY:Amplified tide near CBBT Chesapeake Channel (45% chance of floodi
+ ng)
+DESCRIPTION:Predicted high tide 3.54 ft MLLW at 11:14 AM at NOAA gauge CB
+ BT Chesapeake Channel (8638901). Water there has been running about 0.53
+  ft above predictions. Flood level used 4.1 ft MLLW. Check the VIMS Tide
+ watch 36-hour forecast (MLLW) before you go: https://www.vims.edu/bayinf
+ o/tidewatch/locations/noaa/cbbt/ . Map flooding with the Sea Level Rise 
+ app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-CBBT-20271017@vims.edu
+DTSTAMP:20261110T000000Z
+DTSTART;TZID=America/New_York:20271017T085100
+DTEND;TZID=America/New_York:20271017T105100
+SUMMARY:Amplified tide near CBBT Chesapeake Channel (35% chance of floodi
+ ng)
+DESCRIPTION:Predicted high tide 3.42 ft MLLW at 9:51 AM at NOAA gauge CBB
+ T Chesapeake Channel (8638901). Water there has been running about 0.53 
+ ft above predictions. Flood level used 4.1 ft MLLW. Check the VIMS Tidew
+ atch 36-hour forecast (MLLW) before you go: https://www.vims.edu/bayinfo
+ /tidewatch/locations/noaa/cbbt/ . Map flooding with the Sea Level Rise a
+ pp for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-CBBT-20271018@vims.edu
+DTSTAMP:20261110T000000Z
+DTSTART;TZID=America/New_York:20271018T093300
+DTEND;TZID=America/New_York:20271018T113300
+SUMMARY:Amplified tide near CBBT Chesapeake Channel (34% chance of floodi
+ ng)
+DESCRIPTION:Predicted high tide 3.41 ft MLLW at 10:33 AM at NOAA gauge CB
+ BT Chesapeake Channel (8638901). Water there has been running about 0.53
+  ft above predictions. Flood level used 4.1 ft MLLW. Check the VIMS Tide
+ watch 36-hour forecast (MLLW) before you go: https://www.vims.edu/bayinf
+ o/tidewatch/locations/noaa/cbbt/ . Map flooding with the Sea Level Rise 
+ app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-CBBT-20271027@vims.edu
+DTSTAMP:20261110T000000Z
+DTSTART;TZID=America/New_York:20271027T060100
+DTEND;TZID=America/New_York:20271027T080100
+SUMMARY:Amplified tide near CBBT Chesapeake Channel (38% chance of floodi
+ ng)
+DESCRIPTION:Predicted high tide 3.46 ft MLLW at 7:01 AM at NOAA gauge CBB
+ T Chesapeake Channel (8638901). Water there has been running about 0.53 
+ ft above predictions. Flood level used 4.1 ft MLLW. Check the VIMS Tidew
+ atch 36-hour forecast (MLLW) before you go: https://www.vims.edu/bayinfo
+ /tidewatch/locations/noaa/cbbt/ . Map flooding with the Sea Level Rise a
+ pp for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-CBBT-20271028@vims.edu
+DTSTAMP:20261110T000000Z
+DTSTART;TZID=America/New_York:20271028T064900
+DTEND;TZID=America/New_York:20271028T084900
+SUMMARY:Amplified tide near CBBT Chesapeake Channel (50% chance of floodi
+ ng)
+DESCRIPTION:Predicted high tide 3.60 ft MLLW at 7:49 AM at NOAA gauge CBB
+ T Chesapeake Channel (8638901). Water there has been running about 0.53 
+ ft above predictions. Flood level used 4.1 ft MLLW. Check the VIMS Tidew
+ atch 36-hour forecast (MLLW) before you go: https://www.vims.edu/bayinfo
+ /tidewatch/locations/noaa/cbbt/ . Map flooding with the Sea Level Rise a
+ pp for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-CBBT-20271029@vims.edu
+DTSTAMP:20261110T000000Z
+DTSTART;TZID=America/New_York:20271029T073500
+DTEND;TZID=America/New_York:20271029T093500
+SUMMARY:King tide near CBBT Chesapeake Channel (55% chance of flooding)
+DESCRIPTION:Predicted high tide 3.65 ft MLLW at 8:35 AM at NOAA gauge CBB
+ T Chesapeake Channel (8638901). Water there has been running about 0.53 
+ ft above predictions. Flood level used 4.1 ft MLLW. Check the VIMS Tidew
+ atch 36-hour forecast (MLLW) before you go: https://www.vims.edu/bayinfo
+ /tidewatch/locations/noaa/cbbt/ . Map flooding with the Sea Level Rise a
+ pp for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-CBBT-20271030@vims.edu
+DTSTAMP:20261110T000000Z
+DTSTART;TZID=America/New_York:20271030T081900
+DTEND;TZID=America/New_York:20271030T101900
+SUMMARY:King tide near CBBT Chesapeake Channel (51% chance of flooding)
+DESCRIPTION:Predicted high tide 3.61 ft MLLW at 9:19 AM at NOAA gauge CBB
+ T Chesapeake Channel (8638901). Water there has been running about 0.53 
+ ft above predictions. Flood level used 4.1 ft MLLW. Check the VIMS Tidew
+ atch 36-hour forecast (MLLW) before you go: https://www.vims.edu/bayinfo
+ /tidewatch/locations/noaa/cbbt/ . Map flooding with the Sea Level Rise a
+ pp for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-CBBT-20271031@vims.edu
+DTSTAMP:20261110T000000Z
+DTSTART;TZID=America/New_York:20271031T090300
+DTEND;TZID=America/New_York:20271031T110300
+SUMMARY:Amplified tide near CBBT Chesapeake Channel (41% chance of floodi
+ ng)
+DESCRIPTION:Predicted high tide 3.49 ft MLLW at 10:03 AM at NOAA gauge CB
+ BT Chesapeake Channel (8638901). Water there has been running about 0.53
+  ft above predictions. Flood level used 4.1 ft MLLW. Check the VIMS Tide
+ watch 36-hour forecast (MLLW) before you go: https://www.vims.edu/bayinf
+ o/tidewatch/locations/noaa/cbbt/ . Map flooding with the Sea Level Rise 
+ app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-CBBT-20271114@vims.edu
+DTSTAMP:20261110T000000Z
+DTSTART;TZID=America/New_York:20271114T064500
+DTEND;TZID=America/New_York:20271114T084500
+SUMMARY:Highest tides of the month near CBBT Chesapeake Channel (30% chan
+ ce of flooding)
+DESCRIPTION:Predicted high tide 3.35 ft MLLW at 7:45 AM at NOAA gauge CBB
+ T Chesapeake Channel (8638901). Water there has been running about 0.53 
+ ft above predictions. Flood level used 4.1 ft MLLW. Check the VIMS Tidew
+ atch 36-hour forecast (MLLW) before you go: https://www.vims.edu/bayinfo
+ /tidewatch/locations/noaa/cbbt/ . Map flooding with the Sea Level Rise a
+ pp for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-CBBT-20271115@vims.edu
+DTSTAMP:20261110T000000Z
+DTSTART;TZID=America/New_York:20271115T073100
+DTEND;TZID=America/New_York:20271115T093100
+SUMMARY:Highest tides of the month near CBBT Chesapeake Channel (32% chan
+ ce of flooding)
+DESCRIPTION:Predicted high tide 3.39 ft MLLW at 8:31 AM at NOAA gauge CBB
+ T Chesapeake Channel (8638901). Water there has been running about 0.53 
+ ft above predictions. Flood level used 4.1 ft MLLW. Check the VIMS Tidew
+ atch 36-hour forecast (MLLW) before you go: https://www.vims.edu/bayinfo
+ /tidewatch/locations/noaa/cbbt/ . Map flooding with the Sea Level Rise a
+ pp for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-CBBT-20271116@vims.edu
+DTSTAMP:20261110T000000Z
+DTSTART;TZID=America/New_York:20271116T081800
+DTEND;TZID=America/New_York:20271116T101800
+SUMMARY:Highest tides of the month near CBBT Chesapeake Channel (31% chan
+ ce of flooding)
+DESCRIPTION:Predicted high tide 3.37 ft MLLW at 9:18 AM at NOAA gauge CBB
+ T Chesapeake Channel (8638901). Water there has been running about 0.53 
+ ft above predictions. Flood level used 4.1 ft MLLW. Check the VIMS Tidew
+ atch 36-hour forecast (MLLW) before you go: https://www.vims.edu/bayinfo
+ /tidewatch/locations/noaa/cbbt/ . Map flooding with the Sea Level Rise a
+ pp for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-CBBT-20271213@vims.edu
+DTSTAMP:20261110T000000Z
+DTSTART;TZID=America/New_York:20271213T062500
+DTEND;TZID=America/New_York:20271213T082500
+SUMMARY:Highest tides of the month near CBBT Chesapeake Channel (22% chan
+ ce of flooding)
+DESCRIPTION:Predicted high tide 3.22 ft MLLW at 7:25 AM at NOAA gauge CBB
+ T Chesapeake Channel (8638901). Water there has been running about 0.53 
+ ft above predictions. Flood level used 4.1 ft MLLW. Check the VIMS Tidew
+ atch 36-hour forecast (MLLW) before you go: https://www.vims.edu/bayinfo
+ /tidewatch/locations/noaa/cbbt/ . Map flooding with the Sea Level Rise a
+ pp for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-CBBT-20271214@vims.edu
+DTSTAMP:20261110T000000Z
+DTSTART;TZID=America/New_York:20271214T071600
+DTEND;TZID=America/New_York:20271214T091600
+SUMMARY:Highest tides of the month near CBBT Chesapeake Channel (25% chan
+ ce of flooding)
+DESCRIPTION:Predicted high tide 3.28 ft MLLW at 8:16 AM at NOAA gauge CBB
+ T Chesapeake Channel (8638901). Water there has been running about 0.53 
+ ft above predictions. Flood level used 4.1 ft MLLW. Check the VIMS Tidew
+ atch 36-hour forecast (MLLW) before you go: https://www.vims.edu/bayinfo
+ /tidewatch/locations/noaa/cbbt/ . Map flooding with the Sea Level Rise a
+ pp for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-CBBT-20271215@vims.edu
+DTSTAMP:20261110T000000Z
+DTSTART;TZID=America/New_York:20271215T080600
+DTEND;TZID=America/New_York:20271215T100600
+SUMMARY:Highest tides of the month near CBBT Chesapeake Channel (25% chan
+ ce of flooding)
+DESCRIPTION:Predicted high tide 3.28 ft MLLW at 9:06 AM at NOAA gauge CBB
+ T Chesapeake Channel (8638901). Water there has been running about 0.53 
+ ft above predictions. Flood level used 4.1 ft MLLW. Check the VIMS Tidew
+ atch 36-hour forecast (MLLW) before you go: https://www.vims.edu/bayinfo
+ /tidewatch/locations/noaa/cbbt/ . Map flooding with the Sea Level Rise a
+ pp for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-CBBT-weekend@vims.edu
+DTSTAMP:20261110T000000Z
+DTSTART;VALUE=DATE:20271001
+DTEND;VALUE=DATE:20271004
+SUMMARY:Catch the King 2027 flood mapping weekend
+DESCRIPTION:Map the king tide with the Sea Level Rise app: https://www.vi
+ ms.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR
