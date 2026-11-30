@@ -1,0 +1,641 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//VIMS CCRM//Maine Tidal Flooding Calendar 2027//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:2027 high tides (ME) - Machiasport (Machias River)
+X-WR-TIMEZONE:America/New_York
+REFRESH-INTERVAL;VALUE=DURATION:P7D
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:ctk2027-me-MACH-20270122@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270122T091100
+DTEND;TZID=America/New_York:20270122T111100
+SUMMARY:King tide near Machiasport (Machias River) (66% chance of flooding)
+DESCRIPTION:Predicted high tide 14.77 ft MLLW at 10:11 AM at NOAA tide st
+ ation Machiasport (Machias River) (8411467). Predicted only: no water le
+ vel sensor here\, so the chance comes from the NOAA gauge at Eastport. C
+ heck the National Weather Service water level forecast for Eastport befo
+ re you go: https://water.noaa.gov/gauges/psbm1 . Map flooding with the S
+ ea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-me-MACH-20270123@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270123T100400
+DTEND;TZID=America/New_York:20270123T120400
+SUMMARY:King tide near Machiasport (Machias River) (91% chance of flooding)
+DESCRIPTION:Predicted high tide 15.03 ft MLLW at 11:04 AM at NOAA tide st
+ ation Machiasport (Machias River) (8411467). Predicted only: no water le
+ vel sensor here\, so the chance comes from the NOAA gauge at Eastport. C
+ heck the National Weather Service water level forecast for Eastport befo
+ re you go: https://water.noaa.gov/gauges/psbm1 . Map flooding with the S
+ ea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-me-MACH-20270124@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270124T105600
+DTEND;TZID=America/New_York:20270124T125600
+SUMMARY:King tide near Machiasport (Machias River) (89% chance of flooding)
+DESCRIPTION:Predicted high tide 15.01 ft MLLW at 11:56 AM at NOAA tide st
+ ation Machiasport (Machias River) (8411467). Predicted only: no water le
+ vel sensor here\, so the chance comes from the NOAA gauge at Eastport. C
+ heck the National Weather Service water level forecast for Eastport befo
+ re you go: https://water.noaa.gov/gauges/psbm1 . Map flooding with the S
+ ea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-me-MACH-20270125@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270125T114800
+DTEND;TZID=America/New_York:20270125T134800
+SUMMARY:King tide near Machiasport (Machias River) (56% chance of flooding)
+DESCRIPTION:Predicted high tide 14.70 ft MLLW at 12:48 PM at NOAA tide st
+ ation Machiasport (Machias River) (8411467). Predicted only: no water le
+ vel sensor here\, so the chance comes from the NOAA gauge at Eastport. C
+ heck the National Weather Service water level forecast for Eastport befo
+ re you go: https://water.noaa.gov/gauges/psbm1 . Map flooding with the S
+ ea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-me-MACH-20270220@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270220T085700
+DTEND;TZID=America/New_York:20270220T105700
+SUMMARY:Amplified tide near Machiasport (Machias River) (35% chance of fl
+ ooding)
+DESCRIPTION:Predicted high tide 14.55 ft MLLW at 9:57 AM at NOAA tide sta
+ tion Machiasport (Machias River) (8411467). Predicted only: no water lev
+ el sensor here\, so the chance comes from the NOAA gauge at Eastport. Ch
+ eck the National Weather Service water level forecast for Eastport befor
+ e you go: https://water.noaa.gov/gauges/psbm1 . Map flooding with the Se
+ a Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-me-MACH-20270221@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270221T094900
+DTEND;TZID=America/New_York:20270221T114900
+SUMMARY:King tide near Machiasport (Machias River) (73% chance of flooding)
+DESCRIPTION:Predicted high tide 14.83 ft MLLW at 10:49 AM at NOAA tide st
+ ation Machiasport (Machias River) (8411467). Predicted only: no water le
+ vel sensor here\, so the chance comes from the NOAA gauge at Eastport. C
+ heck the National Weather Service water level forecast for Eastport befo
+ re you go: https://water.noaa.gov/gauges/psbm1 . Map flooding with the S
+ ea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-me-MACH-20270222@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270222T103800
+DTEND;TZID=America/New_York:20270222T123800
+SUMMARY:King tide near Machiasport (Machias River) (70% chance of flooding)
+DESCRIPTION:Predicted high tide 14.80 ft MLLW at 11:38 AM at NOAA tide st
+ ation Machiasport (Machias River) (8411467). Predicted only: no water le
+ vel sensor here\, so the chance comes from the NOAA gauge at Eastport. C
+ heck the National Weather Service water level forecast for Eastport befo
+ re you go: https://water.noaa.gov/gauges/psbm1 . Map flooding with the S
+ ea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-me-MACH-20270322@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270322T103100
+DTEND;TZID=America/New_York:20270322T123100
+SUMMARY:Highest tides of the month near Machiasport (Machias River) (21% 
+ chance of flooding)
+DESCRIPTION:Predicted high tide 14.36 ft MLLW at 11:31 AM at NOAA tide st
+ ation Machiasport (Machias River) (8411467). Predicted only: no water le
+ vel sensor here\, so the chance comes from the NOAA gauge at Eastport. C
+ heck the National Weather Service water level forecast for Eastport befo
+ re you go: https://water.noaa.gov/gauges/psbm1 . Map flooding with the S
+ ea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-me-MACH-20270323@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270323T111800
+DTEND;TZID=America/New_York:20270323T131800
+SUMMARY:Highest tides of the month near Machiasport (Machias River) (10% 
+ chance of flooding)
+DESCRIPTION:Predicted high tide 14.28 ft MLLW at 12:18 PM at NOAA tide st
+ ation Machiasport (Machias River) (8411467). Predicted only: no water le
+ vel sensor here\, so the chance comes from the NOAA gauge at Eastport. C
+ heck the National Weather Service water level forecast for Eastport befo
+ re you go: https://water.noaa.gov/gauges/psbm1 . Map flooding with the S
+ ea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-me-MACH-20270324@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270323T233800
+DTEND;TZID=America/New_York:20270324T013800
+SUMMARY:Highest tides of the month near Machiasport (Machias River) (23% 
+ chance of flooding)
+DESCRIPTION:Predicted high tide 14.46 ft MLLW at 12:38 AM at NOAA tide st
+ ation Machiasport (Machias River) (8411467). Predicted only: no water le
+ vel sensor here\, so the chance comes from the NOAA gauge at Eastport. C
+ heck the National Weather Service water level forecast for Eastport befo
+ re you go: https://water.noaa.gov/gauges/psbm1 . Map flooding with the S
+ ea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-me-MACH-20270418@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270418T205700
+DTEND;TZID=America/New_York:20270418T225700
+SUMMARY:Highest tides of the month near Machiasport (Machias River) (1% c
+ hance of flooding)
+DESCRIPTION:Predicted high tide 13.66 ft MLLW at 9:57 PM at NOAA tide sta
+ tion Machiasport (Machias River) (8411467). Predicted only: no water lev
+ el sensor here\, so the chance comes from the NOAA gauge at Eastport. Ch
+ eck the National Weather Service water level forecast for Eastport befor
+ e you go: https://water.noaa.gov/gauges/psbm1 . Map flooding with the Se
+ a Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-me-MACH-20270419@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270419T214500
+DTEND;TZID=America/New_York:20270419T234500
+SUMMARY:Highest tides of the month near Machiasport (Machias River) (3% c
+ hance of flooding)
+DESCRIPTION:Predicted high tide 14.05 ft MLLW at 10:45 PM at NOAA tide st
+ ation Machiasport (Machias River) (8411467). Predicted only: no water le
+ vel sensor here\, so the chance comes from the NOAA gauge at Eastport. C
+ heck the National Weather Service water level forecast for Eastport befo
+ re you go: https://water.noaa.gov/gauges/psbm1 . Map flooding with the S
+ ea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-me-MACH-20270420@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270420T223000
+DTEND;TZID=America/New_York:20270421T003000
+SUMMARY:Highest tides of the month near Machiasport (Machias River) (7% c
+ hance of flooding)
+DESCRIPTION:Predicted high tide 14.21 ft MLLW at 11:30 PM at NOAA tide st
+ ation Machiasport (Machias River) (8411467). Predicted only: no water le
+ vel sensor here\, so the chance comes from the NOAA gauge at Eastport. C
+ heck the National Weather Service water level forecast for Eastport befo
+ re you go: https://water.noaa.gov/gauges/psbm1 . Map flooding with the S
+ ea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-me-MACH-20270508@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270507T232800
+DTEND;TZID=America/New_York:20270508T012800
+SUMMARY:Highest tides of the month near Machiasport (Machias River) (6% c
+ hance of flooding)
+DESCRIPTION:Predicted high tide 14.19 ft MLLW at 12:28 AM at NOAA tide st
+ ation Machiasport (Machias River) (8411467). Predicted only: no water le
+ vel sensor here\, so the chance comes from the NOAA gauge at Eastport. C
+ heck the National Weather Service water level forecast for Eastport befo
+ re you go: https://water.noaa.gov/gauges/psbm1 . Map flooding with the S
+ ea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-me-MACH-20270509@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270509T001600
+DTEND;TZID=America/New_York:20270509T021600
+SUMMARY:Highest tides of the month near Machiasport (Machias River) (6% c
+ hance of flooding)
+DESCRIPTION:Predicted high tide 14.18 ft MLLW at 1:16 AM at NOAA tide sta
+ tion Machiasport (Machias River) (8411467). Predicted only: no water lev
+ el sensor here\, so the chance comes from the NOAA gauge at Eastport. Ch
+ eck the National Weather Service water level forecast for Eastport befor
+ e you go: https://water.noaa.gov/gauges/psbm1 . Map flooding with the Se
+ a Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-me-MACH-20270510@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270510T010700
+DTEND;TZID=America/New_York:20270510T030700
+SUMMARY:Highest tides of the month near Machiasport (Machias River) (2% c
+ hance of flooding)
+DESCRIPTION:Predicted high tide 13.99 ft MLLW at 2:07 AM at NOAA tide sta
+ tion Machiasport (Machias River) (8411467). Predicted only: no water lev
+ el sensor here\, so the chance comes from the NOAA gauge at Eastport. Ch
+ eck the National Weather Service water level forecast for Eastport befor
+ e you go: https://water.noaa.gov/gauges/psbm1 . Map flooding with the Se
+ a Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-me-MACH-20270606@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270605T230900
+DTEND;TZID=America/New_York:20270606T010900
+SUMMARY:Highest tides of the month near Machiasport (Machias River) (22% 
+ chance of flooding)
+DESCRIPTION:Predicted high tide 14.44 ft MLLW at 12:09 AM at NOAA tide st
+ ation Machiasport (Machias River) (8411467). Predicted only: no water le
+ vel sensor here\, so the chance comes from the NOAA gauge at Eastport. C
+ heck the National Weather Service water level forecast for Eastport befo
+ re you go: https://water.noaa.gov/gauges/psbm1 . Map flooding with the S
+ ea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-me-MACH-20270607@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270607T000000
+DTEND;TZID=America/New_York:20270607T020000
+SUMMARY:Highest tides of the month near Machiasport (Machias River) (26% 
+ chance of flooding)
+DESCRIPTION:Predicted high tide 14.48 ft MLLW at 1:00 AM at NOAA tide sta
+ tion Machiasport (Machias River) (8411467). Predicted only: no water lev
+ el sensor here\, so the chance comes from the NOAA gauge at Eastport. Ch
+ eck the National Weather Service water level forecast for Eastport befor
+ e you go: https://water.noaa.gov/gauges/psbm1 . Map flooding with the Se
+ a Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-me-MACH-20270608@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270608T005400
+DTEND;TZID=America/New_York:20270608T025400
+SUMMARY:Highest tides of the month near Machiasport (Machias River) (14% 
+ chance of flooding)
+DESCRIPTION:Predicted high tide 14.34 ft MLLW at 1:54 AM at NOAA tide sta
+ tion Machiasport (Machias River) (8411467). Predicted only: no water lev
+ el sensor here\, so the chance comes from the NOAA gauge at Eastport. Ch
+ eck the National Weather Service water level forecast for Eastport befor
+ e you go: https://water.noaa.gov/gauges/psbm1 . Map flooding with the Se
+ a Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-me-MACH-20270704@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270704T225200
+DTEND;TZID=America/New_York:20270705T005200
+SUMMARY:King tide near Machiasport (Machias River) (50% chance of flooding)
+DESCRIPTION:Predicted high tide 14.65 ft MLLW at 11:52 PM at NOAA tide st
+ ation Machiasport (Machias River) (8411467). Predicted only: no water le
+ vel sensor here\, so the chance comes from the NOAA gauge at Eastport. C
+ heck the National Weather Service water level forecast for Eastport befo
+ re you go: https://water.noaa.gov/gauges/psbm1 . Map flooding with the S
+ ea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-me-MACH-20270706@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270705T234500
+DTEND;TZID=America/New_York:20270706T014500
+SUMMARY:King tide near Machiasport (Machias River) (65% chance of flooding)
+DESCRIPTION:Predicted high tide 14.76 ft MLLW at 12:45 AM at NOAA tide st
+ ation Machiasport (Machias River) (8411467). Predicted only: no water le
+ vel sensor here\, so the chance comes from the NOAA gauge at Eastport. C
+ heck the National Weather Service water level forecast for Eastport befo
+ re you go: https://water.noaa.gov/gauges/psbm1 . Map flooding with the S
+ ea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-me-MACH-20270707@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270707T003900
+DTEND;TZID=America/New_York:20270707T023900
+SUMMARY:King tide near Machiasport (Machias River) (50% chance of flooding)
+DESCRIPTION:Predicted high tide 14.65 ft MLLW at 1:39 AM at NOAA tide sta
+ tion Machiasport (Machias River) (8411467). Predicted only: no water lev
+ el sensor here\, so the chance comes from the NOAA gauge at Eastport. Ch
+ eck the National Weather Service water level forecast for Eastport befor
+ e you go: https://water.noaa.gov/gauges/psbm1 . Map flooding with the Se
+ a Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-me-MACH-20270708@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270708T013400
+DTEND;TZID=America/New_York:20270708T033400
+SUMMARY:Highest tides of the month near Machiasport (Machias River) (14% 
+ chance of flooding)
+DESCRIPTION:Predicted high tide 14.34 ft MLLW at 2:34 AM at NOAA tide sta
+ tion Machiasport (Machias River) (8411467). Predicted only: no water lev
+ el sensor here\, so the chance comes from the NOAA gauge at Eastport. Ch
+ eck the National Weather Service water level forecast for Eastport befor
+ e you go: https://water.noaa.gov/gauges/psbm1 . Map flooding with the Se
+ a Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-me-MACH-20270802@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270802T223600
+DTEND;TZID=America/New_York:20270803T003600
+SUMMARY:King tide near Machiasport (Machias River) (67% chance of flooding)
+DESCRIPTION:Predicted high tide 14.78 ft MLLW at 11:36 PM at NOAA tide st
+ ation Machiasport (Machias River) (8411467). Predicted only: no water le
+ vel sensor here\, so the chance comes from the NOAA gauge at Eastport. C
+ heck the National Weather Service water level forecast for Eastport befo
+ re you go: https://water.noaa.gov/gauges/psbm1 . Map flooding with the S
+ ea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-me-MACH-20270804@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270803T232900
+DTEND;TZID=America/New_York:20270804T012900
+SUMMARY:King tide near Machiasport (Machias River) (82% chance of flooding)
+DESCRIPTION:Predicted high tide 14.91 ft MLLW at 12:29 AM at NOAA tide st
+ ation Machiasport (Machias River) (8411467). Predicted only: no water le
+ vel sensor here\, so the chance comes from the NOAA gauge at Eastport. C
+ heck the National Weather Service water level forecast for Eastport befo
+ re you go: https://water.noaa.gov/gauges/psbm1 . Map flooding with the S
+ ea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-me-MACH-20270805@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270805T002100
+DTEND;TZID=America/New_York:20270805T022100
+SUMMARY:King tide near Machiasport (Machias River) (66% chance of flooding)
+DESCRIPTION:Predicted high tide 14.77 ft MLLW at 1:21 AM at NOAA tide sta
+ tion Machiasport (Machias River) (8411467). Predicted only: no water lev
+ el sensor here\, so the chance comes from the NOAA gauge at Eastport. Ch
+ eck the National Weather Service water level forecast for Eastport befor
+ e you go: https://water.noaa.gov/gauges/psbm1 . Map flooding with the Se
+ a Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-me-MACH-20270806@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270806T011400
+DTEND;TZID=America/New_York:20270806T031400
+SUMMARY:Highest tides of the month near Machiasport (Machias River) (16% 
+ chance of flooding)
+DESCRIPTION:Predicted high tide 14.37 ft MLLW at 2:14 AM at NOAA tide sta
+ tion Machiasport (Machias River) (8411467). Predicted only: no water lev
+ el sensor here\, so the chance comes from the NOAA gauge at Eastport. Ch
+ eck the National Weather Service water level forecast for Eastport befor
+ e you go: https://water.noaa.gov/gauges/psbm1 . Map flooding with the Se
+ a Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-me-MACH-20270831@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270831T221900
+DTEND;TZID=America/New_York:20270901T001900
+SUMMARY:King tide near Machiasport (Machias River) (61% chance of flooding)
+DESCRIPTION:Predicted high tide 14.73 ft MLLW at 11:19 PM at NOAA tide st
+ ation Machiasport (Machias River) (8411467). Predicted only: no water le
+ vel sensor here\, so the chance comes from the NOAA gauge at Eastport. C
+ heck the National Weather Service water level forecast for Eastport befo
+ re you go: https://water.noaa.gov/gauges/psbm1 . Map flooding with the S
+ ea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-me-MACH-20270901@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270901T104700
+DTEND;TZID=America/New_York:20270901T124700
+SUMMARY:Highest tides of the month near Machiasport (Machias River) (18% 
+ chance of flooding)
+DESCRIPTION:Predicted high tide 14.39 ft MLLW at 11:47 AM at NOAA tide st
+ ation Machiasport (Machias River) (8411467). Predicted only: no water le
+ vel sensor here\, so the chance comes from the NOAA gauge at Eastport. C
+ heck the National Weather Service water level forecast for Eastport befo
+ re you go: https://water.noaa.gov/gauges/psbm1 . Map flooding with the S
+ ea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-me-MACH-20270902@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270901T231000
+DTEND;TZID=America/New_York:20270902T011000
+SUMMARY:King tide near Machiasport (Machias River) (70% chance of flooding)
+DESCRIPTION:Predicted high tide 14.81 ft MLLW at 12:10 AM at NOAA tide st
+ ation Machiasport (Machias River) (8411467). Predicted only: no water le
+ vel sensor here\, so the chance comes from the NOAA gauge at Eastport. C
+ heck the National Weather Service water level forecast for Eastport befo
+ re you go: https://water.noaa.gov/gauges/psbm1 . Map flooding with the S
+ ea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-me-MACH-20270903@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270903T122400
+DTEND;TZID=America/New_York:20270903T142400
+SUMMARY:Amplified tide near Machiasport (Machias River) (40% chance of fl
+ ooding)
+DESCRIPTION:Predicted high tide 14.59 ft MLLW at 1:24 PM at NOAA tide sta
+ tion Machiasport (Machias River) (8411467). Predicted only: no water lev
+ el sensor here\, so the chance comes from the NOAA gauge at Eastport. Ch
+ eck the National Weather Service water level forecast for Eastport befor
+ e you go: https://water.noaa.gov/gauges/psbm1 . Map flooding with the Se
+ a Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-me-MACH-20270930@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270930T102400
+DTEND;TZID=America/New_York:20270930T122400
+SUMMARY:Amplified tide near Machiasport (Machias River) (46% chance of fl
+ ooding)
+DESCRIPTION:Predicted high tide 14.63 ft MLLW at 11:24 AM at NOAA tide st
+ ation Machiasport (Machias River) (8411467). Predicted only: no water le
+ vel sensor here\, so the chance comes from the NOAA gauge at Eastport. C
+ heck the National Weather Service water level forecast for Eastport befo
+ re you go: https://water.noaa.gov/gauges/psbm1 . Map flooding with the S
+ ea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-me-MACH-20271001@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271001T111100
+DTEND;TZID=America/New_York:20271001T131100
+SUMMARY:King tide near Machiasport (Machias River) (61% chance of flooding)
+DESCRIPTION:Predicted high tide 14.73 ft MLLW at 12:11 PM at NOAA tide st
+ ation Machiasport (Machias River) (8411467). Predicted only: no water le
+ vel sensor here\, so the chance comes from the NOAA gauge at Eastport. C
+ heck the National Weather Service water level forecast for Eastport befo
+ re you go: https://water.noaa.gov/gauges/psbm1 . Map flooding with the S
+ ea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-me-MACH-20271002@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271002T115700
+DTEND;TZID=America/New_York:20271002T135700
+SUMMARY:Amplified tide near Machiasport (Machias River) (32% chance of fl
+ ooding)
+DESCRIPTION:Predicted high tide 14.54 ft MLLW at 12:57 PM at NOAA tide st
+ ation Machiasport (Machias River) (8411467). Predicted only: no water le
+ vel sensor here\, so the chance comes from the NOAA gauge at Eastport. C
+ heck the National Weather Service water level forecast for Eastport befo
+ re you go: https://water.noaa.gov/gauges/psbm1 . Map flooding with the S
+ ea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-me-MACH-20271003@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271003T124400
+DTEND;TZID=America/New_York:20271003T144400
+SUMMARY:Highest tides of the month near Machiasport (Machias River) (3% c
+ hance of flooding)
+DESCRIPTION:Predicted high tide 14.10 ft MLLW at 1:44 PM at NOAA tide sta
+ tion Machiasport (Machias River) (8411467). Predicted only: no water lev
+ el sensor here\, so the chance comes from the NOAA gauge at Eastport. Ch
+ eck the National Weather Service water level forecast for Eastport befor
+ e you go: https://water.noaa.gov/gauges/psbm1 . Map flooding with the Se
+ a Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-me-MACH-20271029@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271029T100300
+DTEND;TZID=America/New_York:20271029T120300
+SUMMARY:Amplified tide near Machiasport (Machias River) (28% chance of fl
+ ooding)
+DESCRIPTION:Predicted high tide 14.51 ft MLLW at 11:03 AM at NOAA tide st
+ ation Machiasport (Machias River) (8411467). Predicted only: no water le
+ vel sensor here\, so the chance comes from the NOAA gauge at Eastport. C
+ heck the National Weather Service water level forecast for Eastport befo
+ re you go: https://water.noaa.gov/gauges/psbm1 . Map flooding with the S
+ ea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-me-MACH-20271126@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271126T075600
+DTEND;TZID=America/New_York:20271126T095600
+SUMMARY:Highest tides of the month near Machiasport (Machias River) (2% c
+ hance of flooding)
+DESCRIPTION:Predicted high tide 13.93 ft MLLW at 8:56 AM at NOAA tide sta
+ tion Machiasport (Machias River) (8411467). Predicted only: no water lev
+ el sensor here\, so the chance comes from the NOAA gauge at Eastport. Ch
+ eck the National Weather Service water level forecast for Eastport befor
+ e you go: https://water.noaa.gov/gauges/psbm1 . Map flooding with the Se
+ a Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-me-MACH-20271127@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271127T084300
+DTEND;TZID=America/New_York:20271127T104300
+SUMMARY:Highest tides of the month near Machiasport (Machias River) (3% c
+ hance of flooding)
+DESCRIPTION:Predicted high tide 14.04 ft MLLW at 9:43 AM at NOAA tide sta
+ tion Machiasport (Machias River) (8411467). Predicted only: no water lev
+ el sensor here\, so the chance comes from the NOAA gauge at Eastport. Ch
+ eck the National Weather Service water level forecast for Eastport befor
+ e you go: https://water.noaa.gov/gauges/psbm1 . Map flooding with the Se
+ a Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-me-MACH-20271128@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271128T092900
+DTEND;TZID=America/New_York:20271128T112900
+SUMMARY:Highest tides of the month near Machiasport (Machias River) (2% c
+ hance of flooding)
+DESCRIPTION:Predicted high tide 14.00 ft MLLW at 10:29 AM at NOAA tide st
+ ation Machiasport (Machias River) (8411467). Predicted only: no water le
+ vel sensor here\, so the chance comes from the NOAA gauge at Eastport. C
+ heck the National Weather Service water level forecast for Eastport befo
+ re you go: https://water.noaa.gov/gauges/psbm1 . Map flooding with the S
+ ea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-me-MACH-20271214@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271214T094600
+DTEND;TZID=America/New_York:20271214T114600
+SUMMARY:Highest tides of the month near Machiasport (Machias River) (8% c
+ hance of flooding)
+DESCRIPTION:Predicted high tide 14.25 ft MLLW at 10:46 AM at NOAA tide st
+ ation Machiasport (Machias River) (8411467). Predicted only: no water le
+ vel sensor here\, so the chance comes from the NOAA gauge at Eastport. C
+ heck the National Weather Service water level forecast for Eastport befo
+ re you go: https://water.noaa.gov/gauges/psbm1 . Map flooding with the S
+ ea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-me-MACH-20271215@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271215T103500
+DTEND;TZID=America/New_York:20271215T123500
+SUMMARY:Highest tides of the month near Machiasport (Machias River) (19% 
+ chance of flooding)
+DESCRIPTION:Predicted high tide 14.40 ft MLLW at 11:35 AM at NOAA tide st
+ ation Machiasport (Machias River) (8411467). Predicted only: no water le
+ vel sensor here\, so the chance comes from the NOAA gauge at Eastport. C
+ heck the National Weather Service water level forecast for Eastport befo
+ re you go: https://water.noaa.gov/gauges/psbm1 . Map flooding with the S
+ ea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-me-MACH-20271216@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271216T112500
+DTEND;TZID=America/New_York:20271216T132500
+SUMMARY:Highest tides of the month near Machiasport (Machias River) (17% 
+ chance of flooding)
+DESCRIPTION:Predicted high tide 14.38 ft MLLW at 12:25 PM at NOAA tide st
+ ation Machiasport (Machias River) (8411467). Predicted only: no water le
+ vel sensor here\, so the chance comes from the NOAA gauge at Eastport. C
+ heck the National Weather Service water level forecast for Eastport befo
+ re you go: https://water.noaa.gov/gauges/psbm1 . Map flooding with the S
+ ea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

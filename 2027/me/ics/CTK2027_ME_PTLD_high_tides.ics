@@ -1,0 +1,600 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//VIMS CCRM//Maine Tidal Flooding Calendar 2027//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:2027 high tides (ME) - Portland
+X-WR-TIMEZONE:America/New_York
+REFRESH-INTERVAL;VALUE=DURATION:P7D
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:ctk2027-me-PTLD-20270122@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270122T092000
+DTEND;TZID=America/New_York:20270122T112000
+SUMMARY:Amplified tide near Portland (39% chance of flooding)
+DESCRIPTION:Predicted high tide 11.38 ft MLLW at 10:20 AM at NOAA gauge P
+ ortland (8418150). Water there has been running about 0.40 ft above pred
+ ictions. Flood level used 11.9 ft MLLW. Check the National Weather Servi
+ ce water level forecast for Portland before you go: https://water.noaa.g
+ ov/gauges/casm1 . Map flooding with the Sea Level Rise app for Catch the
+  King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-me-PTLD-20270123@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270123T101400
+DTEND;TZID=America/New_York:20270123T121400
+SUMMARY:King tide near Portland (56% chance of flooding)
+DESCRIPTION:Predicted high tide 11.53 ft MLLW at 11:14 AM at NOAA gauge P
+ ortland (8418150). Water there has been running about 0.40 ft above pred
+ ictions. Flood level used 11.9 ft MLLW. Check the National Weather Servi
+ ce water level forecast for Portland before you go: https://water.noaa.g
+ ov/gauges/casm1 . Map flooding with the Sea Level Rise app for Catch the
+  King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-me-PTLD-20270124@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270124T110700
+DTEND;TZID=America/New_York:20270124T130700
+SUMMARY:Amplified tide near Portland (43% chance of flooding)
+DESCRIPTION:Predicted high tide 11.42 ft MLLW at 12:07 PM at NOAA gauge P
+ ortland (8418150). Water there has been running about 0.40 ft above pred
+ ictions. Flood level used 11.9 ft MLLW. Check the National Weather Servi
+ ce water level forecast for Portland before you go: https://water.noaa.g
+ ov/gauges/casm1 . Map flooding with the Sea Level Rise app for Catch the
+  King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-me-PTLD-20270220@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270220T090900
+DTEND;TZID=America/New_York:20270220T110900
+SUMMARY:Highest tides of the month near Portland (16% chance of flooding)
+DESCRIPTION:Predicted high tide 11.10 ft MLLW at 10:09 AM at NOAA gauge P
+ ortland (8418150). Water there has been running about 0.40 ft above pred
+ ictions. Flood level used 11.9 ft MLLW. Check the National Weather Servi
+ ce water level forecast for Portland before you go: https://water.noaa.g
+ ov/gauges/casm1 . Map flooding with the Sea Level Rise app for Catch the
+  King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-me-PTLD-20270221@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270221T100100
+DTEND;TZID=America/New_York:20270221T120100
+SUMMARY:Highest tides of the month near Portland (23% chance of flooding)
+DESCRIPTION:Predicted high tide 11.21 ft MLLW at 11:01 AM at NOAA gauge P
+ ortland (8418150). Water there has been running about 0.40 ft above pred
+ ictions. Flood level used 11.9 ft MLLW. Check the National Weather Servi
+ ce water level forecast for Portland before you go: https://water.noaa.g
+ ov/gauges/casm1 . Map flooding with the Sea Level Rise app for Catch the
+  King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-me-PTLD-20270222@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270222T105200
+DTEND;TZID=America/New_York:20270222T125200
+SUMMARY:Highest tides of the month near Portland (15% chance of flooding)
+DESCRIPTION:Predicted high tide 11.07 ft MLLW at 11:52 AM at NOAA gauge P
+ ortland (8418150). Water there has been running about 0.40 ft above pred
+ ictions. Flood level used 11.9 ft MLLW. Check the National Weather Servi
+ ce water level forecast for Portland before you go: https://water.noaa.g
+ ov/gauges/casm1 . Map flooding with the Sea Level Rise app for Catch the
+  King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-me-PTLD-20270322@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270322T104700
+DTEND;TZID=America/New_York:20270322T124700
+SUMMARY:Highest tides of the month near Portland (4% chance of flooding)
+DESCRIPTION:Predicted high tide 10.65 ft MLLW at 11:47 AM at NOAA gauge P
+ ortland (8418150). Water there has been running about 0.40 ft above pred
+ ictions. Flood level used 11.9 ft MLLW. Check the National Weather Servi
+ ce water level forecast for Portland before you go: https://water.noaa.g
+ ov/gauges/casm1 . Map flooding with the Sea Level Rise app for Catch the
+  King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-me-PTLD-20270323@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270322T230800
+DTEND;TZID=America/New_York:20270323T010800
+SUMMARY:Highest tides of the month near Portland (5% chance of flooding)
+DESCRIPTION:Predicted high tide 10.75 ft MLLW at 12:08 AM at NOAA gauge P
+ ortland (8418150). Water there has been running about 0.40 ft above pred
+ ictions. Flood level used 11.9 ft MLLW. Check the National Weather Servi
+ ce water level forecast for Portland before you go: https://water.noaa.g
+ ov/gauges/casm1 . Map flooding with the Sea Level Rise app for Catch the
+  King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-me-PTLD-20270324@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270323T235200
+DTEND;TZID=America/New_York:20270324T015200
+SUMMARY:Highest tides of the month near Portland (6% chance of flooding)
+DESCRIPTION:Predicted high tide 10.80 ft MLLW at 12:52 AM at NOAA gauge P
+ ortland (8418150). Water there has been running about 0.40 ft above pred
+ ictions. Flood level used 11.9 ft MLLW. Check the National Weather Servi
+ ce water level forecast for Portland before you go: https://water.noaa.g
+ ov/gauges/casm1 . Map flooding with the Sea Level Rise app for Catch the
+  King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-me-PTLD-20270418@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270418T211400
+DTEND;TZID=America/New_York:20270418T231400
+SUMMARY:Highest tides of the month near Portland (1% chance of flooding)
+DESCRIPTION:Predicted high tide 10.29 ft MLLW at 10:14 PM at NOAA gauge P
+ ortland (8418150). Water there has been running about 0.40 ft above pred
+ ictions. Flood level used 11.9 ft MLLW. Check the National Weather Servi
+ ce water level forecast for Portland before you go: https://water.noaa.g
+ ov/gauges/casm1 . Map flooding with the Sea Level Rise app for Catch the
+  King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-me-PTLD-20270419@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270419T220000
+DTEND;TZID=America/New_York:20270420T000000
+SUMMARY:Highest tides of the month near Portland (3% chance of flooding)
+DESCRIPTION:Predicted high tide 10.60 ft MLLW at 11:00 PM at NOAA gauge P
+ ortland (8418150). Water there has been running about 0.40 ft above pred
+ ictions. Flood level used 11.9 ft MLLW. Check the National Weather Servi
+ ce water level forecast for Portland before you go: https://water.noaa.g
+ ov/gauges/casm1 . Map flooding with the Sea Level Rise app for Catch the
+  King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-me-PTLD-20270420@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270420T224400
+DTEND;TZID=America/New_York:20270421T004400
+SUMMARY:Highest tides of the month near Portland (5% chance of flooding)
+DESCRIPTION:Predicted high tide 10.73 ft MLLW at 11:44 PM at NOAA gauge P
+ ortland (8418150). Water there has been running about 0.40 ft above pred
+ ictions. Flood level used 11.9 ft MLLW. Check the National Weather Servi
+ ce water level forecast for Portland before you go: https://water.noaa.g
+ ov/gauges/casm1 . Map flooding with the Sea Level Rise app for Catch the
+  King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-me-PTLD-20270508@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270507T233300
+DTEND;TZID=America/New_York:20270508T013300
+SUMMARY:Highest tides of the month near Portland (10% chance of flooding)
+DESCRIPTION:Predicted high tide 10.93 ft MLLW at 12:33 AM at NOAA gauge P
+ ortland (8418150). Water there has been running about 0.40 ft above pred
+ ictions. Flood level used 11.9 ft MLLW. Check the National Weather Servi
+ ce water level forecast for Portland before you go: https://water.noaa.g
+ ov/gauges/casm1 . Map flooding with the Sea Level Rise app for Catch the
+  King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-me-PTLD-20270509@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270509T002100
+DTEND;TZID=America/New_York:20270509T022100
+SUMMARY:Highest tides of the month near Portland (11% chance of flooding)
+DESCRIPTION:Predicted high tide 10.97 ft MLLW at 1:21 AM at NOAA gauge Po
+ rtland (8418150). Water there has been running about 0.40 ft above predi
+ ctions. Flood level used 11.9 ft MLLW. Check the National Weather Servic
+ e water level forecast for Portland before you go: https://water.noaa.go
+ v/gauges/casm1 . Map flooding with the Sea Level Rise app for Catch the 
+ King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-me-PTLD-20270510@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270510T011100
+DTEND;TZID=America/New_York:20270510T031100
+SUMMARY:Highest tides of the month near Portland (7% chance of flooding)
+DESCRIPTION:Predicted high tide 10.85 ft MLLW at 2:11 AM at NOAA gauge Po
+ rtland (8418150). Water there has been running about 0.40 ft above predi
+ ctions. Flood level used 11.9 ft MLLW. Check the National Weather Servic
+ e water level forecast for Portland before you go: https://water.noaa.go
+ v/gauges/casm1 . Map flooding with the Sea Level Rise app for Catch the 
+ King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-me-PTLD-20270606@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270605T231400
+DTEND;TZID=America/New_York:20270606T011400
+SUMMARY:Amplified tide near Portland (31% chance of flooding)
+DESCRIPTION:Predicted high tide 11.30 ft MLLW at 12:14 AM at NOAA gauge P
+ ortland (8418150). Water there has been running about 0.40 ft above pred
+ ictions. Flood level used 11.9 ft MLLW. Check the National Weather Servi
+ ce water level forecast for Portland before you go: https://water.noaa.g
+ ov/gauges/casm1 . Map flooding with the Sea Level Rise app for Catch the
+  King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-me-PTLD-20270607@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270607T000700
+DTEND;TZID=America/New_York:20270607T020700
+SUMMARY:Amplified tide near Portland (36% chance of flooding)
+DESCRIPTION:Predicted high tide 11.35 ft MLLW at 1:07 AM at NOAA gauge Po
+ rtland (8418150). Water there has been running about 0.40 ft above predi
+ ctions. Flood level used 11.9 ft MLLW. Check the National Weather Servic
+ e water level forecast for Portland before you go: https://water.noaa.go
+ v/gauges/casm1 . Map flooding with the Sea Level Rise app for Catch the 
+ King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-me-PTLD-20270608@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270608T010100
+DTEND;TZID=America/New_York:20270608T030100
+SUMMARY:Highest tides of the month near Portland (24% chance of flooding)
+DESCRIPTION:Predicted high tide 11.22 ft MLLW at 2:01 AM at NOAA gauge Po
+ rtland (8418150). Water there has been running about 0.40 ft above predi
+ ctions. Flood level used 11.9 ft MLLW. Check the National Weather Servic
+ e water level forecast for Portland before you go: https://water.noaa.go
+ v/gauges/casm1 . Map flooding with the Sea Level Rise app for Catch the 
+ King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-me-PTLD-20270703@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270703T220400
+DTEND;TZID=America/New_York:20270704T000400
+SUMMARY:Amplified tide near Portland (29% chance of flooding)
+DESCRIPTION:Predicted high tide 11.28 ft MLLW at 11:04 PM at NOAA gauge P
+ ortland (8418150). Water there has been running about 0.40 ft above pred
+ ictions. Flood level used 11.9 ft MLLW. Check the National Weather Servi
+ ce water level forecast for Portland before you go: https://water.noaa.g
+ ov/gauges/casm1 . Map flooding with the Sea Level Rise app for Catch the
+  King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-me-PTLD-20270704@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270704T225900
+DTEND;TZID=America/New_York:20270705T005900
+SUMMARY:King tide near Portland (55% chance of flooding)
+DESCRIPTION:Predicted high tide 11.53 ft MLLW at 11:59 PM at NOAA gauge P
+ ortland (8418150). Water there has been running about 0.40 ft above pred
+ ictions. Flood level used 11.9 ft MLLW. Check the National Weather Servi
+ ce water level forecast for Portland before you go: https://water.noaa.g
+ ov/gauges/casm1 . Map flooding with the Sea Level Rise app for Catch the
+  King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-me-PTLD-20270706@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270705T235400
+DTEND;TZID=America/New_York:20270706T015400
+SUMMARY:King tide near Portland (62% chance of flooding)
+DESCRIPTION:Predicted high tide 11.59 ft MLLW at 12:54 AM at NOAA gauge P
+ ortland (8418150). Water there has been running about 0.40 ft above pred
+ ictions. Flood level used 11.9 ft MLLW. Check the National Weather Servi
+ ce water level forecast for Portland before you go: https://water.noaa.g
+ ov/gauges/casm1 . Map flooding with the Sea Level Rise app for Catch the
+  King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-me-PTLD-20270707@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270707T004900
+DTEND;TZID=America/New_York:20270707T024900
+SUMMARY:Amplified tide near Portland (44% chance of flooding)
+DESCRIPTION:Predicted high tide 11.43 ft MLLW at 1:49 AM at NOAA gauge Po
+ rtland (8418150). Water there has been running about 0.40 ft above predi
+ ctions. Flood level used 11.9 ft MLLW. Check the National Weather Servic
+ e water level forecast for Portland before you go: https://water.noaa.go
+ v/gauges/casm1 . Map flooding with the Sea Level Rise app for Catch the 
+ King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-me-PTLD-20270708@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270708T014400
+DTEND;TZID=America/New_York:20270708T034400
+SUMMARY:Highest tides of the month near Portland (13% chance of flooding)
+DESCRIPTION:Predicted high tide 11.04 ft MLLW at 2:44 AM at NOAA gauge Po
+ rtland (8418150). Water there has been running about 0.40 ft above predi
+ ctions. Flood level used 11.9 ft MLLW. Check the National Weather Servic
+ e water level forecast for Portland before you go: https://water.noaa.go
+ v/gauges/casm1 . Map flooding with the Sea Level Rise app for Catch the 
+ King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-me-PTLD-20270801@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270801T214900
+DTEND;TZID=America/New_York:20270801T234900
+SUMMARY:Amplified tide near Portland (33% chance of flooding)
+DESCRIPTION:Predicted high tide 11.32 ft MLLW at 10:49 PM at NOAA gauge P
+ ortland (8418150). Water there has been running about 0.40 ft above pred
+ ictions. Flood level used 11.9 ft MLLW. Check the National Weather Servi
+ ce water level forecast for Portland before you go: https://water.noaa.g
+ ov/gauges/casm1 . Map flooding with the Sea Level Rise app for Catch the
+  King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-me-PTLD-20270802@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270802T224500
+DTEND;TZID=America/New_York:20270803T004500
+SUMMARY:King tide near Portland (59% chance of flooding)
+DESCRIPTION:Predicted high tide 11.56 ft MLLW at 11:45 PM at NOAA gauge P
+ ortland (8418150). Water there has been running about 0.40 ft above pred
+ ictions. Flood level used 11.9 ft MLLW. Check the National Weather Servi
+ ce water level forecast for Portland before you go: https://water.noaa.g
+ ov/gauges/casm1 . Map flooding with the Sea Level Rise app for Catch the
+  King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-me-PTLD-20270804@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270803T234000
+DTEND;TZID=America/New_York:20270804T014000
+SUMMARY:King tide near Portland (62% chance of flooding)
+DESCRIPTION:Predicted high tide 11.58 ft MLLW at 12:40 AM at NOAA gauge P
+ ortland (8418150). Water there has been running about 0.40 ft above pred
+ ictions. Flood level used 11.9 ft MLLW. Check the National Weather Servi
+ ce water level forecast for Portland before you go: https://water.noaa.g
+ ov/gauges/casm1 . Map flooding with the Sea Level Rise app for Catch the
+  King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-me-PTLD-20270805@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270805T003300
+DTEND;TZID=America/New_York:20270805T023300
+SUMMARY:Amplified tide near Portland (37% chance of flooding)
+DESCRIPTION:Predicted high tide 11.36 ft MLLW at 1:33 AM at NOAA gauge Po
+ rtland (8418150). Water there has been running about 0.40 ft above predi
+ ctions. Flood level used 11.9 ft MLLW. Check the National Weather Servic
+ e water level forecast for Portland before you go: https://water.noaa.go
+ v/gauges/casm1 . Map flooding with the Sea Level Rise app for Catch the 
+ King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-me-PTLD-20270806@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270806T012600
+DTEND;TZID=America/New_York:20270806T032600
+SUMMARY:Highest tides of the month near Portland (8% chance of flooding)
+DESCRIPTION:Predicted high tide 10.90 ft MLLW at 2:26 AM at NOAA gauge Po
+ rtland (8418150). Water there has been running about 0.40 ft above predi
+ ctions. Flood level used 11.9 ft MLLW. Check the National Weather Servic
+ e water level forecast for Portland before you go: https://water.noaa.go
+ v/gauges/casm1 . Map flooding with the Sea Level Rise app for Catch the 
+ King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-me-PTLD-20270831@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270831T223000
+DTEND;TZID=America/New_York:20270901T003000
+SUMMARY:Amplified tide near Portland (34% chance of flooding)
+DESCRIPTION:Predicted high tide 11.33 ft MLLW at 11:30 PM at NOAA gauge P
+ ortland (8418150). Water there has been running about 0.40 ft above pred
+ ictions. Flood level used 11.9 ft MLLW. Check the National Weather Servi
+ ce water level forecast for Portland before you go: https://water.noaa.g
+ ov/gauges/casm1 . Map flooding with the Sea Level Rise app for Catch the
+  King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-me-PTLD-20270902@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270901T232300
+DTEND;TZID=America/New_York:20270902T012300
+SUMMARY:Amplified tide near Portland (29% chance of flooding)
+DESCRIPTION:Predicted high tide 11.28 ft MLLW at 12:23 AM at NOAA gauge P
+ ortland (8418150). Water there has been running about 0.40 ft above pred
+ ictions. Flood level used 11.9 ft MLLW. Check the National Weather Servi
+ ce water level forecast for Portland before you go: https://water.noaa.g
+ ov/gauges/casm1 . Map flooding with the Sea Level Rise app for Catch the
+  King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-me-PTLD-20270903@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270903T123800
+DTEND;TZID=America/New_York:20270903T143800
+SUMMARY:Highest tides of the month near Portland (12% chance of flooding)
+DESCRIPTION:Predicted high tide 10.99 ft MLLW at 1:38 PM at NOAA gauge Po
+ rtland (8418150). Water there has been running about 0.40 ft above predi
+ ctions. Flood level used 11.9 ft MLLW. Check the National Weather Servic
+ e water level forecast for Portland before you go: https://water.noaa.go
+ v/gauges/casm1 . Map flooding with the Sea Level Rise app for Catch the 
+ King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-me-PTLD-20270904@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270904T132600
+DTEND;TZID=America/New_York:20270904T152600
+SUMMARY:Highest tides of the month near Portland (6% chance of flooding)
+DESCRIPTION:Predicted high tide 10.78 ft MLLW at 2:26 PM at NOAA gauge Po
+ rtland (8418150). Water there has been running about 0.40 ft above predi
+ ctions. Flood level used 11.9 ft MLLW. Check the National Weather Servic
+ e water level forecast for Portland before you go: https://water.noaa.go
+ v/gauges/casm1 . Map flooding with the Sea Level Rise app for Catch the 
+ King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-me-PTLD-20271001@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271001T112400
+DTEND;TZID=America/New_York:20271001T132400
+SUMMARY:Highest tides of the month near Portland (17% chance of flooding)
+DESCRIPTION:Predicted high tide 11.11 ft MLLW at 12:24 PM at NOAA gauge P
+ ortland (8418150). Water there has been running about 0.40 ft above pred
+ ictions. Flood level used 11.9 ft MLLW. Check the National Weather Servi
+ ce water level forecast for Portland before you go: https://water.noaa.g
+ ov/gauges/casm1 . Map flooding with the Sea Level Rise app for Catch the
+  King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-me-PTLD-20271002@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271002T121000
+DTEND;TZID=America/New_York:20271002T141000
+SUMMARY:Highest tides of the month near Portland (12% chance of flooding)
+DESCRIPTION:Predicted high tide 10.99 ft MLLW at 1:10 PM at NOAA gauge Po
+ rtland (8418150). Water there has been running about 0.40 ft above predi
+ ctions. Flood level used 11.9 ft MLLW. Check the National Weather Servic
+ e water level forecast for Portland before you go: https://water.noaa.go
+ v/gauges/casm1 . Map flooding with the Sea Level Rise app for Catch the 
+ King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-me-PTLD-20271003@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271003T125500
+DTEND;TZID=America/New_York:20271003T145500
+SUMMARY:Highest tides of the month near Portland (4% chance of flooding)
+DESCRIPTION:Predicted high tide 10.66 ft MLLW at 1:55 PM at NOAA gauge Po
+ rtland (8418150). Water there has been running about 0.40 ft above predi
+ ctions. Flood level used 11.9 ft MLLW. Check the National Weather Servic
+ e water level forecast for Portland before you go: https://water.noaa.go
+ v/gauges/casm1 . Map flooding with the Sea Level Rise app for Catch the 
+ King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-me-PTLD-20271115@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271115T101100
+DTEND;TZID=America/New_York:20271115T121100
+SUMMARY:Highest tides of the month near Portland (3% chance of flooding)
+DESCRIPTION:Predicted high tide 10.61 ft MLLW at 11:11 AM at NOAA gauge P
+ ortland (8418150). Water there has been running about 0.40 ft above pred
+ ictions. Flood level used 11.9 ft MLLW. Check the National Weather Servi
+ ce water level forecast for Portland before you go: https://water.noaa.g
+ ov/gauges/casm1 . Map flooding with the Sea Level Rise app for Catch the
+  King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-me-PTLD-20271116@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271116T105600
+DTEND;TZID=America/New_York:20271116T125600
+SUMMARY:Highest tides of the month near Portland (5% chance of flooding)
+DESCRIPTION:Predicted high tide 10.70 ft MLLW at 11:56 AM at NOAA gauge P
+ ortland (8418150). Water there has been running about 0.40 ft above pred
+ ictions. Flood level used 11.9 ft MLLW. Check the National Weather Servi
+ ce water level forecast for Portland before you go: https://water.noaa.g
+ ov/gauges/casm1 . Map flooding with the Sea Level Rise app for Catch the
+  King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-me-PTLD-20271117@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271117T114400
+DTEND;TZID=America/New_York:20271117T134400
+SUMMARY:Highest tides of the month near Portland (4% chance of flooding)
+DESCRIPTION:Predicted high tide 10.65 ft MLLW at 12:44 PM at NOAA gauge P
+ ortland (8418150). Water there has been running about 0.40 ft above pred
+ ictions. Flood level used 11.9 ft MLLW. Check the National Weather Servi
+ ce water level forecast for Portland before you go: https://water.noaa.g
+ ov/gauges/casm1 . Map flooding with the Sea Level Rise app for Catch the
+  King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-me-PTLD-20271214@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271214T095100
+DTEND;TZID=America/New_York:20271214T115100
+SUMMARY:Highest tides of the month near Portland (10% chance of flooding)
+DESCRIPTION:Predicted high tide 10.94 ft MLLW at 10:51 AM at NOAA gauge P
+ ortland (8418150). Water there has been running about 0.40 ft above pred
+ ictions. Flood level used 11.9 ft MLLW. Check the National Weather Servi
+ ce water level forecast for Portland before you go: https://water.noaa.g
+ ov/gauges/casm1 . Map flooding with the Sea Level Rise app for Catch the
+  King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-me-PTLD-20271215@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271215T104100
+DTEND;TZID=America/New_York:20271215T124100
+SUMMARY:Highest tides of the month near Portland (15% chance of flooding)
+DESCRIPTION:Predicted high tide 11.08 ft MLLW at 11:41 AM at NOAA gauge P
+ ortland (8418150). Water there has been running about 0.40 ft above pred
+ ictions. Flood level used 11.9 ft MLLW. Check the National Weather Servi
+ ce water level forecast for Portland before you go: https://water.noaa.g
+ ov/gauges/casm1 . Map flooding with the Sea Level Rise app for Catch the
+  King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-me-PTLD-20271216@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271216T113200
+DTEND;TZID=America/New_York:20271216T133200
+SUMMARY:Highest tides of the month near Portland (13% chance of flooding)
+DESCRIPTION:Predicted high tide 11.05 ft MLLW at 12:32 PM at NOAA gauge P
+ ortland (8418150). Water there has been running about 0.40 ft above pred
+ ictions. Flood level used 11.9 ft MLLW. Check the National Weather Servi
+ ce water level forecast for Portland before you go: https://water.noaa.g
+ ov/gauges/casm1 . Map flooding with the Sea Level Rise app for Catch the
+  King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

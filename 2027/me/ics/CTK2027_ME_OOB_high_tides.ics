@@ -1,0 +1,626 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//VIMS CCRM//Maine Tidal Flooding Calendar 2027//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:2027 high tides (ME) - Old Orchard Beach
+X-WR-TIMEZONE:America/New_York
+REFRESH-INTERVAL;VALUE=DURATION:P7D
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:ctk2027-me-OOB-20270122@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270122T092000
+DTEND;TZID=America/New_York:20270122T112000
+SUMMARY:Amplified tide near Old Orchard Beach (39% chance of flooding)
+DESCRIPTION:Predicted high tide 11.04 ft MLLW at 10:20 AM at NOAA tide st
+ ation Old Orchard Beach (8418557). Predicted only: no water level sensor
+  here\, so the chance comes from the NOAA gauge at Portland. Check the N
+ ational Weather Service water level forecast for Portland before you go:
+  https://water.noaa.gov/gauges/casm1 . Map flooding with the Sea Level R
+ ise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-me-OOB-20270123@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270123T101400
+DTEND;TZID=America/New_York:20270123T121400
+SUMMARY:King tide near Old Orchard Beach (56% chance of flooding)
+DESCRIPTION:Predicted high tide 11.19 ft MLLW at 11:14 AM at NOAA tide st
+ ation Old Orchard Beach (8418557). Predicted only: no water level sensor
+  here\, so the chance comes from the NOAA gauge at Portland. Check the N
+ ational Weather Service water level forecast for Portland before you go:
+  https://water.noaa.gov/gauges/casm1 . Map flooding with the Sea Level R
+ ise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-me-OOB-20270124@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270124T110700
+DTEND;TZID=America/New_York:20270124T130700
+SUMMARY:Amplified tide near Old Orchard Beach (43% chance of flooding)
+DESCRIPTION:Predicted high tide 11.08 ft MLLW at 12:07 PM at NOAA tide st
+ ation Old Orchard Beach (8418557). Predicted only: no water level sensor
+  here\, so the chance comes from the NOAA gauge at Portland. Check the N
+ ational Weather Service water level forecast for Portland before you go:
+  https://water.noaa.gov/gauges/casm1 . Map flooding with the Sea Level R
+ ise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-me-OOB-20270220@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270220T090900
+DTEND;TZID=America/New_York:20270220T110900
+SUMMARY:Highest tides of the month near Old Orchard Beach (16% chance of 
+ flooding)
+DESCRIPTION:Predicted high tide 10.77 ft MLLW at 10:09 AM at NOAA tide st
+ ation Old Orchard Beach (8418557). Predicted only: no water level sensor
+  here\, so the chance comes from the NOAA gauge at Portland. Check the N
+ ational Weather Service water level forecast for Portland before you go:
+  https://water.noaa.gov/gauges/casm1 . Map flooding with the Sea Level R
+ ise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-me-OOB-20270221@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270221T100100
+DTEND;TZID=America/New_York:20270221T120100
+SUMMARY:Highest tides of the month near Old Orchard Beach (23% chance of 
+ flooding)
+DESCRIPTION:Predicted high tide 10.87 ft MLLW at 11:01 AM at NOAA tide st
+ ation Old Orchard Beach (8418557). Predicted only: no water level sensor
+  here\, so the chance comes from the NOAA gauge at Portland. Check the N
+ ational Weather Service water level forecast for Portland before you go:
+  https://water.noaa.gov/gauges/casm1 . Map flooding with the Sea Level R
+ ise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-me-OOB-20270222@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270222T105200
+DTEND;TZID=America/New_York:20270222T125200
+SUMMARY:Highest tides of the month near Old Orchard Beach (15% chance of 
+ flooding)
+DESCRIPTION:Predicted high tide 10.74 ft MLLW at 11:52 AM at NOAA tide st
+ ation Old Orchard Beach (8418557). Predicted only: no water level sensor
+  here\, so the chance comes from the NOAA gauge at Portland. Check the N
+ ational Weather Service water level forecast for Portland before you go:
+  https://water.noaa.gov/gauges/casm1 . Map flooding with the Sea Level R
+ ise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-me-OOB-20270322@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270322T104700
+DTEND;TZID=America/New_York:20270322T124700
+SUMMARY:Highest tides of the month near Old Orchard Beach (4% chance of f
+ looding)
+DESCRIPTION:Predicted high tide 10.33 ft MLLW at 11:47 AM at NOAA tide st
+ ation Old Orchard Beach (8418557). Predicted only: no water level sensor
+  here\, so the chance comes from the NOAA gauge at Portland. Check the N
+ ational Weather Service water level forecast for Portland before you go:
+  https://water.noaa.gov/gauges/casm1 . Map flooding with the Sea Level R
+ ise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-me-OOB-20270323@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270322T230800
+DTEND;TZID=America/New_York:20270323T010800
+SUMMARY:Highest tides of the month near Old Orchard Beach (5% chance of f
+ looding)
+DESCRIPTION:Predicted high tide 10.43 ft MLLW at 12:08 AM at NOAA tide st
+ ation Old Orchard Beach (8418557). Predicted only: no water level sensor
+  here\, so the chance comes from the NOAA gauge at Portland. Check the N
+ ational Weather Service water level forecast for Portland before you go:
+  https://water.noaa.gov/gauges/casm1 . Map flooding with the Sea Level R
+ ise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-me-OOB-20270324@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270323T235200
+DTEND;TZID=America/New_York:20270324T015200
+SUMMARY:Highest tides of the month near Old Orchard Beach (6% chance of f
+ looding)
+DESCRIPTION:Predicted high tide 10.48 ft MLLW at 12:52 AM at NOAA tide st
+ ation Old Orchard Beach (8418557). Predicted only: no water level sensor
+  here\, so the chance comes from the NOAA gauge at Portland. Check the N
+ ational Weather Service water level forecast for Portland before you go:
+  https://water.noaa.gov/gauges/casm1 . Map flooding with the Sea Level R
+ ise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-me-OOB-20270418@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270418T211400
+DTEND;TZID=America/New_York:20270418T231400
+SUMMARY:Highest tides of the month near Old Orchard Beach (1% chance of f
+ looding)
+DESCRIPTION:Predicted high tide 9.98 ft MLLW at 10:14 PM at NOAA tide sta
+ tion Old Orchard Beach (8418557). Predicted only: no water level sensor 
+ here\, so the chance comes from the NOAA gauge at Portland. Check the Na
+ tional Weather Service water level forecast for Portland before you go: 
+ https://water.noaa.gov/gauges/casm1 . Map flooding with the Sea Level Ri
+ se app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-me-OOB-20270419@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270419T220000
+DTEND;TZID=America/New_York:20270420T000000
+SUMMARY:Highest tides of the month near Old Orchard Beach (3% chance of f
+ looding)
+DESCRIPTION:Predicted high tide 10.29 ft MLLW at 11:00 PM at NOAA tide st
+ ation Old Orchard Beach (8418557). Predicted only: no water level sensor
+  here\, so the chance comes from the NOAA gauge at Portland. Check the N
+ ational Weather Service water level forecast for Portland before you go:
+  https://water.noaa.gov/gauges/casm1 . Map flooding with the Sea Level R
+ ise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-me-OOB-20270420@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270420T224400
+DTEND;TZID=America/New_York:20270421T004400
+SUMMARY:Highest tides of the month near Old Orchard Beach (5% chance of f
+ looding)
+DESCRIPTION:Predicted high tide 10.40 ft MLLW at 11:44 PM at NOAA tide st
+ ation Old Orchard Beach (8418557). Predicted only: no water level sensor
+  here\, so the chance comes from the NOAA gauge at Portland. Check the N
+ ational Weather Service water level forecast for Portland before you go:
+  https://water.noaa.gov/gauges/casm1 . Map flooding with the Sea Level R
+ ise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-me-OOB-20270508@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270507T233300
+DTEND;TZID=America/New_York:20270508T013300
+SUMMARY:Highest tides of the month near Old Orchard Beach (10% chance of 
+ flooding)
+DESCRIPTION:Predicted high tide 10.61 ft MLLW at 12:33 AM at NOAA tide st
+ ation Old Orchard Beach (8418557). Predicted only: no water level sensor
+  here\, so the chance comes from the NOAA gauge at Portland. Check the N
+ ational Weather Service water level forecast for Portland before you go:
+  https://water.noaa.gov/gauges/casm1 . Map flooding with the Sea Level R
+ ise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-me-OOB-20270509@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270509T002100
+DTEND;TZID=America/New_York:20270509T022100
+SUMMARY:Highest tides of the month near Old Orchard Beach (11% chance of 
+ flooding)
+DESCRIPTION:Predicted high tide 10.64 ft MLLW at 1:21 AM at NOAA tide sta
+ tion Old Orchard Beach (8418557). Predicted only: no water level sensor 
+ here\, so the chance comes from the NOAA gauge at Portland. Check the Na
+ tional Weather Service water level forecast for Portland before you go: 
+ https://water.noaa.gov/gauges/casm1 . Map flooding with the Sea Level Ri
+ se app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-me-OOB-20270510@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270510T011100
+DTEND;TZID=America/New_York:20270510T031100
+SUMMARY:Highest tides of the month near Old Orchard Beach (7% chance of f
+ looding)
+DESCRIPTION:Predicted high tide 10.52 ft MLLW at 2:11 AM at NOAA tide sta
+ tion Old Orchard Beach (8418557). Predicted only: no water level sensor 
+ here\, so the chance comes from the NOAA gauge at Portland. Check the Na
+ tional Weather Service water level forecast for Portland before you go: 
+ https://water.noaa.gov/gauges/casm1 . Map flooding with the Sea Level Ri
+ se app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-me-OOB-20270606@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270605T231400
+DTEND;TZID=America/New_York:20270606T011400
+SUMMARY:Amplified tide near Old Orchard Beach (31% chance of flooding)
+DESCRIPTION:Predicted high tide 10.96 ft MLLW at 12:14 AM at NOAA tide st
+ ation Old Orchard Beach (8418557). Predicted only: no water level sensor
+  here\, so the chance comes from the NOAA gauge at Portland. Check the N
+ ational Weather Service water level forecast for Portland before you go:
+  https://water.noaa.gov/gauges/casm1 . Map flooding with the Sea Level R
+ ise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-me-OOB-20270607@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270607T000700
+DTEND;TZID=America/New_York:20270607T020700
+SUMMARY:Amplified tide near Old Orchard Beach (36% chance of flooding)
+DESCRIPTION:Predicted high tide 11.01 ft MLLW at 1:07 AM at NOAA tide sta
+ tion Old Orchard Beach (8418557). Predicted only: no water level sensor 
+ here\, so the chance comes from the NOAA gauge at Portland. Check the Na
+ tional Weather Service water level forecast for Portland before you go: 
+ https://water.noaa.gov/gauges/casm1 . Map flooding with the Sea Level Ri
+ se app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-me-OOB-20270608@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270608T010100
+DTEND;TZID=America/New_York:20270608T030100
+SUMMARY:Highest tides of the month near Old Orchard Beach (24% chance of 
+ flooding)
+DESCRIPTION:Predicted high tide 10.88 ft MLLW at 2:01 AM at NOAA tide sta
+ tion Old Orchard Beach (8418557). Predicted only: no water level sensor 
+ here\, so the chance comes from the NOAA gauge at Portland. Check the Na
+ tional Weather Service water level forecast for Portland before you go: 
+ https://water.noaa.gov/gauges/casm1 . Map flooding with the Sea Level Ri
+ se app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-me-OOB-20270703@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270703T220400
+DTEND;TZID=America/New_York:20270704T000400
+SUMMARY:Amplified tide near Old Orchard Beach (29% chance of flooding)
+DESCRIPTION:Predicted high tide 10.94 ft MLLW at 11:04 PM at NOAA tide st
+ ation Old Orchard Beach (8418557). Predicted only: no water level sensor
+  here\, so the chance comes from the NOAA gauge at Portland. Check the N
+ ational Weather Service water level forecast for Portland before you go:
+  https://water.noaa.gov/gauges/casm1 . Map flooding with the Sea Level R
+ ise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-me-OOB-20270704@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270704T225900
+DTEND;TZID=America/New_York:20270705T005900
+SUMMARY:King tide near Old Orchard Beach (55% chance of flooding)
+DESCRIPTION:Predicted high tide 11.18 ft MLLW at 11:59 PM at NOAA tide st
+ ation Old Orchard Beach (8418557). Predicted only: no water level sensor
+  here\, so the chance comes from the NOAA gauge at Portland. Check the N
+ ational Weather Service water level forecast for Portland before you go:
+  https://water.noaa.gov/gauges/casm1 . Map flooding with the Sea Level R
+ ise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-me-OOB-20270706@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270705T235400
+DTEND;TZID=America/New_York:20270706T015400
+SUMMARY:King tide near Old Orchard Beach (62% chance of flooding)
+DESCRIPTION:Predicted high tide 11.24 ft MLLW at 12:54 AM at NOAA tide st
+ ation Old Orchard Beach (8418557). Predicted only: no water level sensor
+  here\, so the chance comes from the NOAA gauge at Portland. Check the N
+ ational Weather Service water level forecast for Portland before you go:
+  https://water.noaa.gov/gauges/casm1 . Map flooding with the Sea Level R
+ ise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-me-OOB-20270707@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270707T004900
+DTEND;TZID=America/New_York:20270707T024900
+SUMMARY:Amplified tide near Old Orchard Beach (44% chance of flooding)
+DESCRIPTION:Predicted high tide 11.08 ft MLLW at 1:49 AM at NOAA tide sta
+ tion Old Orchard Beach (8418557). Predicted only: no water level sensor 
+ here\, so the chance comes from the NOAA gauge at Portland. Check the Na
+ tional Weather Service water level forecast for Portland before you go: 
+ https://water.noaa.gov/gauges/casm1 . Map flooding with the Sea Level Ri
+ se app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-me-OOB-20270708@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270708T014400
+DTEND;TZID=America/New_York:20270708T034400
+SUMMARY:Highest tides of the month near Old Orchard Beach (13% chance of 
+ flooding)
+DESCRIPTION:Predicted high tide 10.71 ft MLLW at 2:44 AM at NOAA tide sta
+ tion Old Orchard Beach (8418557). Predicted only: no water level sensor 
+ here\, so the chance comes from the NOAA gauge at Portland. Check the Na
+ tional Weather Service water level forecast for Portland before you go: 
+ https://water.noaa.gov/gauges/casm1 . Map flooding with the Sea Level Ri
+ se app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-me-OOB-20270801@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270801T214900
+DTEND;TZID=America/New_York:20270801T234900
+SUMMARY:Amplified tide near Old Orchard Beach (33% chance of flooding)
+DESCRIPTION:Predicted high tide 10.98 ft MLLW at 10:49 PM at NOAA tide st
+ ation Old Orchard Beach (8418557). Predicted only: no water level sensor
+  here\, so the chance comes from the NOAA gauge at Portland. Check the N
+ ational Weather Service water level forecast for Portland before you go:
+  https://water.noaa.gov/gauges/casm1 . Map flooding with the Sea Level R
+ ise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-me-OOB-20270802@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270802T224500
+DTEND;TZID=America/New_York:20270803T004500
+SUMMARY:King tide near Old Orchard Beach (59% chance of flooding)
+DESCRIPTION:Predicted high tide 11.21 ft MLLW at 11:45 PM at NOAA tide st
+ ation Old Orchard Beach (8418557). Predicted only: no water level sensor
+  here\, so the chance comes from the NOAA gauge at Portland. Check the N
+ ational Weather Service water level forecast for Portland before you go:
+  https://water.noaa.gov/gauges/casm1 . Map flooding with the Sea Level R
+ ise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-me-OOB-20270804@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270803T234000
+DTEND;TZID=America/New_York:20270804T014000
+SUMMARY:King tide near Old Orchard Beach (62% chance of flooding)
+DESCRIPTION:Predicted high tide 11.23 ft MLLW at 12:40 AM at NOAA tide st
+ ation Old Orchard Beach (8418557). Predicted only: no water level sensor
+  here\, so the chance comes from the NOAA gauge at Portland. Check the N
+ ational Weather Service water level forecast for Portland before you go:
+  https://water.noaa.gov/gauges/casm1 . Map flooding with the Sea Level R
+ ise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-me-OOB-20270805@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270805T003300
+DTEND;TZID=America/New_York:20270805T023300
+SUMMARY:Amplified tide near Old Orchard Beach (37% chance of flooding)
+DESCRIPTION:Predicted high tide 11.02 ft MLLW at 1:33 AM at NOAA tide sta
+ tion Old Orchard Beach (8418557). Predicted only: no water level sensor 
+ here\, so the chance comes from the NOAA gauge at Portland. Check the Na
+ tional Weather Service water level forecast for Portland before you go: 
+ https://water.noaa.gov/gauges/casm1 . Map flooding with the Sea Level Ri
+ se app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-me-OOB-20270806@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270806T012600
+DTEND;TZID=America/New_York:20270806T032600
+SUMMARY:Highest tides of the month near Old Orchard Beach (8% chance of f
+ looding)
+DESCRIPTION:Predicted high tide 10.57 ft MLLW at 2:26 AM at NOAA tide sta
+ tion Old Orchard Beach (8418557). Predicted only: no water level sensor 
+ here\, so the chance comes from the NOAA gauge at Portland. Check the Na
+ tional Weather Service water level forecast for Portland before you go: 
+ https://water.noaa.gov/gauges/casm1 . Map flooding with the Sea Level Ri
+ se app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-me-OOB-20270831@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270831T223000
+DTEND;TZID=America/New_York:20270901T003000
+SUMMARY:Amplified tide near Old Orchard Beach (34% chance of flooding)
+DESCRIPTION:Predicted high tide 10.99 ft MLLW at 11:30 PM at NOAA tide st
+ ation Old Orchard Beach (8418557). Predicted only: no water level sensor
+  here\, so the chance comes from the NOAA gauge at Portland. Check the N
+ ational Weather Service water level forecast for Portland before you go:
+  https://water.noaa.gov/gauges/casm1 . Map flooding with the Sea Level R
+ ise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-me-OOB-20270902@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270901T232300
+DTEND;TZID=America/New_York:20270902T012300
+SUMMARY:Amplified tide near Old Orchard Beach (29% chance of flooding)
+DESCRIPTION:Predicted high tide 10.94 ft MLLW at 12:23 AM at NOAA tide st
+ ation Old Orchard Beach (8418557). Predicted only: no water level sensor
+  here\, so the chance comes from the NOAA gauge at Portland. Check the N
+ ational Weather Service water level forecast for Portland before you go:
+  https://water.noaa.gov/gauges/casm1 . Map flooding with the Sea Level R
+ ise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-me-OOB-20270903@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270903T123800
+DTEND;TZID=America/New_York:20270903T143800
+SUMMARY:Highest tides of the month near Old Orchard Beach (12% chance of 
+ flooding)
+DESCRIPTION:Predicted high tide 10.66 ft MLLW at 1:38 PM at NOAA tide sta
+ tion Old Orchard Beach (8418557). Predicted only: no water level sensor 
+ here\, so the chance comes from the NOAA gauge at Portland. Check the Na
+ tional Weather Service water level forecast for Portland before you go: 
+ https://water.noaa.gov/gauges/casm1 . Map flooding with the Sea Level Ri
+ se app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-me-OOB-20270904@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270904T132600
+DTEND;TZID=America/New_York:20270904T152600
+SUMMARY:Highest tides of the month near Old Orchard Beach (6% chance of f
+ looding)
+DESCRIPTION:Predicted high tide 10.46 ft MLLW at 2:26 PM at NOAA tide sta
+ tion Old Orchard Beach (8418557). Predicted only: no water level sensor 
+ here\, so the chance comes from the NOAA gauge at Portland. Check the Na
+ tional Weather Service water level forecast for Portland before you go: 
+ https://water.noaa.gov/gauges/casm1 . Map flooding with the Sea Level Ri
+ se app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-me-OOB-20271001@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271001T112400
+DTEND;TZID=America/New_York:20271001T132400
+SUMMARY:Highest tides of the month near Old Orchard Beach (17% chance of 
+ flooding)
+DESCRIPTION:Predicted high tide 10.78 ft MLLW at 12:24 PM at NOAA tide st
+ ation Old Orchard Beach (8418557). Predicted only: no water level sensor
+  here\, so the chance comes from the NOAA gauge at Portland. Check the N
+ ational Weather Service water level forecast for Portland before you go:
+  https://water.noaa.gov/gauges/casm1 . Map flooding with the Sea Level R
+ ise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-me-OOB-20271002@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271002T121000
+DTEND;TZID=America/New_York:20271002T141000
+SUMMARY:Highest tides of the month near Old Orchard Beach (12% chance of 
+ flooding)
+DESCRIPTION:Predicted high tide 10.66 ft MLLW at 1:10 PM at NOAA tide sta
+ tion Old Orchard Beach (8418557). Predicted only: no water level sensor 
+ here\, so the chance comes from the NOAA gauge at Portland. Check the Na
+ tional Weather Service water level forecast for Portland before you go: 
+ https://water.noaa.gov/gauges/casm1 . Map flooding with the Sea Level Ri
+ se app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-me-OOB-20271003@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271003T125500
+DTEND;TZID=America/New_York:20271003T145500
+SUMMARY:Highest tides of the month near Old Orchard Beach (4% chance of f
+ looding)
+DESCRIPTION:Predicted high tide 10.34 ft MLLW at 1:55 PM at NOAA tide sta
+ tion Old Orchard Beach (8418557). Predicted only: no water level sensor 
+ here\, so the chance comes from the NOAA gauge at Portland. Check the Na
+ tional Weather Service water level forecast for Portland before you go: 
+ https://water.noaa.gov/gauges/casm1 . Map flooding with the Sea Level Ri
+ se app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-me-OOB-20271115@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271115T101100
+DTEND;TZID=America/New_York:20271115T121100
+SUMMARY:Highest tides of the month near Old Orchard Beach (3% chance of f
+ looding)
+DESCRIPTION:Predicted high tide 10.30 ft MLLW at 11:11 AM at NOAA tide st
+ ation Old Orchard Beach (8418557). Predicted only: no water level sensor
+  here\, so the chance comes from the NOAA gauge at Portland. Check the N
+ ational Weather Service water level forecast for Portland before you go:
+  https://water.noaa.gov/gauges/casm1 . Map flooding with the Sea Level R
+ ise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-me-OOB-20271116@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271116T105600
+DTEND;TZID=America/New_York:20271116T125600
+SUMMARY:Highest tides of the month near Old Orchard Beach (5% chance of f
+ looding)
+DESCRIPTION:Predicted high tide 10.38 ft MLLW at 11:56 AM at NOAA tide st
+ ation Old Orchard Beach (8418557). Predicted only: no water level sensor
+  here\, so the chance comes from the NOAA gauge at Portland. Check the N
+ ational Weather Service water level forecast for Portland before you go:
+  https://water.noaa.gov/gauges/casm1 . Map flooding with the Sea Level R
+ ise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-me-OOB-20271117@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271117T114400
+DTEND;TZID=America/New_York:20271117T134400
+SUMMARY:Highest tides of the month near Old Orchard Beach (4% chance of f
+ looding)
+DESCRIPTION:Predicted high tide 10.33 ft MLLW at 12:44 PM at NOAA tide st
+ ation Old Orchard Beach (8418557). Predicted only: no water level sensor
+  here\, so the chance comes from the NOAA gauge at Portland. Check the N
+ ational Weather Service water level forecast for Portland before you go:
+  https://water.noaa.gov/gauges/casm1 . Map flooding with the Sea Level R
+ ise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-me-OOB-20271214@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271214T095100
+DTEND;TZID=America/New_York:20271214T115100
+SUMMARY:Highest tides of the month near Old Orchard Beach (10% chance of 
+ flooding)
+DESCRIPTION:Predicted high tide 10.61 ft MLLW at 10:51 AM at NOAA tide st
+ ation Old Orchard Beach (8418557). Predicted only: no water level sensor
+  here\, so the chance comes from the NOAA gauge at Portland. Check the N
+ ational Weather Service water level forecast for Portland before you go:
+  https://water.noaa.gov/gauges/casm1 . Map flooding with the Sea Level R
+ ise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-me-OOB-20271215@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271215T104100
+DTEND;TZID=America/New_York:20271215T124100
+SUMMARY:Highest tides of the month near Old Orchard Beach (15% chance of 
+ flooding)
+DESCRIPTION:Predicted high tide 10.75 ft MLLW at 11:41 AM at NOAA tide st
+ ation Old Orchard Beach (8418557). Predicted only: no water level sensor
+  here\, so the chance comes from the NOAA gauge at Portland. Check the N
+ ational Weather Service water level forecast for Portland before you go:
+  https://water.noaa.gov/gauges/casm1 . Map flooding with the Sea Level R
+ ise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-me-OOB-20271216@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271216T113200
+DTEND;TZID=America/New_York:20271216T133200
+SUMMARY:Highest tides of the month near Old Orchard Beach (13% chance of 
+ flooding)
+DESCRIPTION:Predicted high tide 10.72 ft MLLW at 12:32 PM at NOAA tide st
+ ation Old Orchard Beach (8418557). Predicted only: no water level sensor
+  here\, so the chance comes from the NOAA gauge at Portland. Check the N
+ ational Weather Service water level forecast for Portland before you go:
+  https://water.noaa.gov/gauges/casm1 . Map flooding with the Sea Level R
+ ise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

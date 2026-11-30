@@ -1,0 +1,544 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//VIMS CCRM//Maine Tidal Flooding Calendar 2027//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:2027 high tides (ME) - Rockland
+X-WR-TIMEZONE:America/New_York
+REFRESH-INTERVAL;VALUE=DURATION:P7D
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:ctk2027-me-ROCK-20270122@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270122T093000
+DTEND;TZID=America/New_York:20270122T113000
+SUMMARY:Amplified tide near Rockland (34% chance of flooding)
+DESCRIPTION:Predicted high tide 10.85 ft MLLW at 10:30 AM at NOAA tide st
+ ation Rockland (8415490). Predicted only: no water level sensor here\, s
+ o the chance comes from the NOAA gauge at Portland. Check the National W
+ eather Service water level forecast for Portland before you go: https://
+ water.noaa.gov/gauges/casm1 . Map flooding with the Sea Level Rise app f
+ or Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-me-ROCK-20270123@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270123T102400
+DTEND;TZID=America/New_York:20270123T122400
+SUMMARY:Amplified tide near Rockland (45% chance of flooding)
+DESCRIPTION:Predicted high tide 10.98 ft MLLW at 11:24 AM at NOAA tide st
+ ation Rockland (8415490). Predicted only: no water level sensor here\, s
+ o the chance comes from the NOAA gauge at Portland. Check the National W
+ eather Service water level forecast for Portland before you go: https://
+ water.noaa.gov/gauges/casm1 . Map flooding with the Sea Level Rise app f
+ or Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-me-ROCK-20270124@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270124T111600
+DTEND;TZID=America/New_York:20270124T131600
+SUMMARY:Amplified tide near Rockland (37% chance of flooding)
+DESCRIPTION:Predicted high tide 10.88 ft MLLW at 12:16 PM at NOAA tide st
+ ation Rockland (8415490). Predicted only: no water level sensor here\, s
+ o the chance comes from the NOAA gauge at Portland. Check the National W
+ eather Service water level forecast for Portland before you go: https://
+ water.noaa.gov/gauges/casm1 . Map flooding with the Sea Level Rise app f
+ or Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-me-ROCK-20270220@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270220T091900
+DTEND;TZID=America/New_York:20270220T111900
+SUMMARY:Highest tides of the month near Rockland (13% chance of flooding)
+DESCRIPTION:Predicted high tide 10.57 ft MLLW at 10:19 AM at NOAA tide st
+ ation Rockland (8415490). Predicted only: no water level sensor here\, s
+ o the chance comes from the NOAA gauge at Portland. Check the National W
+ eather Service water level forecast for Portland before you go: https://
+ water.noaa.gov/gauges/casm1 . Map flooding with the Sea Level Rise app f
+ or Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-me-ROCK-20270221@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270221T101100
+DTEND;TZID=America/New_York:20270221T121100
+SUMMARY:Highest tides of the month near Rockland (16% chance of flooding)
+DESCRIPTION:Predicted high tide 10.63 ft MLLW at 11:11 AM at NOAA tide st
+ ation Rockland (8415490). Predicted only: no water level sensor here\, s
+ o the chance comes from the NOAA gauge at Portland. Check the National W
+ eather Service water level forecast for Portland before you go: https://
+ water.noaa.gov/gauges/casm1 . Map flooding with the Sea Level Rise app f
+ or Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-me-ROCK-20270222@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270222T110100
+DTEND;TZID=America/New_York:20270222T130100
+SUMMARY:Highest tides of the month near Rockland (10% chance of flooding)
+DESCRIPTION:Predicted high tide 10.48 ft MLLW at 12:01 PM at NOAA tide st
+ ation Rockland (8415490). Predicted only: no water level sensor here\, s
+ o the chance comes from the NOAA gauge at Portland. Check the National W
+ eather Service water level forecast for Portland before you go: https://
+ water.noaa.gov/gauges/casm1 . Map flooding with the Sea Level Rise app f
+ or Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-me-ROCK-20270323@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270322T231800
+DTEND;TZID=America/New_York:20270323T011800
+SUMMARY:Highest tides of the month near Rockland (4% chance of flooding)
+DESCRIPTION:Predicted high tide 10.21 ft MLLW at 12:18 AM at NOAA tide st
+ ation Rockland (8415490). Predicted only: no water level sensor here\, s
+ o the chance comes from the NOAA gauge at Portland. Check the National W
+ eather Service water level forecast for Portland before you go: https://
+ water.noaa.gov/gauges/casm1 . Map flooding with the Sea Level Rise app f
+ or Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-me-ROCK-20270324@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270324T000200
+DTEND;TZID=America/New_York:20270324T020200
+SUMMARY:Highest tides of the month near Rockland (5% chance of flooding)
+DESCRIPTION:Predicted high tide 10.26 ft MLLW at 1:02 AM at NOAA tide sta
+ tion Rockland (8415490). Predicted only: no water level sensor here\, so
+  the chance comes from the NOAA gauge at Portland. Check the National We
+ ather Service water level forecast for Portland before you go: https://w
+ ater.noaa.gov/gauges/casm1 . Map flooding with the Sea Level Rise app fo
+ r Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-me-ROCK-20270325@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270325T004400
+DTEND;TZID=America/New_York:20270325T024400
+SUMMARY:Highest tides of the month near Rockland (3% chance of flooding)
+DESCRIPTION:Predicted high tide 10.12 ft MLLW at 1:44 AM at NOAA tide sta
+ tion Rockland (8415490). Predicted only: no water level sensor here\, so
+  the chance comes from the NOAA gauge at Portland. Check the National We
+ ather Service water level forecast for Portland before you go: https://w
+ ater.noaa.gov/gauges/casm1 . Map flooding with the Sea Level Rise app fo
+ r Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-me-ROCK-20270418@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270418T212400
+DTEND;TZID=America/New_York:20270418T232400
+SUMMARY:Highest tides of the month near Rockland (1% chance of flooding)
+DESCRIPTION:Predicted high tide 9.91 ft MLLW at 10:24 PM at NOAA tide sta
+ tion Rockland (8415490). Predicted only: no water level sensor here\, so
+  the chance comes from the NOAA gauge at Portland. Check the National We
+ ather Service water level forecast for Portland before you go: https://w
+ ater.noaa.gov/gauges/casm1 . Map flooding with the Sea Level Rise app fo
+ r Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-me-ROCK-20270419@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270419T221100
+DTEND;TZID=America/New_York:20270420T001100
+SUMMARY:Highest tides of the month near Rockland (3% chance of flooding)
+DESCRIPTION:Predicted high tide 10.15 ft MLLW at 11:11 PM at NOAA tide st
+ ation Rockland (8415490). Predicted only: no water level sensor here\, s
+ o the chance comes from the NOAA gauge at Portland. Check the National W
+ eather Service water level forecast for Portland before you go: https://
+ water.noaa.gov/gauges/casm1 . Map flooding with the Sea Level Rise app f
+ or Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-me-ROCK-20270420@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270420T225500
+DTEND;TZID=America/New_York:20270421T005500
+SUMMARY:Highest tides of the month near Rockland (4% chance of flooding)
+DESCRIPTION:Predicted high tide 10.21 ft MLLW at 11:55 PM at NOAA tide st
+ ation Rockland (8415490). Predicted only: no water level sensor here\, s
+ o the chance comes from the NOAA gauge at Portland. Check the National W
+ eather Service water level forecast for Portland before you go: https://
+ water.noaa.gov/gauges/casm1 . Map flooding with the Sea Level Rise app f
+ or Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-me-ROCK-20270508@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270507T234100
+DTEND;TZID=America/New_York:20270508T014100
+SUMMARY:Highest tides of the month near Rockland (8% chance of flooding)
+DESCRIPTION:Predicted high tide 10.41 ft MLLW at 12:41 AM at NOAA tide st
+ ation Rockland (8415490). Predicted only: no water level sensor here\, s
+ o the chance comes from the NOAA gauge at Portland. Check the National W
+ eather Service water level forecast for Portland before you go: https://
+ water.noaa.gov/gauges/casm1 . Map flooding with the Sea Level Rise app f
+ or Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-me-ROCK-20270509@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270509T002900
+DTEND;TZID=America/New_York:20270509T022900
+SUMMARY:Highest tides of the month near Rockland (12% chance of flooding)
+DESCRIPTION:Predicted high tide 10.56 ft MLLW at 1:29 AM at NOAA tide sta
+ tion Rockland (8415490). Predicted only: no water level sensor here\, so
+  the chance comes from the NOAA gauge at Portland. Check the National We
+ ather Service water level forecast for Portland before you go: https://w
+ ater.noaa.gov/gauges/casm1 . Map flooding with the Sea Level Rise app fo
+ r Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-me-ROCK-20270510@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270510T012000
+DTEND;TZID=America/New_York:20270510T032000
+SUMMARY:Highest tides of the month near Rockland (11% chance of flooding)
+DESCRIPTION:Predicted high tide 10.53 ft MLLW at 2:20 AM at NOAA tide sta
+ tion Rockland (8415490). Predicted only: no water level sensor here\, so
+  the chance comes from the NOAA gauge at Portland. Check the National We
+ ather Service water level forecast for Portland before you go: https://w
+ ater.noaa.gov/gauges/casm1 . Map flooding with the Sea Level Rise app fo
+ r Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-me-ROCK-20270606@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270605T232300
+DTEND;TZID=America/New_York:20270606T012300
+SUMMARY:Amplified tide near Rockland (29% chance of flooding)
+DESCRIPTION:Predicted high tide 10.80 ft MLLW at 12:23 AM at NOAA tide st
+ ation Rockland (8415490). Predicted only: no water level sensor here\, s
+ o the chance comes from the NOAA gauge at Portland. Check the National W
+ eather Service water level forecast for Portland before you go: https://
+ water.noaa.gov/gauges/casm1 . Map flooding with the Sea Level Rise app f
+ or Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-me-ROCK-20270607@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270607T001400
+DTEND;TZID=America/New_York:20270607T021400
+SUMMARY:Amplified tide near Rockland (41% chance of flooding)
+DESCRIPTION:Predicted high tide 10.93 ft MLLW at 1:14 AM at NOAA tide sta
+ tion Rockland (8415490). Predicted only: no water level sensor here\, so
+  the chance comes from the NOAA gauge at Portland. Check the National We
+ ather Service water level forecast for Portland before you go: https://w
+ ater.noaa.gov/gauges/casm1 . Map flooding with the Sea Level Rise app fo
+ r Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-me-ROCK-20270608@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270608T010800
+DTEND;TZID=America/New_York:20270608T030800
+SUMMARY:Amplified tide near Rockland (35% chance of flooding)
+DESCRIPTION:Predicted high tide 10.87 ft MLLW at 2:08 AM at NOAA tide sta
+ tion Rockland (8415490). Predicted only: no water level sensor here\, so
+  the chance comes from the NOAA gauge at Portland. Check the National We
+ ather Service water level forecast for Portland before you go: https://w
+ ater.noaa.gov/gauges/casm1 . Map flooding with the Sea Level Rise app fo
+ r Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-me-ROCK-20270705@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270704T230800
+DTEND;TZID=America/New_York:20270705T010800
+SUMMARY:Amplified tide near Rockland (51% chance of flooding)
+DESCRIPTION:Predicted high tide 11.02 ft MLLW at 12:08 AM at NOAA tide st
+ ation Rockland (8415490). Predicted only: no water level sensor here\, s
+ o the chance comes from the NOAA gauge at Portland. Check the National W
+ eather Service water level forecast for Portland before you go: https://
+ water.noaa.gov/gauges/casm1 . Map flooding with the Sea Level Rise app f
+ or Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-me-ROCK-20270706@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270706T000200
+DTEND;TZID=America/New_York:20270706T020200
+SUMMARY:King tide near Rockland (64% chance of flooding)
+DESCRIPTION:Predicted high tide 11.12 ft MLLW at 1:02 AM at NOAA tide sta
+ tion Rockland (8415490). Predicted only: no water level sensor here\, so
+  the chance comes from the NOAA gauge at Portland. Check the National We
+ ather Service water level forecast for Portland before you go: https://w
+ ater.noaa.gov/gauges/casm1 . Map flooding with the Sea Level Rise app fo
+ r Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-me-ROCK-20270707@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270707T005600
+DTEND;TZID=America/New_York:20270707T025600
+SUMMARY:Amplified tide near Rockland (49% chance of flooding)
+DESCRIPTION:Predicted high tide 11.00 ft MLLW at 1:56 AM at NOAA tide sta
+ tion Rockland (8415490). Predicted only: no water level sensor here\, so
+  the chance comes from the NOAA gauge at Portland. Check the National We
+ ather Service water level forecast for Portland before you go: https://w
+ ater.noaa.gov/gauges/casm1 . Map flooding with the Sea Level Rise app fo
+ r Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-me-ROCK-20270802@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270802T225500
+DTEND;TZID=America/New_York:20270803T005500
+SUMMARY:Amplified tide near Rockland (52% chance of flooding)
+DESCRIPTION:Predicted high tide 11.03 ft MLLW at 11:55 PM at NOAA tide st
+ ation Rockland (8415490). Predicted only: no water level sensor here\, s
+ o the chance comes from the NOAA gauge at Portland. Check the National W
+ eather Service water level forecast for Portland before you go: https://
+ water.noaa.gov/gauges/casm1 . Map flooding with the Sea Level Rise app f
+ or Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-me-ROCK-20270804@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270803T234800
+DTEND;TZID=America/New_York:20270804T014800
+SUMMARY:King tide near Rockland (58% chance of flooding)
+DESCRIPTION:Predicted high tide 11.07 ft MLLW at 12:48 AM at NOAA tide st
+ ation Rockland (8415490). Predicted only: no water level sensor here\, s
+ o the chance comes from the NOAA gauge at Portland. Check the National W
+ eather Service water level forecast for Portland before you go: https://
+ water.noaa.gov/gauges/casm1 . Map flooding with the Sea Level Rise app f
+ or Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-me-ROCK-20270805@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270805T004000
+DTEND;TZID=America/New_York:20270805T024000
+SUMMARY:Amplified tide near Rockland (36% chance of flooding)
+DESCRIPTION:Predicted high tide 10.87 ft MLLW at 1:40 AM at NOAA tide sta
+ tion Rockland (8415490). Predicted only: no water level sensor here\, so
+  the chance comes from the NOAA gauge at Portland. Check the National We
+ ather Service water level forecast for Portland before you go: https://w
+ ater.noaa.gov/gauges/casm1 . Map flooding with the Sea Level Rise app fo
+ r Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-me-ROCK-20270806@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270806T140200
+DTEND;TZID=America/New_York:20270806T160200
+SUMMARY:Highest tides of the month near Rockland (9% chance of flooding)
+DESCRIPTION:Predicted high tide 10.36 ft MLLW at 3:02 PM at NOAA tide sta
+ tion Rockland (8415490). Predicted only: no water level sensor here\, so
+  the chance comes from the NOAA gauge at Portland. Check the National We
+ ather Service water level forecast for Portland before you go: https://w
+ ater.noaa.gov/gauges/casm1 . Map flooding with the Sea Level Rise app fo
+ r Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-me-ROCK-20270902@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270901T233300
+DTEND;TZID=America/New_York:20270902T013300
+SUMMARY:Highest tides of the month near Rockland (23% chance of flooding)
+DESCRIPTION:Predicted high tide 10.73 ft MLLW at 12:33 AM at NOAA tide st
+ ation Rockland (8415490). Predicted only: no water level sensor here\, s
+ o the chance comes from the NOAA gauge at Portland. Check the National W
+ eather Service water level forecast for Portland before you go: https://
+ water.noaa.gov/gauges/casm1 . Map flooding with the Sea Level Rise app f
+ or Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-me-ROCK-20270903@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270903T124500
+DTEND;TZID=America/New_York:20270903T144500
+SUMMARY:Highest tides of the month near Rockland (16% chance of flooding)
+DESCRIPTION:Predicted high tide 10.62 ft MLLW at 1:45 PM at NOAA tide sta
+ tion Rockland (8415490). Predicted only: no water level sensor here\, so
+  the chance comes from the NOAA gauge at Portland. Check the National We
+ ather Service water level forecast for Portland before you go: https://w
+ ater.noaa.gov/gauges/casm1 . Map flooding with the Sea Level Rise app fo
+ r Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-me-ROCK-20270904@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270904T133300
+DTEND;TZID=America/New_York:20270904T153300
+SUMMARY:Highest tides of the month near Rockland (10% chance of flooding)
+DESCRIPTION:Predicted high tide 10.47 ft MLLW at 2:33 PM at NOAA tide sta
+ tion Rockland (8415490). Predicted only: no water level sensor here\, so
+  the chance comes from the NOAA gauge at Portland. Check the National We
+ ather Service water level forecast for Portland before you go: https://w
+ ater.noaa.gov/gauges/casm1 . Map flooding with the Sea Level Rise app fo
+ r Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-me-ROCK-20271001@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271001T113400
+DTEND;TZID=America/New_York:20271001T133400
+SUMMARY:Highest tides of the month near Rockland (21% chance of flooding)
+DESCRIPTION:Predicted high tide 10.70 ft MLLW at 12:34 PM at NOAA tide st
+ ation Rockland (8415490). Predicted only: no water level sensor here\, s
+ o the chance comes from the NOAA gauge at Portland. Check the National W
+ eather Service water level forecast for Portland before you go: https://
+ water.noaa.gov/gauges/casm1 . Map flooding with the Sea Level Rise app f
+ or Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-me-ROCK-20271002@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271002T121900
+DTEND;TZID=America/New_York:20271002T141900
+SUMMARY:Highest tides of the month near Rockland (15% chance of flooding)
+DESCRIPTION:Predicted high tide 10.61 ft MLLW at 1:19 PM at NOAA tide sta
+ tion Rockland (8415490). Predicted only: no water level sensor here\, so
+  the chance comes from the NOAA gauge at Portland. Check the National We
+ ather Service water level forecast for Portland before you go: https://w
+ ater.noaa.gov/gauges/casm1 . Map flooding with the Sea Level Rise app fo
+ r Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-me-ROCK-20271003@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271003T130400
+DTEND;TZID=America/New_York:20271003T150400
+SUMMARY:Highest tides of the month near Rockland (6% chance of flooding)
+DESCRIPTION:Predicted high tide 10.32 ft MLLW at 2:04 PM at NOAA tide sta
+ tion Rockland (8415490). Predicted only: no water level sensor here\, so
+  the chance comes from the NOAA gauge at Portland. Check the National We
+ ather Service water level forecast for Portland before you go: https://w
+ ater.noaa.gov/gauges/casm1 . Map flooding with the Sea Level Rise app fo
+ r Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-me-ROCK-20271116@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271116T110300
+DTEND;TZID=America/New_York:20271116T130300
+SUMMARY:Highest tides of the month near Rockland (4% chance of flooding)
+DESCRIPTION:Predicted high tide 10.23 ft MLLW at 12:03 PM at NOAA tide st
+ ation Rockland (8415490). Predicted only: no water level sensor here\, s
+ o the chance comes from the NOAA gauge at Portland. Check the National W
+ eather Service water level forecast for Portland before you go: https://
+ water.noaa.gov/gauges/casm1 . Map flooding with the Sea Level Rise app f
+ or Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-me-ROCK-20271117@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271117T115200
+DTEND;TZID=America/New_York:20271117T135200
+SUMMARY:Highest tides of the month near Rockland (5% chance of flooding)
+DESCRIPTION:Predicted high tide 10.27 ft MLLW at 12:52 PM at NOAA tide st
+ ation Rockland (8415490). Predicted only: no water level sensor here\, s
+ o the chance comes from the NOAA gauge at Portland. Check the National W
+ eather Service water level forecast for Portland before you go: https://
+ water.noaa.gov/gauges/casm1 . Map flooding with the Sea Level Rise app f
+ or Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-me-ROCK-20271118@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271118T124500
+DTEND;TZID=America/New_York:20271118T144500
+SUMMARY:Highest tides of the month near Rockland (3% chance of flooding)
+DESCRIPTION:Predicted high tide 10.16 ft MLLW at 1:45 PM at NOAA tide sta
+ tion Rockland (8415490). Predicted only: no water level sensor here\, so
+  the chance comes from the NOAA gauge at Portland. Check the National We
+ ather Service water level forecast for Portland before you go: https://w
+ ater.noaa.gov/gauges/casm1 . Map flooding with the Sea Level Rise app fo
+ r Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-me-ROCK-20271215@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271215T104800
+DTEND;TZID=America/New_York:20271215T124800
+SUMMARY:Highest tides of the month near Rockland (13% chance of flooding)
+DESCRIPTION:Predicted high tide 10.56 ft MLLW at 11:48 AM at NOAA tide st
+ ation Rockland (8415490). Predicted only: no water level sensor here\, s
+ o the chance comes from the NOAA gauge at Portland. Check the National W
+ eather Service water level forecast for Portland before you go: https://
+ water.noaa.gov/gauges/casm1 . Map flooding with the Sea Level Rise app f
+ or Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-me-ROCK-20271216@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271216T113900
+DTEND;TZID=America/New_York:20271216T133900
+SUMMARY:Highest tides of the month near Rockland (15% chance of flooding)
+DESCRIPTION:Predicted high tide 10.60 ft MLLW at 12:39 PM at NOAA tide st
+ ation Rockland (8415490). Predicted only: no water level sensor here\, s
+ o the chance comes from the NOAA gauge at Portland. Check the National W
+ eather Service water level forecast for Portland before you go: https://
+ water.noaa.gov/gauges/casm1 . Map flooding with the Sea Level Rise app f
+ or Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-me-ROCK-20271217@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271217T123300
+DTEND;TZID=America/New_York:20271217T143300
+SUMMARY:Highest tides of the month near Rockland (9% chance of flooding)
+DESCRIPTION:Predicted high tide 10.45 ft MLLW at 1:33 PM at NOAA tide sta
+ tion Rockland (8415490). Predicted only: no water level sensor here\, so
+  the chance comes from the NOAA gauge at Portland. Check the National We
+ ather Service water level forecast for Portland before you go: https://w
+ ater.noaa.gov/gauges/casm1 . Map flooding with the Sea Level Rise app fo
+ r Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,1356 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//VIMS CCRM//Massachusetts Tidal Flooding Calendar 2027//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:2027 high tides (MA) - Boston
+X-WR-TIMEZONE:America/New_York
+REFRESH-INTERVAL;VALUE=DURATION:P7D
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:ctk2027-ma-BOST-20270120@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270120T073500
+DTEND;TZID=America/New_York:20270120T093500
+SUMMARY:Amplified tide near Boston (42% chance of flooding)
+DESCRIPTION:Predicted high tide 10.81 ft MLLW at 8:35 AM at NOAA gauge Bo
+ ston (8443970). Water there has been running about 0.60 ft above predict
+ ions. Flood level used 11.5 ft MLLW. Check the National Weather Service 
+ water level forecast for Boston before you go: https://water.noaa.gov/ga
+ uges/bhbm3 . Map flooding with the Sea Level Rise app for Catch the King
+ : https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-BOST-20270121@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270121T083300
+DTEND;TZID=America/New_York:20270121T103300
+SUMMARY:King tide near Boston (83% chance of flooding)
+DESCRIPTION:Predicted high tide 11.26 ft MLLW at 9:33 AM at NOAA gauge Bo
+ ston (8443970). Water there has been running about 0.60 ft above predict
+ ions. Flood level used 11.5 ft MLLW. Check the National Weather Service 
+ water level forecast for Boston before you go: https://water.noaa.gov/ga
+ uges/bhbm3 . Map flooding with the Sea Level Rise app for Catch the King
+ : https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-BOST-20270122@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270122T092900
+DTEND;TZID=America/New_York:20270122T112900
+SUMMARY:King tide near Boston (95% chance of flooding)
+DESCRIPTION:Predicted high tide 11.58 ft MLLW at 10:29 AM at NOAA gauge B
+ oston (8443970). Water there has been running about 0.60 ft above predic
+ tions. Flood level used 11.5 ft MLLW. Check the National Weather Service
+  water level forecast for Boston before you go: https://water.noaa.gov/g
+ auges/bhbm3 . Map flooding with the Sea Level Rise app for Catch the Kin
+ g: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-BOST-20270123@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270123T102400
+DTEND;TZID=America/New_York:20270123T122400
+SUMMARY:King tide near Boston (97% chance of flooding)
+DESCRIPTION:Predicted high tide 11.69 ft MLLW at 11:24 AM at NOAA gauge B
+ oston (8443970). Water there has been running about 0.60 ft above predic
+ tions. Flood level used 11.5 ft MLLW. Check the National Weather Service
+  water level forecast for Boston before you go: https://water.noaa.gov/g
+ auges/bhbm3 . Map flooding with the Sea Level Rise app for Catch the Kin
+ g: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-BOST-20270124@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270124T111800
+DTEND;TZID=America/New_York:20270124T131800
+SUMMARY:King tide near Boston (95% chance of flooding)
+DESCRIPTION:Predicted high tide 11.57 ft MLLW at 12:18 PM at NOAA gauge B
+ oston (8443970). Water there has been running about 0.60 ft above predic
+ tions. Flood level used 11.5 ft MLLW. Check the National Weather Service
+  water level forecast for Boston before you go: https://water.noaa.gov/g
+ auges/bhbm3 . Map flooding with the Sea Level Rise app for Catch the Kin
+ g: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-BOST-20270125@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270125T121100
+DTEND;TZID=America/New_York:20270125T141100
+SUMMARY:King tide near Boston (80% chance of flooding)
+DESCRIPTION:Predicted high tide 11.21 ft MLLW at 1:11 PM at NOAA gauge Bo
+ ston (8443970). Water there has been running about 0.60 ft above predict
+ ions. Flood level used 11.5 ft MLLW. Check the National Weather Service 
+ water level forecast for Boston before you go: https://water.noaa.gov/ga
+ uges/bhbm3 . Map flooding with the Sea Level Rise app for Catch the King
+ : https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-BOST-20270126@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270126T130300
+DTEND;TZID=America/New_York:20270126T150300
+SUMMARY:Amplified tide near Boston (27% chance of flooding)
+DESCRIPTION:Predicted high tide 10.65 ft MLLW at 2:03 PM at NOAA gauge Bo
+ ston (8443970). Water there has been running about 0.60 ft above predict
+ ions. Flood level used 11.5 ft MLLW. Check the National Weather Service 
+ water level forecast for Boston before you go: https://water.noaa.gov/ga
+ uges/bhbm3 . Map flooding with the Sea Level Rise app for Catch the King
+ : https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-BOST-20270219@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270219T082200
+DTEND;TZID=America/New_York:20270219T102200
+SUMMARY:King tide near Boston (57% chance of flooding)
+DESCRIPTION:Predicted high tide 10.95 ft MLLW at 9:22 AM at NOAA gauge Bo
+ ston (8443970). Water there has been running about 0.60 ft above predict
+ ions. Flood level used 11.5 ft MLLW. Check the National Weather Service 
+ water level forecast for Boston before you go: https://water.noaa.gov/ga
+ uges/bhbm3 . Map flooding with the Sea Level Rise app for Catch the King
+ : https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-BOST-20270220@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270220T091700
+DTEND;TZID=America/New_York:20270220T111700
+SUMMARY:King tide near Boston (83% chance of flooding)
+DESCRIPTION:Predicted high tide 11.26 ft MLLW at 10:17 AM at NOAA gauge B
+ oston (8443970). Water there has been running about 0.60 ft above predic
+ tions. Flood level used 11.5 ft MLLW. Check the National Weather Service
+  water level forecast for Boston before you go: https://water.noaa.gov/g
+ auges/bhbm3 . Map flooding with the Sea Level Rise app for Catch the Kin
+ g: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-BOST-20270221@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270221T101000
+DTEND;TZID=America/New_York:20270221T121000
+SUMMARY:King tide near Boston (89% chance of flooding)
+DESCRIPTION:Predicted high tide 11.36 ft MLLW at 11:10 AM at NOAA gauge B
+ oston (8443970). Water there has been running about 0.60 ft above predic
+ tions. Flood level used 11.5 ft MLLW. Check the National Weather Service
+  water level forecast for Boston before you go: https://water.noaa.gov/g
+ auges/bhbm3 . Map flooding with the Sea Level Rise app for Catch the Kin
+ g: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-BOST-20270222@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270222T110200
+DTEND;TZID=America/New_York:20270222T130200
+SUMMARY:King tide near Boston (81% chance of flooding)
+DESCRIPTION:Predicted high tide 11.23 ft MLLW at 12:02 PM at NOAA gauge B
+ oston (8443970). Water there has been running about 0.60 ft above predic
+ tions. Flood level used 11.5 ft MLLW. Check the National Weather Service
+  water level forecast for Boston before you go: https://water.noaa.gov/g
+ auges/bhbm3 . Map flooding with the Sea Level Rise app for Catch the Kin
+ g: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-BOST-20270223@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270223T115200
+DTEND;TZID=America/New_York:20270223T135200
+SUMMARY:Amplified tide near Boston (48% chance of flooding)
+DESCRIPTION:Predicted high tide 10.88 ft MLLW at 12:52 PM at NOAA gauge B
+ oston (8443970). Water there has been running about 0.60 ft above predic
+ tions. Flood level used 11.5 ft MLLW. Check the National Weather Service
+  water level forecast for Boston before you go: https://water.noaa.gov/g
+ auges/bhbm3 . Map flooding with the Sea Level Rise app for Catch the Kin
+ g: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-BOST-20270224@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270224T001500
+DTEND;TZID=America/New_York:20270224T021500
+SUMMARY:Amplified tide near Boston (39% chance of flooding)
+DESCRIPTION:Predicted high tide 10.78 ft MLLW at 1:15 AM at NOAA gauge Bo
+ ston (8443970). Water there has been running about 0.60 ft above predict
+ ions. Flood level used 11.5 ft MLLW. Check the National Weather Service 
+ water level forecast for Boston before you go: https://water.noaa.gov/ga
+ uges/bhbm3 . Map flooding with the Sea Level Rise app for Catch the King
+ : https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-BOST-20270321@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270321T100500
+DTEND;TZID=America/New_York:20270321T120500
+SUMMARY:Amplified tide near Boston (43% chance of flooding)
+DESCRIPTION:Predicted high tide 10.82 ft MLLW at 11:05 AM at NOAA gauge B
+ oston (8443970). Water there has been running about 0.60 ft above predic
+ tions. Flood level used 11.5 ft MLLW. Check the National Weather Service
+  water level forecast for Boston before you go: https://water.noaa.gov/g
+ auges/bhbm3 . Map flooding with the Sea Level Rise app for Catch the Kin
+ g: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-BOST-20270322@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270322T105500
+DTEND;TZID=America/New_York:20270322T125500
+SUMMARY:Amplified tide near Boston (47% chance of flooding)
+DESCRIPTION:Predicted high tide 10.86 ft MLLW at 11:55 AM at NOAA gauge B
+ oston (8443970). Water there has been running about 0.60 ft above predic
+ tions. Flood level used 11.5 ft MLLW. Check the National Weather Service
+  water level forecast for Boston before you go: https://water.noaa.gov/g
+ auges/bhbm3 . Map flooding with the Sea Level Rise app for Catch the Kin
+ g: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-BOST-20270323@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270322T231700
+DTEND;TZID=America/New_York:20270323T011700
+SUMMARY:King tide near Boston (55% chance of flooding)
+DESCRIPTION:Predicted high tide 10.94 ft MLLW at 12:17 AM at NOAA gauge B
+ oston (8443970). Water there has been running about 0.60 ft above predic
+ tions. Flood level used 11.5 ft MLLW. Check the National Weather Service
+  water level forecast for Boston before you go: https://water.noaa.gov/g
+ auges/bhbm3 . Map flooding with the Sea Level Rise app for Catch the Kin
+ g: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-BOST-20270324@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270324T000100
+DTEND;TZID=America/New_York:20270324T020100
+SUMMARY:King tide near Boston (61% chance of flooding)
+DESCRIPTION:Predicted high tide 10.99 ft MLLW at 1:01 AM at NOAA gauge Bo
+ ston (8443970). Water there has been running about 0.60 ft above predict
+ ions. Flood level used 11.5 ft MLLW. Check the National Weather Service 
+ water level forecast for Boston before you go: https://water.noaa.gov/ga
+ uges/bhbm3 . Map flooding with the Sea Level Rise app for Catch the King
+ : https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-BOST-20270325@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270325T004500
+DTEND;TZID=America/New_York:20270325T024500
+SUMMARY:Amplified tide near Boston (44% chance of flooding)
+DESCRIPTION:Predicted high tide 10.83 ft MLLW at 1:45 AM at NOAA gauge Bo
+ ston (8443970). Water there has been running about 0.60 ft above predict
+ ions. Flood level used 11.5 ft MLLW. Check the National Weather Service 
+ water level forecast for Boston before you go: https://water.noaa.gov/ga
+ uges/bhbm3 . Map flooding with the Sea Level Rise app for Catch the King
+ : https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-BOST-20270409@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270409T001200
+DTEND;TZID=America/New_York:20270409T021200
+SUMMARY:Amplified tide near Boston (33% chance of flooding)
+DESCRIPTION:Predicted high tide 10.71 ft MLLW at 1:12 AM at NOAA gauge Bo
+ ston (8443970). Water there has been running about 0.60 ft above predict
+ ions. Flood level used 11.5 ft MLLW. Check the National Weather Service 
+ water level forecast for Boston before you go: https://water.noaa.gov/ga
+ uges/bhbm3 . Map flooding with the Sea Level Rise app for Catch the King
+ : https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-BOST-20270410@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270410T005500
+DTEND;TZID=America/New_York:20270410T025500
+SUMMARY:Amplified tide near Boston (40% chance of flooding)
+DESCRIPTION:Predicted high tide 10.79 ft MLLW at 1:55 AM at NOAA gauge Bo
+ ston (8443970). Water there has been running about 0.60 ft above predict
+ ions. Flood level used 11.5 ft MLLW. Check the National Weather Service 
+ water level forecast for Boston before you go: https://water.noaa.gov/ga
+ uges/bhbm3 . Map flooding with the Sea Level Rise app for Catch the King
+ : https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-BOST-20270411@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270411T014100
+DTEND;TZID=America/New_York:20270411T034100
+SUMMARY:Amplified tide near Boston (34% chance of flooding)
+DESCRIPTION:Predicted high tide 10.73 ft MLLW at 2:41 AM at NOAA gauge Bo
+ ston (8443970). Water there has been running about 0.60 ft above predict
+ ions. Flood level used 11.5 ft MLLW. Check the National Weather Service 
+ water level forecast for Boston before you go: https://water.noaa.gov/ga
+ uges/bhbm3 . Map flooding with the Sea Level Rise app for Catch the King
+ : https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-BOST-20270418@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270418T212200
+DTEND;TZID=America/New_York:20270418T232200
+SUMMARY:Highest tides of the month near Boston (18% chance of flooding)
+DESCRIPTION:Predicted high tide 10.52 ft MLLW at 10:22 PM at NOAA gauge B
+ oston (8443970). Water there has been running about 0.60 ft above predic
+ tions. Flood level used 11.5 ft MLLW. Check the National Weather Service
+  water level forecast for Boston before you go: https://water.noaa.gov/g
+ auges/bhbm3 . Map flooding with the Sea Level Rise app for Catch the Kin
+ g: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-BOST-20270419@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270419T220800
+DTEND;TZID=America/New_York:20270420T000800
+SUMMARY:Amplified tide near Boston (44% chance of flooding)
+DESCRIPTION:Predicted high tide 10.83 ft MLLW at 11:08 PM at NOAA gauge B
+ oston (8443970). Water there has been running about 0.60 ft above predic
+ tions. Flood level used 11.5 ft MLLW. Check the National Weather Service
+  water level forecast for Boston before you go: https://water.noaa.gov/g
+ auges/bhbm3 . Map flooding with the Sea Level Rise app for Catch the Kin
+ g: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-BOST-20270420@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270420T225200
+DTEND;TZID=America/New_York:20270421T005200
+SUMMARY:King tide near Boston (57% chance of flooding)
+DESCRIPTION:Predicted high tide 10.95 ft MLLW at 11:52 PM at NOAA gauge B
+ oston (8443970). Water there has been running about 0.60 ft above predic
+ tions. Flood level used 11.5 ft MLLW. Check the National Weather Service
+  water level forecast for Boston before you go: https://water.noaa.gov/g
+ auges/bhbm3 . Map flooding with the Sea Level Rise app for Catch the Kin
+ g: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-BOST-20270422@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270421T233400
+DTEND;TZID=America/New_York:20270422T013400
+SUMMARY:Amplified tide near Boston (51% chance of flooding)
+DESCRIPTION:Predicted high tide 10.90 ft MLLW at 12:34 AM at NOAA gauge B
+ oston (8443970). Water there has been running about 0.60 ft above predic
+ tions. Flood level used 11.5 ft MLLW. Check the National Weather Service
+  water level forecast for Boston before you go: https://water.noaa.gov/g
+ auges/bhbm3 . Map flooding with the Sea Level Rise app for Catch the Kin
+ g: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-BOST-20270423@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270423T001600
+DTEND;TZID=America/New_York:20270423T021600
+SUMMARY:Amplified tide near Boston (32% chance of flooding)
+DESCRIPTION:Predicted high tide 10.70 ft MLLW at 1:16 AM at NOAA gauge Bo
+ ston (8443970). Water there has been running about 0.60 ft above predict
+ ions. Flood level used 11.5 ft MLLW. Check the National Weather Service 
+ water level forecast for Boston before you go: https://water.noaa.gov/ga
+ uges/bhbm3 . Map flooding with the Sea Level Rise app for Catch the King
+ : https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-BOST-20270505@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270505T221800
+DTEND;TZID=America/New_York:20270506T001800
+SUMMARY:Amplified tide near Boston (34% chance of flooding)
+DESCRIPTION:Predicted high tide 10.73 ft MLLW at 11:18 PM at NOAA gauge B
+ oston (8443970). Water there has been running about 0.60 ft above predic
+ tions. Flood level used 11.5 ft MLLW. Check the National Weather Service
+  water level forecast for Boston before you go: https://water.noaa.gov/g
+ auges/bhbm3 . Map flooding with the Sea Level Rise app for Catch the Kin
+ g: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-BOST-20270507@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270506T230100
+DTEND;TZID=America/New_York:20270507T010100
+SUMMARY:King tide near Boston (68% chance of flooding)
+DESCRIPTION:Predicted high tide 11.06 ft MLLW at 12:01 AM at NOAA gauge B
+ oston (8443970). Water there has been running about 0.60 ft above predic
+ tions. Flood level used 11.5 ft MLLW. Check the National Weather Service
+  water level forecast for Boston before you go: https://water.noaa.gov/g
+ auges/bhbm3 . Map flooding with the Sea Level Rise app for Catch the Kin
+ g: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-BOST-20270508@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270507T234600
+DTEND;TZID=America/New_York:20270508T014600
+SUMMARY:King tide near Boston (83% chance of flooding)
+DESCRIPTION:Predicted high tide 11.25 ft MLLW at 12:46 AM at NOAA gauge B
+ oston (8443970). Water there has been running about 0.60 ft above predic
+ tions. Flood level used 11.5 ft MLLW. Check the National Weather Service
+  water level forecast for Boston before you go: https://water.noaa.gov/g
+ auges/bhbm3 . Map flooding with the Sea Level Rise app for Catch the Kin
+ g: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-BOST-20270509@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270509T003500
+DTEND;TZID=America/New_York:20270509T023500
+SUMMARY:King tide near Boston (85% chance of flooding)
+DESCRIPTION:Predicted high tide 11.30 ft MLLW at 1:35 AM at NOAA gauge Bo
+ ston (8443970). Water there has been running about 0.60 ft above predict
+ ions. Flood level used 11.5 ft MLLW. Check the National Weather Service 
+ water level forecast for Boston before you go: https://water.noaa.gov/ga
+ uges/bhbm3 . Map flooding with the Sea Level Rise app for Catch the King
+ : https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-BOST-20270510@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270510T012600
+DTEND;TZID=America/New_York:20270510T032600
+SUMMARY:King tide near Boston (77% chance of flooding)
+DESCRIPTION:Predicted high tide 11.18 ft MLLW at 2:26 AM at NOAA gauge Bo
+ ston (8443970). Water there has been running about 0.60 ft above predict
+ ions. Flood level used 11.5 ft MLLW. Check the National Weather Service 
+ water level forecast for Boston before you go: https://water.noaa.gov/ga
+ uges/bhbm3 . Map flooding with the Sea Level Rise app for Catch the King
+ : https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-BOST-20270511@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270511T022100
+DTEND;TZID=America/New_York:20270511T042100
+SUMMARY:King tide near Boston (52% chance of flooding)
+DESCRIPTION:Predicted high tide 10.91 ft MLLW at 3:21 AM at NOAA gauge Bo
+ ston (8443970). Water there has been running about 0.60 ft above predict
+ ions. Flood level used 11.5 ft MLLW. Check the National Weather Service 
+ water level forecast for Boston before you go: https://water.noaa.gov/ga
+ uges/bhbm3 . Map flooding with the Sea Level Rise app for Catch the King
+ : https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-BOST-20270518@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270518T214400
+DTEND;TZID=America/New_York:20270518T234400
+SUMMARY:Amplified tide near Boston (33% chance of flooding)
+DESCRIPTION:Predicted high tide 10.71 ft MLLW at 10:44 PM at NOAA gauge B
+ oston (8443970). Water there has been running about 0.60 ft above predic
+ tions. Flood level used 11.5 ft MLLW. Check the National Weather Service
+  water level forecast for Boston before you go: https://water.noaa.gov/g
+ auges/bhbm3 . Map flooding with the Sea Level Rise app for Catch the Kin
+ g: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-BOST-20270519@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270519T222800
+DTEND;TZID=America/New_York:20270520T002800
+SUMMARY:Amplified tide near Boston (33% chance of flooding)
+DESCRIPTION:Predicted high tide 10.72 ft MLLW at 11:28 PM at NOAA gauge B
+ oston (8443970). Water there has been running about 0.60 ft above predic
+ tions. Flood level used 11.5 ft MLLW. Check the National Weather Service
+  water level forecast for Boston before you go: https://water.noaa.gov/g
+ auges/bhbm3 . Map flooding with the Sea Level Rise app for Catch the Kin
+ g: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-BOST-20270603@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270603T214600
+DTEND;TZID=America/New_York:20270603T234600
+SUMMARY:King tide near Boston (70% chance of flooding)
+DESCRIPTION:Predicted high tide 11.09 ft MLLW at 10:46 PM at NOAA gauge B
+ oston (8443970). Water there has been running about 0.60 ft above predic
+ tions. Flood level used 11.5 ft MLLW. Check the National Weather Service
+  water level forecast for Boston before you go: https://water.noaa.gov/g
+ auges/bhbm3 . Map flooding with the Sea Level Rise app for Catch the Kin
+ g: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-BOST-20270604@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270604T223500
+DTEND;TZID=America/New_York:20270605T003500
+SUMMARY:King tide near Boston (92% chance of flooding)
+DESCRIPTION:Predicted high tide 11.43 ft MLLW at 11:35 PM at NOAA gauge B
+ oston (8443970). Water there has been running about 0.60 ft above predic
+ tions. Flood level used 11.5 ft MLLW. Check the National Weather Service
+  water level forecast for Boston before you go: https://water.noaa.gov/g
+ auges/bhbm3 . Map flooding with the Sea Level Rise app for Catch the Kin
+ g: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-BOST-20270606@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270605T232600
+DTEND;TZID=America/New_York:20270606T012600
+SUMMARY:King tide near Boston (96% chance of flooding)
+DESCRIPTION:Predicted high tide 11.63 ft MLLW at 12:26 AM at NOAA gauge B
+ oston (8443970). Water there has been running about 0.60 ft above predic
+ tions. Flood level used 11.5 ft MLLW. Check the National Weather Service
+  water level forecast for Boston before you go: https://water.noaa.gov/g
+ auges/bhbm3 . Map flooding with the Sea Level Rise app for Catch the Kin
+ g: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-BOST-20270607@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270607T001900
+DTEND;TZID=America/New_York:20270607T021900
+SUMMARY:King tide near Boston (96% chance of flooding)
+DESCRIPTION:Predicted high tide 11.65 ft MLLW at 1:19 AM at NOAA gauge Bo
+ ston (8443970). Water there has been running about 0.60 ft above predict
+ ions. Flood level used 11.5 ft MLLW. Check the National Weather Service 
+ water level forecast for Boston before you go: https://water.noaa.gov/ga
+ uges/bhbm3 . Map flooding with the Sea Level Rise app for Catch the King
+ : https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-BOST-20270608@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270608T011400
+DTEND;TZID=America/New_York:20270608T031400
+SUMMARY:King tide near Boston (94% chance of flooding)
+DESCRIPTION:Predicted high tide 11.51 ft MLLW at 2:14 AM at NOAA gauge Bo
+ ston (8443970). Water there has been running about 0.60 ft above predict
+ ions. Flood level used 11.5 ft MLLW. Check the National Weather Service 
+ water level forecast for Boston before you go: https://water.noaa.gov/ga
+ uges/bhbm3 . Map flooding with the Sea Level Rise app for Catch the King
+ : https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-BOST-20270609@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270609T021000
+DTEND;TZID=America/New_York:20270609T041000
+SUMMARY:King tide near Boston (79% chance of flooding)
+DESCRIPTION:Predicted high tide 11.20 ft MLLW at 3:10 AM at NOAA gauge Bo
+ ston (8443970). Water there has been running about 0.60 ft above predict
+ ions. Flood level used 11.5 ft MLLW. Check the National Weather Service 
+ water level forecast for Boston before you go: https://water.noaa.gov/ga
+ uges/bhbm3 . Map flooding with the Sea Level Rise app for Catch the King
+ : https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-BOST-20270610@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270610T030900
+DTEND;TZID=America/New_York:20270610T050900
+SUMMARY:Amplified tide near Boston (36% chance of flooding)
+DESCRIPTION:Predicted high tide 10.75 ft MLLW at 4:09 AM at NOAA gauge Bo
+ ston (8443970). Water there has been running about 0.60 ft above predict
+ ions. Flood level used 11.5 ft MLLW. Check the National Weather Service 
+ water level forecast for Boston before you go: https://water.noaa.gov/ga
+ uges/bhbm3 . Map flooding with the Sea Level Rise app for Catch the King
+ : https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-BOST-20270701@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270701T202700
+DTEND;TZID=America/New_York:20270701T222700
+SUMMARY:Amplified tide near Boston (40% chance of flooding)
+DESCRIPTION:Predicted high tide 10.79 ft MLLW at 9:27 PM at NOAA gauge Bo
+ ston (8443970). Water there has been running about 0.60 ft above predict
+ ions. Flood level used 11.5 ft MLLW. Check the National Weather Service 
+ water level forecast for Boston before you go: https://water.noaa.gov/ga
+ uges/bhbm3 . Map flooding with the Sea Level Rise app for Catch the King
+ : https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-BOST-20270702@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270702T212100
+DTEND;TZID=America/New_York:20270702T232100
+SUMMARY:King tide near Boston (82% chance of flooding)
+DESCRIPTION:Predicted high tide 11.24 ft MLLW at 10:21 PM at NOAA gauge B
+ oston (8443970). Water there has been running about 0.60 ft above predic
+ tions. Flood level used 11.5 ft MLLW. Check the National Weather Service
+  water level forecast for Boston before you go: https://water.noaa.gov/g
+ auges/bhbm3 . Map flooding with the Sea Level Rise app for Catch the Kin
+ g: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-BOST-20270703@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270703T221400
+DTEND;TZID=America/New_York:20270704T001400
+SUMMARY:King tide near Boston (96% chance of flooding)
+DESCRIPTION:Predicted high tide 11.61 ft MLLW at 11:14 PM at NOAA gauge B
+ oston (8443970). Water there has been running about 0.60 ft above predic
+ tions. Flood level used 11.5 ft MLLW. Check the National Weather Service
+  water level forecast for Boston before you go: https://water.noaa.gov/g
+ auges/bhbm3 . Map flooding with the Sea Level Rise app for Catch the Kin
+ g: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-BOST-20270705@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270704T230900
+DTEND;TZID=America/New_York:20270705T010900
+SUMMARY:King tide near Boston (98% chance of flooding)
+DESCRIPTION:Predicted high tide 11.81 ft MLLW at 12:09 AM at NOAA gauge B
+ oston (8443970). Water there has been running about 0.60 ft above predic
+ tions. Flood level used 11.5 ft MLLW. Check the National Weather Service
+  water level forecast for Boston before you go: https://water.noaa.gov/g
+ auges/bhbm3 . Map flooding with the Sea Level Rise app for Catch the Kin
+ g: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-BOST-20270706@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270706T000500
+DTEND;TZID=America/New_York:20270706T020500
+SUMMARY:King tide near Boston (98% chance of flooding)
+DESCRIPTION:Predicted high tide 11.84 ft MLLW at 1:05 AM at NOAA gauge Bo
+ ston (8443970). Water there has been running about 0.60 ft above predict
+ ions. Flood level used 11.5 ft MLLW. Check the National Weather Service 
+ water level forecast for Boston before you go: https://water.noaa.gov/ga
+ uges/bhbm3 . Map flooding with the Sea Level Rise app for Catch the King
+ : https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-BOST-20270707@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270707T010000
+DTEND;TZID=America/New_York:20270707T030000
+SUMMARY:King tide near Boston (97% chance of flooding)
+DESCRIPTION:Predicted high tide 11.66 ft MLLW at 2:00 AM at NOAA gauge Bo
+ ston (8443970). Water there has been running about 0.60 ft above predict
+ ions. Flood level used 11.5 ft MLLW. Check the National Weather Service 
+ water level forecast for Boston before you go: https://water.noaa.gov/ga
+ uges/bhbm3 . Map flooding with the Sea Level Rise app for Catch the King
+ : https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-BOST-20270708@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270708T015600
+DTEND;TZID=America/New_York:20270708T035600
+SUMMARY:King tide near Boston (85% chance of flooding)
+DESCRIPTION:Predicted high tide 11.29 ft MLLW at 2:56 AM at NOAA gauge Bo
+ ston (8443970). Water there has been running about 0.60 ft above predict
+ ions. Flood level used 11.5 ft MLLW. Check the National Weather Service 
+ water level forecast for Boston before you go: https://water.noaa.gov/ga
+ uges/bhbm3 . Map flooding with the Sea Level Rise app for Catch the King
+ : https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-BOST-20270709@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270709T025300
+DTEND;TZID=America/New_York:20270709T045300
+SUMMARY:Amplified tide near Boston (37% chance of flooding)
+DESCRIPTION:Predicted high tide 10.77 ft MLLW at 3:53 AM at NOAA gauge Bo
+ ston (8443970). Water there has been running about 0.60 ft above predict
+ ions. Flood level used 11.5 ft MLLW. Check the National Weather Service 
+ water level forecast for Boston before you go: https://water.noaa.gov/ga
+ uges/bhbm3 . Map flooding with the Sea Level Rise app for Catch the King
+ : https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-BOST-20270730@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270730T200300
+DTEND;TZID=America/New_York:20270730T220300
+SUMMARY:Amplified tide near Boston (39% chance of flooding)
+DESCRIPTION:Predicted high tide 10.78 ft MLLW at 9:03 PM at NOAA gauge Bo
+ ston (8443970). Water there has been running about 0.60 ft above predict
+ ions. Flood level used 11.5 ft MLLW. Check the National Weather Service 
+ water level forecast for Boston before you go: https://water.noaa.gov/ga
+ uges/bhbm3 . Map flooding with the Sea Level Rise app for Catch the King
+ : https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-BOST-20270731@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270731T210200
+DTEND;TZID=America/New_York:20270731T230200
+SUMMARY:King tide near Boston (81% chance of flooding)
+DESCRIPTION:Predicted high tide 11.23 ft MLLW at 10:02 PM at NOAA gauge B
+ oston (8443970). Water there has been running about 0.60 ft above predic
+ tions. Flood level used 11.5 ft MLLW. Check the National Weather Service
+  water level forecast for Boston before you go: https://water.noaa.gov/g
+ auges/bhbm3 . Map flooding with the Sea Level Rise app for Catch the Kin
+ g: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-BOST-20270801@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270801T215900
+DTEND;TZID=America/New_York:20270801T235900
+SUMMARY:King tide near Boston (96% chance of flooding)
+DESCRIPTION:Predicted high tide 11.60 ft MLLW at 10:59 PM at NOAA gauge B
+ oston (8443970). Water there has been running about 0.60 ft above predic
+ tions. Flood level used 11.5 ft MLLW. Check the National Weather Service
+  water level forecast for Boston before you go: https://water.noaa.gov/g
+ auges/bhbm3 . Map flooding with the Sea Level Rise app for Catch the Kin
+ g: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-BOST-20270802@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270802T225400
+DTEND;TZID=America/New_York:20270803T005400
+SUMMARY:King tide near Boston (98% chance of flooding)
+DESCRIPTION:Predicted high tide 11.81 ft MLLW at 11:54 PM at NOAA gauge B
+ oston (8443970). Water there has been running about 0.60 ft above predic
+ tions. Flood level used 11.5 ft MLLW. Check the National Weather Service
+  water level forecast for Boston before you go: https://water.noaa.gov/g
+ auges/bhbm3 . Map flooding with the Sea Level Rise app for Catch the Kin
+ g: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-BOST-20270804@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270803T234900
+DTEND;TZID=America/New_York:20270804T014900
+SUMMARY:King tide near Boston (98% chance of flooding)
+DESCRIPTION:Predicted high tide 11.80 ft MLLW at 12:49 AM at NOAA gauge B
+ oston (8443970). Water there has been running about 0.60 ft above predic
+ tions. Flood level used 11.5 ft MLLW. Check the National Weather Service
+  water level forecast for Boston before you go: https://water.noaa.gov/g
+ auges/bhbm3 . Map flooding with the Sea Level Rise app for Catch the Kin
+ g: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-BOST-20270805@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270805T004400
+DTEND;TZID=America/New_York:20270805T024400
+SUMMARY:King tide near Boston (95% chance of flooding)
+DESCRIPTION:Predicted high tide 11.58 ft MLLW at 1:44 AM at NOAA gauge Bo
+ ston (8443970). Water there has been running about 0.60 ft above predict
+ ions. Flood level used 11.5 ft MLLW. Check the National Weather Service 
+ water level forecast for Boston before you go: https://water.noaa.gov/ga
+ uges/bhbm3 . Map flooding with the Sea Level Rise app for Catch the King
+ : https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-BOST-20270806@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270806T140700
+DTEND;TZID=America/New_York:20270806T160700
+SUMMARY:King tide near Boston (75% chance of flooding)
+DESCRIPTION:Predicted high tide 11.02 ft MLLW at 3:07 PM at NOAA gauge Bo
+ ston (8443970). Water there has been running about 0.60 ft above predict
+ ions. Flood level used 11.5 ft MLLW. Check the National Weather Service 
+ water level forecast for Boston before you go: https://water.noaa.gov/ga
+ uges/bhbm3 . Map flooding with the Sea Level Rise app for Catch the King
+ : https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-BOST-20270807@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270807T145900
+DTEND;TZID=America/New_York:20270807T165900
+SUMMARY:Amplified tide near Boston (42% chance of flooding)
+DESCRIPTION:Predicted high tide 10.81 ft MLLW at 3:59 PM at NOAA gauge Bo
+ ston (8443970). Water there has been running about 0.60 ft above predict
+ ions. Flood level used 11.5 ft MLLW. Check the National Weather Service 
+ water level forecast for Boston before you go: https://water.noaa.gov/ga
+ uges/bhbm3 . Map flooding with the Sea Level Rise app for Catch the King
+ : https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-BOST-20270828@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270828T194500
+DTEND;TZID=America/New_York:20270828T214500
+SUMMARY:Amplified tide near Boston (27% chance of flooding)
+DESCRIPTION:Predicted high tide 10.66 ft MLLW at 8:45 PM at NOAA gauge Bo
+ ston (8443970). Water there has been running about 0.60 ft above predict
+ ions. Flood level used 11.5 ft MLLW. Check the National Weather Service 
+ water level forecast for Boston before you go: https://water.noaa.gov/ga
+ uges/bhbm3 . Map flooding with the Sea Level Rise app for Catch the King
+ : https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-BOST-20270829@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270829T204700
+DTEND;TZID=America/New_York:20270829T224700
+SUMMARY:King tide near Boston (68% chance of flooding)
+DESCRIPTION:Predicted high tide 11.07 ft MLLW at 9:47 PM at NOAA gauge Bo
+ ston (8443970). Water there has been running about 0.60 ft above predict
+ ions. Flood level used 11.5 ft MLLW. Check the National Weather Service 
+ water level forecast for Boston before you go: https://water.noaa.gov/ga
+ uges/bhbm3 . Map flooding with the Sea Level Rise app for Catch the King
+ : https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-BOST-20270830@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270830T214500
+DTEND;TZID=America/New_York:20270830T234500
+SUMMARY:King tide near Boston (91% chance of flooding)
+DESCRIPTION:Predicted high tide 11.41 ft MLLW at 10:45 PM at NOAA gauge B
+ oston (8443970). Water there has been running about 0.60 ft above predic
+ tions. Flood level used 11.5 ft MLLW. Check the National Weather Service
+  water level forecast for Boston before you go: https://water.noaa.gov/g
+ auges/bhbm3 . Map flooding with the Sea Level Rise app for Catch the Kin
+ g: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-BOST-20270831@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270831T223900
+DTEND;TZID=America/New_York:20270901T003900
+SUMMARY:King tide near Boston (95% chance of flooding)
+DESCRIPTION:Predicted high tide 11.57 ft MLLW at 11:39 PM at NOAA gauge B
+ oston (8443970). Water there has been running about 0.60 ft above predic
+ tions. Flood level used 11.5 ft MLLW. Check the National Weather Service
+  water level forecast for Boston before you go: https://water.noaa.gov/g
+ auges/bhbm3 . Map flooding with the Sea Level Rise app for Catch the Kin
+ g: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-BOST-20270901@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270901T111000
+DTEND;TZID=America/New_York:20270901T131000
+SUMMARY:King tide near Boston (66% chance of flooding)
+DESCRIPTION:Predicted high tide 11.04 ft MLLW at 12:10 PM at NOAA gauge B
+ oston (8443970). Water there has been running about 0.60 ft above predic
+ tions. Flood level used 11.5 ft MLLW. Check the National Weather Service
+  water level forecast for Boston before you go: https://water.noaa.gov/g
+ auges/bhbm3 . Map flooding with the Sea Level Rise app for Catch the Kin
+ g: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-BOST-20270902@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270901T233300
+DTEND;TZID=America/New_York:20270902T013300
+SUMMARY:King tide near Boston (94% chance of flooding)
+DESCRIPTION:Predicted high tide 11.51 ft MLLW at 12:33 AM at NOAA gauge B
+ oston (8443970). Water there has been running about 0.60 ft above predic
+ tions. Flood level used 11.5 ft MLLW. Check the National Weather Service
+  water level forecast for Boston before you go: https://water.noaa.gov/g
+ auges/bhbm3 . Map flooding with the Sea Level Rise app for Catch the Kin
+ g: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-BOST-20270903@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270903T124900
+DTEND;TZID=America/New_York:20270903T144900
+SUMMARY:King tide near Boston (87% chance of flooding)
+DESCRIPTION:Predicted high tide 11.33 ft MLLW at 1:49 PM at NOAA gauge Bo
+ ston (8443970). Water there has been running about 0.60 ft above predict
+ ions. Flood level used 11.5 ft MLLW. Check the National Weather Service 
+ water level forecast for Boston before you go: https://water.noaa.gov/ga
+ uges/bhbm3 . Map flooding with the Sea Level Rise app for Catch the King
+ : https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-BOST-20270904@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270904T133700
+DTEND;TZID=America/New_York:20270904T153700
+SUMMARY:King tide near Boston (75% chance of flooding)
+DESCRIPTION:Predicted high tide 11.14 ft MLLW at 2:37 PM at NOAA gauge Bo
+ ston (8443970). Water there has been running about 0.60 ft above predict
+ ions. Flood level used 11.5 ft MLLW. Check the National Weather Service 
+ water level forecast for Boston before you go: https://water.noaa.gov/ga
+ uges/bhbm3 . Map flooding with the Sea Level Rise app for Catch the King
+ : https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-BOST-20270905@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270905T142600
+DTEND;TZID=America/New_York:20270905T162600
+SUMMARY:Amplified tide near Boston (37% chance of flooding)
+DESCRIPTION:Predicted high tide 10.76 ft MLLW at 3:26 PM at NOAA gauge Bo
+ ston (8443970). Water there has been running about 0.60 ft above predict
+ ions. Flood level used 11.5 ft MLLW. Check the National Weather Service 
+ water level forecast for Boston before you go: https://water.noaa.gov/ga
+ uges/bhbm3 . Map flooding with the Sea Level Rise app for Catch the King
+ : https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-BOST-20270927@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270927T203400
+DTEND;TZID=America/New_York:20270927T223400
+SUMMARY:Amplified tide near Boston (35% chance of flooding)
+DESCRIPTION:Predicted high tide 10.74 ft MLLW at 9:34 PM at NOAA gauge Bo
+ ston (8443970). Water there has been running about 0.60 ft above predict
+ ions. Flood level used 11.5 ft MLLW. Check the National Weather Service 
+ water level forecast for Boston before you go: https://water.noaa.gov/ga
+ uges/bhbm3 . Map flooding with the Sea Level Rise app for Catch the King
+ : https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-BOST-20270928@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270928T213100
+DTEND;TZID=America/New_York:20270928T233100
+SUMMARY:King tide near Boston (61% chance of flooding)
+DESCRIPTION:Predicted high tide 10.99 ft MLLW at 10:31 PM at NOAA gauge B
+ oston (8443970). Water there has been running about 0.60 ft above predic
+ tions. Flood level used 11.5 ft MLLW. Check the National Weather Service
+  water level forecast for Boston before you go: https://water.noaa.gov/g
+ auges/bhbm3 . Map flooding with the Sea Level Rise app for Catch the Kin
+ g: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-BOST-20270929@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270929T095800
+DTEND;TZID=America/New_York:20270929T115800
+SUMMARY:King tide near Boston (69% chance of flooding)
+DESCRIPTION:Predicted high tide 10.99 ft MLLW at 10:58 AM at NOAA gauge B
+ oston (8443970). Water there has been running about 0.60 ft above predic
+ tions. Flood level used 11.5 ft MLLW. Check the National Weather Service
+  water level forecast for Boston before you go: https://water.noaa.gov/g
+ auges/bhbm3 . Map flooding with the Sea Level Rise app for Catch the Kin
+ g: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-BOST-20270930@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270930T104600
+DTEND;TZID=America/New_York:20270930T124600
+SUMMARY:King tide near Boston (88% chance of flooding)
+DESCRIPTION:Predicted high tide 11.34 ft MLLW at 11:46 AM at NOAA gauge B
+ oston (8443970). Water there has been running about 0.60 ft above predic
+ tions. Flood level used 11.5 ft MLLW. Check the National Weather Service
+  water level forecast for Boston before you go: https://water.noaa.gov/g
+ auges/bhbm3 . Map flooding with the Sea Level Rise app for Catch the Kin
+ g: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-BOST-20271001@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271001T113300
+DTEND;TZID=America/New_York:20271001T133300
+SUMMARY:King tide near Boston (93% chance of flooding)
+DESCRIPTION:Predicted high tide 11.46 ft MLLW at 12:33 PM at NOAA gauge B
+ oston (8443970). Water there has been running about 0.60 ft above predic
+ tions. Flood level used 11.5 ft MLLW. Check the National Weather Service
+  water level forecast for Boston before you go: https://water.noaa.gov/g
+ auges/bhbm3 . Map flooding with the Sea Level Rise app for Catch the Kin
+ g: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-BOST-20271002@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271002T122000
+DTEND;TZID=America/New_York:20271002T142000
+SUMMARY:King tide near Boston (88% chance of flooding)
+DESCRIPTION:Predicted high tide 11.34 ft MLLW at 1:20 PM at NOAA gauge Bo
+ ston (8443970). Water there has been running about 0.60 ft above predict
+ ions. Flood level used 11.5 ft MLLW. Check the National Weather Service 
+ water level forecast for Boston before you go: https://water.noaa.gov/ga
+ uges/bhbm3 . Map flooding with the Sea Level Rise app for Catch the King
+ : https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-BOST-20271003@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271003T130700
+DTEND;TZID=America/New_York:20271003T150700
+SUMMARY:King tide near Boston (65% chance of flooding)
+DESCRIPTION:Predicted high tide 11.03 ft MLLW at 2:07 PM at NOAA gauge Bo
+ ston (8443970). Water there has been running about 0.60 ft above predict
+ ions. Flood level used 11.5 ft MLLW. Check the National Weather Service 
+ water level forecast for Boston before you go: https://water.noaa.gov/ga
+ uges/bhbm3 . Map flooding with the Sea Level Rise app for Catch the King
+ : https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-BOST-20271018@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271018T123200
+DTEND;TZID=America/New_York:20271018T143200
+SUMMARY:Amplified tide near Boston (27% chance of flooding)
+DESCRIPTION:Predicted high tide 10.66 ft MLLW at 1:32 PM at NOAA gauge Bo
+ ston (8443970). Water there has been running about 0.60 ft above predict
+ ions. Flood level used 11.5 ft MLLW. Check the National Weather Service 
+ water level forecast for Boston before you go: https://water.noaa.gov/ga
+ uges/bhbm3 . Map flooding with the Sea Level Rise app for Catch the King
+ : https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-BOST-20271027@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271027T084800
+DTEND;TZID=America/New_York:20271027T104800
+SUMMARY:Amplified tide near Boston (33% chance of flooding)
+DESCRIPTION:Predicted high tide 10.72 ft MLLW at 9:48 AM at NOAA gauge Bo
+ ston (8443970). Water there has been running about 0.60 ft above predict
+ ions. Flood level used 11.5 ft MLLW. Check the National Weather Service 
+ water level forecast for Boston before you go: https://water.noaa.gov/ga
+ uges/bhbm3 . Map flooding with the Sea Level Rise app for Catch the King
+ : https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-BOST-20271028@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271028T093700
+DTEND;TZID=America/New_York:20271028T113700
+SUMMARY:King tide near Boston (72% chance of flooding)
+DESCRIPTION:Predicted high tide 11.11 ft MLLW at 10:37 AM at NOAA gauge B
+ oston (8443970). Water there has been running about 0.60 ft above predic
+ tions. Flood level used 11.5 ft MLLW. Check the National Weather Service
+  water level forecast for Boston before you go: https://water.noaa.gov/g
+ auges/bhbm3 . Map flooding with the Sea Level Rise app for Catch the Kin
+ g: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-BOST-20271029@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271029T102400
+DTEND;TZID=America/New_York:20271029T122400
+SUMMARY:King tide near Boston (86% chance of flooding)
+DESCRIPTION:Predicted high tide 11.30 ft MLLW at 11:24 AM at NOAA gauge B
+ oston (8443970). Water there has been running about 0.60 ft above predic
+ tions. Flood level used 11.5 ft MLLW. Check the National Weather Service
+  water level forecast for Boston before you go: https://water.noaa.gov/g
+ auges/bhbm3 . Map flooding with the Sea Level Rise app for Catch the Kin
+ g: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-BOST-20271030@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271030T110900
+DTEND;TZID=America/New_York:20271030T130900
+SUMMARY:King tide near Boston (84% chance of flooding)
+DESCRIPTION:Predicted high tide 11.28 ft MLLW at 12:09 PM at NOAA gauge B
+ oston (8443970). Water there has been running about 0.60 ft above predic
+ tions. Flood level used 11.5 ft MLLW. Check the National Weather Service
+  water level forecast for Boston before you go: https://water.noaa.gov/g
+ auges/bhbm3 . Map flooding with the Sea Level Rise app for Catch the Kin
+ g: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-BOST-20271031@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271031T115400
+DTEND;TZID=America/New_York:20271031T135400
+SUMMARY:King tide near Boston (70% chance of flooding)
+DESCRIPTION:Predicted high tide 11.09 ft MLLW at 12:54 PM at NOAA gauge B
+ oston (8443970). Water there has been running about 0.60 ft above predic
+ tions. Flood level used 11.5 ft MLLW. Check the National Weather Service
+  water level forecast for Boston before you go: https://water.noaa.gov/g
+ auges/bhbm3 . Map flooding with the Sea Level Rise app for Catch the Kin
+ g: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-BOST-20271101@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271101T123900
+DTEND;TZID=America/New_York:20271101T143900
+SUMMARY:Amplified tide near Boston (37% chance of flooding)
+DESCRIPTION:Predicted high tide 10.76 ft MLLW at 1:39 PM at NOAA gauge Bo
+ ston (8443970). Water there has been running about 0.60 ft above predict
+ ions. Flood level used 11.5 ft MLLW. Check the National Weather Service 
+ water level forecast for Boston before you go: https://water.noaa.gov/ga
+ uges/bhbm3 . Map flooding with the Sea Level Rise app for Catch the King
+ : https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-BOST-20271114@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271114T094100
+DTEND;TZID=America/New_York:20271114T114100
+SUMMARY:Amplified tide near Boston (40% chance of flooding)
+DESCRIPTION:Predicted high tide 10.79 ft MLLW at 10:41 AM at NOAA gauge B
+ oston (8443970). Water there has been running about 0.60 ft above predic
+ tions. Flood level used 11.5 ft MLLW. Check the National Weather Service
+  water level forecast for Boston before you go: https://water.noaa.gov/g
+ auges/bhbm3 . Map flooding with the Sea Level Rise app for Catch the Kin
+ g: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-BOST-20271115@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271115T102400
+DTEND;TZID=America/New_York:20271115T122400
+SUMMARY:King tide near Boston (60% chance of flooding)
+DESCRIPTION:Predicted high tide 10.98 ft MLLW at 11:24 AM at NOAA gauge B
+ oston (8443970). Water there has been running about 0.60 ft above predic
+ tions. Flood level used 11.5 ft MLLW. Check the National Weather Service
+  water level forecast for Boston before you go: https://water.noaa.gov/g
+ auges/bhbm3 . Map flooding with the Sea Level Rise app for Catch the Kin
+ g: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-BOST-20271116@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271116T111000
+DTEND;TZID=America/New_York:20271116T131000
+SUMMARY:King tide near Boston (67% chance of flooding)
+DESCRIPTION:Predicted high tide 11.06 ft MLLW at 12:10 PM at NOAA gauge B
+ oston (8443970). Water there has been running about 0.60 ft above predic
+ tions. Flood level used 11.5 ft MLLW. Check the National Weather Service
+  water level forecast for Boston before you go: https://water.noaa.gov/g
+ auges/bhbm3 . Map flooding with the Sea Level Rise app for Catch the Kin
+ g: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-BOST-20271117@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271117T115900
+DTEND;TZID=America/New_York:20271117T135900
+SUMMARY:King tide near Boston (62% chance of flooding)
+DESCRIPTION:Predicted high tide 11.00 ft MLLW at 12:59 PM at NOAA gauge B
+ oston (8443970). Water there has been running about 0.60 ft above predic
+ tions. Flood level used 11.5 ft MLLW. Check the National Weather Service
+  water level forecast for Boston before you go: https://water.noaa.gov/g
+ auges/bhbm3 . Map flooding with the Sea Level Rise app for Catch the Kin
+ g: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-BOST-20271118@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271118T125100
+DTEND;TZID=America/New_York:20271118T145100
+SUMMARY:Amplified tide near Boston (42% chance of flooding)
+DESCRIPTION:Predicted high tide 10.81 ft MLLW at 1:51 PM at NOAA gauge Bo
+ ston (8443970). Water there has been running about 0.60 ft above predict
+ ions. Flood level used 11.5 ft MLLW. Check the National Weather Service 
+ water level forecast for Boston before you go: https://water.noaa.gov/ga
+ uges/bhbm3 . Map flooding with the Sea Level Rise app for Catch the King
+ : https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-BOST-20271126@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271126T081800
+DTEND;TZID=America/New_York:20271126T101800
+SUMMARY:Amplified tide near Boston (44% chance of flooding)
+DESCRIPTION:Predicted high tide 10.84 ft MLLW at 9:18 AM at NOAA gauge Bo
+ ston (8443970). Water there has been running about 0.60 ft above predict
+ ions. Flood level used 11.5 ft MLLW. Check the National Weather Service 
+ water level forecast for Boston before you go: https://water.noaa.gov/ga
+ uges/bhbm3 . Map flooding with the Sea Level Rise app for Catch the King
+ : https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-BOST-20271127@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271127T090400
+DTEND;TZID=America/New_York:20271127T110400
+SUMMARY:King tide near Boston (51% chance of flooding)
+DESCRIPTION:Predicted high tide 10.91 ft MLLW at 10:04 AM at NOAA gauge B
+ oston (8443970). Water there has been running about 0.60 ft above predic
+ tions. Flood level used 11.5 ft MLLW. Check the National Weather Service
+  water level forecast for Boston before you go: https://water.noaa.gov/g
+ auges/bhbm3 . Map flooding with the Sea Level Rise app for Catch the Kin
+ g: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-BOST-20271128@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271128T094900
+DTEND;TZID=America/New_York:20271128T114900
+SUMMARY:Amplified tide near Boston (45% chance of flooding)
+DESCRIPTION:Predicted high tide 10.84 ft MLLW at 10:49 AM at NOAA gauge B
+ oston (8443970). Water there has been running about 0.60 ft above predic
+ tions. Flood level used 11.5 ft MLLW. Check the National Weather Service
+  water level forecast for Boston before you go: https://water.noaa.gov/g
+ auges/bhbm3 . Map flooding with the Sea Level Rise app for Catch the Kin
+ g: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-BOST-20271129@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271129T103300
+DTEND;TZID=America/New_York:20271129T123300
+SUMMARY:Amplified tide near Boston (29% chance of flooding)
+DESCRIPTION:Predicted high tide 10.68 ft MLLW at 11:33 AM at NOAA gauge B
+ oston (8443970). Water there has been running about 0.60 ft above predic
+ tions. Flood level used 11.5 ft MLLW. Check the National Weather Service
+  water level forecast for Boston before you go: https://water.noaa.gov/g
+ auges/bhbm3 . Map flooding with the Sea Level Rise app for Catch the Kin
+ g: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-BOST-20271213@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271213T091500
+DTEND;TZID=America/New_York:20271213T111500
+SUMMARY:King tide near Boston (59% chance of flooding)
+DESCRIPTION:Predicted high tide 10.97 ft MLLW at 10:15 AM at NOAA gauge B
+ oston (8443970). Water there has been running about 0.60 ft above predic
+ tions. Flood level used 11.5 ft MLLW. Check the National Weather Service
+  water level forecast for Boston before you go: https://water.noaa.gov/g
+ auges/bhbm3 . Map flooding with the Sea Level Rise app for Catch the Kin
+ g: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-BOST-20271214@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271214T100200
+DTEND;TZID=America/New_York:20271214T120200
+SUMMARY:King tide near Boston (82% chance of flooding)
+DESCRIPTION:Predicted high tide 11.24 ft MLLW at 11:02 AM at NOAA gauge B
+ oston (8443970). Water there has been running about 0.60 ft above predic
+ tions. Flood level used 11.5 ft MLLW. Check the National Weather Service
+  water level forecast for Boston before you go: https://water.noaa.gov/g
+ auges/bhbm3 . Map flooding with the Sea Level Rise app for Catch the Kin
+ g: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-BOST-20271215@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271215T105300
+DTEND;TZID=America/New_York:20271215T125300
+SUMMARY:King tide near Boston (89% chance of flooding)
+DESCRIPTION:Predicted high tide 11.36 ft MLLW at 11:53 AM at NOAA gauge B
+ oston (8443970). Water there has been running about 0.60 ft above predic
+ tions. Flood level used 11.5 ft MLLW. Check the National Weather Service
+  water level forecast for Boston before you go: https://water.noaa.gov/g
+ auges/bhbm3 . Map flooding with the Sea Level Rise app for Catch the Kin
+ g: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-BOST-20271216@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271216T114500
+DTEND;TZID=America/New_York:20271216T134500
+SUMMARY:King tide near Boston (86% chance of flooding)
+DESCRIPTION:Predicted high tide 11.31 ft MLLW at 12:45 PM at NOAA gauge B
+ oston (8443970). Water there has been running about 0.60 ft above predic
+ tions. Flood level used 11.5 ft MLLW. Check the National Weather Service
+  water level forecast for Boston before you go: https://water.noaa.gov/g
+ auges/bhbm3 . Map flooding with the Sea Level Rise app for Catch the Kin
+ g: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-BOST-20271217@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271217T123800
+DTEND;TZID=America/New_York:20271217T143800
+SUMMARY:King tide near Boston (69% chance of flooding)
+DESCRIPTION:Predicted high tide 11.08 ft MLLW at 1:38 PM at NOAA gauge Bo
+ ston (8443970). Water there has been running about 0.60 ft above predict
+ ions. Flood level used 11.5 ft MLLW. Check the National Weather Service 
+ water level forecast for Boston before you go: https://water.noaa.gov/ga
+ uges/bhbm3 . Map flooding with the Sea Level Rise app for Catch the King
+ : https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-BOST-20271218@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271218T133400
+DTEND;TZID=America/New_York:20271218T153400
+SUMMARY:Amplified tide near Boston (29% chance of flooding)
+DESCRIPTION:Predicted high tide 10.68 ft MLLW at 2:34 PM at NOAA gauge Bo
+ ston (8443970). Water there has been running about 0.60 ft above predict
+ ions. Flood level used 11.5 ft MLLW. Check the National Weather Service 
+ water level forecast for Boston before you go: https://water.noaa.gov/ga
+ uges/bhbm3 . Map flooding with the Sea Level Rise app for Catch the King
+ : https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

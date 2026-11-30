@@ -1,0 +1,1314 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//VIMS CCRM//Massachusetts Tidal Flooding Calendar 2027//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:2027 high tides (MA) - Rockport
+X-WR-TIMEZONE:America/New_York
+REFRESH-INTERVAL;VALUE=DURATION:P7D
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:ctk2027-ma-ROCK-20270120@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270120T073600
+DTEND;TZID=America/New_York:20270120T093600
+SUMMARY:Amplified tide near Rockport (43% chance of flooding)
+DESCRIPTION:Predicted high tide 10.10 ft MLLW at 8:36 AM at NOAA tide sta
+ tion Rockport (8441551). Predicted only: no water level sensor here\, so
+  the chance comes from the NOAA gauge at Boston. Check the National Weat
+ her Service water level forecast for Boston before you go: https://water
+ .noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise app for Ca
+ tch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-ROCK-20270121@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270121T083400
+DTEND;TZID=America/New_York:20270121T103400
+SUMMARY:King tide near Rockport (84% chance of flooding)
+DESCRIPTION:Predicted high tide 10.53 ft MLLW at 9:34 AM at NOAA tide sta
+ tion Rockport (8441551). Predicted only: no water level sensor here\, so
+  the chance comes from the NOAA gauge at Boston. Check the National Weat
+ her Service water level forecast for Boston before you go: https://water
+ .noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise app for Ca
+ tch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-ROCK-20270122@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270122T093000
+DTEND;TZID=America/New_York:20270122T113000
+SUMMARY:King tide near Rockport (96% chance of flooding)
+DESCRIPTION:Predicted high tide 10.85 ft MLLW at 10:30 AM at NOAA tide st
+ ation Rockport (8441551). Predicted only: no water level sensor here\, s
+ o the chance comes from the NOAA gauge at Boston. Check the National Wea
+ ther Service water level forecast for Boston before you go: https://wate
+ r.noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise app for C
+ atch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-ROCK-20270123@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270123T102400
+DTEND;TZID=America/New_York:20270123T122400
+SUMMARY:King tide near Rockport (97% chance of flooding)
+DESCRIPTION:Predicted high tide 10.98 ft MLLW at 11:24 AM at NOAA tide st
+ ation Rockport (8441551). Predicted only: no water level sensor here\, s
+ o the chance comes from the NOAA gauge at Boston. Check the National Wea
+ ther Service water level forecast for Boston before you go: https://wate
+ r.noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise app for C
+ atch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-ROCK-20270124@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270124T111600
+DTEND;TZID=America/New_York:20270124T131600
+SUMMARY:King tide near Rockport (96% chance of flooding)
+DESCRIPTION:Predicted high tide 10.88 ft MLLW at 12:16 PM at NOAA tide st
+ ation Rockport (8441551). Predicted only: no water level sensor here\, s
+ o the chance comes from the NOAA gauge at Boston. Check the National Wea
+ ther Service water level forecast for Boston before you go: https://wate
+ r.noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise app for C
+ atch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-ROCK-20270125@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270125T120800
+DTEND;TZID=America/New_York:20270125T140800
+SUMMARY:King tide near Rockport (85% chance of flooding)
+DESCRIPTION:Predicted high tide 10.55 ft MLLW at 1:08 PM at NOAA tide sta
+ tion Rockport (8441551). Predicted only: no water level sensor here\, so
+  the chance comes from the NOAA gauge at Boston. Check the National Weat
+ her Service water level forecast for Boston before you go: https://water
+ .noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise app for Ca
+ tch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-ROCK-20270126@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270126T130000
+DTEND;TZID=America/New_York:20270126T150000
+SUMMARY:Amplified tide near Rockport (34% chance of flooding)
+DESCRIPTION:Predicted high tide 10.03 ft MLLW at 2:00 PM at NOAA tide sta
+ tion Rockport (8441551). Predicted only: no water level sensor here\, so
+  the chance comes from the NOAA gauge at Boston. Check the National Weat
+ her Service water level forecast for Boston before you go: https://water
+ .noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise app for Ca
+ tch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-ROCK-20270218@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270218T072300
+DTEND;TZID=America/New_York:20270218T092300
+SUMMARY:Amplified tide near Rockport (28% chance of flooding)
+DESCRIPTION:Predicted high tide 9.96 ft MLLW at 8:23 AM at NOAA tide stat
+ ion Rockport (8441551). Predicted only: no water level sensor here\, so 
+ the chance comes from the NOAA gauge at Boston. Check the National Weath
+ er Service water level forecast for Boston before you go: https://water.
+ noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise app for Cat
+ ch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-ROCK-20270219@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270219T082300
+DTEND;TZID=America/New_York:20270219T102300
+SUMMARY:King tide near Rockport (68% chance of flooding)
+DESCRIPTION:Predicted high tide 10.32 ft MLLW at 9:23 AM at NOAA tide sta
+ tion Rockport (8441551). Predicted only: no water level sensor here\, so
+  the chance comes from the NOAA gauge at Boston. Check the National Weat
+ her Service water level forecast for Boston before you go: https://water
+ .noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise app for Ca
+ tch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-ROCK-20270220@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270220T091900
+DTEND;TZID=America/New_York:20270220T111900
+SUMMARY:King tide near Rockport (86% chance of flooding)
+DESCRIPTION:Predicted high tide 10.57 ft MLLW at 10:19 AM at NOAA tide st
+ ation Rockport (8441551). Predicted only: no water level sensor here\, s
+ o the chance comes from the NOAA gauge at Boston. Check the National Wea
+ ther Service water level forecast for Boston before you go: https://wate
+ r.noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise app for C
+ atch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-ROCK-20270221@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270221T101100
+DTEND;TZID=America/New_York:20270221T121100
+SUMMARY:King tide near Rockport (90% chance of flooding)
+DESCRIPTION:Predicted high tide 10.63 ft MLLW at 11:11 AM at NOAA tide st
+ ation Rockport (8441551). Predicted only: no water level sensor here\, s
+ o the chance comes from the NOAA gauge at Boston. Check the National Wea
+ ther Service water level forecast for Boston before you go: https://wate
+ r.noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise app for C
+ atch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-ROCK-20270222@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270222T110100
+DTEND;TZID=America/New_York:20270222T130100
+SUMMARY:King tide near Rockport (82% chance of flooding)
+DESCRIPTION:Predicted high tide 10.48 ft MLLW at 12:01 PM at NOAA tide st
+ ation Rockport (8441551). Predicted only: no water level sensor here\, s
+ o the chance comes from the NOAA gauge at Boston. Check the National Wea
+ ther Service water level forecast for Boston before you go: https://wate
+ r.noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise app for C
+ atch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-ROCK-20270223@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270223T114900
+DTEND;TZID=America/New_York:20270223T134900
+SUMMARY:King tide near Rockport (48% chance of flooding)
+DESCRIPTION:Predicted high tide 10.12 ft MLLW at 12:49 PM at NOAA tide st
+ ation Rockport (8441551). Predicted only: no water level sensor here\, s
+ o the chance comes from the NOAA gauge at Boston. Check the National Wea
+ ther Service water level forecast for Boston before you go: https://wate
+ r.noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise app for C
+ atch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-ROCK-20270224@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270224T001300
+DTEND;TZID=America/New_York:20270224T021300
+SUMMARY:Amplified tide near Rockport (47% chance of flooding)
+DESCRIPTION:Predicted high tide 10.14 ft MLLW at 1:13 AM at NOAA tide sta
+ tion Rockport (8441551). Predicted only: no water level sensor here\, so
+  the chance comes from the NOAA gauge at Boston. Check the National Weat
+ her Service water level forecast for Boston before you go: https://water
+ .noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise app for Ca
+ tch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-ROCK-20270320@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270320T091200
+DTEND;TZID=America/New_York:20270320T111200
+SUMMARY:Amplified tide near Rockport (33% chance of flooding)
+DESCRIPTION:Predicted high tide 10.01 ft MLLW at 10:12 AM at NOAA tide st
+ ation Rockport (8441551). Predicted only: no water level sensor here\, s
+ o the chance comes from the NOAA gauge at Boston. Check the National Wea
+ ther Service water level forecast for Boston before you go: https://wate
+ r.noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise app for C
+ atch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-ROCK-20270321@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270321T100600
+DTEND;TZID=America/New_York:20270321T120600
+SUMMARY:Amplified tide near Rockport (46% chance of flooding)
+DESCRIPTION:Predicted high tide 10.13 ft MLLW at 11:06 AM at NOAA tide st
+ ation Rockport (8441551). Predicted only: no water level sensor here\, s
+ o the chance comes from the NOAA gauge at Boston. Check the National Wea
+ ther Service water level forecast for Boston before you go: https://wate
+ r.noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise app for C
+ atch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-ROCK-20270322@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270322T105700
+DTEND;TZID=America/New_York:20270322T125700
+SUMMARY:Amplified tide near Rockport (42% chance of flooding)
+DESCRIPTION:Predicted high tide 10.09 ft MLLW at 11:57 AM at NOAA tide st
+ ation Rockport (8441551). Predicted only: no water level sensor here\, s
+ o the chance comes from the NOAA gauge at Boston. Check the National Wea
+ ther Service water level forecast for Boston before you go: https://wate
+ r.noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise app for C
+ atch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-ROCK-20270323@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270322T231800
+DTEND;TZID=America/New_York:20270323T011800
+SUMMARY:King tide near Rockport (54% chance of flooding)
+DESCRIPTION:Predicted high tide 10.21 ft MLLW at 12:18 AM at NOAA tide st
+ ation Rockport (8441551). Predicted only: no water level sensor here\, s
+ o the chance comes from the NOAA gauge at Boston. Check the National Wea
+ ther Service water level forecast for Boston before you go: https://wate
+ r.noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise app for C
+ atch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-ROCK-20270324@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270324T000200
+DTEND;TZID=America/New_York:20270324T020200
+SUMMARY:King tide near Rockport (61% chance of flooding)
+DESCRIPTION:Predicted high tide 10.26 ft MLLW at 1:02 AM at NOAA tide sta
+ tion Rockport (8441551). Predicted only: no water level sensor here\, so
+  the chance comes from the NOAA gauge at Boston. Check the National Weat
+ her Service water level forecast for Boston before you go: https://water
+ .noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise app for Ca
+ tch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-ROCK-20270325@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270325T004400
+DTEND;TZID=America/New_York:20270325T024400
+SUMMARY:Amplified tide near Rockport (45% chance of flooding)
+DESCRIPTION:Predicted high tide 10.12 ft MLLW at 1:44 AM at NOAA tide sta
+ tion Rockport (8441551). Predicted only: no water level sensor here\, so
+  the chance comes from the NOAA gauge at Boston. Check the National Weat
+ her Service water level forecast for Boston before you go: https://water
+ .noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise app for Ca
+ tch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-ROCK-20270410@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270410T004800
+DTEND;TZID=America/New_York:20270410T024800
+SUMMARY:Amplified tide near Rockport (37% chance of flooding)
+DESCRIPTION:Predicted high tide 10.04 ft MLLW at 1:48 AM at NOAA tide sta
+ tion Rockport (8441551). Predicted only: no water level sensor here\, so
+  the chance comes from the NOAA gauge at Boston. Check the National Weat
+ her Service water level forecast for Boston before you go: https://water
+ .noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise app for Ca
+ tch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-ROCK-20270411@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270411T013500
+DTEND;TZID=America/New_York:20270411T033500
+SUMMARY:Amplified tide near Rockport (41% chance of flooding)
+DESCRIPTION:Predicted high tide 10.07 ft MLLW at 2:35 AM at NOAA tide sta
+ tion Rockport (8441551). Predicted only: no water level sensor here\, so
+  the chance comes from the NOAA gauge at Boston. Check the National Weat
+ her Service water level forecast for Boston before you go: https://water
+ .noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise app for Ca
+ tch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-ROCK-20270412@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270412T022900
+DTEND;TZID=America/New_York:20270412T042900
+SUMMARY:Amplified tide near Rockport (29% chance of flooding)
+DESCRIPTION:Predicted high tide 9.97 ft MLLW at 3:29 AM at NOAA tide stat
+ ion Rockport (8441551). Predicted only: no water level sensor here\, so 
+ the chance comes from the NOAA gauge at Boston. Check the National Weath
+ er Service water level forecast for Boston before you go: https://water.
+ noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise app for Cat
+ ch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-ROCK-20270418@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270418T212400
+DTEND;TZID=America/New_York:20270418T232400
+SUMMARY:Highest tides of the month near Rockport (25% chance of flooding)
+DESCRIPTION:Predicted high tide 9.91 ft MLLW at 10:24 PM at NOAA tide sta
+ tion Rockport (8441551). Predicted only: no water level sensor here\, so
+  the chance comes from the NOAA gauge at Boston. Check the National Weat
+ her Service water level forecast for Boston before you go: https://water
+ .noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise app for Ca
+ tch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-ROCK-20270419@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270419T221100
+DTEND;TZID=America/New_York:20270420T001100
+SUMMARY:Amplified tide near Rockport (47% chance of flooding)
+DESCRIPTION:Predicted high tide 10.15 ft MLLW at 11:11 PM at NOAA tide st
+ ation Rockport (8441551). Predicted only: no water level sensor here\, s
+ o the chance comes from the NOAA gauge at Boston. Check the National Wea
+ ther Service water level forecast for Boston before you go: https://wate
+ r.noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise app for C
+ atch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-ROCK-20270420@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270420T225500
+DTEND;TZID=America/New_York:20270421T005500
+SUMMARY:King tide near Rockport (55% chance of flooding)
+DESCRIPTION:Predicted high tide 10.21 ft MLLW at 11:55 PM at NOAA tide st
+ ation Rockport (8441551). Predicted only: no water level sensor here\, s
+ o the chance comes from the NOAA gauge at Boston. Check the National Wea
+ ther Service water level forecast for Boston before you go: https://wate
+ r.noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise app for C
+ atch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-ROCK-20270422@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270421T233600
+DTEND;TZID=America/New_York:20270422T013600
+SUMMARY:Amplified tide near Rockport (45% chance of flooding)
+DESCRIPTION:Predicted high tide 10.12 ft MLLW at 12:36 AM at NOAA tide st
+ ation Rockport (8441551). Predicted only: no water level sensor here\, s
+ o the chance comes from the NOAA gauge at Boston. Check the National Wea
+ ther Service water level forecast for Boston before you go: https://wate
+ r.noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise app for C
+ atch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-ROCK-20270506@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270506T225700
+DTEND;TZID=America/New_York:20270507T005700
+SUMMARY:Amplified tide near Rockport (45% chance of flooding)
+DESCRIPTION:Predicted high tide 10.12 ft MLLW at 11:57 PM at NOAA tide st
+ ation Rockport (8441551). Predicted only: no water level sensor here\, s
+ o the chance comes from the NOAA gauge at Boston. Check the National Wea
+ ther Service water level forecast for Boston before you go: https://wate
+ r.noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise app for C
+ atch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-ROCK-20270508@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270507T234100
+DTEND;TZID=America/New_York:20270508T014100
+SUMMARY:King tide near Rockport (76% chance of flooding)
+DESCRIPTION:Predicted high tide 10.41 ft MLLW at 12:41 AM at NOAA tide st
+ ation Rockport (8441551). Predicted only: no water level sensor here\, s
+ o the chance comes from the NOAA gauge at Boston. Check the National Wea
+ ther Service water level forecast for Boston before you go: https://wate
+ r.noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise app for C
+ atch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-ROCK-20270509@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270509T002900
+DTEND;TZID=America/New_York:20270509T022900
+SUMMARY:King tide near Rockport (86% chance of flooding)
+DESCRIPTION:Predicted high tide 10.56 ft MLLW at 1:29 AM at NOAA tide sta
+ tion Rockport (8441551). Predicted only: no water level sensor here\, so
+  the chance comes from the NOAA gauge at Boston. Check the National Weat
+ her Service water level forecast for Boston before you go: https://water
+ .noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise app for Ca
+ tch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-ROCK-20270510@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270510T012000
+DTEND;TZID=America/New_York:20270510T032000
+SUMMARY:King tide near Rockport (84% chance of flooding)
+DESCRIPTION:Predicted high tide 10.53 ft MLLW at 2:20 AM at NOAA tide sta
+ tion Rockport (8441551). Predicted only: no water level sensor here\, so
+  the chance comes from the NOAA gauge at Boston. Check the National Weat
+ her Service water level forecast for Boston before you go: https://water
+ .noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise app for Ca
+ tch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-ROCK-20270511@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270511T021700
+DTEND;TZID=America/New_York:20270511T041700
+SUMMARY:King tide near Rockport (71% chance of flooding)
+DESCRIPTION:Predicted high tide 10.35 ft MLLW at 3:17 AM at NOAA tide sta
+ tion Rockport (8441551). Predicted only: no water level sensor here\, so
+  the chance comes from the NOAA gauge at Boston. Check the National Weat
+ her Service water level forecast for Boston before you go: https://water
+ .noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise app for Ca
+ tch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-ROCK-20270512@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270512T031800
+DTEND;TZID=America/New_York:20270512T051800
+SUMMARY:Amplified tide near Rockport (39% chance of flooding)
+DESCRIPTION:Predicted high tide 10.06 ft MLLW at 4:18 AM at NOAA tide sta
+ tion Rockport (8441551). Predicted only: no water level sensor here\, so
+  the chance comes from the NOAA gauge at Boston. Check the National Weat
+ her Service water level forecast for Boston before you go: https://water
+ .noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise app for Ca
+ tch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-ROCK-20270517@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270517T210100
+DTEND;TZID=America/New_York:20270517T230100
+SUMMARY:Amplified tide near Rockport (34% chance of flooding)
+DESCRIPTION:Predicted high tide 10.02 ft MLLW at 10:01 PM at NOAA tide st
+ ation Rockport (8441551). Predicted only: no water level sensor here\, s
+ o the chance comes from the NOAA gauge at Boston. Check the National Wea
+ ther Service water level forecast for Boston before you go: https://wate
+ r.noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise app for C
+ atch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-ROCK-20270518@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270518T214800
+DTEND;TZID=America/New_York:20270518T234800
+SUMMARY:Amplified tide near Rockport (37% chance of flooding)
+DESCRIPTION:Predicted high tide 10.05 ft MLLW at 10:48 PM at NOAA tide st
+ ation Rockport (8441551). Predicted only: no water level sensor here\, s
+ o the chance comes from the NOAA gauge at Boston. Check the National Wea
+ ther Service water level forecast for Boston before you go: https://wate
+ r.noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise app for C
+ atch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-ROCK-20270519@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270519T223200
+DTEND;TZID=America/New_York:20270520T003200
+SUMMARY:Amplified tide near Rockport (28% chance of flooding)
+DESCRIPTION:Predicted high tide 9.96 ft MLLW at 11:32 PM at NOAA tide sta
+ tion Rockport (8441551). Predicted only: no water level sensor here\, so
+  the chance comes from the NOAA gauge at Boston. Check the National Weat
+ her Service water level forecast for Boston before you go: https://water
+ .noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise app for Ca
+ tch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-ROCK-20270603@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270603T214500
+DTEND;TZID=America/New_York:20270603T234500
+SUMMARY:Amplified tide near Rockport (45% chance of flooding)
+DESCRIPTION:Predicted high tide 10.12 ft MLLW at 10:45 PM at NOAA tide st
+ ation Rockport (8441551). Predicted only: no water level sensor here\, s
+ o the chance comes from the NOAA gauge at Boston. Check the National Wea
+ ther Service water level forecast for Boston before you go: https://wate
+ r.noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise app for C
+ atch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-ROCK-20270604@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270604T223300
+DTEND;TZID=America/New_York:20270605T003300
+SUMMARY:King tide near Rockport (83% chance of flooding)
+DESCRIPTION:Predicted high tide 10.52 ft MLLW at 11:33 PM at NOAA tide st
+ ation Rockport (8441551). Predicted only: no water level sensor here\, s
+ o the chance comes from the NOAA gauge at Boston. Check the National Wea
+ ther Service water level forecast for Boston before you go: https://wate
+ r.noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise app for C
+ atch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-ROCK-20270606@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270605T232300
+DTEND;TZID=America/New_York:20270606T012300
+SUMMARY:King tide near Rockport (95% chance of flooding)
+DESCRIPTION:Predicted high tide 10.80 ft MLLW at 12:23 AM at NOAA tide st
+ ation Rockport (8441551). Predicted only: no water level sensor here\, s
+ o the chance comes from the NOAA gauge at Boston. Check the National Wea
+ ther Service water level forecast for Boston before you go: https://wate
+ r.noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise app for C
+ atch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-ROCK-20270607@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270607T001400
+DTEND;TZID=America/New_York:20270607T021400
+SUMMARY:King tide near Rockport (97% chance of flooding)
+DESCRIPTION:Predicted high tide 10.93 ft MLLW at 1:14 AM at NOAA tide sta
+ tion Rockport (8441551). Predicted only: no water level sensor here\, so
+  the chance comes from the NOAA gauge at Boston. Check the National Weat
+ her Service water level forecast for Boston before you go: https://water
+ .noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise app for Ca
+ tch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-ROCK-20270608@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270608T010800
+DTEND;TZID=America/New_York:20270608T030800
+SUMMARY:King tide near Rockport (96% chance of flooding)
+DESCRIPTION:Predicted high tide 10.87 ft MLLW at 2:08 AM at NOAA tide sta
+ tion Rockport (8441551). Predicted only: no water level sensor here\, so
+  the chance comes from the NOAA gauge at Boston. Check the National Weat
+ her Service water level forecast for Boston before you go: https://water
+ .noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise app for Ca
+ tch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-ROCK-20270609@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270609T020500
+DTEND;TZID=America/New_York:20270609T040500
+SUMMARY:King tide near Rockport (89% chance of flooding)
+DESCRIPTION:Predicted high tide 10.62 ft MLLW at 3:05 AM at NOAA tide sta
+ tion Rockport (8441551). Predicted only: no water level sensor here\, so
+  the chance comes from the NOAA gauge at Boston. Check the National Weat
+ her Service water level forecast for Boston before you go: https://water
+ .noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise app for Ca
+ tch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-ROCK-20270610@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270610T030500
+DTEND;TZID=America/New_York:20270610T050500
+SUMMARY:King tide near Rockport (57% chance of flooding)
+DESCRIPTION:Predicted high tide 10.22 ft MLLW at 4:05 AM at NOAA tide sta
+ tion Rockport (8441551). Predicted only: no water level sensor here\, so
+  the chance comes from the NOAA gauge at Boston. Check the National Weat
+ her Service water level forecast for Boston before you go: https://water
+ .noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise app for Ca
+ tch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-ROCK-20270702@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270702T212200
+DTEND;TZID=America/New_York:20270702T232200
+SUMMARY:King tide near Rockport (68% chance of flooding)
+DESCRIPTION:Predicted high tide 10.33 ft MLLW at 10:22 PM at NOAA tide st
+ ation Rockport (8441551). Predicted only: no water level sensor here\, s
+ o the chance comes from the NOAA gauge at Boston. Check the National Wea
+ ther Service water level forecast for Boston before you go: https://wate
+ r.noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise app for C
+ atch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-ROCK-20270703@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270703T221500
+DTEND;TZID=America/New_York:20270704T001500
+SUMMARY:King tide near Rockport (93% chance of flooding)
+DESCRIPTION:Predicted high tide 10.74 ft MLLW at 11:15 PM at NOAA tide st
+ ation Rockport (8441551). Predicted only: no water level sensor here\, s
+ o the chance comes from the NOAA gauge at Boston. Check the National Wea
+ ther Service water level forecast for Boston before you go: https://wate
+ r.noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise app for C
+ atch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-ROCK-20270705@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270704T230800
+DTEND;TZID=America/New_York:20270705T010800
+SUMMARY:King tide near Rockport (98% chance of flooding)
+DESCRIPTION:Predicted high tide 11.02 ft MLLW at 12:08 AM at NOAA tide st
+ ation Rockport (8441551). Predicted only: no water level sensor here\, s
+ o the chance comes from the NOAA gauge at Boston. Check the National Wea
+ ther Service water level forecast for Boston before you go: https://wate
+ r.noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise app for C
+ atch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-ROCK-20270706@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270706T000200
+DTEND;TZID=America/New_York:20270706T020200
+SUMMARY:King tide near Rockport (98% chance of flooding)
+DESCRIPTION:Predicted high tide 11.12 ft MLLW at 1:02 AM at NOAA tide sta
+ tion Rockport (8441551). Predicted only: no water level sensor here\, so
+  the chance comes from the NOAA gauge at Boston. Check the National Weat
+ her Service water level forecast for Boston before you go: https://water
+ .noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise app for Ca
+ tch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-ROCK-20270707@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270707T005600
+DTEND;TZID=America/New_York:20270707T025600
+SUMMARY:King tide near Rockport (97% chance of flooding)
+DESCRIPTION:Predicted high tide 11.00 ft MLLW at 1:56 AM at NOAA tide sta
+ tion Rockport (8441551). Predicted only: no water level sensor here\, so
+  the chance comes from the NOAA gauge at Boston. Check the National Weat
+ her Service water level forecast for Boston before you go: https://water
+ .noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise app for Ca
+ tch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-ROCK-20270708@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270708T015100
+DTEND;TZID=America/New_York:20270708T035100
+SUMMARY:King tide near Rockport (91% chance of flooding)
+DESCRIPTION:Predicted high tide 10.66 ft MLLW at 2:51 AM at NOAA tide sta
+ tion Rockport (8441551). Predicted only: no water level sensor here\, so
+  the chance comes from the NOAA gauge at Boston. Check the National Weat
+ her Service water level forecast for Boston before you go: https://water
+ .noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise app for Ca
+ tch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-ROCK-20270709@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270709T024800
+DTEND;TZID=America/New_York:20270709T044800
+SUMMARY:King tide near Rockport (49% chance of flooding)
+DESCRIPTION:Predicted high tide 10.16 ft MLLW at 3:48 AM at NOAA tide sta
+ tion Rockport (8441551). Predicted only: no water level sensor here\, so
+  the chance comes from the NOAA gauge at Boston. Check the National Weat
+ her Service water level forecast for Boston before you go: https://water
+ .noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise app for Ca
+ tch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-ROCK-20270731@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270731T210500
+DTEND;TZID=America/New_York:20270731T230500
+SUMMARY:King tide near Rockport (74% chance of flooding)
+DESCRIPTION:Predicted high tide 10.39 ft MLLW at 10:05 PM at NOAA tide st
+ ation Rockport (8441551). Predicted only: no water level sensor here\, s
+ o the chance comes from the NOAA gauge at Boston. Check the National Wea
+ ther Service water level forecast for Boston before you go: https://wate
+ r.noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise app for C
+ atch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-ROCK-20270801@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270801T220100
+DTEND;TZID=America/New_York:20270802T000100
+SUMMARY:King tide near Rockport (94% chance of flooding)
+DESCRIPTION:Predicted high tide 10.78 ft MLLW at 11:01 PM at NOAA tide st
+ ation Rockport (8441551). Predicted only: no water level sensor here\, s
+ o the chance comes from the NOAA gauge at Boston. Check the National Wea
+ ther Service water level forecast for Boston before you go: https://wate
+ r.noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise app for C
+ atch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-ROCK-20270802@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270802T225500
+DTEND;TZID=America/New_York:20270803T005500
+SUMMARY:King tide near Rockport (98% chance of flooding)
+DESCRIPTION:Predicted high tide 11.03 ft MLLW at 11:55 PM at NOAA tide st
+ ation Rockport (8441551). Predicted only: no water level sensor here\, s
+ o the chance comes from the NOAA gauge at Boston. Check the National Wea
+ ther Service water level forecast for Boston before you go: https://wate
+ r.noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise app for C
+ atch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-ROCK-20270804@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270803T234800
+DTEND;TZID=America/New_York:20270804T014800
+SUMMARY:King tide near Rockport (98% chance of flooding)
+DESCRIPTION:Predicted high tide 11.07 ft MLLW at 12:48 AM at NOAA tide st
+ ation Rockport (8441551). Predicted only: no water level sensor here\, s
+ o the chance comes from the NOAA gauge at Boston. Check the National Wea
+ ther Service water level forecast for Boston before you go: https://wate
+ r.noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise app for C
+ atch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-ROCK-20270805@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270805T004000
+DTEND;TZID=America/New_York:20270805T024000
+SUMMARY:King tide near Rockport (96% chance of flooding)
+DESCRIPTION:Predicted high tide 10.87 ft MLLW at 1:40 AM at NOAA tide sta
+ tion Rockport (8441551). Predicted only: no water level sensor here\, so
+  the chance comes from the NOAA gauge at Boston. Check the National Weat
+ her Service water level forecast for Boston before you go: https://water
+ .noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise app for Ca
+ tch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-ROCK-20270806@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270806T140200
+DTEND;TZID=America/New_York:20270806T160200
+SUMMARY:King tide near Rockport (80% chance of flooding)
+DESCRIPTION:Predicted high tide 10.36 ft MLLW at 3:02 PM at NOAA tide sta
+ tion Rockport (8441551). Predicted only: no water level sensor here\, so
+  the chance comes from the NOAA gauge at Boston. Check the National Weat
+ her Service water level forecast for Boston before you go: https://water
+ .noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise app for Ca
+ tch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-ROCK-20270807@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270807T145500
+DTEND;TZID=America/New_York:20270807T165500
+SUMMARY:King tide near Rockport (53% chance of flooding)
+DESCRIPTION:Predicted high tide 10.20 ft MLLW at 3:55 PM at NOAA tide sta
+ tion Rockport (8441551). Predicted only: no water level sensor here\, so
+  the chance comes from the NOAA gauge at Boston. Check the National Weat
+ her Service water level forecast for Boston before you go: https://water
+ .noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise app for Ca
+ tch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-ROCK-20270829@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270829T205100
+DTEND;TZID=America/New_York:20270829T225100
+SUMMARY:King tide near Rockport (65% chance of flooding)
+DESCRIPTION:Predicted high tide 10.30 ft MLLW at 9:51 PM at NOAA tide sta
+ tion Rockport (8441551). Predicted only: no water level sensor here\, so
+  the chance comes from the NOAA gauge at Boston. Check the National Weat
+ her Service water level forecast for Boston before you go: https://water
+ .noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise app for Ca
+ tch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-ROCK-20270830@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270830T214800
+DTEND;TZID=America/New_York:20270830T234800
+SUMMARY:King tide near Rockport (89% chance of flooding)
+DESCRIPTION:Predicted high tide 10.62 ft MLLW at 10:48 PM at NOAA tide st
+ ation Rockport (8441551). Predicted only: no water level sensor here\, s
+ o the chance comes from the NOAA gauge at Boston. Check the National Wea
+ ther Service water level forecast for Boston before you go: https://wate
+ r.noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise app for C
+ atch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-ROCK-20270831@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270831T224200
+DTEND;TZID=America/New_York:20270901T004200
+SUMMARY:King tide near Rockport (94% chance of flooding)
+DESCRIPTION:Predicted high tide 10.78 ft MLLW at 11:42 PM at NOAA tide st
+ ation Rockport (8441551). Predicted only: no water level sensor here\, s
+ o the chance comes from the NOAA gauge at Boston. Check the National Wea
+ ther Service water level forecast for Boston before you go: https://wate
+ r.noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise app for C
+ atch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-ROCK-20270901@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270901T111100
+DTEND;TZID=America/New_York:20270901T131100
+SUMMARY:King tide near Rockport (58% chance of flooding)
+DESCRIPTION:Predicted high tide 10.23 ft MLLW at 12:11 PM at NOAA tide st
+ ation Rockport (8441551). Predicted only: no water level sensor here\, s
+ o the chance comes from the NOAA gauge at Boston. Check the National Wea
+ ther Service water level forecast for Boston before you go: https://wate
+ r.noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise app for C
+ atch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-ROCK-20270902@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270901T233300
+DTEND;TZID=America/New_York:20270902T013300
+SUMMARY:King tide near Rockport (93% chance of flooding)
+DESCRIPTION:Predicted high tide 10.73 ft MLLW at 12:33 AM at NOAA tide st
+ ation Rockport (8441551). Predicted only: no water level sensor here\, s
+ o the chance comes from the NOAA gauge at Boston. Check the National Wea
+ ther Service water level forecast for Boston before you go: https://wate
+ r.noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise app for C
+ atch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-ROCK-20270903@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270903T124500
+DTEND;TZID=America/New_York:20270903T144500
+SUMMARY:King tide near Rockport (89% chance of flooding)
+DESCRIPTION:Predicted high tide 10.62 ft MLLW at 1:45 PM at NOAA tide sta
+ tion Rockport (8441551). Predicted only: no water level sensor here\, so
+  the chance comes from the NOAA gauge at Boston. Check the National Weat
+ her Service water level forecast for Boston before you go: https://water
+ .noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise app for Ca
+ tch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-ROCK-20270904@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270904T133300
+DTEND;TZID=America/New_York:20270904T153300
+SUMMARY:King tide near Rockport (81% chance of flooding)
+DESCRIPTION:Predicted high tide 10.47 ft MLLW at 2:33 PM at NOAA tide sta
+ tion Rockport (8441551). Predicted only: no water level sensor here\, so
+  the chance comes from the NOAA gauge at Boston. Check the National Weat
+ her Service water level forecast for Boston before you go: https://water
+ .noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise app for Ca
+ tch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-ROCK-20270905@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270905T142300
+DTEND;TZID=America/New_York:20270905T162300
+SUMMARY:Amplified tide near Rockport (46% chance of flooding)
+DESCRIPTION:Predicted high tide 10.13 ft MLLW at 3:23 PM at NOAA tide sta
+ tion Rockport (8441551). Predicted only: no water level sensor here\, so
+  the chance comes from the NOAA gauge at Boston. Check the National Weat
+ her Service water level forecast for Boston before you go: https://water
+ .noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise app for Ca
+ tch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-ROCK-20270927@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270927T203900
+DTEND;TZID=America/New_York:20270927T223900
+SUMMARY:Amplified tide near Rockport (36% chance of flooding)
+DESCRIPTION:Predicted high tide 10.03 ft MLLW at 9:39 PM at NOAA tide sta
+ tion Rockport (8441551). Predicted only: no water level sensor here\, so
+  the chance comes from the NOAA gauge at Boston. Check the National Weat
+ her Service water level forecast for Boston before you go: https://water
+ .noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise app for Ca
+ tch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-ROCK-20270928@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270928T213500
+DTEND;TZID=America/New_York:20270928T233500
+SUMMARY:King tide near Rockport (57% chance of flooding)
+DESCRIPTION:Predicted high tide 10.22 ft MLLW at 10:35 PM at NOAA tide st
+ ation Rockport (8441551). Predicted only: no water level sensor here\, s
+ o the chance comes from the NOAA gauge at Boston. Check the National Wea
+ ther Service water level forecast for Boston before you go: https://wate
+ r.noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise app for C
+ atch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-ROCK-20270929@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270929T100100
+DTEND;TZID=America/New_York:20270929T120100
+SUMMARY:King tide near Rockport (62% chance of flooding)
+DESCRIPTION:Predicted high tide 10.21 ft MLLW at 11:01 AM at NOAA tide st
+ ation Rockport (8441551). Predicted only: no water level sensor here\, s
+ o the chance comes from the NOAA gauge at Boston. Check the National Wea
+ ther Service water level forecast for Boston before you go: https://wate
+ r.noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise app for C
+ atch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-ROCK-20270930@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270930T104900
+DTEND;TZID=America/New_York:20270930T124900
+SUMMARY:King tide near Rockport (86% chance of flooding)
+DESCRIPTION:Predicted high tide 10.56 ft MLLW at 11:49 AM at NOAA tide st
+ ation Rockport (8441551). Predicted only: no water level sensor here\, s
+ o the chance comes from the NOAA gauge at Boston. Check the National Wea
+ ther Service water level forecast for Boston before you go: https://wate
+ r.noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise app for C
+ atch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-ROCK-20271001@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271001T113400
+DTEND;TZID=America/New_York:20271001T133400
+SUMMARY:King tide near Rockport (93% chance of flooding)
+DESCRIPTION:Predicted high tide 10.70 ft MLLW at 12:34 PM at NOAA tide st
+ ation Rockport (8441551). Predicted only: no water level sensor here\, s
+ o the chance comes from the NOAA gauge at Boston. Check the National Wea
+ ther Service water level forecast for Boston before you go: https://wate
+ r.noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise app for C
+ atch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-ROCK-20271002@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271002T121900
+DTEND;TZID=America/New_York:20271002T141900
+SUMMARY:King tide near Rockport (89% chance of flooding)
+DESCRIPTION:Predicted high tide 10.61 ft MLLW at 1:19 PM at NOAA tide sta
+ tion Rockport (8441551). Predicted only: no water level sensor here\, so
+  the chance comes from the NOAA gauge at Boston. Check the National Weat
+ her Service water level forecast for Boston before you go: https://water
+ .noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise app for Ca
+ tch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-ROCK-20271003@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271003T130400
+DTEND;TZID=America/New_York:20271003T150400
+SUMMARY:King tide near Rockport (67% chance of flooding)
+DESCRIPTION:Predicted high tide 10.32 ft MLLW at 2:04 PM at NOAA tide sta
+ tion Rockport (8441551). Predicted only: no water level sensor here\, so
+  the chance comes from the NOAA gauge at Boston. Check the National Weat
+ her Service water level forecast for Boston before you go: https://water
+ .noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise app for Ca
+ tch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-ROCK-20271027@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271027T085100
+DTEND;TZID=America/New_York:20271027T105100
+SUMMARY:Amplified tide near Rockport (40% chance of flooding)
+DESCRIPTION:Predicted high tide 10.06 ft MLLW at 9:51 AM at NOAA tide sta
+ tion Rockport (8441551). Predicted only: no water level sensor here\, so
+  the chance comes from the NOAA gauge at Boston. Check the National Weat
+ her Service water level forecast for Boston before you go: https://water
+ .noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise app for Ca
+ tch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-ROCK-20271028@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271028T094100
+DTEND;TZID=America/New_York:20271028T114100
+SUMMARY:King tide near Rockport (76% chance of flooding)
+DESCRIPTION:Predicted high tide 10.40 ft MLLW at 10:41 AM at NOAA tide st
+ ation Rockport (8441551). Predicted only: no water level sensor here\, s
+ o the chance comes from the NOAA gauge at Boston. Check the National Wea
+ ther Service water level forecast for Boston before you go: https://wate
+ r.noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise app for C
+ atch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-ROCK-20271029@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271029T102700
+DTEND;TZID=America/New_York:20271029T122700
+SUMMARY:King tide near Rockport (86% chance of flooding)
+DESCRIPTION:Predicted high tide 10.56 ft MLLW at 11:27 AM at NOAA tide st
+ ation Rockport (8441551). Predicted only: no water level sensor here\, s
+ o the chance comes from the NOAA gauge at Boston. Check the National Wea
+ ther Service water level forecast for Boston before you go: https://wate
+ r.noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise app for C
+ atch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-ROCK-20271030@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271030T111200
+DTEND;TZID=America/New_York:20271030T131200
+SUMMARY:King tide near Rockport (83% chance of flooding)
+DESCRIPTION:Predicted high tide 10.51 ft MLLW at 12:12 PM at NOAA tide st
+ ation Rockport (8441551). Predicted only: no water level sensor here\, s
+ o the chance comes from the NOAA gauge at Boston. Check the National Wea
+ ther Service water level forecast for Boston before you go: https://wate
+ r.noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise app for C
+ atch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-ROCK-20271031@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271031T115500
+DTEND;TZID=America/New_York:20271031T135500
+SUMMARY:King tide near Rockport (65% chance of flooding)
+DESCRIPTION:Predicted high tide 10.30 ft MLLW at 12:55 PM at NOAA tide st
+ ation Rockport (8441551). Predicted only: no water level sensor here\, s
+ o the chance comes from the NOAA gauge at Boston. Check the National Wea
+ ther Service water level forecast for Boston before you go: https://wate
+ r.noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise app for C
+ atch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-ROCK-20271101@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271101T123800
+DTEND;TZID=America/New_York:20271101T143800
+SUMMARY:Amplified tide near Rockport (29% chance of flooding)
+DESCRIPTION:Predicted high tide 9.97 ft MLLW at 1:38 PM at NOAA tide stat
+ ion Rockport (8441551). Predicted only: no water level sensor here\, so 
+ the chance comes from the NOAA gauge at Boston. Check the National Weath
+ er Service water level forecast for Boston before you go: https://water.
+ noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise app for Cat
+ ch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-ROCK-20271115@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271115T101900
+DTEND;TZID=America/New_York:20271115T121900
+SUMMARY:Amplified tide near Rockport (37% chance of flooding)
+DESCRIPTION:Predicted high tide 10.05 ft MLLW at 11:19 AM at NOAA tide st
+ ation Rockport (8441551). Predicted only: no water level sensor here\, s
+ o the chance comes from the NOAA gauge at Boston. Check the National Wea
+ ther Service water level forecast for Boston before you go: https://wate
+ r.noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise app for C
+ atch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-ROCK-20271116@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271116T110300
+DTEND;TZID=America/New_York:20271116T130300
+SUMMARY:King tide near Rockport (57% chance of flooding)
+DESCRIPTION:Predicted high tide 10.23 ft MLLW at 12:03 PM at NOAA tide st
+ ation Rockport (8441551). Predicted only: no water level sensor here\, s
+ o the chance comes from the NOAA gauge at Boston. Check the National Wea
+ ther Service water level forecast for Boston before you go: https://wate
+ r.noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise app for C
+ atch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-ROCK-20271117@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271117T115200
+DTEND;TZID=America/New_York:20271117T135200
+SUMMARY:King tide near Rockport (62% chance of flooding)
+DESCRIPTION:Predicted high tide 10.27 ft MLLW at 12:52 PM at NOAA tide st
+ ation Rockport (8441551). Predicted only: no water level sensor here\, s
+ o the chance comes from the NOAA gauge at Boston. Check the National Wea
+ ther Service water level forecast for Boston before you go: https://wate
+ r.noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise app for C
+ atch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-ROCK-20271118@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271118T124500
+DTEND;TZID=America/New_York:20271118T144500
+SUMMARY:King tide near Rockport (50% chance of flooding)
+DESCRIPTION:Predicted high tide 10.16 ft MLLW at 1:45 PM at NOAA tide sta
+ tion Rockport (8441551). Predicted only: no water level sensor here\, so
+  the chance comes from the NOAA gauge at Boston. Check the National Weat
+ her Service water level forecast for Boston before you go: https://water
+ .noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise app for Ca
+ tch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-ROCK-20271125@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271125T073000
+DTEND;TZID=America/New_York:20271125T093000
+SUMMARY:Amplified tide near Rockport (43% chance of flooding)
+DESCRIPTION:Predicted high tide 10.10 ft MLLW at 8:30 AM at NOAA tide sta
+ tion Rockport (8441551). Predicted only: no water level sensor here\, so
+  the chance comes from the NOAA gauge at Boston. Check the National Weat
+ her Service water level forecast for Boston before you go: https://water
+ .noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise app for Ca
+ tch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-ROCK-20271126@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271126T082100
+DTEND;TZID=America/New_York:20271126T102100
+SUMMARY:King tide near Rockport (57% chance of flooding)
+DESCRIPTION:Predicted high tide 10.22 ft MLLW at 9:21 AM at NOAA tide sta
+ tion Rockport (8441551). Predicted only: no water level sensor here\, so
+  the chance comes from the NOAA gauge at Boston. Check the National Weat
+ her Service water level forecast for Boston before you go: https://water
+ .noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise app for Ca
+ tch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-ROCK-20271127@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271127T090800
+DTEND;TZID=America/New_York:20271127T110800
+SUMMARY:King tide near Rockport (53% chance of flooding)
+DESCRIPTION:Predicted high tide 10.20 ft MLLW at 10:08 AM at NOAA tide st
+ ation Rockport (8441551). Predicted only: no water level sensor here\, s
+ o the chance comes from the NOAA gauge at Boston. Check the National Wea
+ ther Service water level forecast for Boston before you go: https://wate
+ r.noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise app for C
+ atch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-ROCK-20271128@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271128T095300
+DTEND;TZID=America/New_York:20271128T115300
+SUMMARY:Amplified tide near Rockport (39% chance of flooding)
+DESCRIPTION:Predicted high tide 10.06 ft MLLW at 10:53 AM at NOAA tide st
+ ation Rockport (8441551). Predicted only: no water level sensor here\, s
+ o the chance comes from the NOAA gauge at Boston. Check the National Wea
+ ther Service water level forecast for Boston before you go: https://wate
+ r.noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise app for C
+ atch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-ROCK-20271213@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271213T091300
+DTEND;TZID=America/New_York:20271213T111300
+SUMMARY:Amplified tide near Rockport (33% chance of flooding)
+DESCRIPTION:Predicted high tide 10.00 ft MLLW at 10:13 AM at NOAA tide st
+ ation Rockport (8441551). Predicted only: no water level sensor here\, s
+ o the chance comes from the NOAA gauge at Boston. Check the National Wea
+ ther Service water level forecast for Boston before you go: https://wate
+ r.noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise app for C
+ atch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-ROCK-20271214@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271214T100000
+DTEND;TZID=America/New_York:20271214T120000
+SUMMARY:King tide near Rockport (69% chance of flooding)
+DESCRIPTION:Predicted high tide 10.34 ft MLLW at 11:00 AM at NOAA tide st
+ ation Rockport (8441551). Predicted only: no water level sensor here\, s
+ o the chance comes from the NOAA gauge at Boston. Check the National Wea
+ ther Service water level forecast for Boston before you go: https://wate
+ r.noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise app for C
+ atch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-ROCK-20271215@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271215T104800
+DTEND;TZID=America/New_York:20271215T124800
+SUMMARY:King tide near Rockport (86% chance of flooding)
+DESCRIPTION:Predicted high tide 10.56 ft MLLW at 11:48 AM at NOAA tide st
+ ation Rockport (8441551). Predicted only: no water level sensor here\, s
+ o the chance comes from the NOAA gauge at Boston. Check the National Wea
+ ther Service water level forecast for Boston before you go: https://wate
+ r.noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise app for C
+ atch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-ROCK-20271216@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271216T113900
+DTEND;TZID=America/New_York:20271216T133900
+SUMMARY:King tide near Rockport (89% chance of flooding)
+DESCRIPTION:Predicted high tide 10.60 ft MLLW at 12:39 PM at NOAA tide st
+ ation Rockport (8441551). Predicted only: no water level sensor here\, s
+ o the chance comes from the NOAA gauge at Boston. Check the National Wea
+ ther Service water level forecast for Boston before you go: https://wate
+ r.noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise app for C
+ atch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-ROCK-20271217@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271217T123300
+DTEND;TZID=America/New_York:20271217T143300
+SUMMARY:King tide near Rockport (79% chance of flooding)
+DESCRIPTION:Predicted high tide 10.45 ft MLLW at 1:33 PM at NOAA tide sta
+ tion Rockport (8441551). Predicted only: no water level sensor here\, so
+  the chance comes from the NOAA gauge at Boston. Check the National Weat
+ her Service water level forecast for Boston before you go: https://water
+ .noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise app for Ca
+ tch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-ROCK-20271218@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271218T133000
+DTEND;TZID=America/New_York:20271218T153000
+SUMMARY:Amplified tide near Rockport (45% chance of flooding)
+DESCRIPTION:Predicted high tide 10.12 ft MLLW at 2:30 PM at NOAA tide sta
+ tion Rockport (8441551). Predicted only: no water level sensor here\, so
+  the chance comes from the NOAA gauge at Boston. Check the National Weat
+ her Service water level forecast for Boston before you go: https://water
+ .noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise app for Ca
+ tch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,1450 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//VIMS CCRM//Maine Tidal Flooding Calendar 2027//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:2027 high tides (ME) - Salmon Falls River (South Berwick)
+X-WR-TIMEZONE:America/New_York
+REFRESH-INTERVAL;VALUE=DURATION:P7D
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:ctk2027-me-SALF-20270120@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270120T090000
+DTEND;TZID=America/New_York:20270120T110000
+SUMMARY:Amplified tide near Salmon Falls River (South Berwick) (35% chanc
+ e of flooding)
+DESCRIPTION:Predicted high tide 7.91 ft MLLW at 10:00 AM at NOAA tide sta
+ tion Salmon Falls River (South Berwick) (8419997). Predicted only: no wa
+ ter level sensor here\, so the chance comes from the NOAA gauge at Seave
+ y Island (Kittery\, Portsmouth Harbor). Check the National Weather Servi
+ ce water level forecast for Seavey Island (Kittery\, Portsmouth Harbor) 
+ before you go: https://water.noaa.gov/gauges/seim1 . Map flooding with t
+ he Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-me-SALF-20270121@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270121T095800
+DTEND;TZID=America/New_York:20270121T115800
+SUMMARY:King tide near Salmon Falls River (South Berwick) (77% chance of 
+ flooding)
+DESCRIPTION:Predicted high tide 8.27 ft MLLW at 10:58 AM at NOAA tide sta
+ tion Salmon Falls River (South Berwick) (8419997). Predicted only: no wa
+ ter level sensor here\, so the chance comes from the NOAA gauge at Seave
+ y Island (Kittery\, Portsmouth Harbor). Check the National Weather Servi
+ ce water level forecast for Seavey Island (Kittery\, Portsmouth Harbor) 
+ before you go: https://water.noaa.gov/gauges/seim1 . Map flooding with t
+ he Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-me-SALF-20270122@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270122T105500
+DTEND;TZID=America/New_York:20270122T125500
+SUMMARY:King tide near Salmon Falls River (South Berwick) (94% chance of 
+ flooding)
+DESCRIPTION:Predicted high tide 8.54 ft MLLW at 11:55 AM at NOAA tide sta
+ tion Salmon Falls River (South Berwick) (8419997). Predicted only: no wa
+ ter level sensor here\, so the chance comes from the NOAA gauge at Seave
+ y Island (Kittery\, Portsmouth Harbor). Check the National Weather Servi
+ ce water level forecast for Seavey Island (Kittery\, Portsmouth Harbor) 
+ before you go: https://water.noaa.gov/gauges/seim1 . Map flooding with t
+ he Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-me-SALF-20270123@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270123T114900
+DTEND;TZID=America/New_York:20270123T134900
+SUMMARY:King tide near Salmon Falls River (South Berwick) (96% chance of 
+ flooding)
+DESCRIPTION:Predicted high tide 8.65 ft MLLW at 12:49 PM at NOAA tide sta
+ tion Salmon Falls River (South Berwick) (8419997). Predicted only: no wa
+ ter level sensor here\, so the chance comes from the NOAA gauge at Seave
+ y Island (Kittery\, Portsmouth Harbor). Check the National Weather Servi
+ ce water level forecast for Seavey Island (Kittery\, Portsmouth Harbor) 
+ before you go: https://water.noaa.gov/gauges/seim1 . Map flooding with t
+ he Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-me-SALF-20270124@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270124T124200
+DTEND;TZID=America/New_York:20270124T144200
+SUMMARY:King tide near Salmon Falls River (South Berwick) (94% chance of 
+ flooding)
+DESCRIPTION:Predicted high tide 8.57 ft MLLW at 1:42 PM at NOAA tide stat
+ ion Salmon Falls River (South Berwick) (8419997). Predicted only: no wat
+ er level sensor here\, so the chance comes from the NOAA gauge at Seavey
+  Island (Kittery\, Portsmouth Harbor). Check the National Weather Servic
+ e water level forecast for Seavey Island (Kittery\, Portsmouth Harbor) b
+ efore you go: https://water.noaa.gov/gauges/seim1 . Map flooding with th
+ e Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-me-SALF-20270125@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270125T133400
+DTEND;TZID=America/New_York:20270125T153400
+SUMMARY:King tide near Salmon Falls River (South Berwick) (78% chance of 
+ flooding)
+DESCRIPTION:Predicted high tide 8.28 ft MLLW at 2:34 PM at NOAA tide stat
+ ion Salmon Falls River (South Berwick) (8419997). Predicted only: no wat
+ er level sensor here\, so the chance comes from the NOAA gauge at Seavey
+  Island (Kittery\, Portsmouth Harbor). Check the National Weather Servic
+ e water level forecast for Seavey Island (Kittery\, Portsmouth Harbor) b
+ efore you go: https://water.noaa.gov/gauges/seim1 . Map flooding with th
+ e Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-me-SALF-20270126@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270126T142700
+DTEND;TZID=America/New_York:20270126T162700
+SUMMARY:Amplified tide near Salmon Falls River (South Berwick) (26% chanc
+ e of flooding)
+DESCRIPTION:Predicted high tide 7.84 ft MLLW at 3:27 PM at NOAA tide stat
+ ion Salmon Falls River (South Berwick) (8419997). Predicted only: no wat
+ er level sensor here\, so the chance comes from the NOAA gauge at Seavey
+  Island (Kittery\, Portsmouth Harbor). Check the National Weather Servic
+ e water level forecast for Seavey Island (Kittery\, Portsmouth Harbor) b
+ efore you go: https://water.noaa.gov/gauges/seim1 . Map flooding with th
+ e Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-me-SALF-20270219@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270219T094800
+DTEND;TZID=America/New_York:20270219T114800
+SUMMARY:King tide near Salmon Falls River (South Berwick) (56% chance of 
+ flooding)
+DESCRIPTION:Predicted high tide 8.08 ft MLLW at 10:48 AM at NOAA tide sta
+ tion Salmon Falls River (South Berwick) (8419997). Predicted only: no wa
+ ter level sensor here\, so the chance comes from the NOAA gauge at Seave
+ y Island (Kittery\, Portsmouth Harbor). Check the National Weather Servi
+ ce water level forecast for Seavey Island (Kittery\, Portsmouth Harbor) 
+ before you go: https://water.noaa.gov/gauges/seim1 . Map flooding with t
+ he Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-me-SALF-20270220@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270220T104400
+DTEND;TZID=America/New_York:20270220T124400
+SUMMARY:King tide near Salmon Falls River (South Berwick) (81% chance of 
+ flooding)
+DESCRIPTION:Predicted high tide 8.32 ft MLLW at 11:44 AM at NOAA tide sta
+ tion Salmon Falls River (South Berwick) (8419997). Predicted only: no wa
+ ter level sensor here\, so the chance comes from the NOAA gauge at Seave
+ y Island (Kittery\, Portsmouth Harbor). Check the National Weather Servi
+ ce water level forecast for Seavey Island (Kittery\, Portsmouth Harbor) 
+ before you go: https://water.noaa.gov/gauges/seim1 . Map flooding with t
+ he Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-me-SALF-20270221@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270221T113600
+DTEND;TZID=America/New_York:20270221T133600
+SUMMARY:King tide near Salmon Falls River (South Berwick) (88% chance of 
+ flooding)
+DESCRIPTION:Predicted high tide 8.41 ft MLLW at 12:36 PM at NOAA tide sta
+ tion Salmon Falls River (South Berwick) (8419997). Predicted only: no wa
+ ter level sensor here\, so the chance comes from the NOAA gauge at Seave
+ y Island (Kittery\, Portsmouth Harbor). Check the National Weather Servi
+ ce water level forecast for Seavey Island (Kittery\, Portsmouth Harbor) 
+ before you go: https://water.noaa.gov/gauges/seim1 . Map flooding with t
+ he Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-me-SALF-20270222@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270222T122700
+DTEND;TZID=America/New_York:20270222T142700
+SUMMARY:King tide near Salmon Falls River (South Berwick) (80% chance of 
+ flooding)
+DESCRIPTION:Predicted high tide 8.30 ft MLLW at 1:27 PM at NOAA tide stat
+ ion Salmon Falls River (South Berwick) (8419997). Predicted only: no wat
+ er level sensor here\, so the chance comes from the NOAA gauge at Seavey
+  Island (Kittery\, Portsmouth Harbor). Check the National Weather Servic
+ e water level forecast for Seavey Island (Kittery\, Portsmouth Harbor) b
+ efore you go: https://water.noaa.gov/gauges/seim1 . Map flooding with th
+ e Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-me-SALF-20270223@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270223T131600
+DTEND;TZID=America/New_York:20270223T151600
+SUMMARY:King tide near Salmon Falls River (South Berwick) (47% chance of 
+ flooding)
+DESCRIPTION:Predicted high tide 8.01 ft MLLW at 2:16 PM at NOAA tide stat
+ ion Salmon Falls River (South Berwick) (8419997). Predicted only: no wat
+ er level sensor here\, so the chance comes from the NOAA gauge at Seavey
+  Island (Kittery\, Portsmouth Harbor). Check the National Weather Servic
+ e water level forecast for Seavey Island (Kittery\, Portsmouth Harbor) b
+ efore you go: https://water.noaa.gov/gauges/seim1 . Map flooding with th
+ e Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-me-SALF-20270224@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270224T013800
+DTEND;TZID=America/New_York:20270224T033800
+SUMMARY:Amplified tide near Salmon Falls River (South Berwick) (40% chanc
+ e of flooding)
+DESCRIPTION:Predicted high tide 7.96 ft MLLW at 2:38 AM at NOAA tide stat
+ ion Salmon Falls River (South Berwick) (8419997). Predicted only: no wat
+ er level sensor here\, so the chance comes from the NOAA gauge at Seavey
+  Island (Kittery\, Portsmouth Harbor). Check the National Weather Servic
+ e water level forecast for Seavey Island (Kittery\, Portsmouth Harbor) b
+ efore you go: https://water.noaa.gov/gauges/seim1 . Map flooding with th
+ e Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-me-SALF-20270321@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270321T113100
+DTEND;TZID=America/New_York:20270321T133100
+SUMMARY:Amplified tide near Salmon Falls River (South Berwick) (41% chanc
+ e of flooding)
+DESCRIPTION:Predicted high tide 7.96 ft MLLW at 12:31 PM at NOAA tide sta
+ tion Salmon Falls River (South Berwick) (8419997). Predicted only: no wa
+ ter level sensor here\, so the chance comes from the NOAA gauge at Seave
+ y Island (Kittery\, Portsmouth Harbor). Check the National Weather Servi
+ ce water level forecast for Seavey Island (Kittery\, Portsmouth Harbor) 
+ before you go: https://water.noaa.gov/gauges/seim1 . Map flooding with t
+ he Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-me-SALF-20270322@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270322T122200
+DTEND;TZID=America/New_York:20270322T142200
+SUMMARY:Amplified tide near Salmon Falls River (South Berwick) (45% chanc
+ e of flooding)
+DESCRIPTION:Predicted high tide 7.99 ft MLLW at 1:22 PM at NOAA tide stat
+ ion Salmon Falls River (South Berwick) (8419997). Predicted only: no wat
+ er level sensor here\, so the chance comes from the NOAA gauge at Seavey
+  Island (Kittery\, Portsmouth Harbor). Check the National Weather Servic
+ e water level forecast for Seavey Island (Kittery\, Portsmouth Harbor) b
+ efore you go: https://water.noaa.gov/gauges/seim1 . Map flooding with th
+ e Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-me-SALF-20270323@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270323T004300
+DTEND;TZID=America/New_York:20270323T024300
+SUMMARY:King tide near Salmon Falls River (South Berwick) (54% chance of 
+ flooding)
+DESCRIPTION:Predicted high tide 8.07 ft MLLW at 1:43 AM at NOAA tide stat
+ ion Salmon Falls River (South Berwick) (8419997). Predicted only: no wat
+ er level sensor here\, so the chance comes from the NOAA gauge at Seavey
+  Island (Kittery\, Portsmouth Harbor). Check the National Weather Servic
+ e water level forecast for Seavey Island (Kittery\, Portsmouth Harbor) b
+ efore you go: https://water.noaa.gov/gauges/seim1 . Map flooding with th
+ e Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-me-SALF-20270324@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270324T012700
+DTEND;TZID=America/New_York:20270324T032700
+SUMMARY:King tide near Salmon Falls River (South Berwick) (60% chance of 
+ flooding)
+DESCRIPTION:Predicted high tide 8.10 ft MLLW at 2:27 AM at NOAA tide stat
+ ion Salmon Falls River (South Berwick) (8419997). Predicted only: no wat
+ er level sensor here\, so the chance comes from the NOAA gauge at Seavey
+  Island (Kittery\, Portsmouth Harbor). Check the National Weather Servic
+ e water level forecast for Seavey Island (Kittery\, Portsmouth Harbor) b
+ efore you go: https://water.noaa.gov/gauges/seim1 . Map flooding with th
+ e Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-me-SALF-20270325@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270325T020900
+DTEND;TZID=America/New_York:20270325T040900
+SUMMARY:Amplified tide near Salmon Falls River (South Berwick) (42% chanc
+ e of flooding)
+DESCRIPTION:Predicted high tide 7.97 ft MLLW at 3:09 AM at NOAA tide stat
+ ion Salmon Falls River (South Berwick) (8419997). Predicted only: no wat
+ er level sensor here\, so the chance comes from the NOAA gauge at Seavey
+  Island (Kittery\, Portsmouth Harbor). Check the National Weather Servic
+ e water level forecast for Seavey Island (Kittery\, Portsmouth Harbor) b
+ efore you go: https://water.noaa.gov/gauges/seim1 . Map flooding with th
+ e Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-me-SALF-20270409@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270409T013300
+DTEND;TZID=America/New_York:20270409T033300
+SUMMARY:Amplified tide near Salmon Falls River (South Berwick) (26% chanc
+ e of flooding)
+DESCRIPTION:Predicted high tide 7.84 ft MLLW at 2:33 AM at NOAA tide stat
+ ion Salmon Falls River (South Berwick) (8419997). Predicted only: no wat
+ er level sensor here\, so the chance comes from the NOAA gauge at Seavey
+  Island (Kittery\, Portsmouth Harbor). Check the National Weather Servic
+ e water level forecast for Seavey Island (Kittery\, Portsmouth Harbor) b
+ efore you go: https://water.noaa.gov/gauges/seim1 . Map flooding with th
+ e Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-me-SALF-20270410@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270410T021400
+DTEND;TZID=America/New_York:20270410T041400
+SUMMARY:Amplified tide near Salmon Falls River (South Berwick) (31% chanc
+ e of flooding)
+DESCRIPTION:Predicted high tide 7.88 ft MLLW at 3:14 AM at NOAA tide stat
+ ion Salmon Falls River (South Berwick) (8419997). Predicted only: no wat
+ er level sensor here\, so the chance comes from the NOAA gauge at Seavey
+  Island (Kittery\, Portsmouth Harbor). Check the National Weather Servic
+ e water level forecast for Seavey Island (Kittery\, Portsmouth Harbor) b
+ efore you go: https://water.noaa.gov/gauges/seim1 . Map flooding with th
+ e Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-me-SALF-20270411@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270411T025900
+DTEND;TZID=America/New_York:20270411T045900
+SUMMARY:Amplified tide near Salmon Falls River (South Berwick) (25% chanc
+ e of flooding)
+DESCRIPTION:Predicted high tide 7.82 ft MLLW at 3:59 AM at NOAA tide stat
+ ion Salmon Falls River (South Berwick) (8419997). Predicted only: no wat
+ er level sensor here\, so the chance comes from the NOAA gauge at Seavey
+  Island (Kittery\, Portsmouth Harbor). Check the National Weather Servic
+ e water level forecast for Seavey Island (Kittery\, Portsmouth Harbor) b
+ efore you go: https://water.noaa.gov/gauges/seim1 . Map flooding with th
+ e Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-me-SALF-20270420@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270419T233500
+DTEND;TZID=America/New_York:20270420T013500
+SUMMARY:Amplified tide near Salmon Falls River (South Berwick) (39% chanc
+ e of flooding)
+DESCRIPTION:Predicted high tide 7.95 ft MLLW at 12:35 AM at NOAA tide sta
+ tion Salmon Falls River (South Berwick) (8419997). Predicted only: no wa
+ ter level sensor here\, so the chance comes from the NOAA gauge at Seave
+ y Island (Kittery\, Portsmouth Harbor). Check the National Weather Servi
+ ce water level forecast for Seavey Island (Kittery\, Portsmouth Harbor) 
+ before you go: https://water.noaa.gov/gauges/seim1 . Map flooding with t
+ he Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-me-SALF-20270421@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270421T001900
+DTEND;TZID=America/New_York:20270421T021900
+SUMMARY:King tide near Salmon Falls River (South Berwick) (51% chance of 
+ flooding)
+DESCRIPTION:Predicted high tide 8.04 ft MLLW at 1:19 AM at NOAA tide stat
+ ion Salmon Falls River (South Berwick) (8419997). Predicted only: no wat
+ er level sensor here\, so the chance comes from the NOAA gauge at Seavey
+  Island (Kittery\, Portsmouth Harbor). Check the National Weather Servic
+ e water level forecast for Seavey Island (Kittery\, Portsmouth Harbor) b
+ efore you go: https://water.noaa.gov/gauges/seim1 . Map flooding with th
+ e Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-me-SALF-20270422@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270422T010100
+DTEND;TZID=America/New_York:20270422T030100
+SUMMARY:Amplified tide near Salmon Falls River (South Berwick) (45% chanc
+ e of flooding)
+DESCRIPTION:Predicted high tide 8.00 ft MLLW at 2:01 AM at NOAA tide stat
+ ion Salmon Falls River (South Berwick) (8419997). Predicted only: no wat
+ er level sensor here\, so the chance comes from the NOAA gauge at Seavey
+  Island (Kittery\, Portsmouth Harbor). Check the National Weather Servic
+ e water level forecast for Seavey Island (Kittery\, Portsmouth Harbor) b
+ efore you go: https://water.noaa.gov/gauges/seim1 . Map flooding with th
+ e Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-me-SALF-20270423@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270423T014200
+DTEND;TZID=America/New_York:20270423T034200
+SUMMARY:Amplified tide near Salmon Falls River (South Berwick) (26% chanc
+ e of flooding)
+DESCRIPTION:Predicted high tide 7.84 ft MLLW at 2:42 AM at NOAA tide stat
+ ion Salmon Falls River (South Berwick) (8419997). Predicted only: no wat
+ er level sensor here\, so the chance comes from the NOAA gauge at Seavey
+  Island (Kittery\, Portsmouth Harbor). Check the National Weather Servic
+ e water level forecast for Seavey Island (Kittery\, Portsmouth Harbor) b
+ efore you go: https://water.noaa.gov/gauges/seim1 . Map flooding with th
+ e Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-me-SALF-20270506@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270505T234200
+DTEND;TZID=America/New_York:20270506T014200
+SUMMARY:Amplified tide near Salmon Falls River (South Berwick) (24% chanc
+ e of flooding)
+DESCRIPTION:Predicted high tide 7.81 ft MLLW at 12:42 AM at NOAA tide sta
+ tion Salmon Falls River (South Berwick) (8419997). Predicted only: no wa
+ ter level sensor here\, so the chance comes from the NOAA gauge at Seave
+ y Island (Kittery\, Portsmouth Harbor). Check the National Weather Servi
+ ce water level forecast for Seavey Island (Kittery\, Portsmouth Harbor) 
+ before you go: https://water.noaa.gov/gauges/seim1 . Map flooding with t
+ he Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-me-SALF-20270507@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270507T002400
+DTEND;TZID=America/New_York:20270507T022400
+SUMMARY:King tide near Salmon Falls River (South Berwick) (52% chance of 
+ flooding)
+DESCRIPTION:Predicted high tide 8.05 ft MLLW at 1:24 AM at NOAA tide stat
+ ion Salmon Falls River (South Berwick) (8419997). Predicted only: no wat
+ er level sensor here\, so the chance comes from the NOAA gauge at Seavey
+  Island (Kittery\, Portsmouth Harbor). Check the National Weather Servic
+ e water level forecast for Seavey Island (Kittery\, Portsmouth Harbor) b
+ efore you go: https://water.noaa.gov/gauges/seim1 . Map flooding with th
+ e Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-me-SALF-20270508@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270508T010800
+DTEND;TZID=America/New_York:20270508T030800
+SUMMARY:King tide near Salmon Falls River (South Berwick) (71% chance of 
+ flooding)
+DESCRIPTION:Predicted high tide 8.20 ft MLLW at 2:08 AM at NOAA tide stat
+ ion Salmon Falls River (South Berwick) (8419997). Predicted only: no wat
+ er level sensor here\, so the chance comes from the NOAA gauge at Seavey
+  Island (Kittery\, Portsmouth Harbor). Check the National Weather Servic
+ e water level forecast for Seavey Island (Kittery\, Portsmouth Harbor) b
+ efore you go: https://water.noaa.gov/gauges/seim1 . Map flooding with th
+ e Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-me-SALF-20270509@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270509T015600
+DTEND;TZID=America/New_York:20270509T035600
+SUMMARY:King tide near Salmon Falls River (South Berwick) (73% chance of 
+ flooding)
+DESCRIPTION:Predicted high tide 8.23 ft MLLW at 2:56 AM at NOAA tide stat
+ ion Salmon Falls River (South Berwick) (8419997). Predicted only: no wat
+ er level sensor here\, so the chance comes from the NOAA gauge at Seavey
+  Island (Kittery\, Portsmouth Harbor). Check the National Weather Servic
+ e water level forecast for Seavey Island (Kittery\, Portsmouth Harbor) b
+ efore you go: https://water.noaa.gov/gauges/seim1 . Map flooding with th
+ e Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-me-SALF-20270510@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270510T024600
+DTEND;TZID=America/New_York:20270510T044600
+SUMMARY:King tide near Salmon Falls River (South Berwick) (62% chance of 
+ flooding)
+DESCRIPTION:Predicted high tide 8.14 ft MLLW at 3:46 AM at NOAA tide stat
+ ion Salmon Falls River (South Berwick) (8419997). Predicted only: no wat
+ er level sensor here\, so the chance comes from the NOAA gauge at Seavey
+  Island (Kittery\, Portsmouth Harbor). Check the National Weather Servic
+ e water level forecast for Seavey Island (Kittery\, Portsmouth Harbor) b
+ efore you go: https://water.noaa.gov/gauges/seim1 . Map flooding with th
+ e Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-me-SALF-20270511@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270511T034200
+DTEND;TZID=America/New_York:20270511T054200
+SUMMARY:Amplified tide near Salmon Falls River (South Berwick) (38% chanc
+ e of flooding)
+DESCRIPTION:Predicted high tide 7.94 ft MLLW at 4:42 AM at NOAA tide stat
+ ion Salmon Falls River (South Berwick) (8419997). Predicted only: no wat
+ er level sensor here\, so the chance comes from the NOAA gauge at Seavey
+  Island (Kittery\, Portsmouth Harbor). Check the National Weather Servic
+ e water level forecast for Seavey Island (Kittery\, Portsmouth Harbor) b
+ efore you go: https://water.noaa.gov/gauges/seim1 . Map flooding with th
+ e Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-me-SALF-20270519@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270518T231200
+DTEND;TZID=America/New_York:20270519T011200
+SUMMARY:Amplified tide near Salmon Falls River (South Berwick) (28% chanc
+ e of flooding)
+DESCRIPTION:Predicted high tide 7.85 ft MLLW at 12:12 AM at NOAA tide sta
+ tion Salmon Falls River (South Berwick) (8419997). Predicted only: no wa
+ ter level sensor here\, so the chance comes from the NOAA gauge at Seave
+ y Island (Kittery\, Portsmouth Harbor). Check the National Weather Servi
+ ce water level forecast for Seavey Island (Kittery\, Portsmouth Harbor) 
+ before you go: https://water.noaa.gov/gauges/seim1 . Map flooding with t
+ he Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-me-SALF-20270520@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270519T235500
+DTEND;TZID=America/New_York:20270520T015500
+SUMMARY:Amplified tide near Salmon Falls River (South Berwick) (28% chanc
+ e of flooding)
+DESCRIPTION:Predicted high tide 7.85 ft MLLW at 12:55 AM at NOAA tide sta
+ tion Salmon Falls River (South Berwick) (8419997). Predicted only: no wa
+ ter level sensor here\, so the chance comes from the NOAA gauge at Seave
+ y Island (Kittery\, Portsmouth Harbor). Check the National Weather Servi
+ ce water level forecast for Seavey Island (Kittery\, Portsmouth Harbor) 
+ before you go: https://water.noaa.gov/gauges/seim1 . Map flooding with t
+ he Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-me-SALF-20270604@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270603T230900
+DTEND;TZID=America/New_York:20270604T010900
+SUMMARY:King tide near Salmon Falls River (South Berwick) (52% chance of 
+ flooding)
+DESCRIPTION:Predicted high tide 8.05 ft MLLW at 12:09 AM at NOAA tide sta
+ tion Salmon Falls River (South Berwick) (8419997). Predicted only: no wa
+ ter level sensor here\, so the chance comes from the NOAA gauge at Seave
+ y Island (Kittery\, Portsmouth Harbor). Check the National Weather Servi
+ ce water level forecast for Seavey Island (Kittery\, Portsmouth Harbor) 
+ before you go: https://water.noaa.gov/gauges/seim1 . Map flooding with t
+ he Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-me-SALF-20270605@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270604T235800
+DTEND;TZID=America/New_York:20270605T015800
+SUMMARY:King tide near Salmon Falls River (South Berwick) (81% chance of 
+ flooding)
+DESCRIPTION:Predicted high tide 8.31 ft MLLW at 12:58 AM at NOAA tide sta
+ tion Salmon Falls River (South Berwick) (8419997). Predicted only: no wa
+ ter level sensor here\, so the chance comes from the NOAA gauge at Seave
+ y Island (Kittery\, Portsmouth Harbor). Check the National Weather Servi
+ ce water level forecast for Seavey Island (Kittery\, Portsmouth Harbor) 
+ before you go: https://water.noaa.gov/gauges/seim1 . Map flooding with t
+ he Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-me-SALF-20270606@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270606T004900
+DTEND;TZID=America/New_York:20270606T024900
+SUMMARY:King tide near Salmon Falls River (South Berwick) (91% chance of 
+ flooding)
+DESCRIPTION:Predicted high tide 8.47 ft MLLW at 1:49 AM at NOAA tide stat
+ ion Salmon Falls River (South Berwick) (8419997). Predicted only: no wat
+ er level sensor here\, so the chance comes from the NOAA gauge at Seavey
+  Island (Kittery\, Portsmouth Harbor). Check the National Weather Servic
+ e water level forecast for Seavey Island (Kittery\, Portsmouth Harbor) b
+ efore you go: https://water.noaa.gov/gauges/seim1 . Map flooding with th
+ e Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-me-SALF-20270607@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270607T014200
+DTEND;TZID=America/New_York:20270607T034200
+SUMMARY:King tide near Salmon Falls River (South Berwick) (93% chance of 
+ flooding)
+DESCRIPTION:Predicted high tide 8.52 ft MLLW at 2:42 AM at NOAA tide stat
+ ion Salmon Falls River (South Berwick) (8419997). Predicted only: no wat
+ er level sensor here\, so the chance comes from the NOAA gauge at Seavey
+  Island (Kittery\, Portsmouth Harbor). Check the National Weather Servic
+ e water level forecast for Seavey Island (Kittery\, Portsmouth Harbor) b
+ efore you go: https://water.noaa.gov/gauges/seim1 . Map flooding with th
+ e Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-me-SALF-20270608@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270608T023600
+DTEND;TZID=America/New_York:20270608T043600
+SUMMARY:King tide near Salmon Falls River (South Berwick) (88% chance of 
+ flooding)
+DESCRIPTION:Predicted high tide 8.42 ft MLLW at 3:36 AM at NOAA tide stat
+ ion Salmon Falls River (South Berwick) (8419997). Predicted only: no wat
+ er level sensor here\, so the chance comes from the NOAA gauge at Seavey
+  Island (Kittery\, Portsmouth Harbor). Check the National Weather Servic
+ e water level forecast for Seavey Island (Kittery\, Portsmouth Harbor) b
+ efore you go: https://water.noaa.gov/gauges/seim1 . Map flooding with th
+ e Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-me-SALF-20270609@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270609T033300
+DTEND;TZID=America/New_York:20270609T053300
+SUMMARY:King tide near Salmon Falls River (South Berwick) (69% chance of 
+ flooding)
+DESCRIPTION:Predicted high tide 8.18 ft MLLW at 4:33 AM at NOAA tide stat
+ ion Salmon Falls River (South Berwick) (8419997). Predicted only: no wat
+ er level sensor here\, so the chance comes from the NOAA gauge at Seavey
+  Island (Kittery\, Portsmouth Harbor). Check the National Weather Servic
+ e water level forecast for Seavey Island (Kittery\, Portsmouth Harbor) b
+ efore you go: https://water.noaa.gov/gauges/seim1 . Map flooding with th
+ e Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-me-SALF-20270610@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270610T043400
+DTEND;TZID=America/New_York:20270610T063400
+SUMMARY:Amplified tide near Salmon Falls River (South Berwick) (28% chanc
+ e of flooding)
+DESCRIPTION:Predicted high tide 7.86 ft MLLW at 5:34 AM at NOAA tide stat
+ ion Salmon Falls River (South Berwick) (8419997). Predicted only: no wat
+ er level sensor here\, so the chance comes from the NOAA gauge at Seavey
+  Island (Kittery\, Portsmouth Harbor). Check the National Weather Servic
+ e water level forecast for Seavey Island (Kittery\, Portsmouth Harbor) b
+ efore you go: https://water.noaa.gov/gauges/seim1 . Map flooding with th
+ e Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-me-SALF-20270701@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270701T214900
+DTEND;TZID=America/New_York:20270701T234900
+SUMMARY:Amplified tide near Salmon Falls River (South Berwick) (26% chanc
+ e of flooding)
+DESCRIPTION:Predicted high tide 7.84 ft MLLW at 10:49 PM at NOAA tide sta
+ tion Salmon Falls River (South Berwick) (8419997). Predicted only: no wa
+ ter level sensor here\, so the chance comes from the NOAA gauge at Seave
+ y Island (Kittery\, Portsmouth Harbor). Check the National Weather Servi
+ ce water level forecast for Seavey Island (Kittery\, Portsmouth Harbor) 
+ before you go: https://water.noaa.gov/gauges/seim1 . Map flooding with t
+ he Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-me-SALF-20270702@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270702T224400
+DTEND;TZID=America/New_York:20270703T004400
+SUMMARY:King tide near Salmon Falls River (South Berwick) (67% chance of 
+ flooding)
+DESCRIPTION:Predicted high tide 8.18 ft MLLW at 11:44 PM at NOAA tide sta
+ tion Salmon Falls River (South Berwick) (8419997). Predicted only: no wa
+ ter level sensor here\, so the chance comes from the NOAA gauge at Seave
+ y Island (Kittery\, Portsmouth Harbor). Check the National Weather Servi
+ ce water level forecast for Seavey Island (Kittery\, Portsmouth Harbor) 
+ before you go: https://water.noaa.gov/gauges/seim1 . Map flooding with t
+ he Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-me-SALF-20270704@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270703T233900
+DTEND;TZID=America/New_York:20270704T013900
+SUMMARY:King tide near Salmon Falls River (South Berwick) (90% chance of 
+ flooding)
+DESCRIPTION:Predicted high tide 8.46 ft MLLW at 12:39 AM at NOAA tide sta
+ tion Salmon Falls River (South Berwick) (8419997). Predicted only: no wa
+ ter level sensor here\, so the chance comes from the NOAA gauge at Seave
+ y Island (Kittery\, Portsmouth Harbor). Check the National Weather Servi
+ ce water level forecast for Seavey Island (Kittery\, Portsmouth Harbor) 
+ before you go: https://water.noaa.gov/gauges/seim1 . Map flooding with t
+ he Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-me-SALF-20270705@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270705T003400
+DTEND;TZID=America/New_York:20270705T023400
+SUMMARY:King tide near Salmon Falls River (South Berwick) (96% chance of 
+ flooding)
+DESCRIPTION:Predicted high tide 8.64 ft MLLW at 1:34 AM at NOAA tide stat
+ ion Salmon Falls River (South Berwick) (8419997). Predicted only: no wat
+ er level sensor here\, so the chance comes from the NOAA gauge at Seavey
+  Island (Kittery\, Portsmouth Harbor). Check the National Weather Servic
+ e water level forecast for Seavey Island (Kittery\, Portsmouth Harbor) b
+ efore you go: https://water.noaa.gov/gauges/seim1 . Map flooding with th
+ e Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-me-SALF-20270706@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270706T012900
+DTEND;TZID=America/New_York:20270706T032900
+SUMMARY:King tide near Salmon Falls River (South Berwick) (97% chance of 
+ flooding)
+DESCRIPTION:Predicted high tide 8.69 ft MLLW at 2:29 AM at NOAA tide stat
+ ion Salmon Falls River (South Berwick) (8419997). Predicted only: no wat
+ er level sensor here\, so the chance comes from the NOAA gauge at Seavey
+  Island (Kittery\, Portsmouth Harbor). Check the National Weather Servic
+ e water level forecast for Seavey Island (Kittery\, Portsmouth Harbor) b
+ efore you go: https://water.noaa.gov/gauges/seim1 . Map flooding with th
+ e Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-me-SALF-20270707@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270707T022400
+DTEND;TZID=America/New_York:20270707T042400
+SUMMARY:King tide near Salmon Falls River (South Berwick) (95% chance of 
+ flooding)
+DESCRIPTION:Predicted high tide 8.57 ft MLLW at 3:24 AM at NOAA tide stat
+ ion Salmon Falls River (South Berwick) (8419997). Predicted only: no wat
+ er level sensor here\, so the chance comes from the NOAA gauge at Seavey
+  Island (Kittery\, Portsmouth Harbor). Check the National Weather Servic
+ e water level forecast for Seavey Island (Kittery\, Portsmouth Harbor) b
+ efore you go: https://water.noaa.gov/gauges/seim1 . Map flooding with th
+ e Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-me-SALF-20270708@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270708T031900
+DTEND;TZID=America/New_York:20270708T051900
+SUMMARY:King tide near Salmon Falls River (South Berwick) (78% chance of 
+ flooding)
+DESCRIPTION:Predicted high tide 8.28 ft MLLW at 4:19 AM at NOAA tide stat
+ ion Salmon Falls River (South Berwick) (8419997). Predicted only: no wat
+ er level sensor here\, so the chance comes from the NOAA gauge at Seavey
+  Island (Kittery\, Portsmouth Harbor). Check the National Weather Servic
+ e water level forecast for Seavey Island (Kittery\, Portsmouth Harbor) b
+ efore you go: https://water.noaa.gov/gauges/seim1 . Map flooding with th
+ e Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-me-SALF-20270709@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270709T041800
+DTEND;TZID=America/New_York:20270709T061800
+SUMMARY:Amplified tide near Salmon Falls River (South Berwick) (31% chanc
+ e of flooding)
+DESCRIPTION:Predicted high tide 7.87 ft MLLW at 5:18 AM at NOAA tide stat
+ ion Salmon Falls River (South Berwick) (8419997). Predicted only: no wat
+ er level sensor here\, so the chance comes from the NOAA gauge at Seavey
+  Island (Kittery\, Portsmouth Harbor). Check the National Weather Servic
+ e water level forecast for Seavey Island (Kittery\, Portsmouth Harbor) b
+ efore you go: https://water.noaa.gov/gauges/seim1 . Map flooding with th
+ e Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-me-SALF-20270730@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270730T212600
+DTEND;TZID=America/New_York:20270730T232600
+SUMMARY:Amplified tide near Salmon Falls River (South Berwick) (26% chanc
+ e of flooding)
+DESCRIPTION:Predicted high tide 7.83 ft MLLW at 10:26 PM at NOAA tide sta
+ tion Salmon Falls River (South Berwick) (8419997). Predicted only: no wa
+ ter level sensor here\, so the chance comes from the NOAA gauge at Seave
+ y Island (Kittery\, Portsmouth Harbor). Check the National Weather Servi
+ ce water level forecast for Seavey Island (Kittery\, Portsmouth Harbor) 
+ before you go: https://water.noaa.gov/gauges/seim1 . Map flooding with t
+ he Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-me-SALF-20270731@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270731T222600
+DTEND;TZID=America/New_York:20270801T002600
+SUMMARY:King tide near Salmon Falls River (South Berwick) (69% chance of 
+ flooding)
+DESCRIPTION:Predicted high tide 8.19 ft MLLW at 11:26 PM at NOAA tide sta
+ tion Salmon Falls River (South Berwick) (8419997). Predicted only: no wa
+ ter level sensor here\, so the chance comes from the NOAA gauge at Seave
+ y Island (Kittery\, Portsmouth Harbor). Check the National Weather Servi
+ ce water level forecast for Seavey Island (Kittery\, Portsmouth Harbor) 
+ before you go: https://water.noaa.gov/gauges/seim1 . Map flooding with t
+ he Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-me-SALF-20270802@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270801T232400
+DTEND;TZID=America/New_York:20270802T012400
+SUMMARY:King tide near Salmon Falls River (South Berwick) (92% chance of 
+ flooding)
+DESCRIPTION:Predicted high tide 8.49 ft MLLW at 12:24 AM at NOAA tide sta
+ tion Salmon Falls River (South Berwick) (8419997). Predicted only: no wa
+ ter level sensor here\, so the chance comes from the NOAA gauge at Seave
+ y Island (Kittery\, Portsmouth Harbor). Check the National Weather Servi
+ ce water level forecast for Seavey Island (Kittery\, Portsmouth Harbor) 
+ before you go: https://water.noaa.gov/gauges/seim1 . Map flooding with t
+ he Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-me-SALF-20270803@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270803T002000
+DTEND;TZID=America/New_York:20270803T022000
+SUMMARY:King tide near Salmon Falls River (South Berwick) (97% chance of 
+ flooding)
+DESCRIPTION:Predicted high tide 8.67 ft MLLW at 1:20 AM at NOAA tide stat
+ ion Salmon Falls River (South Berwick) (8419997). Predicted only: no wat
+ er level sensor here\, so the chance comes from the NOAA gauge at Seavey
+  Island (Kittery\, Portsmouth Harbor). Check the National Weather Servic
+ e water level forecast for Seavey Island (Kittery\, Portsmouth Harbor) b
+ efore you go: https://water.noaa.gov/gauges/seim1 . Map flooding with th
+ e Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-me-SALF-20270804@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270804T011500
+DTEND;TZID=America/New_York:20270804T031500
+SUMMARY:King tide near Salmon Falls River (South Berwick) (97% chance of 
+ flooding)
+DESCRIPTION:Predicted high tide 8.69 ft MLLW at 2:15 AM at NOAA tide stat
+ ion Salmon Falls River (South Berwick) (8419997). Predicted only: no wat
+ er level sensor here\, so the chance comes from the NOAA gauge at Seavey
+  Island (Kittery\, Portsmouth Harbor). Check the National Weather Servic
+ e water level forecast for Seavey Island (Kittery\, Portsmouth Harbor) b
+ efore you go: https://water.noaa.gov/gauges/seim1 . Map flooding with th
+ e Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-me-SALF-20270805@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270805T020800
+DTEND;TZID=America/New_York:20270805T040800
+SUMMARY:King tide near Salmon Falls River (South Berwick) (93% chance of 
+ flooding)
+DESCRIPTION:Predicted high tide 8.52 ft MLLW at 3:08 AM at NOAA tide stat
+ ion Salmon Falls River (South Berwick) (8419997). Predicted only: no wat
+ er level sensor here\, so the chance comes from the NOAA gauge at Seavey
+  Island (Kittery\, Portsmouth Harbor). Check the National Weather Servic
+ e water level forecast for Seavey Island (Kittery\, Portsmouth Harbor) b
+ efore you go: https://water.noaa.gov/gauges/seim1 . Map flooding with th
+ e Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-me-SALF-20270806@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270806T030100
+DTEND;TZID=America/New_York:20270806T050100
+SUMMARY:King tide near Salmon Falls River (South Berwick) (67% chance of 
+ flooding)
+DESCRIPTION:Predicted high tide 8.17 ft MLLW at 4:01 AM at NOAA tide stat
+ ion Salmon Falls River (South Berwick) (8419997). Predicted only: no wat
+ er level sensor here\, so the chance comes from the NOAA gauge at Seavey
+  Island (Kittery\, Portsmouth Harbor). Check the National Weather Servic
+ e water level forecast for Seavey Island (Kittery\, Portsmouth Harbor) b
+ efore you go: https://water.noaa.gov/gauges/seim1 . Map flooding with th
+ e Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-me-SALF-20270807@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270807T162500
+DTEND;TZID=America/New_York:20270807T182500
+SUMMARY:Amplified tide near Salmon Falls River (South Berwick) (28% chanc
+ e of flooding)
+DESCRIPTION:Predicted high tide 7.85 ft MLLW at 5:25 PM at NOAA tide stat
+ ion Salmon Falls River (South Berwick) (8419997). Predicted only: no wat
+ er level sensor here\, so the chance comes from the NOAA gauge at Seavey
+  Island (Kittery\, Portsmouth Harbor). Check the National Weather Servic
+ e water level forecast for Seavey Island (Kittery\, Portsmouth Harbor) b
+ efore you go: https://water.noaa.gov/gauges/seim1 . Map flooding with th
+ e Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-me-SALF-20270829@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270829T221300
+DTEND;TZID=America/New_York:20270830T001300
+SUMMARY:King tide near Salmon Falls River (South Berwick) (58% chance of 
+ flooding)
+DESCRIPTION:Predicted high tide 8.10 ft MLLW at 11:13 PM at NOAA tide sta
+ tion Salmon Falls River (South Berwick) (8419997). Predicted only: no wa
+ ter level sensor here\, so the chance comes from the NOAA gauge at Seave
+ y Island (Kittery\, Portsmouth Harbor). Check the National Weather Servi
+ ce water level forecast for Seavey Island (Kittery\, Portsmouth Harbor) 
+ before you go: https://water.noaa.gov/gauges/seim1 . Map flooding with t
+ he Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-me-SALF-20270831@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270830T231000
+DTEND;TZID=America/New_York:20270831T011000
+SUMMARY:King tide near Salmon Falls River (South Berwick) (86% chance of 
+ flooding)
+DESCRIPTION:Predicted high tide 8.37 ft MLLW at 12:10 AM at NOAA tide sta
+ tion Salmon Falls River (South Berwick) (8419997). Predicted only: no wa
+ ter level sensor here\, so the chance comes from the NOAA gauge at Seave
+ y Island (Kittery\, Portsmouth Harbor). Check the National Weather Servi
+ ce water level forecast for Seavey Island (Kittery\, Portsmouth Harbor) 
+ before you go: https://water.noaa.gov/gauges/seim1 . Map flooding with t
+ he Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-me-SALF-20270901@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270901T000500
+DTEND;TZID=America/New_York:20270901T020500
+SUMMARY:King tide near Salmon Falls River (South Berwick) (92% chance of 
+ flooding)
+DESCRIPTION:Predicted high tide 8.50 ft MLLW at 1:05 AM at NOAA tide stat
+ ion Salmon Falls River (South Berwick) (8419997). Predicted only: no wat
+ er level sensor here\, so the chance comes from the NOAA gauge at Seavey
+  Island (Kittery\, Portsmouth Harbor). Check the National Weather Servic
+ e water level forecast for Seavey Island (Kittery\, Portsmouth Harbor) b
+ efore you go: https://water.noaa.gov/gauges/seim1 . Map flooding with th
+ e Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-me-SALF-20270902@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270902T005800
+DTEND;TZID=America/New_York:20270902T025800
+SUMMARY:King tide near Salmon Falls River (South Berwick) (90% chance of 
+ flooding)
+DESCRIPTION:Predicted high tide 8.46 ft MLLW at 1:58 AM at NOAA tide stat
+ ion Salmon Falls River (South Berwick) (8419997). Predicted only: no wat
+ er level sensor here\, so the chance comes from the NOAA gauge at Seavey
+  Island (Kittery\, Portsmouth Harbor). Check the National Weather Servic
+ e water level forecast for Seavey Island (Kittery\, Portsmouth Harbor) b
+ efore you go: https://water.noaa.gov/gauges/seim1 . Map flooding with th
+ e Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-me-SALF-20270903@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270903T141300
+DTEND;TZID=America/New_York:20270903T161300
+SUMMARY:King tide near Salmon Falls River (South Berwick) (76% chance of 
+ flooding)
+DESCRIPTION:Predicted high tide 8.24 ft MLLW at 3:13 PM at NOAA tide stat
+ ion Salmon Falls River (South Berwick) (8419997). Predicted only: no wat
+ er level sensor here\, so the chance comes from the NOAA gauge at Seavey
+  Island (Kittery\, Portsmouth Harbor). Check the National Weather Servic
+ e water level forecast for Seavey Island (Kittery\, Portsmouth Harbor) b
+ efore you go: https://water.noaa.gov/gauges/seim1 . Map flooding with th
+ e Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-me-SALF-20270904@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270904T150100
+DTEND;TZID=America/New_York:20270904T170100
+SUMMARY:King tide near Salmon Falls River (South Berwick) (57% chance of 
+ flooding)
+DESCRIPTION:Predicted high tide 8.09 ft MLLW at 4:01 PM at NOAA tide stat
+ ion Salmon Falls River (South Berwick) (8419997). Predicted only: no wat
+ er level sensor here\, so the chance comes from the NOAA gauge at Seavey
+  Island (Kittery\, Portsmouth Harbor). Check the National Weather Servic
+ e water level forecast for Seavey Island (Kittery\, Portsmouth Harbor) b
+ efore you go: https://water.noaa.gov/gauges/seim1 . Map flooding with th
+ e Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-me-SALF-20270927@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270927T220100
+DTEND;TZID=America/New_York:20270928T000100
+SUMMARY:Amplified tide near Salmon Falls River (South Berwick) (29% chanc
+ e of flooding)
+DESCRIPTION:Predicted high tide 7.87 ft MLLW at 11:01 PM at NOAA tide sta
+ tion Salmon Falls River (South Berwick) (8419997). Predicted only: no wa
+ ter level sensor here\, so the chance comes from the NOAA gauge at Seave
+ y Island (Kittery\, Portsmouth Harbor). Check the National Weather Servi
+ ce water level forecast for Seavey Island (Kittery\, Portsmouth Harbor) 
+ before you go: https://water.noaa.gov/gauges/seim1 . Map flooding with t
+ he Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-me-SALF-20270928@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270928T225700
+DTEND;TZID=America/New_York:20270929T005700
+SUMMARY:King tide near Salmon Falls River (South Berwick) (53% chance of 
+ flooding)
+DESCRIPTION:Predicted high tide 8.06 ft MLLW at 11:57 PM at NOAA tide sta
+ tion Salmon Falls River (South Berwick) (8419997). Predicted only: no wa
+ ter level sensor here\, so the chance comes from the NOAA gauge at Seave
+ y Island (Kittery\, Portsmouth Harbor). Check the National Weather Servi
+ ce water level forecast for Seavey Island (Kittery\, Portsmouth Harbor) 
+ before you go: https://water.noaa.gov/gauges/seim1 . Map flooding with t
+ he Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-me-SALF-20270929@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270929T112500
+DTEND;TZID=America/New_York:20270929T132500
+SUMMARY:Amplified tide near Salmon Falls River (South Berwick) (43% chanc
+ e of flooding)
+DESCRIPTION:Predicted high tide 7.98 ft MLLW at 12:25 PM at NOAA tide sta
+ tion Salmon Falls River (South Berwick) (8419997). Predicted only: no wa
+ ter level sensor here\, so the chance comes from the NOAA gauge at Seave
+ y Island (Kittery\, Portsmouth Harbor). Check the National Weather Servi
+ ce water level forecast for Seavey Island (Kittery\, Portsmouth Harbor) 
+ before you go: https://water.noaa.gov/gauges/seim1 . Map flooding with t
+ he Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-me-SALF-20270930@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270930T121200
+DTEND;TZID=America/New_York:20270930T141200
+SUMMARY:King tide near Salmon Falls River (South Berwick) (75% chance of 
+ flooding)
+DESCRIPTION:Predicted high tide 8.24 ft MLLW at 1:12 PM at NOAA tide stat
+ ion Salmon Falls River (South Berwick) (8419997). Predicted only: no wat
+ er level sensor here\, so the chance comes from the NOAA gauge at Seavey
+  Island (Kittery\, Portsmouth Harbor). Check the National Weather Servic
+ e water level forecast for Seavey Island (Kittery\, Portsmouth Harbor) b
+ efore you go: https://water.noaa.gov/gauges/seim1 . Map flooding with th
+ e Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-me-SALF-20271001@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271001T125900
+DTEND;TZID=America/New_York:20271001T145900
+SUMMARY:King tide near Salmon Falls River (South Berwick) (83% chance of 
+ flooding)
+DESCRIPTION:Predicted high tide 8.34 ft MLLW at 1:59 PM at NOAA tide stat
+ ion Salmon Falls River (South Berwick) (8419997). Predicted only: no wat
+ er level sensor here\, so the chance comes from the NOAA gauge at Seavey
+  Island (Kittery\, Portsmouth Harbor). Check the National Weather Servic
+ e water level forecast for Seavey Island (Kittery\, Portsmouth Harbor) b
+ efore you go: https://water.noaa.gov/gauges/seim1 . Map flooding with th
+ e Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-me-SALF-20271002@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271002T134500
+DTEND;TZID=America/New_York:20271002T154500
+SUMMARY:King tide near Salmon Falls River (South Berwick) (75% chance of 
+ flooding)
+DESCRIPTION:Predicted high tide 8.24 ft MLLW at 2:45 PM at NOAA tide stat
+ ion Salmon Falls River (South Berwick) (8419997). Predicted only: no wat
+ er level sensor here\, so the chance comes from the NOAA gauge at Seavey
+  Island (Kittery\, Portsmouth Harbor). Check the National Weather Servic
+ e water level forecast for Seavey Island (Kittery\, Portsmouth Harbor) b
+ efore you go: https://water.noaa.gov/gauges/seim1 . Map flooding with th
+ e Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-me-SALF-20271003@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271003T143000
+DTEND;TZID=America/New_York:20271003T163000
+SUMMARY:Amplified tide near Salmon Falls River (South Berwick) (45% chanc
+ e of flooding)
+DESCRIPTION:Predicted high tide 8.00 ft MLLW at 3:30 PM at NOAA tide stat
+ ion Salmon Falls River (South Berwick) (8419997). Predicted only: no wat
+ er level sensor here\, so the chance comes from the NOAA gauge at Seavey
+  Island (Kittery\, Portsmouth Harbor). Check the National Weather Servic
+ e water level forecast for Seavey Island (Kittery\, Portsmouth Harbor) b
+ efore you go: https://water.noaa.gov/gauges/seim1 . Map flooding with th
+ e Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-me-SALF-20271027@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271027T101500
+DTEND;TZID=America/New_York:20271027T121500
+SUMMARY:Amplified tide near Salmon Falls River (South Berwick) (24% chanc
+ e of flooding)
+DESCRIPTION:Predicted high tide 7.81 ft MLLW at 11:15 AM at NOAA tide sta
+ tion Salmon Falls River (South Berwick) (8419997). Predicted only: no wa
+ ter level sensor here\, so the chance comes from the NOAA gauge at Seave
+ y Island (Kittery\, Portsmouth Harbor). Check the National Weather Servi
+ ce water level forecast for Seavey Island (Kittery\, Portsmouth Harbor) 
+ before you go: https://water.noaa.gov/gauges/seim1 . Map flooding with t
+ he Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-me-SALF-20271028@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271028T110300
+DTEND;TZID=America/New_York:20271028T130300
+SUMMARY:King tide near Salmon Falls River (South Berwick) (58% chance of 
+ flooding)
+DESCRIPTION:Predicted high tide 8.10 ft MLLW at 12:03 PM at NOAA tide sta
+ tion Salmon Falls River (South Berwick) (8419997). Predicted only: no wa
+ ter level sensor here\, so the chance comes from the NOAA gauge at Seave
+ y Island (Kittery\, Portsmouth Harbor). Check the National Weather Servi
+ ce water level forecast for Seavey Island (Kittery\, Portsmouth Harbor) 
+ before you go: https://water.noaa.gov/gauges/seim1 . Map flooding with t
+ he Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-me-SALF-20271029@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271029T115000
+DTEND;TZID=America/New_York:20271029T135000
+SUMMARY:King tide near Salmon Falls River (South Berwick) (73% chance of 
+ flooding)
+DESCRIPTION:Predicted high tide 8.23 ft MLLW at 12:50 PM at NOAA tide sta
+ tion Salmon Falls River (South Berwick) (8419997). Predicted only: no wa
+ ter level sensor here\, so the chance comes from the NOAA gauge at Seave
+ y Island (Kittery\, Portsmouth Harbor). Check the National Weather Servi
+ ce water level forecast for Seavey Island (Kittery\, Portsmouth Harbor) 
+ before you go: https://water.noaa.gov/gauges/seim1 . Map flooding with t
+ he Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-me-SALF-20271030@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271030T123500
+DTEND;TZID=America/New_York:20271030T143500
+SUMMARY:King tide near Salmon Falls River (South Berwick) (72% chance of 
+ flooding)
+DESCRIPTION:Predicted high tide 8.22 ft MLLW at 1:35 PM at NOAA tide stat
+ ion Salmon Falls River (South Berwick) (8419997). Predicted only: no wat
+ er level sensor here\, so the chance comes from the NOAA gauge at Seavey
+  Island (Kittery\, Portsmouth Harbor). Check the National Weather Servic
+ e water level forecast for Seavey Island (Kittery\, Portsmouth Harbor) b
+ efore you go: https://water.noaa.gov/gauges/seim1 . Map flooding with th
+ e Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-me-SALF-20271031@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271031T131900
+DTEND;TZID=America/New_York:20271031T151900
+SUMMARY:King tide near Salmon Falls River (South Berwick) (54% chance of 
+ flooding)
+DESCRIPTION:Predicted high tide 8.06 ft MLLW at 2:19 PM at NOAA tide stat
+ ion Salmon Falls River (South Berwick) (8419997). Predicted only: no wat
+ er level sensor here\, so the chance comes from the NOAA gauge at Seavey
+  Island (Kittery\, Portsmouth Harbor). Check the National Weather Servic
+ e water level forecast for Seavey Island (Kittery\, Portsmouth Harbor) b
+ efore you go: https://water.noaa.gov/gauges/seim1 . Map flooding with th
+ e Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-me-SALF-20271101@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271101T140400
+DTEND;TZID=America/New_York:20271101T160400
+SUMMARY:Amplified tide near Salmon Falls River (South Berwick) (24% chanc
+ e of flooding)
+DESCRIPTION:Predicted high tide 7.81 ft MLLW at 3:04 PM at NOAA tide stat
+ ion Salmon Falls River (South Berwick) (8419997). Predicted only: no wat
+ er level sensor here\, so the chance comes from the NOAA gauge at Seavey
+  Island (Kittery\, Portsmouth Harbor). Check the National Weather Servic
+ e water level forecast for Seavey Island (Kittery\, Portsmouth Harbor) b
+ efore you go: https://water.noaa.gov/gauges/seim1 . Map flooding with th
+ e Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-me-SALF-20271114@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271114T110400
+DTEND;TZID=America/New_York:20271114T130400
+SUMMARY:Amplified tide near Salmon Falls River (South Berwick) (25% chanc
+ e of flooding)
+DESCRIPTION:Predicted high tide 7.82 ft MLLW at 12:04 PM at NOAA tide sta
+ tion Salmon Falls River (South Berwick) (8419997). Predicted only: no wa
+ ter level sensor here\, so the chance comes from the NOAA gauge at Seave
+ y Island (Kittery\, Portsmouth Harbor). Check the National Weather Servi
+ ce water level forecast for Seavey Island (Kittery\, Portsmouth Harbor) 
+ before you go: https://water.noaa.gov/gauges/seim1 . Map flooding with t
+ he Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-me-SALF-20271115@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271115T114600
+DTEND;TZID=America/New_York:20271115T134600
+SUMMARY:Amplified tide near Salmon Falls River (South Berwick) (41% chanc
+ e of flooding)
+DESCRIPTION:Predicted high tide 7.96 ft MLLW at 12:46 PM at NOAA tide sta
+ tion Salmon Falls River (South Berwick) (8419997). Predicted only: no wa
+ ter level sensor here\, so the chance comes from the NOAA gauge at Seave
+ y Island (Kittery\, Portsmouth Harbor). Check the National Weather Servi
+ ce water level forecast for Seavey Island (Kittery\, Portsmouth Harbor) 
+ before you go: https://water.noaa.gov/gauges/seim1 . Map flooding with t
+ he Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-me-SALF-20271116@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271116T123100
+DTEND;TZID=America/New_York:20271116T143100
+SUMMARY:King tide near Salmon Falls River (South Berwick) (48% chance of 
+ flooding)
+DESCRIPTION:Predicted high tide 8.02 ft MLLW at 1:31 PM at NOAA tide stat
+ ion Salmon Falls River (South Berwick) (8419997). Predicted only: no wat
+ er level sensor here\, so the chance comes from the NOAA gauge at Seavey
+  Island (Kittery\, Portsmouth Harbor). Check the National Weather Servic
+ e water level forecast for Seavey Island (Kittery\, Portsmouth Harbor) b
+ efore you go: https://water.noaa.gov/gauges/seim1 . Map flooding with th
+ e Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-me-SALF-20271117@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271117T131900
+DTEND;TZID=America/New_York:20271117T151900
+SUMMARY:Amplified tide near Salmon Falls River (South Berwick) (45% chanc
+ e of flooding)
+DESCRIPTION:Predicted high tide 7.99 ft MLLW at 2:19 PM at NOAA tide stat
+ ion Salmon Falls River (South Berwick) (8419997). Predicted only: no wat
+ er level sensor here\, so the chance comes from the NOAA gauge at Seavey
+  Island (Kittery\, Portsmouth Harbor). Check the National Weather Servic
+ e water level forecast for Seavey Island (Kittery\, Portsmouth Harbor) b
+ efore you go: https://water.noaa.gov/gauges/seim1 . Map flooding with th
+ e Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-me-SALF-20271118@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271118T141100
+DTEND;TZID=America/New_York:20271118T161100
+SUMMARY:Amplified tide near Salmon Falls River (South Berwick) (28% chanc
+ e of flooding)
+DESCRIPTION:Predicted high tide 7.85 ft MLLW at 3:11 PM at NOAA tide stat
+ ion Salmon Falls River (South Berwick) (8419997). Predicted only: no wat
+ er level sensor here\, so the chance comes from the NOAA gauge at Seavey
+  Island (Kittery\, Portsmouth Harbor). Check the National Weather Servic
+ e water level forecast for Seavey Island (Kittery\, Portsmouth Harbor) b
+ efore you go: https://water.noaa.gov/gauges/seim1 . Map flooding with th
+ e Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-me-SALF-20271126@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271126T094400
+DTEND;TZID=America/New_York:20271126T114400
+SUMMARY:Amplified tide near Salmon Falls River (South Berwick) (38% chanc
+ e of flooding)
+DESCRIPTION:Predicted high tide 7.93 ft MLLW at 10:44 AM at NOAA tide sta
+ tion Salmon Falls River (South Berwick) (8419997). Predicted only: no wa
+ ter level sensor here\, so the chance comes from the NOAA gauge at Seave
+ y Island (Kittery\, Portsmouth Harbor). Check the National Weather Servi
+ ce water level forecast for Seavey Island (Kittery\, Portsmouth Harbor) 
+ before you go: https://water.noaa.gov/gauges/seim1 . Map flooding with t
+ he Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-me-SALF-20271127@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271127T103100
+DTEND;TZID=America/New_York:20271127T123100
+SUMMARY:Amplified tide near Salmon Falls River (South Berwick) (43% chanc
+ e of flooding)
+DESCRIPTION:Predicted high tide 7.98 ft MLLW at 11:31 AM at NOAA tide sta
+ tion Salmon Falls River (South Berwick) (8419997). Predicted only: no wa
+ ter level sensor here\, so the chance comes from the NOAA gauge at Seave
+ y Island (Kittery\, Portsmouth Harbor). Check the National Weather Servi
+ ce water level forecast for Seavey Island (Kittery\, Portsmouth Harbor) 
+ before you go: https://water.noaa.gov/gauges/seim1 . Map flooding with t
+ he Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-me-SALF-20271128@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271128T111600
+DTEND;TZID=America/New_York:20271128T131600
+SUMMARY:Amplified tide near Salmon Falls River (South Berwick) (35% chanc
+ e of flooding)
+DESCRIPTION:Predicted high tide 7.92 ft MLLW at 12:16 PM at NOAA tide sta
+ tion Salmon Falls River (South Berwick) (8419997). Predicted only: no wa
+ ter level sensor here\, so the chance comes from the NOAA gauge at Seave
+ y Island (Kittery\, Portsmouth Harbor). Check the National Weather Servi
+ ce water level forecast for Seavey Island (Kittery\, Portsmouth Harbor) 
+ before you go: https://water.noaa.gov/gauges/seim1 . Map flooding with t
+ he Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-me-SALF-20271213@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271213T103800
+DTEND;TZID=America/New_York:20271213T123800
+SUMMARY:Amplified tide near Salmon Falls River (South Berwick) (44% chanc
+ e of flooding)
+DESCRIPTION:Predicted high tide 7.99 ft MLLW at 11:38 AM at NOAA tide sta
+ tion Salmon Falls River (South Berwick) (8419997). Predicted only: no wa
+ ter level sensor here\, so the chance comes from the NOAA gauge at Seave
+ y Island (Kittery\, Portsmouth Harbor). Check the National Weather Servi
+ ce water level forecast for Seavey Island (Kittery\, Portsmouth Harbor) 
+ before you go: https://water.noaa.gov/gauges/seim1 . Map flooding with t
+ he Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-me-SALF-20271214@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271214T112600
+DTEND;TZID=America/New_York:20271214T132600
+SUMMARY:King tide near Salmon Falls River (South Berwick) (71% chance of 
+ flooding)
+DESCRIPTION:Predicted high tide 8.20 ft MLLW at 12:26 PM at NOAA tide sta
+ tion Salmon Falls River (South Berwick) (8419997). Predicted only: no wa
+ ter level sensor here\, so the chance comes from the NOAA gauge at Seave
+ y Island (Kittery\, Portsmouth Harbor). Check the National Weather Servi
+ ce water level forecast for Seavey Island (Kittery\, Portsmouth Harbor) 
+ before you go: https://water.noaa.gov/gauges/seim1 . Map flooding with t
+ he Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-me-SALF-20271215@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271215T121600
+DTEND;TZID=America/New_York:20271215T141600
+SUMMARY:King tide near Salmon Falls River (South Berwick) (81% chance of 
+ flooding)
+DESCRIPTION:Predicted high tide 8.31 ft MLLW at 1:16 PM at NOAA tide stat
+ ion Salmon Falls River (South Berwick) (8419997). Predicted only: no wat
+ er level sensor here\, so the chance comes from the NOAA gauge at Seavey
+  Island (Kittery\, Portsmouth Harbor). Check the National Weather Servic
+ e water level forecast for Seavey Island (Kittery\, Portsmouth Harbor) b
+ efore you go: https://water.noaa.gov/gauges/seim1 . Map flooding with th
+ e Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-me-SALF-20271216@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271216T130700
+DTEND;TZID=America/New_York:20271216T150700
+SUMMARY:King tide near Salmon Falls River (South Berwick) (79% chance of 
+ flooding)
+DESCRIPTION:Predicted high tide 8.29 ft MLLW at 2:07 PM at NOAA tide stat
+ ion Salmon Falls River (South Berwick) (8419997). Predicted only: no wat
+ er level sensor here\, so the chance comes from the NOAA gauge at Seavey
+  Island (Kittery\, Portsmouth Harbor). Check the National Weather Servic
+ e water level forecast for Seavey Island (Kittery\, Portsmouth Harbor) b
+ efore you go: https://water.noaa.gov/gauges/seim1 . Map flooding with th
+ e Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-me-SALF-20271217@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271217T140000
+DTEND;TZID=America/New_York:20271217T160000
+SUMMARY:King tide near Salmon Falls River (South Berwick) (60% chance of 
+ flooding)
+DESCRIPTION:Predicted high tide 8.11 ft MLLW at 3:00 PM at NOAA tide stat
+ ion Salmon Falls River (South Berwick) (8419997). Predicted only: no wat
+ er level sensor here\, so the chance comes from the NOAA gauge at Seavey
+  Island (Kittery\, Portsmouth Harbor). Check the National Weather Servic
+ e water level forecast for Seavey Island (Kittery\, Portsmouth Harbor) b
+ efore you go: https://water.noaa.gov/gauges/seim1 . Map flooding with th
+ e Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-me-SALF-20271218@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271218T145700
+DTEND;TZID=America/New_York:20271218T165700
+SUMMARY:Amplified tide near Salmon Falls River (South Berwick) (24% chanc
+ e of flooding)
+DESCRIPTION:Predicted high tide 7.81 ft MLLW at 3:57 PM at NOAA tide stat
+ ion Salmon Falls River (South Berwick) (8419997). Predicted only: no wat
+ er level sensor here\, so the chance comes from the NOAA gauge at Seavey
+  Island (Kittery\, Portsmouth Harbor). Check the National Weather Servic
+ e water level forecast for Seavey Island (Kittery\, Portsmouth Harbor) b
+ efore you go: https://water.noaa.gov/gauges/seim1 . Map flooding with th
+ e Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,1301 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//VIMS CCRM//Maine Tidal Flooding Calendar 2027//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:2027 high tides (ME) - Kennebunkport
+X-WR-TIMEZONE:America/New_York
+REFRESH-INTERVAL;VALUE=DURATION:P7D
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:ctk2027-me-KPRT-20270120@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270120T074000
+DTEND;TZID=America/New_York:20270120T094000
+SUMMARY:King tide near Kennebunkport (63% chance of flooding)
+DESCRIPTION:Predicted high tide 10.61 ft MLLW at 8:40 AM at NOAA tide sta
+ tion Kennebunkport (8418911). Predicted only: no water level sensor here
+ \, so the chance comes from the NOAA gauge at Seavey Island (Kittery\, P
+ ortsmouth Harbor). Check the National Weather Service water level foreca
+ st for Seavey Island (Kittery\, Portsmouth Harbor) before you go: https:
+ //water.noaa.gov/gauges/seim1 . Map flooding with the Sea Level Rise app
+  for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-me-KPRT-20270121@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270121T083400
+DTEND;TZID=America/New_York:20270121T103400
+SUMMARY:King tide near Kennebunkport (94% chance of flooding)
+DESCRIPTION:Predicted high tide 11.20 ft MLLW at 9:34 AM at NOAA tide sta
+ tion Kennebunkport (8418911). Predicted only: no water level sensor here
+ \, so the chance comes from the NOAA gauge at Seavey Island (Kittery\, P
+ ortsmouth Harbor). Check the National Weather Service water level foreca
+ st for Seavey Island (Kittery\, Portsmouth Harbor) before you go: https:
+ //water.noaa.gov/gauges/seim1 . Map flooding with the Sea Level Rise app
+  for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-me-KPRT-20270122@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270122T092600
+DTEND;TZID=America/New_York:20270122T112600
+SUMMARY:King tide near Kennebunkport (98% chance of flooding)
+DESCRIPTION:Predicted high tide 11.55 ft MLLW at 10:26 AM at NOAA tide st
+ ation Kennebunkport (8418911). Predicted only: no water level sensor her
+ e\, so the chance comes from the NOAA gauge at Seavey Island (Kittery\, 
+ Portsmouth Harbor). Check the National Weather Service water level forec
+ ast for Seavey Island (Kittery\, Portsmouth Harbor) before you go: https
+ ://water.noaa.gov/gauges/seim1 . Map flooding with the Sea Level Rise ap
+ p for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-me-KPRT-20270123@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270123T101600
+DTEND;TZID=America/New_York:20270123T121600
+SUMMARY:King tide near Kennebunkport (98% chance of flooding)
+DESCRIPTION:Predicted high tide 11.58 ft MLLW at 11:16 AM at NOAA tide st
+ ation Kennebunkport (8418911). Predicted only: no water level sensor her
+ e\, so the chance comes from the NOAA gauge at Seavey Island (Kittery\, 
+ Portsmouth Harbor). Check the National Weather Service water level forec
+ ast for Seavey Island (Kittery\, Portsmouth Harbor) before you go: https
+ ://water.noaa.gov/gauges/seim1 . Map flooding with the Sea Level Rise ap
+ p for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-me-KPRT-20270124@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270124T110500
+DTEND;TZID=America/New_York:20270124T130500
+SUMMARY:King tide near Kennebunkport (95% chance of flooding)
+DESCRIPTION:Predicted high tide 11.25 ft MLLW at 12:05 PM at NOAA tide st
+ ation Kennebunkport (8418911). Predicted only: no water level sensor her
+ e\, so the chance comes from the NOAA gauge at Seavey Island (Kittery\, 
+ Portsmouth Harbor). Check the National Weather Service water level forec
+ ast for Seavey Island (Kittery\, Portsmouth Harbor) before you go: https
+ ://water.noaa.gov/gauges/seim1 . Map flooding with the Sea Level Rise ap
+ p for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-me-KPRT-20270125@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270125T115500
+DTEND;TZID=America/New_York:20270125T135500
+SUMMARY:King tide near Kennebunkport (63% chance of flooding)
+DESCRIPTION:Predicted high tide 10.60 ft MLLW at 12:55 PM at NOAA tide st
+ ation Kennebunkport (8418911). Predicted only: no water level sensor her
+ e\, so the chance comes from the NOAA gauge at Seavey Island (Kittery\, 
+ Portsmouth Harbor). Check the National Weather Service water level forec
+ ast for Seavey Island (Kittery\, Portsmouth Harbor) before you go: https
+ ://water.noaa.gov/gauges/seim1 . Map flooding with the Sea Level Rise ap
+ p for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-me-KPRT-20270218@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270218T072900
+DTEND;TZID=America/New_York:20270218T092900
+SUMMARY:King tide near Kennebunkport (57% chance of flooding)
+DESCRIPTION:Predicted high tide 10.50 ft MLLW at 8:29 AM at NOAA tide sta
+ tion Kennebunkport (8418911). Predicted only: no water level sensor here
+ \, so the chance comes from the NOAA gauge at Seavey Island (Kittery\, P
+ ortsmouth Harbor). Check the National Weather Service water level foreca
+ st for Seavey Island (Kittery\, Portsmouth Harbor) before you go: https:
+ //water.noaa.gov/gauges/seim1 . Map flooding with the Sea Level Rise app
+  for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-me-KPRT-20270219@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270219T082300
+DTEND;TZID=America/New_York:20270219T102300
+SUMMARY:King tide near Kennebunkport (91% chance of flooding)
+DESCRIPTION:Predicted high tide 11.04 ft MLLW at 9:23 AM at NOAA tide sta
+ tion Kennebunkport (8418911). Predicted only: no water level sensor here
+ \, so the chance comes from the NOAA gauge at Seavey Island (Kittery\, P
+ ortsmouth Harbor). Check the National Weather Service water level foreca
+ st for Seavey Island (Kittery\, Portsmouth Harbor) before you go: https:
+ //water.noaa.gov/gauges/seim1 . Map flooding with the Sea Level Rise app
+  for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-me-KPRT-20270220@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270220T091400
+DTEND;TZID=America/New_York:20270220T111400
+SUMMARY:King tide near Kennebunkport (96% chance of flooding)
+DESCRIPTION:Predicted high tide 11.32 ft MLLW at 10:14 AM at NOAA tide st
+ ation Kennebunkport (8418911). Predicted only: no water level sensor her
+ e\, so the chance comes from the NOAA gauge at Seavey Island (Kittery\, 
+ Portsmouth Harbor). Check the National Weather Service water level forec
+ ast for Seavey Island (Kittery\, Portsmouth Harbor) before you go: https
+ ://water.noaa.gov/gauges/seim1 . Map flooding with the Sea Level Rise ap
+ p for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-me-KPRT-20270221@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270221T100200
+DTEND;TZID=America/New_York:20270221T120200
+SUMMARY:King tide near Kennebunkport (95% chance of flooding)
+DESCRIPTION:Predicted high tide 11.27 ft MLLW at 11:02 AM at NOAA tide st
+ ation Kennebunkport (8418911). Predicted only: no water level sensor her
+ e\, so the chance comes from the NOAA gauge at Seavey Island (Kittery\, 
+ Portsmouth Harbor). Check the National Weather Service water level forec
+ ast for Seavey Island (Kittery\, Portsmouth Harbor) before you go: https
+ ://water.noaa.gov/gauges/seim1 . Map flooding with the Sea Level Rise ap
+ p for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-me-KPRT-20270222@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270222T104800
+DTEND;TZID=America/New_York:20270222T124800
+SUMMARY:King tide near Kennebunkport (85% chance of flooding)
+DESCRIPTION:Predicted high tide 10.89 ft MLLW at 11:48 AM at NOAA tide st
+ ation Kennebunkport (8418911). Predicted only: no water level sensor her
+ e\, so the chance comes from the NOAA gauge at Seavey Island (Kittery\, 
+ Portsmouth Harbor). Check the National Weather Service water level forec
+ ast for Seavey Island (Kittery\, Portsmouth Harbor) before you go: https
+ ://water.noaa.gov/gauges/seim1 . Map flooding with the Sea Level Rise ap
+ p for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-me-KPRT-20270223@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270222T231800
+DTEND;TZID=America/New_York:20270223T011800
+SUMMARY:King tide near Kennebunkport (54% chance of flooding)
+DESCRIPTION:Predicted high tide 10.46 ft MLLW at 12:18 AM at NOAA tide st
+ ation Kennebunkport (8418911). Predicted only: no water level sensor her
+ e\, so the chance comes from the NOAA gauge at Seavey Island (Kittery\, 
+ Portsmouth Harbor). Check the National Weather Service water level forec
+ ast for Seavey Island (Kittery\, Portsmouth Harbor) before you go: https
+ ://water.noaa.gov/gauges/seim1 . Map flooding with the Sea Level Rise ap
+ p for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-me-KPRT-20270224@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270224T000200
+DTEND;TZID=America/New_York:20270224T020200
+SUMMARY:Amplified tide near Kennebunkport (27% chance of flooding)
+DESCRIPTION:Predicted high tide 10.17 ft MLLW at 1:02 AM at NOAA tide sta
+ tion Kennebunkport (8418911). Predicted only: no water level sensor here
+ \, so the chance comes from the NOAA gauge at Seavey Island (Kittery\, P
+ ortsmouth Harbor). Check the National Weather Service water level foreca
+ st for Seavey Island (Kittery\, Portsmouth Harbor) before you go: https:
+ //water.noaa.gov/gauges/seim1 . Map flooding with the Sea Level Rise app
+  for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-me-KPRT-20270319@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270319T081700
+DTEND;TZID=America/New_York:20270319T101700
+SUMMARY:Amplified tide near Kennebunkport (35% chance of flooding)
+DESCRIPTION:Predicted high tide 10.29 ft MLLW at 9:17 AM at NOAA tide sta
+ tion Kennebunkport (8418911). Predicted only: no water level sensor here
+ \, so the chance comes from the NOAA gauge at Seavey Island (Kittery\, P
+ ortsmouth Harbor). Check the National Weather Service water level foreca
+ st for Seavey Island (Kittery\, Portsmouth Harbor) before you go: https:
+ //water.noaa.gov/gauges/seim1 . Map flooding with the Sea Level Rise app
+  for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-me-KPRT-20270320@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270320T091100
+DTEND;TZID=America/New_York:20270320T111100
+SUMMARY:King tide near Kennebunkport (71% chance of flooding)
+DESCRIPTION:Predicted high tide 10.67 ft MLLW at 10:11 AM at NOAA tide st
+ ation Kennebunkport (8418911). Predicted only: no water level sensor her
+ e\, so the chance comes from the NOAA gauge at Seavey Island (Kittery\, 
+ Portsmouth Harbor). Check the National Weather Service water level forec
+ ast for Seavey Island (Kittery\, Portsmouth Harbor) before you go: https
+ ://water.noaa.gov/gauges/seim1 . Map flooding with the Sea Level Rise ap
+ p for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-me-KPRT-20270321@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270321T100000
+DTEND;TZID=America/New_York:20270321T120000
+SUMMARY:King tide near Kennebunkport (80% chance of flooding)
+DESCRIPTION:Predicted high tide 10.81 ft MLLW at 11:00 AM at NOAA tide st
+ ation Kennebunkport (8418911). Predicted only: no water level sensor her
+ e\, so the chance comes from the NOAA gauge at Seavey Island (Kittery\, 
+ Portsmouth Harbor). Check the National Weather Service water level forec
+ ast for Seavey Island (Kittery\, Portsmouth Harbor) before you go: https
+ ://water.noaa.gov/gauges/seim1 . Map flooding with the Sea Level Rise ap
+ p for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-me-KPRT-20270322@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270322T104700
+DTEND;TZID=America/New_York:20270322T124700
+SUMMARY:King tide near Kennebunkport (71% chance of flooding)
+DESCRIPTION:Predicted high tide 10.67 ft MLLW at 11:47 AM at NOAA tide st
+ ation Kennebunkport (8418911). Predicted only: no water level sensor her
+ e\, so the chance comes from the NOAA gauge at Seavey Island (Kittery\, 
+ Portsmouth Harbor). Check the National Weather Service water level forec
+ ast for Seavey Island (Kittery\, Portsmouth Harbor) before you go: https
+ ://water.noaa.gov/gauges/seim1 . Map flooding with the Sea Level Rise ap
+ p for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-me-KPRT-20270323@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270322T231000
+DTEND;TZID=America/New_York:20270323T011000
+SUMMARY:King tide near Kennebunkport (69% chance of flooding)
+DESCRIPTION:Predicted high tide 10.64 ft MLLW at 12:10 AM at NOAA tide st
+ ation Kennebunkport (8418911). Predicted only: no water level sensor her
+ e\, so the chance comes from the NOAA gauge at Seavey Island (Kittery\, 
+ Portsmouth Harbor). Check the National Weather Service water level forec
+ ast for Seavey Island (Kittery\, Portsmouth Harbor) before you go: https
+ ://water.noaa.gov/gauges/seim1 . Map flooding with the Sea Level Rise ap
+ p for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-me-KPRT-20270324@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270323T235200
+DTEND;TZID=America/New_York:20270324T015200
+SUMMARY:King tide near Kennebunkport (57% chance of flooding)
+DESCRIPTION:Predicted high tide 10.51 ft MLLW at 12:52 AM at NOAA tide st
+ ation Kennebunkport (8418911). Predicted only: no water level sensor her
+ e\, so the chance comes from the NOAA gauge at Seavey Island (Kittery\, 
+ Portsmouth Harbor). Check the National Weather Service water level forec
+ ast for Seavey Island (Kittery\, Portsmouth Harbor) before you go: https
+ ://water.noaa.gov/gauges/seim1 . Map flooding with the Sea Level Rise ap
+ p for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-me-KPRT-20270325@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270325T003300
+DTEND;TZID=America/New_York:20270325T023300
+SUMMARY:Amplified tide near Kennebunkport (27% chance of flooding)
+DESCRIPTION:Predicted high tide 10.16 ft MLLW at 1:33 AM at NOAA tide sta
+ tion Kennebunkport (8418911). Predicted only: no water level sensor here
+ \, so the chance comes from the NOAA gauge at Seavey Island (Kittery\, P
+ ortsmouth Harbor). Check the National Weather Service water level foreca
+ st for Seavey Island (Kittery\, Portsmouth Harbor) before you go: https:
+ //water.noaa.gov/gauges/seim1 . Map flooding with the Sea Level Rise app
+  for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-me-KPRT-20270418@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270418T212200
+DTEND;TZID=America/New_York:20270418T232200
+SUMMARY:Amplified tide near Kennebunkport (33% chance of flooding)
+DESCRIPTION:Predicted high tide 10.26 ft MLLW at 10:22 PM at NOAA tide st
+ ation Kennebunkport (8418911). Predicted only: no water level sensor her
+ e\, so the chance comes from the NOAA gauge at Seavey Island (Kittery\, 
+ Portsmouth Harbor). Check the National Weather Service water level forec
+ ast for Seavey Island (Kittery\, Portsmouth Harbor) before you go: https
+ ://water.noaa.gov/gauges/seim1 . Map flooding with the Sea Level Rise ap
+ p for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-me-KPRT-20270419@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270419T220600
+DTEND;TZID=America/New_York:20270420T000600
+SUMMARY:King tide near Kennebunkport (56% chance of flooding)
+DESCRIPTION:Predicted high tide 10.49 ft MLLW at 11:06 PM at NOAA tide st
+ ation Kennebunkport (8418911). Predicted only: no water level sensor her
+ e\, so the chance comes from the NOAA gauge at Seavey Island (Kittery\, 
+ Portsmouth Harbor). Check the National Weather Service water level forec
+ ast for Seavey Island (Kittery\, Portsmouth Harbor) before you go: https
+ ://water.noaa.gov/gauges/seim1 . Map flooding with the Sea Level Rise ap
+ p for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-me-KPRT-20270420@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270420T224700
+DTEND;TZID=America/New_York:20270421T004700
+SUMMARY:King tide near Kennebunkport (57% chance of flooding)
+DESCRIPTION:Predicted high tide 10.51 ft MLLW at 11:47 PM at NOAA tide st
+ ation Kennebunkport (8418911). Predicted only: no water level sensor her
+ e\, so the chance comes from the NOAA gauge at Seavey Island (Kittery\, 
+ Portsmouth Harbor). Check the National Weather Service water level forec
+ ast for Seavey Island (Kittery\, Portsmouth Harbor) before you go: https
+ ://water.noaa.gov/gauges/seim1 . Map flooding with the Sea Level Rise ap
+ p for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-me-KPRT-20270422@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270421T232700
+DTEND;TZID=America/New_York:20270422T012700
+SUMMARY:Amplified tide near Kennebunkport (39% chance of flooding)
+DESCRIPTION:Predicted high tide 10.32 ft MLLW at 12:27 AM at NOAA tide st
+ ation Kennebunkport (8418911). Predicted only: no water level sensor her
+ e\, so the chance comes from the NOAA gauge at Seavey Island (Kittery\, 
+ Portsmouth Harbor). Check the National Weather Service water level forec
+ ast for Seavey Island (Kittery\, Portsmouth Harbor) before you go: https
+ ://water.noaa.gov/gauges/seim1 . Map flooding with the Sea Level Rise ap
+ p for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-me-KPRT-20270506@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270506T225100
+DTEND;TZID=America/New_York:20270507T005100
+SUMMARY:Amplified tide near Kennebunkport (41% chance of flooding)
+DESCRIPTION:Predicted high tide 10.35 ft MLLW at 11:51 PM at NOAA tide st
+ ation Kennebunkport (8418911). Predicted only: no water level sensor her
+ e\, so the chance comes from the NOAA gauge at Seavey Island (Kittery\, 
+ Portsmouth Harbor). Check the National Weather Service water level forec
+ ast for Seavey Island (Kittery\, Portsmouth Harbor) before you go: https
+ ://water.noaa.gov/gauges/seim1 . Map flooding with the Sea Level Rise ap
+ p for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-me-KPRT-20270508@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270507T233400
+DTEND;TZID=America/New_York:20270508T013400
+SUMMARY:King tide near Kennebunkport (57% chance of flooding)
+DESCRIPTION:Predicted high tide 10.50 ft MLLW at 12:34 AM at NOAA tide st
+ ation Kennebunkport (8418911). Predicted only: no water level sensor her
+ e\, so the chance comes from the NOAA gauge at Seavey Island (Kittery\, 
+ Portsmouth Harbor). Check the National Weather Service water level forec
+ ast for Seavey Island (Kittery\, Portsmouth Harbor) before you go: https
+ ://water.noaa.gov/gauges/seim1 . Map flooding with the Sea Level Rise ap
+ p for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-me-KPRT-20270509@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270509T002200
+DTEND;TZID=America/New_York:20270509T022200
+SUMMARY:King tide near Kennebunkport (56% chance of flooding)
+DESCRIPTION:Predicted high tide 10.50 ft MLLW at 1:22 AM at NOAA tide sta
+ tion Kennebunkport (8418911). Predicted only: no water level sensor here
+ \, so the chance comes from the NOAA gauge at Seavey Island (Kittery\, P
+ ortsmouth Harbor). Check the National Weather Service water level foreca
+ st for Seavey Island (Kittery\, Portsmouth Harbor) before you go: https:
+ //water.noaa.gov/gauges/seim1 . Map flooding with the Sea Level Rise app
+  for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-me-KPRT-20270510@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270510T011600
+DTEND;TZID=America/New_York:20270510T031600
+SUMMARY:Amplified tide near Kennebunkport (40% chance of flooding)
+DESCRIPTION:Predicted high tide 10.34 ft MLLW at 2:16 AM at NOAA tide sta
+ tion Kennebunkport (8418911). Predicted only: no water level sensor here
+ \, so the chance comes from the NOAA gauge at Seavey Island (Kittery\, P
+ ortsmouth Harbor). Check the National Weather Service water level foreca
+ st for Seavey Island (Kittery\, Portsmouth Harbor) before you go: https:
+ //water.noaa.gov/gauges/seim1 . Map flooding with the Sea Level Rise app
+  for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-me-KPRT-20270517@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270517T205900
+DTEND;TZID=America/New_York:20270517T225900
+SUMMARY:Amplified tide near Kennebunkport (25% chance of flooding)
+DESCRIPTION:Predicted high tide 10.13 ft MLLW at 9:59 PM at NOAA tide sta
+ tion Kennebunkport (8418911). Predicted only: no water level sensor here
+ \, so the chance comes from the NOAA gauge at Seavey Island (Kittery\, P
+ ortsmouth Harbor). Check the National Weather Service water level foreca
+ st for Seavey Island (Kittery\, Portsmouth Harbor) before you go: https:
+ //water.noaa.gov/gauges/seim1 . Map flooding with the Sea Level Rise app
+  for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-me-KPRT-20270518@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270518T214400
+DTEND;TZID=America/New_York:20270518T234400
+SUMMARY:Amplified tide near Kennebunkport (29% chance of flooding)
+DESCRIPTION:Predicted high tide 10.20 ft MLLW at 10:44 PM at NOAA tide st
+ ation Kennebunkport (8418911). Predicted only: no water level sensor her
+ e\, so the chance comes from the NOAA gauge at Seavey Island (Kittery\, 
+ Portsmouth Harbor). Check the National Weather Service water level forec
+ ast for Seavey Island (Kittery\, Portsmouth Harbor) before you go: https
+ ://water.noaa.gov/gauges/seim1 . Map flooding with the Sea Level Rise ap
+ p for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-me-KPRT-20270519@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270519T222600
+DTEND;TZID=America/New_York:20270520T002600
+SUMMARY:Amplified tide near Kennebunkport (25% chance of flooding)
+DESCRIPTION:Predicted high tide 10.13 ft MLLW at 11:26 PM at NOAA tide st
+ ation Kennebunkport (8418911). Predicted only: no water level sensor her
+ e\, so the chance comes from the NOAA gauge at Seavey Island (Kittery\, 
+ Portsmouth Harbor). Check the National Weather Service water level forec
+ ast for Seavey Island (Kittery\, Portsmouth Harbor) before you go: https
+ ://water.noaa.gov/gauges/seim1 . Map flooding with the Sea Level Rise ap
+ p for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-me-KPRT-20270603@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270603T214000
+DTEND;TZID=America/New_York:20270603T234000
+SUMMARY:Amplified tide near Kennebunkport (38% chance of flooding)
+DESCRIPTION:Predicted high tide 10.31 ft MLLW at 10:40 PM at NOAA tide st
+ ation Kennebunkport (8418911). Predicted only: no water level sensor her
+ e\, so the chance comes from the NOAA gauge at Seavey Island (Kittery\, 
+ Portsmouth Harbor). Check the National Weather Service water level forec
+ ast for Seavey Island (Kittery\, Portsmouth Harbor) before you go: https
+ ://water.noaa.gov/gauges/seim1 . Map flooding with the Sea Level Rise ap
+ p for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-me-KPRT-20270604@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270604T222800
+DTEND;TZID=America/New_York:20270605T002800
+SUMMARY:King tide near Kennebunkport (71% chance of flooding)
+DESCRIPTION:Predicted high tide 10.67 ft MLLW at 11:28 PM at NOAA tide st
+ ation Kennebunkport (8418911). Predicted only: no water level sensor her
+ e\, so the chance comes from the NOAA gauge at Seavey Island (Kittery\, 
+ Portsmouth Harbor). Check the National Weather Service water level forec
+ ast for Seavey Island (Kittery\, Portsmouth Harbor) before you go: https
+ ://water.noaa.gov/gauges/seim1 . Map flooding with the Sea Level Rise ap
+ p for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-me-KPRT-20270606@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270605T231800
+DTEND;TZID=America/New_York:20270606T011800
+SUMMARY:King tide near Kennebunkport (84% chance of flooding)
+DESCRIPTION:Predicted high tide 10.88 ft MLLW at 12:18 AM at NOAA tide st
+ ation Kennebunkport (8418911). Predicted only: no water level sensor her
+ e\, so the chance comes from the NOAA gauge at Seavey Island (Kittery\, 
+ Portsmouth Harbor). Check the National Weather Service water level forec
+ ast for Seavey Island (Kittery\, Portsmouth Harbor) before you go: https
+ ://water.noaa.gov/gauges/seim1 . Map flooding with the Sea Level Rise ap
+ p for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-me-KPRT-20270607@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270607T001100
+DTEND;TZID=America/New_York:20270607T021100
+SUMMARY:King tide near Kennebunkport (86% chance of flooding)
+DESCRIPTION:Predicted high tide 10.91 ft MLLW at 1:11 AM at NOAA tide sta
+ tion Kennebunkport (8418911). Predicted only: no water level sensor here
+ \, so the chance comes from the NOAA gauge at Seavey Island (Kittery\, P
+ ortsmouth Harbor). Check the National Weather Service water level foreca
+ st for Seavey Island (Kittery\, Portsmouth Harbor) before you go: https:
+ //water.noaa.gov/gauges/seim1 . Map flooding with the Sea Level Rise app
+  for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-me-KPRT-20270608@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270608T010800
+DTEND;TZID=America/New_York:20270608T030800
+SUMMARY:King tide near Kennebunkport (77% chance of flooding)
+DESCRIPTION:Predicted high tide 10.76 ft MLLW at 2:08 AM at NOAA tide sta
+ tion Kennebunkport (8418911). Predicted only: no water level sensor here
+ \, so the chance comes from the NOAA gauge at Seavey Island (Kittery\, P
+ ortsmouth Harbor). Check the National Weather Service water level foreca
+ st for Seavey Island (Kittery\, Portsmouth Harbor) before you go: https:
+ //water.noaa.gov/gauges/seim1 . Map flooding with the Sea Level Rise app
+  for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-me-KPRT-20270609@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270609T020700
+DTEND;TZID=America/New_York:20270609T040700
+SUMMARY:King tide near Kennebunkport (54% chance of flooding)
+DESCRIPTION:Predicted high tide 10.46 ft MLLW at 3:07 AM at NOAA tide sta
+ tion Kennebunkport (8418911). Predicted only: no water level sensor here
+ \, so the chance comes from the NOAA gauge at Seavey Island (Kittery\, P
+ ortsmouth Harbor). Check the National Weather Service water level foreca
+ st for Seavey Island (Kittery\, Portsmouth Harbor) before you go: https:
+ //water.noaa.gov/gauges/seim1 . Map flooding with the Sea Level Rise app
+  for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-me-KPRT-20270702@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270702T211600
+DTEND;TZID=America/New_York:20270702T231600
+SUMMARY:King tide near Kennebunkport (52% chance of flooding)
+DESCRIPTION:Predicted high tide 10.45 ft MLLW at 10:16 PM at NOAA tide st
+ ation Kennebunkport (8418911). Predicted only: no water level sensor her
+ e\, so the chance comes from the NOAA gauge at Seavey Island (Kittery\, 
+ Portsmouth Harbor). Check the National Weather Service water level forec
+ ast for Seavey Island (Kittery\, Portsmouth Harbor) before you go: https
+ ://water.noaa.gov/gauges/seim1 . Map flooding with the Sea Level Rise ap
+ p for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-me-KPRT-20270703@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270703T221000
+DTEND;TZID=America/New_York:20270704T001000
+SUMMARY:King tide near Kennebunkport (82% chance of flooding)
+DESCRIPTION:Predicted high tide 10.85 ft MLLW at 11:10 PM at NOAA tide st
+ ation Kennebunkport (8418911). Predicted only: no water level sensor her
+ e\, so the chance comes from the NOAA gauge at Seavey Island (Kittery\, 
+ Portsmouth Harbor). Check the National Weather Service water level forec
+ ast for Seavey Island (Kittery\, Portsmouth Harbor) before you go: https
+ ://water.noaa.gov/gauges/seim1 . Map flooding with the Sea Level Rise ap
+ p for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-me-KPRT-20270705@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270704T230500
+DTEND;TZID=America/New_York:20270705T010500
+SUMMARY:King tide near Kennebunkport (92% chance of flooding)
+DESCRIPTION:Predicted high tide 11.10 ft MLLW at 12:05 AM at NOAA tide st
+ ation Kennebunkport (8418911). Predicted only: no water level sensor her
+ e\, so the chance comes from the NOAA gauge at Seavey Island (Kittery\, 
+ Portsmouth Harbor). Check the National Weather Service water level forec
+ ast for Seavey Island (Kittery\, Portsmouth Harbor) before you go: https
+ ://water.noaa.gov/gauges/seim1 . Map flooding with the Sea Level Rise ap
+ p for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-me-KPRT-20270706@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270706T000000
+DTEND;TZID=America/New_York:20270706T020000
+SUMMARY:King tide near Kennebunkport (94% chance of flooding)
+DESCRIPTION:Predicted high tide 11.15 ft MLLW at 1:00 AM at NOAA tide sta
+ tion Kennebunkport (8418911). Predicted only: no water level sensor here
+ \, so the chance comes from the NOAA gauge at Seavey Island (Kittery\, P
+ ortsmouth Harbor). Check the National Weather Service water level foreca
+ st for Seavey Island (Kittery\, Portsmouth Harbor) before you go: https:
+ //water.noaa.gov/gauges/seim1 . Map flooding with the Sea Level Rise app
+  for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-me-KPRT-20270707@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270707T005600
+DTEND;TZID=America/New_York:20270707T025600
+SUMMARY:King tide near Kennebunkport (88% chance of flooding)
+DESCRIPTION:Predicted high tide 10.97 ft MLLW at 1:56 AM at NOAA tide sta
+ tion Kennebunkport (8418911). Predicted only: no water level sensor here
+ \, so the chance comes from the NOAA gauge at Seavey Island (Kittery\, P
+ ortsmouth Harbor). Check the National Weather Service water level foreca
+ st for Seavey Island (Kittery\, Portsmouth Harbor) before you go: https:
+ //water.noaa.gov/gauges/seim1 . Map flooding with the Sea Level Rise app
+  for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-me-KPRT-20270708@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270708T015300
+DTEND;TZID=America/New_York:20270708T035300
+SUMMARY:King tide near Kennebunkport (62% chance of flooding)
+DESCRIPTION:Predicted high tide 10.58 ft MLLW at 2:53 AM at NOAA tide sta
+ tion Kennebunkport (8418911). Predicted only: no water level sensor here
+ \, so the chance comes from the NOAA gauge at Seavey Island (Kittery\, P
+ ortsmouth Harbor). Check the National Weather Service water level foreca
+ st for Seavey Island (Kittery\, Portsmouth Harbor) before you go: https:
+ //water.noaa.gov/gauges/seim1 . Map flooding with the Sea Level Rise app
+  for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-me-KPRT-20270731@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270731T205800
+DTEND;TZID=America/New_York:20270731T225800
+SUMMARY:King tide near Kennebunkport (55% chance of flooding)
+DESCRIPTION:Predicted high tide 10.48 ft MLLW at 9:58 PM at NOAA tide sta
+ tion Kennebunkport (8418911). Predicted only: no water level sensor here
+ \, so the chance comes from the NOAA gauge at Seavey Island (Kittery\, P
+ ortsmouth Harbor). Check the National Weather Service water level foreca
+ st for Seavey Island (Kittery\, Portsmouth Harbor) before you go: https:
+ //water.noaa.gov/gauges/seim1 . Map flooding with the Sea Level Rise app
+  for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-me-KPRT-20270801@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270801T215600
+DTEND;TZID=America/New_York:20270801T235600
+SUMMARY:King tide near Kennebunkport (85% chance of flooding)
+DESCRIPTION:Predicted high tide 10.89 ft MLLW at 10:56 PM at NOAA tide st
+ ation Kennebunkport (8418911). Predicted only: no water level sensor her
+ e\, so the chance comes from the NOAA gauge at Seavey Island (Kittery\, 
+ Portsmouth Harbor). Check the National Weather Service water level forec
+ ast for Seavey Island (Kittery\, Portsmouth Harbor) before you go: https
+ ://water.noaa.gov/gauges/seim1 . Map flooding with the Sea Level Rise ap
+ p for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-me-KPRT-20270802@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270802T225200
+DTEND;TZID=America/New_York:20270803T005200
+SUMMARY:King tide near Kennebunkport (93% chance of flooding)
+DESCRIPTION:Predicted high tide 11.12 ft MLLW at 11:52 PM at NOAA tide st
+ ation Kennebunkport (8418911). Predicted only: no water level sensor her
+ e\, so the chance comes from the NOAA gauge at Seavey Island (Kittery\, 
+ Portsmouth Harbor). Check the National Weather Service water level forec
+ ast for Seavey Island (Kittery\, Portsmouth Harbor) before you go: https
+ ://water.noaa.gov/gauges/seim1 . Map flooding with the Sea Level Rise ap
+ p for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-me-KPRT-20270804@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270803T234700
+DTEND;TZID=America/New_York:20270804T014700
+SUMMARY:King tide near Kennebunkport (93% chance of flooding)
+DESCRIPTION:Predicted high tide 11.12 ft MLLW at 12:47 AM at NOAA tide st
+ ation Kennebunkport (8418911). Predicted only: no water level sensor her
+ e\, so the chance comes from the NOAA gauge at Seavey Island (Kittery\, 
+ Portsmouth Harbor). Check the National Weather Service water level forec
+ ast for Seavey Island (Kittery\, Portsmouth Harbor) before you go: https
+ ://water.noaa.gov/gauges/seim1 . Map flooding with the Sea Level Rise ap
+ p for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-me-KPRT-20270805@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270805T004100
+DTEND;TZID=America/New_York:20270805T024100
+SUMMARY:King tide near Kennebunkport (83% chance of flooding)
+DESCRIPTION:Predicted high tide 10.86 ft MLLW at 1:41 AM at NOAA tide sta
+ tion Kennebunkport (8418911). Predicted only: no water level sensor here
+ \, so the chance comes from the NOAA gauge at Seavey Island (Kittery\, P
+ ortsmouth Harbor). Check the National Weather Service water level foreca
+ st for Seavey Island (Kittery\, Portsmouth Harbor) before you go: https:
+ //water.noaa.gov/gauges/seim1 . Map flooding with the Sea Level Rise app
+  for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-me-KPRT-20270806@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270806T140500
+DTEND;TZID=America/New_York:20270806T160500
+SUMMARY:Amplified tide near Kennebunkport (46% chance of flooding)
+DESCRIPTION:Predicted high tide 10.36 ft MLLW at 3:05 PM at NOAA tide sta
+ tion Kennebunkport (8418911). Predicted only: no water level sensor here
+ \, so the chance comes from the NOAA gauge at Seavey Island (Kittery\, P
+ ortsmouth Harbor). Check the National Weather Service water level foreca
+ st for Seavey Island (Kittery\, Portsmouth Harbor) before you go: https:
+ //water.noaa.gov/gauges/seim1 . Map flooding with the Sea Level Rise app
+  for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-me-KPRT-20270807@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270807T145700
+DTEND;TZID=America/New_York:20270807T165700
+SUMMARY:Amplified tide near Kennebunkport (24% chance of flooding)
+DESCRIPTION:Predicted high tide 10.13 ft MLLW at 3:57 PM at NOAA tide sta
+ tion Kennebunkport (8418911). Predicted only: no water level sensor here
+ \, so the chance comes from the NOAA gauge at Seavey Island (Kittery\, P
+ ortsmouth Harbor). Check the National Weather Service water level foreca
+ st for Seavey Island (Kittery\, Portsmouth Harbor) before you go: https:
+ //water.noaa.gov/gauges/seim1 . Map flooding with the Sea Level Rise app
+  for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-me-KPRT-20270829@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270829T204500
+DTEND;TZID=America/New_York:20270829T224500
+SUMMARY:Amplified tide near Kennebunkport (46% chance of flooding)
+DESCRIPTION:Predicted high tide 10.39 ft MLLW at 9:45 PM at NOAA tide sta
+ tion Kennebunkport (8418911). Predicted only: no water level sensor here
+ \, so the chance comes from the NOAA gauge at Seavey Island (Kittery\, P
+ ortsmouth Harbor). Check the National Weather Service water level foreca
+ st for Seavey Island (Kittery\, Portsmouth Harbor) before you go: https:
+ //water.noaa.gov/gauges/seim1 . Map flooding with the Sea Level Rise app
+  for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-me-KPRT-20270830@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270830T214400
+DTEND;TZID=America/New_York:20270830T234400
+SUMMARY:King tide near Kennebunkport (75% chance of flooding)
+DESCRIPTION:Predicted high tide 10.73 ft MLLW at 10:44 PM at NOAA tide st
+ ation Kennebunkport (8418911). Predicted only: no water level sensor her
+ e\, so the chance comes from the NOAA gauge at Seavey Island (Kittery\, 
+ Portsmouth Harbor). Check the National Weather Service water level forec
+ ast for Seavey Island (Kittery\, Portsmouth Harbor) before you go: https
+ ://water.noaa.gov/gauges/seim1 . Map flooding with the Sea Level Rise ap
+ p for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-me-KPRT-20270831@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270831T223800
+DTEND;TZID=America/New_York:20270901T003800
+SUMMARY:King tide near Kennebunkport (84% chance of flooding)
+DESCRIPTION:Predicted high tide 10.88 ft MLLW at 11:38 PM at NOAA tide st
+ ation Kennebunkport (8418911). Predicted only: no water level sensor her
+ e\, so the chance comes from the NOAA gauge at Seavey Island (Kittery\, 
+ Portsmouth Harbor). Check the National Weather Service water level forec
+ ast for Seavey Island (Kittery\, Portsmouth Harbor) before you go: https
+ ://water.noaa.gov/gauges/seim1 . Map flooding with the Sea Level Rise ap
+ p for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-me-KPRT-20270901@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270901T110900
+DTEND;TZID=America/New_York:20270901T130900
+SUMMARY:King tide near Kennebunkport (47% chance of flooding)
+DESCRIPTION:Predicted high tide 10.41 ft MLLW at 12:09 PM at NOAA tide st
+ ation Kennebunkport (8418911). Predicted only: no water level sensor her
+ e\, so the chance comes from the NOAA gauge at Seavey Island (Kittery\, 
+ Portsmouth Harbor). Check the National Weather Service water level forec
+ ast for Seavey Island (Kittery\, Portsmouth Harbor) before you go: https
+ ://water.noaa.gov/gauges/seim1 . Map flooding with the Sea Level Rise ap
+ p for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-me-KPRT-20270902@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270902T115800
+DTEND;TZID=America/New_York:20270902T135800
+SUMMARY:King tide near Kennebunkport (79% chance of flooding)
+DESCRIPTION:Predicted high tide 10.65 ft MLLW at 12:58 PM at NOAA tide st
+ ation Kennebunkport (8418911). Predicted only: no water level sensor her
+ e\, so the chance comes from the NOAA gauge at Seavey Island (Kittery\, 
+ Portsmouth Harbor). Check the National Weather Service water level forec
+ ast for Seavey Island (Kittery\, Portsmouth Harbor) before you go: https
+ ://water.noaa.gov/gauges/seim1 . Map flooding with the Sea Level Rise ap
+ p for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-me-KPRT-20270903@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270903T124600
+DTEND;TZID=America/New_York:20270903T144600
+SUMMARY:King tide near Kennebunkport (70% chance of flooding)
+DESCRIPTION:Predicted high tide 10.65 ft MLLW at 1:46 PM at NOAA tide sta
+ tion Kennebunkport (8418911). Predicted only: no water level sensor here
+ \, so the chance comes from the NOAA gauge at Seavey Island (Kittery\, P
+ ortsmouth Harbor). Check the National Weather Service water level foreca
+ st for Seavey Island (Kittery\, Portsmouth Harbor) before you go: https:
+ //water.noaa.gov/gauges/seim1 . Map flooding with the Sea Level Rise app
+  for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-me-KPRT-20270904@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270904T133500
+DTEND;TZID=America/New_York:20270904T153500
+SUMMARY:King tide near Kennebunkport (48% chance of flooding)
+DESCRIPTION:Predicted high tide 10.42 ft MLLW at 2:35 PM at NOAA tide sta
+ tion Kennebunkport (8418911). Predicted only: no water level sensor here
+ \, so the chance comes from the NOAA gauge at Seavey Island (Kittery\, P
+ ortsmouth Harbor). Check the National Weather Service water level foreca
+ st for Seavey Island (Kittery\, Portsmouth Harbor) before you go: https:
+ //water.noaa.gov/gauges/seim1 . Map flooding with the Sea Level Rise app
+  for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-me-KPRT-20270927@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270927T203400
+DTEND;TZID=America/New_York:20270927T223400
+SUMMARY:Amplified tide near Kennebunkport (23% chance of flooding)
+DESCRIPTION:Predicted high tide 10.10 ft MLLW at 9:34 PM at NOAA tide sta
+ tion Kennebunkport (8418911). Predicted only: no water level sensor here
+ \, so the chance comes from the NOAA gauge at Seavey Island (Kittery\, P
+ ortsmouth Harbor). Check the National Weather Service water level foreca
+ st for Seavey Island (Kittery\, Portsmouth Harbor) before you go: https:
+ //water.noaa.gov/gauges/seim1 . Map flooding with the Sea Level Rise app
+  for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-me-KPRT-20270928@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270928T213100
+DTEND;TZID=America/New_York:20270928T233100
+SUMMARY:Amplified tide near Kennebunkport (38% chance of flooding)
+DESCRIPTION:Predicted high tide 10.32 ft MLLW at 10:31 PM at NOAA tide st
+ ation Kennebunkport (8418911). Predicted only: no water level sensor her
+ e\, so the chance comes from the NOAA gauge at Seavey Island (Kittery\, 
+ Portsmouth Harbor). Check the National Weather Service water level forec
+ ast for Seavey Island (Kittery\, Portsmouth Harbor) before you go: https
+ ://water.noaa.gov/gauges/seim1 . Map flooding with the Sea Level Rise ap
+ p for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-me-KPRT-20270929@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270929T095900
+DTEND;TZID=America/New_York:20270929T115900
+SUMMARY:Amplified tide near Kennebunkport (45% chance of flooding)
+DESCRIPTION:Predicted high tide 10.38 ft MLLW at 10:59 AM at NOAA tide st
+ ation Kennebunkport (8418911). Predicted only: no water level sensor her
+ e\, so the chance comes from the NOAA gauge at Seavey Island (Kittery\, 
+ Portsmouth Harbor). Check the National Weather Service water level forec
+ ast for Seavey Island (Kittery\, Portsmouth Harbor) before you go: https
+ ://water.noaa.gov/gauges/seim1 . Map flooding with the Sea Level Rise ap
+ p for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-me-KPRT-20270930@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270930T104600
+DTEND;TZID=America/New_York:20270930T124600
+SUMMARY:King tide near Kennebunkport (73% chance of flooding)
+DESCRIPTION:Predicted high tide 10.71 ft MLLW at 11:46 AM at NOAA tide st
+ ation Kennebunkport (8418911). Predicted only: no water level sensor her
+ e\, so the chance comes from the NOAA gauge at Seavey Island (Kittery\, 
+ Portsmouth Harbor). Check the National Weather Service water level forec
+ ast for Seavey Island (Kittery\, Portsmouth Harbor) before you go: https
+ ://water.noaa.gov/gauges/seim1 . Map flooding with the Sea Level Rise ap
+ p for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-me-KPRT-20271001@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271001T113300
+DTEND;TZID=America/New_York:20271001T133300
+SUMMARY:King tide near Kennebunkport (79% chance of flooding)
+DESCRIPTION:Predicted high tide 10.80 ft MLLW at 12:33 PM at NOAA tide st
+ ation Kennebunkport (8418911). Predicted only: no water level sensor her
+ e\, so the chance comes from the NOAA gauge at Seavey Island (Kittery\, 
+ Portsmouth Harbor). Check the National Weather Service water level forec
+ ast for Seavey Island (Kittery\, Portsmouth Harbor) before you go: https
+ ://water.noaa.gov/gauges/seim1 . Map flooding with the Sea Level Rise ap
+ p for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-me-KPRT-20271002@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271002T121800
+DTEND;TZID=America/New_York:20271002T141800
+SUMMARY:King tide near Kennebunkport (68% chance of flooding)
+DESCRIPTION:Predicted high tide 10.64 ft MLLW at 1:18 PM at NOAA tide sta
+ tion Kennebunkport (8418911). Predicted only: no water level sensor here
+ \, so the chance comes from the NOAA gauge at Seavey Island (Kittery\, P
+ ortsmouth Harbor). Check the National Weather Service water level foreca
+ st for Seavey Island (Kittery\, Portsmouth Harbor) before you go: https:
+ //water.noaa.gov/gauges/seim1 . Map flooding with the Sea Level Rise app
+  for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-me-KPRT-20271003@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271003T130400
+DTEND;TZID=America/New_York:20271003T150400
+SUMMARY:Amplified tide near Kennebunkport (35% chance of flooding)
+DESCRIPTION:Predicted high tide 10.28 ft MLLW at 2:04 PM at NOAA tide sta
+ tion Kennebunkport (8418911). Predicted only: no water level sensor here
+ \, so the chance comes from the NOAA gauge at Seavey Island (Kittery\, P
+ ortsmouth Harbor). Check the National Weather Service water level foreca
+ st for Seavey Island (Kittery\, Portsmouth Harbor) before you go: https:
+ //water.noaa.gov/gauges/seim1 . Map flooding with the Sea Level Rise app
+  for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-me-KPRT-20271027@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271027T085000
+DTEND;TZID=America/New_York:20271027T105000
+SUMMARY:Amplified tide near Kennebunkport (29% chance of flooding)
+DESCRIPTION:Predicted high tide 10.19 ft MLLW at 9:50 AM at NOAA tide sta
+ tion Kennebunkport (8418911). Predicted only: no water level sensor here
+ \, so the chance comes from the NOAA gauge at Seavey Island (Kittery\, P
+ ortsmouth Harbor). Check the National Weather Service water level foreca
+ st for Seavey Island (Kittery\, Portsmouth Harbor) before you go: https:
+ //water.noaa.gov/gauges/seim1 . Map flooding with the Sea Level Rise app
+  for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-me-KPRT-20271028@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271028T093900
+DTEND;TZID=America/New_York:20271028T113900
+SUMMARY:King tide near Kennebunkport (60% chance of flooding)
+DESCRIPTION:Predicted high tide 10.56 ft MLLW at 10:39 AM at NOAA tide st
+ ation Kennebunkport (8418911). Predicted only: no water level sensor her
+ e\, so the chance comes from the NOAA gauge at Seavey Island (Kittery\, 
+ Portsmouth Harbor). Check the National Weather Service water level forec
+ ast for Seavey Island (Kittery\, Portsmouth Harbor) before you go: https
+ ://water.noaa.gov/gauges/seim1 . Map flooding with the Sea Level Rise ap
+ p for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-me-KPRT-20271029@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271029T102500
+DTEND;TZID=America/New_York:20271029T122500
+SUMMARY:King tide near Kennebunkport (76% chance of flooding)
+DESCRIPTION:Predicted high tide 10.73 ft MLLW at 11:25 AM at NOAA tide st
+ ation Kennebunkport (8418911). Predicted only: no water level sensor her
+ e\, so the chance comes from the NOAA gauge at Seavey Island (Kittery\, 
+ Portsmouth Harbor). Check the National Weather Service water level forec
+ ast for Seavey Island (Kittery\, Portsmouth Harbor) before you go: https
+ ://water.noaa.gov/gauges/seim1 . Map flooding with the Sea Level Rise ap
+ p for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-me-KPRT-20271030@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271030T110900
+DTEND;TZID=America/New_York:20271030T130900
+SUMMARY:King tide near Kennebunkport (72% chance of flooding)
+DESCRIPTION:Predicted high tide 10.69 ft MLLW at 12:09 PM at NOAA tide st
+ ation Kennebunkport (8418911). Predicted only: no water level sensor her
+ e\, so the chance comes from the NOAA gauge at Seavey Island (Kittery\, 
+ Portsmouth Harbor). Check the National Weather Service water level forec
+ ast for Seavey Island (Kittery\, Portsmouth Harbor) before you go: https
+ ://water.noaa.gov/gauges/seim1 . Map flooding with the Sea Level Rise ap
+ p for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-me-KPRT-20271031@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271031T115200
+DTEND;TZID=America/New_York:20271031T135200
+SUMMARY:King tide near Kennebunkport (53% chance of flooding)
+DESCRIPTION:Predicted high tide 10.45 ft MLLW at 12:52 PM at NOAA tide st
+ ation Kennebunkport (8418911). Predicted only: no water level sensor her
+ e\, so the chance comes from the NOAA gauge at Seavey Island (Kittery\, 
+ Portsmouth Harbor). Check the National Weather Service water level forec
+ ast for Seavey Island (Kittery\, Portsmouth Harbor) before you go: https
+ ://water.noaa.gov/gauges/seim1 . Map flooding with the Sea Level Rise ap
+ p for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-me-KPRT-20271115@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271115T101700
+DTEND;TZID=America/New_York:20271115T121700
+SUMMARY:Amplified tide near Kennebunkport (39% chance of flooding)
+DESCRIPTION:Predicted high tide 10.32 ft MLLW at 11:17 AM at NOAA tide st
+ ation Kennebunkport (8418911). Predicted only: no water level sensor her
+ e\, so the chance comes from the NOAA gauge at Seavey Island (Kittery\, 
+ Portsmouth Harbor). Check the National Weather Service water level forec
+ ast for Seavey Island (Kittery\, Portsmouth Harbor) before you go: https
+ ://water.noaa.gov/gauges/seim1 . Map flooding with the Sea Level Rise ap
+ p for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-me-KPRT-20271116@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271116T110000
+DTEND;TZID=America/New_York:20271116T130000
+SUMMARY:King tide near Kennebunkport (49% chance of flooding)
+DESCRIPTION:Predicted high tide 10.43 ft MLLW at 12:00 PM at NOAA tide st
+ ation Kennebunkport (8418911). Predicted only: no water level sensor her
+ e\, so the chance comes from the NOAA gauge at Seavey Island (Kittery\, 
+ Portsmouth Harbor). Check the National Weather Service water level forec
+ ast for Seavey Island (Kittery\, Portsmouth Harbor) before you go: https
+ ://water.noaa.gov/gauges/seim1 . Map flooding with the Sea Level Rise ap
+ p for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-me-KPRT-20271117@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271117T114700
+DTEND;TZID=America/New_York:20271117T134700
+SUMMARY:Amplified tide near Kennebunkport (43% chance of flooding)
+DESCRIPTION:Predicted high tide 10.37 ft MLLW at 12:47 PM at NOAA tide st
+ ation Kennebunkport (8418911). Predicted only: no water level sensor her
+ e\, so the chance comes from the NOAA gauge at Seavey Island (Kittery\, 
+ Portsmouth Harbor). Check the National Weather Service water level forec
+ ast for Seavey Island (Kittery\, Portsmouth Harbor) before you go: https
+ ://water.noaa.gov/gauges/seim1 . Map flooding with the Sea Level Rise ap
+ p for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-me-KPRT-20271118@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271118T124000
+DTEND;TZID=America/New_York:20271118T144000
+SUMMARY:Amplified tide near Kennebunkport (26% chance of flooding)
+DESCRIPTION:Predicted high tide 10.15 ft MLLW at 1:40 PM at NOAA tide sta
+ tion Kennebunkport (8418911). Predicted only: no water level sensor here
+ \, so the chance comes from the NOAA gauge at Seavey Island (Kittery\, P
+ ortsmouth Harbor). Check the National Weather Service water level foreca
+ st for Seavey Island (Kittery\, Portsmouth Harbor) before you go: https:
+ //water.noaa.gov/gauges/seim1 . Map flooding with the Sea Level Rise app
+  for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-me-KPRT-20271125@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271125T073300
+DTEND;TZID=America/New_York:20271125T093300
+SUMMARY:Amplified tide near Kennebunkport (29% chance of flooding)
+DESCRIPTION:Predicted high tide 10.19 ft MLLW at 8:33 AM at NOAA tide sta
+ tion Kennebunkport (8418911). Predicted only: no water level sensor here
+ \, so the chance comes from the NOAA gauge at Seavey Island (Kittery\, P
+ ortsmouth Harbor). Check the National Weather Service water level foreca
+ st for Seavey Island (Kittery\, Portsmouth Harbor) before you go: https:
+ //water.noaa.gov/gauges/seim1 . Map flooding with the Sea Level Rise app
+  for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-me-KPRT-20271126@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271126T082200
+DTEND;TZID=America/New_York:20271126T102200
+SUMMARY:King tide near Kennebunkport (47% chance of flooding)
+DESCRIPTION:Predicted high tide 10.41 ft MLLW at 9:22 AM at NOAA tide sta
+ tion Kennebunkport (8418911). Predicted only: no water level sensor here
+ \, so the chance comes from the NOAA gauge at Seavey Island (Kittery\, P
+ ortsmouth Harbor). Check the National Weather Service water level foreca
+ st for Seavey Island (Kittery\, Portsmouth Harbor) before you go: https:
+ //water.noaa.gov/gauges/seim1 . Map flooding with the Sea Level Rise app
+  for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-me-KPRT-20271127@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271127T090700
+DTEND;TZID=America/New_York:20271127T110700
+SUMMARY:King tide near Kennebunkport (55% chance of flooding)
+DESCRIPTION:Predicted high tide 10.48 ft MLLW at 10:07 AM at NOAA tide st
+ ation Kennebunkport (8418911). Predicted only: no water level sensor her
+ e\, so the chance comes from the NOAA gauge at Seavey Island (Kittery\, 
+ Portsmouth Harbor). Check the National Weather Service water level forec
+ ast for Seavey Island (Kittery\, Portsmouth Harbor) before you go: https
+ ://water.noaa.gov/gauges/seim1 . Map flooding with the Sea Level Rise ap
+ p for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-me-KPRT-20271128@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271128T095000
+DTEND;TZID=America/New_York:20271128T115000
+SUMMARY:King tide near Kennebunkport (48% chance of flooding)
+DESCRIPTION:Predicted high tide 10.41 ft MLLW at 10:50 AM at NOAA tide st
+ ation Kennebunkport (8418911). Predicted only: no water level sensor her
+ e\, so the chance comes from the NOAA gauge at Seavey Island (Kittery\, 
+ Portsmouth Harbor). Check the National Weather Service water level forec
+ ast for Seavey Island (Kittery\, Portsmouth Harbor) before you go: https
+ ://water.noaa.gov/gauges/seim1 . Map flooding with the Sea Level Rise ap
+ p for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-me-KPRT-20271129@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271129T103000
+DTEND;TZID=America/New_York:20271129T123000
+SUMMARY:Amplified tide near Kennebunkport (32% chance of flooding)
+DESCRIPTION:Predicted high tide 10.23 ft MLLW at 11:30 AM at NOAA tide st
+ ation Kennebunkport (8418911). Predicted only: no water level sensor her
+ e\, so the chance comes from the NOAA gauge at Seavey Island (Kittery\, 
+ Portsmouth Harbor). Check the National Weather Service water level forec
+ ast for Seavey Island (Kittery\, Portsmouth Harbor) before you go: https
+ ://water.noaa.gov/gauges/seim1 . Map flooding with the Sea Level Rise ap
+ p for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-me-KPRT-20271213@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271213T091200
+DTEND;TZID=America/New_York:20271213T111200
+SUMMARY:King tide near Kennebunkport (57% chance of flooding)
+DESCRIPTION:Predicted high tide 10.50 ft MLLW at 10:12 AM at NOAA tide st
+ ation Kennebunkport (8418911). Predicted only: no water level sensor her
+ e\, so the chance comes from the NOAA gauge at Seavey Island (Kittery\, 
+ Portsmouth Harbor). Check the National Weather Service water level forec
+ ast for Seavey Island (Kittery\, Portsmouth Harbor) before you go: https
+ ://water.noaa.gov/gauges/seim1 . Map flooding with the Sea Level Rise ap
+ p for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-me-KPRT-20271214@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271214T095600
+DTEND;TZID=America/New_York:20271214T115600
+SUMMARY:King tide near Kennebunkport (81% chance of flooding)
+DESCRIPTION:Predicted high tide 10.84 ft MLLW at 10:56 AM at NOAA tide st
+ ation Kennebunkport (8418911). Predicted only: no water level sensor her
+ e\, so the chance comes from the NOAA gauge at Seavey Island (Kittery\, 
+ Portsmouth Harbor). Check the National Weather Service water level forec
+ ast for Seavey Island (Kittery\, Portsmouth Harbor) before you go: https
+ ://water.noaa.gov/gauges/seim1 . Map flooding with the Sea Level Rise ap
+ p for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-me-KPRT-20271215@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271215T104200
+DTEND;TZID=America/New_York:20271215T124200
+SUMMARY:King tide near Kennebunkport (88% chance of flooding)
+DESCRIPTION:Predicted high tide 10.97 ft MLLW at 11:42 AM at NOAA tide st
+ ation Kennebunkport (8418911). Predicted only: no water level sensor her
+ e\, so the chance comes from the NOAA gauge at Seavey Island (Kittery\, 
+ Portsmouth Harbor). Check the National Weather Service water level forec
+ ast for Seavey Island (Kittery\, Portsmouth Harbor) before you go: https
+ ://water.noaa.gov/gauges/seim1 . Map flooding with the Sea Level Rise ap
+ p for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-me-KPRT-20271216@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271216T113100
+DTEND;TZID=America/New_York:20271216T133100
+SUMMARY:King tide near Kennebunkport (83% chance of flooding)
+DESCRIPTION:Predicted high tide 10.86 ft MLLW at 12:31 PM at NOAA tide st
+ ation Kennebunkport (8418911). Predicted only: no water level sensor her
+ e\, so the chance comes from the NOAA gauge at Seavey Island (Kittery\, 
+ Portsmouth Harbor). Check the National Weather Service water level forec
+ ast for Seavey Island (Kittery\, Portsmouth Harbor) before you go: https
+ ://water.noaa.gov/gauges/seim1 . Map flooding with the Sea Level Rise ap
+ p for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-me-KPRT-20271217@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271217T122400
+DTEND;TZID=America/New_York:20271217T142400
+SUMMARY:King tide near Kennebunkport (55% chance of flooding)
+DESCRIPTION:Predicted high tide 10.49 ft MLLW at 1:24 PM at NOAA tide sta
+ tion Kennebunkport (8418911). Predicted only: no water level sensor here
+ \, so the chance comes from the NOAA gauge at Seavey Island (Kittery\, P
+ ortsmouth Harbor). Check the National Weather Service water level foreca
+ st for Seavey Island (Kittery\, Portsmouth Harbor) before you go: https:
+ //water.noaa.gov/gauges/seim1 . Map flooding with the Sea Level Rise app
+  for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-me-KPRT-20271226@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271226T085300
+DTEND;TZID=America/New_York:20271226T105300
+SUMMARY:Amplified tide near Kennebunkport (24% chance of flooding)
+DESCRIPTION:Predicted high tide 10.12 ft MLLW at 9:53 AM at NOAA tide sta
+ tion Kennebunkport (8418911). Predicted only: no water level sensor here
+ \, so the chance comes from the NOAA gauge at Seavey Island (Kittery\, P
+ ortsmouth Harbor). Check the National Weather Service water level foreca
+ st for Seavey Island (Kittery\, Portsmouth Harbor) before you go: https:
+ //water.noaa.gov/gauges/seim1 . Map flooding with the Sea Level Rise app
+  for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-me-KPRT-20271227@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271227T093400
+DTEND;TZID=America/New_York:20271227T113400
+SUMMARY:Amplified tide near Kennebunkport (25% chance of flooding)
+DESCRIPTION:Predicted high tide 10.14 ft MLLW at 10:34 AM at NOAA tide st
+ ation Kennebunkport (8418911). Predicted only: no water level sensor her
+ e\, so the chance comes from the NOAA gauge at Seavey Island (Kittery\, 
+ Portsmouth Harbor). Check the National Weather Service water level forec
+ ast for Seavey Island (Kittery\, Portsmouth Harbor) before you go: https
+ ://water.noaa.gov/gauges/seim1 . Map flooding with the Sea Level Rise ap
+ p for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,571 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//VIMS CCRM//Maine Tidal Flooding Calendar 2027//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:2027 high tides (ME) - Bath (Kennebec River)
+X-WR-TIMEZONE:America/New_York
+REFRESH-INTERVAL;VALUE=DURATION:P7D
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:ctk2027-me-BATH-20270122@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270122T101300
+DTEND;TZID=America/New_York:20270122T121300
+SUMMARY:Highest tides of the month near Bath (Kennebec River) (28% chance
+  of flooding)
+DESCRIPTION:Predicted high tide 8.70 ft MLLW at 11:13 AM at NOAA tide sta
+ tion Bath (Kennebec River) (8417227). Predicted only: no water level sen
+ sor here\, so the chance comes from the NOAA gauge at Portland. Check th
+ e National Weather Service water level forecast for Portland before you 
+ go: https://water.noaa.gov/gauges/casm1 . Map flooding with the Sea Leve
+ l Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-me-BATH-20270123@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270123T110500
+DTEND;TZID=America/New_York:20270123T130500
+SUMMARY:Amplified tide near Bath (Kennebec River) (36% chance of flooding)
+DESCRIPTION:Predicted high tide 8.77 ft MLLW at 12:05 PM at NOAA tide sta
+ tion Bath (Kennebec River) (8417227). Predicted only: no water level sen
+ sor here\, so the chance comes from the NOAA gauge at Portland. Check th
+ e National Weather Service water level forecast for Portland before you 
+ go: https://water.noaa.gov/gauges/casm1 . Map flooding with the Sea Leve
+ l Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-me-BATH-20270124@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270124T115700
+DTEND;TZID=America/New_York:20270124T135700
+SUMMARY:Highest tides of the month near Bath (Kennebec River) (26% chance
+  of flooding)
+DESCRIPTION:Predicted high tide 8.67 ft MLLW at 12:57 PM at NOAA tide sta
+ tion Bath (Kennebec River) (8417227). Predicted only: no water level sen
+ sor here\, so the chance comes from the NOAA gauge at Portland. Check th
+ e National Weather Service water level forecast for Portland before you 
+ go: https://water.noaa.gov/gauges/casm1 . Map flooding with the Sea Leve
+ l Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-me-BATH-20270220@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270220T100000
+DTEND;TZID=America/New_York:20270220T120000
+SUMMARY:Highest tides of the month near Bath (Kennebec River) (8% chance 
+ of flooding)
+DESCRIPTION:Predicted high tide 8.41 ft MLLW at 11:00 AM at NOAA tide sta
+ tion Bath (Kennebec River) (8417227). Predicted only: no water level sen
+ sor here\, so the chance comes from the NOAA gauge at Portland. Check th
+ e National Weather Service water level forecast for Portland before you 
+ go: https://water.noaa.gov/gauges/casm1 . Map flooding with the Sea Leve
+ l Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-me-BATH-20270221@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270221T105100
+DTEND;TZID=America/New_York:20270221T125100
+SUMMARY:Highest tides of the month near Bath (Kennebec River) (10% chance
+  of flooding)
+DESCRIPTION:Predicted high tide 8.44 ft MLLW at 11:51 AM at NOAA tide sta
+ tion Bath (Kennebec River) (8417227). Predicted only: no water level sen
+ sor here\, so the chance comes from the NOAA gauge at Portland. Check th
+ e National Weather Service water level forecast for Portland before you 
+ go: https://water.noaa.gov/gauges/casm1 . Map flooding with the Sea Leve
+ l Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-me-BATH-20270222@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270222T114000
+DTEND;TZID=America/New_York:20270222T134000
+SUMMARY:Highest tides of the month near Bath (Kennebec River) (5% chance 
+ of flooding)
+DESCRIPTION:Predicted high tide 8.30 ft MLLW at 12:40 PM at NOAA tide sta
+ tion Bath (Kennebec River) (8417227). Predicted only: no water level sen
+ sor here\, so the chance comes from the NOAA gauge at Portland. Check th
+ e National Weather Service water level forecast for Portland before you 
+ go: https://water.noaa.gov/gauges/casm1 . Map flooding with the Sea Leve
+ l Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-me-BATH-20270323@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270322T235800
+DTEND;TZID=America/New_York:20270323T015800
+SUMMARY:Highest tides of the month near Bath (Kennebec River) (3% chance 
+ of flooding)
+DESCRIPTION:Predicted high tide 8.17 ft MLLW at 12:58 AM at NOAA tide sta
+ tion Bath (Kennebec River) (8417227). Predicted only: no water level sen
+ sor here\, so the chance comes from the NOAA gauge at Portland. Check th
+ e National Weather Service water level forecast for Portland before you 
+ go: https://water.noaa.gov/gauges/casm1 . Map flooding with the Sea Leve
+ l Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-me-BATH-20270324@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270324T004100
+DTEND;TZID=America/New_York:20270324T024100
+SUMMARY:Highest tides of the month near Bath (Kennebec River) (4% chance 
+ of flooding)
+DESCRIPTION:Predicted high tide 8.24 ft MLLW at 1:41 AM at NOAA tide stat
+ ion Bath (Kennebec River) (8417227). Predicted only: no water level sens
+ or here\, so the chance comes from the NOAA gauge at Portland. Check the
+  National Weather Service water level forecast for Portland before you g
+ o: https://water.noaa.gov/gauges/casm1 . Map flooding with the Sea Level
+  Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-me-BATH-20270325@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270325T012400
+DTEND;TZID=America/New_York:20270325T032400
+SUMMARY:Highest tides of the month near Bath (Kennebec River) (3% chance 
+ of flooding)
+DESCRIPTION:Predicted high tide 8.16 ft MLLW at 2:24 AM at NOAA tide stat
+ ion Bath (Kennebec River) (8417227). Predicted only: no water level sens
+ or here\, so the chance comes from the NOAA gauge at Portland. Check the
+  National Weather Service water level forecast for Portland before you g
+ o: https://water.noaa.gov/gauges/casm1 . Map flooding with the Sea Level
+  Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-me-BATH-20270421@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270420T233300
+DTEND;TZID=America/New_York:20270421T013300
+SUMMARY:Highest tides of the month near Bath (Kennebec River) (4% chance 
+ of flooding)
+DESCRIPTION:Predicted high tide 8.24 ft MLLW at 12:33 AM at NOAA tide sta
+ tion Bath (Kennebec River) (8417227). Predicted only: no water level sen
+ sor here\, so the chance comes from the NOAA gauge at Portland. Check th
+ e National Weather Service water level forecast for Portland before you 
+ go: https://water.noaa.gov/gauges/casm1 . Map flooding with the Sea Leve
+ l Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-me-BATH-20270422@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270422T001500
+DTEND;TZID=America/New_York:20270422T021500
+SUMMARY:Highest tides of the month near Bath (Kennebec River) (3% chance 
+ of flooding)
+DESCRIPTION:Predicted high tide 8.19 ft MLLW at 1:15 AM at NOAA tide stat
+ ion Bath (Kennebec River) (8417227). Predicted only: no water level sens
+ or here\, so the chance comes from the NOAA gauge at Portland. Check the
+  National Weather Service water level forecast for Portland before you g
+ o: https://water.noaa.gov/gauges/casm1 . Map flooding with the Sea Level
+  Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-me-BATH-20270423@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270423T005600
+DTEND;TZID=America/New_York:20270423T025600
+SUMMARY:Highest tides of the month near Bath (Kennebec River) (2% chance 
+ of flooding)
+DESCRIPTION:Predicted high tide 8.04 ft MLLW at 1:56 AM at NOAA tide stat
+ ion Bath (Kennebec River) (8417227). Predicted only: no water level sens
+ or here\, so the chance comes from the NOAA gauge at Portland. Check the
+  National Weather Service water level forecast for Portland before you g
+ o: https://water.noaa.gov/gauges/casm1 . Map flooding with the Sea Level
+  Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-me-BATH-20270508@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270508T002800
+DTEND;TZID=America/New_York:20270508T022800
+SUMMARY:Highest tides of the month near Bath (Kennebec River) (10% chance
+  of flooding)
+DESCRIPTION:Predicted high tide 8.46 ft MLLW at 1:28 AM at NOAA tide stat
+ ion Bath (Kennebec River) (8417227). Predicted only: no water level sens
+ or here\, so the chance comes from the NOAA gauge at Portland. Check the
+  National Weather Service water level forecast for Portland before you g
+ o: https://water.noaa.gov/gauges/casm1 . Map flooding with the Sea Level
+  Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-me-BATH-20270509@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270509T011600
+DTEND;TZID=America/New_York:20270509T031600
+SUMMARY:Highest tides of the month near Bath (Kennebec River) (15% chance
+  of flooding)
+DESCRIPTION:Predicted high tide 8.54 ft MLLW at 2:16 AM at NOAA tide stat
+ ion Bath (Kennebec River) (8417227). Predicted only: no water level sens
+ or here\, so the chance comes from the NOAA gauge at Portland. Check the
+  National Weather Service water level forecast for Portland before you g
+ o: https://water.noaa.gov/gauges/casm1 . Map flooding with the Sea Level
+  Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-me-BATH-20270510@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270510T020800
+DTEND;TZID=America/New_York:20270510T040800
+SUMMARY:Highest tides of the month near Bath (Kennebec River) (12% chance
+  of flooding)
+DESCRIPTION:Predicted high tide 8.49 ft MLLW at 3:08 AM at NOAA tide stat
+ ion Bath (Kennebec River) (8417227). Predicted only: no water level sens
+ or here\, so the chance comes from the NOAA gauge at Portland. Check the
+  National Weather Service water level forecast for Portland before you g
+ o: https://water.noaa.gov/gauges/casm1 . Map flooding with the Sea Level
+  Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-me-BATH-20270606@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270606T000900
+DTEND;TZID=America/New_York:20270606T020900
+SUMMARY:Amplified tide near Bath (Kennebec River) (35% chance of flooding)
+DESCRIPTION:Predicted high tide 8.76 ft MLLW at 1:09 AM at NOAA tide stat
+ ion Bath (Kennebec River) (8417227). Predicted only: no water level sens
+ or here\, so the chance comes from the NOAA gauge at Portland. Check the
+  National Weather Service water level forecast for Portland before you g
+ o: https://water.noaa.gov/gauges/casm1 . Map flooding with the Sea Level
+  Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-me-BATH-20270607@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270607T010000
+DTEND;TZID=America/New_York:20270607T030000
+SUMMARY:Amplified tide near Bath (Kennebec River) (42% chance of flooding)
+DESCRIPTION:Predicted high tide 8.82 ft MLLW at 2:00 AM at NOAA tide stat
+ ion Bath (Kennebec River) (8417227). Predicted only: no water level sens
+ or here\, so the chance comes from the NOAA gauge at Portland. Check the
+  National Weather Service water level forecast for Portland before you g
+ o: https://water.noaa.gov/gauges/casm1 . Map flooding with the Sea Level
+  Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-me-BATH-20270608@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270608T015300
+DTEND;TZID=America/New_York:20270608T035300
+SUMMARY:Amplified tide near Bath (Kennebec River) (33% chance of flooding)
+DESCRIPTION:Predicted high tide 8.74 ft MLLW at 2:53 AM at NOAA tide stat
+ ion Bath (Kennebec River) (8417227). Predicted only: no water level sens
+ or here\, so the chance comes from the NOAA gauge at Portland. Check the
+  National Weather Service water level forecast for Portland before you g
+ o: https://water.noaa.gov/gauges/casm1 . Map flooding with the Sea Level
+  Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-me-BATH-20270704@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270703T230100
+DTEND;TZID=America/New_York:20270704T010100
+SUMMARY:Amplified tide near Bath (Kennebec River) (30% chance of flooding)
+DESCRIPTION:Predicted high tide 8.71 ft MLLW at 12:01 AM at NOAA tide sta
+ tion Bath (Kennebec River) (8417227). Predicted only: no water level sen
+ sor here\, so the chance comes from the NOAA gauge at Portland. Check th
+ e National Weather Service water level forecast for Portland before you 
+ go: https://water.noaa.gov/gauges/casm1 . Map flooding with the Sea Leve
+ l Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-me-BATH-20270705@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270704T235200
+DTEND;TZID=America/New_York:20270705T015200
+SUMMARY:King tide near Bath (Kennebec River) (55% chance of flooding)
+DESCRIPTION:Predicted high tide 8.90 ft MLLW at 12:52 AM at NOAA tide sta
+ tion Bath (Kennebec River) (8417227). Predicted only: no water level sen
+ sor here\, so the chance comes from the NOAA gauge at Portland. Check th
+ e National Weather Service water level forecast for Portland before you 
+ go: https://water.noaa.gov/gauges/casm1 . Map flooding with the Sea Leve
+ l Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-me-BATH-20270706@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270706T004500
+DTEND;TZID=America/New_York:20270706T024500
+SUMMARY:King tide near Bath (Kennebec River) (60% chance of flooding)
+DESCRIPTION:Predicted high tide 8.94 ft MLLW at 1:45 AM at NOAA tide stat
+ ion Bath (Kennebec River) (8417227). Predicted only: no water level sens
+ or here\, so the chance comes from the NOAA gauge at Portland. Check the
+  National Weather Service water level forecast for Portland before you g
+ o: https://water.noaa.gov/gauges/casm1 . Map flooding with the Sea Level
+  Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-me-BATH-20270707@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270707T013800
+DTEND;TZID=America/New_York:20270707T033800
+SUMMARY:Amplified tide near Bath (Kennebec River) (41% chance of flooding)
+DESCRIPTION:Predicted high tide 8.81 ft MLLW at 2:38 AM at NOAA tide stat
+ ion Bath (Kennebec River) (8417227). Predicted only: no water level sens
+ or here\, so the chance comes from the NOAA gauge at Portland. Check the
+  National Weather Service water level forecast for Portland before you g
+ o: https://water.noaa.gov/gauges/casm1 . Map flooding with the Sea Level
+  Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-me-BATH-20270803@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270802T233800
+DTEND;TZID=America/New_York:20270803T013800
+SUMMARY:King tide near Bath (Kennebec River) (48% chance of flooding)
+DESCRIPTION:Predicted high tide 8.85 ft MLLW at 12:38 AM at NOAA tide sta
+ tion Bath (Kennebec River) (8417227). Predicted only: no water level sen
+ sor here\, so the chance comes from the NOAA gauge at Portland. Check th
+ e National Weather Service water level forecast for Portland before you 
+ go: https://water.noaa.gov/gauges/casm1 . Map flooding with the Sea Leve
+ l Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-me-BATH-20270804@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270804T003000
+DTEND;TZID=America/New_York:20270804T023000
+SUMMARY:Amplified tide near Bath (Kennebec River) (46% chance of flooding)
+DESCRIPTION:Predicted high tide 8.85 ft MLLW at 1:30 AM at NOAA tide stat
+ ion Bath (Kennebec River) (8417227). Predicted only: no water level sens
+ or here\, so the chance comes from the NOAA gauge at Portland. Check the
+  National Weather Service water level forecast for Portland before you g
+ o: https://water.noaa.gov/gauges/casm1 . Map flooding with the Sea Level
+  Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-me-BATH-20270805@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270805T012100
+DTEND;TZID=America/New_York:20270805T032100
+SUMMARY:Highest tides of the month near Bath (Kennebec River) (25% chance
+  of flooding)
+DESCRIPTION:Predicted high tide 8.67 ft MLLW at 2:21 AM at NOAA tide stat
+ ion Bath (Kennebec River) (8417227). Predicted only: no water level sens
+ or here\, so the chance comes from the NOAA gauge at Portland. Check the
+  National Weather Service water level forecast for Portland before you g
+ o: https://water.noaa.gov/gauges/casm1 . Map flooding with the Sea Level
+  Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-me-BATH-20270901@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270831T232300
+DTEND;TZID=America/New_York:20270901T012300
+SUMMARY:Highest tides of the month near Bath (Kennebec River) (19% chance
+  of flooding)
+DESCRIPTION:Predicted high tide 8.60 ft MLLW at 12:23 AM at NOAA tide sta
+ tion Bath (Kennebec River) (8417227). Predicted only: no water level sen
+ sor here\, so the chance comes from the NOAA gauge at Portland. Check th
+ e National Weather Service water level forecast for Portland before you 
+ go: https://water.noaa.gov/gauges/casm1 . Map flooding with the Sea Leve
+ l Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-me-BATH-20270902@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270902T123800
+DTEND;TZID=America/New_York:20270902T143800
+SUMMARY:Highest tides of the month near Bath (Kennebec River) (15% chance
+  of flooding)
+DESCRIPTION:Predicted high tide 8.46 ft MLLW at 1:38 PM at NOAA tide stat
+ ion Bath (Kennebec River) (8417227). Predicted only: no water level sens
+ or here\, so the chance comes from the NOAA gauge at Portland. Check the
+  National Weather Service water level forecast for Portland before you g
+ o: https://water.noaa.gov/gauges/casm1 . Map flooding with the Sea Level
+  Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-me-BATH-20270903@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270903T132600
+DTEND;TZID=America/New_York:20270903T152600
+SUMMARY:Highest tides of the month near Bath (Kennebec River) (16% chance
+  of flooding)
+DESCRIPTION:Predicted high tide 8.55 ft MLLW at 2:26 PM at NOAA tide stat
+ ion Bath (Kennebec River) (8417227). Predicted only: no water level sens
+ or here\, so the chance comes from the NOAA gauge at Portland. Check the
+  National Weather Service water level forecast for Portland before you g
+ o: https://water.noaa.gov/gauges/casm1 . Map flooding with the Sea Level
+  Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-me-BATH-20271001@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271001T121400
+DTEND;TZID=America/New_York:20271001T141400
+SUMMARY:Highest tides of the month near Bath (Kennebec River) (23% chance
+  of flooding)
+DESCRIPTION:Predicted high tide 8.64 ft MLLW at 1:14 PM at NOAA tide stat
+ ion Bath (Kennebec River) (8417227). Predicted only: no water level sens
+ or here\, so the chance comes from the NOAA gauge at Portland. Check the
+  National Weather Service water level forecast for Portland before you g
+ o: https://water.noaa.gov/gauges/casm1 . Map flooding with the Sea Level
+  Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-me-BATH-20271002@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271002T125900
+DTEND;TZID=America/New_York:20271002T145900
+SUMMARY:Highest tides of the month near Bath (Kennebec River) (18% chance
+  of flooding)
+DESCRIPTION:Predicted high tide 8.59 ft MLLW at 1:59 PM at NOAA tide stat
+ ion Bath (Kennebec River) (8417227). Predicted only: no water level sens
+ or here\, so the chance comes from the NOAA gauge at Portland. Check the
+  National Weather Service water level forecast for Portland before you g
+ o: https://water.noaa.gov/gauges/casm1 . Map flooding with the Sea Level
+  Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-me-BATH-20271003@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271003T134500
+DTEND;TZID=America/New_York:20271003T154500
+SUMMARY:Highest tides of the month near Bath (Kennebec River) (7% chance 
+ of flooding)
+DESCRIPTION:Predicted high tide 8.37 ft MLLW at 2:45 PM at NOAA tide stat
+ ion Bath (Kennebec River) (8417227). Predicted only: no water level sens
+ or here\, so the chance comes from the NOAA gauge at Portland. Check the
+  National Weather Service water level forecast for Portland before you g
+ o: https://water.noaa.gov/gauges/casm1 . Map flooding with the Sea Level
+  Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-me-BATH-20271115@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271115T110600
+DTEND;TZID=America/New_York:20271115T130600
+SUMMARY:Highest tides of the month near Bath (Kennebec River) (4% chance 
+ of flooding)
+DESCRIPTION:Predicted high tide 8.23 ft MLLW at 12:06 PM at NOAA tide sta
+ tion Bath (Kennebec River) (8417227). Predicted only: no water level sen
+ sor here\, so the chance comes from the NOAA gauge at Portland. Check th
+ e National Weather Service water level forecast for Portland before you 
+ go: https://water.noaa.gov/gauges/casm1 . Map flooding with the Sea Leve
+ l Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-me-BATH-20271116@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271116T115100
+DTEND;TZID=America/New_York:20271116T135100
+SUMMARY:Highest tides of the month near Bath (Kennebec River) (6% chance 
+ of flooding)
+DESCRIPTION:Predicted high tide 8.33 ft MLLW at 12:51 PM at NOAA tide sta
+ tion Bath (Kennebec River) (8417227). Predicted only: no water level sen
+ sor here\, so the chance comes from the NOAA gauge at Portland. Check th
+ e National Weather Service water level forecast for Portland before you 
+ go: https://water.noaa.gov/gauges/casm1 . Map flooding with the Sea Leve
+ l Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-me-BATH-20271117@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271117T124000
+DTEND;TZID=America/New_York:20271117T144000
+SUMMARY:Highest tides of the month near Bath (Kennebec River) (6% chance 
+ of flooding)
+DESCRIPTION:Predicted high tide 8.33 ft MLLW at 1:40 PM at NOAA tide stat
+ ion Bath (Kennebec River) (8417227). Predicted only: no water level sens
+ or here\, so the chance comes from the NOAA gauge at Portland. Check the
+  National Weather Service water level forecast for Portland before you g
+ o: https://water.noaa.gov/gauges/casm1 . Map flooding with the Sea Level
+  Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-me-BATH-20271214@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271214T104600
+DTEND;TZID=America/New_York:20271214T124600
+SUMMARY:Highest tides of the month near Bath (Kennebec River) (9% chance 
+ of flooding)
+DESCRIPTION:Predicted high tide 8.42 ft MLLW at 11:46 AM at NOAA tide sta
+ tion Bath (Kennebec River) (8417227). Predicted only: no water level sen
+ sor here\, so the chance comes from the NOAA gauge at Portland. Check th
+ e National Weather Service water level forecast for Portland before you 
+ go: https://water.noaa.gov/gauges/casm1 . Map flooding with the Sea Leve
+ l Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-me-BATH-20271215@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271215T113400
+DTEND;TZID=America/New_York:20271215T133400
+SUMMARY:Highest tides of the month near Bath (Kennebec River) (16% chance
+  of flooding)
+DESCRIPTION:Predicted high tide 8.55 ft MLLW at 12:34 PM at NOAA tide sta
+ tion Bath (Kennebec River) (8417227). Predicted only: no water level sen
+ sor here\, so the chance comes from the NOAA gauge at Portland. Check th
+ e National Weather Service water level forecast for Portland before you 
+ go: https://water.noaa.gov/gauges/casm1 . Map flooding with the Sea Leve
+ l Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-me-BATH-20271216@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271216T122500
+DTEND;TZID=America/New_York:20271216T142500
+SUMMARY:Highest tides of the month near Bath (Kennebec River) (16% chance
+  of flooding)
+DESCRIPTION:Predicted high tide 8.55 ft MLLW at 1:25 PM at NOAA tide stat
+ ion Bath (Kennebec River) (8417227). Predicted only: no water level sens
+ or here\, so the chance comes from the NOAA gauge at Portland. Check the
+  National Weather Service water level forecast for Portland before you g
+ o: https://water.noaa.gov/gauges/casm1 . Map flooding with the Sea Level
+  Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

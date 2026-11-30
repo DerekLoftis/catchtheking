@@ -1,0 +1,1062 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//VIMS CCRM//Rhode Island Tidal Flooding Calendar 2027//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:2027 high tides (RI) - Providence
+X-WR-TIMEZONE:America/New_York
+REFRESH-INTERVAL;VALUE=DURATION:P7D
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:ctk2027-ri-PROV-20270121@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270121T053600
+DTEND;TZID=America/New_York:20270121T073600
+SUMMARY:Amplified tide near Providence (30% chance of flooding)
+DESCRIPTION:Predicted high tide 5.24 ft MLLW at 6:36 AM at NOAA gauge Pro
+ vidence (8454000). Water there has been running about 0.57 ft above pred
+ ictions. Flood level used 6.0 ft MLLW. Check the National Weather Servic
+ e water level forecast for Providence before you go: https://water.noaa.
+ gov/gauges/foxr1 . Map flooding with the Sea Level Rise app for Catch th
+ e King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ri-PROV-20270122@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270122T063000
+DTEND;TZID=America/New_York:20270122T083000
+SUMMARY:King tide near Providence (54% chance of flooding)
+DESCRIPTION:Predicted high tide 5.48 ft MLLW at 7:30 AM at NOAA gauge Pro
+ vidence (8454000). Water there has been running about 0.57 ft above pred
+ ictions. Flood level used 6.0 ft MLLW. Check the National Weather Servic
+ e water level forecast for Providence before you go: https://water.noaa.
+ gov/gauges/foxr1 . Map flooding with the Sea Level Rise app for Catch th
+ e King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ri-PROV-20270123@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270123T071800
+DTEND;TZID=America/New_York:20270123T091800
+SUMMARY:King tide near Providence (60% chance of flooding)
+DESCRIPTION:Predicted high tide 5.53 ft MLLW at 8:18 AM at NOAA gauge Pro
+ vidence (8454000). Water there has been running about 0.57 ft above pred
+ ictions. Flood level used 6.0 ft MLLW. Check the National Weather Servic
+ e water level forecast for Providence before you go: https://water.noaa.
+ gov/gauges/foxr1 . Map flooding with the Sea Level Rise app for Catch th
+ e King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ri-PROV-20270124@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270124T081200
+DTEND;TZID=America/New_York:20270124T101200
+SUMMARY:Amplified tide near Providence (45% chance of flooding)
+DESCRIPTION:Predicted high tide 5.39 ft MLLW at 9:12 AM at NOAA gauge Pro
+ vidence (8454000). Water there has been running about 0.57 ft above pred
+ ictions. Flood level used 6.0 ft MLLW. Check the National Weather Servic
+ e water level forecast for Providence before you go: https://water.noaa.
+ gov/gauges/foxr1 . Map flooding with the Sea Level Rise app for Catch th
+ e King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ri-PROV-20270220@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270220T061200
+DTEND;TZID=America/New_York:20270220T081200
+SUMMARY:Amplified tide near Providence (38% chance of flooding)
+DESCRIPTION:Predicted high tide 5.33 ft MLLW at 7:12 AM at NOAA gauge Pro
+ vidence (8454000). Water there has been running about 0.57 ft above pred
+ ictions. Flood level used 6.0 ft MLLW. Check the National Weather Servic
+ e water level forecast for Providence before you go: https://water.noaa.
+ gov/gauges/foxr1 . Map flooding with the Sea Level Rise app for Catch th
+ e King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ri-PROV-20270221@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270221T070000
+DTEND;TZID=America/New_York:20270221T090000
+SUMMARY:Amplified tide near Providence (44% chance of flooding)
+DESCRIPTION:Predicted high tide 5.36 ft MLLW at 8:00 AM at NOAA gauge Pro
+ vidence (8454000). Water there has been running about 0.57 ft above pred
+ ictions. Flood level used 6.0 ft MLLW. Check the National Weather Servic
+ e water level forecast for Providence before you go: https://water.noaa.
+ gov/gauges/foxr1 . Map flooding with the Sea Level Rise app for Catch th
+ e King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ri-PROV-20270222@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270222T074800
+DTEND;TZID=America/New_York:20270222T094800
+SUMMARY:Amplified tide near Providence (40% chance of flooding)
+DESCRIPTION:Predicted high tide 5.20 ft MLLW at 8:48 AM at NOAA gauge Pro
+ vidence (8454000). Water there has been running about 0.57 ft above pred
+ ictions. Flood level used 6.0 ft MLLW. Check the National Weather Servic
+ e water level forecast for Providence before you go: https://water.noaa.
+ gov/gauges/foxr1 . Map flooding with the Sea Level Rise app for Catch th
+ e King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ri-PROV-20270321@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270321T191800
+DTEND;TZID=America/New_York:20270321T211800
+SUMMARY:King tide near Providence (54% chance of flooding)
+DESCRIPTION:Predicted high tide 5.48 ft MLLW at 8:18 PM at NOAA gauge Pro
+ vidence (8454000). Water there has been running about 0.57 ft above pred
+ ictions. Flood level used 6.0 ft MLLW. Check the National Weather Servic
+ e water level forecast for Providence before you go: https://water.noaa.
+ gov/gauges/foxr1 . Map flooding with the Sea Level Rise app for Catch th
+ e King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ri-PROV-20270322@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270322T200600
+DTEND;TZID=America/New_York:20270322T220600
+SUMMARY:King tide near Providence (64% chance of flooding)
+DESCRIPTION:Predicted high tide 5.57 ft MLLW at 9:06 PM at NOAA gauge Pro
+ vidence (8454000). Water there has been running about 0.57 ft above pred
+ ictions. Flood level used 6.0 ft MLLW. Check the National Weather Servic
+ e water level forecast for Providence before you go: https://water.noaa.
+ gov/gauges/foxr1 . Map flooding with the Sea Level Rise app for Catch th
+ e King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ri-PROV-20270323@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270323T204800
+DTEND;TZID=America/New_York:20270323T224800
+SUMMARY:King tide near Providence (52% chance of flooding)
+DESCRIPTION:Predicted high tide 5.46 ft MLLW at 9:48 PM at NOAA gauge Pro
+ vidence (8454000). Water there has been running about 0.57 ft above pred
+ ictions. Flood level used 6.0 ft MLLW. Check the National Weather Servic
+ e water level forecast for Providence before you go: https://water.noaa.
+ gov/gauges/foxr1 . Map flooding with the Sea Level Rise app for Catch th
+ e King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ri-PROV-20270418@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270418T180900
+DTEND;TZID=America/New_York:20270418T200900
+SUMMARY:Amplified tide near Providence (42% chance of flooding)
+DESCRIPTION:Predicted high tide 5.37 ft MLLW at 7:09 PM at NOAA gauge Pro
+ vidence (8454000). Water there has been running about 0.57 ft above pred
+ ictions. Flood level used 6.0 ft MLLW. Check the National Weather Servic
+ e water level forecast for Providence before you go: https://water.noaa.
+ gov/gauges/foxr1 . Map flooding with the Sea Level Rise app for Catch th
+ e King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ri-PROV-20270419@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270419T185700
+DTEND;TZID=America/New_York:20270419T205700
+SUMMARY:King tide near Providence (63% chance of flooding)
+DESCRIPTION:Predicted high tide 5.56 ft MLLW at 7:57 PM at NOAA gauge Pro
+ vidence (8454000). Water there has been running about 0.57 ft above pred
+ ictions. Flood level used 6.0 ft MLLW. Check the National Weather Servic
+ e water level forecast for Providence before you go: https://water.noaa.
+ gov/gauges/foxr1 . Map flooding with the Sea Level Rise app for Catch th
+ e King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ri-PROV-20270420@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270420T194200
+DTEND;TZID=America/New_York:20270420T214200
+SUMMARY:King tide near Providence (64% chance of flooding)
+DESCRIPTION:Predicted high tide 5.57 ft MLLW at 8:42 PM at NOAA gauge Pro
+ vidence (8454000). Water there has been running about 0.57 ft above pred
+ ictions. Flood level used 6.0 ft MLLW. Check the National Weather Servic
+ e water level forecast for Providence before you go: https://water.noaa.
+ gov/gauges/foxr1 . Map flooding with the Sea Level Rise app for Catch th
+ e King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ri-PROV-20270421@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270421T202600
+DTEND;TZID=America/New_York:20270421T222600
+SUMMARY:Amplified tide near Providence (46% chance of flooding)
+DESCRIPTION:Predicted high tide 5.40 ft MLLW at 9:26 PM at NOAA gauge Pro
+ vidence (8454000). Water there has been running about 0.57 ft above pred
+ ictions. Flood level used 6.0 ft MLLW. Check the National Weather Servic
+ e water level forecast for Providence before you go: https://water.noaa.
+ gov/gauges/foxr1 . Map flooding with the Sea Level Rise app for Catch th
+ e King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ri-PROV-20270505@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270505T190500
+DTEND;TZID=America/New_York:20270505T210500
+SUMMARY:Amplified tide near Providence (39% chance of flooding)
+DESCRIPTION:Predicted high tide 5.34 ft MLLW at 8:05 PM at NOAA gauge Pro
+ vidence (8454000). Water there has been running about 0.57 ft above pred
+ ictions. Flood level used 6.0 ft MLLW. Check the National Weather Servic
+ e water level forecast for Providence before you go: https://water.noaa.
+ gov/gauges/foxr1 . Map flooding with the Sea Level Rise app for Catch th
+ e King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ri-PROV-20270506@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270506T195000
+DTEND;TZID=America/New_York:20270506T215000
+SUMMARY:King tide near Providence (54% chance of flooding)
+DESCRIPTION:Predicted high tide 5.48 ft MLLW at 8:50 PM at NOAA gauge Pro
+ vidence (8454000). Water there has been running about 0.57 ft above pred
+ ictions. Flood level used 6.0 ft MLLW. Check the National Weather Servic
+ e water level forecast for Providence before you go: https://water.noaa.
+ gov/gauges/foxr1 . Map flooding with the Sea Level Rise app for Catch th
+ e King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ri-PROV-20270507@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270507T203900
+DTEND;TZID=America/New_York:20270507T223900
+SUMMARY:King tide near Providence (56% chance of flooding)
+DESCRIPTION:Predicted high tide 5.49 ft MLLW at 9:39 PM at NOAA gauge Pro
+ vidence (8454000). Water there has been running about 0.57 ft above pred
+ ictions. Flood level used 6.0 ft MLLW. Check the National Weather Servic
+ e water level forecast for Providence before you go: https://water.noaa.
+ gov/gauges/foxr1 . Map flooding with the Sea Level Rise app for Catch th
+ e King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ri-PROV-20270508@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270508T213000
+DTEND;TZID=America/New_York:20270508T233000
+SUMMARY:Amplified tide near Providence (46% chance of flooding)
+DESCRIPTION:Predicted high tide 5.40 ft MLLW at 10:30 PM at NOAA gauge Pr
+ ovidence (8454000). Water there has been running about 0.57 ft above pre
+ dictions. Flood level used 6.0 ft MLLW. Check the National Weather Servi
+ ce water level forecast for Providence before you go: https://water.noaa
+ .gov/gauges/foxr1 . Map flooding with the Sea Level Rise app for Catch t
+ he King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ri-PROV-20270509@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270509T222500
+DTEND;TZID=America/New_York:20270510T002500
+SUMMARY:Amplified tide near Providence (31% chance of flooding)
+DESCRIPTION:Predicted high tide 5.25 ft MLLW at 11:25 PM at NOAA gauge Pr
+ ovidence (8454000). Water there has been running about 0.57 ft above pre
+ dictions. Flood level used 6.0 ft MLLW. Check the National Weather Servi
+ ce water level forecast for Providence before you go: https://water.noaa
+ .gov/gauges/foxr1 . Map flooding with the Sea Level Rise app for Catch t
+ he King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ri-PROV-20270517@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270517T174700
+DTEND;TZID=America/New_York:20270517T194700
+SUMMARY:Amplified tide near Providence (38% chance of flooding)
+DESCRIPTION:Predicted high tide 5.33 ft MLLW at 6:47 PM at NOAA gauge Pro
+ vidence (8454000). Water there has been running about 0.57 ft above pred
+ ictions. Flood level used 6.0 ft MLLW. Check the National Weather Servic
+ e water level forecast for Providence before you go: https://water.noaa.
+ gov/gauges/foxr1 . Map flooding with the Sea Level Rise app for Catch th
+ e King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ri-PROV-20270518@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270518T183500
+DTEND;TZID=America/New_York:20270518T203500
+SUMMARY:Amplified tide near Providence (45% chance of flooding)
+DESCRIPTION:Predicted high tide 5.40 ft MLLW at 7:35 PM at NOAA gauge Pro
+ vidence (8454000). Water there has been running about 0.57 ft above pred
+ ictions. Flood level used 6.0 ft MLLW. Check the National Weather Servic
+ e water level forecast for Providence before you go: https://water.noaa.
+ gov/gauges/foxr1 . Map flooding with the Sea Level Rise app for Catch th
+ e King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ri-PROV-20270519@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270519T192000
+DTEND;TZID=America/New_York:20270519T212000
+SUMMARY:Amplified tide near Providence (40% chance of flooding)
+DESCRIPTION:Predicted high tide 5.35 ft MLLW at 8:20 PM at NOAA gauge Pro
+ vidence (8454000). Water there has been running about 0.57 ft above pred
+ ictions. Flood level used 6.0 ft MLLW. Check the National Weather Servic
+ e water level forecast for Providence before you go: https://water.noaa.
+ gov/gauges/foxr1 . Map flooding with the Sea Level Rise app for Catch th
+ e King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ri-PROV-20270602@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270602T174900
+DTEND;TZID=America/New_York:20270602T194900
+SUMMARY:Amplified tide near Providence (28% chance of flooding)
+DESCRIPTION:Predicted high tide 5.22 ft MLLW at 6:49 PM at NOAA gauge Pro
+ vidence (8454000). Water there has been running about 0.57 ft above pred
+ ictions. Flood level used 6.0 ft MLLW. Check the National Weather Servic
+ e water level forecast for Providence before you go: https://water.noaa.
+ gov/gauges/foxr1 . Map flooding with the Sea Level Rise app for Catch th
+ e King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ri-PROV-20270603@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270603T184100
+DTEND;TZID=America/New_York:20270603T204100
+SUMMARY:King tide near Providence (57% chance of flooding)
+DESCRIPTION:Predicted high tide 5.50 ft MLLW at 7:41 PM at NOAA gauge Pro
+ vidence (8454000). Water there has been running about 0.57 ft above pred
+ ictions. Flood level used 6.0 ft MLLW. Check the National Weather Servic
+ e water level forecast for Providence before you go: https://water.noaa.
+ gov/gauges/foxr1 . Map flooding with the Sea Level Rise app for Catch th
+ e King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ri-PROV-20270604@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270604T193100
+DTEND;TZID=America/New_York:20270604T213100
+SUMMARY:King tide near Providence (76% chance of flooding)
+DESCRIPTION:Predicted high tide 5.69 ft MLLW at 8:31 PM at NOAA gauge Pro
+ vidence (8454000). Water there has been running about 0.57 ft above pred
+ ictions. Flood level used 6.0 ft MLLW. Check the National Weather Servic
+ e water level forecast for Providence before you go: https://water.noaa.
+ gov/gauges/foxr1 . Map flooding with the Sea Level Rise app for Catch th
+ e King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ri-PROV-20270605@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270605T202300
+DTEND;TZID=America/New_York:20270605T222300
+SUMMARY:King tide near Providence (82% chance of flooding)
+DESCRIPTION:Predicted high tide 5.75 ft MLLW at 9:23 PM at NOAA gauge Pro
+ vidence (8454000). Water there has been running about 0.57 ft above pred
+ ictions. Flood level used 6.0 ft MLLW. Check the National Weather Servic
+ e water level forecast for Providence before you go: https://water.noaa.
+ gov/gauges/foxr1 . Map flooding with the Sea Level Rise app for Catch th
+ e King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ri-PROV-20270606@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270606T211700
+DTEND;TZID=America/New_York:20270606T231700
+SUMMARY:King tide near Providence (77% chance of flooding)
+DESCRIPTION:Predicted high tide 5.70 ft MLLW at 10:17 PM at NOAA gauge Pr
+ ovidence (8454000). Water there has been running about 0.57 ft above pre
+ dictions. Flood level used 6.0 ft MLLW. Check the National Weather Servi
+ ce water level forecast for Providence before you go: https://water.noaa
+ .gov/gauges/foxr1 . Map flooding with the Sea Level Rise app for Catch t
+ he King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ri-PROV-20270607@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270607T221200
+DTEND;TZID=America/New_York:20270608T001200
+SUMMARY:King tide near Providence (64% chance of flooding)
+DESCRIPTION:Predicted high tide 5.57 ft MLLW at 11:12 PM at NOAA gauge Pr
+ ovidence (8454000). Water there has been running about 0.57 ft above pre
+ dictions. Flood level used 6.0 ft MLLW. Check the National Weather Servi
+ ce water level forecast for Providence before you go: https://water.noaa
+ .gov/gauges/foxr1 . Map flooding with the Sea Level Rise app for Catch t
+ he King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ri-PROV-20270609@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270608T230800
+DTEND;TZID=America/New_York:20270609T010800
+SUMMARY:Amplified tide near Providence (42% chance of flooding)
+DESCRIPTION:Predicted high tide 5.37 ft MLLW at 12:08 AM at NOAA gauge Pr
+ ovidence (8454000). Water there has been running about 0.57 ft above pre
+ dictions. Flood level used 6.0 ft MLLW. Check the National Weather Servi
+ ce water level forecast for Providence before you go: https://water.noaa
+ .gov/gauges/foxr1 . Map flooding with the Sea Level Rise app for Catch t
+ he King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ri-PROV-20270701@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270701T172400
+DTEND;TZID=America/New_York:20270701T192400
+SUMMARY:Amplified tide near Providence (29% chance of flooding)
+DESCRIPTION:Predicted high tide 5.22 ft MLLW at 6:24 PM at NOAA gauge Pro
+ vidence (8454000). Water there has been running about 0.57 ft above pred
+ ictions. Flood level used 6.0 ft MLLW. Check the National Weather Servic
+ e water level forecast for Providence before you go: https://water.noaa.
+ gov/gauges/foxr1 . Map flooding with the Sea Level Rise app for Catch th
+ e King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ri-PROV-20270702@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270702T182200
+DTEND;TZID=America/New_York:20270702T202200
+SUMMARY:King tide near Providence (61% chance of flooding)
+DESCRIPTION:Predicted high tide 5.54 ft MLLW at 7:22 PM at NOAA gauge Pro
+ vidence (8454000). Water there has been running about 0.57 ft above pred
+ ictions. Flood level used 6.0 ft MLLW. Check the National Weather Servic
+ e water level forecast for Providence before you go: https://water.noaa.
+ gov/gauges/foxr1 . Map flooding with the Sea Level Rise app for Catch th
+ e King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ri-PROV-20270703@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270703T191500
+DTEND;TZID=America/New_York:20270703T211500
+SUMMARY:King tide near Providence (86% chance of flooding)
+DESCRIPTION:Predicted high tide 5.80 ft MLLW at 8:15 PM at NOAA gauge Pro
+ vidence (8454000). Water there has been running about 0.57 ft above pred
+ ictions. Flood level used 6.0 ft MLLW. Check the National Weather Servic
+ e water level forecast for Providence before you go: https://water.noaa.
+ gov/gauges/foxr1 . Map flooding with the Sea Level Rise app for Catch th
+ e King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ri-PROV-20270704@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270704T200800
+DTEND;TZID=America/New_York:20270704T220800
+SUMMARY:King tide near Providence (92% chance of flooding)
+DESCRIPTION:Predicted high tide 5.93 ft MLLW at 9:08 PM at NOAA gauge Pro
+ vidence (8454000). Water there has been running about 0.57 ft above pred
+ ictions. Flood level used 6.0 ft MLLW. Check the National Weather Servic
+ e water level forecast for Providence before you go: https://water.noaa.
+ gov/gauges/foxr1 . Map flooding with the Sea Level Rise app for Catch th
+ e King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ri-PROV-20270705@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270705T210100
+DTEND;TZID=America/New_York:20270705T230100
+SUMMARY:King tide near Providence (91% chance of flooding)
+DESCRIPTION:Predicted high tide 5.91 ft MLLW at 10:01 PM at NOAA gauge Pr
+ ovidence (8454000). Water there has been running about 0.57 ft above pre
+ dictions. Flood level used 6.0 ft MLLW. Check the National Weather Servi
+ ce water level forecast for Providence before you go: https://water.noaa
+ .gov/gauges/foxr1 . Map flooding with the Sea Level Rise app for Catch t
+ he King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ri-PROV-20270706@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270706T215500
+DTEND;TZID=America/New_York:20270706T235500
+SUMMARY:King tide near Providence (82% chance of flooding)
+DESCRIPTION:Predicted high tide 5.75 ft MLLW at 10:55 PM at NOAA gauge Pr
+ ovidence (8454000). Water there has been running about 0.57 ft above pre
+ dictions. Flood level used 6.0 ft MLLW. Check the National Weather Servi
+ ce water level forecast for Providence before you go: https://water.noaa
+ .gov/gauges/foxr1 . Map flooding with the Sea Level Rise app for Catch t
+ he King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ri-PROV-20270707@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270707T102800
+DTEND;TZID=America/New_York:20270707T122800
+SUMMARY:King tide near Providence (53% chance of flooding)
+DESCRIPTION:Predicted high tide 5.46 ft MLLW at 11:28 AM at NOAA gauge Pr
+ ovidence (8454000). Water there has been running about 0.57 ft above pre
+ dictions. Flood level used 6.0 ft MLLW. Check the National Weather Servi
+ ce water level forecast for Providence before you go: https://water.noaa
+ .gov/gauges/foxr1 . Map flooding with the Sea Level Rise app for Catch t
+ he King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ri-PROV-20270708@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270708T112300
+DTEND;TZID=America/New_York:20270708T132300
+SUMMARY:Amplified tide near Providence (50% chance of flooding)
+DESCRIPTION:Predicted high tide 5.44 ft MLLW at 12:23 PM at NOAA gauge Pr
+ ovidence (8454000). Water there has been running about 0.57 ft above pre
+ dictions. Flood level used 6.0 ft MLLW. Check the National Weather Servi
+ ce water level forecast for Providence before you go: https://water.noaa
+ .gov/gauges/foxr1 . Map flooding with the Sea Level Rise app for Catch t
+ he King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ri-PROV-20270709@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270709T121700
+DTEND;TZID=America/New_York:20270709T141700
+SUMMARY:Amplified tide near Providence (42% chance of flooding)
+DESCRIPTION:Predicted high tide 5.37 ft MLLW at 1:17 PM at NOAA gauge Pro
+ vidence (8454000). Water there has been running about 0.57 ft above pred
+ ictions. Flood level used 6.0 ft MLLW. Check the National Weather Servic
+ e water level forecast for Providence before you go: https://water.noaa.
+ gov/gauges/foxr1 . Map flooding with the Sea Level Rise app for Catch th
+ e King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ri-PROV-20270710@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270710T131100
+DTEND;TZID=America/New_York:20270710T151100
+SUMMARY:Amplified tide near Providence (31% chance of flooding)
+DESCRIPTION:Predicted high tide 5.25 ft MLLW at 2:11 PM at NOAA gauge Pro
+ vidence (8454000). Water there has been running about 0.57 ft above pred
+ ictions. Flood level used 6.0 ft MLLW. Check the National Weather Servic
+ e water level forecast for Providence before you go: https://water.noaa.
+ gov/gauges/foxr1 . Map flooding with the Sea Level Rise app for Catch th
+ e King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ri-PROV-20270731@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270731T180500
+DTEND;TZID=America/New_York:20270731T200500
+SUMMARY:King tide near Providence (61% chance of flooding)
+DESCRIPTION:Predicted high tide 5.54 ft MLLW at 7:05 PM at NOAA gauge Pro
+ vidence (8454000). Water there has been running about 0.57 ft above pred
+ ictions. Flood level used 6.0 ft MLLW. Check the National Weather Servic
+ e water level forecast for Providence before you go: https://water.noaa.
+ gov/gauges/foxr1 . Map flooding with the Sea Level Rise app for Catch th
+ e King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ri-PROV-20270801@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270801T190000
+DTEND;TZID=America/New_York:20270801T210000
+SUMMARY:King tide near Providence (88% chance of flooding)
+DESCRIPTION:Predicted high tide 5.84 ft MLLW at 8:00 PM at NOAA gauge Pro
+ vidence (8454000). Water there has been running about 0.57 ft above pred
+ ictions. Flood level used 6.0 ft MLLW. Check the National Weather Servic
+ e water level forecast for Providence before you go: https://water.noaa.
+ gov/gauges/foxr1 . Map flooding with the Sea Level Rise app for Catch th
+ e King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ri-PROV-20270802@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270802T195100
+DTEND;TZID=America/New_York:20270802T215100
+SUMMARY:King tide near Providence (93% chance of flooding)
+DESCRIPTION:Predicted high tide 5.98 ft MLLW at 8:51 PM at NOAA gauge Pro
+ vidence (8454000). Water there has been running about 0.57 ft above pred
+ ictions. Flood level used 6.0 ft MLLW. Check the National Weather Servic
+ e water level forecast for Providence before you go: https://water.noaa.
+ gov/gauges/foxr1 . Map flooding with the Sea Level Rise app for Catch th
+ e King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ri-PROV-20270803@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270803T204300
+DTEND;TZID=America/New_York:20270803T224300
+SUMMARY:King tide near Providence (92% chance of flooding)
+DESCRIPTION:Predicted high tide 5.94 ft MLLW at 9:43 PM at NOAA gauge Pro
+ vidence (8454000). Water there has been running about 0.57 ft above pred
+ ictions. Flood level used 6.0 ft MLLW. Check the National Weather Servic
+ e water level forecast for Providence before you go: https://water.noaa.
+ gov/gauges/foxr1 . Map flooding with the Sea Level Rise app for Catch th
+ e King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ri-PROV-20270804@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270804T091300
+DTEND;TZID=America/New_York:20270804T111300
+SUMMARY:King tide near Providence (83% chance of flooding)
+DESCRIPTION:Predicted high tide 5.76 ft MLLW at 10:13 AM at NOAA gauge Pr
+ ovidence (8454000). Water there has been running about 0.57 ft above pre
+ dictions. Flood level used 6.0 ft MLLW. Check the National Weather Servi
+ ce water level forecast for Providence before you go: https://water.noaa
+ .gov/gauges/foxr1 . Map flooding with the Sea Level Rise app for Catch t
+ he King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ri-PROV-20270805@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270805T100500
+DTEND;TZID=America/New_York:20270805T120500
+SUMMARY:King tide near Providence (82% chance of flooding)
+DESCRIPTION:Predicted high tide 5.75 ft MLLW at 11:05 AM at NOAA gauge Pr
+ ovidence (8454000). Water there has been running about 0.57 ft above pre
+ dictions. Flood level used 6.0 ft MLLW. Check the National Weather Servi
+ ce water level forecast for Providence before you go: https://water.noaa
+ .gov/gauges/foxr1 . Map flooding with the Sea Level Rise app for Catch t
+ he King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ri-PROV-20270806@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270806T105800
+DTEND;TZID=America/New_York:20270806T125800
+SUMMARY:King tide near Providence (70% chance of flooding)
+DESCRIPTION:Predicted high tide 5.63 ft MLLW at 11:58 AM at NOAA gauge Pr
+ ovidence (8454000). Water there has been running about 0.57 ft above pre
+ dictions. Flood level used 6.0 ft MLLW. Check the National Weather Servi
+ ce water level forecast for Providence before you go: https://water.noaa
+ .gov/gauges/foxr1 . Map flooding with the Sea Level Rise app for Catch t
+ he King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ri-PROV-20270807@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270807T115100
+DTEND;TZID=America/New_York:20270807T135100
+SUMMARY:Amplified tide near Providence (46% chance of flooding)
+DESCRIPTION:Predicted high tide 5.41 ft MLLW at 12:51 PM at NOAA gauge Pr
+ ovidence (8454000). Water there has been running about 0.57 ft above pre
+ dictions. Flood level used 6.0 ft MLLW. Check the National Weather Servi
+ ce water level forecast for Providence before you go: https://water.noaa
+ .gov/gauges/foxr1 . Map flooding with the Sea Level Rise app for Catch t
+ he King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ri-PROV-20270829@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270829T174800
+DTEND;TZID=America/New_York:20270829T194800
+SUMMARY:King tide near Providence (53% chance of flooding)
+DESCRIPTION:Predicted high tide 5.47 ft MLLW at 6:48 PM at NOAA gauge Pro
+ vidence (8454000). Water there has been running about 0.57 ft above pred
+ ictions. Flood level used 6.0 ft MLLW. Check the National Weather Servic
+ e water level forecast for Providence before you go: https://water.noaa.
+ gov/gauges/foxr1 . Map flooding with the Sea Level Rise app for Catch th
+ e King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ri-PROV-20270830@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270830T184200
+DTEND;TZID=America/New_York:20270830T204200
+SUMMARY:King tide near Providence (81% chance of flooding)
+DESCRIPTION:Predicted high tide 5.74 ft MLLW at 7:42 PM at NOAA gauge Pro
+ vidence (8454000). Water there has been running about 0.57 ft above pred
+ ictions. Flood level used 6.0 ft MLLW. Check the National Weather Servic
+ e water level forecast for Providence before you go: https://water.noaa.
+ gov/gauges/foxr1 . Map flooding with the Sea Level Rise app for Catch th
+ e King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ri-PROV-20270831@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270831T193200
+DTEND;TZID=America/New_York:20270831T213200
+SUMMARY:King tide near Providence (89% chance of flooding)
+DESCRIPTION:Predicted high tide 5.84 ft MLLW at 8:32 PM at NOAA gauge Pro
+ vidence (8454000). Water there has been running about 0.57 ft above pred
+ ictions. Flood level used 6.0 ft MLLW. Check the National Weather Servic
+ e water level forecast for Providence before you go: https://water.noaa.
+ gov/gauges/foxr1 . Map flooding with the Sea Level Rise app for Catch th
+ e King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ri-PROV-20270901@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270901T080000
+DTEND;TZID=America/New_York:20270901T100000
+SUMMARY:King tide near Providence (92% chance of flooding)
+DESCRIPTION:Predicted high tide 5.92 ft MLLW at 9:00 AM at NOAA gauge Pro
+ vidence (8454000). Water there has been running about 0.57 ft above pred
+ ictions. Flood level used 6.0 ft MLLW. Check the National Weather Servic
+ e water level forecast for Providence before you go: https://water.noaa.
+ gov/gauges/foxr1 . Map flooding with the Sea Level Rise app for Catch th
+ e King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ri-PROV-20270902@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270902T085000
+DTEND;TZID=America/New_York:20270902T105000
+SUMMARY:King tide near Providence (94% chance of flooding)
+DESCRIPTION:Predicted high tide 5.99 ft MLLW at 9:50 AM at NOAA gauge Pro
+ vidence (8454000). Water there has been running about 0.57 ft above pred
+ ictions. Flood level used 6.0 ft MLLW. Check the National Weather Servic
+ e water level forecast for Providence before you go: https://water.noaa.
+ gov/gauges/foxr1 . Map flooding with the Sea Level Rise app for Catch th
+ e King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ri-PROV-20270903@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270903T094000
+DTEND;TZID=America/New_York:20270903T114000
+SUMMARY:King tide near Providence (90% chance of flooding)
+DESCRIPTION:Predicted high tide 5.88 ft MLLW at 10:40 AM at NOAA gauge Pr
+ ovidence (8454000). Water there has been running about 0.57 ft above pre
+ dictions. Flood level used 6.0 ft MLLW. Check the National Weather Servi
+ ce water level forecast for Providence before you go: https://water.noaa
+ .gov/gauges/foxr1 . Map flooding with the Sea Level Rise app for Catch t
+ he King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ri-PROV-20270904@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270904T103100
+DTEND;TZID=America/New_York:20270904T123100
+SUMMARY:King tide near Providence (69% chance of flooding)
+DESCRIPTION:Predicted high tide 5.61 ft MLLW at 11:31 AM at NOAA gauge Pr
+ ovidence (8454000). Water there has been running about 0.57 ft above pre
+ dictions. Flood level used 6.0 ft MLLW. Check the National Weather Servi
+ ce water level forecast for Providence before you go: https://water.noaa
+ .gov/gauges/foxr1 . Map flooding with the Sea Level Rise app for Catch t
+ he King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ri-PROV-20270905@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270905T112200
+DTEND;TZID=America/New_York:20270905T132200
+SUMMARY:Amplified tide near Providence (31% chance of flooding)
+DESCRIPTION:Predicted high tide 5.25 ft MLLW at 12:22 PM at NOAA gauge Pr
+ ovidence (8454000). Water there has been running about 0.57 ft above pre
+ dictions. Flood level used 6.0 ft MLLW. Check the National Weather Servi
+ ce water level forecast for Providence before you go: https://water.noaa
+ .gov/gauges/foxr1 . Map flooding with the Sea Level Rise app for Catch t
+ he King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ri-PROV-20270927@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270927T172900
+DTEND;TZID=America/New_York:20270927T192900
+SUMMARY:Amplified tide near Providence (30% chance of flooding)
+DESCRIPTION:Predicted high tide 5.24 ft MLLW at 6:29 PM at NOAA gauge Pro
+ vidence (8454000). Water there has been running about 0.57 ft above pred
+ ictions. Flood level used 6.0 ft MLLW. Check the National Weather Servic
+ e water level forecast for Providence before you go: https://water.noaa.
+ gov/gauges/foxr1 . Map flooding with the Sea Level Rise app for Catch th
+ e King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ri-PROV-20270928@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270928T055900
+DTEND;TZID=America/New_York:20270928T075900
+SUMMARY:Amplified tide near Providence (51% chance of flooding)
+DESCRIPTION:Predicted high tide 5.45 ft MLLW at 6:59 AM at NOAA gauge Pro
+ vidence (8454000). Water there has been running about 0.57 ft above pred
+ ictions. Flood level used 6.0 ft MLLW. Check the National Weather Servic
+ e water level forecast for Providence before you go: https://water.noaa.
+ gov/gauges/foxr1 . Map flooding with the Sea Level Rise app for Catch th
+ e King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ri-PROV-20270929@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270929T065000
+DTEND;TZID=America/New_York:20270929T085000
+SUMMARY:King tide near Providence (87% chance of flooding)
+DESCRIPTION:Predicted high tide 5.82 ft MLLW at 7:50 AM at NOAA gauge Pro
+ vidence (8454000). Water there has been running about 0.57 ft above pred
+ ictions. Flood level used 6.0 ft MLLW. Check the National Weather Servic
+ e water level forecast for Providence before you go: https://water.noaa.
+ gov/gauges/foxr1 . Map flooding with the Sea Level Rise app for Catch th
+ e King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ri-PROV-20270930@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270930T073900
+DTEND;TZID=America/New_York:20270930T093900
+SUMMARY:King tide near Providence (94% chance of flooding)
+DESCRIPTION:Predicted high tide 6.01 ft MLLW at 8:39 AM at NOAA gauge Pro
+ vidence (8454000). Water there has been running about 0.57 ft above pred
+ ictions. Flood level used 6.0 ft MLLW. Check the National Weather Servic
+ e water level forecast for Providence before you go: https://water.noaa.
+ gov/gauges/foxr1 . Map flooding with the Sea Level Rise app for Catch th
+ e King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ri-PROV-20271001@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271001T082400
+DTEND;TZID=America/New_York:20271001T102400
+SUMMARY:King tide near Providence (94% chance of flooding)
+DESCRIPTION:Predicted high tide 5.99 ft MLLW at 9:24 AM at NOAA gauge Pro
+ vidence (8454000). Water there has been running about 0.57 ft above pred
+ ictions. Flood level used 6.0 ft MLLW. Check the National Weather Servic
+ e water level forecast for Providence before you go: https://water.noaa.
+ gov/gauges/foxr1 . Map flooding with the Sea Level Rise app for Catch th
+ e King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ri-PROV-20271002@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271002T091200
+DTEND;TZID=America/New_York:20271002T111200
+SUMMARY:King tide near Providence (83% chance of flooding)
+DESCRIPTION:Predicted high tide 5.76 ft MLLW at 10:12 AM at NOAA gauge Pr
+ ovidence (8454000). Water there has been running about 0.57 ft above pre
+ dictions. Flood level used 6.0 ft MLLW. Check the National Weather Servi
+ ce water level forecast for Providence before you go: https://water.noaa
+ .gov/gauges/foxr1 . Map flooding with the Sea Level Rise app for Catch t
+ he King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ri-PROV-20271003@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271003T100000
+DTEND;TZID=America/New_York:20271003T120000
+SUMMARY:Amplified tide near Providence (45% chance of flooding)
+DESCRIPTION:Predicted high tide 5.39 ft MLLW at 11:00 AM at NOAA gauge Pr
+ ovidence (8454000). Water there has been running about 0.57 ft above pre
+ dictions. Flood level used 6.0 ft MLLW. Check the National Weather Servi
+ ce water level forecast for Providence before you go: https://water.noaa
+ .gov/gauges/foxr1 . Map flooding with the Sea Level Rise app for Catch t
+ he King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ri-PROV-20271027@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271027T054200
+DTEND;TZID=America/New_York:20271027T074200
+SUMMARY:Amplified tide near Providence (50% chance of flooding)
+DESCRIPTION:Predicted high tide 5.44 ft MLLW at 6:42 AM at NOAA gauge Pro
+ vidence (8454000). Water there has been running about 0.57 ft above pred
+ ictions. Flood level used 6.0 ft MLLW. Check the National Weather Servic
+ e water level forecast for Providence before you go: https://water.noaa.
+ gov/gauges/foxr1 . Map flooding with the Sea Level Rise app for Catch th
+ e King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ri-PROV-20271028@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271028T063000
+DTEND;TZID=America/New_York:20271028T083000
+SUMMARY:King tide near Providence (78% chance of flooding)
+DESCRIPTION:Predicted high tide 5.71 ft MLLW at 7:30 AM at NOAA gauge Pro
+ vidence (8454000). Water there has been running about 0.57 ft above pred
+ ictions. Flood level used 6.0 ft MLLW. Check the National Weather Servic
+ e water level forecast for Providence before you go: https://water.noaa.
+ gov/gauges/foxr1 . Map flooding with the Sea Level Rise app for Catch th
+ e King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ri-PROV-20271029@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271029T071800
+DTEND;TZID=America/New_York:20271029T091800
+SUMMARY:King tide near Providence (86% chance of flooding)
+DESCRIPTION:Predicted high tide 5.80 ft MLLW at 8:18 AM at NOAA gauge Pro
+ vidence (8454000). Water there has been running about 0.57 ft above pred
+ ictions. Flood level used 6.0 ft MLLW. Check the National Weather Servic
+ e water level forecast for Providence before you go: https://water.noaa.
+ gov/gauges/foxr1 . Map flooding with the Sea Level Rise app for Catch th
+ e King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ri-PROV-20271030@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271030T080600
+DTEND;TZID=America/New_York:20271030T100600
+SUMMARY:King tide near Providence (77% chance of flooding)
+DESCRIPTION:Predicted high tide 5.70 ft MLLW at 9:06 AM at NOAA gauge Pro
+ vidence (8454000). Water there has been running about 0.57 ft above pred
+ ictions. Flood level used 6.0 ft MLLW. Check the National Weather Servic
+ e water level forecast for Providence before you go: https://water.noaa.
+ gov/gauges/foxr1 . Map flooding with the Sea Level Rise app for Catch th
+ e King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ri-PROV-20271031@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271031T084800
+DTEND;TZID=America/New_York:20271031T104800
+SUMMARY:Amplified tide near Providence (48% chance of flooding)
+DESCRIPTION:Predicted high tide 5.42 ft MLLW at 9:48 AM at NOAA gauge Pro
+ vidence (8454000). Water there has been running about 0.57 ft above pred
+ ictions. Flood level used 6.0 ft MLLW. Check the National Weather Servic
+ e water level forecast for Providence before you go: https://water.noaa.
+ gov/gauges/foxr1 . Map flooding with the Sea Level Rise app for Catch th
+ e King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ri-PROV-20271115@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271115T071200
+DTEND;TZID=America/New_York:20271115T091200
+SUMMARY:Amplified tide near Providence (30% chance of flooding)
+DESCRIPTION:Predicted high tide 5.24 ft MLLW at 8:12 AM at NOAA gauge Pro
+ vidence (8454000). Water there has been running about 0.57 ft above pred
+ ictions. Flood level used 6.0 ft MLLW. Check the National Weather Servic
+ e water level forecast for Providence before you go: https://water.noaa.
+ gov/gauges/foxr1 . Map flooding with the Sea Level Rise app for Catch th
+ e King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ri-PROV-20271126@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271126T051200
+DTEND;TZID=America/New_York:20271126T071200
+SUMMARY:Amplified tide near Providence (34% chance of flooding)
+DESCRIPTION:Predicted high tide 5.29 ft MLLW at 6:12 AM at NOAA gauge Pro
+ vidence (8454000). Water there has been running about 0.57 ft above pred
+ ictions. Flood level used 6.0 ft MLLW. Check the National Weather Servic
+ e water level forecast for Providence before you go: https://water.noaa.
+ gov/gauges/foxr1 . Map flooding with the Sea Level Rise app for Catch th
+ e King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ri-PROV-20271127@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271127T060000
+DTEND;TZID=America/New_York:20271127T080000
+SUMMARY:Amplified tide near Providence (37% chance of flooding)
+DESCRIPTION:Predicted high tide 5.31 ft MLLW at 7:00 AM at NOAA gauge Pro
+ vidence (8454000). Water there has been running about 0.57 ft above pred
+ ictions. Flood level used 6.0 ft MLLW. Check the National Weather Servic
+ e water level forecast for Providence before you go: https://water.noaa.
+ gov/gauges/foxr1 . Map flooding with the Sea Level Rise app for Catch th
+ e King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ri-PROV-20271128@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271128T064800
+DTEND;TZID=America/New_York:20271128T084800
+SUMMARY:Highest tides of the month near Providence (27% chance of flooding)
+DESCRIPTION:Predicted high tide 5.20 ft MLLW at 7:48 AM at NOAA gauge Pro
+ vidence (8454000). Water there has been running about 0.57 ft above pred
+ ictions. Flood level used 6.0 ft MLLW. Check the National Weather Servic
+ e water level forecast for Providence before you go: https://water.noaa.
+ gov/gauges/foxr1 . Map flooding with the Sea Level Rise app for Catch th
+ e King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ri-PROV-20271214@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271214T070000
+DTEND;TZID=America/New_York:20271214T090000
+SUMMARY:Amplified tide near Providence (33% chance of flooding)
+DESCRIPTION:Predicted high tide 5.28 ft MLLW at 8:00 AM at NOAA gauge Pro
+ vidence (8454000). Water there has been running about 0.57 ft above pred
+ ictions. Flood level used 6.0 ft MLLW. Check the National Weather Servic
+ e water level forecast for Providence before you go: https://water.noaa.
+ gov/gauges/foxr1 . Map flooding with the Sea Level Rise app for Catch th
+ e King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ri-PROV-20271215@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271215T074800
+DTEND;TZID=America/New_York:20271215T094800
+SUMMARY:Amplified tide near Providence (37% chance of flooding)
+DESCRIPTION:Predicted high tide 5.32 ft MLLW at 8:48 AM at NOAA gauge Pro
+ vidence (8454000). Water there has been running about 0.57 ft above pred
+ ictions. Flood level used 6.0 ft MLLW. Check the National Weather Servic
+ e water level forecast for Providence before you go: https://water.noaa.
+ gov/gauges/foxr1 . Map flooding with the Sea Level Rise app for Catch th
+ e King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ri-PROV-20271216@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271216T084200
+DTEND;TZID=America/New_York:20271216T104200
+SUMMARY:Amplified tide near Providence (30% chance of flooding)
+DESCRIPTION:Predicted high tide 5.25 ft MLLW at 9:42 AM at NOAA gauge Pro
+ vidence (8454000). Water there has been running about 0.57 ft above pred
+ ictions. Flood level used 6.0 ft MLLW. Check the National Weather Servic
+ e water level forecast for Providence before you go: https://water.noaa.
+ gov/gauges/foxr1 . Map flooding with the Sea Level Rise app for Catch th
+ e King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

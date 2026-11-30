@@ -1,0 +1,1178 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//VIMS CCRM//New Hampshire Tidal Flooding Calendar 2027//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:2027 high tides (NH) - Rye and New Castle (Jaffrey Point)
+X-WR-TIMEZONE:America/New_York
+REFRESH-INTERVAL;VALUE=DURATION:P7D
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:ctk2027-nh-JAFF-20270120@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270120T072200
+DTEND;TZID=America/New_York:20270120T092200
+SUMMARY:Amplified tide near Rye and New Castle (Jaffrey Point) (33% chanc
+ e of flooding)
+DESCRIPTION:Predicted high tide 10.02 ft MLLW at 8:22 AM at NOAA tide sta
+ tion Rye and New Castle (Jaffrey Point) (8424601). Predicted only: no wa
+ ter level sensor here\, so the chance comes from the NOAA gauge at Seave
+ y Island (Portsmouth Harbor). Check the National Weather Service water l
+ evel forecast for Seavey Island (Portsmouth Harbor) before you go: https
+ ://water.noaa.gov/gauges/seim1 . Map flooding with the Sea Level Rise ap
+ p for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nh-JAFF-20270121@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270121T082000
+DTEND;TZID=America/New_York:20270121T102000
+SUMMARY:King tide near Rye and New Castle (Jaffrey Point) (77% chance of 
+ flooding)
+DESCRIPTION:Predicted high tide 10.48 ft MLLW at 9:20 AM at NOAA tide sta
+ tion Rye and New Castle (Jaffrey Point) (8424601). Predicted only: no wa
+ ter level sensor here\, so the chance comes from the NOAA gauge at Seave
+ y Island (Portsmouth Harbor). Check the National Weather Service water l
+ evel forecast for Seavey Island (Portsmouth Harbor) before you go: https
+ ://water.noaa.gov/gauges/seim1 . Map flooding with the Sea Level Rise ap
+ p for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nh-JAFF-20270122@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270122T091700
+DTEND;TZID=America/New_York:20270122T111700
+SUMMARY:King tide near Rye and New Castle (Jaffrey Point) (94% chance of 
+ flooding)
+DESCRIPTION:Predicted high tide 10.82 ft MLLW at 10:17 AM at NOAA tide st
+ ation Rye and New Castle (Jaffrey Point) (8424601). Predicted only: no w
+ ater level sensor here\, so the chance comes from the NOAA gauge at Seav
+ ey Island (Portsmouth Harbor). Check the National Weather Service water 
+ level forecast for Seavey Island (Portsmouth Harbor) before you go: http
+ s://water.noaa.gov/gauges/seim1 . Map flooding with the Sea Level Rise a
+ pp for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nh-JAFF-20270123@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270123T101100
+DTEND;TZID=America/New_York:20270123T121100
+SUMMARY:King tide near Rye and New Castle (Jaffrey Point) (96% chance of 
+ flooding)
+DESCRIPTION:Predicted high tide 10.96 ft MLLW at 11:11 AM at NOAA tide st
+ ation Rye and New Castle (Jaffrey Point) (8424601). Predicted only: no w
+ ater level sensor here\, so the chance comes from the NOAA gauge at Seav
+ ey Island (Portsmouth Harbor). Check the National Weather Service water 
+ level forecast for Seavey Island (Portsmouth Harbor) before you go: http
+ s://water.noaa.gov/gauges/seim1 . Map flooding with the Sea Level Rise a
+ pp for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nh-JAFF-20270124@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270124T110400
+DTEND;TZID=America/New_York:20270124T130400
+SUMMARY:King tide near Rye and New Castle (Jaffrey Point) (94% chance of 
+ flooding)
+DESCRIPTION:Predicted high tide 10.85 ft MLLW at 12:04 PM at NOAA tide st
+ ation Rye and New Castle (Jaffrey Point) (8424601). Predicted only: no w
+ ater level sensor here\, so the chance comes from the NOAA gauge at Seav
+ ey Island (Portsmouth Harbor). Check the National Weather Service water 
+ level forecast for Seavey Island (Portsmouth Harbor) before you go: http
+ s://water.noaa.gov/gauges/seim1 . Map flooding with the Sea Level Rise a
+ pp for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nh-JAFF-20270125@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270125T115600
+DTEND;TZID=America/New_York:20270125T135600
+SUMMARY:King tide near Rye and New Castle (Jaffrey Point) (78% chance of 
+ flooding)
+DESCRIPTION:Predicted high tide 10.49 ft MLLW at 12:56 PM at NOAA tide st
+ ation Rye and New Castle (Jaffrey Point) (8424601). Predicted only: no w
+ ater level sensor here\, so the chance comes from the NOAA gauge at Seav
+ ey Island (Portsmouth Harbor). Check the National Weather Service water 
+ level forecast for Seavey Island (Portsmouth Harbor) before you go: http
+ s://water.noaa.gov/gauges/seim1 . Map flooding with the Sea Level Rise a
+ pp for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nh-JAFF-20270219@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270219T081000
+DTEND;TZID=America/New_York:20270219T101000
+SUMMARY:King tide near Rye and New Castle (Jaffrey Point) (54% chance of 
+ flooding)
+DESCRIPTION:Predicted high tide 10.23 ft MLLW at 9:10 AM at NOAA tide sta
+ tion Rye and New Castle (Jaffrey Point) (8424601). Predicted only: no wa
+ ter level sensor here\, so the chance comes from the NOAA gauge at Seave
+ y Island (Portsmouth Harbor). Check the National Weather Service water l
+ evel forecast for Seavey Island (Portsmouth Harbor) before you go: https
+ ://water.noaa.gov/gauges/seim1 . Map flooding with the Sea Level Rise ap
+ p for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nh-JAFF-20270220@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270220T090600
+DTEND;TZID=America/New_York:20270220T110600
+SUMMARY:King tide near Rye and New Castle (Jaffrey Point) (81% chance of 
+ flooding)
+DESCRIPTION:Predicted high tide 10.54 ft MLLW at 10:06 AM at NOAA tide st
+ ation Rye and New Castle (Jaffrey Point) (8424601). Predicted only: no w
+ ater level sensor here\, so the chance comes from the NOAA gauge at Seav
+ ey Island (Portsmouth Harbor). Check the National Weather Service water 
+ level forecast for Seavey Island (Portsmouth Harbor) before you go: http
+ s://water.noaa.gov/gauges/seim1 . Map flooding with the Sea Level Rise a
+ pp for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nh-JAFF-20270221@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270221T095800
+DTEND;TZID=America/New_York:20270221T115800
+SUMMARY:King tide near Rye and New Castle (Jaffrey Point) (87% chance of 
+ flooding)
+DESCRIPTION:Predicted high tide 10.65 ft MLLW at 10:58 AM at NOAA tide st
+ ation Rye and New Castle (Jaffrey Point) (8424601). Predicted only: no w
+ ater level sensor here\, so the chance comes from the NOAA gauge at Seav
+ ey Island (Portsmouth Harbor). Check the National Weather Service water 
+ level forecast for Seavey Island (Portsmouth Harbor) before you go: http
+ s://water.noaa.gov/gauges/seim1 . Map flooding with the Sea Level Rise a
+ pp for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nh-JAFF-20270222@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270222T104900
+DTEND;TZID=America/New_York:20270222T124900
+SUMMARY:King tide near Rye and New Castle (Jaffrey Point) (79% chance of 
+ flooding)
+DESCRIPTION:Predicted high tide 10.52 ft MLLW at 11:49 AM at NOAA tide st
+ ation Rye and New Castle (Jaffrey Point) (8424601). Predicted only: no w
+ ater level sensor here\, so the chance comes from the NOAA gauge at Seav
+ ey Island (Portsmouth Harbor). Check the National Weather Service water 
+ level forecast for Seavey Island (Portsmouth Harbor) before you go: http
+ s://water.noaa.gov/gauges/seim1 . Map flooding with the Sea Level Rise a
+ pp for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nh-JAFF-20270223@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270223T113800
+DTEND;TZID=America/New_York:20270223T133800
+SUMMARY:King tide near Rye and New Castle (Jaffrey Point) (46% chance of 
+ flooding)
+DESCRIPTION:Predicted high tide 10.15 ft MLLW at 12:38 PM at NOAA tide st
+ ation Rye and New Castle (Jaffrey Point) (8424601). Predicted only: no w
+ ater level sensor here\, so the chance comes from the NOAA gauge at Seav
+ ey Island (Portsmouth Harbor). Check the National Weather Service water 
+ level forecast for Seavey Island (Portsmouth Harbor) before you go: http
+ s://water.noaa.gov/gauges/seim1 . Map flooding with the Sea Level Rise a
+ pp for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nh-JAFF-20270224@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270224T000000
+DTEND;TZID=America/New_York:20270224T020000
+SUMMARY:Amplified tide near Rye and New Castle (Jaffrey Point) (39% chanc
+ e of flooding)
+DESCRIPTION:Predicted high tide 10.08 ft MLLW at 1:00 AM at NOAA tide sta
+ tion Rye and New Castle (Jaffrey Point) (8424601). Predicted only: no wa
+ ter level sensor here\, so the chance comes from the NOAA gauge at Seave
+ y Island (Portsmouth Harbor). Check the National Weather Service water l
+ evel forecast for Seavey Island (Portsmouth Harbor) before you go: https
+ ://water.noaa.gov/gauges/seim1 . Map flooding with the Sea Level Rise ap
+ p for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nh-JAFF-20270321@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270321T095300
+DTEND;TZID=America/New_York:20270321T115300
+SUMMARY:Amplified tide near Rye and New Castle (Jaffrey Point) (39% chanc
+ e of flooding)
+DESCRIPTION:Predicted high tide 10.09 ft MLLW at 10:53 AM at NOAA tide st
+ ation Rye and New Castle (Jaffrey Point) (8424601). Predicted only: no w
+ ater level sensor here\, so the chance comes from the NOAA gauge at Seav
+ ey Island (Portsmouth Harbor). Check the National Weather Service water 
+ level forecast for Seavey Island (Portsmouth Harbor) before you go: http
+ s://water.noaa.gov/gauges/seim1 . Map flooding with the Sea Level Rise a
+ pp for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nh-JAFF-20270322@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270322T104400
+DTEND;TZID=America/New_York:20270322T124400
+SUMMARY:Amplified tide near Rye and New Castle (Jaffrey Point) (43% chanc
+ e of flooding)
+DESCRIPTION:Predicted high tide 10.12 ft MLLW at 11:44 AM at NOAA tide st
+ ation Rye and New Castle (Jaffrey Point) (8424601). Predicted only: no w
+ ater level sensor here\, so the chance comes from the NOAA gauge at Seav
+ ey Island (Portsmouth Harbor). Check the National Weather Service water 
+ level forecast for Seavey Island (Portsmouth Harbor) before you go: http
+ s://water.noaa.gov/gauges/seim1 . Map flooding with the Sea Level Rise a
+ pp for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nh-JAFF-20270323@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270322T230500
+DTEND;TZID=America/New_York:20270323T010500
+SUMMARY:King tide near Rye and New Castle (Jaffrey Point) (53% chance of 
+ flooding)
+DESCRIPTION:Predicted high tide 10.22 ft MLLW at 12:05 AM at NOAA tide st
+ ation Rye and New Castle (Jaffrey Point) (8424601). Predicted only: no w
+ ater level sensor here\, so the chance comes from the NOAA gauge at Seav
+ ey Island (Portsmouth Harbor). Check the National Weather Service water 
+ level forecast for Seavey Island (Portsmouth Harbor) before you go: http
+ s://water.noaa.gov/gauges/seim1 . Map flooding with the Sea Level Rise a
+ pp for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nh-JAFF-20270324@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270323T234900
+DTEND;TZID=America/New_York:20270324T014900
+SUMMARY:King tide near Rye and New Castle (Jaffrey Point) (58% chance of 
+ flooding)
+DESCRIPTION:Predicted high tide 10.27 ft MLLW at 12:49 AM at NOAA tide st
+ ation Rye and New Castle (Jaffrey Point) (8424601). Predicted only: no w
+ ater level sensor here\, so the chance comes from the NOAA gauge at Seav
+ ey Island (Portsmouth Harbor). Check the National Weather Service water 
+ level forecast for Seavey Island (Portsmouth Harbor) before you go: http
+ s://water.noaa.gov/gauges/seim1 . Map flooding with the Sea Level Rise a
+ pp for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nh-JAFF-20270325@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270325T003100
+DTEND;TZID=America/New_York:20270325T023100
+SUMMARY:Amplified tide near Rye and New Castle (Jaffrey Point) (40% chanc
+ e of flooding)
+DESCRIPTION:Predicted high tide 10.10 ft MLLW at 1:31 AM at NOAA tide sta
+ tion Rye and New Castle (Jaffrey Point) (8424601). Predicted only: no wa
+ ter level sensor here\, so the chance comes from the NOAA gauge at Seave
+ y Island (Portsmouth Harbor). Check the National Weather Service water l
+ evel forecast for Seavey Island (Portsmouth Harbor) before you go: https
+ ://water.noaa.gov/gauges/seim1 . Map flooding with the Sea Level Rise ap
+ p for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nh-JAFF-20270418@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270418T211100
+DTEND;TZID=America/New_York:20270418T231100
+SUMMARY:Highest tides of the month near Rye and New Castle (Jaffrey Point
+ ) (16% chance of flooding)
+DESCRIPTION:Predicted high tide 9.78 ft MLLW at 10:11 PM at NOAA tide sta
+ tion Rye and New Castle (Jaffrey Point) (8424601). Predicted only: no wa
+ ter level sensor here\, so the chance comes from the NOAA gauge at Seave
+ y Island (Portsmouth Harbor). Check the National Weather Service water l
+ evel forecast for Seavey Island (Portsmouth Harbor) before you go: https
+ ://water.noaa.gov/gauges/seim1 . Map flooding with the Sea Level Rise ap
+ p for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nh-JAFF-20270419@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270419T215700
+DTEND;TZID=America/New_York:20270419T235700
+SUMMARY:Amplified tide near Rye and New Castle (Jaffrey Point) (38% chanc
+ e of flooding)
+DESCRIPTION:Predicted high tide 10.07 ft MLLW at 10:57 PM at NOAA tide st
+ ation Rye and New Castle (Jaffrey Point) (8424601). Predicted only: no w
+ ater level sensor here\, so the chance comes from the NOAA gauge at Seav
+ ey Island (Portsmouth Harbor). Check the National Weather Service water 
+ level forecast for Seavey Island (Portsmouth Harbor) before you go: http
+ s://water.noaa.gov/gauges/seim1 . Map flooding with the Sea Level Rise a
+ pp for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nh-JAFF-20270420@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270420T224100
+DTEND;TZID=America/New_York:20270421T004100
+SUMMARY:King tide near Rye and New Castle (Jaffrey Point) (49% chance of 
+ flooding)
+DESCRIPTION:Predicted high tide 10.19 ft MLLW at 11:41 PM at NOAA tide st
+ ation Rye and New Castle (Jaffrey Point) (8424601). Predicted only: no w
+ ater level sensor here\, so the chance comes from the NOAA gauge at Seav
+ ey Island (Portsmouth Harbor). Check the National Weather Service water 
+ level forecast for Seavey Island (Portsmouth Harbor) before you go: http
+ s://water.noaa.gov/gauges/seim1 . Map flooding with the Sea Level Rise a
+ pp for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nh-JAFF-20270422@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270421T232300
+DTEND;TZID=America/New_York:20270422T012300
+SUMMARY:Amplified tide near Rye and New Castle (Jaffrey Point) (44% chanc
+ e of flooding)
+DESCRIPTION:Predicted high tide 10.13 ft MLLW at 12:23 AM at NOAA tide st
+ ation Rye and New Castle (Jaffrey Point) (8424601). Predicted only: no w
+ ater level sensor here\, so the chance comes from the NOAA gauge at Seav
+ ey Island (Portsmouth Harbor). Check the National Weather Service water 
+ level forecast for Seavey Island (Portsmouth Harbor) before you go: http
+ s://water.noaa.gov/gauges/seim1 . Map flooding with the Sea Level Rise a
+ pp for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nh-JAFF-20270506@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270506T224600
+DTEND;TZID=America/New_York:20270507T004600
+SUMMARY:King tide near Rye and New Castle (Jaffrey Point) (50% chance of 
+ flooding)
+DESCRIPTION:Predicted high tide 10.20 ft MLLW at 11:46 PM at NOAA tide st
+ ation Rye and New Castle (Jaffrey Point) (8424601). Predicted only: no w
+ ater level sensor here\, so the chance comes from the NOAA gauge at Seav
+ ey Island (Portsmouth Harbor). Check the National Weather Service water 
+ level forecast for Seavey Island (Portsmouth Harbor) before you go: http
+ s://water.noaa.gov/gauges/seim1 . Map flooding with the Sea Level Rise a
+ pp for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nh-JAFF-20270508@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270507T233000
+DTEND;TZID=America/New_York:20270508T013000
+SUMMARY:King tide near Rye and New Castle (Jaffrey Point) (70% chance of 
+ flooding)
+DESCRIPTION:Predicted high tide 10.39 ft MLLW at 12:30 AM at NOAA tide st
+ ation Rye and New Castle (Jaffrey Point) (8424601). Predicted only: no w
+ ater level sensor here\, so the chance comes from the NOAA gauge at Seav
+ ey Island (Portsmouth Harbor). Check the National Weather Service water 
+ level forecast for Seavey Island (Portsmouth Harbor) before you go: http
+ s://water.noaa.gov/gauges/seim1 . Map flooding with the Sea Level Rise a
+ pp for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nh-JAFF-20270509@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270509T001800
+DTEND;TZID=America/New_York:20270509T021800
+SUMMARY:King tide near Rye and New Castle (Jaffrey Point) (72% chance of 
+ flooding)
+DESCRIPTION:Predicted high tide 10.43 ft MLLW at 1:18 AM at NOAA tide sta
+ tion Rye and New Castle (Jaffrey Point) (8424601). Predicted only: no wa
+ ter level sensor here\, so the chance comes from the NOAA gauge at Seave
+ y Island (Portsmouth Harbor). Check the National Weather Service water l
+ evel forecast for Seavey Island (Portsmouth Harbor) before you go: https
+ ://water.noaa.gov/gauges/seim1 . Map flooding with the Sea Level Rise ap
+ p for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nh-JAFF-20270510@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270510T010800
+DTEND;TZID=America/New_York:20270510T030800
+SUMMARY:King tide near Rye and New Castle (Jaffrey Point) (62% chance of 
+ flooding)
+DESCRIPTION:Predicted high tide 10.31 ft MLLW at 2:08 AM at NOAA tide sta
+ tion Rye and New Castle (Jaffrey Point) (8424601). Predicted only: no wa
+ ter level sensor here\, so the chance comes from the NOAA gauge at Seave
+ y Island (Portsmouth Harbor). Check the National Weather Service water l
+ evel forecast for Seavey Island (Portsmouth Harbor) before you go: https
+ ://water.noaa.gov/gauges/seim1 . Map flooding with the Sea Level Rise ap
+ p for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nh-JAFF-20270511@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270511T020400
+DTEND;TZID=America/New_York:20270511T040400
+SUMMARY:Amplified tide near Rye and New Castle (Jaffrey Point) (35% chanc
+ e of flooding)
+DESCRIPTION:Predicted high tide 10.05 ft MLLW at 3:04 AM at NOAA tide sta
+ tion Rye and New Castle (Jaffrey Point) (8424601). Predicted only: no wa
+ ter level sensor here\, so the chance comes from the NOAA gauge at Seave
+ y Island (Portsmouth Harbor). Check the National Weather Service water l
+ evel forecast for Seavey Island (Portsmouth Harbor) before you go: https
+ ://water.noaa.gov/gauges/seim1 . Map flooding with the Sea Level Rise ap
+ p for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nh-JAFF-20270603@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270603T213100
+DTEND;TZID=America/New_York:20270603T233100
+SUMMARY:King tide near Rye and New Castle (Jaffrey Point) (50% chance of 
+ flooding)
+DESCRIPTION:Predicted high tide 10.20 ft MLLW at 10:31 PM at NOAA tide st
+ ation Rye and New Castle (Jaffrey Point) (8424601). Predicted only: no w
+ ater level sensor here\, so the chance comes from the NOAA gauge at Seav
+ ey Island (Portsmouth Harbor). Check the National Weather Service water 
+ level forecast for Seavey Island (Portsmouth Harbor) before you go: http
+ s://water.noaa.gov/gauges/seim1 . Map flooding with the Sea Level Rise a
+ pp for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nh-JAFF-20270604@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270604T222000
+DTEND;TZID=America/New_York:20270605T002000
+SUMMARY:King tide near Rye and New Castle (Jaffrey Point) (80% chance of 
+ flooding)
+DESCRIPTION:Predicted high tide 10.53 ft MLLW at 11:20 PM at NOAA tide st
+ ation Rye and New Castle (Jaffrey Point) (8424601). Predicted only: no w
+ ater level sensor here\, so the chance comes from the NOAA gauge at Seav
+ ey Island (Portsmouth Harbor). Check the National Weather Service water 
+ level forecast for Seavey Island (Portsmouth Harbor) before you go: http
+ s://water.noaa.gov/gauges/seim1 . Map flooding with the Sea Level Rise a
+ pp for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nh-JAFF-20270606@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270605T231100
+DTEND;TZID=America/New_York:20270606T011100
+SUMMARY:King tide near Rye and New Castle (Jaffrey Point) (91% chance of 
+ flooding)
+DESCRIPTION:Predicted high tide 10.73 ft MLLW at 12:11 AM at NOAA tide st
+ ation Rye and New Castle (Jaffrey Point) (8424601). Predicted only: no w
+ ater level sensor here\, so the chance comes from the NOAA gauge at Seav
+ ey Island (Portsmouth Harbor). Check the National Weather Service water 
+ level forecast for Seavey Island (Portsmouth Harbor) before you go: http
+ s://water.noaa.gov/gauges/seim1 . Map flooding with the Sea Level Rise a
+ pp for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nh-JAFF-20270607@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270607T000400
+DTEND;TZID=America/New_York:20270607T020400
+SUMMARY:King tide near Rye and New Castle (Jaffrey Point) (93% chance of 
+ flooding)
+DESCRIPTION:Predicted high tide 10.79 ft MLLW at 1:04 AM at NOAA tide sta
+ tion Rye and New Castle (Jaffrey Point) (8424601). Predicted only: no wa
+ ter level sensor here\, so the chance comes from the NOAA gauge at Seave
+ y Island (Portsmouth Harbor). Check the National Weather Service water l
+ evel forecast for Seavey Island (Portsmouth Harbor) before you go: https
+ ://water.noaa.gov/gauges/seim1 . Map flooding with the Sea Level Rise ap
+ p for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nh-JAFF-20270608@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270608T005800
+DTEND;TZID=America/New_York:20270608T025800
+SUMMARY:King tide near Rye and New Castle (Jaffrey Point) (88% chance of 
+ flooding)
+DESCRIPTION:Predicted high tide 10.66 ft MLLW at 1:58 AM at NOAA tide sta
+ tion Rye and New Castle (Jaffrey Point) (8424601). Predicted only: no wa
+ ter level sensor here\, so the chance comes from the NOAA gauge at Seave
+ y Island (Portsmouth Harbor). Check the National Weather Service water l
+ evel forecast for Seavey Island (Portsmouth Harbor) before you go: https
+ ://water.noaa.gov/gauges/seim1 . Map flooding with the Sea Level Rise ap
+ p for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nh-JAFF-20270609@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270609T015500
+DTEND;TZID=America/New_York:20270609T035500
+SUMMARY:King tide near Rye and New Castle (Jaffrey Point) (67% chance of 
+ flooding)
+DESCRIPTION:Predicted high tide 10.36 ft MLLW at 2:55 AM at NOAA tide sta
+ tion Rye and New Castle (Jaffrey Point) (8424601). Predicted only: no wa
+ ter level sensor here\, so the chance comes from the NOAA gauge at Seave
+ y Island (Portsmouth Harbor). Check the National Weather Service water l
+ evel forecast for Seavey Island (Portsmouth Harbor) before you go: https
+ ://water.noaa.gov/gauges/seim1 . Map flooding with the Sea Level Rise ap
+ p for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nh-JAFF-20270702@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270702T210600
+DTEND;TZID=America/New_York:20270702T230600
+SUMMARY:King tide near Rye and New Castle (Jaffrey Point) (66% chance of 
+ flooding)
+DESCRIPTION:Predicted high tide 10.36 ft MLLW at 10:06 PM at NOAA tide st
+ ation Rye and New Castle (Jaffrey Point) (8424601). Predicted only: no w
+ ater level sensor here\, so the chance comes from the NOAA gauge at Seav
+ ey Island (Portsmouth Harbor). Check the National Weather Service water 
+ level forecast for Seavey Island (Portsmouth Harbor) before you go: http
+ s://water.noaa.gov/gauges/seim1 . Map flooding with the Sea Level Rise a
+ pp for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nh-JAFF-20270703@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270703T220100
+DTEND;TZID=America/New_York:20270704T000100
+SUMMARY:King tide near Rye and New Castle (Jaffrey Point) (90% chance of 
+ flooding)
+DESCRIPTION:Predicted high tide 10.71 ft MLLW at 11:01 PM at NOAA tide st
+ ation Rye and New Castle (Jaffrey Point) (8424601). Predicted only: no w
+ ater level sensor here\, so the chance comes from the NOAA gauge at Seav
+ ey Island (Portsmouth Harbor). Check the National Weather Service water 
+ level forecast for Seavey Island (Portsmouth Harbor) before you go: http
+ s://water.noaa.gov/gauges/seim1 . Map flooding with the Sea Level Rise a
+ pp for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nh-JAFF-20270704@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270704T225600
+DTEND;TZID=America/New_York:20270705T005600
+SUMMARY:King tide near Rye and New Castle (Jaffrey Point) (96% chance of 
+ flooding)
+DESCRIPTION:Predicted high tide 10.95 ft MLLW at 11:56 PM at NOAA tide st
+ ation Rye and New Castle (Jaffrey Point) (8424601). Predicted only: no w
+ ater level sensor here\, so the chance comes from the NOAA gauge at Seav
+ ey Island (Portsmouth Harbor). Check the National Weather Service water 
+ level forecast for Seavey Island (Portsmouth Harbor) before you go: http
+ s://water.noaa.gov/gauges/seim1 . Map flooding with the Sea Level Rise a
+ pp for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nh-JAFF-20270706@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270705T235100
+DTEND;TZID=America/New_York:20270706T015100
+SUMMARY:King tide near Rye and New Castle (Jaffrey Point) (97% chance of 
+ flooding)
+DESCRIPTION:Predicted high tide 11.01 ft MLLW at 12:51 AM at NOAA tide st
+ ation Rye and New Castle (Jaffrey Point) (8424601). Predicted only: no w
+ ater level sensor here\, so the chance comes from the NOAA gauge at Seav
+ ey Island (Portsmouth Harbor). Check the National Weather Service water 
+ level forecast for Seavey Island (Portsmouth Harbor) before you go: http
+ s://water.noaa.gov/gauges/seim1 . Map flooding with the Sea Level Rise a
+ pp for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nh-JAFF-20270707@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270707T004600
+DTEND;TZID=America/New_York:20270707T024600
+SUMMARY:King tide near Rye and New Castle (Jaffrey Point) (94% chance of 
+ flooding)
+DESCRIPTION:Predicted high tide 10.86 ft MLLW at 1:46 AM at NOAA tide sta
+ tion Rye and New Castle (Jaffrey Point) (8424601). Predicted only: no wa
+ ter level sensor here\, so the chance comes from the NOAA gauge at Seave
+ y Island (Portsmouth Harbor). Check the National Weather Service water l
+ evel forecast for Seavey Island (Portsmouth Harbor) before you go: https
+ ://water.noaa.gov/gauges/seim1 . Map flooding with the Sea Level Rise ap
+ p for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nh-JAFF-20270708@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270708T014100
+DTEND;TZID=America/New_York:20270708T034100
+SUMMARY:King tide near Rye and New Castle (Jaffrey Point) (77% chance of 
+ flooding)
+DESCRIPTION:Predicted high tide 10.49 ft MLLW at 2:41 AM at NOAA tide sta
+ tion Rye and New Castle (Jaffrey Point) (8424601). Predicted only: no wa
+ ter level sensor here\, so the chance comes from the NOAA gauge at Seave
+ y Island (Portsmouth Harbor). Check the National Weather Service water l
+ evel forecast for Seavey Island (Portsmouth Harbor) before you go: https
+ ://water.noaa.gov/gauges/seim1 . Map flooding with the Sea Level Rise ap
+ p for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nh-JAFF-20270731@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270731T204800
+DTEND;TZID=America/New_York:20270731T224800
+SUMMARY:King tide near Rye and New Castle (Jaffrey Point) (68% chance of 
+ flooding)
+DESCRIPTION:Predicted high tide 10.37 ft MLLW at 9:48 PM at NOAA tide sta
+ tion Rye and New Castle (Jaffrey Point) (8424601). Predicted only: no wa
+ ter level sensor here\, so the chance comes from the NOAA gauge at Seave
+ y Island (Portsmouth Harbor). Check the National Weather Service water l
+ evel forecast for Seavey Island (Portsmouth Harbor) before you go: https
+ ://water.noaa.gov/gauges/seim1 . Map flooding with the Sea Level Rise ap
+ p for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nh-JAFF-20270801@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270801T214600
+DTEND;TZID=America/New_York:20270801T234600
+SUMMARY:King tide near Rye and New Castle (Jaffrey Point) (92% chance of 
+ flooding)
+DESCRIPTION:Predicted high tide 10.75 ft MLLW at 10:46 PM at NOAA tide st
+ ation Rye and New Castle (Jaffrey Point) (8424601). Predicted only: no w
+ ater level sensor here\, so the chance comes from the NOAA gauge at Seav
+ ey Island (Portsmouth Harbor). Check the National Weather Service water 
+ level forecast for Seavey Island (Portsmouth Harbor) before you go: http
+ s://water.noaa.gov/gauges/seim1 . Map flooding with the Sea Level Rise a
+ pp for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nh-JAFF-20270802@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270802T224200
+DTEND;TZID=America/New_York:20270803T004200
+SUMMARY:King tide near Rye and New Castle (Jaffrey Point) (97% chance of 
+ flooding)
+DESCRIPTION:Predicted high tide 10.98 ft MLLW at 11:42 PM at NOAA tide st
+ ation Rye and New Castle (Jaffrey Point) (8424601). Predicted only: no w
+ ater level sensor here\, so the chance comes from the NOAA gauge at Seav
+ ey Island (Portsmouth Harbor). Check the National Weather Service water 
+ level forecast for Seavey Island (Portsmouth Harbor) before you go: http
+ s://water.noaa.gov/gauges/seim1 . Map flooding with the Sea Level Rise a
+ pp for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nh-JAFF-20270804@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270803T233700
+DTEND;TZID=America/New_York:20270804T013700
+SUMMARY:King tide near Rye and New Castle (Jaffrey Point) (97% chance of 
+ flooding)
+DESCRIPTION:Predicted high tide 11.00 ft MLLW at 12:37 AM at NOAA tide st
+ ation Rye and New Castle (Jaffrey Point) (8424601). Predicted only: no w
+ ater level sensor here\, so the chance comes from the NOAA gauge at Seav
+ ey Island (Portsmouth Harbor). Check the National Weather Service water 
+ level forecast for Seavey Island (Portsmouth Harbor) before you go: http
+ s://water.noaa.gov/gauges/seim1 . Map flooding with the Sea Level Rise a
+ pp for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nh-JAFF-20270805@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270805T003000
+DTEND;TZID=America/New_York:20270805T023000
+SUMMARY:King tide near Rye and New Castle (Jaffrey Point) (93% chance of 
+ flooding)
+DESCRIPTION:Predicted high tide 10.79 ft MLLW at 1:30 AM at NOAA tide sta
+ tion Rye and New Castle (Jaffrey Point) (8424601). Predicted only: no wa
+ ter level sensor here\, so the chance comes from the NOAA gauge at Seave
+ y Island (Portsmouth Harbor). Check the National Weather Service water l
+ evel forecast for Seavey Island (Portsmouth Harbor) before you go: https
+ ://water.noaa.gov/gauges/seim1 . Map flooding with the Sea Level Rise ap
+ p for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nh-JAFF-20270806@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270806T012300
+DTEND;TZID=America/New_York:20270806T032300
+SUMMARY:King tide near Rye and New Castle (Jaffrey Point) (65% chance of 
+ flooding)
+DESCRIPTION:Predicted high tide 10.35 ft MLLW at 2:23 AM at NOAA tide sta
+ tion Rye and New Castle (Jaffrey Point) (8424601). Predicted only: no wa
+ ter level sensor here\, so the chance comes from the NOAA gauge at Seave
+ y Island (Portsmouth Harbor). Check the National Weather Service water l
+ evel forecast for Seavey Island (Portsmouth Harbor) before you go: https
+ ://water.noaa.gov/gauges/seim1 . Map flooding with the Sea Level Rise ap
+ p for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nh-JAFF-20270829@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270829T203500
+DTEND;TZID=America/New_York:20270829T223500
+SUMMARY:King tide near Rye and New Castle (Jaffrey Point) (57% chance of 
+ flooding)
+DESCRIPTION:Predicted high tide 10.25 ft MLLW at 9:35 PM at NOAA tide sta
+ tion Rye and New Castle (Jaffrey Point) (8424601). Predicted only: no wa
+ ter level sensor here\, so the chance comes from the NOAA gauge at Seave
+ y Island (Portsmouth Harbor). Check the National Weather Service water l
+ evel forecast for Seavey Island (Portsmouth Harbor) before you go: https
+ ://water.noaa.gov/gauges/seim1 . Map flooding with the Sea Level Rise ap
+ p for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nh-JAFF-20270830@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270830T213200
+DTEND;TZID=America/New_York:20270830T233200
+SUMMARY:King tide near Rye and New Castle (Jaffrey Point) (85% chance of 
+ flooding)
+DESCRIPTION:Predicted high tide 10.60 ft MLLW at 10:32 PM at NOAA tide st
+ ation Rye and New Castle (Jaffrey Point) (8424601). Predicted only: no w
+ ater level sensor here\, so the chance comes from the NOAA gauge at Seav
+ ey Island (Portsmouth Harbor). Check the National Weather Service water 
+ level forecast for Seavey Island (Portsmouth Harbor) before you go: http
+ s://water.noaa.gov/gauges/seim1 . Map flooding with the Sea Level Rise a
+ pp for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nh-JAFF-20270831@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270831T222700
+DTEND;TZID=America/New_York:20270901T002700
+SUMMARY:King tide near Rye and New Castle (Jaffrey Point) (92% chance of 
+ flooding)
+DESCRIPTION:Predicted high tide 10.76 ft MLLW at 11:27 PM at NOAA tide st
+ ation Rye and New Castle (Jaffrey Point) (8424601). Predicted only: no w
+ ater level sensor here\, so the chance comes from the NOAA gauge at Seav
+ ey Island (Portsmouth Harbor). Check the National Weather Service water 
+ level forecast for Seavey Island (Portsmouth Harbor) before you go: http
+ s://water.noaa.gov/gauges/seim1 . Map flooding with the Sea Level Rise a
+ pp for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nh-JAFF-20270901@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270901T105900
+DTEND;TZID=America/New_York:20270901T125900
+SUMMARY:Amplified tide near Rye and New Castle (Jaffrey Point) (45% chanc
+ e of flooding)
+DESCRIPTION:Predicted high tide 10.15 ft MLLW at 11:59 AM at NOAA tide st
+ ation Rye and New Castle (Jaffrey Point) (8424601). Predicted only: no w
+ ater level sensor here\, so the chance comes from the NOAA gauge at Seav
+ ey Island (Portsmouth Harbor). Check the National Weather Service water 
+ level forecast for Seavey Island (Portsmouth Harbor) before you go: http
+ s://water.noaa.gov/gauges/seim1 . Map flooding with the Sea Level Rise a
+ pp for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nh-JAFF-20270902@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270901T232000
+DTEND;TZID=America/New_York:20270902T012000
+SUMMARY:King tide near Rye and New Castle (Jaffrey Point) (90% chance of 
+ flooding)
+DESCRIPTION:Predicted high tide 10.72 ft MLLW at 12:20 AM at NOAA tide st
+ ation Rye and New Castle (Jaffrey Point) (8424601). Predicted only: no w
+ ater level sensor here\, so the chance comes from the NOAA gauge at Seav
+ ey Island (Portsmouth Harbor). Check the National Weather Service water 
+ level forecast for Seavey Island (Portsmouth Harbor) before you go: http
+ s://water.noaa.gov/gauges/seim1 . Map flooding with the Sea Level Rise a
+ pp for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nh-JAFF-20270903@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270903T123500
+DTEND;TZID=America/New_York:20270903T143500
+SUMMARY:King tide near Rye and New Castle (Jaffrey Point) (75% chance of 
+ flooding)
+DESCRIPTION:Predicted high tide 10.44 ft MLLW at 1:35 PM at NOAA tide sta
+ tion Rye and New Castle (Jaffrey Point) (8424601). Predicted only: no wa
+ ter level sensor here\, so the chance comes from the NOAA gauge at Seave
+ y Island (Portsmouth Harbor). Check the National Weather Service water l
+ evel forecast for Seavey Island (Portsmouth Harbor) before you go: https
+ ://water.noaa.gov/gauges/seim1 . Map flooding with the Sea Level Rise ap
+ p for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nh-JAFF-20270904@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270904T132300
+DTEND;TZID=America/New_York:20270904T152300
+SUMMARY:King tide near Rye and New Castle (Jaffrey Point) (55% chance of 
+ flooding)
+DESCRIPTION:Predicted high tide 10.24 ft MLLW at 2:23 PM at NOAA tide sta
+ tion Rye and New Castle (Jaffrey Point) (8424601). Predicted only: no wa
+ ter level sensor here\, so the chance comes from the NOAA gauge at Seave
+ y Island (Portsmouth Harbor). Check the National Weather Service water l
+ evel forecast for Seavey Island (Portsmouth Harbor) before you go: https
+ ://water.noaa.gov/gauges/seim1 . Map flooding with the Sea Level Rise ap
+ p for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nh-JAFF-20270928@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270928T211900
+DTEND;TZID=America/New_York:20270928T231900
+SUMMARY:King tide near Rye and New Castle (Jaffrey Point) (51% chance of 
+ flooding)
+DESCRIPTION:Predicted high tide 10.21 ft MLLW at 10:19 PM at NOAA tide st
+ ation Rye and New Castle (Jaffrey Point) (8424601). Predicted only: no w
+ ater level sensor here\, so the chance comes from the NOAA gauge at Seav
+ ey Island (Portsmouth Harbor). Check the National Weather Service water 
+ level forecast for Seavey Island (Portsmouth Harbor) before you go: http
+ s://water.noaa.gov/gauges/seim1 . Map flooding with the Sea Level Rise a
+ pp for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nh-JAFF-20270929@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270929T221200
+DTEND;TZID=America/New_York:20270930T001200
+SUMMARY:King tide near Rye and New Castle (Jaffrey Point) (59% chance of 
+ flooding)
+DESCRIPTION:Predicted high tide 10.28 ft MLLW at 11:12 PM at NOAA tide st
+ ation Rye and New Castle (Jaffrey Point) (8424601). Predicted only: no w
+ ater level sensor here\, so the chance comes from the NOAA gauge at Seav
+ ey Island (Portsmouth Harbor). Check the National Weather Service water 
+ level forecast for Seavey Island (Portsmouth Harbor) before you go: http
+ s://water.noaa.gov/gauges/seim1 . Map flooding with the Sea Level Rise a
+ pp for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nh-JAFF-20270930@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270930T103400
+DTEND;TZID=America/New_York:20270930T123400
+SUMMARY:King tide near Rye and New Castle (Jaffrey Point) (73% chance of 
+ flooding)
+DESCRIPTION:Predicted high tide 10.44 ft MLLW at 11:34 AM at NOAA tide st
+ ation Rye and New Castle (Jaffrey Point) (8424601). Predicted only: no w
+ ater level sensor here\, so the chance comes from the NOAA gauge at Seav
+ ey Island (Portsmouth Harbor). Check the National Weather Service water 
+ level forecast for Seavey Island (Portsmouth Harbor) before you go: http
+ s://water.noaa.gov/gauges/seim1 . Map flooding with the Sea Level Rise a
+ pp for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nh-JAFF-20271001@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271001T112100
+DTEND;TZID=America/New_York:20271001T132100
+SUMMARY:King tide near Rye and New Castle (Jaffrey Point) (82% chance of 
+ flooding)
+DESCRIPTION:Predicted high tide 10.56 ft MLLW at 12:21 PM at NOAA tide st
+ ation Rye and New Castle (Jaffrey Point) (8424601). Predicted only: no w
+ ater level sensor here\, so the chance comes from the NOAA gauge at Seav
+ ey Island (Portsmouth Harbor). Check the National Weather Service water 
+ level forecast for Seavey Island (Portsmouth Harbor) before you go: http
+ s://water.noaa.gov/gauges/seim1 . Map flooding with the Sea Level Rise a
+ pp for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nh-JAFF-20271002@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271002T120700
+DTEND;TZID=America/New_York:20271002T140700
+SUMMARY:King tide near Rye and New Castle (Jaffrey Point) (74% chance of 
+ flooding)
+DESCRIPTION:Predicted high tide 10.44 ft MLLW at 1:07 PM at NOAA tide sta
+ tion Rye and New Castle (Jaffrey Point) (8424601). Predicted only: no wa
+ ter level sensor here\, so the chance comes from the NOAA gauge at Seave
+ y Island (Portsmouth Harbor). Check the National Weather Service water l
+ evel forecast for Seavey Island (Portsmouth Harbor) before you go: https
+ ://water.noaa.gov/gauges/seim1 . Map flooding with the Sea Level Rise ap
+ p for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nh-JAFF-20271003@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271003T125200
+DTEND;TZID=America/New_York:20271003T145200
+SUMMARY:Amplified tide near Rye and New Castle (Jaffrey Point) (44% chanc
+ e of flooding)
+DESCRIPTION:Predicted high tide 10.13 ft MLLW at 1:52 PM at NOAA tide sta
+ tion Rye and New Castle (Jaffrey Point) (8424601). Predicted only: no wa
+ ter level sensor here\, so the chance comes from the NOAA gauge at Seave
+ y Island (Portsmouth Harbor). Check the National Weather Service water l
+ evel forecast for Seavey Island (Portsmouth Harbor) before you go: https
+ ://water.noaa.gov/gauges/seim1 . Map flooding with the Sea Level Rise ap
+ p for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nh-JAFF-20271028@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271028T092500
+DTEND;TZID=America/New_York:20271028T112500
+SUMMARY:King tide near Rye and New Castle (Jaffrey Point) (57% chance of 
+ flooding)
+DESCRIPTION:Predicted high tide 10.25 ft MLLW at 10:25 AM at NOAA tide st
+ ation Rye and New Castle (Jaffrey Point) (8424601). Predicted only: no w
+ ater level sensor here\, so the chance comes from the NOAA gauge at Seav
+ ey Island (Portsmouth Harbor). Check the National Weather Service water 
+ level forecast for Seavey Island (Portsmouth Harbor) before you go: http
+ s://water.noaa.gov/gauges/seim1 . Map flooding with the Sea Level Rise a
+ pp for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nh-JAFF-20271029@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271029T101200
+DTEND;TZID=America/New_York:20271029T121200
+SUMMARY:King tide near Rye and New Castle (Jaffrey Point) (73% chance of 
+ flooding)
+DESCRIPTION:Predicted high tide 10.43 ft MLLW at 11:12 AM at NOAA tide st
+ ation Rye and New Castle (Jaffrey Point) (8424601). Predicted only: no w
+ ater level sensor here\, so the chance comes from the NOAA gauge at Seav
+ ey Island (Portsmouth Harbor). Check the National Weather Service water 
+ level forecast for Seavey Island (Portsmouth Harbor) before you go: http
+ s://water.noaa.gov/gauges/seim1 . Map flooding with the Sea Level Rise a
+ pp for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nh-JAFF-20271030@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271030T105700
+DTEND;TZID=America/New_York:20271030T125700
+SUMMARY:King tide near Rye and New Castle (Jaffrey Point) (71% chance of 
+ flooding)
+DESCRIPTION:Predicted high tide 10.41 ft MLLW at 11:57 AM at NOAA tide st
+ ation Rye and New Castle (Jaffrey Point) (8424601). Predicted only: no w
+ ater level sensor here\, so the chance comes from the NOAA gauge at Seav
+ ey Island (Portsmouth Harbor). Check the National Weather Service water 
+ level forecast for Seavey Island (Portsmouth Harbor) before you go: http
+ s://water.noaa.gov/gauges/seim1 . Map flooding with the Sea Level Rise a
+ pp for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nh-JAFF-20271031@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271031T114100
+DTEND;TZID=America/New_York:20271031T134100
+SUMMARY:King tide near Rye and New Castle (Jaffrey Point) (53% chance of 
+ flooding)
+DESCRIPTION:Predicted high tide 10.22 ft MLLW at 12:41 PM at NOAA tide st
+ ation Rye and New Castle (Jaffrey Point) (8424601). Predicted only: no w
+ ater level sensor here\, so the chance comes from the NOAA gauge at Seav
+ ey Island (Portsmouth Harbor). Check the National Weather Service water 
+ level forecast for Seavey Island (Portsmouth Harbor) before you go: http
+ s://water.noaa.gov/gauges/seim1 . Map flooding with the Sea Level Rise a
+ pp for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nh-JAFF-20271115@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271115T100800
+DTEND;TZID=America/New_York:20271115T120800
+SUMMARY:Amplified tide near Rye and New Castle (Jaffrey Point) (39% chanc
+ e of flooding)
+DESCRIPTION:Predicted high tide 10.08 ft MLLW at 11:08 AM at NOAA tide st
+ ation Rye and New Castle (Jaffrey Point) (8424601). Predicted only: no w
+ ater level sensor here\, so the chance comes from the NOAA gauge at Seav
+ ey Island (Portsmouth Harbor). Check the National Weather Service water 
+ level forecast for Seavey Island (Portsmouth Harbor) before you go: http
+ s://water.noaa.gov/gauges/seim1 . Map flooding with the Sea Level Rise a
+ pp for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nh-JAFF-20271116@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271116T105300
+DTEND;TZID=America/New_York:20271116T125300
+SUMMARY:King tide near Rye and New Castle (Jaffrey Point) (47% chance of 
+ flooding)
+DESCRIPTION:Predicted high tide 10.16 ft MLLW at 11:53 AM at NOAA tide st
+ ation Rye and New Castle (Jaffrey Point) (8424601). Predicted only: no w
+ ater level sensor here\, so the chance comes from the NOAA gauge at Seav
+ ey Island (Portsmouth Harbor). Check the National Weather Service water 
+ level forecast for Seavey Island (Portsmouth Harbor) before you go: http
+ s://water.noaa.gov/gauges/seim1 . Map flooding with the Sea Level Rise a
+ pp for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nh-JAFF-20271117@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271117T114100
+DTEND;TZID=America/New_York:20271117T134100
+SUMMARY:Amplified tide near Rye and New Castle (Jaffrey Point) (43% chanc
+ e of flooding)
+DESCRIPTION:Predicted high tide 10.12 ft MLLW at 12:41 PM at NOAA tide st
+ ation Rye and New Castle (Jaffrey Point) (8424601). Predicted only: no w
+ ater level sensor here\, so the chance comes from the NOAA gauge at Seav
+ ey Island (Portsmouth Harbor). Check the National Weather Service water 
+ level forecast for Seavey Island (Portsmouth Harbor) before you go: http
+ s://water.noaa.gov/gauges/seim1 . Map flooding with the Sea Level Rise a
+ pp for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nh-JAFF-20271126@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271126T080600
+DTEND;TZID=America/New_York:20271126T100600
+SUMMARY:Amplified tide near Rye and New Castle (Jaffrey Point) (35% chanc
+ e of flooding)
+DESCRIPTION:Predicted high tide 10.05 ft MLLW at 9:06 AM at NOAA tide sta
+ tion Rye and New Castle (Jaffrey Point) (8424601). Predicted only: no wa
+ ter level sensor here\, so the chance comes from the NOAA gauge at Seave
+ y Island (Portsmouth Harbor). Check the National Weather Service water l
+ evel forecast for Seavey Island (Portsmouth Harbor) before you go: https
+ ://water.noaa.gov/gauges/seim1 . Map flooding with the Sea Level Rise ap
+ p for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nh-JAFF-20271127@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271127T085300
+DTEND;TZID=America/New_York:20271127T105300
+SUMMARY:Amplified tide near Rye and New Castle (Jaffrey Point) (41% chanc
+ e of flooding)
+DESCRIPTION:Predicted high tide 10.10 ft MLLW at 9:53 AM at NOAA tide sta
+ tion Rye and New Castle (Jaffrey Point) (8424601). Predicted only: no wa
+ ter level sensor here\, so the chance comes from the NOAA gauge at Seave
+ y Island (Portsmouth Harbor). Check the National Weather Service water l
+ evel forecast for Seavey Island (Portsmouth Harbor) before you go: https
+ ://water.noaa.gov/gauges/seim1 . Map flooding with the Sea Level Rise ap
+ p for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nh-JAFF-20271128@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271128T093800
+DTEND;TZID=America/New_York:20271128T113800
+SUMMARY:Amplified tide near Rye and New Castle (Jaffrey Point) (34% chanc
+ e of flooding)
+DESCRIPTION:Predicted high tide 10.04 ft MLLW at 10:38 AM at NOAA tide st
+ ation Rye and New Castle (Jaffrey Point) (8424601). Predicted only: no w
+ ater level sensor here\, so the chance comes from the NOAA gauge at Seav
+ ey Island (Portsmouth Harbor). Check the National Weather Service water 
+ level forecast for Seavey Island (Portsmouth Harbor) before you go: http
+ s://water.noaa.gov/gauges/seim1 . Map flooding with the Sea Level Rise a
+ pp for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nh-JAFF-20271213@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271213T090000
+DTEND;TZID=America/New_York:20271213T110000
+SUMMARY:Amplified tide near Rye and New Castle (Jaffrey Point) (42% chanc
+ e of flooding)
+DESCRIPTION:Predicted high tide 10.12 ft MLLW at 10:00 AM at NOAA tide st
+ ation Rye and New Castle (Jaffrey Point) (8424601). Predicted only: no w
+ ater level sensor here\, so the chance comes from the NOAA gauge at Seav
+ ey Island (Portsmouth Harbor). Check the National Weather Service water 
+ level forecast for Seavey Island (Portsmouth Harbor) before you go: http
+ s://water.noaa.gov/gauges/seim1 . Map flooding with the Sea Level Rise a
+ pp for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nh-JAFF-20271214@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271214T094800
+DTEND;TZID=America/New_York:20271214T114800
+SUMMARY:King tide near Rye and New Castle (Jaffrey Point) (70% chance of 
+ flooding)
+DESCRIPTION:Predicted high tide 10.39 ft MLLW at 10:48 AM at NOAA tide st
+ ation Rye and New Castle (Jaffrey Point) (8424601). Predicted only: no w
+ ater level sensor here\, so the chance comes from the NOAA gauge at Seav
+ ey Island (Portsmouth Harbor). Check the National Weather Service water 
+ level forecast for Seavey Island (Portsmouth Harbor) before you go: http
+ s://water.noaa.gov/gauges/seim1 . Map flooding with the Sea Level Rise a
+ pp for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nh-JAFF-20271215@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271215T103800
+DTEND;TZID=America/New_York:20271215T123800
+SUMMARY:King tide near Rye and New Castle (Jaffrey Point) (80% chance of 
+ flooding)
+DESCRIPTION:Predicted high tide 10.53 ft MLLW at 11:38 AM at NOAA tide st
+ ation Rye and New Castle (Jaffrey Point) (8424601). Predicted only: no w
+ ater level sensor here\, so the chance comes from the NOAA gauge at Seav
+ ey Island (Portsmouth Harbor). Check the National Weather Service water 
+ level forecast for Seavey Island (Portsmouth Harbor) before you go: http
+ s://water.noaa.gov/gauges/seim1 . Map flooding with the Sea Level Rise a
+ pp for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nh-JAFF-20271216@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271216T112900
+DTEND;TZID=America/New_York:20271216T132900
+SUMMARY:King tide near Rye and New Castle (Jaffrey Point) (78% chance of 
+ flooding)
+DESCRIPTION:Predicted high tide 10.50 ft MLLW at 12:29 PM at NOAA tide st
+ ation Rye and New Castle (Jaffrey Point) (8424601). Predicted only: no w
+ ater level sensor here\, so the chance comes from the NOAA gauge at Seav
+ ey Island (Portsmouth Harbor). Check the National Weather Service water 
+ level forecast for Seavey Island (Portsmouth Harbor) before you go: http
+ s://water.noaa.gov/gauges/seim1 . Map flooding with the Sea Level Rise a
+ pp for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-nh-JAFF-20271217@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271217T122200
+DTEND;TZID=America/New_York:20271217T142200
+SUMMARY:King tide near Rye and New Castle (Jaffrey Point) (59% chance of 
+ flooding)
+DESCRIPTION:Predicted high tide 10.27 ft MLLW at 1:22 PM at NOAA tide sta
+ tion Rye and New Castle (Jaffrey Point) (8424601). Predicted only: no wa
+ ter level sensor here\, so the chance comes from the NOAA gauge at Seave
+ y Island (Portsmouth Harbor). Check the National Weather Service water l
+ evel forecast for Seavey Island (Portsmouth Harbor) before you go: https
+ ://water.noaa.gov/gauges/seim1 . Map flooding with the Sea Level Rise ap
+ p for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

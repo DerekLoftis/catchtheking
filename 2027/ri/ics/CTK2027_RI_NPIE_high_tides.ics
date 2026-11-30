@@ -1,0 +1,611 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//VIMS CCRM//Rhode Island Tidal Flooding Calendar 2027//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:2027 high tides (RI) - Narragansett Pier
+X-WR-TIMEZONE:America/New_York
+REFRESH-INTERVAL;VALUE=DURATION:P7D
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:ctk2027-ri-NPIE-20270122@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270122T060400
+DTEND;TZID=America/New_York:20270122T080400
+SUMMARY:Highest tides of the month near Narragansett Pier (13% chance of 
+ flooding)
+DESCRIPTION:Predicted high tide 4.10 ft MLLW at 7:04 AM at NOAA tide stat
+ ion Narragansett Pier (8454658). Predicted only: no water level sensor h
+ ere\, so the chance comes from the NOAA gauge at Newport. Check the Nati
+ onal Weather Service water level forecast for Newport before you go: htt
+ ps://water.noaa.gov/gauges/nwpr1 . Map flooding with the Sea Level Rise 
+ app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ri-NPIE-20270123@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270123T065500
+DTEND;TZID=America/New_York:20270123T085500
+SUMMARY:Highest tides of the month near Narragansett Pier (14% chance of 
+ flooding)
+DESCRIPTION:Predicted high tide 4.12 ft MLLW at 7:55 AM at NOAA tide stat
+ ion Narragansett Pier (8454658). Predicted only: no water level sensor h
+ ere\, so the chance comes from the NOAA gauge at Newport. Check the Nati
+ onal Weather Service water level forecast for Newport before you go: htt
+ ps://water.noaa.gov/gauges/nwpr1 . Map flooding with the Sea Level Rise 
+ app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ri-NPIE-20270124@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270124T074400
+DTEND;TZID=America/New_York:20270124T094400
+SUMMARY:Highest tides of the month near Narragansett Pier (9% chance of f
+ looding)
+DESCRIPTION:Predicted high tide 4.00 ft MLLW at 8:44 AM at NOAA tide stat
+ ion Narragansett Pier (8454658). Predicted only: no water level sensor h
+ ere\, so the chance comes from the NOAA gauge at Newport. Check the Nati
+ onal Weather Service water level forecast for Newport before you go: htt
+ ps://water.noaa.gov/gauges/nwpr1 . Map flooding with the Sea Level Rise 
+ app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ri-NPIE-20270220@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270220T054800
+DTEND;TZID=America/New_York:20270220T074800
+SUMMARY:Highest tides of the month near Narragansett Pier (8% chance of f
+ looding)
+DESCRIPTION:Predicted high tide 3.94 ft MLLW at 6:48 AM at NOAA tide stat
+ ion Narragansett Pier (8454658). Predicted only: no water level sensor h
+ ere\, so the chance comes from the NOAA gauge at Newport. Check the Nati
+ onal Weather Service water level forecast for Newport before you go: htt
+ ps://water.noaa.gov/gauges/nwpr1 . Map flooding with the Sea Level Rise 
+ app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ri-NPIE-20270221@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270221T063600
+DTEND;TZID=America/New_York:20270221T083600
+SUMMARY:Highest tides of the month near Narragansett Pier (10% chance of 
+ flooding)
+DESCRIPTION:Predicted high tide 3.96 ft MLLW at 7:36 AM at NOAA tide stat
+ ion Narragansett Pier (8454658). Predicted only: no water level sensor h
+ ere\, so the chance comes from the NOAA gauge at Newport. Check the Nati
+ onal Weather Service water level forecast for Newport before you go: htt
+ ps://water.noaa.gov/gauges/nwpr1 . Map flooding with the Sea Level Rise 
+ app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ri-NPIE-20270222@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270222T194700
+DTEND;TZID=America/New_York:20270222T214700
+SUMMARY:Highest tides of the month near Narragansett Pier (10% chance of 
+ flooding)
+DESCRIPTION:Predicted high tide 4.03 ft MLLW at 8:47 PM at NOAA tide stat
+ ion Narragansett Pier (8454658). Predicted only: no water level sensor h
+ ere\, so the chance comes from the NOAA gauge at Newport. Check the Nati
+ onal Weather Service water level forecast for Newport before you go: htt
+ ps://water.noaa.gov/gauges/nwpr1 . Map flooding with the Sea Level Rise 
+ app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ri-NPIE-20270321@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270321T185200
+DTEND;TZID=America/New_York:20270321T205200
+SUMMARY:Highest tides of the month near Narragansett Pier (12% chance of 
+ flooding)
+DESCRIPTION:Predicted high tide 4.08 ft MLLW at 7:52 PM at NOAA tide stat
+ ion Narragansett Pier (8454658). Predicted only: no water level sensor h
+ ere\, so the chance comes from the NOAA gauge at Newport. Check the Nati
+ onal Weather Service water level forecast for Newport before you go: htt
+ ps://water.noaa.gov/gauges/nwpr1 . Map flooding with the Sea Level Rise 
+ app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ri-NPIE-20270322@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270322T193800
+DTEND;TZID=America/New_York:20270322T213800
+SUMMARY:Highest tides of the month near Narragansett Pier (16% chance of 
+ flooding)
+DESCRIPTION:Predicted high tide 4.17 ft MLLW at 8:38 PM at NOAA tide stat
+ ion Narragansett Pier (8454658). Predicted only: no water level sensor h
+ ere\, so the chance comes from the NOAA gauge at Newport. Check the Nati
+ onal Weather Service water level forecast for Newport before you go: htt
+ ps://water.noaa.gov/gauges/nwpr1 . Map flooding with the Sea Level Rise 
+ app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ri-NPIE-20270323@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270323T202300
+DTEND;TZID=America/New_York:20270323T222300
+SUMMARY:Highest tides of the month near Narragansett Pier (12% chance of 
+ flooding)
+DESCRIPTION:Predicted high tide 4.10 ft MLLW at 9:23 PM at NOAA tide stat
+ ion Narragansett Pier (8454658). Predicted only: no water level sensor h
+ ere\, so the chance comes from the NOAA gauge at Newport. Check the Nati
+ onal Weather Service water level forecast for Newport before you go: htt
+ ps://water.noaa.gov/gauges/nwpr1 . Map flooding with the Sea Level Rise 
+ app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ri-NPIE-20270419@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270419T183100
+DTEND;TZID=America/New_York:20270419T203100
+SUMMARY:Highest tides of the month near Narragansett Pier (14% chance of 
+ flooding)
+DESCRIPTION:Predicted high tide 4.13 ft MLLW at 7:31 PM at NOAA tide stat
+ ion Narragansett Pier (8454658). Predicted only: no water level sensor h
+ ere\, so the chance comes from the NOAA gauge at Newport. Check the Nati
+ onal Weather Service water level forecast for Newport before you go: htt
+ ps://water.noaa.gov/gauges/nwpr1 . Map flooding with the Sea Level Rise 
+ app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ri-NPIE-20270420@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270420T191600
+DTEND;TZID=America/New_York:20270420T211600
+SUMMARY:Highest tides of the month near Narragansett Pier (14% chance of 
+ flooding)
+DESCRIPTION:Predicted high tide 4.14 ft MLLW at 8:16 PM at NOAA tide stat
+ ion Narragansett Pier (8454658). Predicted only: no water level sensor h
+ ere\, so the chance comes from the NOAA gauge at Newport. Check the Nati
+ onal Weather Service water level forecast for Newport before you go: htt
+ ps://water.noaa.gov/gauges/nwpr1 . Map flooding with the Sea Level Rise 
+ app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ri-NPIE-20270421@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270421T195900
+DTEND;TZID=America/New_York:20270421T215900
+SUMMARY:Highest tides of the month near Narragansett Pier (9% chance of f
+ looding)
+DESCRIPTION:Predicted high tide 4.02 ft MLLW at 8:59 PM at NOAA tide stat
+ ion Narragansett Pier (8454658). Predicted only: no water level sensor h
+ ere\, so the chance comes from the NOAA gauge at Newport. Check the Nati
+ onal Weather Service water level forecast for Newport before you go: htt
+ ps://water.noaa.gov/gauges/nwpr1 . Map flooding with the Sea Level Rise 
+ app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ri-NPIE-20270506@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270506T192400
+DTEND;TZID=America/New_York:20270506T212400
+SUMMARY:Highest tides of the month near Narragansett Pier (9% chance of f
+ looding)
+DESCRIPTION:Predicted high tide 4.00 ft MLLW at 8:24 PM at NOAA tide stat
+ ion Narragansett Pier (8454658). Predicted only: no water level sensor h
+ ere\, so the chance comes from the NOAA gauge at Newport. Check the Nati
+ onal Weather Service water level forecast for Newport before you go: htt
+ ps://water.noaa.gov/gauges/nwpr1 . Map flooding with the Sea Level Rise 
+ app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ri-NPIE-20270507@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270507T201100
+DTEND;TZID=America/New_York:20270507T221100
+SUMMARY:Highest tides of the month near Narragansett Pier (10% chance of 
+ flooding)
+DESCRIPTION:Predicted high tide 4.03 ft MLLW at 9:11 PM at NOAA tide stat
+ ion Narragansett Pier (8454658). Predicted only: no water level sensor h
+ ere\, so the chance comes from the NOAA gauge at Newport. Check the Nati
+ onal Weather Service water level forecast for Newport before you go: htt
+ ps://water.noaa.gov/gauges/nwpr1 . Map flooding with the Sea Level Rise 
+ app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ri-NPIE-20270508@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270508T210200
+DTEND;TZID=America/New_York:20270508T230200
+SUMMARY:Highest tides of the month near Narragansett Pier (8% chance of f
+ looding)
+DESCRIPTION:Predicted high tide 3.97 ft MLLW at 10:02 PM at NOAA tide sta
+ tion Narragansett Pier (8454658). Predicted only: no water level sensor 
+ here\, so the chance comes from the NOAA gauge at Newport. Check the Nat
+ ional Weather Service water level forecast for Newport before you go: ht
+ tps://water.noaa.gov/gauges/nwpr1 . Map flooding with the Sea Level Rise
+  app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ri-NPIE-20270604@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270604T190500
+DTEND;TZID=America/New_York:20270604T210500
+SUMMARY:Highest tides of the month near Narragansett Pier (16% chance of 
+ flooding)
+DESCRIPTION:Predicted high tide 4.17 ft MLLW at 8:05 PM at NOAA tide stat
+ ion Narragansett Pier (8454658). Predicted only: no water level sensor h
+ ere\, so the chance comes from the NOAA gauge at Newport. Check the Nati
+ onal Weather Service water level forecast for Newport before you go: htt
+ ps://water.noaa.gov/gauges/nwpr1 . Map flooding with the Sea Level Rise 
+ app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ri-NPIE-20270605@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270605T195700
+DTEND;TZID=America/New_York:20270605T215700
+SUMMARY:Highest tides of the month near Narragansett Pier (21% chance of 
+ flooding)
+DESCRIPTION:Predicted high tide 4.23 ft MLLW at 8:57 PM at NOAA tide stat
+ ion Narragansett Pier (8454658). Predicted only: no water level sensor h
+ ere\, so the chance comes from the NOAA gauge at Newport. Check the Nati
+ onal Weather Service water level forecast for Newport before you go: htt
+ ps://water.noaa.gov/gauges/nwpr1 . Map flooding with the Sea Level Rise 
+ app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ri-NPIE-20270606@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270606T204900
+DTEND;TZID=America/New_York:20270606T224900
+SUMMARY:Highest tides of the month near Narragansett Pier (18% chance of 
+ flooding)
+DESCRIPTION:Predicted high tide 4.20 ft MLLW at 9:49 PM at NOAA tide stat
+ ion Narragansett Pier (8454658). Predicted only: no water level sensor h
+ ere\, so the chance comes from the NOAA gauge at Newport. Check the Nati
+ onal Weather Service water level forecast for Newport before you go: htt
+ ps://water.noaa.gov/gauges/nwpr1 . Map flooding with the Sea Level Rise 
+ app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ri-NPIE-20270703@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270703T185000
+DTEND;TZID=America/New_York:20270703T205000
+SUMMARY:Highest tides of the month near Narragansett Pier (23% chance of 
+ flooding)
+DESCRIPTION:Predicted high tide 4.27 ft MLLW at 7:50 PM at NOAA tide stat
+ ion Narragansett Pier (8454658). Predicted only: no water level sensor h
+ ere\, so the chance comes from the NOAA gauge at Newport. Check the Nati
+ onal Weather Service water level forecast for Newport before you go: htt
+ ps://water.noaa.gov/gauges/nwpr1 . Map flooding with the Sea Level Rise 
+ app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ri-NPIE-20270704@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270704T194300
+DTEND;TZID=America/New_York:20270704T214300
+SUMMARY:Amplified tide near Narragansett Pier (32% chance of flooding)
+DESCRIPTION:Predicted high tide 4.36 ft MLLW at 8:43 PM at NOAA tide stat
+ ion Narragansett Pier (8454658). Predicted only: no water level sensor h
+ ere\, so the chance comes from the NOAA gauge at Newport. Check the Nati
+ onal Weather Service water level forecast for Newport before you go: htt
+ ps://water.noaa.gov/gauges/nwpr1 . Map flooding with the Sea Level Rise 
+ app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ri-NPIE-20270705@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270705T203500
+DTEND;TZID=America/New_York:20270705T223500
+SUMMARY:Amplified tide near Narragansett Pier (30% chance of flooding)
+DESCRIPTION:Predicted high tide 4.34 ft MLLW at 9:35 PM at NOAA tide stat
+ ion Narragansett Pier (8454658). Predicted only: no water level sensor h
+ ere\, so the chance comes from the NOAA gauge at Newport. Check the Nati
+ onal Weather Service water level forecast for Newport before you go: htt
+ ps://water.noaa.gov/gauges/nwpr1 . Map flooding with the Sea Level Rise 
+ app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ri-NPIE-20270801@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270801T183500
+DTEND;TZID=America/New_York:20270801T203500
+SUMMARY:Amplified tide near Narragansett Pier (25% chance of flooding)
+DESCRIPTION:Predicted high tide 4.30 ft MLLW at 7:35 PM at NOAA tide stat
+ ion Narragansett Pier (8454658). Predicted only: no water level sensor h
+ ere\, so the chance comes from the NOAA gauge at Newport. Check the Nati
+ onal Weather Service water level forecast for Newport before you go: htt
+ ps://water.noaa.gov/gauges/nwpr1 . Map flooding with the Sea Level Rise 
+ app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ri-NPIE-20270802@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270802T192600
+DTEND;TZID=America/New_York:20270802T212600
+SUMMARY:Amplified tide near Narragansett Pier (35% chance of flooding)
+DESCRIPTION:Predicted high tide 4.40 ft MLLW at 8:26 PM at NOAA tide stat
+ ion Narragansett Pier (8454658). Predicted only: no water level sensor h
+ ere\, so the chance comes from the NOAA gauge at Newport. Check the Nati
+ onal Weather Service water level forecast for Newport before you go: htt
+ ps://water.noaa.gov/gauges/nwpr1 . Map flooding with the Sea Level Rise 
+ app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ri-NPIE-20270803@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270803T201600
+DTEND;TZID=America/New_York:20270803T221600
+SUMMARY:Amplified tide near Narragansett Pier (31% chance of flooding)
+DESCRIPTION:Predicted high tide 4.36 ft MLLW at 9:16 PM at NOAA tide stat
+ ion Narragansett Pier (8454658). Predicted only: no water level sensor h
+ ere\, so the chance comes from the NOAA gauge at Newport. Check the Nati
+ onal Weather Service water level forecast for Newport before you go: htt
+ ps://water.noaa.gov/gauges/nwpr1 . Map flooding with the Sea Level Rise 
+ app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ri-NPIE-20270901@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270901T073300
+DTEND;TZID=America/New_York:20270901T093300
+SUMMARY:Amplified tide near Narragansett Pier (40% chance of flooding)
+DESCRIPTION:Predicted high tide 4.44 ft MLLW at 8:33 AM at NOAA tide stat
+ ion Narragansett Pier (8454658). Predicted only: no water level sensor h
+ ere\, so the chance comes from the NOAA gauge at Newport. Check the Nati
+ onal Weather Service water level forecast for Newport before you go: htt
+ ps://water.noaa.gov/gauges/nwpr1 . Map flooding with the Sea Level Rise 
+ app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ri-NPIE-20270902@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270902T082200
+DTEND;TZID=America/New_York:20270902T102200
+SUMMARY:King tide near Narragansett Pier (49% chance of flooding)
+DESCRIPTION:Predicted high tide 4.50 ft MLLW at 9:22 AM at NOAA tide stat
+ ion Narragansett Pier (8454658). Predicted only: no water level sensor h
+ ere\, so the chance comes from the NOAA gauge at Newport. Check the Nati
+ onal Weather Service water level forecast for Newport before you go: htt
+ ps://water.noaa.gov/gauges/nwpr1 . Map flooding with the Sea Level Rise 
+ app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ri-NPIE-20270903@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270903T091100
+DTEND;TZID=America/New_York:20270903T111100
+SUMMARY:Amplified tide near Narragansett Pier (37% chance of flooding)
+DESCRIPTION:Predicted high tide 4.41 ft MLLW at 10:11 AM at NOAA tide sta
+ tion Narragansett Pier (8454658). Predicted only: no water level sensor 
+ here\, so the chance comes from the NOAA gauge at Newport. Check the Nat
+ ional Weather Service water level forecast for Newport before you go: ht
+ tps://water.noaa.gov/gauges/nwpr1 . Map flooding with the Sea Level Rise
+  app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ri-NPIE-20270929@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270929T062300
+DTEND;TZID=America/New_York:20270929T082300
+SUMMARY:Amplified tide near Narragansett Pier (35% chance of flooding)
+DESCRIPTION:Predicted high tide 4.40 ft MLLW at 7:23 AM at NOAA tide stat
+ ion Narragansett Pier (8454658). Predicted only: no water level sensor h
+ ere\, so the chance comes from the NOAA gauge at Newport. Check the Nati
+ onal Weather Service water level forecast for Newport before you go: htt
+ ps://water.noaa.gov/gauges/nwpr1 . Map flooding with the Sea Level Rise 
+ app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ri-NPIE-20270930@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270930T071100
+DTEND;TZID=America/New_York:20270930T091100
+SUMMARY:King tide near Narragansett Pier (54% chance of flooding)
+DESCRIPTION:Predicted high tide 4.54 ft MLLW at 8:11 AM at NOAA tide stat
+ ion Narragansett Pier (8454658). Predicted only: no water level sensor h
+ ere\, so the chance comes from the NOAA gauge at Newport. Check the Nati
+ onal Weather Service water level forecast for Newport before you go: htt
+ ps://water.noaa.gov/gauges/nwpr1 . Map flooding with the Sea Level Rise 
+ app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ri-NPIE-20271001@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271001T075900
+DTEND;TZID=America/New_York:20271001T095900
+SUMMARY:King tide near Narragansett Pier (51% chance of flooding)
+DESCRIPTION:Predicted high tide 4.53 ft MLLW at 8:59 AM at NOAA tide stat
+ ion Narragansett Pier (8454658). Predicted only: no water level sensor h
+ ere\, so the chance comes from the NOAA gauge at Newport. Check the Nati
+ onal Weather Service water level forecast for Newport before you go: htt
+ ps://water.noaa.gov/gauges/nwpr1 . Map flooding with the Sea Level Rise 
+ app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ri-NPIE-20271002@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271002T084600
+DTEND;TZID=America/New_York:20271002T104600
+SUMMARY:Amplified tide near Narragansett Pier (31% chance of flooding)
+DESCRIPTION:Predicted high tide 4.35 ft MLLW at 9:46 AM at NOAA tide stat
+ ion Narragansett Pier (8454658). Predicted only: no water level sensor h
+ ere\, so the chance comes from the NOAA gauge at Newport. Check the Nati
+ onal Weather Service water level forecast for Newport before you go: htt
+ ps://water.noaa.gov/gauges/nwpr1 . Map flooding with the Sea Level Rise 
+ app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ri-NPIE-20271028@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271028T060400
+DTEND;TZID=America/New_York:20271028T080400
+SUMMARY:Amplified tide near Narragansett Pier (30% chance of flooding)
+DESCRIPTION:Predicted high tide 4.34 ft MLLW at 7:04 AM at NOAA tide stat
+ ion Narragansett Pier (8454658). Predicted only: no water level sensor h
+ ere\, so the chance comes from the NOAA gauge at Newport. Check the Nati
+ onal Weather Service water level forecast for Newport before you go: htt
+ ps://water.noaa.gov/gauges/nwpr1 . Map flooding with the Sea Level Rise 
+ app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ri-NPIE-20271029@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271029T065100
+DTEND;TZID=America/New_York:20271029T085100
+SUMMARY:Amplified tide near Narragansett Pier (35% chance of flooding)
+DESCRIPTION:Predicted high tide 4.40 ft MLLW at 7:51 AM at NOAA tide stat
+ ion Narragansett Pier (8454658). Predicted only: no water level sensor h
+ ere\, so the chance comes from the NOAA gauge at Newport. Check the Nati
+ onal Weather Service water level forecast for Newport before you go: htt
+ ps://water.noaa.gov/gauges/nwpr1 . Map flooding with the Sea Level Rise 
+ app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ri-NPIE-20271030@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271030T073700
+DTEND;TZID=America/New_York:20271030T093700
+SUMMARY:Amplified tide near Narragansett Pier (27% chance of flooding)
+DESCRIPTION:Predicted high tide 4.31 ft MLLW at 8:37 AM at NOAA tide stat
+ ion Narragansett Pier (8454658). Predicted only: no water level sensor h
+ ere\, so the chance comes from the NOAA gauge at Newport. Check the Nati
+ onal Weather Service water level forecast for Newport before you go: htt
+ ps://water.noaa.gov/gauges/nwpr1 . Map flooding with the Sea Level Rise 
+ app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ri-NPIE-20271126@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271126T044600
+DTEND;TZID=America/New_York:20271126T064600
+SUMMARY:Highest tides of the month near Narragansett Pier (10% chance of 
+ flooding)
+DESCRIPTION:Predicted high tide 4.02 ft MLLW at 5:46 AM at NOAA tide stat
+ ion Narragansett Pier (8454658). Predicted only: no water level sensor h
+ ere\, so the chance comes from the NOAA gauge at Newport. Check the Nati
+ onal Weather Service water level forecast for Newport before you go: htt
+ ps://water.noaa.gov/gauges/nwpr1 . Map flooding with the Sea Level Rise 
+ app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ri-NPIE-20271127@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271127T053400
+DTEND;TZID=America/New_York:20271127T073400
+SUMMARY:Highest tides of the month near Narragansett Pier (10% chance of 
+ flooding)
+DESCRIPTION:Predicted high tide 4.03 ft MLLW at 6:34 AM at NOAA tide stat
+ ion Narragansett Pier (8454658). Predicted only: no water level sensor h
+ ere\, so the chance comes from the NOAA gauge at Newport. Check the Nati
+ onal Weather Service water level forecast for Newport before you go: htt
+ ps://water.noaa.gov/gauges/nwpr1 . Map flooding with the Sea Level Rise 
+ app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ri-NPIE-20271128@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271128T061900
+DTEND;TZID=America/New_York:20271128T081900
+SUMMARY:Highest tides of the month near Narragansett Pier (7% chance of f
+ looding)
+DESCRIPTION:Predicted high tide 3.94 ft MLLW at 7:19 AM at NOAA tide stat
+ ion Narragansett Pier (8454658). Predicted only: no water level sensor h
+ ere\, so the chance comes from the NOAA gauge at Newport. Check the Nati
+ onal Weather Service water level forecast for Newport before you go: htt
+ ps://water.noaa.gov/gauges/nwpr1 . Map flooding with the Sea Level Rise 
+ app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ri-NPIE-20271214@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271214T063200
+DTEND;TZID=America/New_York:20271214T083200
+SUMMARY:Highest tides of the month near Narragansett Pier (8% chance of f
+ looding)
+DESCRIPTION:Predicted high tide 3.94 ft MLLW at 7:32 AM at NOAA tide stat
+ ion Narragansett Pier (8454658). Predicted only: no water level sensor h
+ ere\, so the chance comes from the NOAA gauge at Newport. Check the Nati
+ onal Weather Service water level forecast for Newport before you go: htt
+ ps://water.noaa.gov/gauges/nwpr1 . Map flooding with the Sea Level Rise 
+ app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ri-NPIE-20271215@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271215T072200
+DTEND;TZID=America/New_York:20271215T092200
+SUMMARY:Highest tides of the month near Narragansett Pier (8% chance of f
+ looding)
+DESCRIPTION:Predicted high tide 3.97 ft MLLW at 8:22 AM at NOAA tide stat
+ ion Narragansett Pier (8454658). Predicted only: no water level sensor h
+ ere\, so the chance comes from the NOAA gauge at Newport. Check the Nati
+ onal Weather Service water level forecast for Newport before you go: htt
+ ps://water.noaa.gov/gauges/nwpr1 . Map flooding with the Sea Level Rise 
+ app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ri-NPIE-20271216@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271216T081300
+DTEND;TZID=America/New_York:20271216T101300
+SUMMARY:Highest tides of the month near Narragansett Pier (7% chance of f
+ looding)
+DESCRIPTION:Predicted high tide 3.90 ft MLLW at 9:13 AM at NOAA tide stat
+ ion Narragansett Pier (8454658). Predicted only: no water level sensor h
+ ere\, so the chance comes from the NOAA gauge at Newport. Check the Nati
+ onal Weather Service water level forecast for Newport before you go: htt
+ ps://water.noaa.gov/gauges/nwpr1 . Map flooding with the Sea Level Rise 
+ app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

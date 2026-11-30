@@ -1,0 +1,820 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//VIMS CCRM//Massachusetts Tidal Flooding Calendar 2027//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:2027 high tides (MA) - Falmouth Heights
+X-WR-TIMEZONE:America/New_York
+REFRESH-INTERVAL;VALUE=DURATION:P7D
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:ctk2027-ma-FALH-20270121@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270121T081700
+DTEND;TZID=America/New_York:20270121T101700
+SUMMARY:Amplified tide near Falmouth Heights (26% chance of flooding)
+DESCRIPTION:Predicted high tide 1.58 ft MLLW at 9:17 AM at NOAA tide stat
+ ion Falmouth Heights (8447865). Predicted only: no water level sensor he
+ re\, so the chance comes from the NOAA gauge at Woods Hole. Check the Na
+ tional Weather Service water level forecast for Woods Hole before you go
+ : https://water.noaa.gov/gauges/bzbm3 . Map flooding with the Sea Level 
+ Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-FALH-20270122@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270122T091300
+DTEND;TZID=America/New_York:20270122T111300
+SUMMARY:Amplified tide near Falmouth Heights (45% chance of flooding)
+DESCRIPTION:Predicted high tide 1.62 ft MLLW at 10:13 AM at NOAA tide sta
+ tion Falmouth Heights (8447865). Predicted only: no water level sensor h
+ ere\, so the chance comes from the NOAA gauge at Woods Hole. Check the N
+ ational Weather Service water level forecast for Woods Hole before you g
+ o: https://water.noaa.gov/gauges/bzbm3 . Map flooding with the Sea Level
+  Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-FALH-20270123@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270123T100800
+DTEND;TZID=America/New_York:20270123T120800
+SUMMARY:Amplified tide near Falmouth Heights (51% chance of flooding)
+DESCRIPTION:Predicted high tide 1.64 ft MLLW at 11:08 AM at NOAA tide sta
+ tion Falmouth Heights (8447865). Predicted only: no water level sensor h
+ ere\, so the chance comes from the NOAA gauge at Woods Hole. Check the N
+ ational Weather Service water level forecast for Woods Hole before you g
+ o: https://water.noaa.gov/gauges/bzbm3 . Map flooding with the Sea Level
+  Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-FALH-20270124@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270124T110200
+DTEND;TZID=America/New_York:20270124T130200
+SUMMARY:Amplified tide near Falmouth Heights (45% chance of flooding)
+DESCRIPTION:Predicted high tide 1.62 ft MLLW at 12:02 PM at NOAA tide sta
+ tion Falmouth Heights (8447865). Predicted only: no water level sensor h
+ ere\, so the chance comes from the NOAA gauge at Woods Hole. Check the N
+ ational Weather Service water level forecast for Woods Hole before you g
+ o: https://water.noaa.gov/gauges/bzbm3 . Map flooding with the Sea Level
+  Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-FALH-20270125@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270125T115500
+DTEND;TZID=America/New_York:20270125T135500
+SUMMARY:Amplified tide near Falmouth Heights (25% chance of flooding)
+DESCRIPTION:Predicted high tide 1.57 ft MLLW at 12:55 PM at NOAA tide sta
+ tion Falmouth Heights (8447865). Predicted only: no water level sensor h
+ ere\, so the chance comes from the NOAA gauge at Woods Hole. Check the N
+ ational Weather Service water level forecast for Woods Hole before you g
+ o: https://water.noaa.gov/gauges/bzbm3 . Map flooding with the Sea Level
+  Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-FALH-20270220@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270220T090100
+DTEND;TZID=America/New_York:20270220T110100
+SUMMARY:Amplified tide near Falmouth Heights (26% chance of flooding)
+DESCRIPTION:Predicted high tide 1.58 ft MLLW at 10:01 AM at NOAA tide sta
+ tion Falmouth Heights (8447865). Predicted only: no water level sensor h
+ ere\, so the chance comes from the NOAA gauge at Woods Hole. Check the N
+ ational Weather Service water level forecast for Woods Hole before you g
+ o: https://water.noaa.gov/gauges/bzbm3 . Map flooding with the Sea Level
+  Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-FALH-20270221@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270221T095400
+DTEND;TZID=America/New_York:20270221T115400
+SUMMARY:Amplified tide near Falmouth Heights (32% chance of flooding)
+DESCRIPTION:Predicted high tide 1.59 ft MLLW at 10:54 AM at NOAA tide sta
+ tion Falmouth Heights (8447865). Predicted only: no water level sensor h
+ ere\, so the chance comes from the NOAA gauge at Woods Hole. Check the N
+ ational Weather Service water level forecast for Woods Hole before you g
+ o: https://water.noaa.gov/gauges/bzbm3 . Map flooding with the Sea Level
+  Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-FALH-20270222@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270222T104600
+DTEND;TZID=America/New_York:20270222T124600
+SUMMARY:Amplified tide near Falmouth Heights (25% chance of flooding)
+DESCRIPTION:Predicted high tide 1.57 ft MLLW at 11:46 AM at NOAA tide sta
+ tion Falmouth Heights (8447865). Predicted only: no water level sensor h
+ ere\, so the chance comes from the NOAA gauge at Woods Hole. Check the N
+ ational Weather Service water level forecast for Woods Hole before you g
+ o: https://water.noaa.gov/gauges/bzbm3 . Map flooding with the Sea Level
+  Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-FALH-20270322@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270322T103900
+DTEND;TZID=America/New_York:20270322T123900
+SUMMARY:Highest tides of the month near Falmouth Heights (16% chance of f
+ looding)
+DESCRIPTION:Predicted high tide 1.52 ft MLLW at 11:39 AM at NOAA tide sta
+ tion Falmouth Heights (8447865). Predicted only: no water level sensor h
+ ere\, so the chance comes from the NOAA gauge at Woods Hole. Check the N
+ ational Weather Service water level forecast for Woods Hole before you g
+ o: https://water.noaa.gov/gauges/bzbm3 . Map flooding with the Sea Level
+  Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-FALH-20270323@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270323T112800
+DTEND;TZID=America/New_York:20270323T132800
+SUMMARY:Highest tides of the month near Falmouth Heights (17% chance of f
+ looding)
+DESCRIPTION:Predicted high tide 1.50 ft MLLW at 12:28 PM at NOAA tide sta
+ tion Falmouth Heights (8447865). Predicted only: no water level sensor h
+ ere\, so the chance comes from the NOAA gauge at Woods Hole. Check the N
+ ational Weather Service water level forecast for Woods Hole before you g
+ o: https://water.noaa.gov/gauges/bzbm3 . Map flooding with the Sea Level
+  Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-FALH-20270324@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270324T121500
+DTEND;TZID=America/New_York:20270324T141500
+SUMMARY:Highest tides of the month near Falmouth Heights (18% chance of f
+ looding)
+DESCRIPTION:Predicted high tide 1.45 ft MLLW at 1:15 PM at NOAA tide stat
+ ion Falmouth Heights (8447865). Predicted only: no water level sensor he
+ re\, so the chance comes from the NOAA gauge at Woods Hole. Check the Na
+ tional Weather Service water level forecast for Woods Hole before you go
+ : https://water.noaa.gov/gauges/bzbm3 . Map flooding with the Sea Level 
+ Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-FALH-20270418@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270418T084100
+DTEND;TZID=America/New_York:20270418T104100
+SUMMARY:Highest tides of the month near Falmouth Heights (11% chance of f
+ looding)
+DESCRIPTION:Predicted high tide 1.42 ft MLLW at 9:41 AM at NOAA tide stat
+ ion Falmouth Heights (8447865). Predicted only: no water level sensor he
+ re\, so the chance comes from the NOAA gauge at Woods Hole. Check the Na
+ tional Weather Service water level forecast for Woods Hole before you go
+ : https://water.noaa.gov/gauges/bzbm3 . Map flooding with the Sea Level 
+ Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-FALH-20270419@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270419T093400
+DTEND;TZID=America/New_York:20270419T113400
+SUMMARY:Highest tides of the month near Falmouth Heights (16% chance of f
+ looding)
+DESCRIPTION:Predicted high tide 1.44 ft MLLW at 10:34 AM at NOAA tide sta
+ tion Falmouth Heights (8447865). Predicted only: no water level sensor h
+ ere\, so the chance comes from the NOAA gauge at Woods Hole. Check the N
+ ational Weather Service water level forecast for Woods Hole before you g
+ o: https://water.noaa.gov/gauges/bzbm3 . Map flooding with the Sea Level
+  Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-FALH-20270420@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270420T102300
+DTEND;TZID=America/New_York:20270420T122300
+SUMMARY:Highest tides of the month near Falmouth Heights (18% chance of f
+ looding)
+DESCRIPTION:Predicted high tide 1.43 ft MLLW at 11:23 AM at NOAA tide sta
+ tion Falmouth Heights (8447865). Predicted only: no water level sensor h
+ ere\, so the chance comes from the NOAA gauge at Woods Hole. Check the N
+ ational Weather Service water level forecast for Woods Hole before you g
+ o: https://water.noaa.gov/gauges/bzbm3 . Map flooding with the Sea Level
+  Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-FALH-20270508@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270507T233000
+DTEND;TZID=America/New_York:20270508T013000
+SUMMARY:Amplified tide near Falmouth Heights (26% chance of flooding)
+DESCRIPTION:Predicted high tide 1.58 ft MLLW at 12:30 AM at NOAA tide sta
+ tion Falmouth Heights (8447865). Predicted only: no water level sensor h
+ ere\, so the chance comes from the NOAA gauge at Woods Hole. Check the N
+ ational Weather Service water level forecast for Woods Hole before you g
+ o: https://water.noaa.gov/gauges/bzbm3 . Map flooding with the Sea Level
+  Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-FALH-20270509@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270509T001900
+DTEND;TZID=America/New_York:20270509T021900
+SUMMARY:Amplified tide near Falmouth Heights (28% chance of flooding)
+DESCRIPTION:Predicted high tide 1.58 ft MLLW at 1:19 AM at NOAA tide stat
+ ion Falmouth Heights (8447865). Predicted only: no water level sensor he
+ re\, so the chance comes from the NOAA gauge at Woods Hole. Check the Na
+ tional Weather Service water level forecast for Woods Hole before you go
+ : https://water.noaa.gov/gauges/bzbm3 . Map flooding with the Sea Level 
+ Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-FALH-20270510@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270510T011000
+DTEND;TZID=America/New_York:20270510T031000
+SUMMARY:Amplified tide near Falmouth Heights (24% chance of flooding)
+DESCRIPTION:Predicted high tide 1.56 ft MLLW at 2:10 AM at NOAA tide stat
+ ion Falmouth Heights (8447865). Predicted only: no water level sensor he
+ re\, so the chance comes from the NOAA gauge at Woods Hole. Check the Na
+ tional Weather Service water level forecast for Woods Hole before you go
+ : https://water.noaa.gov/gauges/bzbm3 . Map flooding with the Sea Level 
+ Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-FALH-20270603@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270603T213000
+DTEND;TZID=America/New_York:20270603T233000
+SUMMARY:Amplified tide near Falmouth Heights (21% chance of flooding)
+DESCRIPTION:Predicted high tide 1.55 ft MLLW at 10:30 PM at NOAA tide sta
+ tion Falmouth Heights (8447865). Predicted only: no water level sensor h
+ ere\, so the chance comes from the NOAA gauge at Woods Hole. Check the N
+ ational Weather Service water level forecast for Woods Hole before you g
+ o: https://water.noaa.gov/gauges/bzbm3 . Map flooding with the Sea Level
+  Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-FALH-20270604@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270604T221900
+DTEND;TZID=America/New_York:20270605T001900
+SUMMARY:Amplified tide near Falmouth Heights (36% chance of flooding)
+DESCRIPTION:Predicted high tide 1.60 ft MLLW at 11:19 PM at NOAA tide sta
+ tion Falmouth Heights (8447865). Predicted only: no water level sensor h
+ ere\, so the chance comes from the NOAA gauge at Woods Hole. Check the N
+ ational Weather Service water level forecast for Woods Hole before you g
+ o: https://water.noaa.gov/gauges/bzbm3 . Map flooding with the Sea Level
+  Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-FALH-20270606@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270605T231000
+DTEND;TZID=America/New_York:20270606T011000
+SUMMARY:Amplified tide near Falmouth Heights (47% chance of flooding)
+DESCRIPTION:Predicted high tide 1.63 ft MLLW at 12:10 AM at NOAA tide sta
+ tion Falmouth Heights (8447865). Predicted only: no water level sensor h
+ ere\, so the chance comes from the NOAA gauge at Woods Hole. Check the N
+ ational Weather Service water level forecast for Woods Hole before you g
+ o: https://water.noaa.gov/gauges/bzbm3 . Map flooding with the Sea Level
+  Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-FALH-20270607@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270607T000300
+DTEND;TZID=America/New_York:20270607T020300
+SUMMARY:Amplified tide near Falmouth Heights (48% chance of flooding)
+DESCRIPTION:Predicted high tide 1.63 ft MLLW at 1:03 AM at NOAA tide stat
+ ion Falmouth Heights (8447865). Predicted only: no water level sensor he
+ re\, so the chance comes from the NOAA gauge at Woods Hole. Check the Na
+ tional Weather Service water level forecast for Woods Hole before you go
+ : https://water.noaa.gov/gauges/bzbm3 . Map flooding with the Sea Level 
+ Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-FALH-20270608@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270608T005800
+DTEND;TZID=America/New_York:20270608T025800
+SUMMARY:Amplified tide near Falmouth Heights (40% chance of flooding)
+DESCRIPTION:Predicted high tide 1.61 ft MLLW at 1:58 AM at NOAA tide stat
+ ion Falmouth Heights (8447865). Predicted only: no water level sensor he
+ re\, so the chance comes from the NOAA gauge at Woods Hole. Check the Na
+ tional Weather Service water level forecast for Woods Hole before you go
+ : https://water.noaa.gov/gauges/bzbm3 . Map flooding with the Sea Level 
+ Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-FALH-20270609@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270609T015400
+DTEND;TZID=America/New_York:20270609T035400
+SUMMARY:Amplified tide near Falmouth Heights (24% chance of flooding)
+DESCRIPTION:Predicted high tide 1.57 ft MLLW at 2:54 AM at NOAA tide stat
+ ion Falmouth Heights (8447865). Predicted only: no water level sensor he
+ re\, so the chance comes from the NOAA gauge at Woods Hole. Check the Na
+ tional Weather Service water level forecast for Woods Hole before you go
+ : https://water.noaa.gov/gauges/bzbm3 . Map flooding with the Sea Level 
+ Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-FALH-20270702@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270702T210500
+DTEND;TZID=America/New_York:20270702T230500
+SUMMARY:Amplified tide near Falmouth Heights (26% chance of flooding)
+DESCRIPTION:Predicted high tide 1.57 ft MLLW at 10:05 PM at NOAA tide sta
+ tion Falmouth Heights (8447865). Predicted only: no water level sensor h
+ ere\, so the chance comes from the NOAA gauge at Woods Hole. Check the N
+ ational Weather Service water level forecast for Woods Hole before you g
+ o: https://water.noaa.gov/gauges/bzbm3 . Map flooding with the Sea Level
+  Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-FALH-20270703@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270703T215800
+DTEND;TZID=America/New_York:20270703T235800
+SUMMARY:Amplified tide near Falmouth Heights (46% chance of flooding)
+DESCRIPTION:Predicted high tide 1.62 ft MLLW at 10:58 PM at NOAA tide sta
+ tion Falmouth Heights (8447865). Predicted only: no water level sensor h
+ ere\, so the chance comes from the NOAA gauge at Woods Hole. Check the N
+ ational Weather Service water level forecast for Woods Hole before you g
+ o: https://water.noaa.gov/gauges/bzbm3 . Map flooding with the Sea Level
+  Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-FALH-20270704@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270704T225300
+DTEND;TZID=America/New_York:20270705T005300
+SUMMARY:King tide near Falmouth Heights (58% chance of flooding)
+DESCRIPTION:Predicted high tide 1.65 ft MLLW at 11:53 PM at NOAA tide sta
+ tion Falmouth Heights (8447865). Predicted only: no water level sensor h
+ ere\, so the chance comes from the NOAA gauge at Woods Hole. Check the N
+ ational Weather Service water level forecast for Woods Hole before you g
+ o: https://water.noaa.gov/gauges/bzbm3 . Map flooding with the Sea Level
+  Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-FALH-20270706@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270705T234900
+DTEND;TZID=America/New_York:20270706T014900
+SUMMARY:King tide near Falmouth Heights (59% chance of flooding)
+DESCRIPTION:Predicted high tide 1.66 ft MLLW at 12:49 AM at NOAA tide sta
+ tion Falmouth Heights (8447865). Predicted only: no water level sensor h
+ ere\, so the chance comes from the NOAA gauge at Woods Hole. Check the N
+ ational Weather Service water level forecast for Woods Hole before you g
+ o: https://water.noaa.gov/gauges/bzbm3 . Map flooding with the Sea Level
+  Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-FALH-20270707@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270707T004400
+DTEND;TZID=America/New_York:20270707T024400
+SUMMARY:Amplified tide near Falmouth Heights (49% chance of flooding)
+DESCRIPTION:Predicted high tide 1.63 ft MLLW at 1:44 AM at NOAA tide stat
+ ion Falmouth Heights (8447865). Predicted only: no water level sensor he
+ re\, so the chance comes from the NOAA gauge at Woods Hole. Check the Na
+ tional Weather Service water level forecast for Woods Hole before you go
+ : https://water.noaa.gov/gauges/bzbm3 . Map flooding with the Sea Level 
+ Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-FALH-20270708@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270708T141800
+DTEND;TZID=America/New_York:20270708T161800
+SUMMARY:Amplified tide near Falmouth Heights (28% chance of flooding)
+DESCRIPTION:Predicted high tide 1.49 ft MLLW at 3:18 PM at NOAA tide stat
+ ion Falmouth Heights (8447865). Predicted only: no water level sensor he
+ re\, so the chance comes from the NOAA gauge at Woods Hole. Check the Na
+ tional Weather Service water level forecast for Woods Hole before you go
+ : https://water.noaa.gov/gauges/bzbm3 . Map flooding with the Sea Level 
+ Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-FALH-20270731@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270731T204600
+DTEND;TZID=America/New_York:20270731T224600
+SUMMARY:Amplified tide near Falmouth Heights (25% chance of flooding)
+DESCRIPTION:Predicted high tide 1.57 ft MLLW at 9:46 PM at NOAA tide stat
+ ion Falmouth Heights (8447865). Predicted only: no water level sensor he
+ re\, so the chance comes from the NOAA gauge at Woods Hole. Check the Na
+ tional Weather Service water level forecast for Woods Hole before you go
+ : https://water.noaa.gov/gauges/bzbm3 . Map flooding with the Sea Level 
+ Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-FALH-20270801@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270801T214300
+DTEND;TZID=America/New_York:20270801T234300
+SUMMARY:Amplified tide near Falmouth Heights (46% chance of flooding)
+DESCRIPTION:Predicted high tide 1.62 ft MLLW at 10:43 PM at NOAA tide sta
+ tion Falmouth Heights (8447865). Predicted only: no water level sensor h
+ ere\, so the chance comes from the NOAA gauge at Woods Hole. Check the N
+ ational Weather Service water level forecast for Woods Hole before you g
+ o: https://water.noaa.gov/gauges/bzbm3 . Map flooding with the Sea Level
+  Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-FALH-20270802@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270802T223800
+DTEND;TZID=America/New_York:20270803T003800
+SUMMARY:King tide near Falmouth Heights (58% chance of flooding)
+DESCRIPTION:Predicted high tide 1.65 ft MLLW at 11:38 PM at NOAA tide sta
+ tion Falmouth Heights (8447865). Predicted only: no water level sensor h
+ ere\, so the chance comes from the NOAA gauge at Woods Hole. Check the N
+ ational Weather Service water level forecast for Woods Hole before you g
+ o: https://water.noaa.gov/gauges/bzbm3 . Map flooding with the Sea Level
+  Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-FALH-20270804@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270804T120900
+DTEND;TZID=America/New_York:20270804T140900
+SUMMARY:King tide near Falmouth Heights (57% chance of flooding)
+DESCRIPTION:Predicted high tide 1.52 ft MLLW at 1:09 PM at NOAA tide stat
+ ion Falmouth Heights (8447865). Predicted only: no water level sensor he
+ re\, so the chance comes from the NOAA gauge at Woods Hole. Check the Na
+ tional Weather Service water level forecast for Woods Hole before you go
+ : https://water.noaa.gov/gauges/bzbm3 . Map flooding with the Sea Level 
+ Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-FALH-20270805@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270805T130000
+DTEND;TZID=America/New_York:20270805T150000
+SUMMARY:Amplified tide near Falmouth Heights (45% chance of flooding)
+DESCRIPTION:Predicted high tide 1.55 ft MLLW at 2:00 PM at NOAA tide stat
+ ion Falmouth Heights (8447865). Predicted only: no water level sensor he
+ re\, so the chance comes from the NOAA gauge at Woods Hole. Check the Na
+ tional Weather Service water level forecast for Woods Hole before you go
+ : https://water.noaa.gov/gauges/bzbm3 . Map flooding with the Sea Level 
+ Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-FALH-20270806@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270806T135100
+DTEND;TZID=America/New_York:20270806T155100
+SUMMARY:Amplified tide near Falmouth Heights (23% chance of flooding)
+DESCRIPTION:Predicted high tide 1.54 ft MLLW at 2:51 PM at NOAA tide stat
+ ion Falmouth Heights (8447865). Predicted only: no water level sensor he
+ re\, so the chance comes from the NOAA gauge at Woods Hole. Check the Na
+ tional Weather Service water level forecast for Woods Hole before you go
+ : https://water.noaa.gov/gauges/bzbm3 . Map flooding with the Sea Level 
+ Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-FALH-20270830@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270830T212900
+DTEND;TZID=America/New_York:20270830T232900
+SUMMARY:Amplified tide near Falmouth Heights (34% chance of flooding)
+DESCRIPTION:Predicted high tide 1.60 ft MLLW at 10:29 PM at NOAA tide sta
+ tion Falmouth Heights (8447865). Predicted only: no water level sensor h
+ ere\, so the chance comes from the NOAA gauge at Woods Hole. Check the N
+ ational Weather Service water level forecast for Woods Hole before you g
+ o: https://water.noaa.gov/gauges/bzbm3 . Map flooding with the Sea Level
+  Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-FALH-20270831@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270831T100400
+DTEND;TZID=America/New_York:20270831T120400
+SUMMARY:Amplified tide near Falmouth Heights (45% chance of flooding)
+DESCRIPTION:Predicted high tide 1.48 ft MLLW at 11:04 AM at NOAA tide sta
+ tion Falmouth Heights (8447865). Predicted only: no water level sensor h
+ ere\, so the chance comes from the NOAA gauge at Woods Hole. Check the N
+ ational Weather Service water level forecast for Woods Hole before you g
+ o: https://water.noaa.gov/gauges/bzbm3 . Map flooding with the Sea Level
+  Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-FALH-20270902@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270902T114400
+DTEND;TZID=America/New_York:20270902T134400
+SUMMARY:Amplified tide near Falmouth Heights (40% chance of flooding)
+DESCRIPTION:Predicted high tide 1.58 ft MLLW at 12:44 PM at NOAA tide sta
+ tion Falmouth Heights (8447865). Predicted only: no water level sensor h
+ ere\, so the chance comes from the NOAA gauge at Woods Hole. Check the N
+ ational Weather Service water level forecast for Woods Hole before you g
+ o: https://water.noaa.gov/gauges/bzbm3 . Map flooding with the Sea Level
+  Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-FALH-20270903@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270903T123300
+DTEND;TZID=America/New_York:20270903T143300
+SUMMARY:Amplified tide near Falmouth Heights (30% chance of flooding)
+DESCRIPTION:Predicted high tide 1.59 ft MLLW at 1:33 PM at NOAA tide stat
+ ion Falmouth Heights (8447865). Predicted only: no water level sensor he
+ re\, so the chance comes from the NOAA gauge at Woods Hole. Check the Na
+ tional Weather Service water level forecast for Woods Hole before you go
+ : https://water.noaa.gov/gauges/bzbm3 . Map flooding with the Sea Level 
+ Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-FALH-20270904@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270904T132100
+DTEND;TZID=America/New_York:20270904T152100
+SUMMARY:Amplified tide near Falmouth Heights (23% chance of flooding)
+DESCRIPTION:Predicted high tide 1.56 ft MLLW at 2:21 PM at NOAA tide stat
+ ion Falmouth Heights (8447865). Predicted only: no water level sensor he
+ re\, so the chance comes from the NOAA gauge at Woods Hole. Check the Na
+ tional Weather Service water level forecast for Woods Hole before you go
+ : https://water.noaa.gov/gauges/bzbm3 . Map flooding with the Sea Level 
+ Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-FALH-20270929@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270929T094200
+DTEND;TZID=America/New_York:20270929T114200
+SUMMARY:Amplified tide near Falmouth Heights (21% chance of flooding)
+DESCRIPTION:Predicted high tide 1.54 ft MLLW at 10:42 AM at NOAA tide sta
+ tion Falmouth Heights (8447865). Predicted only: no water level sensor h
+ ere\, so the chance comes from the NOAA gauge at Woods Hole. Check the N
+ ational Weather Service water level forecast for Woods Hole before you g
+ o: https://water.noaa.gov/gauges/bzbm3 . Map flooding with the Sea Level
+  Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-FALH-20270930@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270930T103000
+DTEND;TZID=America/New_York:20270930T123000
+SUMMARY:Amplified tide near Falmouth Heights (31% chance of flooding)
+DESCRIPTION:Predicted high tide 1.59 ft MLLW at 11:30 AM at NOAA tide sta
+ tion Falmouth Heights (8447865). Predicted only: no water level sensor h
+ ere\, so the chance comes from the NOAA gauge at Woods Hole. Check the N
+ ational Weather Service water level forecast for Woods Hole before you g
+ o: https://water.noaa.gov/gauges/bzbm3 . Map flooding with the Sea Level
+  Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-FALH-20271001@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271001T111700
+DTEND;TZID=America/New_York:20271001T131700
+SUMMARY:Amplified tide near Falmouth Heights (37% chance of flooding)
+DESCRIPTION:Predicted high tide 1.60 ft MLLW at 12:17 PM at NOAA tide sta
+ tion Falmouth Heights (8447865). Predicted only: no water level sensor h
+ ere\, so the chance comes from the NOAA gauge at Woods Hole. Check the N
+ ational Weather Service water level forecast for Woods Hole before you g
+ o: https://water.noaa.gov/gauges/bzbm3 . Map flooding with the Sea Level
+  Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-FALH-20271002@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271002T120400
+DTEND;TZID=America/New_York:20271002T140400
+SUMMARY:Amplified tide near Falmouth Heights (31% chance of flooding)
+DESCRIPTION:Predicted high tide 1.59 ft MLLW at 1:04 PM at NOAA tide stat
+ ion Falmouth Heights (8447865). Predicted only: no water level sensor he
+ re\, so the chance comes from the NOAA gauge at Woods Hole. Check the Na
+ tional Weather Service water level forecast for Woods Hole before you go
+ : https://water.noaa.gov/gauges/bzbm3 . Map flooding with the Sea Level 
+ Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-FALH-20271003@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271003T125100
+DTEND;TZID=America/New_York:20271003T145100
+SUMMARY:Highest tides of the month near Falmouth Heights (20% chance of f
+ looding)
+DESCRIPTION:Predicted high tide 1.54 ft MLLW at 1:51 PM at NOAA tide stat
+ ion Falmouth Heights (8447865). Predicted only: no water level sensor he
+ re\, so the chance comes from the NOAA gauge at Woods Hole. Check the Na
+ tional Weather Service water level forecast for Woods Hole before you go
+ : https://water.noaa.gov/gauges/bzbm3 . Map flooding with the Sea Level 
+ Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-FALH-20271028@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271028T092100
+DTEND;TZID=America/New_York:20271028T112100
+SUMMARY:Amplified tide near Falmouth Heights (22% chance of flooding)
+DESCRIPTION:Predicted high tide 1.56 ft MLLW at 10:21 AM at NOAA tide sta
+ tion Falmouth Heights (8447865). Predicted only: no water level sensor h
+ ere\, so the chance comes from the NOAA gauge at Woods Hole. Check the N
+ ational Weather Service water level forecast for Woods Hole before you g
+ o: https://water.noaa.gov/gauges/bzbm3 . Map flooding with the Sea Level
+  Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-FALH-20271029@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271029T100800
+DTEND;TZID=America/New_York:20271029T120800
+SUMMARY:Amplified tide near Falmouth Heights (29% chance of flooding)
+DESCRIPTION:Predicted high tide 1.58 ft MLLW at 11:08 AM at NOAA tide sta
+ tion Falmouth Heights (8447865). Predicted only: no water level sensor h
+ ere\, so the chance comes from the NOAA gauge at Woods Hole. Check the N
+ ational Weather Service water level forecast for Woods Hole before you g
+ o: https://water.noaa.gov/gauges/bzbm3 . Map flooding with the Sea Level
+  Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-FALH-20271030@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271030T105300
+DTEND;TZID=America/New_York:20271030T125300
+SUMMARY:Amplified tide near Falmouth Heights (28% chance of flooding)
+DESCRIPTION:Predicted high tide 1.58 ft MLLW at 11:53 AM at NOAA tide sta
+ tion Falmouth Heights (8447865). Predicted only: no water level sensor h
+ ere\, so the chance comes from the NOAA gauge at Woods Hole. Check the N
+ ational Weather Service water level forecast for Woods Hole before you g
+ o: https://water.noaa.gov/gauges/bzbm3 . Map flooding with the Sea Level
+  Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-FALH-20271031@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271031T113800
+DTEND;TZID=America/New_York:20271031T133800
+SUMMARY:Amplified tide near Falmouth Heights (21% chance of flooding)
+DESCRIPTION:Predicted high tide 1.55 ft MLLW at 12:38 PM at NOAA tide sta
+ tion Falmouth Heights (8447865). Predicted only: no water level sensor h
+ ere\, so the chance comes from the NOAA gauge at Woods Hole. Check the N
+ ational Weather Service water level forecast for Woods Hole before you g
+ o: https://water.noaa.gov/gauges/bzbm3 . Map flooding with the Sea Level
+  Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-FALH-20271115@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271115T100800
+DTEND;TZID=America/New_York:20271115T120800
+SUMMARY:Highest tides of the month near Falmouth Heights (18% chance of f
+ looding)
+DESCRIPTION:Predicted high tide 1.54 ft MLLW at 11:08 AM at NOAA tide sta
+ tion Falmouth Heights (8447865). Predicted only: no water level sensor h
+ ere\, so the chance comes from the NOAA gauge at Woods Hole. Check the N
+ ational Weather Service water level forecast for Woods Hole before you g
+ o: https://water.noaa.gov/gauges/bzbm3 . Map flooding with the Sea Level
+  Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-FALH-20271116@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271116T105400
+DTEND;TZID=America/New_York:20271116T125400
+SUMMARY:Highest tides of the month near Falmouth Heights (21% chance of f
+ looding)
+DESCRIPTION:Predicted high tide 1.55 ft MLLW at 11:54 AM at NOAA tide sta
+ tion Falmouth Heights (8447865). Predicted only: no water level sensor h
+ ere\, so the chance comes from the NOAA gauge at Woods Hole. Check the N
+ ational Weather Service water level forecast for Woods Hole before you g
+ o: https://water.noaa.gov/gauges/bzbm3 . Map flooding with the Sea Level
+  Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-FALH-20271117@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271117T114300
+DTEND;TZID=America/New_York:20271117T134300
+SUMMARY:Highest tides of the month near Falmouth Heights (19% chance of f
+ looding)
+DESCRIPTION:Predicted high tide 1.54 ft MLLW at 12:43 PM at NOAA tide sta
+ tion Falmouth Heights (8447865). Predicted only: no water level sensor h
+ ere\, so the chance comes from the NOAA gauge at Woods Hole. Check the N
+ ational Weather Service water level forecast for Woods Hole before you g
+ o: https://water.noaa.gov/gauges/bzbm3 . Map flooding with the Sea Level
+  Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-FALH-20271214@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271214T094600
+DTEND;TZID=America/New_York:20271214T114600
+SUMMARY:Amplified tide near Falmouth Heights (26% chance of flooding)
+DESCRIPTION:Predicted high tide 1.57 ft MLLW at 10:46 AM at NOAA tide sta
+ tion Falmouth Heights (8447865). Predicted only: no water level sensor h
+ ere\, so the chance comes from the NOAA gauge at Woods Hole. Check the N
+ ational Weather Service water level forecast for Woods Hole before you g
+ o: https://water.noaa.gov/gauges/bzbm3 . Map flooding with the Sea Level
+  Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-FALH-20271215@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271215T103700
+DTEND;TZID=America/New_York:20271215T123700
+SUMMARY:Amplified tide near Falmouth Heights (32% chance of flooding)
+DESCRIPTION:Predicted high tide 1.59 ft MLLW at 11:37 AM at NOAA tide sta
+ tion Falmouth Heights (8447865). Predicted only: no water level sensor h
+ ere\, so the chance comes from the NOAA gauge at Woods Hole. Check the N
+ ational Weather Service water level forecast for Woods Hole before you g
+ o: https://water.noaa.gov/gauges/bzbm3 . Map flooding with the Sea Level
+  Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-FALH-20271216@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271216T112900
+DTEND;TZID=America/New_York:20271216T132900
+SUMMARY:Amplified tide near Falmouth Heights (30% chance of flooding)
+DESCRIPTION:Predicted high tide 1.58 ft MLLW at 12:29 PM at NOAA tide sta
+ tion Falmouth Heights (8447865). Predicted only: no water level sensor h
+ ere\, so the chance comes from the NOAA gauge at Woods Hole. Check the N
+ ational Weather Service water level forecast for Woods Hole before you g
+ o: https://water.noaa.gov/gauges/bzbm3 . Map flooding with the Sea Level
+  Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-FALH-20271217@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271217T122200
+DTEND;TZID=America/New_York:20271217T142200
+SUMMARY:Amplified tide near Falmouth Heights (21% chance of flooding)
+DESCRIPTION:Predicted high tide 1.55 ft MLLW at 1:22 PM at NOAA tide stat
+ ion Falmouth Heights (8447865). Predicted only: no water level sensor he
+ re\, so the chance comes from the NOAA gauge at Woods Hole. Check the Na
+ tional Weather Service water level forecast for Woods Hole before you go
+ : https://water.noaa.gov/gauges/bzbm3 . Map flooding with the Sea Level 
+ Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,1067 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//VIMS CCRM//Pennsylvania Tidal Flooding Calendar 2027//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:2027 high tides (PA) - Penrose Avenue Bridge (Schuylkill Riv
+ er)
+X-WR-TIMEZONE:America/New_York
+REFRESH-INTERVAL;VALUE=DURATION:P7D
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:ctk2027-pa-PENR-20270122@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270122T114500
+DTEND;TZID=America/New_York:20270122T134500
+SUMMARY:Highest tides of the month near Penrose Avenue Bridge (Schuylkill
+  River) (8% chance of flooding)
+DESCRIPTION:Predicted high tide 6.36 ft MLLW at 12:45 PM at NOAA tide sta
+ tion Penrose Avenue Bridge (Schuylkill River) (8543925). Predicted only:
+  no water level sensor here\, so the chance comes from the NOAA gauge at
+  Philadelphia (Penn's Landing). Check the National Weather Service water
+  level forecast for Philadelphia (Penn's Landing) before you go: https:/
+ /water.noaa.gov/gauges/phbp1 . Map flooding with the Sea Level Rise app 
+ for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-pa-PENR-20270123@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270123T123800
+DTEND;TZID=America/New_York:20270123T143800
+SUMMARY:Highest tides of the month near Penrose Avenue Bridge (Schuylkill
+  River) (8% chance of flooding)
+DESCRIPTION:Predicted high tide 6.37 ft MLLW at 1:38 PM at NOAA tide stat
+ ion Penrose Avenue Bridge (Schuylkill River) (8543925). Predicted only: 
+ no water level sensor here\, so the chance comes from the NOAA gauge at 
+ Philadelphia (Penn's Landing). Check the National Weather Service water 
+ level forecast for Philadelphia (Penn's Landing) before you go: https://
+ water.noaa.gov/gauges/phbp1 . Map flooding with the Sea Level Rise app f
+ or Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-pa-PENR-20270124@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270124T133000
+DTEND;TZID=America/New_York:20270124T153000
+SUMMARY:Highest tides of the month near Penrose Avenue Bridge (Schuylkill
+  River) (7% chance of flooding)
+DESCRIPTION:Predicted high tide 6.28 ft MLLW at 2:30 PM at NOAA tide stat
+ ion Penrose Avenue Bridge (Schuylkill River) (8543925). Predicted only: 
+ no water level sensor here\, so the chance comes from the NOAA gauge at 
+ Philadelphia (Penn's Landing). Check the National Weather Service water 
+ level forecast for Philadelphia (Penn's Landing) before you go: https://
+ water.noaa.gov/gauges/phbp1 . Map flooding with the Sea Level Rise app f
+ or Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-pa-PENR-20270219@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270219T103500
+DTEND;TZID=America/New_York:20270219T123500
+SUMMARY:Highest tides of the month near Penrose Avenue Bridge (Schuylkill
+  River) (6% chance of flooding)
+DESCRIPTION:Predicted high tide 6.26 ft MLLW at 11:35 AM at NOAA tide sta
+ tion Penrose Avenue Bridge (Schuylkill River) (8543925). Predicted only:
+  no water level sensor here\, so the chance comes from the NOAA gauge at
+  Philadelphia (Penn's Landing). Check the National Weather Service water
+  level forecast for Philadelphia (Penn's Landing) before you go: https:/
+ /water.noaa.gov/gauges/phbp1 . Map flooding with the Sea Level Rise app 
+ for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-pa-PENR-20270220@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270220T112800
+DTEND;TZID=America/New_York:20270220T132800
+SUMMARY:Highest tides of the month near Penrose Avenue Bridge (Schuylkill
+  River) (8% chance of flooding)
+DESCRIPTION:Predicted high tide 6.35 ft MLLW at 12:28 PM at NOAA tide sta
+ tion Penrose Avenue Bridge (Schuylkill River) (8543925). Predicted only:
+  no water level sensor here\, so the chance comes from the NOAA gauge at
+  Philadelphia (Penn's Landing). Check the National Weather Service water
+  level forecast for Philadelphia (Penn's Landing) before you go: https:/
+ /water.noaa.gov/gauges/phbp1 . Map flooding with the Sea Level Rise app 
+ for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-pa-PENR-20270221@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270221T121900
+DTEND;TZID=America/New_York:20270221T141900
+SUMMARY:Highest tides of the month near Penrose Avenue Bridge (Schuylkill
+  River) (8% chance of flooding)
+DESCRIPTION:Predicted high tide 6.34 ft MLLW at 1:19 PM at NOAA tide stat
+ ion Penrose Avenue Bridge (Schuylkill River) (8543925). Predicted only: 
+ no water level sensor here\, so the chance comes from the NOAA gauge at 
+ Philadelphia (Penn's Landing). Check the National Weather Service water 
+ level forecast for Philadelphia (Penn's Landing) before you go: https://
+ water.noaa.gov/gauges/phbp1 . Map flooding with the Sea Level Rise app f
+ or Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-pa-PENR-20270323@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270323T012200
+DTEND;TZID=America/New_York:20270323T032200
+SUMMARY:Highest tides of the month near Penrose Avenue Bridge (Schuylkill
+  River) (14% chance of flooding)
+DESCRIPTION:Predicted high tide 6.56 ft MLLW at 2:22 AM at NOAA tide stat
+ ion Penrose Avenue Bridge (Schuylkill River) (8543925). Predicted only: 
+ no water level sensor here\, so the chance comes from the NOAA gauge at 
+ Philadelphia (Penn's Landing). Check the National Weather Service water 
+ level forecast for Philadelphia (Penn's Landing) before you go: https://
+ water.noaa.gov/gauges/phbp1 . Map flooding with the Sea Level Rise app f
+ or Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-pa-PENR-20270324@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270324T020700
+DTEND;TZID=America/New_York:20270324T040700
+SUMMARY:Highest tides of the month near Penrose Avenue Bridge (Schuylkill
+  River) (17% chance of flooding)
+DESCRIPTION:Predicted high tide 6.62 ft MLLW at 3:07 AM at NOAA tide stat
+ ion Penrose Avenue Bridge (Schuylkill River) (8543925). Predicted only: 
+ no water level sensor here\, so the chance comes from the NOAA gauge at 
+ Philadelphia (Penn's Landing). Check the National Weather Service water 
+ level forecast for Philadelphia (Penn's Landing) before you go: https://
+ water.noaa.gov/gauges/phbp1 . Map flooding with the Sea Level Rise app f
+ or Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-pa-PENR-20270325@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270325T025100
+DTEND;TZID=America/New_York:20270325T045100
+SUMMARY:Highest tides of the month near Penrose Avenue Bridge (Schuylkill
+  River) (16% chance of flooding)
+DESCRIPTION:Predicted high tide 6.59 ft MLLW at 3:51 AM at NOAA tide stat
+ ion Penrose Avenue Bridge (Schuylkill River) (8543925). Predicted only: 
+ no water level sensor here\, so the chance comes from the NOAA gauge at 
+ Philadelphia (Penn's Landing). Check the National Weather Service water 
+ level forecast for Philadelphia (Penn's Landing) before you go: https://
+ water.noaa.gov/gauges/phbp1 . Map flooding with the Sea Level Rise app f
+ or Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-pa-PENR-20270420@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270420T001100
+DTEND;TZID=America/New_York:20270420T021100
+SUMMARY:Amplified tide near Penrose Avenue Bridge (Schuylkill River) (32%
+  chance of flooding)
+DESCRIPTION:Predicted high tide 6.87 ft MLLW at 1:11 AM at NOAA tide stat
+ ion Penrose Avenue Bridge (Schuylkill River) (8543925). Predicted only: 
+ no water level sensor here\, so the chance comes from the NOAA gauge at 
+ Philadelphia (Penn's Landing). Check the National Weather Service water 
+ level forecast for Philadelphia (Penn's Landing) before you go: https://
+ water.noaa.gov/gauges/phbp1 . Map flooding with the Sea Level Rise app f
+ or Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-pa-PENR-20270421@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270421T005600
+DTEND;TZID=America/New_York:20270421T025600
+SUMMARY:Amplified tide near Penrose Avenue Bridge (Schuylkill River) (39%
+  chance of flooding)
+DESCRIPTION:Predicted high tide 6.94 ft MLLW at 1:56 AM at NOAA tide stat
+ ion Penrose Avenue Bridge (Schuylkill River) (8543925). Predicted only: 
+ no water level sensor here\, so the chance comes from the NOAA gauge at 
+ Philadelphia (Penn's Landing). Check the National Weather Service water 
+ level forecast for Philadelphia (Penn's Landing) before you go: https://
+ water.noaa.gov/gauges/phbp1 . Map flooding with the Sea Level Rise app f
+ or Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-pa-PENR-20270422@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270422T013900
+DTEND;TZID=America/New_York:20270422T033900
+SUMMARY:Amplified tide near Penrose Avenue Bridge (Schuylkill River) (37%
+  chance of flooding)
+DESCRIPTION:Predicted high tide 6.92 ft MLLW at 2:39 AM at NOAA tide stat
+ ion Penrose Avenue Bridge (Schuylkill River) (8543925). Predicted only: 
+ no water level sensor here\, so the chance comes from the NOAA gauge at 
+ Philadelphia (Penn's Landing). Check the National Weather Service water 
+ level forecast for Philadelphia (Penn's Landing) before you go: https://
+ water.noaa.gov/gauges/phbp1 . Map flooding with the Sea Level Rise app f
+ or Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-pa-PENR-20270423@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270423T022100
+DTEND;TZID=America/New_York:20270423T042100
+SUMMARY:Amplified tide near Penrose Avenue Bridge (Schuylkill River) (30%
+  chance of flooding)
+DESCRIPTION:Predicted high tide 6.83 ft MLLW at 3:21 AM at NOAA tide stat
+ ion Penrose Avenue Bridge (Schuylkill River) (8543925). Predicted only: 
+ no water level sensor here\, so the chance comes from the NOAA gauge at 
+ Philadelphia (Penn's Landing). Check the National Weather Service water 
+ level forecast for Philadelphia (Penn's Landing) before you go: https://
+ water.noaa.gov/gauges/phbp1 . Map flooding with the Sea Level Rise app f
+ or Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-pa-PENR-20270507@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270507T011100
+DTEND;TZID=America/New_York:20270507T031100
+SUMMARY:Amplified tide near Penrose Avenue Bridge (Schuylkill River) (31%
+  chance of flooding)
+DESCRIPTION:Predicted high tide 6.84 ft MLLW at 2:11 AM at NOAA tide stat
+ ion Penrose Avenue Bridge (Schuylkill River) (8543925). Predicted only: 
+ no water level sensor here\, so the chance comes from the NOAA gauge at 
+ Philadelphia (Penn's Landing). Check the National Weather Service water 
+ level forecast for Philadelphia (Penn's Landing) before you go: https://
+ water.noaa.gov/gauges/phbp1 . Map flooding with the Sea Level Rise app f
+ or Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-pa-PENR-20270508@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270508T015500
+DTEND;TZID=America/New_York:20270508T035500
+SUMMARY:Amplified tide near Penrose Avenue Bridge (Schuylkill River) (33%
+  chance of flooding)
+DESCRIPTION:Predicted high tide 6.87 ft MLLW at 2:55 AM at NOAA tide stat
+ ion Penrose Avenue Bridge (Schuylkill River) (8543925). Predicted only: 
+ no water level sensor here\, so the chance comes from the NOAA gauge at 
+ Philadelphia (Penn's Landing). Check the National Weather Service water 
+ level forecast for Philadelphia (Penn's Landing) before you go: https://
+ water.noaa.gov/gauges/phbp1 . Map flooding with the Sea Level Rise app f
+ or Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-pa-PENR-20270509@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270509T024400
+DTEND;TZID=America/New_York:20270509T044400
+SUMMARY:Amplified tide near Penrose Avenue Bridge (Schuylkill River) (30%
+  chance of flooding)
+DESCRIPTION:Predicted high tide 6.83 ft MLLW at 3:44 AM at NOAA tide stat
+ ion Penrose Avenue Bridge (Schuylkill River) (8543925). Predicted only: 
+ no water level sensor here\, so the chance comes from the NOAA gauge at 
+ Philadelphia (Penn's Landing). Check the National Weather Service water 
+ level forecast for Philadelphia (Penn's Landing) before you go: https://
+ water.noaa.gov/gauges/phbp1 . Map flooding with the Sea Level Rise app f
+ or Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-pa-PENR-20270518@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270517T230100
+DTEND;TZID=America/New_York:20270518T010100
+SUMMARY:Amplified tide near Penrose Avenue Bridge (Schuylkill River) (39%
+  chance of flooding)
+DESCRIPTION:Predicted high tide 6.94 ft MLLW at 12:01 AM at NOAA tide sta
+ tion Penrose Avenue Bridge (Schuylkill River) (8543925). Predicted only:
+  no water level sensor here\, so the chance comes from the NOAA gauge at
+  Philadelphia (Penn's Landing). Check the National Weather Service water
+  level forecast for Philadelphia (Penn's Landing) before you go: https:/
+ /water.noaa.gov/gauges/phbp1 . Map flooding with the Sea Level Rise app 
+ for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-pa-PENR-20270519@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270518T234700
+DTEND;TZID=America/New_York:20270519T014700
+SUMMARY:Amplified tide near Penrose Avenue Bridge (Schuylkill River) (47%
+  chance of flooding)
+DESCRIPTION:Predicted high tide 7.04 ft MLLW at 12:47 AM at NOAA tide sta
+ tion Penrose Avenue Bridge (Schuylkill River) (8543925). Predicted only:
+  no water level sensor here\, so the chance comes from the NOAA gauge at
+  Philadelphia (Penn's Landing). Check the National Weather Service water
+  level forecast for Philadelphia (Penn's Landing) before you go: https:/
+ /water.noaa.gov/gauges/phbp1 . Map flooding with the Sea Level Rise app 
+ for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-pa-PENR-20270520@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270520T003000
+DTEND;TZID=America/New_York:20270520T023000
+SUMMARY:Amplified tide near Penrose Avenue Bridge (Schuylkill River) (47%
+  chance of flooding)
+DESCRIPTION:Predicted high tide 7.03 ft MLLW at 1:30 AM at NOAA tide stat
+ ion Penrose Avenue Bridge (Schuylkill River) (8543925). Predicted only: 
+ no water level sensor here\, so the chance comes from the NOAA gauge at 
+ Philadelphia (Penn's Landing). Check the National Weather Service water 
+ level forecast for Philadelphia (Penn's Landing) before you go: https://
+ water.noaa.gov/gauges/phbp1 . Map flooding with the Sea Level Rise app f
+ or Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-pa-PENR-20270521@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270521T011300
+DTEND;TZID=America/New_York:20270521T031300
+SUMMARY:Amplified tide near Penrose Avenue Bridge (Schuylkill River) (39%
+  chance of flooding)
+DESCRIPTION:Predicted high tide 6.95 ft MLLW at 2:13 AM at NOAA tide stat
+ ion Penrose Avenue Bridge (Schuylkill River) (8543925). Predicted only: 
+ no water level sensor here\, so the chance comes from the NOAA gauge at 
+ Philadelphia (Penn's Landing). Check the National Weather Service water 
+ level forecast for Philadelphia (Penn's Landing) before you go: https://
+ water.noaa.gov/gauges/phbp1 . Map flooding with the Sea Level Rise app f
+ or Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-pa-PENR-20270522@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270522T015400
+DTEND;TZID=America/New_York:20270522T035400
+SUMMARY:Amplified tide near Penrose Avenue Bridge (Schuylkill River) (30%
+  chance of flooding)
+DESCRIPTION:Predicted high tide 6.83 ft MLLW at 2:54 AM at NOAA tide stat
+ ion Penrose Avenue Bridge (Schuylkill River) (8543925). Predicted only: 
+ no water level sensor here\, so the chance comes from the NOAA gauge at 
+ Philadelphia (Penn's Landing). Check the National Weather Service water 
+ level forecast for Philadelphia (Penn's Landing) before you go: https://
+ water.noaa.gov/gauges/phbp1 . Map flooding with the Sea Level Rise app f
+ or Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-pa-PENR-20270604@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270604T000200
+DTEND;TZID=America/New_York:20270604T020200
+SUMMARY:Amplified tide near Penrose Avenue Bridge (Schuylkill River) (38%
+  chance of flooding)
+DESCRIPTION:Predicted high tide 6.94 ft MLLW at 1:02 AM at NOAA tide stat
+ ion Penrose Avenue Bridge (Schuylkill River) (8543925). Predicted only: 
+ no water level sensor here\, so the chance comes from the NOAA gauge at 
+ Philadelphia (Penn's Landing). Check the National Weather Service water 
+ level forecast for Philadelphia (Penn's Landing) before you go: https://
+ water.noaa.gov/gauges/phbp1 . Map flooding with the Sea Level Rise app f
+ or Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-pa-PENR-20270605@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270605T004900
+DTEND;TZID=America/New_York:20270605T024900
+SUMMARY:Amplified tide near Penrose Avenue Bridge (Schuylkill River) (44%
+  chance of flooding)
+DESCRIPTION:Predicted high tide 7.01 ft MLLW at 1:49 AM at NOAA tide stat
+ ion Penrose Avenue Bridge (Schuylkill River) (8543925). Predicted only: 
+ no water level sensor here\, so the chance comes from the NOAA gauge at 
+ Philadelphia (Penn's Landing). Check the National Weather Service water 
+ level forecast for Philadelphia (Penn's Landing) before you go: https://
+ water.noaa.gov/gauges/phbp1 . Map flooding with the Sea Level Rise app f
+ or Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-pa-PENR-20270606@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270606T013900
+DTEND;TZID=America/New_York:20270606T033900
+SUMMARY:Amplified tide near Penrose Avenue Bridge (Schuylkill River) (44%
+  chance of flooding)
+DESCRIPTION:Predicted high tide 7.01 ft MLLW at 2:39 AM at NOAA tide stat
+ ion Penrose Avenue Bridge (Schuylkill River) (8543925). Predicted only: 
+ no water level sensor here\, so the chance comes from the NOAA gauge at 
+ Philadelphia (Penn's Landing). Check the National Weather Service water 
+ level forecast for Philadelphia (Penn's Landing) before you go: https://
+ water.noaa.gov/gauges/phbp1 . Map flooding with the Sea Level Rise app f
+ or Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-pa-PENR-20270607@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270607T023200
+DTEND;TZID=America/New_York:20270607T043200
+SUMMARY:Amplified tide near Penrose Avenue Bridge (Schuylkill River) (39%
+  chance of flooding)
+DESCRIPTION:Predicted high tide 6.94 ft MLLW at 3:32 AM at NOAA tide stat
+ ion Penrose Avenue Bridge (Schuylkill River) (8543925). Predicted only: 
+ no water level sensor here\, so the chance comes from the NOAA gauge at 
+ Philadelphia (Penn's Landing). Check the National Weather Service water 
+ level forecast for Philadelphia (Penn's Landing) before you go: https://
+ water.noaa.gov/gauges/phbp1 . Map flooding with the Sea Level Rise app f
+ or Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-pa-PENR-20270608@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270608T032800
+DTEND;TZID=America/New_York:20270608T052800
+SUMMARY:Amplified tide near Penrose Avenue Bridge (Schuylkill River) (30%
+  chance of flooding)
+DESCRIPTION:Predicted high tide 6.83 ft MLLW at 4:28 AM at NOAA tide stat
+ ion Penrose Avenue Bridge (Schuylkill River) (8543925). Predicted only: 
+ no water level sensor here\, so the chance comes from the NOAA gauge at 
+ Philadelphia (Penn's Landing). Check the National Weather Service water 
+ level forecast for Philadelphia (Penn's Landing) before you go: https://
+ water.noaa.gov/gauges/phbp1 . Map flooding with the Sea Level Rise app f
+ or Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-pa-PENR-20270614@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270614T214800
+DTEND;TZID=America/New_York:20270614T234800
+SUMMARY:Amplified tide near Penrose Avenue Bridge (Schuylkill River) (30%
+  chance of flooding)
+DESCRIPTION:Predicted high tide 6.83 ft MLLW at 10:48 PM at NOAA tide sta
+ tion Penrose Avenue Bridge (Schuylkill River) (8543925). Predicted only:
+  no water level sensor here\, so the chance comes from the NOAA gauge at
+  Philadelphia (Penn's Landing). Check the National Weather Service water
+  level forecast for Philadelphia (Penn's Landing) before you go: https:/
+ /water.noaa.gov/gauges/phbp1 . Map flooding with the Sea Level Rise app 
+ for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-pa-PENR-20270615@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270615T223600
+DTEND;TZID=America/New_York:20270616T003600
+SUMMARY:Amplified tide near Penrose Avenue Bridge (Schuylkill River) (37%
+  chance of flooding)
+DESCRIPTION:Predicted high tide 6.93 ft MLLW at 11:36 PM at NOAA tide sta
+ tion Penrose Avenue Bridge (Schuylkill River) (8543925). Predicted only:
+  no water level sensor here\, so the chance comes from the NOAA gauge at
+  Philadelphia (Penn's Landing). Check the National Weather Service water
+  level forecast for Philadelphia (Penn's Landing) before you go: https:/
+ /water.noaa.gov/gauges/phbp1 . Map flooding with the Sea Level Rise app 
+ for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-pa-PENR-20270617@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270616T232200
+DTEND;TZID=America/New_York:20270617T012200
+SUMMARY:Amplified tide near Penrose Avenue Bridge (Schuylkill River) (39%
+  chance of flooding)
+DESCRIPTION:Predicted high tide 6.95 ft MLLW at 12:22 AM at NOAA tide sta
+ tion Penrose Avenue Bridge (Schuylkill River) (8543925). Predicted only:
+  no water level sensor here\, so the chance comes from the NOAA gauge at
+  Philadelphia (Penn's Landing). Check the National Weather Service water
+  level forecast for Philadelphia (Penn's Landing) before you go: https:/
+ /water.noaa.gov/gauges/phbp1 . Map flooding with the Sea Level Rise app 
+ for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-pa-PENR-20270618@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270618T000600
+DTEND;TZID=America/New_York:20270618T020600
+SUMMARY:Amplified tide near Penrose Avenue Bridge (Schuylkill River) (36%
+  chance of flooding)
+DESCRIPTION:Predicted high tide 6.91 ft MLLW at 1:06 AM at NOAA tide stat
+ ion Penrose Avenue Bridge (Schuylkill River) (8543925). Predicted only: 
+ no water level sensor here\, so the chance comes from the NOAA gauge at 
+ Philadelphia (Penn's Landing). Check the National Weather Service water 
+ level forecast for Philadelphia (Penn's Landing) before you go: https://
+ water.noaa.gov/gauges/phbp1 . Map flooding with the Sea Level Rise app f
+ or Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-pa-PENR-20270619@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270619T004900
+DTEND;TZID=America/New_York:20270619T024900
+SUMMARY:Amplified tide near Penrose Avenue Bridge (Schuylkill River) (29%
+  chance of flooding)
+DESCRIPTION:Predicted high tide 6.82 ft MLLW at 1:49 AM at NOAA tide stat
+ ion Penrose Avenue Bridge (Schuylkill River) (8543925). Predicted only: 
+ no water level sensor here\, so the chance comes from the NOAA gauge at 
+ Philadelphia (Penn's Landing). Check the National Weather Service water 
+ level forecast for Philadelphia (Penn's Landing) before you go: https://
+ water.noaa.gov/gauges/phbp1 . Map flooding with the Sea Level Rise app f
+ or Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-pa-PENR-20270701@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270701T224600
+DTEND;TZID=America/New_York:20270702T004600
+SUMMARY:Amplified tide near Penrose Avenue Bridge (Schuylkill River) (30%
+  chance of flooding)
+DESCRIPTION:Predicted high tide 6.83 ft MLLW at 11:46 PM at NOAA tide sta
+ tion Penrose Avenue Bridge (Schuylkill River) (8543925). Predicted only:
+  no water level sensor here\, so the chance comes from the NOAA gauge at
+  Philadelphia (Penn's Landing). Check the National Weather Service water
+  level forecast for Philadelphia (Penn's Landing) before you go: https:/
+ /water.noaa.gov/gauges/phbp1 . Map flooding with the Sea Level Rise app 
+ for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-pa-PENR-20270703@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270702T233900
+DTEND;TZID=America/New_York:20270703T013900
+SUMMARY:Amplified tide near Penrose Avenue Bridge (Schuylkill River) (41%
+  chance of flooding)
+DESCRIPTION:Predicted high tide 6.97 ft MLLW at 12:39 AM at NOAA tide sta
+ tion Penrose Avenue Bridge (Schuylkill River) (8543925). Predicted only:
+  no water level sensor here\, so the chance comes from the NOAA gauge at
+  Philadelphia (Penn's Landing). Check the National Weather Service water
+  level forecast for Philadelphia (Penn's Landing) before you go: https:/
+ /water.noaa.gov/gauges/phbp1 . Map flooding with the Sea Level Rise app 
+ for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-pa-PENR-20270704@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270704T003200
+DTEND;TZID=America/New_York:20270704T023200
+SUMMARY:King tide near Penrose Avenue Bridge (Schuylkill River) (48% chan
+ ce of flooding)
+DESCRIPTION:Predicted high tide 7.05 ft MLLW at 1:32 AM at NOAA tide stat
+ ion Penrose Avenue Bridge (Schuylkill River) (8543925). Predicted only: 
+ no water level sensor here\, so the chance comes from the NOAA gauge at 
+ Philadelphia (Penn's Landing). Check the National Weather Service water 
+ level forecast for Philadelphia (Penn's Landing) before you go: https://
+ water.noaa.gov/gauges/phbp1 . Map flooding with the Sea Level Rise app f
+ or Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-pa-PENR-20270705@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270705T012500
+DTEND;TZID=America/New_York:20270705T032500
+SUMMARY:King tide near Penrose Avenue Bridge (Schuylkill River) (49% chan
+ ce of flooding)
+DESCRIPTION:Predicted high tide 7.06 ft MLLW at 2:25 AM at NOAA tide stat
+ ion Penrose Avenue Bridge (Schuylkill River) (8543925). Predicted only: 
+ no water level sensor here\, so the chance comes from the NOAA gauge at 
+ Philadelphia (Penn's Landing). Check the National Weather Service water 
+ level forecast for Philadelphia (Penn's Landing) before you go: https://
+ water.noaa.gov/gauges/phbp1 . Map flooding with the Sea Level Rise app f
+ or Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-pa-PENR-20270706@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270706T021900
+DTEND;TZID=America/New_York:20270706T041900
+SUMMARY:Amplified tide near Penrose Avenue Bridge (Schuylkill River) (44%
+  chance of flooding)
+DESCRIPTION:Predicted high tide 7.00 ft MLLW at 3:19 AM at NOAA tide stat
+ ion Penrose Avenue Bridge (Schuylkill River) (8543925). Predicted only: 
+ no water level sensor here\, so the chance comes from the NOAA gauge at 
+ Philadelphia (Penn's Landing). Check the National Weather Service water 
+ level forecast for Philadelphia (Penn's Landing) before you go: https://
+ water.noaa.gov/gauges/phbp1 . Map flooding with the Sea Level Rise app f
+ or Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-pa-PENR-20270707@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270707T031300
+DTEND;TZID=America/New_York:20270707T051300
+SUMMARY:Amplified tide near Penrose Avenue Bridge (Schuylkill River) (33%
+  chance of flooding)
+DESCRIPTION:Predicted high tide 6.88 ft MLLW at 4:13 AM at NOAA tide stat
+ ion Penrose Avenue Bridge (Schuylkill River) (8543925). Predicted only: 
+ no water level sensor here\, so the chance comes from the NOAA gauge at 
+ Philadelphia (Penn's Landing). Check the National Weather Service water 
+ level forecast for Philadelphia (Penn's Landing) before you go: https://
+ water.noaa.gov/gauges/phbp1 . Map flooding with the Sea Level Rise app f
+ or Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-pa-PENR-20270730@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270730T222400
+DTEND;TZID=America/New_York:20270731T002400
+SUMMARY:Amplified tide near Penrose Avenue Bridge (Schuylkill River) (29%
+  chance of flooding)
+DESCRIPTION:Predicted high tide 6.81 ft MLLW at 11:24 PM at NOAA tide sta
+ tion Penrose Avenue Bridge (Schuylkill River) (8543925). Predicted only:
+  no water level sensor here\, so the chance comes from the NOAA gauge at
+  Philadelphia (Penn's Landing). Check the National Weather Service water
+  level forecast for Philadelphia (Penn's Landing) before you go: https:/
+ /water.noaa.gov/gauges/phbp1 . Map flooding with the Sea Level Rise app 
+ for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-pa-PENR-20270801@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270731T232100
+DTEND;TZID=America/New_York:20270801T012100
+SUMMARY:Amplified tide near Penrose Avenue Bridge (Schuylkill River) (41%
+  chance of flooding)
+DESCRIPTION:Predicted high tide 6.97 ft MLLW at 12:21 AM at NOAA tide sta
+ tion Penrose Avenue Bridge (Schuylkill River) (8543925). Predicted only:
+  no water level sensor here\, so the chance comes from the NOAA gauge at
+  Philadelphia (Penn's Landing). Check the National Weather Service water
+  level forecast for Philadelphia (Penn's Landing) before you go: https:/
+ /water.noaa.gov/gauges/phbp1 . Map flooding with the Sea Level Rise app 
+ for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-pa-PENR-20270802@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270802T001500
+DTEND;TZID=America/New_York:20270802T021500
+SUMMARY:King tide near Penrose Avenue Bridge (Schuylkill River) (50% chan
+ ce of flooding)
+DESCRIPTION:Predicted high tide 7.08 ft MLLW at 1:15 AM at NOAA tide stat
+ ion Penrose Avenue Bridge (Schuylkill River) (8543925). Predicted only: 
+ no water level sensor here\, so the chance comes from the NOAA gauge at 
+ Philadelphia (Penn's Landing). Check the National Weather Service water 
+ level forecast for Philadelphia (Penn's Landing) before you go: https://
+ water.noaa.gov/gauges/phbp1 . Map flooding with the Sea Level Rise app f
+ or Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-pa-PENR-20270803@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270803T010900
+DTEND;TZID=America/New_York:20270803T030900
+SUMMARY:King tide near Penrose Avenue Bridge (Schuylkill River) (51% chan
+ ce of flooding)
+DESCRIPTION:Predicted high tide 7.10 ft MLLW at 2:09 AM at NOAA tide stat
+ ion Penrose Avenue Bridge (Schuylkill River) (8543925). Predicted only: 
+ no water level sensor here\, so the chance comes from the NOAA gauge at 
+ Philadelphia (Penn's Landing). Check the National Weather Service water 
+ level forecast for Philadelphia (Penn's Landing) before you go: https://
+ water.noaa.gov/gauges/phbp1 . Map flooding with the Sea Level Rise app f
+ or Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-pa-PENR-20270804@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270804T020100
+DTEND;TZID=America/New_York:20270804T040100
+SUMMARY:Amplified tide near Penrose Avenue Bridge (Schuylkill River) (46%
+  chance of flooding)
+DESCRIPTION:Predicted high tide 7.02 ft MLLW at 3:01 AM at NOAA tide stat
+ ion Penrose Avenue Bridge (Schuylkill River) (8543925). Predicted only: 
+ no water level sensor here\, so the chance comes from the NOAA gauge at 
+ Philadelphia (Penn's Landing). Check the National Weather Service water 
+ level forecast for Philadelphia (Penn's Landing) before you go: https://
+ water.noaa.gov/gauges/phbp1 . Map flooding with the Sea Level Rise app f
+ or Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-pa-PENR-20270805@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270805T025400
+DTEND;TZID=America/New_York:20270805T045400
+SUMMARY:Amplified tide near Penrose Avenue Bridge (Schuylkill River) (32%
+  chance of flooding)
+DESCRIPTION:Predicted high tide 6.86 ft MLLW at 3:54 AM at NOAA tide stat
+ ion Penrose Avenue Bridge (Schuylkill River) (8543925). Predicted only: 
+ no water level sensor here\, so the chance comes from the NOAA gauge at 
+ Philadelphia (Penn's Landing). Check the National Weather Service water 
+ level forecast for Philadelphia (Penn's Landing) before you go: https://
+ water.noaa.gov/gauges/phbp1 . Map flooding with the Sea Level Rise app f
+ or Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-pa-PENR-20270830@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270829T230400
+DTEND;TZID=America/New_York:20270830T010400
+SUMMARY:Amplified tide near Penrose Avenue Bridge (Schuylkill River) (40%
+  chance of flooding)
+DESCRIPTION:Predicted high tide 6.96 ft MLLW at 12:04 AM at NOAA tide sta
+ tion Penrose Avenue Bridge (Schuylkill River) (8543925). Predicted only:
+  no water level sensor here\, so the chance comes from the NOAA gauge at
+  Philadelphia (Penn's Landing). Check the National Weather Service water
+  level forecast for Philadelphia (Penn's Landing) before you go: https:/
+ /water.noaa.gov/gauges/phbp1 . Map flooding with the Sea Level Rise app 
+ for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-pa-PENR-20270831@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270830T235800
+DTEND;TZID=America/New_York:20270831T015800
+SUMMARY:King tide near Penrose Avenue Bridge (Schuylkill River) (48% chan
+ ce of flooding)
+DESCRIPTION:Predicted high tide 7.05 ft MLLW at 12:58 AM at NOAA tide sta
+ tion Penrose Avenue Bridge (Schuylkill River) (8543925). Predicted only:
+  no water level sensor here\, so the chance comes from the NOAA gauge at
+  Philadelphia (Penn's Landing). Check the National Weather Service water
+  level forecast for Philadelphia (Penn's Landing) before you go: https:/
+ /water.noaa.gov/gauges/phbp1 . Map flooding with the Sea Level Rise app 
+ for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-pa-PENR-20270901@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270901T005000
+DTEND;TZID=America/New_York:20270901T025000
+SUMMARY:King tide near Penrose Avenue Bridge (Schuylkill River) (48% chan
+ ce of flooding)
+DESCRIPTION:Predicted high tide 7.05 ft MLLW at 1:50 AM at NOAA tide stat
+ ion Penrose Avenue Bridge (Schuylkill River) (8543925). Predicted only: 
+ no water level sensor here\, so the chance comes from the NOAA gauge at 
+ Philadelphia (Penn's Landing). Check the National Weather Service water 
+ level forecast for Philadelphia (Penn's Landing) before you go: https://
+ water.noaa.gov/gauges/phbp1 . Map flooding with the Sea Level Rise app f
+ or Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-pa-PENR-20270902@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270902T014000
+DTEND;TZID=America/New_York:20270902T034000
+SUMMARY:Amplified tide near Penrose Avenue Bridge (Schuylkill River) (38%
+  chance of flooding)
+DESCRIPTION:Predicted high tide 6.94 ft MLLW at 2:40 AM at NOAA tide stat
+ ion Penrose Avenue Bridge (Schuylkill River) (8543925). Predicted only: 
+ no water level sensor here\, so the chance comes from the NOAA gauge at 
+ Philadelphia (Penn's Landing). Check the National Weather Service water 
+ level forecast for Philadelphia (Penn's Landing) before you go: https://
+ water.noaa.gov/gauges/phbp1 . Map flooding with the Sea Level Rise app f
+ or Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-pa-PENR-20270903@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270903T145900
+DTEND;TZID=America/New_York:20270903T165900
+SUMMARY:Amplified tide near Penrose Avenue Bridge (Schuylkill River) (31%
+  chance of flooding)
+DESCRIPTION:Predicted high tide 6.85 ft MLLW at 3:59 PM at NOAA tide stat
+ ion Penrose Avenue Bridge (Schuylkill River) (8543925). Predicted only: 
+ no water level sensor here\, so the chance comes from the NOAA gauge at 
+ Philadelphia (Penn's Landing). Check the National Weather Service water 
+ level forecast for Philadelphia (Penn's Landing) before you go: https://
+ water.noaa.gov/gauges/phbp1 . Map flooding with the Sea Level Rise app f
+ or Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-pa-PENR-20270904@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270904T154800
+DTEND;TZID=America/New_York:20270904T174800
+SUMMARY:Amplified tide near Penrose Avenue Bridge (Schuylkill River) (31%
+  chance of flooding)
+DESCRIPTION:Predicted high tide 6.85 ft MLLW at 4:48 PM at NOAA tide stat
+ ion Penrose Avenue Bridge (Schuylkill River) (8543925). Predicted only: 
+ no water level sensor here\, so the chance comes from the NOAA gauge at 
+ Philadelphia (Penn's Landing). Check the National Weather Service water 
+ level forecast for Philadelphia (Penn's Landing) before you go: https://
+ water.noaa.gov/gauges/phbp1 . Map flooding with the Sea Level Rise app f
+ or Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-pa-PENR-20270927@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270927T224600
+DTEND;TZID=America/New_York:20270928T004600
+SUMMARY:Amplified tide near Penrose Avenue Bridge (Schuylkill River) (28%
+  chance of flooding)
+DESCRIPTION:Predicted high tide 6.80 ft MLLW at 11:46 PM at NOAA tide sta
+ tion Penrose Avenue Bridge (Schuylkill River) (8543925). Predicted only:
+  no water level sensor here\, so the chance comes from the NOAA gauge at
+  Philadelphia (Penn's Landing). Check the National Weather Service water
+  level forecast for Philadelphia (Penn's Landing) before you go: https:/
+ /water.noaa.gov/gauges/phbp1 . Map flooding with the Sea Level Rise app 
+ for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-pa-PENR-20270929@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270929T120800
+DTEND;TZID=America/New_York:20270929T140800
+SUMMARY:Amplified tide near Penrose Avenue Bridge (Schuylkill River) (31%
+  chance of flooding)
+DESCRIPTION:Predicted high tide 6.79 ft MLLW at 1:08 PM at NOAA tide stat
+ ion Penrose Avenue Bridge (Schuylkill River) (8543925). Predicted only: 
+ no water level sensor here\, so the chance comes from the NOAA gauge at 
+ Philadelphia (Penn's Landing). Check the National Weather Service water 
+ level forecast for Philadelphia (Penn's Landing) before you go: https://
+ water.noaa.gov/gauges/phbp1 . Map flooding with the Sea Level Rise app f
+ or Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-pa-PENR-20270930@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270930T125600
+DTEND;TZID=America/New_York:20270930T145600
+SUMMARY:Amplified tide near Penrose Avenue Bridge (Schuylkill River) (41%
+  chance of flooding)
+DESCRIPTION:Predicted high tide 6.97 ft MLLW at 1:56 PM at NOAA tide stat
+ ion Penrose Avenue Bridge (Schuylkill River) (8543925). Predicted only: 
+ no water level sensor here\, so the chance comes from the NOAA gauge at 
+ Philadelphia (Penn's Landing). Check the National Weather Service water 
+ level forecast for Philadelphia (Penn's Landing) before you go: https://
+ water.noaa.gov/gauges/phbp1 . Map flooding with the Sea Level Rise app f
+ or Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-pa-PENR-20271001@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271001T134300
+DTEND;TZID=America/New_York:20271001T154300
+SUMMARY:King tide near Penrose Avenue Bridge (Schuylkill River) (48% chan
+ ce of flooding)
+DESCRIPTION:Predicted high tide 7.05 ft MLLW at 2:43 PM at NOAA tide stat
+ ion Penrose Avenue Bridge (Schuylkill River) (8543925). Predicted only: 
+ no water level sensor here\, so the chance comes from the NOAA gauge at 
+ Philadelphia (Penn's Landing). Check the National Weather Service water 
+ level forecast for Philadelphia (Penn's Landing) before you go: https://
+ water.noaa.gov/gauges/phbp1 . Map flooding with the Sea Level Rise app f
+ or Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-pa-PENR-20271002@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271002T142900
+DTEND;TZID=America/New_York:20271002T162900
+SUMMARY:Amplified tide near Penrose Avenue Bridge (Schuylkill River) (46%
+  chance of flooding)
+DESCRIPTION:Predicted high tide 7.03 ft MLLW at 3:29 PM at NOAA tide stat
+ ion Penrose Avenue Bridge (Schuylkill River) (8543925). Predicted only: 
+ no water level sensor here\, so the chance comes from the NOAA gauge at 
+ Philadelphia (Penn's Landing). Check the National Weather Service water 
+ level forecast for Philadelphia (Penn's Landing) before you go: https://
+ water.noaa.gov/gauges/phbp1 . Map flooding with the Sea Level Rise app f
+ or Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-pa-PENR-20271003@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271003T151600
+DTEND;TZID=America/New_York:20271003T171600
+SUMMARY:Amplified tide near Penrose Avenue Bridge (Schuylkill River) (37%
+  chance of flooding)
+DESCRIPTION:Predicted high tide 6.92 ft MLLW at 4:16 PM at NOAA tide stat
+ ion Penrose Avenue Bridge (Schuylkill River) (8543925). Predicted only: 
+ no water level sensor here\, so the chance comes from the NOAA gauge at 
+ Philadelphia (Penn's Landing). Check the National Weather Service water 
+ level forecast for Philadelphia (Penn's Landing) before you go: https://
+ water.noaa.gov/gauges/phbp1 . Map flooding with the Sea Level Rise app f
+ or Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-pa-PENR-20271028@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271028T114600
+DTEND;TZID=America/New_York:20271028T134600
+SUMMARY:Amplified tide near Penrose Avenue Bridge (Schuylkill River) (35%
+  chance of flooding)
+DESCRIPTION:Predicted high tide 6.89 ft MLLW at 12:46 PM at NOAA tide sta
+ tion Penrose Avenue Bridge (Schuylkill River) (8543925). Predicted only:
+  no water level sensor here\, so the chance comes from the NOAA gauge at
+  Philadelphia (Penn's Landing). Check the National Weather Service water
+  level forecast for Philadelphia (Penn's Landing) before you go: https:/
+ /water.noaa.gov/gauges/phbp1 . Map flooding with the Sea Level Rise app 
+ for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-pa-PENR-20271029@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271029T123200
+DTEND;TZID=America/New_York:20271029T143200
+SUMMARY:Amplified tide near Penrose Avenue Bridge (Schuylkill River) (43%
+  chance of flooding)
+DESCRIPTION:Predicted high tide 7.00 ft MLLW at 1:32 PM at NOAA tide stat
+ ion Penrose Avenue Bridge (Schuylkill River) (8543925). Predicted only: 
+ no water level sensor here\, so the chance comes from the NOAA gauge at 
+ Philadelphia (Penn's Landing). Check the National Weather Service water 
+ level forecast for Philadelphia (Penn's Landing) before you go: https://
+ water.noaa.gov/gauges/phbp1 . Map flooding with the Sea Level Rise app f
+ or Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-pa-PENR-20271030@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271030T131700
+DTEND;TZID=America/New_York:20271030T151700
+SUMMARY:Amplified tide near Penrose Avenue Bridge (Schuylkill River) (42%
+  chance of flooding)
+DESCRIPTION:Predicted high tide 6.99 ft MLLW at 2:17 PM at NOAA tide stat
+ ion Penrose Avenue Bridge (Schuylkill River) (8543925). Predicted only: 
+ no water level sensor here\, so the chance comes from the NOAA gauge at 
+ Philadelphia (Penn's Landing). Check the National Weather Service water 
+ level forecast for Philadelphia (Penn's Landing) before you go: https://
+ water.noaa.gov/gauges/phbp1 . Map flooding with the Sea Level Rise app f
+ or Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-pa-PENR-20271031@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271031T140100
+DTEND;TZID=America/New_York:20271031T160100
+SUMMARY:Amplified tide near Penrose Avenue Bridge (Schuylkill River) (34%
+  chance of flooding)
+DESCRIPTION:Predicted high tide 6.89 ft MLLW at 3:01 PM at NOAA tide stat
+ ion Penrose Avenue Bridge (Schuylkill River) (8543925). Predicted only: 
+ no water level sensor here\, so the chance comes from the NOAA gauge at 
+ Philadelphia (Penn's Landing). Check the National Weather Service water 
+ level forecast for Philadelphia (Penn's Landing) before you go: https://
+ water.noaa.gov/gauges/phbp1 . Map flooding with the Sea Level Rise app f
+ or Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-pa-PENR-20271126@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271126T102400
+DTEND;TZID=America/New_York:20271126T122400
+SUMMARY:Highest tides of the month near Penrose Avenue Bridge (Schuylkill
+  River) (20% chance of flooding)
+DESCRIPTION:Predicted high tide 6.67 ft MLLW at 11:24 AM at NOAA tide sta
+ tion Penrose Avenue Bridge (Schuylkill River) (8543925). Predicted only:
+  no water level sensor here\, so the chance comes from the NOAA gauge at
+  Philadelphia (Penn's Landing). Check the National Weather Service water
+  level forecast for Philadelphia (Penn's Landing) before you go: https:/
+ /water.noaa.gov/gauges/phbp1 . Map flooding with the Sea Level Rise app 
+ for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-pa-PENR-20271127@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271127T111000
+DTEND;TZID=America/New_York:20271127T131000
+SUMMARY:Highest tides of the month near Penrose Avenue Bridge (Schuylkill
+  River) (21% chance of flooding)
+DESCRIPTION:Predicted high tide 6.70 ft MLLW at 12:10 PM at NOAA tide sta
+ tion Penrose Avenue Bridge (Schuylkill River) (8543925). Predicted only:
+  no water level sensor here\, so the chance comes from the NOAA gauge at
+  Philadelphia (Penn's Landing). Check the National Weather Service water
+  level forecast for Philadelphia (Penn's Landing) before you go: https:/
+ /water.noaa.gov/gauges/phbp1 . Map flooding with the Sea Level Rise app 
+ for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-pa-PENR-20271128@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271128T115400
+DTEND;TZID=America/New_York:20271128T135400
+SUMMARY:Highest tides of the month near Penrose Avenue Bridge (Schuylkill
+  River) (18% chance of flooding)
+DESCRIPTION:Predicted high tide 6.63 ft MLLW at 12:54 PM at NOAA tide sta
+ tion Penrose Avenue Bridge (Schuylkill River) (8543925). Predicted only:
+  no water level sensor here\, so the chance comes from the NOAA gauge at
+  Philadelphia (Penn's Landing). Check the National Weather Service water
+  level forecast for Philadelphia (Penn's Landing) before you go: https:/
+ /water.noaa.gov/gauges/phbp1 . Map flooding with the Sea Level Rise app 
+ for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-pa-PENR-20271213@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271213T112900
+DTEND;TZID=America/New_York:20271213T132900
+SUMMARY:Highest tides of the month near Penrose Avenue Bridge (Schuylkill
+  River) (7% chance of flooding)
+DESCRIPTION:Predicted high tide 6.32 ft MLLW at 12:29 PM at NOAA tide sta
+ tion Penrose Avenue Bridge (Schuylkill River) (8543925). Predicted only:
+  no water level sensor here\, so the chance comes from the NOAA gauge at
+  Philadelphia (Penn's Landing). Check the National Weather Service water
+  level forecast for Philadelphia (Penn's Landing) before you go: https:/
+ /water.noaa.gov/gauges/phbp1 . Map flooding with the Sea Level Rise app 
+ for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-pa-PENR-20271214@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271214T121600
+DTEND;TZID=America/New_York:20271214T141600
+SUMMARY:Highest tides of the month near Penrose Avenue Bridge (Schuylkill
+  River) (8% chance of flooding)
+DESCRIPTION:Predicted high tide 6.35 ft MLLW at 1:16 PM at NOAA tide stat
+ ion Penrose Avenue Bridge (Schuylkill River) (8543925). Predicted only: 
+ no water level sensor here\, so the chance comes from the NOAA gauge at 
+ Philadelphia (Penn's Landing). Check the National Weather Service water 
+ level forecast for Philadelphia (Penn's Landing) before you go: https://
+ water.noaa.gov/gauges/phbp1 . Map flooding with the Sea Level Rise app f
+ or Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-pa-PENR-20271215@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271215T130600
+DTEND;TZID=America/New_York:20271215T150600
+SUMMARY:Highest tides of the month near Penrose Avenue Bridge (Schuylkill
+  River) (7% chance of flooding)
+DESCRIPTION:Predicted high tide 6.33 ft MLLW at 2:06 PM at NOAA tide stat
+ ion Penrose Avenue Bridge (Schuylkill River) (8543925). Predicted only: 
+ no water level sensor here\, so the chance comes from the NOAA gauge at 
+ Philadelphia (Penn's Landing). Check the National Weather Service water 
+ level forecast for Philadelphia (Penn's Landing) before you go: https://
+ water.noaa.gov/gauges/phbp1 . Map flooding with the Sea Level Rise app f
+ or Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

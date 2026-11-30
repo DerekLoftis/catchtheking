@@ -1,0 +1,596 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//VIMS CCRM//Maine Tidal Flooding Calendar 2027//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:2027 high tides (ME) - Brunswick (Androscoggin River)
+X-WR-TIMEZONE:America/New_York
+REFRESH-INTERVAL;VALUE=DURATION:P7D
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:ctk2027-me-BRUN-20270122@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270122T115500
+DTEND;TZID=America/New_York:20270122T135500
+SUMMARY:Amplified tide near Brunswick (Androscoggin River) (40% chance of
+  flooding)
+DESCRIPTION:Predicted high tide 4.78 ft MLLW at 12:55 PM at NOAA tide sta
+ tion Brunswick (Androscoggin River) (8417527). Predicted only: no water 
+ level sensor here\, so the chance comes from the NOAA gauge at Portland.
+  Check the National Weather Service water level forecast for Portland be
+ fore you go: https://water.noaa.gov/gauges/casm1 . Map flooding with the
+  Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-me-BRUN-20270123@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270123T124900
+DTEND;TZID=America/New_York:20270123T144900
+SUMMARY:Amplified tide near Brunswick (Androscoggin River) (56% chance of
+  flooding)
+DESCRIPTION:Predicted high tide 4.84 ft MLLW at 1:49 PM at NOAA tide stat
+ ion Brunswick (Androscoggin River) (8417527). Predicted only: no water l
+ evel sensor here\, so the chance comes from the NOAA gauge at Portland. 
+ Check the National Weather Service water level forecast for Portland bef
+ ore you go: https://water.noaa.gov/gauges/casm1 . Map flooding with the 
+ Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-me-BRUN-20270124@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270124T134200
+DTEND;TZID=America/New_York:20270124T154200
+SUMMARY:Amplified tide near Brunswick (Androscoggin River) (43% chance of
+  flooding)
+DESCRIPTION:Predicted high tide 4.80 ft MLLW at 2:42 PM at NOAA tide stat
+ ion Brunswick (Androscoggin River) (8417527). Predicted only: no water l
+ evel sensor here\, so the chance comes from the NOAA gauge at Portland. 
+ Check the National Weather Service water level forecast for Portland bef
+ ore you go: https://water.noaa.gov/gauges/casm1 . Map flooding with the 
+ Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-me-BRUN-20270220@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270220T114400
+DTEND;TZID=America/New_York:20270220T134400
+SUMMARY:Highest tides of the month near Brunswick (Androscoggin River) (1
+ 6% chance of flooding)
+DESCRIPTION:Predicted high tide 4.66 ft MLLW at 12:44 PM at NOAA tide sta
+ tion Brunswick (Androscoggin River) (8417527). Predicted only: no water 
+ level sensor here\, so the chance comes from the NOAA gauge at Portland.
+  Check the National Weather Service water level forecast for Portland be
+ fore you go: https://water.noaa.gov/gauges/casm1 . Map flooding with the
+  Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-me-BRUN-20270221@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270221T123600
+DTEND;TZID=America/New_York:20270221T143600
+SUMMARY:Amplified tide near Brunswick (Androscoggin River) (23% chance of
+  flooding)
+DESCRIPTION:Predicted high tide 4.71 ft MLLW at 1:36 PM at NOAA tide stat
+ ion Brunswick (Androscoggin River) (8417527). Predicted only: no water l
+ evel sensor here\, so the chance comes from the NOAA gauge at Portland. 
+ Check the National Weather Service water level forecast for Portland bef
+ ore you go: https://water.noaa.gov/gauges/casm1 . Map flooding with the 
+ Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-me-BRUN-20270222@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270222T132700
+DTEND;TZID=America/New_York:20270222T152700
+SUMMARY:Highest tides of the month near Brunswick (Androscoggin River) (1
+ 5% chance of flooding)
+DESCRIPTION:Predicted high tide 4.65 ft MLLW at 2:27 PM at NOAA tide stat
+ ion Brunswick (Androscoggin River) (8417527). Predicted only: no water l
+ evel sensor here\, so the chance comes from the NOAA gauge at Portland. 
+ Check the National Weather Service water level forecast for Portland bef
+ ore you go: https://water.noaa.gov/gauges/casm1 . Map flooding with the 
+ Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-me-BRUN-20270322@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270322T132200
+DTEND;TZID=America/New_York:20270322T152200
+SUMMARY:Highest tides of the month near Brunswick (Androscoggin River) (4
+ % chance of flooding)
+DESCRIPTION:Predicted high tide 4.47 ft MLLW at 2:22 PM at NOAA tide stat
+ ion Brunswick (Androscoggin River) (8417527). Predicted only: no water l
+ evel sensor here\, so the chance comes from the NOAA gauge at Portland. 
+ Check the National Weather Service water level forecast for Portland bef
+ ore you go: https://water.noaa.gov/gauges/casm1 . Map flooding with the 
+ Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-me-BRUN-20270323@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270323T141000
+DTEND;TZID=America/New_York:20270323T161000
+SUMMARY:Highest tides of the month near Brunswick (Androscoggin River) (6
+ % chance of flooding)
+DESCRIPTION:Predicted high tide 4.41 ft MLLW at 3:10 PM at NOAA tide stat
+ ion Brunswick (Androscoggin River) (8417527). Predicted only: no water l
+ evel sensor here\, so the chance comes from the NOAA gauge at Portland. 
+ Check the National Weather Service water level forecast for Portland bef
+ ore you go: https://water.noaa.gov/gauges/casm1 . Map flooding with the 
+ Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-me-BRUN-20270324@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270324T022700
+DTEND;TZID=America/New_York:20270324T042700
+SUMMARY:Highest tides of the month near Brunswick (Androscoggin River) (7
+ % chance of flooding)
+DESCRIPTION:Predicted high tide 4.54 ft MLLW at 3:27 AM at NOAA tide stat
+ ion Brunswick (Androscoggin River) (8417527). Predicted only: no water l
+ evel sensor here\, so the chance comes from the NOAA gauge at Portland. 
+ Check the National Weather Service water level forecast for Portland bef
+ ore you go: https://water.noaa.gov/gauges/casm1 . Map flooding with the 
+ Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-me-BRUN-20270420@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270420T003500
+DTEND;TZID=America/New_York:20270420T023500
+SUMMARY:Highest tides of the month near Brunswick (Androscoggin River) (3
+ % chance of flooding)
+DESCRIPTION:Predicted high tide 4.45 ft MLLW at 1:35 AM at NOAA tide stat
+ ion Brunswick (Androscoggin River) (8417527). Predicted only: no water l
+ evel sensor here\, so the chance comes from the NOAA gauge at Portland. 
+ Check the National Weather Service water level forecast for Portland bef
+ ore you go: https://water.noaa.gov/gauges/casm1 . Map flooding with the 
+ Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-me-BRUN-20270421@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270421T011900
+DTEND;TZID=America/New_York:20270421T031900
+SUMMARY:Highest tides of the month near Brunswick (Androscoggin River) (5
+ % chance of flooding)
+DESCRIPTION:Predicted high tide 4.50 ft MLLW at 2:19 AM at NOAA tide stat
+ ion Brunswick (Androscoggin River) (8417527). Predicted only: no water l
+ evel sensor here\, so the chance comes from the NOAA gauge at Portland. 
+ Check the National Weather Service water level forecast for Portland bef
+ ore you go: https://water.noaa.gov/gauges/casm1 . Map flooding with the 
+ Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-me-BRUN-20270422@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270422T020100
+DTEND;TZID=America/New_York:20270422T040100
+SUMMARY:Highest tides of the month near Brunswick (Androscoggin River) (4
+ % chance of flooding)
+DESCRIPTION:Predicted high tide 4.48 ft MLLW at 3:01 AM at NOAA tide stat
+ ion Brunswick (Androscoggin River) (8417527). Predicted only: no water l
+ evel sensor here\, so the chance comes from the NOAA gauge at Portland. 
+ Check the National Weather Service water level forecast for Portland bef
+ ore you go: https://water.noaa.gov/gauges/casm1 . Map flooding with the 
+ Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-me-BRUN-20270508@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270508T020800
+DTEND;TZID=America/New_York:20270508T040800
+SUMMARY:Highest tides of the month near Brunswick (Androscoggin River) (1
+ 0% chance of flooding)
+DESCRIPTION:Predicted high tide 4.59 ft MLLW at 3:08 AM at NOAA tide stat
+ ion Brunswick (Androscoggin River) (8417527). Predicted only: no water l
+ evel sensor here\, so the chance comes from the NOAA gauge at Portland. 
+ Check the National Weather Service water level forecast for Portland bef
+ ore you go: https://water.noaa.gov/gauges/casm1 . Map flooding with the 
+ Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-me-BRUN-20270509@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270509T025600
+DTEND;TZID=America/New_York:20270509T045600
+SUMMARY:Highest tides of the month near Brunswick (Androscoggin River) (1
+ 1% chance of flooding)
+DESCRIPTION:Predicted high tide 4.61 ft MLLW at 3:56 AM at NOAA tide stat
+ ion Brunswick (Androscoggin River) (8417527). Predicted only: no water l
+ evel sensor here\, so the chance comes from the NOAA gauge at Portland. 
+ Check the National Weather Service water level forecast for Portland bef
+ ore you go: https://water.noaa.gov/gauges/casm1 . Map flooding with the 
+ Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-me-BRUN-20270510@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270510T034600
+DTEND;TZID=America/New_York:20270510T054600
+SUMMARY:Highest tides of the month near Brunswick (Androscoggin River) (7
+ % chance of flooding)
+DESCRIPTION:Predicted high tide 4.56 ft MLLW at 4:46 AM at NOAA tide stat
+ ion Brunswick (Androscoggin River) (8417527). Predicted only: no water l
+ evel sensor here\, so the chance comes from the NOAA gauge at Portland. 
+ Check the National Weather Service water level forecast for Portland bef
+ ore you go: https://water.noaa.gov/gauges/casm1 . Map flooding with the 
+ Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-me-BRUN-20270606@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270606T014900
+DTEND;TZID=America/New_York:20270606T034900
+SUMMARY:Amplified tide near Brunswick (Androscoggin River) (31% chance of
+  flooding)
+DESCRIPTION:Predicted high tide 4.75 ft MLLW at 2:49 AM at NOAA tide stat
+ ion Brunswick (Androscoggin River) (8417527). Predicted only: no water l
+ evel sensor here\, so the chance comes from the NOAA gauge at Portland. 
+ Check the National Weather Service water level forecast for Portland bef
+ ore you go: https://water.noaa.gov/gauges/casm1 . Map flooding with the 
+ Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-me-BRUN-20270607@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270607T024200
+DTEND;TZID=America/New_York:20270607T044200
+SUMMARY:Amplified tide near Brunswick (Androscoggin River) (36% chance of
+  flooding)
+DESCRIPTION:Predicted high tide 4.77 ft MLLW at 3:42 AM at NOAA tide stat
+ ion Brunswick (Androscoggin River) (8417527). Predicted only: no water l
+ evel sensor here\, so the chance comes from the NOAA gauge at Portland. 
+ Check the National Weather Service water level forecast for Portland bef
+ ore you go: https://water.noaa.gov/gauges/casm1 . Map flooding with the 
+ Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-me-BRUN-20270608@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270608T033600
+DTEND;TZID=America/New_York:20270608T053600
+SUMMARY:Amplified tide near Brunswick (Androscoggin River) (24% chance of
+  flooding)
+DESCRIPTION:Predicted high tide 4.71 ft MLLW at 4:36 AM at NOAA tide stat
+ ion Brunswick (Androscoggin River) (8417527). Predicted only: no water l
+ evel sensor here\, so the chance comes from the NOAA gauge at Portland. 
+ Check the National Weather Service water level forecast for Portland bef
+ ore you go: https://water.noaa.gov/gauges/casm1 . Map flooding with the 
+ Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-me-BRUN-20270704@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270704T003900
+DTEND;TZID=America/New_York:20270704T023900
+SUMMARY:Amplified tide near Brunswick (Androscoggin River) (29% chance of
+  flooding)
+DESCRIPTION:Predicted high tide 4.74 ft MLLW at 1:39 AM at NOAA tide stat
+ ion Brunswick (Androscoggin River) (8417527). Predicted only: no water l
+ evel sensor here\, so the chance comes from the NOAA gauge at Portland. 
+ Check the National Weather Service water level forecast for Portland bef
+ ore you go: https://water.noaa.gov/gauges/casm1 . Map flooding with the 
+ Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-me-BRUN-20270705@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270705T013400
+DTEND;TZID=America/New_York:20270705T033400
+SUMMARY:Amplified tide near Brunswick (Androscoggin River) (56% chance of
+  flooding)
+DESCRIPTION:Predicted high tide 4.84 ft MLLW at 2:34 AM at NOAA tide stat
+ ion Brunswick (Androscoggin River) (8417527). Predicted only: no water l
+ evel sensor here\, so the chance comes from the NOAA gauge at Portland. 
+ Check the National Weather Service water level forecast for Portland bef
+ ore you go: https://water.noaa.gov/gauges/casm1 . Map flooding with the 
+ Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-me-BRUN-20270706@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270706T022900
+DTEND;TZID=America/New_York:20270706T042900
+SUMMARY:King tide near Brunswick (Androscoggin River) (62% chance of floo
+ ding)
+DESCRIPTION:Predicted high tide 4.87 ft MLLW at 3:29 AM at NOAA tide stat
+ ion Brunswick (Androscoggin River) (8417527). Predicted only: no water l
+ evel sensor here\, so the chance comes from the NOAA gauge at Portland. 
+ Check the National Weather Service water level forecast for Portland bef
+ ore you go: https://water.noaa.gov/gauges/casm1 . Map flooding with the 
+ Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-me-BRUN-20270707@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270707T032400
+DTEND;TZID=America/New_York:20270707T052400
+SUMMARY:Amplified tide near Brunswick (Androscoggin River) (44% chance of
+  flooding)
+DESCRIPTION:Predicted high tide 4.80 ft MLLW at 4:24 AM at NOAA tide stat
+ ion Brunswick (Androscoggin River) (8417527). Predicted only: no water l
+ evel sensor here\, so the chance comes from the NOAA gauge at Portland. 
+ Check the National Weather Service water level forecast for Portland bef
+ ore you go: https://water.noaa.gov/gauges/casm1 . Map flooding with the 
+ Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-me-BRUN-20270802@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270802T002400
+DTEND;TZID=America/New_York:20270802T022400
+SUMMARY:Amplified tide near Brunswick (Androscoggin River) (33% chance of
+  flooding)
+DESCRIPTION:Predicted high tide 4.75 ft MLLW at 1:24 AM at NOAA tide stat
+ ion Brunswick (Androscoggin River) (8417527). Predicted only: no water l
+ evel sensor here\, so the chance comes from the NOAA gauge at Portland. 
+ Check the National Weather Service water level forecast for Portland bef
+ ore you go: https://water.noaa.gov/gauges/casm1 . Map flooding with the 
+ Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-me-BRUN-20270803@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270803T012000
+DTEND;TZID=America/New_York:20270803T032000
+SUMMARY:King tide near Brunswick (Androscoggin River) (59% chance of floo
+ ding)
+DESCRIPTION:Predicted high tide 4.86 ft MLLW at 2:20 AM at NOAA tide stat
+ ion Brunswick (Androscoggin River) (8417527). Predicted only: no water l
+ evel sensor here\, so the chance comes from the NOAA gauge at Portland. 
+ Check the National Weather Service water level forecast for Portland bef
+ ore you go: https://water.noaa.gov/gauges/casm1 . Map flooding with the 
+ Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-me-BRUN-20270804@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270804T021500
+DTEND;TZID=America/New_York:20270804T041500
+SUMMARY:King tide near Brunswick (Androscoggin River) (62% chance of floo
+ ding)
+DESCRIPTION:Predicted high tide 4.87 ft MLLW at 3:15 AM at NOAA tide stat
+ ion Brunswick (Androscoggin River) (8417527). Predicted only: no water l
+ evel sensor here\, so the chance comes from the NOAA gauge at Portland. 
+ Check the National Weather Service water level forecast for Portland bef
+ ore you go: https://water.noaa.gov/gauges/casm1 . Map flooding with the 
+ Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-me-BRUN-20270805@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270805T030800
+DTEND;TZID=America/New_York:20270805T050800
+SUMMARY:Amplified tide near Brunswick (Androscoggin River) (37% chance of
+  flooding)
+DESCRIPTION:Predicted high tide 4.77 ft MLLW at 4:08 AM at NOAA tide stat
+ ion Brunswick (Androscoggin River) (8417527). Predicted only: no water l
+ evel sensor here\, so the chance comes from the NOAA gauge at Portland. 
+ Check the National Weather Service water level forecast for Portland bef
+ ore you go: https://water.noaa.gov/gauges/casm1 . Map flooding with the 
+ Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-me-BRUN-20270901@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270901T010500
+DTEND;TZID=America/New_York:20270901T030500
+SUMMARY:Amplified tide near Brunswick (Androscoggin River) (34% chance of
+  flooding)
+DESCRIPTION:Predicted high tide 4.76 ft MLLW at 2:05 AM at NOAA tide stat
+ ion Brunswick (Androscoggin River) (8417527). Predicted only: no water l
+ evel sensor here\, so the chance comes from the NOAA gauge at Portland. 
+ Check the National Weather Service water level forecast for Portland bef
+ ore you go: https://water.noaa.gov/gauges/casm1 . Map flooding with the 
+ Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-me-BRUN-20270902@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270902T142500
+DTEND;TZID=America/New_York:20270902T162500
+SUMMARY:Amplified tide near Brunswick (Androscoggin River) (29% chance of
+  flooding)
+DESCRIPTION:Predicted high tide 4.60 ft MLLW at 3:25 PM at NOAA tide stat
+ ion Brunswick (Androscoggin River) (8417527). Predicted only: no water l
+ evel sensor here\, so the chance comes from the NOAA gauge at Portland. 
+ Check the National Weather Service water level forecast for Portland bef
+ ore you go: https://water.noaa.gov/gauges/casm1 . Map flooding with the 
+ Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-me-BRUN-20270903@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270903T151300
+DTEND;TZID=America/New_York:20270903T171300
+SUMMARY:Highest tides of the month near Brunswick (Androscoggin River) (1
+ 2% chance of flooding)
+DESCRIPTION:Predicted high tide 4.61 ft MLLW at 4:13 PM at NOAA tide stat
+ ion Brunswick (Androscoggin River) (8417527). Predicted only: no water l
+ evel sensor here\, so the chance comes from the NOAA gauge at Portland. 
+ Check the National Weather Service water level forecast for Portland bef
+ ore you go: https://water.noaa.gov/gauges/casm1 . Map flooding with the 
+ Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-me-BRUN-20271001@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271001T135900
+DTEND;TZID=America/New_York:20271001T155900
+SUMMARY:Highest tides of the month near Brunswick (Androscoggin River) (1
+ 7% chance of flooding)
+DESCRIPTION:Predicted high tide 4.67 ft MLLW at 2:59 PM at NOAA tide stat
+ ion Brunswick (Androscoggin River) (8417527). Predicted only: no water l
+ evel sensor here\, so the chance comes from the NOAA gauge at Portland. 
+ Check the National Weather Service water level forecast for Portland bef
+ ore you go: https://water.noaa.gov/gauges/casm1 . Map flooding with the 
+ Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-me-BRUN-20271002@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271002T144500
+DTEND;TZID=America/New_York:20271002T164500
+SUMMARY:Highest tides of the month near Brunswick (Androscoggin River) (1
+ 2% chance of flooding)
+DESCRIPTION:Predicted high tide 4.62 ft MLLW at 3:45 PM at NOAA tide stat
+ ion Brunswick (Androscoggin River) (8417527). Predicted only: no water l
+ evel sensor here\, so the chance comes from the NOAA gauge at Portland. 
+ Check the National Weather Service water level forecast for Portland bef
+ ore you go: https://water.noaa.gov/gauges/casm1 . Map flooding with the 
+ Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-me-BRUN-20271003@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271003T153000
+DTEND;TZID=America/New_York:20271003T173000
+SUMMARY:Highest tides of the month near Brunswick (Androscoggin River) (4
+ % chance of flooding)
+DESCRIPTION:Predicted high tide 4.48 ft MLLW at 4:30 PM at NOAA tide stat
+ ion Brunswick (Androscoggin River) (8417527). Predicted only: no water l
+ evel sensor here\, so the chance comes from the NOAA gauge at Portland. 
+ Check the National Weather Service water level forecast for Portland bef
+ ore you go: https://water.noaa.gov/gauges/casm1 . Map flooding with the 
+ Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-me-BRUN-20271115@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271115T124600
+DTEND;TZID=America/New_York:20271115T144600
+SUMMARY:Highest tides of the month near Brunswick (Androscoggin River) (4
+ % chance of flooding)
+DESCRIPTION:Predicted high tide 4.46 ft MLLW at 1:46 PM at NOAA tide stat
+ ion Brunswick (Androscoggin River) (8417527). Predicted only: no water l
+ evel sensor here\, so the chance comes from the NOAA gauge at Portland. 
+ Check the National Weather Service water level forecast for Portland bef
+ ore you go: https://water.noaa.gov/gauges/casm1 . Map flooding with the 
+ Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-me-BRUN-20271116@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271116T133100
+DTEND;TZID=America/New_York:20271116T153100
+SUMMARY:Highest tides of the month near Brunswick (Androscoggin River) (5
+ % chance of flooding)
+DESCRIPTION:Predicted high tide 4.49 ft MLLW at 2:31 PM at NOAA tide stat
+ ion Brunswick (Androscoggin River) (8417527). Predicted only: no water l
+ evel sensor here\, so the chance comes from the NOAA gauge at Portland. 
+ Check the National Weather Service water level forecast for Portland bef
+ ore you go: https://water.noaa.gov/gauges/casm1 . Map flooding with the 
+ Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-me-BRUN-20271117@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271117T141900
+DTEND;TZID=America/New_York:20271117T161900
+SUMMARY:Highest tides of the month near Brunswick (Androscoggin River) (4
+ % chance of flooding)
+DESCRIPTION:Predicted high tide 4.47 ft MLLW at 3:19 PM at NOAA tide stat
+ ion Brunswick (Androscoggin River) (8417527). Predicted only: no water l
+ evel sensor here\, so the chance comes from the NOAA gauge at Portland. 
+ Check the National Weather Service water level forecast for Portland bef
+ ore you go: https://water.noaa.gov/gauges/casm1 . Map flooding with the 
+ Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-me-BRUN-20271214@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271214T122600
+DTEND;TZID=America/New_York:20271214T142600
+SUMMARY:Highest tides of the month near Brunswick (Androscoggin River) (1
+ 0% chance of flooding)
+DESCRIPTION:Predicted high tide 4.59 ft MLLW at 1:26 PM at NOAA tide stat
+ ion Brunswick (Androscoggin River) (8417527). Predicted only: no water l
+ evel sensor here\, so the chance comes from the NOAA gauge at Portland. 
+ Check the National Weather Service water level forecast for Portland bef
+ ore you go: https://water.noaa.gov/gauges/casm1 . Map flooding with the 
+ Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-me-BRUN-20271215@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271215T131600
+DTEND;TZID=America/New_York:20271215T151600
+SUMMARY:Highest tides of the month near Brunswick (Androscoggin River) (1
+ 6% chance of flooding)
+DESCRIPTION:Predicted high tide 4.66 ft MLLW at 2:16 PM at NOAA tide stat
+ ion Brunswick (Androscoggin River) (8417527). Predicted only: no water l
+ evel sensor here\, so the chance comes from the NOAA gauge at Portland. 
+ Check the National Weather Service water level forecast for Portland bef
+ ore you go: https://water.noaa.gov/gauges/casm1 . Map flooding with the 
+ Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-me-BRUN-20271216@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271216T140700
+DTEND;TZID=America/New_York:20271216T160700
+SUMMARY:Highest tides of the month near Brunswick (Androscoggin River) (1
+ 4% chance of flooding)
+DESCRIPTION:Predicted high tide 4.64 ft MLLW at 3:07 PM at NOAA tide stat
+ ion Brunswick (Androscoggin River) (8417527). Predicted only: no water l
+ evel sensor here\, so the chance comes from the NOAA gauge at Portland. 
+ Check the National Weather Service water level forecast for Portland bef
+ ore you go: https://water.noaa.gov/gauges/casm1 . Map flooding with the 
+ Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,1286 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//VIMS CCRM//Massachusetts Tidal Flooding Calendar 2027//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:2027 high tides (MA) - Plymouth
+X-WR-TIMEZONE:America/New_York
+REFRESH-INTERVAL;VALUE=DURATION:P7D
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:ctk2027-ma-PLYM-20270120@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270120T075100
+DTEND;TZID=America/New_York:20270120T095100
+SUMMARY:Amplified tide near Plymouth (38% chance of flooding)
+DESCRIPTION:Predicted high tide 11.06 ft MLLW at 8:51 AM at NOAA tide sta
+ tion Plymouth (8446493). Predicted only: no water level sensor here\, so
+  the chance comes from the NOAA gauge at Boston. Check the National Weat
+ her Service water level forecast for Boston before you go: https://water
+ .noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise app for Ca
+ tch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-PLYM-20270121@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270121T084900
+DTEND;TZID=America/New_York:20270121T104900
+SUMMARY:King tide near Plymouth (78% chance of flooding)
+DESCRIPTION:Predicted high tide 11.49 ft MLLW at 9:49 AM at NOAA tide sta
+ tion Plymouth (8446493). Predicted only: no water level sensor here\, so
+  the chance comes from the NOAA gauge at Boston. Check the National Weat
+ her Service water level forecast for Boston before you go: https://water
+ .noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise app for Ca
+ tch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-PLYM-20270122@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270122T094400
+DTEND;TZID=America/New_York:20270122T114400
+SUMMARY:King tide near Plymouth (94% chance of flooding)
+DESCRIPTION:Predicted high tide 11.84 ft MLLW at 10:44 AM at NOAA tide st
+ ation Plymouth (8446493). Predicted only: no water level sensor here\, s
+ o the chance comes from the NOAA gauge at Boston. Check the National Wea
+ ther Service water level forecast for Boston before you go: https://wate
+ r.noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise app for C
+ atch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-PLYM-20270123@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270123T103700
+DTEND;TZID=America/New_York:20270123T123700
+SUMMARY:King tide near Plymouth (97% chance of flooding)
+DESCRIPTION:Predicted high tide 12.01 ft MLLW at 11:37 AM at NOAA tide st
+ ation Plymouth (8446493). Predicted only: no water level sensor here\, s
+ o the chance comes from the NOAA gauge at Boston. Check the National Wea
+ ther Service water level forecast for Boston before you go: https://wate
+ r.noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise app for C
+ atch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-PLYM-20270124@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270124T112800
+DTEND;TZID=America/New_York:20270124T132800
+SUMMARY:King tide near Plymouth (96% chance of flooding)
+DESCRIPTION:Predicted high tide 11.93 ft MLLW at 12:28 PM at NOAA tide st
+ ation Plymouth (8446493). Predicted only: no water level sensor here\, s
+ o the chance comes from the NOAA gauge at Boston. Check the National Wea
+ ther Service water level forecast for Boston before you go: https://wate
+ r.noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise app for C
+ atch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-PLYM-20270125@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270125T121900
+DTEND;TZID=America/New_York:20270125T141900
+SUMMARY:King tide near Plymouth (86% chance of flooding)
+DESCRIPTION:Predicted high tide 11.60 ft MLLW at 1:19 PM at NOAA tide sta
+ tion Plymouth (8446493). Predicted only: no water level sensor here\, so
+  the chance comes from the NOAA gauge at Boston. Check the National Weat
+ her Service water level forecast for Boston before you go: https://water
+ .noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise app for Ca
+ tch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-PLYM-20270126@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270126T131100
+DTEND;TZID=America/New_York:20270126T151100
+SUMMARY:Amplified tide near Plymouth (39% chance of flooding)
+DESCRIPTION:Predicted high tide 11.07 ft MLLW at 2:11 PM at NOAA tide sta
+ tion Plymouth (8446493). Predicted only: no water level sensor here\, so
+  the chance comes from the NOAA gauge at Boston. Check the National Weat
+ her Service water level forecast for Boston before you go: https://water
+ .noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise app for Ca
+ tch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-PLYM-20270219@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270219T083500
+DTEND;TZID=America/New_York:20270219T103500
+SUMMARY:King tide near Plymouth (55% chance of flooding)
+DESCRIPTION:Predicted high tide 11.23 ft MLLW at 9:35 AM at NOAA tide sta
+ tion Plymouth (8446493). Predicted only: no water level sensor here\, so
+  the chance comes from the NOAA gauge at Boston. Check the National Weat
+ her Service water level forecast for Boston before you go: https://water
+ .noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise app for Ca
+ tch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-PLYM-20270220@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270220T093100
+DTEND;TZID=America/New_York:20270220T113100
+SUMMARY:King tide near Plymouth (81% chance of flooding)
+DESCRIPTION:Predicted high tide 11.51 ft MLLW at 10:31 AM at NOAA tide st
+ ation Plymouth (8446493). Predicted only: no water level sensor here\, s
+ o the chance comes from the NOAA gauge at Boston. Check the National Wea
+ ther Service water level forecast for Boston before you go: https://wate
+ r.noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise app for C
+ atch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-PLYM-20270221@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270221T102300
+DTEND;TZID=America/New_York:20270221T122300
+SUMMARY:King tide near Plymouth (86% chance of flooding)
+DESCRIPTION:Predicted high tide 11.62 ft MLLW at 11:23 AM at NOAA tide st
+ ation Plymouth (8446493). Predicted only: no water level sensor here\, s
+ o the chance comes from the NOAA gauge at Boston. Check the National Wea
+ ther Service water level forecast for Boston before you go: https://wate
+ r.noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise app for C
+ atch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-PLYM-20270222@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270222T111200
+DTEND;TZID=America/New_York:20270222T131200
+SUMMARY:King tide near Plymouth (80% chance of flooding)
+DESCRIPTION:Predicted high tide 11.51 ft MLLW at 12:12 PM at NOAA tide st
+ ation Plymouth (8446493). Predicted only: no water level sensor here\, s
+ o the chance comes from the NOAA gauge at Boston. Check the National Wea
+ ther Service water level forecast for Boston before you go: https://wate
+ r.noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise app for C
+ atch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-PLYM-20270223@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270223T115900
+DTEND;TZID=America/New_York:20270223T135900
+SUMMARY:King tide near Plymouth (52% chance of flooding)
+DESCRIPTION:Predicted high tide 11.17 ft MLLW at 12:59 PM at NOAA tide st
+ ation Plymouth (8446493). Predicted only: no water level sensor here\, s
+ o the chance comes from the NOAA gauge at Boston. Check the National Wea
+ ther Service water level forecast for Boston before you go: https://wate
+ r.noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise app for C
+ atch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-PLYM-20270224@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270224T002200
+DTEND;TZID=America/New_York:20270224T022200
+SUMMARY:King tide near Plymouth (52% chance of flooding)
+DESCRIPTION:Predicted high tide 11.21 ft MLLW at 1:22 AM at NOAA tide sta
+ tion Plymouth (8446493). Predicted only: no water level sensor here\, so
+  the chance comes from the NOAA gauge at Boston. Check the National Weat
+ her Service water level forecast for Boston before you go: https://water
+ .noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise app for Ca
+ tch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-PLYM-20270225@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270225T010900
+DTEND;TZID=America/New_York:20270225T030900
+SUMMARY:Amplified tide near Plymouth (33% chance of flooding)
+DESCRIPTION:Predicted high tide 11.01 ft MLLW at 2:09 AM at NOAA tide sta
+ tion Plymouth (8446493). Predicted only: no water level sensor here\, so
+  the chance comes from the NOAA gauge at Boston. Check the National Weat
+ her Service water level forecast for Boston before you go: https://water
+ .noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise app for Ca
+ tch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-PLYM-20270321@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270321T101600
+DTEND;TZID=America/New_York:20270321T121600
+SUMMARY:Amplified tide near Plymouth (35% chance of flooding)
+DESCRIPTION:Predicted high tide 11.03 ft MLLW at 11:16 AM at NOAA tide st
+ ation Plymouth (8446493). Predicted only: no water level sensor here\, s
+ o the chance comes from the NOAA gauge at Boston. Check the National Wea
+ ther Service water level forecast for Boston before you go: https://wate
+ r.noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise app for C
+ atch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-PLYM-20270322@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270322T110700
+DTEND;TZID=America/New_York:20270322T130700
+SUMMARY:Amplified tide near Plymouth (36% chance of flooding)
+DESCRIPTION:Predicted high tide 11.04 ft MLLW at 12:07 PM at NOAA tide st
+ ation Plymouth (8446493). Predicted only: no water level sensor here\, s
+ o the chance comes from the NOAA gauge at Boston. Check the National Wea
+ ther Service water level forecast for Boston before you go: https://wate
+ r.noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise app for C
+ atch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-PLYM-20270323@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270322T232800
+DTEND;TZID=America/New_York:20270323T012800
+SUMMARY:King tide near Plymouth (52% chance of flooding)
+DESCRIPTION:Predicted high tide 11.21 ft MLLW at 12:28 AM at NOAA tide st
+ ation Plymouth (8446493). Predicted only: no water level sensor here\, s
+ o the chance comes from the NOAA gauge at Boston. Check the National Wea
+ ther Service water level forecast for Boston before you go: https://wate
+ r.noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise app for C
+ atch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-PLYM-20270324@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270324T001100
+DTEND;TZID=America/New_York:20270324T021100
+SUMMARY:King tide near Plymouth (65% chance of flooding)
+DESCRIPTION:Predicted high tide 11.32 ft MLLW at 1:11 AM at NOAA tide sta
+ tion Plymouth (8446493). Predicted only: no water level sensor here\, so
+  the chance comes from the NOAA gauge at Boston. Check the National Weat
+ her Service water level forecast for Boston before you go: https://water
+ .noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise app for Ca
+ tch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-PLYM-20270325@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270325T005400
+DTEND;TZID=America/New_York:20270325T025400
+SUMMARY:King tide near Plymouth (52% chance of flooding)
+DESCRIPTION:Predicted high tide 11.21 ft MLLW at 1:54 AM at NOAA tide sta
+ tion Plymouth (8446493). Predicted only: no water level sensor here\, so
+  the chance comes from the NOAA gauge at Boston. Check the National Weat
+ her Service water level forecast for Boston before you go: https://water
+ .noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise app for Ca
+ tch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-PLYM-20270409@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270409T002700
+DTEND;TZID=America/New_York:20270409T022700
+SUMMARY:Amplified tide near Plymouth (32% chance of flooding)
+DESCRIPTION:Predicted high tide 11.00 ft MLLW at 1:27 AM at NOAA tide sta
+ tion Plymouth (8446493). Predicted only: no water level sensor here\, so
+  the chance comes from the NOAA gauge at Boston. Check the National Weat
+ her Service water level forecast for Boston before you go: https://water
+ .noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise app for Ca
+ tch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-PLYM-20270410@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270410T011000
+DTEND;TZID=America/New_York:20270410T031000
+SUMMARY:Amplified tide near Plymouth (46% chance of flooding)
+DESCRIPTION:Predicted high tide 11.16 ft MLLW at 2:10 AM at NOAA tide sta
+ tion Plymouth (8446493). Predicted only: no water level sensor here\, so
+  the chance comes from the NOAA gauge at Boston. Check the National Weat
+ her Service water level forecast for Boston before you go: https://water
+ .noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise app for Ca
+ tch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-PLYM-20270411@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270411T015900
+DTEND;TZID=America/New_York:20270411T035900
+SUMMARY:Amplified tide near Plymouth (47% chance of flooding)
+DESCRIPTION:Predicted high tide 11.16 ft MLLW at 2:59 AM at NOAA tide sta
+ tion Plymouth (8446493). Predicted only: no water level sensor here\, so
+  the chance comes from the NOAA gauge at Boston. Check the National Weat
+ her Service water level forecast for Boston before you go: https://water
+ .noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise app for Ca
+ tch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-PLYM-20270412@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270412T025200
+DTEND;TZID=America/New_York:20270412T045200
+SUMMARY:Amplified tide near Plymouth (37% chance of flooding)
+DESCRIPTION:Predicted high tide 11.04 ft MLLW at 3:52 AM at NOAA tide sta
+ tion Plymouth (8446493). Predicted only: no water level sensor here\, so
+  the chance comes from the NOAA gauge at Boston. Check the National Weat
+ her Service water level forecast for Boston before you go: https://water
+ .noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise app for Ca
+ tch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-PLYM-20270419@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270419T222000
+DTEND;TZID=America/New_York:20270420T002000
+SUMMARY:Amplified tide near Plymouth (38% chance of flooding)
+DESCRIPTION:Predicted high tide 11.06 ft MLLW at 11:20 PM at NOAA tide st
+ ation Plymouth (8446493). Predicted only: no water level sensor here\, s
+ o the chance comes from the NOAA gauge at Boston. Check the National Wea
+ ther Service water level forecast for Boston before you go: https://wate
+ r.noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise app for C
+ atch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-PLYM-20270421@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270420T230400
+DTEND;TZID=America/New_York:20270421T010400
+SUMMARY:Amplified tide near Plymouth (51% chance of flooding)
+DESCRIPTION:Predicted high tide 11.20 ft MLLW at 12:04 AM at NOAA tide st
+ ation Plymouth (8446493). Predicted only: no water level sensor here\, s
+ o the chance comes from the NOAA gauge at Boston. Check the National Wea
+ ther Service water level forecast for Boston before you go: https://wate
+ r.noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise app for C
+ atch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-PLYM-20270422@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270421T234600
+DTEND;TZID=America/New_York:20270422T014600
+SUMMARY:Amplified tide near Plymouth (46% chance of flooding)
+DESCRIPTION:Predicted high tide 11.16 ft MLLW at 12:46 AM at NOAA tide st
+ ation Plymouth (8446493). Predicted only: no water level sensor here\, s
+ o the chance comes from the NOAA gauge at Boston. Check the National Wea
+ ther Service water level forecast for Boston before you go: https://wate
+ r.noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise app for C
+ atch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-PLYM-20270423@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270423T002600
+DTEND;TZID=America/New_York:20270423T022600
+SUMMARY:Amplified tide near Plymouth (29% chance of flooding)
+DESCRIPTION:Predicted high tide 10.97 ft MLLW at 1:26 AM at NOAA tide sta
+ tion Plymouth (8446493). Predicted only: no water level sensor here\, so
+  the chance comes from the NOAA gauge at Boston. Check the National Weat
+ her Service water level forecast for Boston before you go: https://water
+ .noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise app for Ca
+ tch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-PLYM-20270507@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270506T231800
+DTEND;TZID=America/New_York:20270507T011800
+SUMMARY:King tide near Plymouth (54% chance of flooding)
+DESCRIPTION:Predicted high tide 11.22 ft MLLW at 12:18 AM at NOAA tide st
+ ation Plymouth (8446493). Predicted only: no water level sensor here\, s
+ o the chance comes from the NOAA gauge at Boston. Check the National Wea
+ ther Service water level forecast for Boston before you go: https://wate
+ r.noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise app for C
+ atch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-PLYM-20270508@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270508T000200
+DTEND;TZID=America/New_York:20270508T020200
+SUMMARY:King tide near Plymouth (82% chance of flooding)
+DESCRIPTION:Predicted high tide 11.53 ft MLLW at 1:02 AM at NOAA tide sta
+ tion Plymouth (8446493). Predicted only: no water level sensor here\, so
+  the chance comes from the NOAA gauge at Boston. Check the National Weat
+ her Service water level forecast for Boston before you go: https://water
+ .noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise app for Ca
+ tch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-PLYM-20270509@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270509T004900
+DTEND;TZID=America/New_York:20270509T024900
+SUMMARY:King tide near Plymouth (89% chance of flooding)
+DESCRIPTION:Predicted high tide 11.67 ft MLLW at 1:49 AM at NOAA tide sta
+ tion Plymouth (8446493). Predicted only: no water level sensor here\, so
+  the chance comes from the NOAA gauge at Boston. Check the National Weat
+ her Service water level forecast for Boston before you go: https://water
+ .noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise app for Ca
+ tch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-PLYM-20270510@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270510T014100
+DTEND;TZID=America/New_York:20270510T034100
+SUMMARY:King tide near Plymouth (86% chance of flooding)
+DESCRIPTION:Predicted high tide 11.62 ft MLLW at 2:41 AM at NOAA tide sta
+ tion Plymouth (8446493). Predicted only: no water level sensor here\, so
+  the chance comes from the NOAA gauge at Boston. Check the National Weat
+ her Service water level forecast for Boston before you go: https://water
+ .noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise app for Ca
+ tch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-PLYM-20270511@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270511T023600
+DTEND;TZID=America/New_York:20270511T043600
+SUMMARY:King tide near Plymouth (74% chance of flooding)
+DESCRIPTION:Predicted high tide 11.43 ft MLLW at 3:36 AM at NOAA tide sta
+ tion Plymouth (8446493). Predicted only: no water level sensor here\, so
+  the chance comes from the NOAA gauge at Boston. Check the National Weat
+ her Service water level forecast for Boston before you go: https://water
+ .noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise app for Ca
+ tch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-PLYM-20270512@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270512T033400
+DTEND;TZID=America/New_York:20270512T053400
+SUMMARY:Amplified tide near Plymouth (42% chance of flooding)
+DESCRIPTION:Predicted high tide 11.12 ft MLLW at 4:34 AM at NOAA tide sta
+ tion Plymouth (8446493). Predicted only: no water level sensor here\, so
+  the chance comes from the NOAA gauge at Boston. Check the National Weat
+ her Service water level forecast for Boston before you go: https://water
+ .noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise app for Ca
+ tch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-PLYM-20270603@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270603T220400
+DTEND;TZID=America/New_York:20270604T000400
+SUMMARY:Amplified tide near Plymouth (46% chance of flooding)
+DESCRIPTION:Predicted high tide 11.15 ft MLLW at 11:04 PM at NOAA tide st
+ ation Plymouth (8446493). Predicted only: no water level sensor here\, s
+ o the chance comes from the NOAA gauge at Boston. Check the National Wea
+ ther Service water level forecast for Boston before you go: https://wate
+ r.noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise app for C
+ atch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-PLYM-20270604@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270604T225300
+DTEND;TZID=America/New_York:20270605T005300
+SUMMARY:King tide near Plymouth (85% chance of flooding)
+DESCRIPTION:Predicted high tide 11.58 ft MLLW at 11:53 PM at NOAA tide st
+ ation Plymouth (8446493). Predicted only: no water level sensor here\, s
+ o the chance comes from the NOAA gauge at Boston. Check the National Wea
+ ther Service water level forecast for Boston before you go: https://wate
+ r.noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise app for C
+ atch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-PLYM-20270606@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270605T234200
+DTEND;TZID=America/New_York:20270606T014200
+SUMMARY:King tide near Plymouth (95% chance of flooding)
+DESCRIPTION:Predicted high tide 11.89 ft MLLW at 12:42 AM at NOAA tide st
+ ation Plymouth (8446493). Predicted only: no water level sensor here\, s
+ o the chance comes from the NOAA gauge at Boston. Check the National Wea
+ ther Service water level forecast for Boston before you go: https://wate
+ r.noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise app for C
+ atch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-PLYM-20270607@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270607T003200
+DTEND;TZID=America/New_York:20270607T023200
+SUMMARY:King tide near Plymouth (97% chance of flooding)
+DESCRIPTION:Predicted high tide 12.03 ft MLLW at 1:32 AM at NOAA tide sta
+ tion Plymouth (8446493). Predicted only: no water level sensor here\, so
+  the chance comes from the NOAA gauge at Boston. Check the National Weat
+ her Service water level forecast for Boston before you go: https://water
+ .noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise app for Ca
+ tch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-PLYM-20270608@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270608T012500
+DTEND;TZID=America/New_York:20270608T032500
+SUMMARY:King tide near Plymouth (96% chance of flooding)
+DESCRIPTION:Predicted high tide 11.95 ft MLLW at 2:25 AM at NOAA tide sta
+ tion Plymouth (8446493). Predicted only: no water level sensor here\, so
+  the chance comes from the NOAA gauge at Boston. Check the National Weat
+ her Service water level forecast for Boston before you go: https://water
+ .noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise app for Ca
+ tch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-PLYM-20270609@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270609T022100
+DTEND;TZID=America/New_York:20270609T042100
+SUMMARY:King tide near Plymouth (90% chance of flooding)
+DESCRIPTION:Predicted high tide 11.68 ft MLLW at 3:21 AM at NOAA tide sta
+ tion Plymouth (8446493). Predicted only: no water level sensor here\, so
+  the chance comes from the NOAA gauge at Boston. Check the National Weat
+ her Service water level forecast for Boston before you go: https://water
+ .noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise app for Ca
+ tch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-PLYM-20270610@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270610T031900
+DTEND;TZID=America/New_York:20270610T051900
+SUMMARY:King tide near Plymouth (60% chance of flooding)
+DESCRIPTION:Predicted high tide 11.27 ft MLLW at 4:19 AM at NOAA tide sta
+ tion Plymouth (8446493). Predicted only: no water level sensor here\, so
+  the chance comes from the NOAA gauge at Boston. Check the National Weat
+ her Service water level forecast for Boston before you go: https://water
+ .noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise app for Ca
+ tch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-PLYM-20270702@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270702T214000
+DTEND;TZID=America/New_York:20270702T234000
+SUMMARY:King tide near Plymouth (65% chance of flooding)
+DESCRIPTION:Predicted high tide 11.32 ft MLLW at 10:40 PM at NOAA tide st
+ ation Plymouth (8446493). Predicted only: no water level sensor here\, s
+ o the chance comes from the NOAA gauge at Boston. Check the National Wea
+ ther Service water level forecast for Boston before you go: https://wate
+ r.noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise app for C
+ atch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-PLYM-20270703@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270703T223300
+DTEND;TZID=America/New_York:20270704T003300
+SUMMARY:King tide near Plymouth (93% chance of flooding)
+DESCRIPTION:Predicted high tide 11.76 ft MLLW at 11:33 PM at NOAA tide st
+ ation Plymouth (8446493). Predicted only: no water level sensor here\, s
+ o the chance comes from the NOAA gauge at Boston. Check the National Wea
+ ther Service water level forecast for Boston before you go: https://wate
+ r.noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise app for C
+ atch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-PLYM-20270705@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270704T232500
+DTEND;TZID=America/New_York:20270705T012500
+SUMMARY:King tide near Plymouth (97% chance of flooding)
+DESCRIPTION:Predicted high tide 12.08 ft MLLW at 12:25 AM at NOAA tide st
+ ation Plymouth (8446493). Predicted only: no water level sensor here\, s
+ o the chance comes from the NOAA gauge at Boston. Check the National Wea
+ ther Service water level forecast for Boston before you go: https://wate
+ r.noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise app for C
+ atch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-PLYM-20270706@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270706T001700
+DTEND;TZID=America/New_York:20270706T021700
+SUMMARY:King tide near Plymouth (98% chance of flooding)
+DESCRIPTION:Predicted high tide 12.20 ft MLLW at 1:17 AM at NOAA tide sta
+ tion Plymouth (8446493). Predicted only: no water level sensor here\, so
+  the chance comes from the NOAA gauge at Boston. Check the National Weat
+ her Service water level forecast for Boston before you go: https://water
+ .noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise app for Ca
+ tch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-PLYM-20270707@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270707T011000
+DTEND;TZID=America/New_York:20270707T031000
+SUMMARY:King tide near Plymouth (97% chance of flooding)
+DESCRIPTION:Predicted high tide 12.07 ft MLLW at 2:10 AM at NOAA tide sta
+ tion Plymouth (8446493). Predicted only: no water level sensor here\, so
+  the chance comes from the NOAA gauge at Boston. Check the National Weat
+ her Service water level forecast for Boston before you go: https://water
+ .noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise app for Ca
+ tch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-PLYM-20270708@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270708T020400
+DTEND;TZID=America/New_York:20270708T040400
+SUMMARY:King tide near Plymouth (91% chance of flooding)
+DESCRIPTION:Predicted high tide 11.72 ft MLLW at 3:04 AM at NOAA tide sta
+ tion Plymouth (8446493). Predicted only: no water level sensor here\, so
+  the chance comes from the NOAA gauge at Boston. Check the National Weat
+ her Service water level forecast for Boston before you go: https://water
+ .noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise app for Ca
+ tch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-PLYM-20270709@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270709T030000
+DTEND;TZID=America/New_York:20270709T050000
+SUMMARY:King tide near Plymouth (51% chance of flooding)
+DESCRIPTION:Predicted high tide 11.20 ft MLLW at 4:00 AM at NOAA tide sta
+ tion Plymouth (8446493). Predicted only: no water level sensor here\, so
+  the chance comes from the NOAA gauge at Boston. Check the National Weat
+ her Service water level forecast for Boston before you go: https://water
+ .noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise app for Ca
+ tch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-PLYM-20270731@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270731T212000
+DTEND;TZID=America/New_York:20270731T232000
+SUMMARY:King tide near Plymouth (68% chance of flooding)
+DESCRIPTION:Predicted high tide 11.35 ft MLLW at 10:20 PM at NOAA tide st
+ ation Plymouth (8446493). Predicted only: no water level sensor here\, s
+ o the chance comes from the NOAA gauge at Boston. Check the National Wea
+ ther Service water level forecast for Boston before you go: https://wate
+ r.noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise app for C
+ atch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-PLYM-20270801@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270801T221600
+DTEND;TZID=America/New_York:20270802T001600
+SUMMARY:King tide near Plymouth (93% chance of flooding)
+DESCRIPTION:Predicted high tide 11.77 ft MLLW at 11:16 PM at NOAA tide st
+ ation Plymouth (8446493). Predicted only: no water level sensor here\, s
+ o the chance comes from the NOAA gauge at Boston. Check the National Wea
+ ther Service water level forecast for Boston before you go: https://wate
+ r.noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise app for C
+ atch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-PLYM-20270803@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270802T231000
+DTEND;TZID=America/New_York:20270803T011000
+SUMMARY:King tide near Plymouth (97% chance of flooding)
+DESCRIPTION:Predicted high tide 12.05 ft MLLW at 12:10 AM at NOAA tide st
+ ation Plymouth (8446493). Predicted only: no water level sensor here\, s
+ o the chance comes from the NOAA gauge at Boston. Check the National Wea
+ ther Service water level forecast for Boston before you go: https://wate
+ r.noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise app for C
+ atch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-PLYM-20270804@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270804T000100
+DTEND;TZID=America/New_York:20270804T020100
+SUMMARY:King tide near Plymouth (98% chance of flooding)
+DESCRIPTION:Predicted high tide 12.12 ft MLLW at 1:01 AM at NOAA tide sta
+ tion Plymouth (8446493). Predicted only: no water level sensor here\, so
+  the chance comes from the NOAA gauge at Boston. Check the National Weat
+ her Service water level forecast for Boston before you go: https://water
+ .noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise app for Ca
+ tch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-PLYM-20270805@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270805T005200
+DTEND;TZID=America/New_York:20270805T025200
+SUMMARY:King tide near Plymouth (96% chance of flooding)
+DESCRIPTION:Predicted high tide 11.93 ft MLLW at 1:52 AM at NOAA tide sta
+ tion Plymouth (8446493). Predicted only: no water level sensor here\, so
+  the chance comes from the NOAA gauge at Boston. Check the National Weat
+ her Service water level forecast for Boston before you go: https://water
+ .noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise app for Ca
+ tch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-PLYM-20270806@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270806T141300
+DTEND;TZID=America/New_York:20270806T161300
+SUMMARY:King tide near Plymouth (81% chance of flooding)
+DESCRIPTION:Predicted high tide 11.41 ft MLLW at 3:13 PM at NOAA tide sta
+ tion Plymouth (8446493). Predicted only: no water level sensor here\, so
+  the chance comes from the NOAA gauge at Boston. Check the National Weat
+ her Service water level forecast for Boston before you go: https://water
+ .noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise app for Ca
+ tch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-PLYM-20270807@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270807T150400
+DTEND;TZID=America/New_York:20270807T170400
+SUMMARY:King tide near Plymouth (58% chance of flooding)
+DESCRIPTION:Predicted high tide 11.25 ft MLLW at 4:04 PM at NOAA tide sta
+ tion Plymouth (8446493). Predicted only: no water level sensor here\, so
+  the chance comes from the NOAA gauge at Boston. Check the National Weat
+ her Service water level forecast for Boston before you go: https://water
+ .noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise app for Ca
+ tch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-PLYM-20270829@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270829T210400
+DTEND;TZID=America/New_York:20270829T230400
+SUMMARY:King tide near Plymouth (55% chance of flooding)
+DESCRIPTION:Predicted high tide 11.23 ft MLLW at 10:04 PM at NOAA tide st
+ ation Plymouth (8446493). Predicted only: no water level sensor here\, s
+ o the chance comes from the NOAA gauge at Boston. Check the National Wea
+ ther Service water level forecast for Boston before you go: https://wate
+ r.noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise app for C
+ atch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-PLYM-20270830@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270830T220100
+DTEND;TZID=America/New_York:20270831T000100
+SUMMARY:King tide near Plymouth (84% chance of flooding)
+DESCRIPTION:Predicted high tide 11.57 ft MLLW at 11:01 PM at NOAA tide st
+ ation Plymouth (8446493). Predicted only: no water level sensor here\, s
+ o the chance comes from the NOAA gauge at Boston. Check the National Wea
+ ther Service water level forecast for Boston before you go: https://wate
+ r.noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise app for C
+ atch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-PLYM-20270831@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270831T225400
+DTEND;TZID=America/New_York:20270901T005400
+SUMMARY:King tide near Plymouth (93% chance of flooding)
+DESCRIPTION:Predicted high tide 11.77 ft MLLW at 11:54 PM at NOAA tide st
+ ation Plymouth (8446493). Predicted only: no water level sensor here\, s
+ o the chance comes from the NOAA gauge at Boston. Check the National Wea
+ ther Service water level forecast for Boston before you go: https://wate
+ r.noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise app for C
+ atch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-PLYM-20270901@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270901T112200
+DTEND;TZID=America/New_York:20270901T132200
+SUMMARY:King tide near Plymouth (59% chance of flooding)
+DESCRIPTION:Predicted high tide 11.26 ft MLLW at 12:22 PM at NOAA tide st
+ ation Plymouth (8446493). Predicted only: no water level sensor here\, s
+ o the chance comes from the NOAA gauge at Boston. Check the National Wea
+ ther Service water level forecast for Boston before you go: https://wate
+ r.noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise app for C
+ atch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-PLYM-20270902@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270901T234500
+DTEND;TZID=America/New_York:20270902T014500
+SUMMARY:King tide near Plymouth (93% chance of flooding)
+DESCRIPTION:Predicted high tide 11.77 ft MLLW at 12:45 AM at NOAA tide st
+ ation Plymouth (8446493). Predicted only: no water level sensor here\, s
+ o the chance comes from the NOAA gauge at Boston. Check the National Wea
+ ther Service water level forecast for Boston before you go: https://wate
+ r.noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise app for C
+ atch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-PLYM-20270903@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270903T125600
+DTEND;TZID=America/New_York:20270903T145600
+SUMMARY:King tide near Plymouth (91% chance of flooding)
+DESCRIPTION:Predicted high tide 11.71 ft MLLW at 1:56 PM at NOAA tide sta
+ tion Plymouth (8446493). Predicted only: no water level sensor here\, so
+  the chance comes from the NOAA gauge at Boston. Check the National Weat
+ her Service water level forecast for Boston before you go: https://water
+ .noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise app for Ca
+ tch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-PLYM-20270904@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270904T134400
+DTEND;TZID=America/New_York:20270904T154400
+SUMMARY:King tide near Plymouth (83% chance of flooding)
+DESCRIPTION:Predicted high tide 11.56 ft MLLW at 2:44 PM at NOAA tide sta
+ tion Plymouth (8446493). Predicted only: no water level sensor here\, so
+  the chance comes from the NOAA gauge at Boston. Check the National Weat
+ her Service water level forecast for Boston before you go: https://water
+ .noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise app for Ca
+ tch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-PLYM-20270905@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270905T143300
+DTEND;TZID=America/New_York:20270905T163300
+SUMMARY:King tide near Plymouth (51% chance of flooding)
+DESCRIPTION:Predicted high tide 11.20 ft MLLW at 3:33 PM at NOAA tide sta
+ tion Plymouth (8446493). Predicted only: no water level sensor here\, so
+  the chance comes from the NOAA gauge at Boston. Check the National Weat
+ her Service water level forecast for Boston before you go: https://water
+ .noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise app for Ca
+ tch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-PLYM-20270928@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270928T214500
+DTEND;TZID=America/New_York:20270928T234500
+SUMMARY:Amplified tide near Plymouth (45% chance of flooding)
+DESCRIPTION:Predicted high tide 11.14 ft MLLW at 10:45 PM at NOAA tide st
+ ation Plymouth (8446493). Predicted only: no water level sensor here\, s
+ o the chance comes from the NOAA gauge at Boston. Check the National Wea
+ ther Service water level forecast for Boston before you go: https://wate
+ r.noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise app for C
+ atch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-PLYM-20270929@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270929T101100
+DTEND;TZID=America/New_York:20270929T121100
+SUMMARY:King tide near Plymouth (54% chance of flooding)
+DESCRIPTION:Predicted high tide 11.17 ft MLLW at 11:11 AM at NOAA tide st
+ ation Plymouth (8446493). Predicted only: no water level sensor here\, s
+ o the chance comes from the NOAA gauge at Boston. Check the National Wea
+ ther Service water level forecast for Boston before you go: https://wate
+ r.noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise app for C
+ atch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-PLYM-20270930@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270930T110000
+DTEND;TZID=America/New_York:20270930T130000
+SUMMARY:King tide near Plymouth (85% chance of flooding)
+DESCRIPTION:Predicted high tide 11.59 ft MLLW at 12:00 PM at NOAA tide st
+ ation Plymouth (8446493). Predicted only: no water level sensor here\, s
+ o the chance comes from the NOAA gauge at Boston. Check the National Wea
+ ther Service water level forecast for Boston before you go: https://wate
+ r.noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise app for C
+ atch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-PLYM-20271001@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271001T114500
+DTEND;TZID=America/New_York:20271001T134500
+SUMMARY:King tide near Plymouth (93% chance of flooding)
+DESCRIPTION:Predicted high tide 11.78 ft MLLW at 12:45 PM at NOAA tide st
+ ation Plymouth (8446493). Predicted only: no water level sensor here\, s
+ o the chance comes from the NOAA gauge at Boston. Check the National Wea
+ ther Service water level forecast for Boston before you go: https://wate
+ r.noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise app for C
+ atch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-PLYM-20271002@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271002T123000
+DTEND;TZID=America/New_York:20271002T143000
+SUMMARY:King tide near Plymouth (91% chance of flooding)
+DESCRIPTION:Predicted high tide 11.71 ft MLLW at 1:30 PM at NOAA tide sta
+ tion Plymouth (8446493). Predicted only: no water level sensor here\, so
+  the chance comes from the NOAA gauge at Boston. Check the National Weat
+ her Service water level forecast for Boston before you go: https://water
+ .noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise app for Ca
+ tch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-PLYM-20271003@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271003T131500
+DTEND;TZID=America/New_York:20271003T151500
+SUMMARY:King tide near Plymouth (72% chance of flooding)
+DESCRIPTION:Predicted high tide 11.41 ft MLLW at 2:15 PM at NOAA tide sta
+ tion Plymouth (8446493). Predicted only: no water level sensor here\, so
+  the chance comes from the NOAA gauge at Boston. Check the National Weat
+ her Service water level forecast for Boston before you go: https://water
+ .noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise app for Ca
+ tch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-PLYM-20271004@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271004T140200
+DTEND;TZID=America/New_York:20271004T160200
+SUMMARY:Amplified tide near Plymouth (28% chance of flooding)
+DESCRIPTION:Predicted high tide 10.96 ft MLLW at 3:02 PM at NOAA tide sta
+ tion Plymouth (8446493). Predicted only: no water level sensor here\, so
+  the chance comes from the NOAA gauge at Boston. Check the National Weat
+ her Service water level forecast for Boston before you go: https://water
+ .noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise app for Ca
+ tch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-PLYM-20271027@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271027T085900
+DTEND;TZID=America/New_York:20271027T105900
+SUMMARY:Amplified tide near Plymouth (28% chance of flooding)
+DESCRIPTION:Predicted high tide 10.96 ft MLLW at 9:59 AM at NOAA tide sta
+ tion Plymouth (8446493). Predicted only: no water level sensor here\, so
+  the chance comes from the NOAA gauge at Boston. Check the National Weat
+ her Service water level forecast for Boston before you go: https://water
+ .noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise app for Ca
+ tch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-PLYM-20271028@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271028T095000
+DTEND;TZID=America/New_York:20271028T115000
+SUMMARY:King tide near Plymouth (67% chance of flooding)
+DESCRIPTION:Predicted high tide 11.34 ft MLLW at 10:50 AM at NOAA tide st
+ ation Plymouth (8446493). Predicted only: no water level sensor here\, s
+ o the chance comes from the NOAA gauge at Boston. Check the National Wea
+ ther Service water level forecast for Boston before you go: https://wate
+ r.noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise app for C
+ atch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-PLYM-20271029@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271029T103700
+DTEND;TZID=America/New_York:20271029T123700
+SUMMARY:King tide near Plymouth (83% chance of flooding)
+DESCRIPTION:Predicted high tide 11.54 ft MLLW at 11:37 AM at NOAA tide st
+ ation Plymouth (8446493). Predicted only: no water level sensor here\, s
+ o the chance comes from the NOAA gauge at Boston. Check the National Wea
+ ther Service water level forecast for Boston before you go: https://wate
+ r.noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise app for C
+ atch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-PLYM-20271030@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271030T112200
+DTEND;TZID=America/New_York:20271030T132200
+SUMMARY:King tide near Plymouth (83% chance of flooding)
+DESCRIPTION:Predicted high tide 11.56 ft MLLW at 12:22 PM at NOAA tide st
+ ation Plymouth (8446493). Predicted only: no water level sensor here\, s
+ o the chance comes from the NOAA gauge at Boston. Check the National Wea
+ ther Service water level forecast for Boston before you go: https://wate
+ r.noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise app for C
+ atch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-PLYM-20271031@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271031T120500
+DTEND;TZID=America/New_York:20271031T140500
+SUMMARY:King tide near Plymouth (71% chance of flooding)
+DESCRIPTION:Predicted high tide 11.38 ft MLLW at 1:05 PM at NOAA tide sta
+ tion Plymouth (8446493). Predicted only: no water level sensor here\, so
+  the chance comes from the NOAA gauge at Boston. Check the National Weat
+ her Service water level forecast for Boston before you go: https://water
+ .noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise app for Ca
+ tch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-PLYM-20271101@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271101T124800
+DTEND;TZID=America/New_York:20271101T144800
+SUMMARY:Amplified tide near Plymouth (37% chance of flooding)
+DESCRIPTION:Predicted high tide 11.05 ft MLLW at 1:48 PM at NOAA tide sta
+ tion Plymouth (8446493). Predicted only: no water level sensor here\, so
+  the chance comes from the NOAA gauge at Boston. Check the National Weat
+ her Service water level forecast for Boston before you go: https://water
+ .noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise app for Ca
+ tch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-PLYM-20271115@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271115T104100
+DTEND;TZID=America/New_York:20271115T124100
+SUMMARY:Amplified tide near Plymouth (46% chance of flooding)
+DESCRIPTION:Predicted high tide 11.16 ft MLLW at 11:41 AM at NOAA tide st
+ ation Plymouth (8446493). Predicted only: no water level sensor here\, s
+ o the chance comes from the NOAA gauge at Boston. Check the National Wea
+ ther Service water level forecast for Boston before you go: https://wate
+ r.noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise app for C
+ atch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-PLYM-20271116@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271116T112500
+DTEND;TZID=America/New_York:20271116T132500
+SUMMARY:King tide near Plymouth (66% chance of flooding)
+DESCRIPTION:Predicted high tide 11.33 ft MLLW at 12:25 PM at NOAA tide st
+ ation Plymouth (8446493). Predicted only: no water level sensor here\, s
+ o the chance comes from the NOAA gauge at Boston. Check the National Wea
+ ther Service water level forecast for Boston before you go: https://wate
+ r.noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise app for C
+ atch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-PLYM-20271117@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271117T121400
+DTEND;TZID=America/New_York:20271117T141400
+SUMMARY:King tide near Plymouth (68% chance of flooding)
+DESCRIPTION:Predicted high tide 11.35 ft MLLW at 1:14 PM at NOAA tide sta
+ tion Plymouth (8446493). Predicted only: no water level sensor here\, so
+  the chance comes from the NOAA gauge at Boston. Check the National Weat
+ her Service water level forecast for Boston before you go: https://water
+ .noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise app for Ca
+ tch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-PLYM-20271118@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271118T130600
+DTEND;TZID=America/New_York:20271118T150600
+SUMMARY:King tide near Plymouth (54% chance of flooding)
+DESCRIPTION:Predicted high tide 11.23 ft MLLW at 2:06 PM at NOAA tide sta
+ tion Plymouth (8446493). Predicted only: no water level sensor here\, so
+  the chance comes from the NOAA gauge at Boston. Check the National Weat
+ her Service water level forecast for Boston before you go: https://water
+ .noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise app for Ca
+ tch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-PLYM-20271119@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271119T140300
+DTEND;TZID=America/New_York:20271119T160300
+SUMMARY:Amplified tide near Plymouth (31% chance of flooding)
+DESCRIPTION:Predicted high tide 10.98 ft MLLW at 3:03 PM at NOAA tide sta
+ tion Plymouth (8446493). Predicted only: no water level sensor here\, so
+  the chance comes from the NOAA gauge at Boston. Check the National Weat
+ her Service water level forecast for Boston before you go: https://water
+ .noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise app for Ca
+ tch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-PLYM-20271125@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271125T073800
+DTEND;TZID=America/New_York:20271125T093800
+SUMMARY:Amplified tide near Plymouth (29% chance of flooding)
+DESCRIPTION:Predicted high tide 10.97 ft MLLW at 8:38 AM at NOAA tide sta
+ tion Plymouth (8446493). Predicted only: no water level sensor here\, so
+  the chance comes from the NOAA gauge at Boston. Check the National Weat
+ her Service water level forecast for Boston before you go: https://water
+ .noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise app for Ca
+ tch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-PLYM-20271126@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271126T082900
+DTEND;TZID=America/New_York:20271126T102900
+SUMMARY:Amplified tide near Plymouth (42% chance of flooding)
+DESCRIPTION:Predicted high tide 11.11 ft MLLW at 9:29 AM at NOAA tide sta
+ tion Plymouth (8446493). Predicted only: no water level sensor here\, so
+  the chance comes from the NOAA gauge at Boston. Check the National Weat
+ her Service water level forecast for Boston before you go: https://water
+ .noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise app for Ca
+ tch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-PLYM-20271127@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271127T091700
+DTEND;TZID=America/New_York:20271127T111700
+SUMMARY:Amplified tide near Plymouth (43% chance of flooding)
+DESCRIPTION:Predicted high tide 11.13 ft MLLW at 10:17 AM at NOAA tide st
+ ation Plymouth (8446493). Predicted only: no water level sensor here\, s
+ o the chance comes from the NOAA gauge at Boston. Check the National Wea
+ ther Service water level forecast for Boston before you go: https://wate
+ r.noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise app for C
+ atch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-PLYM-20271128@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271128T100200
+DTEND;TZID=America/New_York:20271128T120200
+SUMMARY:Amplified tide near Plymouth (36% chance of flooding)
+DESCRIPTION:Predicted high tide 11.04 ft MLLW at 11:02 AM at NOAA tide st
+ ation Plymouth (8446493). Predicted only: no water level sensor here\, s
+ o the chance comes from the NOAA gauge at Boston. Check the National Wea
+ ther Service water level forecast for Boston before you go: https://wate
+ r.noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise app for C
+ atch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-PLYM-20271213@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271213T093200
+DTEND;TZID=America/New_York:20271213T113200
+SUMMARY:Amplified tide near Plymouth (37% chance of flooding)
+DESCRIPTION:Predicted high tide 11.05 ft MLLW at 10:32 AM at NOAA tide st
+ ation Plymouth (8446493). Predicted only: no water level sensor here\, s
+ o the chance comes from the NOAA gauge at Boston. Check the National Wea
+ ther Service water level forecast for Boston before you go: https://wate
+ r.noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise app for C
+ atch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-PLYM-20271214@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271214T102000
+DTEND;TZID=America/New_York:20271214T122000
+SUMMARY:King tide near Plymouth (73% chance of flooding)
+DESCRIPTION:Predicted high tide 11.42 ft MLLW at 11:20 AM at NOAA tide st
+ ation Plymouth (8446493). Predicted only: no water level sensor here\, s
+ o the chance comes from the NOAA gauge at Boston. Check the National Wea
+ ther Service water level forecast for Boston before you go: https://wate
+ r.noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise app for C
+ atch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-PLYM-20271215@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271215T110800
+DTEND;TZID=America/New_York:20271215T130800
+SUMMARY:King tide near Plymouth (88% chance of flooding)
+DESCRIPTION:Predicted high tide 11.65 ft MLLW at 12:08 PM at NOAA tide st
+ ation Plymouth (8446493). Predicted only: no water level sensor here\, s
+ o the chance comes from the NOAA gauge at Boston. Check the National Wea
+ ther Service water level forecast for Boston before you go: https://wate
+ r.noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise app for C
+ atch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-PLYM-20271216@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271216T115800
+DTEND;TZID=America/New_York:20271216T135800
+SUMMARY:King tide near Plymouth (90% chance of flooding)
+DESCRIPTION:Predicted high tide 11.69 ft MLLW at 12:58 PM at NOAA tide st
+ ation Plymouth (8446493). Predicted only: no water level sensor here\, s
+ o the chance comes from the NOAA gauge at Boston. Check the National Wea
+ ther Service water level forecast for Boston before you go: https://wate
+ r.noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise app for C
+ atch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-PLYM-20271217@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271217T125100
+DTEND;TZID=America/New_York:20271217T145100
+SUMMARY:King tide near Plymouth (82% chance of flooding)
+DESCRIPTION:Predicted high tide 11.52 ft MLLW at 1:51 PM at NOAA tide sta
+ tion Plymouth (8446493). Predicted only: no water level sensor here\, so
+  the chance comes from the NOAA gauge at Boston. Check the National Weat
+ her Service water level forecast for Boston before you go: https://water
+ .noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise app for Ca
+ tch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-PLYM-20271218@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271218T134700
+DTEND;TZID=America/New_York:20271218T154700
+SUMMARY:Amplified tide near Plymouth (49% chance of flooding)
+DESCRIPTION:Predicted high tide 11.19 ft MLLW at 2:47 PM at NOAA tide sta
+ tion Plymouth (8446493). Predicted only: no water level sensor here\, so
+  the chance comes from the NOAA gauge at Boston. Check the National Weat
+ her Service water level forecast for Boston before you go: https://water
+ .noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise app for Ca
+ tch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,1287 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//VIMS CCRM//Massachusetts Tidal Flooding Calendar 2027//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:2027 high tides (MA) - Salem Harbor
+X-WR-TIMEZONE:America/New_York
+REFRESH-INTERVAL;VALUE=DURATION:P7D
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:ctk2027-ma-SALM-20270120@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270120T073900
+DTEND;TZID=America/New_York:20270120T093900
+SUMMARY:King tide near Salem Harbor (65% chance of flooding)
+DESCRIPTION:Predicted high tide 10.55 ft MLLW at 8:39 AM at NOAA tide sta
+ tion Salem Harbor (8442645). Predicted only: no water level sensor here\
+ , so the chance comes from the NOAA gauge at Boston. Check the National 
+ Weather Service water level forecast for Boston before you go: https://w
+ ater.noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise app fo
+ r Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-SALM-20270121@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270121T083700
+DTEND;TZID=America/New_York:20270121T103700
+SUMMARY:King tide near Salem Harbor (92% chance of flooding)
+DESCRIPTION:Predicted high tide 10.98 ft MLLW at 9:37 AM at NOAA tide sta
+ tion Salem Harbor (8442645). Predicted only: no water level sensor here\
+ , so the chance comes from the NOAA gauge at Boston. Check the National 
+ Weather Service water level forecast for Boston before you go: https://w
+ ater.noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise app fo
+ r Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-SALM-20270122@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270122T093300
+DTEND;TZID=America/New_York:20270122T113300
+SUMMARY:King tide near Salem Harbor (98% chance of flooding)
+DESCRIPTION:Predicted high tide 11.31 ft MLLW at 10:33 AM at NOAA tide st
+ ation Salem Harbor (8442645). Predicted only: no water level sensor here
+ \, so the chance comes from the NOAA gauge at Boston. Check the National
+  Weather Service water level forecast for Boston before you go: https://
+ water.noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise app f
+ or Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-SALM-20270123@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270123T102700
+DTEND;TZID=America/New_York:20270123T122700
+SUMMARY:King tide near Salem Harbor (98% chance of flooding)
+DESCRIPTION:Predicted high tide 11.44 ft MLLW at 11:27 AM at NOAA tide st
+ ation Salem Harbor (8442645). Predicted only: no water level sensor here
+ \, so the chance comes from the NOAA gauge at Boston. Check the National
+  Weather Service water level forecast for Boston before you go: https://
+ water.noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise app f
+ or Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-SALM-20270124@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270124T111900
+DTEND;TZID=America/New_York:20270124T131900
+SUMMARY:King tide near Salem Harbor (98% chance of flooding)
+DESCRIPTION:Predicted high tide 11.34 ft MLLW at 12:19 PM at NOAA tide st
+ ation Salem Harbor (8442645). Predicted only: no water level sensor here
+ \, so the chance comes from the NOAA gauge at Boston. Check the National
+  Weather Service water level forecast for Boston before you go: https://
+ water.noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise app f
+ or Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-SALM-20270125@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270125T121100
+DTEND;TZID=America/New_York:20270125T141100
+SUMMARY:King tide near Salem Harbor (92% chance of flooding)
+DESCRIPTION:Predicted high tide 10.99 ft MLLW at 1:11 PM at NOAA tide sta
+ tion Salem Harbor (8442645). Predicted only: no water level sensor here\
+ , so the chance comes from the NOAA gauge at Boston. Check the National 
+ Weather Service water level forecast for Boston before you go: https://w
+ ater.noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise app fo
+ r Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-SALM-20270126@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270126T130400
+DTEND;TZID=America/New_York:20270126T150400
+SUMMARY:Amplified tide near Salem Harbor (52% chance of flooding)
+DESCRIPTION:Predicted high tide 10.45 ft MLLW at 2:04 PM at NOAA tide sta
+ tion Salem Harbor (8442645). Predicted only: no water level sensor here\
+ , so the chance comes from the NOAA gauge at Boston. Check the National 
+ Weather Service water level forecast for Boston before you go: https://w
+ ater.noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise app fo
+ r Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-SALM-20270127@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270127T013400
+DTEND;TZID=America/New_York:20270127T033400
+SUMMARY:Amplified tide near Salem Harbor (36% chance of flooding)
+DESCRIPTION:Predicted high tide 10.29 ft MLLW at 2:34 AM at NOAA tide sta
+ tion Salem Harbor (8442645). Predicted only: no water level sensor here\
+ , so the chance comes from the NOAA gauge at Boston. Check the National 
+ Weather Service water level forecast for Boston before you go: https://w
+ ater.noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise app fo
+ r Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-SALM-20270218@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270218T072600
+DTEND;TZID=America/New_York:20270218T092600
+SUMMARY:Amplified tide near Salem Harbor (46% chance of flooding)
+DESCRIPTION:Predicted high tide 10.40 ft MLLW at 8:26 AM at NOAA tide sta
+ tion Salem Harbor (8442645). Predicted only: no water level sensor here\
+ , so the chance comes from the NOAA gauge at Boston. Check the National 
+ Weather Service water level forecast for Boston before you go: https://w
+ ater.noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise app fo
+ r Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-SALM-20270219@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270219T082500
+DTEND;TZID=America/New_York:20270219T102500
+SUMMARY:King tide near Salem Harbor (81% chance of flooding)
+DESCRIPTION:Predicted high tide 10.76 ft MLLW at 9:25 AM at NOAA tide sta
+ tion Salem Harbor (8442645). Predicted only: no water level sensor here\
+ , so the chance comes from the NOAA gauge at Boston. Check the National 
+ Weather Service water level forecast for Boston before you go: https://w
+ ater.noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise app fo
+ r Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-SALM-20270220@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270220T092100
+DTEND;TZID=America/New_York:20270220T112100
+SUMMARY:King tide near Salem Harbor (93% chance of flooding)
+DESCRIPTION:Predicted high tide 11.00 ft MLLW at 10:21 AM at NOAA tide st
+ ation Salem Harbor (8442645). Predicted only: no water level sensor here
+ \, so the chance comes from the NOAA gauge at Boston. Check the National
+  Weather Service water level forecast for Boston before you go: https://
+ water.noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise app f
+ or Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-SALM-20270221@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270221T101400
+DTEND;TZID=America/New_York:20270221T121400
+SUMMARY:King tide near Salem Harbor (94% chance of flooding)
+DESCRIPTION:Predicted high tide 11.06 ft MLLW at 11:14 AM at NOAA tide st
+ ation Salem Harbor (8442645). Predicted only: no water level sensor here
+ \, so the chance comes from the NOAA gauge at Boston. Check the National
+  Weather Service water level forecast for Boston before you go: https://
+ water.noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise app f
+ or Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-SALM-20270222@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270222T110400
+DTEND;TZID=America/New_York:20270222T130400
+SUMMARY:King tide near Salem Harbor (89% chance of flooding)
+DESCRIPTION:Predicted high tide 10.89 ft MLLW at 12:04 PM at NOAA tide st
+ ation Salem Harbor (8442645). Predicted only: no water level sensor here
+ \, so the chance comes from the NOAA gauge at Boston. Check the National
+  Weather Service water level forecast for Boston before you go: https://
+ water.noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise app f
+ or Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-SALM-20270223@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270223T115200
+DTEND;TZID=America/New_York:20270223T135200
+SUMMARY:King tide near Salem Harbor (65% chance of flooding)
+DESCRIPTION:Predicted high tide 10.51 ft MLLW at 12:52 PM at NOAA tide st
+ ation Salem Harbor (8442645). Predicted only: no water level sensor here
+ \, so the chance comes from the NOAA gauge at Boston. Check the National
+  Weather Service water level forecast for Boston before you go: https://
+ water.noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise app f
+ or Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-SALM-20270224@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270224T001600
+DTEND;TZID=America/New_York:20270224T021600
+SUMMARY:King tide near Salem Harbor (63% chance of flooding)
+DESCRIPTION:Predicted high tide 10.54 ft MLLW at 1:16 AM at NOAA tide sta
+ tion Salem Harbor (8442645). Predicted only: no water level sensor here\
+ , so the chance comes from the NOAA gauge at Boston. Check the National 
+ Weather Service water level forecast for Boston before you go: https://w
+ ater.noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise app fo
+ r Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-SALM-20270225@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270225T010300
+DTEND;TZID=America/New_York:20270225T030300
+SUMMARY:Amplified tide near Salem Harbor (38% chance of flooding)
+DESCRIPTION:Predicted high tide 10.32 ft MLLW at 2:03 AM at NOAA tide sta
+ tion Salem Harbor (8442645). Predicted only: no water level sensor here\
+ , so the chance comes from the NOAA gauge at Boston. Check the National 
+ Weather Service water level forecast for Boston before you go: https://w
+ ater.noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise app fo
+ r Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-SALM-20270320@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270320T091300
+DTEND;TZID=America/New_York:20270320T111300
+SUMMARY:Amplified tide near Salem Harbor (40% chance of flooding)
+DESCRIPTION:Predicted high tide 10.34 ft MLLW at 10:13 AM at NOAA tide st
+ ation Salem Harbor (8442645). Predicted only: no water level sensor here
+ \, so the chance comes from the NOAA gauge at Boston. Check the National
+  Weather Service water level forecast for Boston before you go: https://
+ water.noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise app f
+ or Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-SALM-20270321@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270321T100800
+DTEND;TZID=America/New_York:20270321T120800
+SUMMARY:Amplified tide near Salem Harbor (52% chance of flooding)
+DESCRIPTION:Predicted high tide 10.45 ft MLLW at 11:08 AM at NOAA tide st
+ ation Salem Harbor (8442645). Predicted only: no water level sensor here
+ \, so the chance comes from the NOAA gauge at Boston. Check the National
+  Weather Service water level forecast for Boston before you go: https://
+ water.noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise app f
+ or Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-SALM-20270322@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270322T105900
+DTEND;TZID=America/New_York:20270322T125900
+SUMMARY:Amplified tide near Salem Harbor (46% chance of flooding)
+DESCRIPTION:Predicted high tide 10.40 ft MLLW at 11:59 AM at NOAA tide st
+ ation Salem Harbor (8442645). Predicted only: no water level sensor here
+ \, so the chance comes from the NOAA gauge at Boston. Check the National
+  Weather Service water level forecast for Boston before you go: https://
+ water.noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise app f
+ or Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-SALM-20270323@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270322T232100
+DTEND;TZID=America/New_York:20270323T012100
+SUMMARY:King tide near Salem Harbor (62% chance of flooding)
+DESCRIPTION:Predicted high tide 10.53 ft MLLW at 12:21 AM at NOAA tide st
+ ation Salem Harbor (8442645). Predicted only: no water level sensor here
+ \, so the chance comes from the NOAA gauge at Boston. Check the National
+  Weather Service water level forecast for Boston before you go: https://
+ water.noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise app f
+ or Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-SALM-20270324@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270324T000500
+DTEND;TZID=America/New_York:20270324T020500
+SUMMARY:King tide near Salem Harbor (66% chance of flooding)
+DESCRIPTION:Predicted high tide 10.57 ft MLLW at 1:05 AM at NOAA tide sta
+ tion Salem Harbor (8442645). Predicted only: no water level sensor here\
+ , so the chance comes from the NOAA gauge at Boston. Check the National 
+ Weather Service water level forecast for Boston before you go: https://w
+ ater.noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise app fo
+ r Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-SALM-20270325@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270325T004700
+DTEND;TZID=America/New_York:20270325T024700
+SUMMARY:Amplified tide near Salem Harbor (47% chance of flooding)
+DESCRIPTION:Predicted high tide 10.41 ft MLLW at 1:47 AM at NOAA tide sta
+ tion Salem Harbor (8442645). Predicted only: no water level sensor here\
+ , so the chance comes from the NOAA gauge at Boston. Check the National 
+ Weather Service water level forecast for Boston before you go: https://w
+ ater.noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise app fo
+ r Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-SALM-20270410@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270410T005200
+DTEND;TZID=America/New_York:20270410T025200
+SUMMARY:Amplified tide near Salem Harbor (34% chance of flooding)
+DESCRIPTION:Predicted high tide 10.27 ft MLLW at 1:52 AM at NOAA tide sta
+ tion Salem Harbor (8442645). Predicted only: no water level sensor here\
+ , so the chance comes from the NOAA gauge at Boston. Check the National 
+ Weather Service water level forecast for Boston before you go: https://w
+ ater.noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise app fo
+ r Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-SALM-20270411@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270411T014000
+DTEND;TZID=America/New_York:20270411T034000
+SUMMARY:Amplified tide near Salem Harbor (38% chance of flooding)
+DESCRIPTION:Predicted high tide 10.31 ft MLLW at 2:40 AM at NOAA tide sta
+ tion Salem Harbor (8442645). Predicted only: no water level sensor here\
+ , so the chance comes from the NOAA gauge at Boston. Check the National 
+ Weather Service water level forecast for Boston before you go: https://w
+ ater.noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise app fo
+ r Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-SALM-20270412@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270412T023400
+DTEND;TZID=America/New_York:20270412T043400
+SUMMARY:Amplified tide near Salem Harbor (28% chance of flooding)
+DESCRIPTION:Predicted high tide 10.21 ft MLLW at 3:34 AM at NOAA tide sta
+ tion Salem Harbor (8442645). Predicted only: no water level sensor here\
+ , so the chance comes from the NOAA gauge at Boston. Check the National 
+ Weather Service water level forecast for Boston before you go: https://w
+ ater.noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise app fo
+ r Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-SALM-20270418@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270418T212500
+DTEND;TZID=America/New_York:20270418T232500
+SUMMARY:Highest tides of the month near Salem Harbor (22% chance of flood
+ ing)
+DESCRIPTION:Predicted high tide 10.13 ft MLLW at 10:25 PM at NOAA tide st
+ ation Salem Harbor (8442645). Predicted only: no water level sensor here
+ \, so the chance comes from the NOAA gauge at Boston. Check the National
+  Weather Service water level forecast for Boston before you go: https://
+ water.noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise app f
+ or Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-SALM-20270419@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270419T221300
+DTEND;TZID=America/New_York:20270420T001300
+SUMMARY:Amplified tide near Salem Harbor (43% chance of flooding)
+DESCRIPTION:Predicted high tide 10.36 ft MLLW at 11:13 PM at NOAA tide st
+ ation Salem Harbor (8442645). Predicted only: no water level sensor here
+ \, so the chance comes from the NOAA gauge at Boston. Check the National
+  Weather Service water level forecast for Boston before you go: https://
+ water.noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise app f
+ or Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-SALM-20270420@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270420T225700
+DTEND;TZID=America/New_York:20270421T005700
+SUMMARY:Amplified tide near Salem Harbor (47% chance of flooding)
+DESCRIPTION:Predicted high tide 10.41 ft MLLW at 11:57 PM at NOAA tide st
+ ation Salem Harbor (8442645). Predicted only: no water level sensor here
+ \, so the chance comes from the NOAA gauge at Boston. Check the National
+  Weather Service water level forecast for Boston before you go: https://
+ water.noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise app f
+ or Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-SALM-20270422@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270421T233900
+DTEND;TZID=America/New_York:20270422T013900
+SUMMARY:Amplified tide near Salem Harbor (37% chance of flooding)
+DESCRIPTION:Predicted high tide 10.30 ft MLLW at 12:39 AM at NOAA tide st
+ ation Salem Harbor (8442645). Predicted only: no water level sensor here
+ \, so the chance comes from the NOAA gauge at Boston. Check the National
+  Weather Service water level forecast for Boston before you go: https://
+ water.noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise app f
+ or Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-SALM-20270507@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270506T230100
+DTEND;TZID=America/New_York:20270507T010100
+SUMMARY:Amplified tide near Salem Harbor (37% chance of flooding)
+DESCRIPTION:Predicted high tide 10.30 ft MLLW at 12:01 AM at NOAA tide st
+ ation Salem Harbor (8442645). Predicted only: no water level sensor here
+ \, so the chance comes from the NOAA gauge at Boston. Check the National
+  Weather Service water level forecast for Boston before you go: https://
+ water.noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise app f
+ or Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-SALM-20270508@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270507T234500
+DTEND;TZID=America/New_York:20270508T014500
+SUMMARY:King tide near Salem Harbor (68% chance of flooding)
+DESCRIPTION:Predicted high tide 10.60 ft MLLW at 12:45 AM at NOAA tide st
+ ation Salem Harbor (8442645). Predicted only: no water level sensor here
+ \, so the chance comes from the NOAA gauge at Boston. Check the National
+  Weather Service water level forecast for Boston before you go: https://
+ water.noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise app f
+ or Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-SALM-20270509@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270509T003300
+DTEND;TZID=America/New_York:20270509T023300
+SUMMARY:King tide near Salem Harbor (81% chance of flooding)
+DESCRIPTION:Predicted high tide 10.74 ft MLLW at 1:33 AM at NOAA tide sta
+ tion Salem Harbor (8442645). Predicted only: no water level sensor here\
+ , so the chance comes from the NOAA gauge at Boston. Check the National 
+ Weather Service water level forecast for Boston before you go: https://w
+ ater.noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise app fo
+ r Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-SALM-20270510@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270510T012500
+DTEND;TZID=America/New_York:20270510T032500
+SUMMARY:King tide near Salem Harbor (78% chance of flooding)
+DESCRIPTION:Predicted high tide 10.72 ft MLLW at 2:25 AM at NOAA tide sta
+ tion Salem Harbor (8442645). Predicted only: no water level sensor here\
+ , so the chance comes from the NOAA gauge at Boston. Check the National 
+ Weather Service water level forecast for Boston before you go: https://w
+ ater.noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise app fo
+ r Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-SALM-20270511@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270511T022200
+DTEND;TZID=America/New_York:20270511T042200
+SUMMARY:King tide near Salem Harbor (64% chance of flooding)
+DESCRIPTION:Predicted high tide 10.54 ft MLLW at 3:22 AM at NOAA tide sta
+ tion Salem Harbor (8442645). Predicted only: no water level sensor here\
+ , so the chance comes from the NOAA gauge at Boston. Check the National 
+ Weather Service water level forecast for Boston before you go: https://w
+ ater.noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise app fo
+ r Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-SALM-20270512@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270512T032200
+DTEND;TZID=America/New_York:20270512T052200
+SUMMARY:Amplified tide near Salem Harbor (32% chance of flooding)
+DESCRIPTION:Predicted high tide 10.25 ft MLLW at 4:22 AM at NOAA tide sta
+ tion Salem Harbor (8442645). Predicted only: no water level sensor here\
+ , so the chance comes from the NOAA gauge at Boston. Check the National 
+ Weather Service water level forecast for Boston before you go: https://w
+ ater.noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise app fo
+ r Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-SALM-20270603@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270603T214900
+DTEND;TZID=America/New_York:20270603T234900
+SUMMARY:Amplified tide near Salem Harbor (36% chance of flooding)
+DESCRIPTION:Predicted high tide 10.29 ft MLLW at 10:49 PM at NOAA tide st
+ ation Salem Harbor (8442645). Predicted only: no water level sensor here
+ \, so the chance comes from the NOAA gauge at Boston. Check the National
+  Weather Service water level forecast for Boston before you go: https://
+ water.noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise app f
+ or Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-SALM-20270604@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270604T223700
+DTEND;TZID=America/New_York:20270605T003700
+SUMMARY:King tide near Salem Harbor (77% chance of flooding)
+DESCRIPTION:Predicted high tide 10.70 ft MLLW at 11:37 PM at NOAA tide st
+ ation Salem Harbor (8442645). Predicted only: no water level sensor here
+ \, so the chance comes from the NOAA gauge at Boston. Check the National
+  Weather Service water level forecast for Boston before you go: https://
+ water.noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise app f
+ or Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-SALM-20270606@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270605T232700
+DTEND;TZID=America/New_York:20270606T012700
+SUMMARY:King tide near Salem Harbor (93% chance of flooding)
+DESCRIPTION:Predicted high tide 11.00 ft MLLW at 12:27 AM at NOAA tide st
+ ation Salem Harbor (8442645). Predicted only: no water level sensor here
+ \, so the chance comes from the NOAA gauge at Boston. Check the National
+  Weather Service water level forecast for Boston before you go: https://
+ water.noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise app f
+ or Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-SALM-20270607@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270607T001900
+DTEND;TZID=America/New_York:20270607T021900
+SUMMARY:King tide near Salem Harbor (96% chance of flooding)
+DESCRIPTION:Predicted high tide 11.13 ft MLLW at 1:19 AM at NOAA tide sta
+ tion Salem Harbor (8442645). Predicted only: no water level sensor here\
+ , so the chance comes from the NOAA gauge at Boston. Check the National 
+ Weather Service water level forecast for Boston before you go: https://w
+ ater.noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise app fo
+ r Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-SALM-20270608@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270608T011300
+DTEND;TZID=America/New_York:20270608T031300
+SUMMARY:King tide near Salem Harbor (94% chance of flooding)
+DESCRIPTION:Predicted high tide 11.06 ft MLLW at 2:13 AM at NOAA tide sta
+ tion Salem Harbor (8442645). Predicted only: no water level sensor here\
+ , so the chance comes from the NOAA gauge at Boston. Check the National 
+ Weather Service water level forecast for Boston before you go: https://w
+ ater.noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise app fo
+ r Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-SALM-20270609@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270609T021000
+DTEND;TZID=America/New_York:20270609T041000
+SUMMARY:King tide near Salem Harbor (85% chance of flooding)
+DESCRIPTION:Predicted high tide 10.81 ft MLLW at 3:10 AM at NOAA tide sta
+ tion Salem Harbor (8442645). Predicted only: no water level sensor here\
+ , so the chance comes from the NOAA gauge at Boston. Check the National 
+ Weather Service water level forecast for Boston before you go: https://w
+ ater.noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise app fo
+ r Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-SALM-20270610@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270610T030900
+DTEND;TZID=America/New_York:20270610T050900
+SUMMARY:Amplified tide near Salem Harbor (46% chance of flooding)
+DESCRIPTION:Predicted high tide 10.40 ft MLLW at 4:09 AM at NOAA tide sta
+ tion Salem Harbor (8442645). Predicted only: no water level sensor here\
+ , so the chance comes from the NOAA gauge at Boston. Check the National 
+ Weather Service water level forecast for Boston before you go: https://w
+ ater.noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise app fo
+ r Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-SALM-20270702@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270702T212500
+DTEND;TZID=America/New_York:20270702T232500
+SUMMARY:King tide near Salem Harbor (62% chance of flooding)
+DESCRIPTION:Predicted high tide 10.54 ft MLLW at 10:25 PM at NOAA tide st
+ ation Salem Harbor (8442645). Predicted only: no water level sensor here
+ \, so the chance comes from the NOAA gauge at Boston. Check the National
+  Weather Service water level forecast for Boston before you go: https://
+ water.noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise app f
+ or Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-SALM-20270703@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270703T221900
+DTEND;TZID=America/New_York:20270704T001900
+SUMMARY:King tide near Salem Harbor (91% chance of flooding)
+DESCRIPTION:Predicted high tide 10.96 ft MLLW at 11:19 PM at NOAA tide st
+ ation Salem Harbor (8442645). Predicted only: no water level sensor here
+ \, so the chance comes from the NOAA gauge at Boston. Check the National
+  Weather Service water level forecast for Boston before you go: https://
+ water.noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise app f
+ or Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-SALM-20270705@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270704T231200
+DTEND;TZID=America/New_York:20270705T011200
+SUMMARY:King tide near Salem Harbor (97% chance of flooding)
+DESCRIPTION:Predicted high tide 11.26 ft MLLW at 12:12 AM at NOAA tide st
+ ation Salem Harbor (8442645). Predicted only: no water level sensor here
+ \, so the chance comes from the NOAA gauge at Boston. Check the National
+  Weather Service water level forecast for Boston before you go: https://
+ water.noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise app f
+ or Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-SALM-20270706@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270706T000500
+DTEND;TZID=America/New_York:20270706T020500
+SUMMARY:King tide near Salem Harbor (98% chance of flooding)
+DESCRIPTION:Predicted high tide 11.36 ft MLLW at 1:05 AM at NOAA tide sta
+ tion Salem Harbor (8442645). Predicted only: no water level sensor here\
+ , so the chance comes from the NOAA gauge at Boston. Check the National 
+ Weather Service water level forecast for Boston before you go: https://w
+ ater.noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise app fo
+ r Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-SALM-20270707@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270707T005900
+DTEND;TZID=America/New_York:20270707T025900
+SUMMARY:King tide near Salem Harbor (97% chance of flooding)
+DESCRIPTION:Predicted high tide 11.23 ft MLLW at 1:59 AM at NOAA tide sta
+ tion Salem Harbor (8442645). Predicted only: no water level sensor here\
+ , so the chance comes from the NOAA gauge at Boston. Check the National 
+ Weather Service water level forecast for Boston before you go: https://w
+ ater.noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise app fo
+ r Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-SALM-20270708@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270708T015500
+DTEND;TZID=America/New_York:20270708T035500
+SUMMARY:King tide near Salem Harbor (89% chance of flooding)
+DESCRIPTION:Predicted high tide 10.88 ft MLLW at 2:55 AM at NOAA tide sta
+ tion Salem Harbor (8442645). Predicted only: no water level sensor here\
+ , so the chance comes from the NOAA gauge at Boston. Check the National 
+ Weather Service water level forecast for Boston before you go: https://w
+ ater.noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise app fo
+ r Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-SALM-20270709@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270709T025200
+DTEND;TZID=America/New_York:20270709T045200
+SUMMARY:Amplified tide near Salem Harbor (43% chance of flooding)
+DESCRIPTION:Predicted high tide 10.37 ft MLLW at 3:52 AM at NOAA tide sta
+ tion Salem Harbor (8442645). Predicted only: no water level sensor here\
+ , so the chance comes from the NOAA gauge at Boston. Check the National 
+ Weather Service water level forecast for Boston before you go: https://w
+ ater.noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise app fo
+ r Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-SALM-20270731@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270731T210700
+DTEND;TZID=America/New_York:20270731T230700
+SUMMARY:King tide near Salem Harbor (72% chance of flooding)
+DESCRIPTION:Predicted high tide 10.63 ft MLLW at 10:07 PM at NOAA tide st
+ ation Salem Harbor (8442645). Predicted only: no water level sensor here
+ \, so the chance comes from the NOAA gauge at Boston. Check the National
+  Weather Service water level forecast for Boston before you go: https://
+ water.noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise app f
+ or Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-SALM-20270801@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270801T220400
+DTEND;TZID=America/New_York:20270802T000400
+SUMMARY:King tide near Salem Harbor (94% chance of flooding)
+DESCRIPTION:Predicted high tide 11.04 ft MLLW at 11:04 PM at NOAA tide st
+ ation Salem Harbor (8442645). Predicted only: no water level sensor here
+ \, so the chance comes from the NOAA gauge at Boston. Check the National
+  Weather Service water level forecast for Boston before you go: https://
+ water.noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise app f
+ or Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-SALM-20270802@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270802T225800
+DTEND;TZID=America/New_York:20270803T005800
+SUMMARY:King tide near Salem Harbor (97% chance of flooding)
+DESCRIPTION:Predicted high tide 11.29 ft MLLW at 11:58 PM at NOAA tide st
+ ation Salem Harbor (8442645). Predicted only: no water level sensor here
+ \, so the chance comes from the NOAA gauge at Boston. Check the National
+  Weather Service water level forecast for Boston before you go: https://
+ water.noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise app f
+ or Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-SALM-20270804@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270803T235100
+DTEND;TZID=America/New_York:20270804T015100
+SUMMARY:King tide near Salem Harbor (98% chance of flooding)
+DESCRIPTION:Predicted high tide 11.33 ft MLLW at 12:51 AM at NOAA tide st
+ ation Salem Harbor (8442645). Predicted only: no water level sensor here
+ \, so the chance comes from the NOAA gauge at Boston. Check the National
+  Weather Service water level forecast for Boston before you go: https://
+ water.noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise app f
+ or Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-SALM-20270805@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270805T004400
+DTEND;TZID=America/New_York:20270805T024400
+SUMMARY:King tide near Salem Harbor (96% chance of flooding)
+DESCRIPTION:Predicted high tide 11.12 ft MLLW at 1:44 AM at NOAA tide sta
+ tion Salem Harbor (8442645). Predicted only: no water level sensor here\
+ , so the chance comes from the NOAA gauge at Boston. Check the National 
+ Weather Service water level forecast for Boston before you go: https://w
+ ater.noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise app fo
+ r Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-SALM-20270806@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270806T140600
+DTEND;TZID=America/New_York:20270806T160600
+SUMMARY:King tide near Salem Harbor (76% chance of flooding)
+DESCRIPTION:Predicted high tide 10.59 ft MLLW at 3:06 PM at NOAA tide sta
+ tion Salem Harbor (8442645). Predicted only: no water level sensor here\
+ , so the chance comes from the NOAA gauge at Boston. Check the National 
+ Weather Service water level forecast for Boston before you go: https://w
+ ater.noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise app fo
+ r Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-SALM-20270807@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270807T145800
+DTEND;TZID=America/New_York:20270807T165800
+SUMMARY:Amplified tide near Salem Harbor (50% chance of flooding)
+DESCRIPTION:Predicted high tide 10.43 ft MLLW at 3:58 PM at NOAA tide sta
+ tion Salem Harbor (8442645). Predicted only: no water level sensor here\
+ , so the chance comes from the NOAA gauge at Boston. Check the National 
+ Weather Service water level forecast for Boston before you go: https://w
+ ater.noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise app fo
+ r Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-SALM-20270829@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270829T205300
+DTEND;TZID=America/New_York:20270829T225300
+SUMMARY:King tide near Salem Harbor (63% chance of flooding)
+DESCRIPTION:Predicted high tide 10.54 ft MLLW at 9:53 PM at NOAA tide sta
+ tion Salem Harbor (8442645). Predicted only: no water level sensor here\
+ , so the chance comes from the NOAA gauge at Boston. Check the National 
+ Weather Service water level forecast for Boston before you go: https://w
+ ater.noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise app fo
+ r Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-SALM-20270830@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270830T215000
+DTEND;TZID=America/New_York:20270830T235000
+SUMMARY:King tide near Salem Harbor (87% chance of flooding)
+DESCRIPTION:Predicted high tide 10.87 ft MLLW at 10:50 PM at NOAA tide st
+ ation Salem Harbor (8442645). Predicted only: no water level sensor here
+ \, so the chance comes from the NOAA gauge at Boston. Check the National
+  Weather Service water level forecast for Boston before you go: https://
+ water.noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise app f
+ or Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-SALM-20270831@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270831T224400
+DTEND;TZID=America/New_York:20270901T004400
+SUMMARY:King tide near Salem Harbor (93% chance of flooding)
+DESCRIPTION:Predicted high tide 11.03 ft MLLW at 11:44 PM at NOAA tide st
+ ation Salem Harbor (8442645). Predicted only: no water level sensor here
+ \, so the chance comes from the NOAA gauge at Boston. Check the National
+  Weather Service water level forecast for Boston before you go: https://
+ water.noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise app f
+ or Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-SALM-20270901@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270901T111300
+DTEND;TZID=America/New_York:20270901T131300
+SUMMARY:King tide near Salem Harbor (55% chance of flooding)
+DESCRIPTION:Predicted high tide 10.48 ft MLLW at 12:13 PM at NOAA tide st
+ ation Salem Harbor (8442645). Predicted only: no water level sensor here
+ \, so the chance comes from the NOAA gauge at Boston. Check the National
+  Weather Service water level forecast for Boston before you go: https://
+ water.noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise app f
+ or Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-SALM-20270902@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270901T233500
+DTEND;TZID=America/New_York:20270902T013500
+SUMMARY:King tide near Salem Harbor (92% chance of flooding)
+DESCRIPTION:Predicted high tide 10.97 ft MLLW at 12:35 AM at NOAA tide st
+ ation Salem Harbor (8442645). Predicted only: no water level sensor here
+ \, so the chance comes from the NOAA gauge at Boston. Check the National
+  Weather Service water level forecast for Boston before you go: https://
+ water.noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise app f
+ or Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-SALM-20270903@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270903T124900
+DTEND;TZID=America/New_York:20270903T144900
+SUMMARY:King tide near Salem Harbor (87% chance of flooding)
+DESCRIPTION:Predicted high tide 10.85 ft MLLW at 1:49 PM at NOAA tide sta
+ tion Salem Harbor (8442645). Predicted only: no water level sensor here\
+ , so the chance comes from the NOAA gauge at Boston. Check the National 
+ Weather Service water level forecast for Boston before you go: https://w
+ ater.noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise app fo
+ r Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-SALM-20270904@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270904T133700
+DTEND;TZID=America/New_York:20270904T153700
+SUMMARY:King tide near Salem Harbor (76% chance of flooding)
+DESCRIPTION:Predicted high tide 10.69 ft MLLW at 2:37 PM at NOAA tide sta
+ tion Salem Harbor (8442645). Predicted only: no water level sensor here\
+ , so the chance comes from the NOAA gauge at Boston. Check the National 
+ Weather Service water level forecast for Boston before you go: https://w
+ ater.noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise app fo
+ r Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-SALM-20270905@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270905T142700
+DTEND;TZID=America/New_York:20270905T162700
+SUMMARY:Amplified tide near Salem Harbor (39% chance of flooding)
+DESCRIPTION:Predicted high tide 10.33 ft MLLW at 3:27 PM at NOAA tide sta
+ tion Salem Harbor (8442645). Predicted only: no water level sensor here\
+ , so the chance comes from the NOAA gauge at Boston. Check the National 
+ Weather Service water level forecast for Boston before you go: https://w
+ ater.noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise app fo
+ r Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-SALM-20270927@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270927T204000
+DTEND;TZID=America/New_York:20270927T224000
+SUMMARY:Amplified tide near Salem Harbor (32% chance of flooding)
+DESCRIPTION:Predicted high tide 10.24 ft MLLW at 9:40 PM at NOAA tide sta
+ tion Salem Harbor (8442645). Predicted only: no water level sensor here\
+ , so the chance comes from the NOAA gauge at Boston. Check the National 
+ Weather Service water level forecast for Boston before you go: https://w
+ ater.noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise app fo
+ r Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-SALM-20270928@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270928T213700
+DTEND;TZID=America/New_York:20270928T233700
+SUMMARY:Amplified tide near Salem Harbor (50% chance of flooding)
+DESCRIPTION:Predicted high tide 10.43 ft MLLW at 10:37 PM at NOAA tide st
+ ation Salem Harbor (8442645). Predicted only: no water level sensor here
+ \, so the chance comes from the NOAA gauge at Boston. Check the National
+  Weather Service water level forecast for Boston before you go: https://
+ water.noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise app f
+ or Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-SALM-20270929@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270929T100300
+DTEND;TZID=America/New_York:20270929T120300
+SUMMARY:King tide near Salem Harbor (54% chance of flooding)
+DESCRIPTION:Predicted high tide 10.43 ft MLLW at 11:03 AM at NOAA tide st
+ ation Salem Harbor (8442645). Predicted only: no water level sensor here
+ \, so the chance comes from the NOAA gauge at Boston. Check the National
+  Weather Service water level forecast for Boston before you go: https://
+ water.noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise app f
+ or Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-SALM-20270930@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270930T105100
+DTEND;TZID=America/New_York:20270930T125100
+SUMMARY:King tide near Salem Harbor (84% chance of flooding)
+DESCRIPTION:Predicted high tide 10.79 ft MLLW at 11:51 AM at NOAA tide st
+ ation Salem Harbor (8442645). Predicted only: no water level sensor here
+ \, so the chance comes from the NOAA gauge at Boston. Check the National
+  Weather Service water level forecast for Boston before you go: https://
+ water.noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise app f
+ or Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-SALM-20271001@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271001T113700
+DTEND;TZID=America/New_York:20271001T133700
+SUMMARY:King tide near Salem Harbor (90% chance of flooding)
+DESCRIPTION:Predicted high tide 10.91 ft MLLW at 12:37 PM at NOAA tide st
+ ation Salem Harbor (8442645). Predicted only: no water level sensor here
+ \, so the chance comes from the NOAA gauge at Boston. Check the National
+  Weather Service water level forecast for Boston before you go: https://
+ water.noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise app f
+ or Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-SALM-20271002@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271002T122200
+DTEND;TZID=America/New_York:20271002T142200
+SUMMARY:King tide near Salem Harbor (85% chance of flooding)
+DESCRIPTION:Predicted high tide 10.80 ft MLLW at 1:22 PM at NOAA tide sta
+ tion Salem Harbor (8442645). Predicted only: no water level sensor here\
+ , so the chance comes from the NOAA gauge at Boston. Check the National 
+ Weather Service water level forecast for Boston before you go: https://w
+ ater.noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise app fo
+ r Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-SALM-20271003@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271003T130800
+DTEND;TZID=America/New_York:20271003T150800
+SUMMARY:King tide near Salem Harbor (57% chance of flooding)
+DESCRIPTION:Predicted high tide 10.49 ft MLLW at 2:08 PM at NOAA tide sta
+ tion Salem Harbor (8442645). Predicted only: no water level sensor here\
+ , so the chance comes from the NOAA gauge at Boston. Check the National 
+ Weather Service water level forecast for Boston before you go: https://w
+ ater.noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise app fo
+ r Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-SALM-20271027@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271027T085300
+DTEND;TZID=America/New_York:20271027T105300
+SUMMARY:Amplified tide near Salem Harbor (36% chance of flooding)
+DESCRIPTION:Predicted high tide 10.28 ft MLLW at 9:53 AM at NOAA tide sta
+ tion Salem Harbor (8442645). Predicted only: no water level sensor here\
+ , so the chance comes from the NOAA gauge at Boston. Check the National 
+ Weather Service water level forecast for Boston before you go: https://w
+ ater.noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise app fo
+ r Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-SALM-20271028@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271028T094300
+DTEND;TZID=America/New_York:20271028T114300
+SUMMARY:King tide near Salem Harbor (71% chance of flooding)
+DESCRIPTION:Predicted high tide 10.62 ft MLLW at 10:43 AM at NOAA tide st
+ ation Salem Harbor (8442645). Predicted only: no water level sensor here
+ \, so the chance comes from the NOAA gauge at Boston. Check the National
+  Weather Service water level forecast for Boston before you go: https://
+ water.noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise app f
+ or Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-SALM-20271029@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271029T103000
+DTEND;TZID=America/New_York:20271029T123000
+SUMMARY:King tide near Salem Harbor (82% chance of flooding)
+DESCRIPTION:Predicted high tide 10.77 ft MLLW at 11:30 AM at NOAA tide st
+ ation Salem Harbor (8442645). Predicted only: no water level sensor here
+ \, so the chance comes from the NOAA gauge at Boston. Check the National
+  Weather Service water level forecast for Boston before you go: https://
+ water.noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise app f
+ or Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-SALM-20271030@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271030T111400
+DTEND;TZID=America/New_York:20271030T131400
+SUMMARY:King tide near Salem Harbor (78% chance of flooding)
+DESCRIPTION:Predicted high tide 10.71 ft MLLW at 12:14 PM at NOAA tide st
+ ation Salem Harbor (8442645). Predicted only: no water level sensor here
+ \, so the chance comes from the NOAA gauge at Boston. Check the National
+  Weather Service water level forecast for Boston before you go: https://
+ water.noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise app f
+ or Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-SALM-20271031@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271031T115800
+DTEND;TZID=America/New_York:20271031T135800
+SUMMARY:King tide near Salem Harbor (56% chance of flooding)
+DESCRIPTION:Predicted high tide 10.49 ft MLLW at 12:58 PM at NOAA tide st
+ ation Salem Harbor (8442645). Predicted only: no water level sensor here
+ \, so the chance comes from the NOAA gauge at Boston. Check the National
+  Weather Service water level forecast for Boston before you go: https://
+ water.noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise app f
+ or Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-SALM-20271115@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271115T102300
+DTEND;TZID=America/New_York:20271115T122300
+SUMMARY:Amplified tide near Salem Harbor (33% chance of flooding)
+DESCRIPTION:Predicted high tide 10.26 ft MLLW at 11:23 AM at NOAA tide st
+ ation Salem Harbor (8442645). Predicted only: no water level sensor here
+ \, so the chance comes from the NOAA gauge at Boston. Check the National
+  Weather Service water level forecast for Boston before you go: https://
+ water.noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise app f
+ or Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-SALM-20271116@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271116T110800
+DTEND;TZID=America/New_York:20271116T130800
+SUMMARY:Amplified tide near Salem Harbor (52% chance of flooding)
+DESCRIPTION:Predicted high tide 10.45 ft MLLW at 12:08 PM at NOAA tide st
+ ation Salem Harbor (8442645). Predicted only: no water level sensor here
+ \, so the chance comes from the NOAA gauge at Boston. Check the National
+  Weather Service water level forecast for Boston before you go: https://
+ water.noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise app f
+ or Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-SALM-20271117@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271117T115600
+DTEND;TZID=America/New_York:20271117T135600
+SUMMARY:King tide near Salem Harbor (58% chance of flooding)
+DESCRIPTION:Predicted high tide 10.50 ft MLLW at 12:56 PM at NOAA tide st
+ ation Salem Harbor (8442645). Predicted only: no water level sensor here
+ \, so the chance comes from the NOAA gauge at Boston. Check the National
+  Weather Service water level forecast for Boston before you go: https://
+ water.noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise app f
+ or Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-SALM-20271118@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271118T125000
+DTEND;TZID=America/New_York:20271118T145000
+SUMMARY:Amplified tide near Salem Harbor (46% chance of flooding)
+DESCRIPTION:Predicted high tide 10.40 ft MLLW at 1:50 PM at NOAA tide sta
+ tion Salem Harbor (8442645). Predicted only: no water level sensor here\
+ , so the chance comes from the NOAA gauge at Boston. Check the National 
+ Weather Service water level forecast for Boston before you go: https://w
+ ater.noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise app fo
+ r Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-SALM-20271125@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271125T073200
+DTEND;TZID=America/New_York:20271125T093200
+SUMMARY:Amplified tide near Salem Harbor (43% chance of flooding)
+DESCRIPTION:Predicted high tide 10.37 ft MLLW at 8:32 AM at NOAA tide sta
+ tion Salem Harbor (8442645). Predicted only: no water level sensor here\
+ , so the chance comes from the NOAA gauge at Boston. Check the National 
+ Weather Service water level forecast for Boston before you go: https://w
+ ater.noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise app fo
+ r Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-SALM-20271126@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271126T082300
+DTEND;TZID=America/New_York:20271126T102300
+SUMMARY:King tide near Salem Harbor (55% chance of flooding)
+DESCRIPTION:Predicted high tide 10.47 ft MLLW at 9:23 AM at NOAA tide sta
+ tion Salem Harbor (8442645). Predicted only: no water level sensor here\
+ , so the chance comes from the NOAA gauge at Boston. Check the National 
+ Weather Service water level forecast for Boston before you go: https://w
+ ater.noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise app fo
+ r Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-SALM-20271127@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271127T091100
+DTEND;TZID=America/New_York:20271127T111100
+SUMMARY:Amplified tide near Salem Harbor (52% chance of flooding)
+DESCRIPTION:Predicted high tide 10.44 ft MLLW at 10:11 AM at NOAA tide st
+ ation Salem Harbor (8442645). Predicted only: no water level sensor here
+ \, so the chance comes from the NOAA gauge at Boston. Check the National
+  Weather Service water level forecast for Boston before you go: https://
+ water.noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise app f
+ or Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-SALM-20271128@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271128T095500
+DTEND;TZID=America/New_York:20271128T115500
+SUMMARY:Amplified tide near Salem Harbor (36% chance of flooding)
+DESCRIPTION:Predicted high tide 10.29 ft MLLW at 10:55 AM at NOAA tide st
+ ation Salem Harbor (8442645). Predicted only: no water level sensor here
+ \, so the chance comes from the NOAA gauge at Boston. Check the National
+  Weather Service water level forecast for Boston before you go: https://
+ water.noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise app f
+ or Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-SALM-20271213@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271213T091600
+DTEND;TZID=America/New_York:20271213T111600
+SUMMARY:Amplified tide near Salem Harbor (38% chance of flooding)
+DESCRIPTION:Predicted high tide 10.31 ft MLLW at 10:16 AM at NOAA tide st
+ ation Salem Harbor (8442645). Predicted only: no water level sensor here
+ \, so the chance comes from the NOAA gauge at Boston. Check the National
+  Weather Service water level forecast for Boston before you go: https://
+ water.noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise app f
+ or Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-SALM-20271214@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271214T100300
+DTEND;TZID=America/New_York:20271214T120300
+SUMMARY:King tide near Salem Harbor (74% chance of flooding)
+DESCRIPTION:Predicted high tide 10.67 ft MLLW at 11:03 AM at NOAA tide st
+ ation Salem Harbor (8442645). Predicted only: no water level sensor here
+ \, so the chance comes from the NOAA gauge at Boston. Check the National
+  Weather Service water level forecast for Boston before you go: https://
+ water.noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise app f
+ or Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-SALM-20271215@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271215T105200
+DTEND;TZID=America/New_York:20271215T125200
+SUMMARY:King tide near Salem Harbor (89% chance of flooding)
+DESCRIPTION:Predicted high tide 10.89 ft MLLW at 11:52 AM at NOAA tide st
+ ation Salem Harbor (8442645). Predicted only: no water level sensor here
+ \, so the chance comes from the NOAA gauge at Boston. Check the National
+  Weather Service water level forecast for Boston before you go: https://
+ water.noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise app f
+ or Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-SALM-20271216@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271216T114400
+DTEND;TZID=America/New_York:20271216T134400
+SUMMARY:King tide near Salem Harbor (91% chance of flooding)
+DESCRIPTION:Predicted high tide 10.94 ft MLLW at 12:44 PM at NOAA tide st
+ ation Salem Harbor (8442645). Predicted only: no water level sensor here
+ \, so the chance comes from the NOAA gauge at Boston. Check the National
+  Weather Service water level forecast for Boston before you go: https://
+ water.noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise app f
+ or Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-SALM-20271217@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271217T123800
+DTEND;TZID=America/New_York:20271217T143800
+SUMMARY:King tide near Salem Harbor (84% chance of flooding)
+DESCRIPTION:Predicted high tide 10.80 ft MLLW at 1:38 PM at NOAA tide sta
+ tion Salem Harbor (8442645). Predicted only: no water level sensor here\
+ , so the chance comes from the NOAA gauge at Boston. Check the National 
+ Weather Service water level forecast for Boston before you go: https://w
+ ater.noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise app fo
+ r Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-SALM-20271218@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271218T133500
+DTEND;TZID=America/New_York:20271218T153500
+SUMMARY:King tide near Salem Harbor (54% chance of flooding)
+DESCRIPTION:Predicted high tide 10.47 ft MLLW at 2:35 PM at NOAA tide sta
+ tion Salem Harbor (8442645). Predicted only: no water level sensor here\
+ , so the chance comes from the NOAA gauge at Boston. Check the National 
+ Weather Service water level forecast for Boston before you go: https://w
+ ater.noaa.gov/gauges/bhbm3 . Map flooding with the Sea Level Rise app fo
+ r Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

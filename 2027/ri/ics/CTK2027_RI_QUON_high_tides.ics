@@ -1,0 +1,686 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//VIMS CCRM//Rhode Island Tidal Flooding Calendar 2027//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:2027 high tides (RI) - Quonset Point (North Kingstown)
+X-WR-TIMEZONE:America/New_York
+REFRESH-INTERVAL;VALUE=DURATION:P7D
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:ctk2027-ri-QUON-20270122@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270122T062400
+DTEND;TZID=America/New_York:20270122T082400
+SUMMARY:Highest tides of the month near Quonset Point (North Kingstown) (
+ 14% chance of flooding)
+DESCRIPTION:Predicted high tide 4.81 ft MLLW at 7:24 AM at NOAA tide stat
+ ion Quonset Point (North Kingstown) (8454049). Predicted only: no water 
+ level sensor here\, so the chance comes from the NOAA gauge at Newport. 
+ Check the National Weather Service water level forecast for Newport befo
+ re you go: https://water.noaa.gov/gauges/nwpr1 . Map flooding with the S
+ ea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ri-QUON-20270123@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270123T071200
+DTEND;TZID=America/New_York:20270123T091200
+SUMMARY:Highest tides of the month near Quonset Point (North Kingstown) (
+ 14% chance of flooding)
+DESCRIPTION:Predicted high tide 4.83 ft MLLW at 8:12 AM at NOAA tide stat
+ ion Quonset Point (North Kingstown) (8454049). Predicted only: no water 
+ level sensor here\, so the chance comes from the NOAA gauge at Newport. 
+ Check the National Weather Service water level forecast for Newport befo
+ re you go: https://water.noaa.gov/gauges/nwpr1 . Map flooding with the S
+ ea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ri-QUON-20270124@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270124T080000
+DTEND;TZID=America/New_York:20270124T100000
+SUMMARY:Highest tides of the month near Quonset Point (North Kingstown) (
+ 9% chance of flooding)
+DESCRIPTION:Predicted high tide 4.68 ft MLLW at 9:00 AM at NOAA tide stat
+ ion Quonset Point (North Kingstown) (8454049). Predicted only: no water 
+ level sensor here\, so the chance comes from the NOAA gauge at Newport. 
+ Check the National Weather Service water level forecast for Newport befo
+ re you go: https://water.noaa.gov/gauges/nwpr1 . Map flooding with the S
+ ea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ri-QUON-20270220@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270220T060600
+DTEND;TZID=America/New_York:20270220T080600
+SUMMARY:Highest tides of the month near Quonset Point (North Kingstown) (
+ 8% chance of flooding)
+DESCRIPTION:Predicted high tide 4.61 ft MLLW at 7:06 AM at NOAA tide stat
+ ion Quonset Point (North Kingstown) (8454049). Predicted only: no water 
+ level sensor here\, so the chance comes from the NOAA gauge at Newport. 
+ Check the National Weather Service water level forecast for Newport befo
+ re you go: https://water.noaa.gov/gauges/nwpr1 . Map flooding with the S
+ ea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ri-QUON-20270221@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270221T065400
+DTEND;TZID=America/New_York:20270221T085400
+SUMMARY:Highest tides of the month near Quonset Point (North Kingstown) (
+ 8% chance of flooding)
+DESCRIPTION:Predicted high tide 4.61 ft MLLW at 7:54 AM at NOAA tide stat
+ ion Quonset Point (North Kingstown) (8454049). Predicted only: no water 
+ level sensor here\, so the chance comes from the NOAA gauge at Newport. 
+ Check the National Weather Service water level forecast for Newport befo
+ re you go: https://water.noaa.gov/gauges/nwpr1 . Map flooding with the S
+ ea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ri-QUON-20270222@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270222T200600
+DTEND;TZID=America/New_York:20270222T220600
+SUMMARY:Highest tides of the month near Quonset Point (North Kingstown) (
+ 8% chance of flooding)
+DESCRIPTION:Predicted high tide 4.62 ft MLLW at 9:06 PM at NOAA tide stat
+ ion Quonset Point (North Kingstown) (8454049). Predicted only: no water 
+ level sensor here\, so the chance comes from the NOAA gauge at Newport. 
+ Check the National Weather Service water level forecast for Newport befo
+ re you go: https://water.noaa.gov/gauges/nwpr1 . Map flooding with the S
+ ea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ri-QUON-20270321@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270321T191200
+DTEND;TZID=America/New_York:20270321T211200
+SUMMARY:Highest tides of the month near Quonset Point (North Kingstown) (
+ 9% chance of flooding)
+DESCRIPTION:Predicted high tide 4.66 ft MLLW at 8:12 PM at NOAA tide stat
+ ion Quonset Point (North Kingstown) (8454049). Predicted only: no water 
+ level sensor here\, so the chance comes from the NOAA gauge at Newport. 
+ Check the National Weather Service water level forecast for Newport befo
+ re you go: https://water.noaa.gov/gauges/nwpr1 . Map flooding with the S
+ ea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ri-QUON-20270322@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270322T195400
+DTEND;TZID=America/New_York:20270322T215400
+SUMMARY:Highest tides of the month near Quonset Point (North Kingstown) (
+ 12% chance of flooding)
+DESCRIPTION:Predicted high tide 4.74 ft MLLW at 8:54 PM at NOAA tide stat
+ ion Quonset Point (North Kingstown) (8454049). Predicted only: no water 
+ level sensor here\, so the chance comes from the NOAA gauge at Newport. 
+ Check the National Weather Service water level forecast for Newport befo
+ re you go: https://water.noaa.gov/gauges/nwpr1 . Map flooding with the S
+ ea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ri-QUON-20270323@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270323T204200
+DTEND;TZID=America/New_York:20270323T224200
+SUMMARY:Highest tides of the month near Quonset Point (North Kingstown) (
+ 8% chance of flooding)
+DESCRIPTION:Predicted high tide 4.65 ft MLLW at 9:42 PM at NOAA tide stat
+ ion Quonset Point (North Kingstown) (8454049). Predicted only: no water 
+ level sensor here\, so the chance comes from the NOAA gauge at Newport. 
+ Check the National Weather Service water level forecast for Newport befo
+ re you go: https://water.noaa.gov/gauges/nwpr1 . Map flooding with the S
+ ea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ri-QUON-20270419@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270419T184900
+DTEND;TZID=America/New_York:20270419T204900
+SUMMARY:Highest tides of the month near Quonset Point (North Kingstown) (
+ 9% chance of flooding)
+DESCRIPTION:Predicted high tide 4.68 ft MLLW at 7:49 PM at NOAA tide stat
+ ion Quonset Point (North Kingstown) (8454049). Predicted only: no water 
+ level sensor here\, so the chance comes from the NOAA gauge at Newport. 
+ Check the National Weather Service water level forecast for Newport befo
+ re you go: https://water.noaa.gov/gauges/nwpr1 . Map flooding with the S
+ ea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ri-QUON-20270420@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270420T193400
+DTEND;TZID=America/New_York:20270420T213400
+SUMMARY:Highest tides of the month near Quonset Point (North Kingstown) (
+ 10% chance of flooding)
+DESCRIPTION:Predicted high tide 4.69 ft MLLW at 8:34 PM at NOAA tide stat
+ ion Quonset Point (North Kingstown) (8454049). Predicted only: no water 
+ level sensor here\, so the chance comes from the NOAA gauge at Newport. 
+ Check the National Weather Service water level forecast for Newport befo
+ re you go: https://water.noaa.gov/gauges/nwpr1 . Map flooding with the S
+ ea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ri-QUON-20270421@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270421T201800
+DTEND;TZID=America/New_York:20270421T221800
+SUMMARY:Highest tides of the month near Quonset Point (North Kingstown) (
+ 7% chance of flooding)
+DESCRIPTION:Predicted high tide 4.56 ft MLLW at 9:18 PM at NOAA tide stat
+ ion Quonset Point (North Kingstown) (8454049). Predicted only: no water 
+ level sensor here\, so the chance comes from the NOAA gauge at Newport. 
+ Check the National Weather Service water level forecast for Newport befo
+ re you go: https://water.noaa.gov/gauges/nwpr1 . Map flooding with the S
+ ea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ri-QUON-20270506@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270506T194200
+DTEND;TZID=America/New_York:20270506T214200
+SUMMARY:Highest tides of the month near Quonset Point (North Kingstown) (
+ 8% chance of flooding)
+DESCRIPTION:Predicted high tide 4.64 ft MLLW at 8:42 PM at NOAA tide stat
+ ion Quonset Point (North Kingstown) (8454049). Predicted only: no water 
+ level sensor here\, so the chance comes from the NOAA gauge at Newport. 
+ Check the National Weather Service water level forecast for Newport befo
+ re you go: https://water.noaa.gov/gauges/nwpr1 . Map flooding with the S
+ ea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ri-QUON-20270507@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270507T203100
+DTEND;TZID=America/New_York:20270507T223100
+SUMMARY:Highest tides of the month near Quonset Point (North Kingstown) (
+ 9% chance of flooding)
+DESCRIPTION:Predicted high tide 4.66 ft MLLW at 9:31 PM at NOAA tide stat
+ ion Quonset Point (North Kingstown) (8454049). Predicted only: no water 
+ level sensor here\, so the chance comes from the NOAA gauge at Newport. 
+ Check the National Weather Service water level forecast for Newport befo
+ re you go: https://water.noaa.gov/gauges/nwpr1 . Map flooding with the S
+ ea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ri-QUON-20270508@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270508T212200
+DTEND;TZID=America/New_York:20270508T232200
+SUMMARY:Highest tides of the month near Quonset Point (North Kingstown) (
+ 7% chance of flooding)
+DESCRIPTION:Predicted high tide 4.58 ft MLLW at 10:22 PM at NOAA tide sta
+ tion Quonset Point (North Kingstown) (8454049). Predicted only: no water
+  level sensor here\, so the chance comes from the NOAA gauge at Newport.
+  Check the National Weather Service water level forecast for Newport bef
+ ore you go: https://water.noaa.gov/gauges/nwpr1 . Map flooding with the 
+ Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ri-QUON-20270604@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270604T192400
+DTEND;TZID=America/New_York:20270604T212400
+SUMMARY:Highest tides of the month near Quonset Point (North Kingstown) (
+ 18% chance of flooding)
+DESCRIPTION:Predicted high tide 4.88 ft MLLW at 8:24 PM at NOAA tide stat
+ ion Quonset Point (North Kingstown) (8454049). Predicted only: no water 
+ level sensor here\, so the chance comes from the NOAA gauge at Newport. 
+ Check the National Weather Service water level forecast for Newport befo
+ re you go: https://water.noaa.gov/gauges/nwpr1 . Map flooding with the S
+ ea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ri-QUON-20270605@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270605T201600
+DTEND;TZID=America/New_York:20270605T221600
+SUMMARY:Highest tides of the month near Quonset Point (North Kingstown) (
+ 22% chance of flooding)
+DESCRIPTION:Predicted high tide 4.94 ft MLLW at 9:16 PM at NOAA tide stat
+ ion Quonset Point (North Kingstown) (8454049). Predicted only: no water 
+ level sensor here\, so the chance comes from the NOAA gauge at Newport. 
+ Check the National Weather Service water level forecast for Newport befo
+ re you go: https://water.noaa.gov/gauges/nwpr1 . Map flooding with the S
+ ea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ri-QUON-20270606@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270606T210900
+DTEND;TZID=America/New_York:20270606T230900
+SUMMARY:Highest tides of the month near Quonset Point (North Kingstown) (
+ 18% chance of flooding)
+DESCRIPTION:Predicted high tide 4.88 ft MLLW at 10:09 PM at NOAA tide sta
+ tion Quonset Point (North Kingstown) (8454049). Predicted only: no water
+  level sensor here\, so the chance comes from the NOAA gauge at Newport.
+  Check the National Weather Service water level forecast for Newport bef
+ ore you go: https://water.noaa.gov/gauges/nwpr1 . Map flooding with the 
+ Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ri-QUON-20270703@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270703T190800
+DTEND;TZID=America/New_York:20270703T210800
+SUMMARY:Amplified tide near Quonset Point (North Kingstown) (30% chance o
+ f flooding)
+DESCRIPTION:Predicted high tide 5.05 ft MLLW at 8:08 PM at NOAA tide stat
+ ion Quonset Point (North Kingstown) (8454049). Predicted only: no water 
+ level sensor here\, so the chance comes from the NOAA gauge at Newport. 
+ Check the National Weather Service water level forecast for Newport befo
+ re you go: https://water.noaa.gov/gauges/nwpr1 . Map flooding with the S
+ ea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ri-QUON-20270704@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270704T200100
+DTEND;TZID=America/New_York:20270704T220100
+SUMMARY:Amplified tide near Quonset Point (North Kingstown) (38% chance o
+ f flooding)
+DESCRIPTION:Predicted high tide 5.15 ft MLLW at 9:01 PM at NOAA tide stat
+ ion Quonset Point (North Kingstown) (8454049). Predicted only: no water 
+ level sensor here\, so the chance comes from the NOAA gauge at Newport. 
+ Check the National Weather Service water level forecast for Newport befo
+ re you go: https://water.noaa.gov/gauges/nwpr1 . Map flooding with the S
+ ea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ri-QUON-20270705@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270705T205400
+DTEND;TZID=America/New_York:20270705T225400
+SUMMARY:Amplified tide near Quonset Point (North Kingstown) (35% chance o
+ f flooding)
+DESCRIPTION:Predicted high tide 5.11 ft MLLW at 9:54 PM at NOAA tide stat
+ ion Quonset Point (North Kingstown) (8454049). Predicted only: no water 
+ level sensor here\, so the chance comes from the NOAA gauge at Newport. 
+ Check the National Weather Service water level forecast for Newport befo
+ re you go: https://water.noaa.gov/gauges/nwpr1 . Map flooding with the S
+ ea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ri-QUON-20270801@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270801T185300
+DTEND;TZID=America/New_York:20270801T205300
+SUMMARY:Amplified tide near Quonset Point (North Kingstown) (35% chance o
+ f flooding)
+DESCRIPTION:Predicted high tide 5.11 ft MLLW at 7:53 PM at NOAA tide stat
+ ion Quonset Point (North Kingstown) (8454049). Predicted only: no water 
+ level sensor here\, so the chance comes from the NOAA gauge at Newport. 
+ Check the National Weather Service water level forecast for Newport befo
+ re you go: https://water.noaa.gov/gauges/nwpr1 . Map flooding with the S
+ ea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ri-QUON-20270802@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270802T194400
+DTEND;TZID=America/New_York:20270802T214400
+SUMMARY:King tide near Quonset Point (North Kingstown) (49% chance of flo
+ oding)
+DESCRIPTION:Predicted high tide 5.21 ft MLLW at 8:44 PM at NOAA tide stat
+ ion Quonset Point (North Kingstown) (8454049). Predicted only: no water 
+ level sensor here\, so the chance comes from the NOAA gauge at Newport. 
+ Check the National Weather Service water level forecast for Newport befo
+ re you go: https://water.noaa.gov/gauges/nwpr1 . Map flooding with the S
+ ea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ri-QUON-20270803@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270803T203500
+DTEND;TZID=America/New_York:20270803T223500
+SUMMARY:Amplified tide near Quonset Point (North Kingstown) (39% chance o
+ f flooding)
+DESCRIPTION:Predicted high tide 5.15 ft MLLW at 9:35 PM at NOAA tide stat
+ ion Quonset Point (North Kingstown) (8454049). Predicted only: no water 
+ level sensor here\, so the chance comes from the NOAA gauge at Newport. 
+ Check the National Weather Service water level forecast for Newport befo
+ re you go: https://water.noaa.gov/gauges/nwpr1 . Map flooding with the S
+ ea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ri-QUON-20270804@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270804T090400
+DTEND;TZID=America/New_York:20270804T110400
+SUMMARY:Amplified tide near Quonset Point (North Kingstown) (28% chance o
+ f flooding)
+DESCRIPTION:Predicted high tide 5.02 ft MLLW at 10:04 AM at NOAA tide sta
+ tion Quonset Point (North Kingstown) (8454049). Predicted only: no water
+  level sensor here\, so the chance comes from the NOAA gauge at Newport.
+  Check the National Weather Service water level forecast for Newport bef
+ ore you go: https://water.noaa.gov/gauges/nwpr1 . Map flooding with the 
+ Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ri-QUON-20270805@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270805T095600
+DTEND;TZID=America/New_York:20270805T115600
+SUMMARY:Amplified tide near Quonset Point (North Kingstown) (27% chance o
+ f flooding)
+DESCRIPTION:Predicted high tide 5.01 ft MLLW at 10:56 AM at NOAA tide sta
+ tion Quonset Point (North Kingstown) (8454049). Predicted only: no water
+  level sensor here\, so the chance comes from the NOAA gauge at Newport.
+  Check the National Weather Service water level forecast for Newport bef
+ ore you go: https://water.noaa.gov/gauges/nwpr1 . Map flooding with the 
+ Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ri-QUON-20270830@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270830T183500
+DTEND;TZID=America/New_York:20270830T203500
+SUMMARY:Amplified tide near Quonset Point (North Kingstown) (26% chance o
+ f flooding)
+DESCRIPTION:Predicted high tide 4.99 ft MLLW at 7:35 PM at NOAA tide stat
+ ion Quonset Point (North Kingstown) (8454049). Predicted only: no water 
+ level sensor here\, so the chance comes from the NOAA gauge at Newport. 
+ Check the National Weather Service water level forecast for Newport befo
+ re you go: https://water.noaa.gov/gauges/nwpr1 . Map flooding with the S
+ ea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ri-QUON-20270831@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270831T070200
+DTEND;TZID=America/New_York:20270831T090200
+SUMMARY:Amplified tide near Quonset Point (North Kingstown) (31% chance o
+ f flooding)
+DESCRIPTION:Predicted high tide 4.94 ft MLLW at 8:02 AM at NOAA tide stat
+ ion Quonset Point (North Kingstown) (8454049). Predicted only: no water 
+ level sensor here\, so the chance comes from the NOAA gauge at Newport. 
+ Check the National Weather Service water level forecast for Newport befo
+ re you go: https://water.noaa.gov/gauges/nwpr1 . Map flooding with the S
+ ea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ri-QUON-20270901@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270901T075200
+DTEND;TZID=America/New_York:20270901T095200
+SUMMARY:Amplified tide near Quonset Point (North Kingstown) (43% chance o
+ f flooding)
+DESCRIPTION:Predicted high tide 5.17 ft MLLW at 8:52 AM at NOAA tide stat
+ ion Quonset Point (North Kingstown) (8454049). Predicted only: no water 
+ level sensor here\, so the chance comes from the NOAA gauge at Newport. 
+ Check the National Weather Service water level forecast for Newport befo
+ re you go: https://water.noaa.gov/gauges/nwpr1 . Map flooding with the S
+ ea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ri-QUON-20270902@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270902T084100
+DTEND;TZID=America/New_York:20270902T104100
+SUMMARY:King tide near Quonset Point (North Kingstown) (51% chance of flo
+ oding)
+DESCRIPTION:Predicted high tide 5.23 ft MLLW at 9:41 AM at NOAA tide stat
+ ion Quonset Point (North Kingstown) (8454049). Predicted only: no water 
+ level sensor here\, so the chance comes from the NOAA gauge at Newport. 
+ Check the National Weather Service water level forecast for Newport befo
+ re you go: https://water.noaa.gov/gauges/nwpr1 . Map flooding with the S
+ ea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ri-QUON-20270903@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270903T093100
+DTEND;TZID=America/New_York:20270903T113100
+SUMMARY:Amplified tide near Quonset Point (North Kingstown) (36% chance o
+ f flooding)
+DESCRIPTION:Predicted high tide 5.12 ft MLLW at 10:31 AM at NOAA tide sta
+ tion Quonset Point (North Kingstown) (8454049). Predicted only: no water
+  level sensor here\, so the chance comes from the NOAA gauge at Newport.
+  Check the National Weather Service water level forecast for Newport bef
+ ore you go: https://water.noaa.gov/gauges/nwpr1 . Map flooding with the 
+ Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ri-QUON-20270929@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270929T064200
+DTEND;TZID=America/New_York:20270929T084200
+SUMMARY:Amplified tide near Quonset Point (North Kingstown) (31% chance o
+ f flooding)
+DESCRIPTION:Predicted high tide 5.07 ft MLLW at 7:42 AM at NOAA tide stat
+ ion Quonset Point (North Kingstown) (8454049). Predicted only: no water 
+ level sensor here\, so the chance comes from the NOAA gauge at Newport. 
+ Check the National Weather Service water level forecast for Newport befo
+ re you go: https://water.noaa.gov/gauges/nwpr1 . Map flooding with the S
+ ea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ri-QUON-20270930@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270930T073000
+DTEND;TZID=America/New_York:20270930T093000
+SUMMARY:King tide near Quonset Point (North Kingstown) (50% chance of flo
+ oding)
+DESCRIPTION:Predicted high tide 5.23 ft MLLW at 8:30 AM at NOAA tide stat
+ ion Quonset Point (North Kingstown) (8454049). Predicted only: no water 
+ level sensor here\, so the chance comes from the NOAA gauge at Newport. 
+ Check the National Weather Service water level forecast for Newport befo
+ re you go: https://water.noaa.gov/gauges/nwpr1 . Map flooding with the S
+ ea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ri-QUON-20271001@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271001T081800
+DTEND;TZID=America/New_York:20271001T101800
+SUMMARY:Amplified tide near Quonset Point (North Kingstown) (48% chance o
+ f flooding)
+DESCRIPTION:Predicted high tide 5.20 ft MLLW at 9:18 AM at NOAA tide stat
+ ion Quonset Point (North Kingstown) (8454049). Predicted only: no water 
+ level sensor here\, so the chance comes from the NOAA gauge at Newport. 
+ Check the National Weather Service water level forecast for Newport befo
+ re you go: https://water.noaa.gov/gauges/nwpr1 . Map flooding with the S
+ ea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ri-QUON-20271002@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271002T090500
+DTEND;TZID=America/New_York:20271002T110500
+SUMMARY:Amplified tide near Quonset Point (North Kingstown) (26% chance o
+ f flooding)
+DESCRIPTION:Predicted high tide 5.00 ft MLLW at 10:05 AM at NOAA tide sta
+ tion Quonset Point (North Kingstown) (8454049). Predicted only: no water
+  level sensor here\, so the chance comes from the NOAA gauge at Newport.
+  Check the National Weather Service water level forecast for Newport bef
+ ore you go: https://water.noaa.gov/gauges/nwpr1 . Map flooding with the 
+ Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ri-QUON-20271028@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271028T062300
+DTEND;TZID=America/New_York:20271028T082300
+SUMMARY:Amplified tide near Quonset Point (North Kingstown) (22% chance o
+ f flooding)
+DESCRIPTION:Predicted high tide 4.95 ft MLLW at 7:23 AM at NOAA tide stat
+ ion Quonset Point (North Kingstown) (8454049). Predicted only: no water 
+ level sensor here\, so the chance comes from the NOAA gauge at Newport. 
+ Check the National Weather Service water level forecast for Newport befo
+ re you go: https://water.noaa.gov/gauges/nwpr1 . Map flooding with the S
+ ea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ri-QUON-20271029@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271029T071000
+DTEND;TZID=America/New_York:20271029T091000
+SUMMARY:Amplified tide near Quonset Point (North Kingstown) (29% chance o
+ f flooding)
+DESCRIPTION:Predicted high tide 5.02 ft MLLW at 8:10 AM at NOAA tide stat
+ ion Quonset Point (North Kingstown) (8454049). Predicted only: no water 
+ level sensor here\, so the chance comes from the NOAA gauge at Newport. 
+ Check the National Weather Service water level forecast for Newport befo
+ re you go: https://water.noaa.gov/gauges/nwpr1 . Map flooding with the S
+ ea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ri-QUON-20271030@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271030T075600
+DTEND;TZID=America/New_York:20271030T095600
+SUMMARY:Highest tides of the month near Quonset Point (North Kingstown) (
+ 21% chance of flooding)
+DESCRIPTION:Predicted high tide 4.93 ft MLLW at 8:56 AM at NOAA tide stat
+ ion Quonset Point (North Kingstown) (8454049). Predicted only: no water 
+ level sensor here\, so the chance comes from the NOAA gauge at Newport. 
+ Check the National Weather Service water level forecast for Newport befo
+ re you go: https://water.noaa.gov/gauges/nwpr1 . Map flooding with the S
+ ea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ri-QUON-20271126@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271126T050500
+DTEND;TZID=America/New_York:20271126T070500
+SUMMARY:Highest tides of the month near Quonset Point (North Kingstown) (
+ 8% chance of flooding)
+DESCRIPTION:Predicted high tide 4.60 ft MLLW at 6:05 AM at NOAA tide stat
+ ion Quonset Point (North Kingstown) (8454049). Predicted only: no water 
+ level sensor here\, so the chance comes from the NOAA gauge at Newport. 
+ Check the National Weather Service water level forecast for Newport befo
+ re you go: https://water.noaa.gov/gauges/nwpr1 . Map flooding with the S
+ ea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ri-QUON-20271127@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271127T055200
+DTEND;TZID=America/New_York:20271127T075200
+SUMMARY:Highest tides of the month near Quonset Point (North Kingstown) (
+ 8% chance of flooding)
+DESCRIPTION:Predicted high tide 4.62 ft MLLW at 6:52 AM at NOAA tide stat
+ ion Quonset Point (North Kingstown) (8454049). Predicted only: no water 
+ level sensor here\, so the chance comes from the NOAA gauge at Newport. 
+ Check the National Weather Service water level forecast for Newport befo
+ re you go: https://water.noaa.gov/gauges/nwpr1 . Map flooding with the S
+ ea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ri-QUON-20271128@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271128T063700
+DTEND;TZID=America/New_York:20271128T083700
+SUMMARY:Highest tides of the month near Quonset Point (North Kingstown) (
+ 6% chance of flooding)
+DESCRIPTION:Predicted high tide 4.53 ft MLLW at 7:37 AM at NOAA tide stat
+ ion Quonset Point (North Kingstown) (8454049). Predicted only: no water 
+ level sensor here\, so the chance comes from the NOAA gauge at Newport. 
+ Check the National Weather Service water level forecast for Newport befo
+ re you go: https://water.noaa.gov/gauges/nwpr1 . Map flooding with the S
+ ea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ri-QUON-20271214@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271214T065000
+DTEND;TZID=America/New_York:20271214T085000
+SUMMARY:Highest tides of the month near Quonset Point (North Kingstown) (
+ 8% chance of flooding)
+DESCRIPTION:Predicted high tide 4.63 ft MLLW at 7:50 AM at NOAA tide stat
+ ion Quonset Point (North Kingstown) (8454049). Predicted only: no water 
+ level sensor here\, so the chance comes from the NOAA gauge at Newport. 
+ Check the National Weather Service water level forecast for Newport befo
+ re you go: https://water.noaa.gov/gauges/nwpr1 . Map flooding with the S
+ ea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ri-QUON-20271215@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271215T074100
+DTEND;TZID=America/New_York:20271215T094100
+SUMMARY:Highest tides of the month near Quonset Point (North Kingstown) (
+ 8% chance of flooding)
+DESCRIPTION:Predicted high tide 4.65 ft MLLW at 8:41 AM at NOAA tide stat
+ ion Quonset Point (North Kingstown) (8454049). Predicted only: no water 
+ level sensor here\, so the chance comes from the NOAA gauge at Newport. 
+ Check the National Weather Service water level forecast for Newport befo
+ re you go: https://water.noaa.gov/gauges/nwpr1 . Map flooding with the S
+ ea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ri-QUON-20271216@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271216T083300
+DTEND;TZID=America/New_York:20271216T103300
+SUMMARY:Highest tides of the month near Quonset Point (North Kingstown) (
+ 6% chance of flooding)
+DESCRIPTION:Predicted high tide 4.55 ft MLLW at 9:33 AM at NOAA tide stat
+ ion Quonset Point (North Kingstown) (8454049). Predicted only: no water 
+ level sensor here\, so the chance comes from the NOAA gauge at Newport. 
+ Check the National Weather Service water level forecast for Newport befo
+ re you go: https://water.noaa.gov/gauges/nwpr1 . Map flooding with the S
+ ea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

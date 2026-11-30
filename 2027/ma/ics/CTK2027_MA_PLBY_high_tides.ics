@@ -1,0 +1,617 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//VIMS CCRM//Massachusetts Tidal Flooding Calendar 2027//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:2027 high tides (MA) - Pleasant Bay (Orleans)
+X-WR-TIMEZONE:America/New_York
+REFRESH-INTERVAL;VALUE=DURATION:P7D
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:ctk2027-ma-PLBY-20270122@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270122T115700
+DTEND;TZID=America/New_York:20270122T135700
+SUMMARY:Amplified tide near Pleasant Bay (Orleans) (36% chance of flooding)
+DESCRIPTION:Predicted high tide 3.94 ft MLLW at 12:57 PM at NOAA tide sta
+ tion Pleasant Bay (Orleans) (8447291). Predicted only: no water level se
+ nsor here\, so the chance comes from the NOAA gauge at Nantucket. Check 
+ the National Weather Service water level forecast for Nantucket before y
+ ou go: https://water.noaa.gov/gauges/ntkm3 . Map flooding with the Sea L
+ evel Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-PLBY-20270123@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270123T125200
+DTEND;TZID=America/New_York:20270123T145200
+SUMMARY:Amplified tide near Pleasant Bay (Orleans) (42% chance of flooding)
+DESCRIPTION:Predicted high tide 3.98 ft MLLW at 1:52 PM at NOAA tide stat
+ ion Pleasant Bay (Orleans) (8447291). Predicted only: no water level sen
+ sor here\, so the chance comes from the NOAA gauge at Nantucket. Check t
+ he National Weather Service water level forecast for Nantucket before yo
+ u go: https://water.noaa.gov/gauges/ntkm3 . Map flooding with the Sea Le
+ vel Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-PLBY-20270124@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270124T134600
+DTEND;TZID=America/New_York:20270124T154600
+SUMMARY:Amplified tide near Pleasant Bay (Orleans) (35% chance of flooding)
+DESCRIPTION:Predicted high tide 3.93 ft MLLW at 2:46 PM at NOAA tide stat
+ ion Pleasant Bay (Orleans) (8447291). Predicted only: no water level sen
+ sor here\, so the chance comes from the NOAA gauge at Nantucket. Check t
+ he National Weather Service water level forecast for Nantucket before yo
+ u go: https://water.noaa.gov/gauges/ntkm3 . Map flooding with the Sea Le
+ vel Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-PLBY-20270220@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270220T114500
+DTEND;TZID=America/New_York:20270220T134500
+SUMMARY:Highest tides of the month near Pleasant Bay (Orleans) (23% chanc
+ e of flooding)
+DESCRIPTION:Predicted high tide 3.83 ft MLLW at 12:45 PM at NOAA tide sta
+ tion Pleasant Bay (Orleans) (8447291). Predicted only: no water level se
+ nsor here\, so the chance comes from the NOAA gauge at Nantucket. Check 
+ the National Weather Service water level forecast for Nantucket before y
+ ou go: https://water.noaa.gov/gauges/ntkm3 . Map flooding with the Sea L
+ evel Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-PLBY-20270221@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270221T123800
+DTEND;TZID=America/New_York:20270221T143800
+SUMMARY:Amplified tide near Pleasant Bay (Orleans) (25% chance of flooding)
+DESCRIPTION:Predicted high tide 3.86 ft MLLW at 1:38 PM at NOAA tide stat
+ ion Pleasant Bay (Orleans) (8447291). Predicted only: no water level sen
+ sor here\, so the chance comes from the NOAA gauge at Nantucket. Check t
+ he National Weather Service water level forecast for Nantucket before yo
+ u go: https://water.noaa.gov/gauges/ntkm3 . Map flooding with the Sea Le
+ vel Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-PLBY-20270222@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270222T133000
+DTEND;TZID=America/New_York:20270222T153000
+SUMMARY:Highest tides of the month near Pleasant Bay (Orleans) (23% chanc
+ e of flooding)
+DESCRIPTION:Predicted high tide 3.82 ft MLLW at 2:30 PM at NOAA tide stat
+ ion Pleasant Bay (Orleans) (8447291). Predicted only: no water level sen
+ sor here\, so the chance comes from the NOAA gauge at Nantucket. Check t
+ he National Weather Service water level forecast for Nantucket before yo
+ u go: https://water.noaa.gov/gauges/ntkm3 . Map flooding with the Sea Le
+ vel Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-PLBY-20270322@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270322T132300
+DTEND;TZID=America/New_York:20270322T152300
+SUMMARY:Highest tides of the month near Pleasant Bay (Orleans) (14% chanc
+ e of flooding)
+DESCRIPTION:Predicted high tide 3.69 ft MLLW at 2:23 PM at NOAA tide stat
+ ion Pleasant Bay (Orleans) (8447291). Predicted only: no water level sen
+ sor here\, so the chance comes from the NOAA gauge at Nantucket. Check t
+ he National Weather Service water level forecast for Nantucket before yo
+ u go: https://water.noaa.gov/gauges/ntkm3 . Map flooding with the Sea Le
+ vel Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-PLBY-20270323@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270323T141200
+DTEND;TZID=America/New_York:20270323T161200
+SUMMARY:Highest tides of the month near Pleasant Bay (Orleans) (16% chanc
+ e of flooding)
+DESCRIPTION:Predicted high tide 3.64 ft MLLW at 3:12 PM at NOAA tide stat
+ ion Pleasant Bay (Orleans) (8447291). Predicted only: no water level sen
+ sor here\, so the chance comes from the NOAA gauge at Nantucket. Check t
+ he National Weather Service water level forecast for Nantucket before yo
+ u go: https://water.noaa.gov/gauges/ntkm3 . Map flooding with the Sea Le
+ vel Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-PLBY-20270324@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270324T022900
+DTEND;TZID=America/New_York:20270324T042900
+SUMMARY:Highest tides of the month near Pleasant Bay (Orleans) (17% chanc
+ e of flooding)
+DESCRIPTION:Predicted high tide 3.74 ft MLLW at 3:29 AM at NOAA tide stat
+ ion Pleasant Bay (Orleans) (8447291). Predicted only: no water level sen
+ sor here\, so the chance comes from the NOAA gauge at Nantucket. Check t
+ he National Weather Service water level forecast for Nantucket before yo
+ u go: https://water.noaa.gov/gauges/ntkm3 . Map flooding with the Sea Le
+ vel Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-PLBY-20270420@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270420T003600
+DTEND;TZID=America/New_York:20270420T023600
+SUMMARY:Highest tides of the month near Pleasant Bay (Orleans) (14% chanc
+ e of flooding)
+DESCRIPTION:Predicted high tide 3.68 ft MLLW at 1:36 AM at NOAA tide stat
+ ion Pleasant Bay (Orleans) (8447291). Predicted only: no water level sen
+ sor here\, so the chance comes from the NOAA gauge at Nantucket. Check t
+ he National Weather Service water level forecast for Nantucket before yo
+ u go: https://water.noaa.gov/gauges/ntkm3 . Map flooding with the Sea Le
+ vel Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-PLBY-20270421@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270421T012000
+DTEND;TZID=America/New_York:20270421T032000
+SUMMARY:Highest tides of the month near Pleasant Bay (Orleans) (16% chanc
+ e of flooding)
+DESCRIPTION:Predicted high tide 3.72 ft MLLW at 2:20 AM at NOAA tide stat
+ ion Pleasant Bay (Orleans) (8447291). Predicted only: no water level sen
+ sor here\, so the chance comes from the NOAA gauge at Nantucket. Check t
+ he National Weather Service water level forecast for Nantucket before yo
+ u go: https://water.noaa.gov/gauges/ntkm3 . Map flooding with the Sea Le
+ vel Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-PLBY-20270422@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270422T020200
+DTEND;TZID=America/New_York:20270422T040200
+SUMMARY:Highest tides of the month near Pleasant Bay (Orleans) (15% chanc
+ e of flooding)
+DESCRIPTION:Predicted high tide 3.71 ft MLLW at 3:02 AM at NOAA tide stat
+ ion Pleasant Bay (Orleans) (8447291). Predicted only: no water level sen
+ sor here\, so the chance comes from the NOAA gauge at Nantucket. Check t
+ he National Weather Service water level forecast for Nantucket before yo
+ u go: https://water.noaa.gov/gauges/ntkm3 . Map flooding with the Sea Le
+ vel Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-PLBY-20270508@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270508T021400
+DTEND;TZID=America/New_York:20270508T041400
+SUMMARY:Highest tides of the month near Pleasant Bay (Orleans) (23% chanc
+ e of flooding)
+DESCRIPTION:Predicted high tide 3.83 ft MLLW at 3:14 AM at NOAA tide stat
+ ion Pleasant Bay (Orleans) (8447291). Predicted only: no water level sen
+ sor here\, so the chance comes from the NOAA gauge at Nantucket. Check t
+ he National Weather Service water level forecast for Nantucket before yo
+ u go: https://water.noaa.gov/gauges/ntkm3 . Map flooding with the Sea Le
+ vel Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-PLBY-20270509@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270509T030300
+DTEND;TZID=America/New_York:20270509T050300
+SUMMARY:Highest tides of the month near Pleasant Bay (Orleans) (24% chanc
+ e of flooding)
+DESCRIPTION:Predicted high tide 3.84 ft MLLW at 4:03 AM at NOAA tide stat
+ ion Pleasant Bay (Orleans) (8447291). Predicted only: no water level sen
+ sor here\, so the chance comes from the NOAA gauge at Nantucket. Check t
+ he National Weather Service water level forecast for Nantucket before yo
+ u go: https://water.noaa.gov/gauges/ntkm3 . Map flooding with the Sea Le
+ vel Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-PLBY-20270510@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270510T035400
+DTEND;TZID=America/New_York:20270510T055400
+SUMMARY:Highest tides of the month near Pleasant Bay (Orleans) (21% chanc
+ e of flooding)
+DESCRIPTION:Predicted high tide 3.80 ft MLLW at 4:54 AM at NOAA tide stat
+ ion Pleasant Bay (Orleans) (8447291). Predicted only: no water level sen
+ sor here\, so the chance comes from the NOAA gauge at Nantucket. Check t
+ he National Weather Service water level forecast for Nantucket before yo
+ u go: https://water.noaa.gov/gauges/ntkm3 . Map flooding with the Sea Le
+ vel Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-PLBY-20270605@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270605T010300
+DTEND;TZID=America/New_York:20270605T030300
+SUMMARY:Amplified tide near Pleasant Bay (Orleans) (28% chance of flooding)
+DESCRIPTION:Predicted high tide 3.89 ft MLLW at 2:03 AM at NOAA tide stat
+ ion Pleasant Bay (Orleans) (8447291). Predicted only: no water level sen
+ sor here\, so the chance comes from the NOAA gauge at Nantucket. Check t
+ he National Weather Service water level forecast for Nantucket before yo
+ u go: https://water.noaa.gov/gauges/ntkm3 . Map flooding with the Sea Le
+ vel Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-PLBY-20270606@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270606T015400
+DTEND;TZID=America/New_York:20270606T035400
+SUMMARY:Amplified tide near Pleasant Bay (Orleans) (38% chance of flooding)
+DESCRIPTION:Predicted high tide 3.95 ft MLLW at 2:54 AM at NOAA tide stat
+ ion Pleasant Bay (Orleans) (8447291). Predicted only: no water level sen
+ sor here\, so the chance comes from the NOAA gauge at Nantucket. Check t
+ he National Weather Service water level forecast for Nantucket before yo
+ u go: https://water.noaa.gov/gauges/ntkm3 . Map flooding with the Sea Le
+ vel Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-PLBY-20270607@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270607T024700
+DTEND;TZID=America/New_York:20270607T044700
+SUMMARY:Amplified tide near Pleasant Bay (Orleans) (39% chance of flooding)
+DESCRIPTION:Predicted high tide 3.96 ft MLLW at 3:47 AM at NOAA tide stat
+ ion Pleasant Bay (Orleans) (8447291). Predicted only: no water level sen
+ sor here\, so the chance comes from the NOAA gauge at Nantucket. Check t
+ he National Weather Service water level forecast for Nantucket before yo
+ u go: https://water.noaa.gov/gauges/ntkm3 . Map flooding with the Sea Le
+ vel Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-PLBY-20270608@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270608T034200
+DTEND;TZID=America/New_York:20270608T054200
+SUMMARY:Amplified tide near Pleasant Bay (Orleans) (32% chance of flooding)
+DESCRIPTION:Predicted high tide 3.91 ft MLLW at 4:42 AM at NOAA tide stat
+ ion Pleasant Bay (Orleans) (8447291). Predicted only: no water level sen
+ sor here\, so the chance comes from the NOAA gauge at Nantucket. Check t
+ he National Weather Service water level forecast for Nantucket before yo
+ u go: https://water.noaa.gov/gauges/ntkm3 . Map flooding with the Sea Le
+ vel Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-PLBY-20270704@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270704T004200
+DTEND;TZID=America/New_York:20270704T024200
+SUMMARY:Amplified tide near Pleasant Bay (Orleans) (37% chance of flooding)
+DESCRIPTION:Predicted high tide 3.95 ft MLLW at 1:42 AM at NOAA tide stat
+ ion Pleasant Bay (Orleans) (8447291). Predicted only: no water level sen
+ sor here\, so the chance comes from the NOAA gauge at Nantucket. Check t
+ he National Weather Service water level forecast for Nantucket before yo
+ u go: https://water.noaa.gov/gauges/ntkm3 . Map flooding with the Sea Le
+ vel Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-PLBY-20270705@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270705T013700
+DTEND;TZID=America/New_York:20270705T033700
+SUMMARY:Amplified tide near Pleasant Bay (Orleans) (50% chance of flooding)
+DESCRIPTION:Predicted high tide 4.02 ft MLLW at 2:37 AM at NOAA tide stat
+ ion Pleasant Bay (Orleans) (8447291). Predicted only: no water level sen
+ sor here\, so the chance comes from the NOAA gauge at Nantucket. Check t
+ he National Weather Service water level forecast for Nantucket before yo
+ u go: https://water.noaa.gov/gauges/ntkm3 . Map flooding with the Sea Le
+ vel Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-PLBY-20270706@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270706T023300
+DTEND;TZID=America/New_York:20270706T043300
+SUMMARY:Amplified tide near Pleasant Bay (Orleans) (51% chance of flooding)
+DESCRIPTION:Predicted high tide 4.03 ft MLLW at 3:33 AM at NOAA tide stat
+ ion Pleasant Bay (Orleans) (8447291). Predicted only: no water level sen
+ sor here\, so the chance comes from the NOAA gauge at Nantucket. Check t
+ he National Weather Service water level forecast for Nantucket before yo
+ u go: https://water.noaa.gov/gauges/ntkm3 . Map flooding with the Sea Le
+ vel Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-PLBY-20270707@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270707T032800
+DTEND;TZID=America/New_York:20270707T052800
+SUMMARY:Amplified tide near Pleasant Bay (Orleans) (40% chance of flooding)
+DESCRIPTION:Predicted high tide 3.97 ft MLLW at 4:28 AM at NOAA tide stat
+ ion Pleasant Bay (Orleans) (8447291). Predicted only: no water level sen
+ sor here\, so the chance comes from the NOAA gauge at Nantucket. Check t
+ he National Weather Service water level forecast for Nantucket before yo
+ u go: https://water.noaa.gov/gauges/ntkm3 . Map flooding with the Sea Le
+ vel Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-PLBY-20270802@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270802T002700
+DTEND;TZID=America/New_York:20270802T022700
+SUMMARY:Amplified tide near Pleasant Bay (Orleans) (37% chance of flooding)
+DESCRIPTION:Predicted high tide 3.94 ft MLLW at 1:27 AM at NOAA tide stat
+ ion Pleasant Bay (Orleans) (8447291). Predicted only: no water level sen
+ sor here\, so the chance comes from the NOAA gauge at Nantucket. Check t
+ he National Weather Service water level forecast for Nantucket before yo
+ u go: https://water.noaa.gov/gauges/ntkm3 . Map flooding with the Sea Le
+ vel Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-PLBY-20270803@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270803T012200
+DTEND;TZID=America/New_York:20270803T032200
+SUMMARY:Amplified tide near Pleasant Bay (Orleans) (49% chance of flooding)
+DESCRIPTION:Predicted high tide 4.01 ft MLLW at 2:22 AM at NOAA tide stat
+ ion Pleasant Bay (Orleans) (8447291). Predicted only: no water level sen
+ sor here\, so the chance comes from the NOAA gauge at Nantucket. Check t
+ he National Weather Service water level forecast for Nantucket before yo
+ u go: https://water.noaa.gov/gauges/ntkm3 . Map flooding with the Sea Le
+ vel Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-PLBY-20270804@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270804T021700
+DTEND;TZID=America/New_York:20270804T041700
+SUMMARY:Amplified tide near Pleasant Bay (Orleans) (49% chance of flooding)
+DESCRIPTION:Predicted high tide 4.01 ft MLLW at 3:17 AM at NOAA tide stat
+ ion Pleasant Bay (Orleans) (8447291). Predicted only: no water level sen
+ sor here\, so the chance comes from the NOAA gauge at Nantucket. Check t
+ he National Weather Service water level forecast for Nantucket before yo
+ u go: https://water.noaa.gov/gauges/ntkm3 . Map flooding with the Sea Le
+ vel Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-PLBY-20270805@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270805T031200
+DTEND;TZID=America/New_York:20270805T051200
+SUMMARY:Amplified tide near Pleasant Bay (Orleans) (36% chance of flooding)
+DESCRIPTION:Predicted high tide 3.94 ft MLLW at 4:12 AM at NOAA tide stat
+ ion Pleasant Bay (Orleans) (8447291). Predicted only: no water level sen
+ sor here\, so the chance comes from the NOAA gauge at Nantucket. Check t
+ he National Weather Service water level forecast for Nantucket before yo
+ u go: https://water.noaa.gov/gauges/ntkm3 . Map flooding with the Sea Le
+ vel Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-PLBY-20270831@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270831T001300
+DTEND;TZID=America/New_York:20270831T021300
+SUMMARY:Amplified tide near Pleasant Bay (Orleans) (27% chance of flooding)
+DESCRIPTION:Predicted high tide 3.88 ft MLLW at 1:13 AM at NOAA tide stat
+ ion Pleasant Bay (Orleans) (8447291). Predicted only: no water level sen
+ sor here\, so the chance comes from the NOAA gauge at Nantucket. Check t
+ he National Weather Service water level forecast for Nantucket before yo
+ u go: https://water.noaa.gov/gauges/ntkm3 . Map flooding with the Sea Le
+ vel Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-PLBY-20270901@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270901T010700
+DTEND;TZID=America/New_York:20270901T030700
+SUMMARY:Amplified tide near Pleasant Bay (Orleans) (35% chance of flooding)
+DESCRIPTION:Predicted high tide 3.93 ft MLLW at 2:07 AM at NOAA tide stat
+ ion Pleasant Bay (Orleans) (8447291). Predicted only: no water level sen
+ sor here\, so the chance comes from the NOAA gauge at Nantucket. Check t
+ he National Weather Service water level forecast for Nantucket before yo
+ u go: https://water.noaa.gov/gauges/ntkm3 . Map flooding with the Sea Le
+ vel Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-PLBY-20270902@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270902T142800
+DTEND;TZID=America/New_York:20270902T162800
+SUMMARY:Amplified tide near Pleasant Bay (Orleans) (32% chance of flooding)
+DESCRIPTION:Predicted high tide 3.84 ft MLLW at 3:28 PM at NOAA tide stat
+ ion Pleasant Bay (Orleans) (8447291). Predicted only: no water level sen
+ sor here\, so the chance comes from the NOAA gauge at Nantucket. Check t
+ he National Weather Service water level forecast for Nantucket before yo
+ u go: https://water.noaa.gov/gauges/ntkm3 . Map flooding with the Sea Le
+ vel Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-PLBY-20270903@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270903T151700
+DTEND;TZID=America/New_York:20270903T171700
+SUMMARY:Amplified tide near Pleasant Bay (Orleans) (25% chance of flooding)
+DESCRIPTION:Predicted high tide 3.85 ft MLLW at 4:17 PM at NOAA tide stat
+ ion Pleasant Bay (Orleans) (8447291). Predicted only: no water level sen
+ sor here\, so the chance comes from the NOAA gauge at Nantucket. Check t
+ he National Weather Service water level forecast for Nantucket before yo
+ u go: https://water.noaa.gov/gauges/ntkm3 . Map flooding with the Sea Le
+ vel Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-PLBY-20270930@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20270930T131400
+DTEND;TZID=America/New_York:20270930T151400
+SUMMARY:Amplified tide near Pleasant Bay (Orleans) (25% chance of flooding)
+DESCRIPTION:Predicted high tide 3.86 ft MLLW at 2:14 PM at NOAA tide stat
+ ion Pleasant Bay (Orleans) (8447291). Predicted only: no water level sen
+ sor here\, so the chance comes from the NOAA gauge at Nantucket. Check t
+ he National Weather Service water level forecast for Nantucket before yo
+ u go: https://water.noaa.gov/gauges/ntkm3 . Map flooding with the Sea Le
+ vel Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-PLBY-20271001@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271001T140100
+DTEND;TZID=America/New_York:20271001T160100
+SUMMARY:Amplified tide near Pleasant Bay (Orleans) (29% chance of flooding)
+DESCRIPTION:Predicted high tide 3.90 ft MLLW at 3:01 PM at NOAA tide stat
+ ion Pleasant Bay (Orleans) (8447291). Predicted only: no water level sen
+ sor here\, so the chance comes from the NOAA gauge at Nantucket. Check t
+ he National Weather Service water level forecast for Nantucket before yo
+ u go: https://water.noaa.gov/gauges/ntkm3 . Map flooding with the Sea Le
+ vel Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-PLBY-20271002@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271002T144800
+DTEND;TZID=America/New_York:20271002T164800
+SUMMARY:Amplified tide near Pleasant Bay (Orleans) (25% chance of flooding)
+DESCRIPTION:Predicted high tide 3.85 ft MLLW at 3:48 PM at NOAA tide stat
+ ion Pleasant Bay (Orleans) (8447291). Predicted only: no water level sen
+ sor here\, so the chance comes from the NOAA gauge at Nantucket. Check t
+ he National Weather Service water level forecast for Nantucket before yo
+ u go: https://water.noaa.gov/gauges/ntkm3 . Map flooding with the Sea Le
+ vel Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-PLBY-20271003@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271003T153500
+DTEND;TZID=America/New_York:20271003T173500
+SUMMARY:Highest tides of the month near Pleasant Bay (Orleans) (18% chanc
+ e of flooding)
+DESCRIPTION:Predicted high tide 3.75 ft MLLW at 4:35 PM at NOAA tide stat
+ ion Pleasant Bay (Orleans) (8447291). Predicted only: no water level sen
+ sor here\, so the chance comes from the NOAA gauge at Nantucket. Check t
+ he National Weather Service water level forecast for Nantucket before yo
+ u go: https://water.noaa.gov/gauges/ntkm3 . Map flooding with the Sea Le
+ vel Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-PLBY-20271115@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271115T125200
+DTEND;TZID=America/New_York:20271115T145200
+SUMMARY:Highest tides of the month near Pleasant Bay (Orleans) (16% chanc
+ e of flooding)
+DESCRIPTION:Predicted high tide 3.73 ft MLLW at 1:52 PM at NOAA tide stat
+ ion Pleasant Bay (Orleans) (8447291). Predicted only: no water level sen
+ sor here\, so the chance comes from the NOAA gauge at Nantucket. Check t
+ he National Weather Service water level forecast for Nantucket before yo
+ u go: https://water.noaa.gov/gauges/ntkm3 . Map flooding with the Sea Le
+ vel Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-PLBY-20271116@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271116T133800
+DTEND;TZID=America/New_York:20271116T153800
+SUMMARY:Highest tides of the month near Pleasant Bay (Orleans) (19% chanc
+ e of flooding)
+DESCRIPTION:Predicted high tide 3.76 ft MLLW at 2:38 PM at NOAA tide stat
+ ion Pleasant Bay (Orleans) (8447291). Predicted only: no water level sen
+ sor here\, so the chance comes from the NOAA gauge at Nantucket. Check t
+ he National Weather Service water level forecast for Nantucket before yo
+ u go: https://water.noaa.gov/gauges/ntkm3 . Map flooding with the Sea Le
+ vel Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-PLBY-20271117@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271117T142700
+DTEND;TZID=America/New_York:20271117T162700
+SUMMARY:Highest tides of the month near Pleasant Bay (Orleans) (17% chanc
+ e of flooding)
+DESCRIPTION:Predicted high tide 3.74 ft MLLW at 3:27 PM at NOAA tide stat
+ ion Pleasant Bay (Orleans) (8447291). Predicted only: no water level sen
+ sor here\, so the chance comes from the NOAA gauge at Nantucket. Check t
+ he National Weather Service water level forecast for Nantucket before yo
+ u go: https://water.noaa.gov/gauges/ntkm3 . Map flooding with the Sea Le
+ vel Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-PLBY-20271214@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271214T123000
+DTEND;TZID=America/New_York:20271214T143000
+SUMMARY:Highest tides of the month near Pleasant Bay (Orleans) (23% chanc
+ e of flooding)
+DESCRIPTION:Predicted high tide 3.82 ft MLLW at 1:30 PM at NOAA tide stat
+ ion Pleasant Bay (Orleans) (8447291). Predicted only: no water level sen
+ sor here\, so the chance comes from the NOAA gauge at Nantucket. Check t
+ he National Weather Service water level forecast for Nantucket before yo
+ u go: https://water.noaa.gov/gauges/ntkm3 . Map flooding with the Sea Le
+ vel Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-PLBY-20271215@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271215T132100
+DTEND;TZID=America/New_York:20271215T152100
+SUMMARY:Amplified tide near Pleasant Bay (Orleans) (25% chance of flooding)
+DESCRIPTION:Predicted high tide 3.86 ft MLLW at 2:21 PM at NOAA tide stat
+ ion Pleasant Bay (Orleans) (8447291). Predicted only: no water level sen
+ sor here\, so the chance comes from the NOAA gauge at Nantucket. Check t
+ he National Weather Service water level forecast for Nantucket before yo
+ u go: https://water.noaa.gov/gauges/ntkm3 . Map flooding with the Sea Le
+ vel Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ma-PLBY-20271216@vims.edu
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=America/New_York:20271216T141300
+DTEND;TZID=America/New_York:20271216T161300
+SUMMARY:Highest tides of the month near Pleasant Bay (Orleans) (25% chanc
+ e of flooding)
+DESCRIPTION:Predicted high tide 3.85 ft MLLW at 3:13 PM at NOAA tide stat
+ ion Pleasant Bay (Orleans) (8447291). Predicted only: no water level sen
+ sor here\, so the chance comes from the NOAA gauge at Nantucket. Check t
+ he National Weather Service water level forecast for Nantucket before yo
+ u go: https://water.noaa.gov/gauges/ntkm3 . Map flooding with the Sea Le
+ vel Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR
