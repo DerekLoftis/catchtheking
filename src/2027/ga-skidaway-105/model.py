@@ -18,8 +18,9 @@ def P(e,need):  # need = T - pred - off
     return 1-np.searchsorted(e,need,side='left')/len(e)
 
 # Georgia: flood level = Fort Pulaski NWS action level (9.2 ft MLLW) carried to each station (see ga_prep.py).
-import os as _os; sys.path.insert(0,_os.path.dirname(_os.path.abspath(__file__))); from variant import FP_LEVEL,FP_ACTION,AMP_DROP as _AD
-# Skidaway 10.5 variant: flood level = FP_LEVEL at Fort Pulaski, carried to each station with the same shift as the action level.
+import os as _os; sys.path.insert(0,_os.path.dirname(_os.path.abspath(__file__))); from variant import FP_LEVEL,FP_ACTION,AMP_DROP as _AD,IOHP_SHIFT as _IS
+assert abs(m['IOHP']['shift']-_IS)<0.01, ('update IOHP_SHIFT in variant.py', m['IOHP']['shift'])
+# Skidaway 10.5 variant: flood level = 10.5 ft at Isle of Hope = FP_LEVEL at Fort Pulaski, carried to each station with the same shift as the action level.
 LEVEL_OVERRIDE={}
 def level(st): return LEVEL_OVERRIDE.get(st,m[st]["cats"]["action"]-FP_ACTION+FP_LEVEL)
 r05=lambda x: float(np.round(np.round(x/0.05)*0.05,2))   # heights published to the nearest 0.05 ft, as in the Virginia calendar

@@ -38,13 +38,13 @@ def cell(i,st):
 def page(st):
     va=st=="VA"; s=None if va else next(x for x in D["stations"] if x["id"]==st)
     title="All six stations" if va else f'{s["name"]} <small>NOAA {s["nos"]} · {s["region"]}</small>'
-    thr="" if va else f' <b>At this station:</b> King tide = predicted high of {s["king_ft"]:.2f} ft MLLW or more · Amplified = {s["amp_ft"]:.2f} ft up to {s["king_ft"]:.2f} ft · flood level {s["action"]:.1f} ft'+(' (The Landings level)' if s["observed"] else ' here (goes with 10.5 ft at Fort Pulaski)')
-    h=(f'<section class="pg"><header><div><h1>2027 Skidaway Island 10.5 ft Tidal Flooding Calendar <small>The Landings nuisance flooding level</small></h1><h2>{title}</h2></div>'
+    thr="" if va else f' <b>At this station:</b> King tide = predicted high of {s["king_ft"]:.2f} ft MLLW or more · Amplified = {s["amp_ft"]:.2f} ft up to {s["king_ft"]:.2f} ft · flood level {s["action"]:.1f} ft'+(' (The Landings level)' if s["observed"] else ' here (goes with 9.4 ft at Fort Pulaski)')
+    h=(f'<section class="pg"><header><div><h1>2027 Skidaway Island 10.5 ft Tidal Flooding Calendar <small>The Landings nuisance flooding level, Isle of Hope 10.5 ft</small></h1><h2>{title}</h2></div>'
        f'<div class="brand"><img class="k" src="{A["king"]}"><img class="v" src="{A["vims"]}"></div></header>'
        '<div class="intro"><p><b>Catch the King</b> is a king tide flood mapping event that invites community volunteers to use Wetlands Watch\'s "Sea Level Rise" mobile app to collect inundation data in their neighborhoods. Tide Captains with The Landings Association have brought it to Skidaway Island, Georgia. '
        'This calendar shows when the highest tides of 2027 are most likely to put water over low ground, to plan flood mapping all year.</p>'
        '<p><b>Five local tide stations, one reference gauge.</b> The Skidaway stations are NOAA prediction stations with no sensor; Fort Pulaski is the nearest NOAA gauge with measured water levels and NWS flood levels. '
-       '<b>King tide</b> = about a 50% or better chance the day\'s high water reaches 10.5 ft MLLW at Fort Pulaski (MHHW + 3 ft, The Landings\' nuisance flooding level; also the NWS major flood level) or the matching height at each station; <b>Amplified</b> = up to 0.45 ft below King. No 2027 tide reaches these heights on its own, so no days are shaded; the best day\'s chance is 2 to 4%. Chances add how far water has run above NOAA predictions at Fort Pulaski (2024–2026) and its weather spread (2019–2026).'
+       '<b>King tide</b> = about a 50% or better chance the day\'s high water reaches The Landings\' nuisance flooding level, 10.5 ft MLLW on the Isle of Hope tide table (9.4 ft at Fort Pulaski), or the matching height at each station; <b>Amplified</b> = up to 0.30 ft below King. Chances add how far water has run above NOAA predictions at Fort Pulaski (2024–2026) and its weather spread (2019–2026).'
        f'{thr}</p></div><div class="yr">')
     for mo in range(1,13):
         h+=f'<div class="mo"><h3>{calendar.month_name[mo]}</h3><div class="g">'+"".join(f'<div class="w">{x}</div>' for x in "SMTWTFS")

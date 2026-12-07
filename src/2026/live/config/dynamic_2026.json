@@ -342,11 +342,11 @@
   "nws_name": "Cape Fear River at Wilmington (IN MLLW)"
  },
  "FTPU": {
-  "king_ft": 9.75,
-  "amp_ft": 9.3,
-  "flood_level_ft": 10.5,
+  "king_ft": 8.65,
+  "amp_ft": 8.35,
+  "flood_level_ft": 9.389,
   "nws_action_ft": 9.2,
-  "level_source": "The Landings nuisance flooding level (MHHW + 3 ft)",
+  "level_source": "The Landings nuisance flooding level (10.5 ft at Isle of Hope)",
   "offset_ft": 0.672,
   "nws": {
    "major": 10.5,
@@ -362,6 +362,7 @@
   "static_king_ft": 8.45,
   "static_amp_ft": 8.2,
   "static_flood_level_ft": 9.2,
-  "amp_drop_ft": 0.45
+  "amp_drop_ft": 0.3,
+  "iohp_level_ft": 10.5
  }
 }

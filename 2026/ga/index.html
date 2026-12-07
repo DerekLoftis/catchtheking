@@ -4,11 +4,11 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>2026 Skidaway Island Tidal Flooding Calendar</title>
-<meta name="description" content="The 2026 Skidaway Island, Georgia tidal flooding calendar, original (NWS action level) and The Landings 10.5 ft versions, graded every day at the Fort Pulaski NOAA tide gauge.">
+<meta name="description" content="The 2026 Skidaway Island, Georgia tidal flooding calendar, original (NWS action level) and The Landings 10.5 ft (Isle of Hope) versions, graded every day at the Fort Pulaski NOAA tide gauge.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700&family=Source+Sans+3:wght@400;600;700&display=swap">
 <style>
-/* Live scorecard, Skidaway Island (GA): two 2026 calendars graded at Fort Pulaski, the original (NWS action 9.2 ft) and The Landings' 10.5 ft version. Built from web_template.html. */
+/* Live scorecard, Skidaway Island (GA): two 2026 calendars graded at Fort Pulaski, the original (NWS action 9.2 ft) and The Landings' 10.5 ft version (Isle of Hope tide table, 9.4 ft at Fort Pulaski). Built from web_template.html. */
 :root{
   --bg:#f3f6f8; --paper:#fff; --ink:#14263a; --muted:#5b6b7c; --line:#d5dee6; --chip:#e8eef4; --navy:#3b608d;
   --king:#2f5a86; --king-ink:#fff; --amp:#c4d6e6; --amp-ink:#0f3550;
@@ -134,7 +134,7 @@ footer img{max-width:100%;height:auto;background:#fff;border-radius:4px;padding:
 <header>
   <div>
     <h1>2026 Skidaway Island <span>Tidal Flooding</span> Calendar</h1>
-    <p class="sub">Every day of 2026 so far, graded against what the water actually did at Fort Pulaski, the NOAA tide gauge nearest Skidaway Island, Georgia. Compare the original calendar (NWS action level, 9.2 ft) with The Landings' 10.5 ft nuisance flooding level.</p>
+    <p class="sub">Every day of 2026 so far, graded against what the water actually did at Fort Pulaski, the NOAA tide gauge nearest Skidaway Island, Georgia. Compare the original calendar (NWS action level, 9.2 ft) with The Landings' nuisance flooding level, 10.5 ft on the Isle of Hope tide table (9.4 ft at Fort Pulaski).</p>
     <p class="crumbs"><a href="../../">All Calendars</a> | <a href="../../2027/ga/" id="next">2027 Skidaway Island Calendar</a> | <a href="../CTK2026_live_scores.csv">Scores (CSV)</a> | <a href="../CTK2026_live_grading_by_day.csv">Every Graded Day (CSV)</a></p>
   </div>
   <img src="../../assets/CTK2027_king_cutout.png" alt="Catch the King">
@@ -155,7 +155,7 @@ footer img{max-width:100%;height:auto;background:#fff;border-radius:4px;padding:
   <button class="tog" id="tPred" aria-pressed="false"><i style="background:var(--pred)"></i>Predicted Tide</button>
   <label for="ySel">Score Against <select id="ySel">
     <option value="fm">9.2 ft, NWS Action Level</option>
-    <option value="L">10.5 ft, The Landings' Nuisance Flooding Level</option>
+    <option value="L">9.4 ft, The Landings' Level (10.5 ft at Isle of Hope)</option>
   </select></label>
 </div>
 <div class="main">
@@ -215,7 +215,7 @@ function chance(g,i){const c=CH&&CH.gauges[g], r=R(g,i); if(!c||r[F.pred_max]==n
   const f=(k+(q[k+1]>q[k]?(need-q[k])/(q[k+1]-q[k]):0))/100; return Math.round(100*(1-f))}
 const graded=(ds)=>ds<=D.graded_through;
 function lvl(){const g=D.gauges[0]; return st.ver=="static"?g.static_flood_level_ft:g.flood_level}
-function lvlName(){return st.ver=="static"?"the NWS action level (9.2 ft MLLW)":"The Landings' nuisance flooding level (10.5 ft MLLW)"}
+function lvlName(){return st.ver=="static"?"the NWS action level (9.2 ft MLLW)":"The Landings' nuisance flooding level (9.4 ft at Fort Pulaski, 10.5 ft at Isle of Hope)"}
 function t12(hm){if(!hm)return"—";let[h,m]=hm.split(":").map(Number);const ap=h>=12?"pm":"am";h=h%12||12;return h+":"+String(m).padStart(2,"0")+" "+ap}
 async function curves(g){if(!CUR[g]){const r=await fetch("data/curves_"+g+".json",{cache:"no-cache"}); CUR[g]=await r.json()} return CUR[g]}
 function monthRange(c,mo){let a=1e9,b=-1e9; const i0=days.findIndex(d=>d.getUTCMonth()==mo), n=days.filter(d=>d.getUTCMonth()==mo).length;
@@ -263,8 +263,8 @@ async function render(){
   legend(); detail(c); drawMap(); score(); pool();
 }
 function legend(){
-  const kl=st.ver=="static"?"King tide (about a 50% chance of reaching 9.2 ft)":"King tide (about a 50% chance of reaching 10.5 ft)";
-  const al=st.ver=="static"?"Amplified (up to 0.25 ft below King)":"Amplified (up to 0.45 ft below King)";
+  const kl=st.ver=="static"?"King tide (about a 50% chance of reaching 9.2 ft)":"King tide (about a 50% chance of reaching 9.4 ft, 10.5 ft at Isle of Hope)";
+  const al=st.ver=="static"?"Amplified (up to 0.25 ft below King)":"Amplified (up to 0.30 ft below King)";
   const b=(c,dash)=>'<i class="sw" style="box-shadow:inset 0 0 0 3px '+c+'"></i>';
   document.getElementById("legend").innerHTML=
    '<span><i class="sw" style="background:var(--king)"></i>'+kl+'</span><span><i class="sw" style="background:var(--amp)"></i>'+al+'</span>'+
@@ -280,7 +280,7 @@ function dayCurve(c,i,g){
   const W=320,H=130,L=30,Rr=6,T=10,B=18; const vals=[];
   for(let k=0;k<48;k++){if(c.pred[i*48+k]!=null)vals.push(c.pred[i*48+k]/100); if(c.obs[i*48+k]!=null)vals.push(c.obs[i*48+k]/100)}
   const r=R(g.id,i); if(r[F.obs_max]!=null)vals.push(r[F.obs_max]);
-  const lines=[[g.high_water,"NWS action "+g.high_water.toFixed(1),"var(--hit)"],[g.flood_level,"The Landings "+g.flood_level.toFixed(1),"var(--tide)"]];
+  const lines=[[g.high_water,"NWS action "+g.high_water.toFixed(1),"var(--hit)"],[g.flood_level,"The Landings "+g.flood_level.toFixed(2),"var(--tide)"]];
   if(!vals.length)return"";
   let a=Math.min(...vals)-0.2,b=Math.max(...vals,g.flood_level)+0.3;
   const x=k=>L+k/47*(W-L-Rr), y=v=>T+(b-v)/(b-a)*(H-T-B);
@@ -309,7 +309,7 @@ function detail(c){
    '<dt>Predicted high</dt><dd>'+(r[F.pred_max]!=null?r[F.pred_max].toFixed(2)+' ft at '+t12(r[F.pred_t]):'—')+'</dd>'+
    '<dt>Observed high</dt><dd>'+(r[F.obs_max]!=null?r[F.obs_max].toFixed(2)+' ft at '+t12(r[F.obs_t])+' <span class="note">('+(r[F.q]=="v"?"NOAA verified":"preliminary")+')</span>':'—')+'</dd>'+
    (chance(g.id,i)!=null?'<dt>Chance of '+lvl().toFixed(1)+' ft</dt><dd>'+chance(g.id,i)+'% (from the predicted tide)</dd>':'')+
-   '<dt>High water at</dt><dd>'+(st.yard=="L"?g.flood_level.toFixed(1)+' ft (The Landings)':g.high_water.toFixed(1)+' ft (NWS action)')+'</dd>';
+   '<dt>High water at</dt><dd>'+(st.yard=="L"?g.flood_level.toFixed(2)+' ft (The Landings, 10.5 at Isle of Hope)':g.high_water.toFixed(1)+' ft (NWS action)')+'</dd>';
   if(k) h+='<dt>Strongest wind</dt><dd>'+(r[F.wind_mph]!=null?r[F.wind_mph].toFixed(0)+' mph sustained':'—')+'</dd>'+
    '<dt>Wind effect</dt><dd>'+(r[F.wind_effect_ft]!=null?(r[F.wind_effect_ft]>=0?'+':'')+r[F.wind_effect_ft].toFixed(2)+' ft'+(r[F.wind_from]!=null?' (from '+r[F.wind_from]+'°)':''):'—')+'</dd>'+
    '<dt>Rain, 2 days</dt><dd>'+(r[F.rain48_in]!=null?r[F.rain48_in].toFixed(2)+' in':'—')+'</dd>'+
@@ -324,7 +324,7 @@ function score(){
   const rows=[["Hits","hits"],["Misses","misses"],["tide only","miss_tide",1],["wind","miss_wind",1],["rain","miss_rain",1],["weak Gulf Stream","miss_gulfstream",1],["Commissions","commissions"],["excused (offshore wind)","commissions_excused",1],["Shaded days","shaded"],["High water days","high_water_days"]];
   const sc=[["CSI","CSI_old"],["CSI, weather-adjusted","CSI_weather"],["CSI, + Gulf Stream","CSI_weather_GS"],["King days with high water","king_reached_pct","%"],["Amplified days with high water","amplified_reached_pct","%"],["Unshaded days with high water","unshaded_reached_pct","%"]];
   const bt=(a,b,hi)=>a==null||b==null||a==b?["",""]:((a>b)==hi?[' class="better"',""]:["",' class="better"']);
-  let h='<h2>'+g.name+' So Far</h2><p class="note" style="margin:4px 0 0">Graded against '+(y=="L"?"10.5 ft":"9.2 ft")+' | '+s.days+' days, Jan 1 to '+new Date(D.graded_through+"T12:00Z").toLocaleDateString("en-US",{month:"short",day:"numeric",timeZone:"UTC"})+'</p><div class="tablewrap"><table><thead><tr><th></th><th>Original</th><th>10.5 ft</th></tr></thead><tbody>';
+  let h='<h2>'+g.name+' So Far</h2><p class="note" style="margin:4px 0 0">Graded against '+(y=="L"?"9.4 ft (The Landings)":"9.2 ft")+' | '+s.days+' days, Jan 1 to '+new Date(D.graded_through+"T12:00Z").toLocaleDateString("en-US",{month:"short",day:"numeric",timeZone:"UTC"})+'</p><div class="tablewrap"><table><thead><tr><th></th><th>Original</th><th>10.5 ft</th></tr></thead><tbody>';
   for(const [lab,k] of sc){const hi=k!="unshaded_reached_pct"; const [x,z]=bt(s[k],d[k],hi); h+='<tr><td>'+lab+'</td><td'+x+'>'+pct(s[k])+'</td><td'+z+'>'+pct(d[k])+'</td></tr>'}
   for(const [lab,k,sub] of rows) h+='<tr'+(sub?' class="sub2"':'')+'><td>'+lab+'</td><td>'+s[k]+'</td><td>'+d[k]+'</td></tr>';
   h+='</tbody></table></div>';
@@ -336,7 +336,7 @@ function pool(){
   const cell=s=>'<td>'+f(s.CSI_old)+'</td><td>'+f(s.CSI_weather_GS)+'</td><td>'+s.shaded+'</td><td>'+s.high_water_days+'</td><td>'+s.hits+'</td><td>'+s.misses+'</td><td>'+s.commissions+(s.commissions_excused?' (+'+s.commissions_excused+')':'')+'</td>';
   let h='<thead><tr><th>Calendar</th><th>Graded against</th><th>CSI</th><th>Weather + GS</th><th>Shaded days</th><th>Days water reached it</th><th>Hits</th><th>Misses</th><th>Commissions (excused)</th></tr></thead><tbody>';
   for(const [vk,vn] of [["static","Original (King "+g.static_king_ft.toFixed(2)+", Amplified "+g.static_amp_ft.toFixed(2)+" ft)"],["dynamic","10.5 ft version (King "+g.king.toFixed(2)+", Amplified "+g.amp.toFixed(2)+" ft)"]])
-    for(const [yk,yn] of [["fm","9.2 ft, NWS action"],["L","10.5 ft, The Landings"]]){
+    for(const [yk,yn] of [["fm","9.2 ft, NWS action"],["L","9.4 ft, The Landings (10.5 at Isle of Hope)"]]){
       const own=(vk=="static"&&yk=="fm")||(vk=="dynamic"&&yk=="L");
       h+='<tr'+(own?' style="font-weight:700"':'')+'><td>'+vn+'</td><td>'+yn+(own?' (its own level)':'')+'</td>'+cell(S[vk+"_"+yk])+'</tr>'}
   t.innerHTML=h+'</tbody>';
@@ -381,9 +381,9 @@ async function init(){
   const up=new Date(D.updated_utc.replace("Z",":00Z"));
   document.getElementById("status").innerHTML='<span>Graded through <b>'+new Date(D.graded_through+"T12:00Z").toLocaleDateString("en-US",{month:"long",day:"numeric",year:"numeric",timeZone:"UTC"})+'</b></span><span>Last update '+up.toLocaleString("en-US",{timeZone:"America/New_York",month:"short",day:"numeric",hour:"numeric",minute:"2-digit"})+' ET</span><span>Updates daily at 12:30 pm ET</span>';
   if(TODAY>"2026-12-31") document.getElementById("banner").innerHTML='<p class="banner">2026 is over: these are the final scores. <a href="'+document.getElementById("next").getAttribute("href")+'">Open the 2027 calendar</a>.</p>';
-  document.getElementById("howHigh").innerHTML="High water means Fort Pulaski's observed daily peak (6-minute NOAA data, ft MLLW) reached the level in <b>Score Against</b>: the NWS action level, 9.2 ft, or The Landings' nuisance flooding level, 10.5 ft (MHHW 7.50 ft + 3 ft, which is also the NWS major flood level at Fort Pulaski). Switching calendars switches to that calendar's own level; you can then switch it to grade either calendar by the other's level.";
+  document.getElementById("howHigh").innerHTML="High water means Fort Pulaski's observed daily peak (6-minute NOAA data, ft MLLW) reached the level in <b>Score Against</b>: the NWS action level, 9.2 ft, or The Landings' nuisance flooding level, 10.5 ft on the Isle of Hope (Skidaway River) tide table, which is 9.39 ft at Fort Pulaski. Switching calendars switches to that calendar's own level; you can then switch it to grade either calendar by the other's level.";
   document.getElementById("howCal").innerHTML="<b>Original</b>: the 2027 Skidaway Island calendar rules applied to 2026, as they would have been set at the end of 2025: King when the predicted high at Fort Pulaski plus its recent sea level offset (+0.67 ft, 2023 to 2025) has about a 50% chance of reaching the NWS action level, 9.2 ft (King "+D.gauges[0].static_king_ft.toFixed(2)+" ft predicted or higher), and Amplified up to 0.25 ft below that ("+D.gauges[0].static_amp_ft.toFixed(2)+" ft), the same rule as the Georgia Coast calendar. "+
-   "<b>10.5 ft version</b>: the same rules keyed to The Landings' 10.5 ft level (King "+D.gauges[0].king.toFixed(2)+" ft, Amplified "+D.gauges[0].amp.toFixed(2)+" ft, the 0.25 ft step scaled up in proportion to the higher level). No 2026 predicted tide comes near those heights (the year's highest at Fort Pulaski is 8.90 ft), so it shades no days.";
+   "<b>10.5 ft version</b>: the same rules keyed to The Landings' level, 10.5 ft at Isle of Hope = 9.39 ft at Fort Pulaski (King "+D.gauges[0].king.toFixed(2)+" ft, Amplified "+D.gauges[0].amp.toFixed(2)+" ft, the 0.25 ft step scaled up in proportion to the higher level). It shades fewer, higher tides.";
   render();
 }
 init().catch(e=>{document.getElementById("year").innerHTML='<div class="loading">Could not load the calendar data ('+e.message+').</div>'});

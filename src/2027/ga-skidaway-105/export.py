@@ -43,7 +43,7 @@ def ev(k,r):
     s_=st-pd.Timedelta("1h"); e_=st+pd.Timedelta("1h")
     title=f"{lab} near {m[k]['short']} ({int(round(r.p_action*100))}% chance of flooding)"
     desc=(f"Predicted high tide {ht:.2f} ft MLLW at {st:%-I:%M %p} at NOAA tide station {m[k]['short']} ({m[k]['nos']}). "
-          f"Water at Fort Pulaski has been running about {r.offset:.2f} ft above predictions. Flood level used {r.action:.1f} ft MLLW here (The Landings nuisance flooding level, 10.5 ft at Fort Pulaski = MHHW + 3 ft). "
+          f"Water at Fort Pulaski has been running about {r.offset:.2f} ft above predictions. Flood level used {r.action:.1f} ft MLLW here (The Landings nuisance flooding level: 10.5 ft at Isle of Hope = 9.4 ft at Fort Pulaski). "
           f"Check the National Weather Service water level forecast for Fort Pulaski before you go: https://water.noaa.gov/gauges/fpkg1 . "
           f"Map flooding with the Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/")
     return lab,title,desc,s_,e_

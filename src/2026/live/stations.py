@@ -42,7 +42,8 @@ HIGH_WATER = {"SWPT": 3.83, "BISH": 3.04, "CBBT": 3.98, "DAHL": 3.03, "KIPT": 3.
               "WADC": 4.17, "WMPT": 2.49, "YRCG": 3.63, "SLIM": 2.52, "BFT": 4.45, "DUCK": 4.62, "ORIN": 2.0, "HATT": 1.41,
               "WRBB": 5.5, "WILM": 5.58,
               # GA: not frequency-matched. The Skidaway page grades its original calendar against the NWS action level at
-              # Fort Pulaski (9.2 ft) in these "fm" columns, and its 10.5 ft version against 10.5 ft in the "L" columns.
+              # Fort Pulaski (9.2 ft) in these "fm" columns, and its 10.5 ft version (10.5 ft at Isle of Hope = 9.39 ft at Fort Pulaski)
+              # against that level in the "L" columns.
               "FTPU": 9.2}
 
 # Weather rules (same as calendar_rescoring_weather/code/score.py)

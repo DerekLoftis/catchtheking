@@ -15,9 +15,9 @@ PAGES = {
                SUB="Every day of 2026 so far, graded against what the water actually did at the six NOAA tide gauges in North Carolina, with wind, rain and the Gulf Stream taken into account.",
                STATIC_LABEL="Original 2026 Calendar", NEXT="2027 North Carolina Calendar", NEXT_HREF="../../2027/nc/"),
     "ga": dict(TITLE="2026 Skidaway Island Tidal Flooding Calendar",
-               DESC="The 2026 Skidaway Island, Georgia tidal flooding calendar, original (NWS action level) and The Landings 10.5 ft versions, graded every day at the Fort Pulaski NOAA tide gauge.",
+               DESC="The 2026 Skidaway Island, Georgia tidal flooding calendar, original (NWS action level) and The Landings 10.5 ft (Isle of Hope) versions, graded every day at the Fort Pulaski NOAA tide gauge.",
                H1="2026 Skidaway Island <span>Tidal Flooding</span> Calendar",
-               SUB="Every day of 2026 so far, graded against what the water actually did at Fort Pulaski, the NOAA tide gauge nearest Skidaway Island, Georgia. Compare the original calendar (NWS action level, 9.2 ft) with The Landings' 10.5 ft nuisance flooding level.",
+               SUB="Every day of 2026 so far, graded against what the water actually did at Fort Pulaski, the NOAA tide gauge nearest Skidaway Island, Georgia. Compare the original calendar (NWS action level, 9.2 ft) with The Landings' nuisance flooding level, 10.5 ft on the Isle of Hope tide table (9.4 ft at Fort Pulaski).",
                STATIC_LABEL="Original Calendar (9.2 ft NWS Action)", DYNAMIC_LABEL="The Landings' 10.5 ft Calendar",
                NEXT="2027 Skidaway Island Calendar", NEXT_HREF="../../2027/ga/", TEMPLATE="web_template_ga.html"),
 }
