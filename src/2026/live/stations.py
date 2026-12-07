@@ -22,22 +22,29 @@ GAUGES = {
     "HATT": ("8654467", "USCG Hatteras", "nc", ["HSE"], ["ORIN"]),
     "WRBB": ("8658163", "Wrightsville Beach", "nc", ["ILM"], ["WILM"]),
     "WILM": ("8658120", "Wilmington", "nc", ["ILM"], ["ASOS:ILM", "WRBB"]),
+    # Georgia: the 2026 Skidaway Island page is graded at Fort Pulaski, the only NOAA water level gauge near Skidaway.
+    "FTPU": ("8670870", "Fort Pulaski", "ga", ["SAV"], ["ASOS:SAV"]),
 }
 ASOS_NET = {"NGU": "VA", "ORF": "VA", "NHK": "MD", "CGE": "MD", "TGI": "VA", "NTU": "VA", "NYG": "VA", "EZF": "VA", "2W6": "MD",
             "LFI": "VA", "NUI": "MD", "CPK": "VA", "MFV": "VA", "WAL": "VA", "DCA": "VA", "W75": "VA", "XSA": "VA", "FYJ": "VA",
-            "PHF": "VA", "FAF": "VA", "MRH": "NC", "NKT": "NC", "FFA": "NC", "MQI": "NC", "HSE": "NC", "ILM": "NC"}
+            "PHF": "VA", "FAF": "VA", "SAV": "GA", "MRH": "NC", "NKT": "NC", "FFA": "NC", "MQI": "NC", "HSE": "NC", "ILM": "NC"}
 REGION = {"SWPT": "Hampton Roads", "MNPT": "Hampton Roads", "CBBT": "Hampton Roads", "YRCG": "Middle Peninsula",
           "WMPT": "Middle Peninsula", "LEWI": "Northern Neck & Potomac", "DAHL": "Northern Neck & Potomac",
           "WADC": "Northern Neck & Potomac", "KIPT": "Eastern Shore", "WACH": "Eastern Shore", "BISH": "Eastern Shore",
           "SLIM": "Western Shore MD", "BFT": "Southern Outer Banks & Crystal Coast", "DUCK": "Northern Outer Banks",
-          "ORIN": "Northern Outer Banks", "HATT": "Hatteras Island", "WRBB": "Cape Fear", "WILM": "Cape Fear"}
+          "ORIN": "Northern Outer Banks", "HATT": "Hatteras Island", "WRBB": "Cape Fear", "WILM": "Cape Fear",
+          "FTPU": "Skidaway Island & Savannah"}
 
 # High water (ft MLLW) used in every earlier grading: the gauge's observed daily max is at or above this on the same
 # share of days as the design gauge's prediction reaches the static calendar's trigger (VA: Sewells >= 3.0 ft, 19.86%
 # of days 2019-2026; NC: Beaufort >= 3.8 ft, 26.64% of days 2017-2026). Frozen at the 2026-11-29 rescoring values.
 HIGH_WATER = {"SWPT": 3.83, "BISH": 3.04, "CBBT": 3.98, "DAHL": 3.03, "KIPT": 3.91, "LEWI": 2.65, "MNPT": 4.24, "WACH": 5.61,
               "WADC": 4.17, "WMPT": 2.49, "YRCG": 3.63, "SLIM": 2.52, "BFT": 4.45, "DUCK": 4.62, "ORIN": 2.0, "HATT": 1.41,
-              "WRBB": 5.5, "WILM": 5.58}
+              "WRBB": 5.5, "WILM": 5.58,
+              # GA: not frequency-matched. The Skidaway page grades its original calendar against the NWS action level at
+              # Fort Pulaski (9.2 ft) in these "fm" columns, and its 10.5 ft version (10.5 ft at Isle of Hope = 9.39 ft at Fort Pulaski)
+              # against that level in the "L" columns.
+              "FTPU": 9.2}
 
 # Weather rules (same as calendar_rescoring_weather/code/score.py)
 WIND_KT = 15 / 1.15078      # 15 mph sustained (highest 3-h mean in the 24 h up to the peak)
@@ -76,6 +83,10 @@ STATIC_2026 = {
 
 
 def static_tiers(state):
+    if state == "ga":   # computed, not transcribed: config/ga_static_2026.json (setup/ga_2026.py)
+        import json, pathlib
+        g = json.loads((pathlib.Path(__file__).resolve().parent / "config" / "ga_static_2026.json").read_text())
+        return dict(g["tiers"])
     t = {}
     for k, v in (("A", 1), ("K", 2)):
         for d in _days(2026, STATIC_2026[state][k]):
@@ -83,4 +94,4 @@ def static_tiers(state):
     return t
 
 
-CTK_DAYS = {"va": ["2026-10-09", "2026-10-10", "2026-10-11"], "nc": []}
+CTK_DAYS = {"va": ["2026-10-09", "2026-10-10", "2026-10-11"], "nc": [], "ga": []}

@@ -44,7 +44,7 @@ def page(st):
        '<div class="intro"><p><b>Catch the King</b> is a king tide flood mapping event that invites community volunteers to use Wetlands Watch\'s "Sea Level Rise" mobile app to collect inundation data in their neighborhoods. Tide Captains with The Landings Association have brought it to Skidaway Island, Georgia. '
        'This calendar shows when the highest tides of 2027 are most likely to put water over low ground, to plan flood mapping all year.</p>'
        '<p><b>Five local tide stations, one reference gauge.</b> The Skidaway stations are NOAA prediction stations with no sensor; Fort Pulaski is the nearest NOAA gauge with measured water levels and NWS flood levels. '
-       '<b>King tide</b> = about a 50% or better chance the day\'s high water reaches the NWS action level at Fort Pulaski (9.2 ft MLLW) or the matching height at each station; <b>Amplified</b> = about 1 in 3. Chances add how far water has run above NOAA predictions at Fort Pulaski (2024–2026) and its weather spread (2019–2026).'
+       '<b>King tide</b> = about a 50% or better chance the day\'s high water reaches the NWS action level at Fort Pulaski (9.2 ft MLLW) or the matching height at each station; <b>Amplified</b> = up to 0.25 ft below King, about 1 in 3. Chances add how far water has run above NOAA predictions at Fort Pulaski (2024–2026) and its weather spread (2019–2026).'
        f'{thr}</p></div><div class="yr">')
     for mo in range(1,13):
         h+=f'<div class="mo"><h3>{calendar.month_name[mo]}</h3><div class="g">'+"".join(f'<div class="w">{x}</div>' for x in "SMTWTFS")

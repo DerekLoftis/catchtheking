@@ -4,12 +4,14 @@ exec(open(os.path.join(os.path.dirname(__file__),'model.py')).read())
 # King: expected peak (pred + offset) reaches action level on a median-weather day -> P(action) >= 50%
 # Amplified: reaches action level with upper-quartile weather -> P(action) >= 25%
 AQ=float(os.environ.get("AQ","0.667"))
+AMP_RULE=os.environ.get("AMP","drop")   # 'drop' = King - 0.25 ft, same as the Georgia Coast and SC calendars (2026-12-07); 'q' = old 1-in-3 rule
+AMP_DROP=0.25
 def thr(st,y,excl=None):
     pool=d[(d.st==st)&(d.y>=2019)&d.e.notna()]
     if excl: pool=pool[pool.y!=excl]
     A=level(st); off=offset(st,y)
     return dict(st=st,y=y,nws_action=m[st]["cats"]["action"],action=A,offset=off,e50=pool.e.quantile(.5),e75=pool.e.quantile(AQ),
-                king=A-off-pool.e.quantile(.5),amp=A-off-pool.e.quantile(AQ))
+                king=A-off-pool.e.quantile(.5),amp=(A-off-pool.e.quantile(.5)-AMP_DROP) if AMP_RULE=="drop" else (A-off-pool.e.quantile(AQ)))
 rows=[]
 for st in m:
     for y in range(2019,2028):

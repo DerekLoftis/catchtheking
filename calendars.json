@@ -29,6 +29,13 @@
       "xlsx": "GA_Tidal_Flooding_Calendar_2027_data.xlsx"
     },
     {
+      "year": "2027", "state": "ga-skidaway-105", "name": "Skidaway Island, 10.5 ft Level",
+      "title": "Skidaway Island 10.5 ft Tidal Flooding Calendar 2027",
+      "blurb": "The Skidaway Island calendar keyed to The Landings Association's nuisance flooding level, 10.5 ft on the Isle of Hope tide table (9.4 ft at Fort Pulaski), instead of the NWS action level.",
+      "pdf": "Skidaway_10.5ft_Tidal_Flooding_Calendar_2027_print.pdf",
+      "xlsx": "Skidaway_10.5ft_Tidal_Flooding_Calendar_2027_data.xlsx"
+    },
+    {
       "year": "2027", "state": "ga-coast", "name": "Georgia Coast",
       "title": "Georgia Coast Tidal Flooding Calendar 2027",
       "blurb": "The whole Georgia coast from Tybee and Savannah to Brunswick and St. Marys: 3 NOAA gauges plus 7 NOAA tide prediction stations (marked predicted only).",
@@ -144,6 +151,14 @@
       "live": true,
       "scores": "CTK2026_live_scores.csv",
       "blurb": "The 2026 North Carolina King Tides calendar and a dynamic per-gauge version, each graded every day at the six NOAA gauges in North Carolina."
+    },
+    {
+      "year": "2026",
+      "state": "ga",
+      "name": "Skidaway Island 2026",
+      "live": true,
+      "scores": "CTK2026_live_scores.csv",
+      "blurb": "The Skidaway Island calendar applied to 2026 with the NWS action level (9.2 ft) and with The Landings' level (10.5 ft at Isle of Hope, 9.4 ft at Fort Pulaski), each graded every day at the Fort Pulaski NOAA gauge."
     },
     {
       "year": "2026",
