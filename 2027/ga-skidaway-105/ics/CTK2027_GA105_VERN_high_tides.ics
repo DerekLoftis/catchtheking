@@ -1,0 +1,567 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//VIMS CCRM//CTK Skidaway Island 10.5 ft Tidal Flooding Calendar 
+ 2027//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:2027 high tides (Skidaway 10.5 ft) - Vernon View
+X-WR-TIMEZONE:America/New_York
+REFRESH-INTERVAL;VALUE=DURATION:P7D
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:ctk2027-ga105-VERN-20270122@vims.edu
+DTSTAMP:20261207T000000Z
+DTSTART;TZID=America/New_York:20270122T071900
+DTEND;TZID=America/New_York:20270122T091900
+SUMMARY:Highest tides of the month near Vernon View (0% chance of flooding)
+DESCRIPTION:Predicted high tide 8.97 ft MLLW at 8:19 AM at NOAA tide stat
+ ion Vernon View (8671642). Water at Fort Pulaski has been running about 
+ 0.60 ft above predictions. Flood level used 11.3 ft MLLW here (The Landi
+ ngs nuisance flooding level\, 10.5 ft at Fort Pulaski = MHHW + 3 ft). Ch
+ eck the National Weather Service water level forecast for Fort Pulaski b
+ efore you go: https://water.noaa.gov/gauges/fpkg1 . Map flooding with th
+ e Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ga105-VERN-20270123@vims.edu
+DTSTAMP:20261207T000000Z
+DTSTART;TZID=America/New_York:20270123T081100
+DTEND;TZID=America/New_York:20270123T101100
+SUMMARY:Highest tides of the month near Vernon View (0% chance of flooding)
+DESCRIPTION:Predicted high tide 9.01 ft MLLW at 9:11 AM at NOAA tide stat
+ ion Vernon View (8671642). Water at Fort Pulaski has been running about 
+ 0.60 ft above predictions. Flood level used 11.3 ft MLLW here (The Landi
+ ngs nuisance flooding level\, 10.5 ft at Fort Pulaski = MHHW + 3 ft). Ch
+ eck the National Weather Service water level forecast for Fort Pulaski b
+ efore you go: https://water.noaa.gov/gauges/fpkg1 . Map flooding with th
+ e Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ga105-VERN-20270124@vims.edu
+DTSTAMP:20261207T000000Z
+DTSTART;TZID=America/New_York:20270124T090100
+DTEND;TZID=America/New_York:20270124T110100
+SUMMARY:Highest tides of the month near Vernon View (0% chance of flooding)
+DESCRIPTION:Predicted high tide 8.81 ft MLLW at 10:01 AM at NOAA tide sta
+ tion Vernon View (8671642). Water at Fort Pulaski has been running about
+  0.60 ft above predictions. Flood level used 11.3 ft MLLW here (The Land
+ ings nuisance flooding level\, 10.5 ft at Fort Pulaski = MHHW + 3 ft). C
+ heck the National Weather Service water level forecast for Fort Pulaski 
+ before you go: https://water.noaa.gov/gauges/fpkg1 . Map flooding with t
+ he Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ga105-VERN-20270220@vims.edu
+DTSTAMP:20261207T000000Z
+DTSTART;TZID=America/New_York:20270220T070300
+DTEND;TZID=America/New_York:20270220T090300
+SUMMARY:Highest tides of the month near Vernon View (0% chance of flooding)
+DESCRIPTION:Predicted high tide 8.77 ft MLLW at 8:03 AM at NOAA tide stat
+ ion Vernon View (8671642). Water at Fort Pulaski has been running about 
+ 0.60 ft above predictions. Flood level used 11.3 ft MLLW here (The Landi
+ ngs nuisance flooding level\, 10.5 ft at Fort Pulaski = MHHW + 3 ft). Ch
+ eck the National Weather Service water level forecast for Fort Pulaski b
+ efore you go: https://water.noaa.gov/gauges/fpkg1 . Map flooding with th
+ e Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ga105-VERN-20270221@vims.edu
+DTSTAMP:20261207T000000Z
+DTSTART;TZID=America/New_York:20270221T075100
+DTEND;TZID=America/New_York:20270221T095100
+SUMMARY:Highest tides of the month near Vernon View (0% chance of flooding)
+DESCRIPTION:Predicted high tide 8.78 ft MLLW at 8:51 AM at NOAA tide stat
+ ion Vernon View (8671642). Water at Fort Pulaski has been running about 
+ 0.60 ft above predictions. Flood level used 11.3 ft MLLW here (The Landi
+ ngs nuisance flooding level\, 10.5 ft at Fort Pulaski = MHHW + 3 ft). Ch
+ eck the National Weather Service water level forecast for Fort Pulaski b
+ efore you go: https://water.noaa.gov/gauges/fpkg1 . Map flooding with th
+ e Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ga105-VERN-20270222@vims.edu
+DTSTAMP:20261207T000000Z
+DTSTART;TZID=America/New_York:20270222T083800
+DTEND;TZID=America/New_York:20270222T103800
+SUMMARY:Highest tides of the month near Vernon View (0% chance of flooding)
+DESCRIPTION:Predicted high tide 8.58 ft MLLW at 9:38 AM at NOAA tide stat
+ ion Vernon View (8671642). Water at Fort Pulaski has been running about 
+ 0.60 ft above predictions. Flood level used 11.3 ft MLLW here (The Landi
+ ngs nuisance flooding level\, 10.5 ft at Fort Pulaski = MHHW + 3 ft). Ch
+ eck the National Weather Service water level forecast for Fort Pulaski b
+ efore you go: https://water.noaa.gov/gauges/fpkg1 . Map flooding with th
+ e Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ga105-VERN-20270321@vims.edu
+DTSTAMP:20261207T000000Z
+DTSTART;TZID=America/New_York:20270321T201100
+DTEND;TZID=America/New_York:20270321T221100
+SUMMARY:Highest tides of the month near Vernon View (0% chance of flooding)
+DESCRIPTION:Predicted high tide 8.72 ft MLLW at 9:11 PM at NOAA tide stat
+ ion Vernon View (8671642). Water at Fort Pulaski has been running about 
+ 0.60 ft above predictions. Flood level used 11.3 ft MLLW here (The Landi
+ ngs nuisance flooding level\, 10.5 ft at Fort Pulaski = MHHW + 3 ft). Ch
+ eck the National Weather Service water level forecast for Fort Pulaski b
+ efore you go: https://water.noaa.gov/gauges/fpkg1 . Map flooding with th
+ e Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ga105-VERN-20270322@vims.edu
+DTSTAMP:20261207T000000Z
+DTSTART;TZID=America/New_York:20270322T205600
+DTEND;TZID=America/New_York:20270322T225600
+SUMMARY:Highest tides of the month near Vernon View (0% chance of flooding)
+DESCRIPTION:Predicted high tide 8.89 ft MLLW at 9:56 PM at NOAA tide stat
+ ion Vernon View (8671642). Water at Fort Pulaski has been running about 
+ 0.60 ft above predictions. Flood level used 11.3 ft MLLW here (The Landi
+ ngs nuisance flooding level\, 10.5 ft at Fort Pulaski = MHHW + 3 ft). Ch
+ eck the National Weather Service water level forecast for Fort Pulaski b
+ efore you go: https://water.noaa.gov/gauges/fpkg1 . Map flooding with th
+ e Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ga105-VERN-20270323@vims.edu
+DTSTAMP:20261207T000000Z
+DTSTART;TZID=America/New_York:20270323T213900
+DTEND;TZID=America/New_York:20270323T233900
+SUMMARY:Highest tides of the month near Vernon View (0% chance of flooding)
+DESCRIPTION:Predicted high tide 8.84 ft MLLW at 10:39 PM at NOAA tide sta
+ tion Vernon View (8671642). Water at Fort Pulaski has been running about
+  0.60 ft above predictions. Flood level used 11.3 ft MLLW here (The Land
+ ings nuisance flooding level\, 10.5 ft at Fort Pulaski = MHHW + 3 ft). C
+ heck the National Weather Service water level forecast for Fort Pulaski 
+ before you go: https://water.noaa.gov/gauges/fpkg1 . Map flooding with t
+ he Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ga105-VERN-20270419@vims.edu
+DTSTAMP:20261207T000000Z
+DTSTART;TZID=America/New_York:20270419T194800
+DTEND;TZID=America/New_York:20270419T214800
+SUMMARY:Highest tides of the month near Vernon View (0% chance of flooding)
+DESCRIPTION:Predicted high tide 8.96 ft MLLW at 8:48 PM at NOAA tide stat
+ ion Vernon View (8671642). Water at Fort Pulaski has been running about 
+ 0.60 ft above predictions. Flood level used 11.3 ft MLLW here (The Landi
+ ngs nuisance flooding level\, 10.5 ft at Fort Pulaski = MHHW + 3 ft). Ch
+ eck the National Weather Service water level forecast for Fort Pulaski b
+ efore you go: https://water.noaa.gov/gauges/fpkg1 . Map flooding with th
+ e Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ga105-VERN-20270420@vims.edu
+DTSTAMP:20261207T000000Z
+DTSTART;TZID=America/New_York:20270420T203100
+DTEND;TZID=America/New_York:20270420T223100
+SUMMARY:Highest tides of the month near Vernon View (0% chance of flooding)
+DESCRIPTION:Predicted high tide 9.03 ft MLLW at 9:31 PM at NOAA tide stat
+ ion Vernon View (8671642). Water at Fort Pulaski has been running about 
+ 0.60 ft above predictions. Flood level used 11.3 ft MLLW here (The Landi
+ ngs nuisance flooding level\, 10.5 ft at Fort Pulaski = MHHW + 3 ft). Ch
+ eck the National Weather Service water level forecast for Fort Pulaski b
+ efore you go: https://water.noaa.gov/gauges/fpkg1 . Map flooding with th
+ e Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ga105-VERN-20270421@vims.edu
+DTSTAMP:20261207T000000Z
+DTSTART;TZID=America/New_York:20270421T211200
+DTEND;TZID=America/New_York:20270421T231200
+SUMMARY:Highest tides of the month near Vernon View (0% chance of flooding)
+DESCRIPTION:Predicted high tide 8.91 ft MLLW at 10:12 PM at NOAA tide sta
+ tion Vernon View (8671642). Water at Fort Pulaski has been running about
+  0.60 ft above predictions. Flood level used 11.3 ft MLLW here (The Land
+ ings nuisance flooding level\, 10.5 ft at Fort Pulaski = MHHW + 3 ft). C
+ heck the National Weather Service water level forecast for Fort Pulaski 
+ before you go: https://water.noaa.gov/gauges/fpkg1 . Map flooding with t
+ he Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ga105-VERN-20270506@vims.edu
+DTSTAMP:20261207T000000Z
+DTSTART;TZID=America/New_York:20270506T203400
+DTEND;TZID=America/New_York:20270506T223400
+SUMMARY:Highest tides of the month near Vernon View (0% chance of flooding)
+DESCRIPTION:Predicted high tide 9.07 ft MLLW at 9:34 PM at NOAA tide stat
+ ion Vernon View (8671642). Water at Fort Pulaski has been running about 
+ 0.60 ft above predictions. Flood level used 11.3 ft MLLW here (The Landi
+ ngs nuisance flooding level\, 10.5 ft at Fort Pulaski = MHHW + 3 ft). Ch
+ eck the National Weather Service water level forecast for Fort Pulaski b
+ efore you go: https://water.noaa.gov/gauges/fpkg1 . Map flooding with th
+ e Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ga105-VERN-20270507@vims.edu
+DTSTAMP:20261207T000000Z
+DTSTART;TZID=America/New_York:20270507T212000
+DTEND;TZID=America/New_York:20270507T232000
+SUMMARY:Highest tides of the month near Vernon View (0% chance of flooding)
+DESCRIPTION:Predicted high tide 9.13 ft MLLW at 10:20 PM at NOAA tide sta
+ tion Vernon View (8671642). Water at Fort Pulaski has been running about
+  0.60 ft above predictions. Flood level used 11.3 ft MLLW here (The Land
+ ings nuisance flooding level\, 10.5 ft at Fort Pulaski = MHHW + 3 ft). C
+ heck the National Weather Service water level forecast for Fort Pulaski 
+ before you go: https://water.noaa.gov/gauges/fpkg1 . Map flooding with t
+ he Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ga105-VERN-20270508@vims.edu
+DTSTAMP:20261207T000000Z
+DTSTART;TZID=America/New_York:20270508T220900
+DTEND;TZID=America/New_York:20270509T000900
+SUMMARY:Highest tides of the month near Vernon View (0% chance of flooding)
+DESCRIPTION:Predicted high tide 9.02 ft MLLW at 11:09 PM at NOAA tide sta
+ tion Vernon View (8671642). Water at Fort Pulaski has been running about
+  0.60 ft above predictions. Flood level used 11.3 ft MLLW here (The Land
+ ings nuisance flooding level\, 10.5 ft at Fort Pulaski = MHHW + 3 ft). C
+ heck the National Weather Service water level forecast for Fort Pulaski 
+ before you go: https://water.noaa.gov/gauges/fpkg1 . Map flooding with t
+ he Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ga105-VERN-20270604@vims.edu
+DTSTAMP:20261207T000000Z
+DTSTART;TZID=America/New_York:20270604T201500
+DTEND;TZID=America/New_York:20270604T221500
+SUMMARY:Highest tides of the month near Vernon View (0% chance of flooding)
+DESCRIPTION:Predicted high tide 9.20 ft MLLW at 9:15 PM at NOAA tide stat
+ ion Vernon View (8671642). Water at Fort Pulaski has been running about 
+ 0.60 ft above predictions. Flood level used 11.3 ft MLLW here (The Landi
+ ngs nuisance flooding level\, 10.5 ft at Fort Pulaski = MHHW + 3 ft). Ch
+ eck the National Weather Service water level forecast for Fort Pulaski b
+ efore you go: https://water.noaa.gov/gauges/fpkg1 . Map flooding with th
+ e Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ga105-VERN-20270605@vims.edu
+DTSTAMP:20261207T000000Z
+DTSTART;TZID=America/New_York:20270605T210700
+DTEND;TZID=America/New_York:20270605T230700
+SUMMARY:Highest tides of the month near Vernon View (1% chance of flooding)
+DESCRIPTION:Predicted high tide 9.26 ft MLLW at 10:07 PM at NOAA tide sta
+ tion Vernon View (8671642). Water at Fort Pulaski has been running about
+  0.60 ft above predictions. Flood level used 11.3 ft MLLW here (The Land
+ ings nuisance flooding level\, 10.5 ft at Fort Pulaski = MHHW + 3 ft). C
+ heck the National Weather Service water level forecast for Fort Pulaski 
+ before you go: https://water.noaa.gov/gauges/fpkg1 . Map flooding with t
+ he Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ga105-VERN-20270606@vims.edu
+DTSTAMP:20261207T000000Z
+DTSTART;TZID=America/New_York:20270606T220100
+DTEND;TZID=America/New_York:20270607T000100
+SUMMARY:Highest tides of the month near Vernon View (0% chance of flooding)
+DESCRIPTION:Predicted high tide 9.15 ft MLLW at 11:01 PM at NOAA tide sta
+ tion Vernon View (8671642). Water at Fort Pulaski has been running about
+  0.60 ft above predictions. Flood level used 11.3 ft MLLW here (The Land
+ ings nuisance flooding level\, 10.5 ft at Fort Pulaski = MHHW + 3 ft). C
+ heck the National Weather Service water level forecast for Fort Pulaski 
+ before you go: https://water.noaa.gov/gauges/fpkg1 . Map flooding with t
+ he Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ga105-VERN-20270703@vims.edu
+DTSTAMP:20261207T000000Z
+DTSTART;TZID=America/New_York:20270703T195900
+DTEND;TZID=America/New_York:20270703T215900
+SUMMARY:Highest tides of the month near Vernon View (1% chance of flooding)
+DESCRIPTION:Predicted high tide 9.24 ft MLLW at 8:59 PM at NOAA tide stat
+ ion Vernon View (8671642). Water at Fort Pulaski has been running about 
+ 0.60 ft above predictions. Flood level used 11.3 ft MLLW here (The Landi
+ ngs nuisance flooding level\, 10.5 ft at Fort Pulaski = MHHW + 3 ft). Ch
+ eck the National Weather Service water level forecast for Fort Pulaski b
+ efore you go: https://water.noaa.gov/gauges/fpkg1 . Map flooding with th
+ e Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ga105-VERN-20270704@vims.edu
+DTSTAMP:20261207T000000Z
+DTSTART;TZID=America/New_York:20270704T205400
+DTEND;TZID=America/New_York:20270704T225400
+SUMMARY:Highest tides of the month near Vernon View (1% chance of flooding)
+DESCRIPTION:Predicted high tide 9.33 ft MLLW at 9:54 PM at NOAA tide stat
+ ion Vernon View (8671642). Water at Fort Pulaski has been running about 
+ 0.60 ft above predictions. Flood level used 11.3 ft MLLW here (The Landi
+ ngs nuisance flooding level\, 10.5 ft at Fort Pulaski = MHHW + 3 ft). Ch
+ eck the National Weather Service water level forecast for Fort Pulaski b
+ efore you go: https://water.noaa.gov/gauges/fpkg1 . Map flooding with th
+ e Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ga105-VERN-20270705@vims.edu
+DTSTAMP:20261207T000000Z
+DTSTART;TZID=America/New_York:20270705T214900
+DTEND;TZID=America/New_York:20270705T234900
+SUMMARY:Highest tides of the month near Vernon View (1% chance of flooding)
+DESCRIPTION:Predicted high tide 9.24 ft MLLW at 10:49 PM at NOAA tide sta
+ tion Vernon View (8671642). Water at Fort Pulaski has been running about
+  0.60 ft above predictions. Flood level used 11.3 ft MLLW here (The Land
+ ings nuisance flooding level\, 10.5 ft at Fort Pulaski = MHHW + 3 ft). C
+ heck the National Weather Service water level forecast for Fort Pulaski 
+ before you go: https://water.noaa.gov/gauges/fpkg1 . Map flooding with t
+ he Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ga105-VERN-20270829@vims.edu
+DTSTAMP:20261207T000000Z
+DTSTART;TZID=America/New_York:20270829T183100
+DTEND;TZID=America/New_York:20270829T203100
+SUMMARY:Highest tides of the month near Vernon View (1% chance of flooding)
+DESCRIPTION:Predicted high tide 9.30 ft MLLW at 7:31 PM at NOAA tide stat
+ ion Vernon View (8671642). Water at Fort Pulaski has been running about 
+ 0.60 ft above predictions. Flood level used 11.3 ft MLLW here (The Landi
+ ngs nuisance flooding level\, 10.5 ft at Fort Pulaski = MHHW + 3 ft). Ch
+ eck the National Weather Service water level forecast for Fort Pulaski b
+ efore you go: https://water.noaa.gov/gauges/fpkg1 . Map flooding with th
+ e Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ga105-VERN-20270830@vims.edu
+DTSTAMP:20261207T000000Z
+DTSTART;TZID=America/New_York:20270830T192700
+DTEND;TZID=America/New_York:20270830T212700
+SUMMARY:Highest tides of the month near Vernon View (1% chance of flooding)
+DESCRIPTION:Predicted high tide 9.53 ft MLLW at 8:27 PM at NOAA tide stat
+ ion Vernon View (8671642). Water at Fort Pulaski has been running about 
+ 0.60 ft above predictions. Flood level used 11.3 ft MLLW here (The Landi
+ ngs nuisance flooding level\, 10.5 ft at Fort Pulaski = MHHW + 3 ft). Ch
+ eck the National Weather Service water level forecast for Fort Pulaski b
+ efore you go: https://water.noaa.gov/gauges/fpkg1 . Map flooding with th
+ e Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ga105-VERN-20270831@vims.edu
+DTSTAMP:20261207T000000Z
+DTSTART;TZID=America/New_York:20270831T201900
+DTEND;TZID=America/New_York:20270831T221900
+SUMMARY:Highest tides of the month near Vernon View (2% chance of flooding)
+DESCRIPTION:Predicted high tide 9.58 ft MLLW at 9:19 PM at NOAA tide stat
+ ion Vernon View (8671642). Water at Fort Pulaski has been running about 
+ 0.60 ft above predictions. Flood level used 11.3 ft MLLW here (The Landi
+ ngs nuisance flooding level\, 10.5 ft at Fort Pulaski = MHHW + 3 ft). Ch
+ eck the National Weather Service water level forecast for Fort Pulaski b
+ efore you go: https://water.noaa.gov/gauges/fpkg1 . Map flooding with th
+ e Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ga105-VERN-20270928@vims.edu
+DTSTAMP:20261207T000000Z
+DTSTART;TZID=America/New_York:20270928T190700
+DTEND;TZID=America/New_York:20270928T210700
+SUMMARY:Highest tides of the month near Vernon View (1% chance of flooding)
+DESCRIPTION:Predicted high tide 9.41 ft MLLW at 8:07 PM at NOAA tide stat
+ ion Vernon View (8671642). Water at Fort Pulaski has been running about 
+ 0.60 ft above predictions. Flood level used 11.3 ft MLLW here (The Landi
+ ngs nuisance flooding level\, 10.5 ft at Fort Pulaski = MHHW + 3 ft). Ch
+ eck the National Weather Service water level forecast for Fort Pulaski b
+ efore you go: https://water.noaa.gov/gauges/fpkg1 . Map flooding with th
+ e Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ga105-VERN-20270929@vims.edu
+DTSTAMP:20261207T000000Z
+DTSTART;TZID=America/New_York:20270929T073900
+DTEND;TZID=America/New_York:20270929T093900
+SUMMARY:Highest tides of the month near Vernon View (1% chance of flooding)
+DESCRIPTION:Predicted high tide 9.42 ft MLLW at 8:39 AM at NOAA tide stat
+ ion Vernon View (8671642). Water at Fort Pulaski has been running about 
+ 0.60 ft above predictions. Flood level used 11.3 ft MLLW here (The Landi
+ ngs nuisance flooding level\, 10.5 ft at Fort Pulaski = MHHW + 3 ft). Ch
+ eck the National Weather Service water level forecast for Fort Pulaski b
+ efore you go: https://water.noaa.gov/gauges/fpkg1 . Map flooding with th
+ e Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ga105-VERN-20270930@vims.edu
+DTSTAMP:20261207T000000Z
+DTSTART;TZID=America/New_York:20270930T082800
+DTEND;TZID=America/New_York:20270930T102800
+SUMMARY:Highest tides of the month near Vernon View (2% chance of flooding)
+DESCRIPTION:Predicted high tide 9.66 ft MLLW at 9:28 AM at NOAA tide stat
+ ion Vernon View (8671642). Water at Fort Pulaski has been running about 
+ 0.60 ft above predictions. Flood level used 11.3 ft MLLW here (The Landi
+ ngs nuisance flooding level\, 10.5 ft at Fort Pulaski = MHHW + 3 ft). Ch
+ eck the National Weather Service water level forecast for Fort Pulaski b
+ efore you go: https://water.noaa.gov/gauges/fpkg1 . Map flooding with th
+ e Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ga105-VERN-20271028@vims.edu
+DTSTAMP:20261207T000000Z
+DTSTART;TZID=America/New_York:20271028T072000
+DTEND;TZID=America/New_York:20271028T092000
+SUMMARY:Highest tides of the month near Vernon View (1% chance of flooding)
+DESCRIPTION:Predicted high tide 9.52 ft MLLW at 8:20 AM at NOAA tide stat
+ ion Vernon View (8671642). Water at Fort Pulaski has been running about 
+ 0.60 ft above predictions. Flood level used 11.3 ft MLLW here (The Landi
+ ngs nuisance flooding level\, 10.5 ft at Fort Pulaski = MHHW + 3 ft). Ch
+ eck the National Weather Service water level forecast for Fort Pulaski b
+ efore you go: https://water.noaa.gov/gauges/fpkg1 . Map flooding with th
+ e Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ga105-VERN-20271029@vims.edu
+DTSTAMP:20261207T000000Z
+DTSTART;TZID=America/New_York:20271029T080700
+DTEND;TZID=America/New_York:20271029T100700
+SUMMARY:Highest tides of the month near Vernon View (2% chance of flooding)
+DESCRIPTION:Predicted high tide 9.64 ft MLLW at 9:07 AM at NOAA tide stat
+ ion Vernon View (8671642). Water at Fort Pulaski has been running about 
+ 0.60 ft above predictions. Flood level used 11.3 ft MLLW here (The Landi
+ ngs nuisance flooding level\, 10.5 ft at Fort Pulaski = MHHW + 3 ft). Ch
+ eck the National Weather Service water level forecast for Fort Pulaski b
+ efore you go: https://water.noaa.gov/gauges/fpkg1 . Map flooding with th
+ e Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ga105-VERN-20271030@vims.edu
+DTSTAMP:20261207T000000Z
+DTSTART;TZID=America/New_York:20271030T085200
+DTEND;TZID=America/New_York:20271030T105200
+SUMMARY:Highest tides of the month near Vernon View (2% chance of flooding)
+DESCRIPTION:Predicted high tide 9.57 ft MLLW at 9:52 AM at NOAA tide stat
+ ion Vernon View (8671642). Water at Fort Pulaski has been running about 
+ 0.60 ft above predictions. Flood level used 11.3 ft MLLW here (The Landi
+ ngs nuisance flooding level\, 10.5 ft at Fort Pulaski = MHHW + 3 ft). Ch
+ eck the National Weather Service water level forecast for Fort Pulaski b
+ efore you go: https://water.noaa.gov/gauges/fpkg1 . Map flooding with th
+ e Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ga105-VERN-20271114@vims.edu
+DTSTAMP:20261207T000000Z
+DTSTART;TZID=America/New_York:20271114T071300
+DTEND;TZID=America/New_York:20271114T091300
+SUMMARY:Highest tides of the month near Vernon View (0% chance of flooding)
+DESCRIPTION:Predicted high tide 9.07 ft MLLW at 8:13 AM at NOAA tide stat
+ ion Vernon View (8671642). Water at Fort Pulaski has been running about 
+ 0.60 ft above predictions. Flood level used 11.3 ft MLLW here (The Landi
+ ngs nuisance flooding level\, 10.5 ft at Fort Pulaski = MHHW + 3 ft). Ch
+ eck the National Weather Service water level forecast for Fort Pulaski b
+ efore you go: https://water.noaa.gov/gauges/fpkg1 . Map flooding with th
+ e Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ga105-VERN-20271115@vims.edu
+DTSTAMP:20261207T000000Z
+DTSTART;TZID=America/New_York:20271115T075700
+DTEND;TZID=America/New_York:20271115T095700
+SUMMARY:Highest tides of the month near Vernon View (0% chance of flooding)
+DESCRIPTION:Predicted high tide 9.16 ft MLLW at 8:57 AM at NOAA tide stat
+ ion Vernon View (8671642). Water at Fort Pulaski has been running about 
+ 0.60 ft above predictions. Flood level used 11.3 ft MLLW here (The Landi
+ ngs nuisance flooding level\, 10.5 ft at Fort Pulaski = MHHW + 3 ft). Ch
+ eck the National Weather Service water level forecast for Fort Pulaski b
+ efore you go: https://water.noaa.gov/gauges/fpkg1 . Map flooding with th
+ e Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ga105-VERN-20271116@vims.edu
+DTSTAMP:20261207T000000Z
+DTSTART;TZID=America/New_York:20271116T084400
+DTEND;TZID=America/New_York:20271116T104400
+SUMMARY:Highest tides of the month near Vernon View (0% chance of flooding)
+DESCRIPTION:Predicted high tide 9.13 ft MLLW at 9:44 AM at NOAA tide stat
+ ion Vernon View (8671642). Water at Fort Pulaski has been running about 
+ 0.60 ft above predictions. Flood level used 11.3 ft MLLW here (The Landi
+ ngs nuisance flooding level\, 10.5 ft at Fort Pulaski = MHHW + 3 ft). Ch
+ eck the National Weather Service water level forecast for Fort Pulaski b
+ efore you go: https://water.noaa.gov/gauges/fpkg1 . Map flooding with th
+ e Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ga105-VERN-20271214@vims.edu
+DTSTAMP:20261207T000000Z
+DTSTART;TZID=America/New_York:20271214T074400
+DTEND;TZID=America/New_York:20271214T094400
+SUMMARY:Highest tides of the month near Vernon View (0% chance of flooding)
+DESCRIPTION:Predicted high tide 8.99 ft MLLW at 8:44 AM at NOAA tide stat
+ ion Vernon View (8671642). Water at Fort Pulaski has been running about 
+ 0.60 ft above predictions. Flood level used 11.3 ft MLLW here (The Landi
+ ngs nuisance flooding level\, 10.5 ft at Fort Pulaski = MHHW + 3 ft). Ch
+ eck the National Weather Service water level forecast for Fort Pulaski b
+ efore you go: https://water.noaa.gov/gauges/fpkg1 . Map flooding with th
+ e Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ga105-VERN-20271215@vims.edu
+DTSTAMP:20261207T000000Z
+DTSTART;TZID=America/New_York:20271215T083400
+DTEND;TZID=America/New_York:20271215T103400
+SUMMARY:Highest tides of the month near Vernon View (0% chance of flooding)
+DESCRIPTION:Predicted high tide 9.01 ft MLLW at 9:34 AM at NOAA tide stat
+ ion Vernon View (8671642). Water at Fort Pulaski has been running about 
+ 0.60 ft above predictions. Flood level used 11.3 ft MLLW here (The Landi
+ ngs nuisance flooding level\, 10.5 ft at Fort Pulaski = MHHW + 3 ft). Ch
+ eck the National Weather Service water level forecast for Fort Pulaski b
+ efore you go: https://water.noaa.gov/gauges/fpkg1 . Map flooding with th
+ e Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ga105-VERN-20271216@vims.edu
+DTSTAMP:20261207T000000Z
+DTSTART;TZID=America/New_York:20271216T092700
+DTEND;TZID=America/New_York:20271216T112700
+SUMMARY:Highest tides of the month near Vernon View (0% chance of flooding)
+DESCRIPTION:Predicted high tide 8.87 ft MLLW at 10:27 AM at NOAA tide sta
+ tion Vernon View (8671642). Water at Fort Pulaski has been running about
+  0.60 ft above predictions. Flood level used 11.3 ft MLLW here (The Land
+ ings nuisance flooding level\, 10.5 ft at Fort Pulaski = MHHW + 3 ft). C
+ heck the National Weather Service water level forecast for Fort Pulaski 
+ before you go: https://water.noaa.gov/gauges/fpkg1 . Map flooding with t
+ he Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

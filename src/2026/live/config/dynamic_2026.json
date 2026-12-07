@@ -340,5 +340,28 @@
   "lon": -77.9533,
   "nwps": "WLON7",
   "nws_name": "Cape Fear River at Wilmington (IN MLLW)"
+ },
+ "FTPU": {
+  "king_ft": 9.75,
+  "amp_ft": 9.3,
+  "flood_level_ft": 10.5,
+  "nws_action_ft": 9.2,
+  "level_source": "The Landings nuisance flooding level (MHHW + 3 ft)",
+  "offset_ft": 0.672,
+  "nws": {
+   "major": 10.5,
+   "moderate": 10.0,
+   "minor": 9.5,
+   "action": 9.2
+  },
+  "mhhw_mllw": 7.5,
+  "lat": 32.034695,
+  "lon": -80.90303,
+  "nwps": "FPKG1",
+  "nws_name": "Savannah River at Fort Pulaski (IN MLLW)",
+  "static_king_ft": 8.45,
+  "static_amp_ft": 8.2,
+  "static_flood_level_ft": 9.2,
+  "amp_drop_ft": 0.45
  }
 }

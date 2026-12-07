@@ -1,4 +1,4 @@
-"""Daily update for the live, self-grading 2026 VA and NC tidal flooding calendars.
+"""Daily update for the live, self-grading 2026 VA, NC and Skidaway Island (GA) tidal flooding calendars.
 
 Fetches NOAA CO-OPS water levels (with NOAA's preliminary/verified flag), tide predictions and wind, IEM ASOS rain and
 wind, and the Lake Worth Gulf Stream proxy; grades every day from 1 Jan 2026 to yesterday for both calendar versions
@@ -467,13 +467,13 @@ def main():
         P = dict(zip(codes, ex.map(fetch_pred, codes)))
         O = dict(zip(codes, ex.map(lambda c: fetch_obs(c, today), codes)))
         W = dict(zip(codes, ex.map(lambda c: fetch_wind(c, today), codes)))
-        AH = dict(zip(["NGU", "W75", "ILM"], ex.map(lambda s: fetch_asos_hourly(s, today), ["NGU", "W75", "ILM"])))
+        AH = dict(zip(["NGU", "W75", "ILM", "SAV"], ex.map(lambda s: fetch_asos_hourly(s, today), ["NGU", "W75", "ILM", "SAV"])))
     AD = fetch_asos_daily(today)
     GS = gulfstream(fetch_lakeworth(today))
     moon = json.loads((CFG / "moon_2026.json").read_text())
     stamp = dt.datetime.now(dt.timezone.utc).strftime("%Y-%m-%dT%H:%MZ")
     allrows, score_rows = [], []
-    for state in ("va", "nc"):
+    for state in ("va", "nc", "ga"):
         out = ROOT / str(YEAR) / state / "data"
         out.mkdir(parents=True, exist_ok=True)
         gl = [c for c in codes if GAUGES[c][2] == state]
@@ -529,7 +529,9 @@ def main():
         gauges = [dict(id=c, noaa=GAUGES[c][0], name=GAUGES[c][1], region=REGION[c], high_water=HIGH_WATER[c],
                        flood_level=dyn[c]["flood_level_ft"], level_source=dyn[c]["level_source"],
                        nws_action=dyn[c]["nws_action_ft"], king=dyn[c]["king_ft"], amp=dyn[c]["amp_ft"],
-                       lat=dyn[c]["lat"], lon=dyn[c]["lon"]) for c in gl]
+                       lat=dyn[c]["lat"], lon=dyn[c]["lon"],
+                       **{k: dyn[c][k] for k in ("static_king_ft", "static_amp_ft", "static_flood_level_ft", "amp_drop_ft") if k in dyn[c]})
+                  for c in gl]
         doc = dict(state=state, year=YEAR, updated_utc=stamp, graded_through=last.isoformat(), fields=FIELDS,
                    gauges=gauges, static_tiers=static_tiers(state), moon=moon, ctk=CTK_DAYS[state],
                    days=days, stats=stats, pooled=pooled)

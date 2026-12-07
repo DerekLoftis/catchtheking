@@ -1,0 +1,392 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>2026 Skidaway Island Tidal Flooding Calendar</title>
+<meta name="description" content="The 2026 Skidaway Island, Georgia tidal flooding calendar, original (NWS action level) and The Landings 10.5 ft versions, graded every day at the Fort Pulaski NOAA tide gauge.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700&family=Source+Sans+3:wght@400;600;700&display=swap">
+<style>
+/* Live scorecard, Skidaway Island (GA): two 2026 calendars graded at Fort Pulaski, the original (NWS action 9.2 ft) and The Landings' 10.5 ft version. Built from web_template.html. */
+:root{
+  --bg:#f3f6f8; --paper:#fff; --ink:#14263a; --muted:#5b6b7c; --line:#d5dee6; --chip:#e8eef4; --navy:#3b608d;
+  --king:#2f5a86; --king-ink:#fff; --amp:#c4d6e6; --amp-ink:#0f3550;
+  --hit:#1f9d47; --tide:#d7263d; --fa:#f08c00; --wind:#c21fc9; --rain:#00a8d6; --gs:#f2c200; --today:#000;
+  --pred:#1f5fbf; --obsp:#d7263d; --obsv:#1f9d47;
+  --full:#f7e96e; --newm:#a7adb3;
+  --display:"Barlow Condensed","Arial Narrow",Arial,sans-serif; --body:"Source Sans 3","Segoe UI",Arial,sans-serif;
+  color-scheme:light;
+}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){
+  --bg:#0e1822; --paper:#152331; --ink:#e4edf5; --muted:#93a6b8; --line:#2a3d50; --chip:#21354a; --navy:#7fa6d4;
+  --king:#3d78b0; --amp:#2c4a63; --amp-ink:#e4f2fc; --today:#fff; --pred:#6ea8ff; --obsp:#ff6b78; --obsv:#4fd47c; color-scheme:dark}}
+:root[data-theme="dark"]{
+  --bg:#0e1822; --paper:#152331; --ink:#e4edf5; --muted:#93a6b8; --line:#2a3d50; --chip:#21354a; --navy:#7fa6d4;
+  --king:#3d78b0; --amp:#2c4a63; --amp-ink:#e4f2fc; --today:#fff; --pred:#6ea8ff; --obsp:#ff6b78; --obsv:#4fd47c; color-scheme:dark}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--body);font-size:15px;line-height:1.45}
+.wrap{max-width:1320px;margin:0 auto;padding:20px max(16px,env(safe-area-inset-left,0px)) 40px}
+header{display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:12px;border-bottom:3px solid var(--navy);padding-bottom:10px}
+h1{font-family:var(--display);font-weight:700;font-size:clamp(28px,4.2vw,44px);line-height:1;margin:0;text-wrap:balance}
+h1 span{color:var(--navy)}
+.sub{color:var(--muted);margin:4px 0 0;max-width:70ch}
+header img{width:78px;height:auto}
+.crumbs{font-size:14px;margin:8px 0 0}
+.crumbs a,.note a,.card a{color:var(--navy)}
+.status{display:flex;flex-wrap:wrap;gap:6px 16px;font-size:14px;color:var(--muted);margin:10px 0 0}
+.status b{color:var(--ink)}
+.banner{background:var(--chip);border-left:4px solid var(--navy);padding:8px 12px;margin:12px 0 0;border-radius:3px}
+.controls{display:flex;flex-wrap:wrap;gap:10px 18px;align-items:center;margin:14px 0}
+.controls label{font-weight:600;font-size:14px;display:flex;gap:6px;align-items:center}
+select{font:inherit;padding:6px 8px;border:1px solid var(--line);border-radius:4px;background:var(--paper);color:var(--ink);max-width:100%}
+.seg{display:inline-flex;border:1px solid var(--line);border-radius:4px;overflow:hidden;flex-wrap:wrap}
+.seg button{font:inherit;font-size:14px;border:0;background:var(--paper);color:var(--ink);padding:6px 10px;cursor:pointer}
+.seg button[aria-pressed="true"]{background:var(--navy);color:#fff}
+.tog{font:inherit;font-size:14px;border:1px solid var(--line);border-radius:4px;background:var(--paper);color:var(--ink);padding:6px 10px;cursor:pointer;display:inline-flex;gap:6px;align-items:center}
+.tog i{width:18px;height:3px;border-radius:2px;display:inline-block}
+.tog[aria-pressed="false"]{opacity:.6}
+.tog[aria-pressed="false"] i{background:var(--line)!important}
+button:focus-visible,select:focus-visible,.day:focus-visible{outline:2px solid var(--navy);outline-offset:2px}
+.main{display:grid;grid-template-columns:minmax(0,1fr) 350px;gap:20px;align-items:start}
+@media (max-width:980px){.main{grid-template-columns:minmax(0,1fr)}}
+.year{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}
+.year.curves{grid-template-columns:repeat(3,minmax(0,1fr))}
+@media (max-width:1180px){.year,.year.curves{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:560px){.year,.year.curves{grid-template-columns:minmax(0,1fr)}}
+.month{background:var(--paper);border:1px solid var(--line);border-radius:4px;padding:8px}
+.month h3{font-family:var(--display);font-weight:600;font-size:18px;margin:0 0 4px;display:flex;justify-content:space-between;align-items:baseline;color:var(--navy);text-transform:uppercase;letter-spacing:.05em}
+.month h3 small{font-family:var(--body);font-size:11px;color:var(--muted);text-transform:none;letter-spacing:0}
+.grid{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:5px}
+.dow{font-size:10px;text-align:center;color:var(--muted);font-weight:600}
+.day{position:relative;aspect-ratio:1/1;border-radius:3px;font-variant-numeric:tabular-nums;font-size:12px;display:flex;flex-direction:column;align-items:center;padding-top:2px;cursor:pointer;color:var(--ink);background:transparent;min-width:0;box-shadow:inset 0 0 0 1px var(--line)}
+.year.curves .day{aspect-ratio:1/1.15}
+.day .n{font-weight:600;line-height:1.1;position:relative;z-index:2}
+.day .o{font-size:9px;line-height:1;position:relative;z-index:2;opacity:.9}
+.day.t1{background:var(--amp);color:var(--amp-ink)}
+.day.t2{background:var(--king);color:var(--king-ink)}
+.day.future{opacity:.92}
+/* grade borders */
+.day.gH{box-shadow:inset 0 0 0 3px var(--hit)}
+.day.gT,.day.gG{box-shadow:inset 0 0 0 3px var(--tide)}
+.day.gF{box-shadow:inset 0 0 0 3px var(--fa)}
+.day.gX{box-shadow:none;outline:3px dashed var(--fa);outline-offset:-3px}
+.day.gW{box-shadow:inset 0 0 0 3px var(--wind)}
+.day.gR{box-shadow:inset 0 0 0 3px var(--rain)}
+.day.gN{box-shadow:inset 0 0 0 1px var(--line)}
+.day.nodata{background-image:repeating-linear-gradient(45deg,transparent 0 4px,var(--chip) 4px 6px)}
+/* weak Gulf Stream: yellow ring outside the cell; strong Gulf Stream on a commission: dotted ring */
+.day.gsw::after,.day.gss::after{content:"";position:absolute;inset:-4px;border:3px solid var(--gs);border-radius:5px;pointer-events:none;z-index:3}
+.day.gss::after{border-style:dotted}
+/* today: bold black border that grows and shrinks */
+.day.today::before{content:"";position:absolute;inset:-3px;border:3px solid var(--today);border-radius:5px;pointer-events:none;z-index:4;animation:pulse 1.6s ease-in-out infinite}
+@keyframes pulse{0%,100%{inset:-2px;border-width:3px}50%{inset:-6px;border-width:5px}}
+@media (prefers-reduced-motion:reduce){.day.today::before{animation:none;inset:-4px;border-width:4px}}
+.day.sel{outline:2px solid var(--ink);outline-offset:2px}
+.day .mg{position:absolute;top:1px;left:2px;font-size:9px;line-height:1;z-index:2}
+.day img.crown{position:absolute;top:1px;right:1px;width:34%;z-index:2}
+.day svg.tc{position:absolute;left:3px;right:3px;bottom:3px;width:calc(100% - 6px);height:58%;z-index:1;overflow:visible}
+.day svg.tc path{fill:none;vector-effect:non-scaling-stroke;stroke-linejoin:round}
+.day svg.tc .pr{stroke:var(--pred);stroke-width:1.4}
+.day svg.tc .ob{stroke-width:1.6}
+.day.t2 svg.tc .pr{stroke:#9cc4ff}
+aside{display:flex;flex-direction:column;gap:14px;min-width:0}
+.card{background:var(--paper);border:1px solid var(--line);border-radius:4px;padding:14px}
+.card h2{font-family:var(--display);font-size:22px;margin:0;line-height:1.1}
+.card h4{font-family:var(--display);font-size:15px;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin:12px 0 4px}
+.verdict{display:flex;gap:10px;align-items:center;margin:8px 0 4px;font-weight:700}
+.verdict i{width:26px;height:20px;border-radius:3px;flex:none}
+dl{display:grid;grid-template-columns:auto 1fr;gap:3px 12px;margin:6px 0 0;font-variant-numeric:tabular-nums}
+dt{color:var(--muted)} dd{margin:0;font-weight:600}
+table{border-collapse:collapse;width:100%;font-size:13px;font-variant-numeric:tabular-nums}
+th,td{text-align:right;padding:4px 5px;border-bottom:1px solid var(--line)}
+th:first-child,td:first-child{text-align:left}
+th{color:var(--muted);font-weight:600;font-size:12px}
+.pool tbody tr{cursor:pointer} .pool tbody tr:hover{background:var(--chip)} .pool tr.on{background:var(--chip);font-weight:700}
+.tablewrap{overflow-x:auto}
+.better{color:var(--hit);font-weight:700}
+.legend{display:flex;flex-wrap:wrap;gap:8px 16px;font-size:13px;color:var(--muted);margin:14px 0 0}
+.legend span{display:inline-flex;gap:6px;align-items:center}
+.sw{width:18px;height:15px;border-radius:2px;display:inline-block;box-shadow:inset 0 0 0 1px var(--line)}
+.note{font-size:13px;color:var(--muted);max-width:80ch}
+.cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:18px;margin-top:22px}
+.cols h3{font-family:var(--display);font-size:20px;margin:0 0 6px;color:var(--navy)}
+svg text{fill:var(--muted);font-family:var(--body)}
+footer{margin-top:26px;border-top:3px solid var(--navy);padding-top:10px}
+footer img{max-width:100%;height:auto;background:#fff;border-radius:4px;padding:6px}
+.loading{padding:40px;text-align:center;color:var(--muted)}
+.day .p{font-size:9px;line-height:1;position:relative;z-index:2;opacity:.95}
+.big{font-family:var(--display);font-size:46px;font-weight:700;line-height:1;color:var(--navy);margin-top:8px}
+.score .sub2 td:first-child{padding-left:16px;color:var(--muted)}
+/* right-side map, as on the 2027 calendars */
+.map{--land:#f4f2ee;--water:#e6eff5;--reg:rgba(95,104,112,.38);--regline:#4d5760;--regsel:#d6dadd}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .map{--land:#1e2a36;--water:#122030;--reg:rgba(150,160,170,.38);--regline:#aeb8c2;--regsel:#56606a}}
+:root[data-theme="dark"] .map{--land:#1e2a36;--water:#122030;--reg:rgba(150,160,170,.38);--regline:#aeb8c2;--regsel:#56606a}
+.map .reg{fill:var(--reg);stroke:var(--regline);stroke-width:1;stroke-dasharray:4 3;cursor:pointer}
+.map .reg.on{fill:var(--regsel);stroke:var(--tide);stroke-width:2;stroke-dasharray:5 3}
+.map .water{fill:var(--water)}
+.map text{paint-order:stroke;stroke:var(--paper);stroke-width:3px;stroke-linejoin:round;fill:var(--ink)}
+.map g{cursor:pointer}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header>
+  <div>
+    <h1>2026 Skidaway Island <span>Tidal Flooding</span> Calendar</h1>
+    <p class="sub">Every day of 2026 so far, graded against what the water actually did at Fort Pulaski, the NOAA tide gauge nearest Skidaway Island, Georgia. Compare the original calendar (NWS action level, 9.2 ft) with The Landings' 10.5 ft nuisance flooding level.</p>
+    <p class="crumbs"><a href="../../">All Calendars</a> | <a href="../../2027/ga/" id="next">2027 Skidaway Island Calendar</a> | <a href="../CTK2026_live_scores.csv">Scores (CSV)</a> | <a href="../CTK2026_live_grading_by_day.csv">Every Graded Day (CSV)</a></p>
+  </div>
+  <img src="../../assets/CTK2027_king_cutout.png" alt="Catch the King">
+</header>
+<div class="status" id="status"></div>
+<div id="banner"></div>
+<div class="controls">
+  <div class="seg" role="group" aria-label="Calendar version">
+    <button id="vStatic" aria-pressed="true">Original Calendar (9.2 ft NWS Action)</button>
+    <button id="vDynamic" aria-pressed="false">The Landings' 10.5 ft Calendar</button>
+  </div>
+  <label for="gSel">Gauge <select id="gSel"></select></label>
+  <div class="seg" role="group" aria-label="Number shown on days not yet graded">
+    <button id="vPct" aria-pressed="true" type="button">Flood Chance %</button>
+    <button id="vFt" aria-pressed="false" type="button">Peak Tide (ft MLLW)</button>
+  </div>
+  <button class="tog" id="tObs" aria-pressed="true"><i style="background:linear-gradient(90deg,var(--obsp) 50%,var(--obsv) 50%)"></i>Observed Water Level</button>
+  <button class="tog" id="tPred" aria-pressed="false"><i style="background:var(--pred)"></i>Predicted Tide</button>
+  <label for="ySel">Score Against <select id="ySel">
+    <option value="fm">9.2 ft, NWS Action Level</option>
+    <option value="L">10.5 ft, The Landings' Nuisance Flooding Level</option>
+  </select></label>
+</div>
+<div class="main">
+  <div>
+    <div class="year" id="year"><div class="loading">Loading the 2026 tide record…</div></div>
+    <div class="legend" id="legend"></div>
+  </div>
+  <aside>
+    <div class="card" id="detail"></div>
+    <div class="card"><h4 style="margin-top:0">Fort Pulaski and Skidaway Island</h4>
+      <svg class="map" id="map" viewBox="0 0 300 372" width="100%" role="img" aria-label="Map of the tide gauges and their regions"></svg>
+      <p class="note" id="mapNote" style="margin:6px 0 0"></p></div>
+    <div class="card score" id="score"></div>
+  </aside>
+</div>
+<div class="card" style="margin-top:20px">
+  <h2 id="poolTitle">Both Calendars Against Both Flood Levels, January 1 to Date</h2>
+  <p class="note" id="poolNote"></p>
+  <div class="tablewrap"><table class="pool" id="pool"></table></div>
+</div>
+<div class="cols">
+  <div><h3>How Each Day Is Graded</h3><p class="note" id="howHigh"></p>
+  <p class="note">A shaded day is a forecast that the tide will run high. Once a day has passed, its border shows how that went: <b style="color:var(--hit)">green</b> when the shaded day brought high water; <b style="color:var(--fa)">orange</b> when it didn't (a dashed orange border means the wind was blowing water away from the gauge, so the day is not counted against the calendar); and for high water on an unshaded day, <b style="color:var(--wind)">magenta</b> when sustained wind over 15 mph from a direction that piles water up at this gauge explains it, <b style="color:var(--rain)">cyan</b> for more than half an inch of rain over two days, and <b style="color:var(--tide)">red</b> when neither did, a miss the tide calendar itself should have caught. A <b style="color:#b38f00">yellow ring</b> marks a weak Gulf Stream day, when water tends to stack up along the coast.</p></div>
+  <div><h3>The Two Calendars</h3><p class="note" id="howCal"></p>
+  <p class="note">The scores: CSI (critical success index) is hits ÷ (hits + misses + commissions), out of 100. "Weather-adjusted" drops the misses that wind or rain explain and the excused commissions; "+ Gulf Stream" also drops misses on weak Gulf Stream days.</p></div>
+  <div><h3>Data and Updates</h3><p class="note">Water levels, tide predictions and wind come from NOAA CO-OPS (tidesandcurrents.noaa.gov), in feet above MLLW, local time. Rain is the nearest airport weather station (ASOS, via Iowa Environmental Mesonet), because NOAA tide gauges don't measure rain. Gauges without a working anemometer borrow wind from the nearest one. The Gulf Stream index is the Lake Worth Pier sea-level proxy for the Florida Current. The observed line is <b style="color:var(--obsp)">red while NOAA's data are preliminary</b> and turns <b style="color:var(--obsv)">green once NOAA verifies them</b>, usually within a month or two; days are regraded when that happens. The page updates every day at 12:30 pm Eastern and grades the day before.</p></div>
+</div>
+<footer>
+  <p class="note">Catch the King is run by <a href="https://wetlandswatch.org/">Wetlands Watch</a> and the <a href="https://www.vims.edu/kingtide/">Virginia Institute of Marine Science (VIMS) Center for Coastal Resources Management (CCRM)</a> in collaboration with our invaluable community partners, including <a href="https://www.landings.org/">The Landings Association</a> on Skidaway Island.</p>
+</footer>
+</div>
+<script>
+const STATE="ga";
+const MON=["January","February","March","April","May","June","July","August","September","October","November","December"];
+const GRADE={H:["Hit","var(--hit)","The calendar shaded this day and the water ran high."],
+ T:["Miss, tide only","var(--tide)","High water came on a day the calendar left unshaded, with no strong onshore wind, heavy rain or weak Gulf Stream to explain it."],
+ G:["Miss, weak Gulf Stream","var(--tide)","High water on an unshaded day during a weak Gulf Stream spell (yellow ring), with no strong onshore wind or heavy rain."],
+ W:["Miss, wind","var(--wind)","High water on an unshaded day with sustained wind over 15 mph from a direction that sets water up at this gauge."],
+ R:["Miss, rain","var(--rain)","High water on an unshaded day after more than 0.5 in of rain over two days."],
+ F:["Commission","var(--fa)","The calendar shaded this day but the water did not run high."],
+ X:["Commission, excused","var(--fa)","Shaded but no high water, and the wind was blowing water away from the gauge (expected set-down of 0.2 ft or more), so it is not counted."],
+ N:["Correct","var(--line)","Unshaded, and no high water."]};
+let D=null, F={}, days=[], CUR={}, TODAY="", CH=null, MAP=null, st={ver:"static",g:null,obs:true,pred:false,yard:"fm",sel:null,val:"pct"};
+const iso=d=>d.toISOString().slice(0,10);
+function etToday(){return new Intl.DateTimeFormat("en-CA",{timeZone:"America/New_York",year:"numeric",month:"2-digit",day:"2-digit"}).format(new Date())}
+function save(){try{localStorage.setItem("ctk26"+STATE,JSON.stringify({ver:st.ver,g:st.g,obs:st.obs,pred:st.pred,yard:st.yard,val:st.val}))}catch(e){}}
+function restore(){try{const o=JSON.parse(localStorage.getItem("ctk26"+STATE)||"{}"); Object.assign(st,o)}catch(e){}}
+const R=(g,i)=>D.days[g][i];
+function tier(g,i){return st.ver=="static"?(D.static_tiers[iso(days[i])]||0):R(g,i)[F.dynamic]}
+function cls(g,i){return R(g,i)[F["c_"+(st.ver=="static"?"s":"d")+(st.yard=="L"?"L":"")]]}
+function gsOf(g,i){const r=R(g,i), c=cls(g,i); if(!c)return""; if(r[F.gs]==1)return" gsw"; if(r[F.gs]==-1&&(c=="F"||c=="X"))return" gss"; return""}
+function G(){return D.gauges.find(x=>x.id==st.g)}
+// chance (%) that the day's high water reaches the gauge's flood level, as on the 2027 calendars (data/chance.json)
+function chance(g,i){const c=CH&&CH.gauges[g], r=R(g,i); if(!c||r[F.pred_max]==null)return null;
+  const q=c.q[days[i].getUTCMonth()], need=lvl()-c.offset-r[F.pred_max];
+  if(need<=q[0])return 100; if(need>q[100])return 0; let k=0; while(q[k+1]<need)k++;
+  const f=(k+(q[k+1]>q[k]?(need-q[k])/(q[k+1]-q[k]):0))/100; return Math.round(100*(1-f))}
+const graded=(ds)=>ds<=D.graded_through;
+function lvl(){const g=D.gauges[0]; return st.ver=="static"?g.static_flood_level_ft:g.flood_level}
+function lvlName(){return st.ver=="static"?"the NWS action level (9.2 ft MLLW)":"The Landings' nuisance flooding level (10.5 ft MLLW)"}
+function t12(hm){if(!hm)return"—";let[h,m]=hm.split(":").map(Number);const ap=h>=12?"pm":"am";h=h%12||12;return h+":"+String(m).padStart(2,"0")+" "+ap}
+async function curves(g){if(!CUR[g]){const r=await fetch("data/curves_"+g+".json",{cache:"no-cache"}); CUR[g]=await r.json()} return CUR[g]}
+function monthRange(c,mo){let a=1e9,b=-1e9; const i0=days.findIndex(d=>d.getUTCMonth()==mo), n=days.filter(d=>d.getUTCMonth()==mo).length;
+  for(let k=i0*48;k<(i0+n)*48;k++){ if(st.pred&&c.pred[k]!=null){a=Math.min(a,c.pred[k]);b=Math.max(b,c.pred[k])} if(st.obs&&c.obs[k]!=null){a=Math.min(a,c.obs[k]);b=Math.max(b,c.obs[k])} }
+  if(a>b){a=0;b=1} return [a/100,b/100]}
+function path(arr,i0,a,b,W,H){let d="",pen=false; for(let k=0;k<48;k++){const v=arr[i0*48+k]; if(v==null){pen=false;continue} const x=(k/47*W).toFixed(1), y=(H-(v/100-a)/(b-a)*H).toFixed(1); d+=(pen?"L":"M")+x+","+y; pen=true} return d}
+function cellCurve(c,i,a,b){let s='<svg class="tc" viewBox="0 0 100 40" preserveAspectRatio="none" aria-hidden="true">';
+  if(st.pred)s+='<path class="pr" d="'+path(c.pred,i,a,b,100,40)+'"/>';
+  if(st.obs&&c.q[i]!="-")s+='<path class="ob" style="stroke:'+(c.q[i]=="v"?"var(--obsv)":"var(--obsp)")+'" d="'+path(c.obs,i,a,b,100,40)+'"/>';
+  return s+'</svg>'}
+function moonGlyph(ds){const e=D.moon[ds]||[]; let g=""; if(e.includes("full"))g="○"; if(e.includes("new"))g="●"; if(e.includes("perigee"))g=g?(g=="○"?"☆":"★"):"◦"; return g}
+async function render(){
+  const c=(st.obs||st.pred)?await curves(st.g):null;
+  const y=document.getElementById("year"); y.classList.toggle("curves",!!c); let h="";
+  for(let mo=0;mo<12;mo++){
+    const first=days.findIndex(d=>d.getUTCMonth()==mo), n=days.filter(d=>d.getUTCMonth()==mo).length;
+    const [a,b]=c?monthRange(c,mo):[0,1];
+    let cnt={H:0,miss:0,F:0};
+    for(let i=first;i<first+n;i++){const k=cls(st.g,i); if(k=="H")cnt.H++; else if("TGWR".includes(k)&&k)cnt.miss++; else if(k=="F")cnt.F++}
+    const sm=(cnt.H+cnt.miss+cnt.F)?cnt.H+" hit | "+cnt.miss+" miss | "+cnt.F+" comm.":"";
+    h+='<div class="month"><h3>'+MON[mo]+'<small>'+sm+'</small></h3><div class="grid">'+["S","M","T","W","T","F","S"].map(x=>'<div class="dow">'+x+'</div>').join("");
+    for(let k=0;k<days[first].getUTCDay();k++) h+='<div></div>';
+    for(let i=first;i<first+n;i++){
+      const d=days[i], ds=iso(d), r=R(st.g,i), t=tier(st.g,i), k=cls(st.g,i);
+      let cl="day"+(t==2?" t2":t==1?" t1":"");
+      if(k) cl+=" g"+k+gsOf(st.g,i); else if(ds<D.graded_through||ds==D.graded_through) cl+=" nodata";
+      if(ds>TODAY) cl+=" future";
+      if(ds==TODAY) cl+=" today";
+      if(st.sel==i) cl+=" sel";
+      let inner='<span class="n">'+d.getUTCDate()+'</span>';
+      if(!c && r[F.obs_max]!=null && graded(ds)) inner+='<span class="o">'+r[F.obs_max].toFixed(1)+'</span>';
+      else if(!graded(ds)){ if(st.val=="ft"){if(r[F.pred_max]!=null) inner+='<span class="p">'+r[F.pred_max].toFixed(1)+'</span>'}
+        else {const p=chance(st.g,i); if(t>0&&p!=null) inner+='<span class="p">'+p+'%</span>'} }
+      const mg=moonGlyph(ds); if(mg) inner+='<span class="mg">'+mg+'</span>';
+      if(D.ctk.includes(ds)) inner+='<img class="crown" src="../../assets/CTK_crown_clean.png" alt="">';
+      if(c) inner+=cellCurve(c,i,a,b);
+      const pc=chance(st.g,i);
+      const lab=MON[mo]+" "+d.getUTCDate()+": "+(["unshaded","Amplified","King tide"][t])+(k?", "+GRADE[k][0]:(pc!=null?", "+pc+"% chance of reaching "+lvl().toFixed(1)+" ft":""))+(ds==TODAY?" (today)":"");
+      h+='<div class="'+cl+'" tabindex="0" role="button" data-i="'+i+'" title="'+lab+'" aria-label="'+lab+'">'+inner+'</div>';
+    }
+    h+='</div></div>';
+  }
+  y.innerHTML=h;
+  y.querySelectorAll(".day").forEach(el=>{const f=()=>{st.sel=+el.dataset.i;render()}; el.onclick=f; el.onkeydown=e=>{if(e.key=="Enter"||e.key==" "){e.preventDefault();f()}}});
+  legend(); detail(c); drawMap(); score(); pool();
+}
+function legend(){
+  const kl=st.ver=="static"?"King tide (about a 50% chance of reaching 9.2 ft)":"King tide (about a 50% chance of reaching 10.5 ft)";
+  const al=st.ver=="static"?"Amplified (up to 0.25 ft below King)":"Amplified (up to 0.45 ft below King)";
+  const b=(c,dash)=>'<i class="sw" style="box-shadow:inset 0 0 0 3px '+c+'"></i>';
+  document.getElementById("legend").innerHTML=
+   '<span><i class="sw" style="background:var(--king)"></i>'+kl+'</span><span><i class="sw" style="background:var(--amp)"></i>'+al+'</span>'+
+   '<span>'+b("var(--hit)")+'Hit</span><span>'+b("var(--tide)")+'Miss, tide only</span><span>'+b("var(--wind)")+'Miss, wind</span><span>'+b("var(--rain)")+'Miss, rain</span>'+
+   '<span>'+b("var(--fa)")+'Commission</span><span><i class="sw" style="outline:3px dashed var(--fa);outline-offset:-3px;box-shadow:none"></i>Commission excused (offshore wind)</span>'+
+   '<span><i class="sw" style="box-shadow:0 0 0 3px var(--gs)"></i>Weak Gulf Stream</span><span><i class="sw" style="box-shadow:0 0 0 3px var(--today)"></i>Today</span>'+
+   '<span><i class="sw" style="height:3px;background:var(--obsp)"></i>Observed, preliminary</span><span><i class="sw" style="height:3px;background:var(--obsv)"></i>Observed, NOAA verified</span><span><i class="sw" style="height:3px;background:var(--pred)"></i>Predicted tide</span>'+
+   '<span>% = chance of reaching '+lvl().toFixed(1)+' ft (days not yet graded)</span><span>○ full | ● new | ◦ perigee | ☆★ supermoon</span>';
+}
+function fmtDate(i){return days[i].toLocaleDateString("en-US",{weekday:"long",month:"long",day:"numeric",year:"numeric",timeZone:"UTC"})}
+function dayCurve(c,i,g){
+  if(!c)return"";
+  const W=320,H=130,L=30,Rr=6,T=10,B=18; const vals=[];
+  for(let k=0;k<48;k++){if(c.pred[i*48+k]!=null)vals.push(c.pred[i*48+k]/100); if(c.obs[i*48+k]!=null)vals.push(c.obs[i*48+k]/100)}
+  const r=R(g.id,i); if(r[F.obs_max]!=null)vals.push(r[F.obs_max]);
+  const lines=[[g.high_water,"NWS action "+g.high_water.toFixed(1),"var(--hit)"],[g.flood_level,"The Landings "+g.flood_level.toFixed(1),"var(--tide)"]];
+  if(!vals.length)return"";
+  let a=Math.min(...vals)-0.2,b=Math.max(...vals,g.flood_level)+0.3;
+  const x=k=>L+k/47*(W-L-Rr), y=v=>T+(b-v)/(b-a)*(H-T-B);
+  const pth=arr=>{let d="",pen=false;for(let k=0;k<48;k++){const v=arr[i*48+k]; if(v==null){pen=false;continue} d+=(pen?"L":"M")+x(k).toFixed(1)+","+y(v/100).toFixed(1); pen=true} return d};
+  let s='<h4>Water Level This Day (ft MLLW)</h4><svg viewBox="0 0 '+W+' '+H+'" width="100%" role="img" aria-label="Predicted and observed water level for the day">';
+  for(const [v,lab,col] of lines){ if(v>b||v<a)continue; const left=col=="var(--hit)"; s+='<line x1="'+L+'" x2="'+(W-Rr)+'" y1="'+y(v)+'" y2="'+y(v)+'" stroke="'+col+'" stroke-dasharray="4 3"/><text x="'+(left?L+2:W-Rr)+'" y="'+(y(v)-3)+'" font-size="9" text-anchor="'+(left?"start":"end")+'">'+lab+'</text>'}
+  const step=(b-a)>3?1:0.5; for(let v=Math.ceil(a/step)*step;v<=b;v+=step) s+='<text x="'+(L-4)+'" y="'+(y(v)+3)+'" font-size="9" text-anchor="end">'+v.toFixed(1)+'</text>';
+  s+='<path d="'+pth(c.pred)+'" fill="none" stroke="var(--pred)" stroke-width="1.8"/>';
+  if(c.q[i]!="-") s+='<path d="'+pth(c.obs)+'" fill="none" stroke="'+(c.q[i]=="v"?"var(--obsv)":"var(--obsp)")+'" stroke-width="2.2"/>';
+  s+=[0,12,24,36,47].map((k,j)=>'<text x="'+x(k)+'" y="'+(H-4)+'" font-size="9" text-anchor="'+(j==0?"start":j==4?"end":"middle")+'">'+["12am","6am","noon","6pm","12am"][j]+'</text>').join("");
+  return s+'</svg>';
+}
+function detail(c){
+  const el=document.getElementById("detail"), g=G();
+  let i=st.sel; if(i==null){i=days.findIndex(d=>iso(d)==D.graded_through); if(i<0)i=days.length-1; st.sel=i;
+    document.querySelectorAll('.day[data-i="'+i+'"]').forEach(e=>e.classList.add("sel"))}
+  const ds=iso(days[i]), r=R(g.id,i), k=cls(g.id,i), t=tier(g.id,i);
+  const ts=D.static_tiers[ds]||0, td=r[F.dynamic];
+  const tn=["Unshaded","Amplified","King tide"];
+  let h='<h2>'+fmtDate(i)+'</h2><p class="note" style="margin:4px 0 0">'+g.name+' (NOAA '+g.noaa+')'+(ds==TODAY?' | today':'')+'</p>';
+  if(k){const [lab,col,txt]=GRADE[k]; h+='<div class="verdict"><i style="'+(k=="X"?'outline:3px dashed '+col+';outline-offset:-3px':'box-shadow:inset 0 0 0 3px '+col)+(r[F.gs]==1?';box-shadow:0 0 0 3px var(--gs),inset 0 0 0 3px '+col:'')+'"></i>'+lab+'</div><p class="note" style="margin:0">'+txt+'</p>'}
+  else if(ds>D.graded_through){const p=chance(g.id,i); if(p!=null) h+='<div class="big">'+p+'%</div><p class="note" style="margin:0">chance the water reaches '+lvlName()+'</p>';
+    h+='<p class="note">'+(ds==TODAY?'Today is graded tomorrow at 12:30 pm.':'Not graded yet.')+'</p>'}
+  else h+='<p class="note">No complete NOAA record for this day, so it is not graded.</p>';
+  h+='<dl><dt>Original (9.2 ft)</dt><dd>'+tn[ts]+' (King '+g.static_king_ft.toFixed(2)+', Amplified '+g.static_amp_ft.toFixed(2)+')</dd><dt>10.5 ft version</dt><dd>'+tn[td]+' (King '+g.king.toFixed(2)+', Amplified '+g.amp.toFixed(2)+')</dd>'+
+   '<dt>Predicted high</dt><dd>'+(r[F.pred_max]!=null?r[F.pred_max].toFixed(2)+' ft at '+t12(r[F.pred_t]):'—')+'</dd>'+
+   '<dt>Observed high</dt><dd>'+(r[F.obs_max]!=null?r[F.obs_max].toFixed(2)+' ft at '+t12(r[F.obs_t])+' <span class="note">('+(r[F.q]=="v"?"NOAA verified":"preliminary")+')</span>':'—')+'</dd>'+
+   (chance(g.id,i)!=null?'<dt>Chance of '+lvl().toFixed(1)+' ft</dt><dd>'+chance(g.id,i)+'% (from the predicted tide)</dd>':'')+
+   '<dt>High water at</dt><dd>'+(st.yard=="L"?g.flood_level.toFixed(1)+' ft (The Landings)':g.high_water.toFixed(1)+' ft (NWS action)')+'</dd>';
+  if(k) h+='<dt>Strongest wind</dt><dd>'+(r[F.wind_mph]!=null?r[F.wind_mph].toFixed(0)+' mph sustained':'—')+'</dd>'+
+   '<dt>Wind effect</dt><dd>'+(r[F.wind_effect_ft]!=null?(r[F.wind_effect_ft]>=0?'+':'')+r[F.wind_effect_ft].toFixed(2)+' ft'+(r[F.wind_from]!=null?' (from '+r[F.wind_from]+'°)':''):'—')+'</dd>'+
+   '<dt>Rain, 2 days</dt><dd>'+(r[F.rain48_in]!=null?r[F.rain48_in].toFixed(2)+' in':'—')+'</dd>'+
+   '<dt>Gulf Stream</dt><dd>'+(r[F.gs_anom_sv]!=null?(r[F.gs_anom_sv]>=0?'+':'')+r[F.gs_anom_sv].toFixed(1)+' Sv'+(r[F.gs]==1?' (weak)':r[F.gs]==-1?' (strong)':''):'—')+'</dd>';
+  h+='</dl>'+dayCurve(c||CUR[g.id],i,g);
+  if(!c&&!CUR[g.id]) curves(g.id).then(()=>{if(st.sel==i)detail(null)});
+  el.innerHTML=h;
+}
+const pct=v=>v==null?"—":v.toFixed(0);
+function score(){
+  const g=G(), y=st.yard, s=D.stats[g.id]["static_"+y], d=D.stats[g.id]["dynamic_"+y];
+  const rows=[["Hits","hits"],["Misses","misses"],["tide only","miss_tide",1],["wind","miss_wind",1],["rain","miss_rain",1],["weak Gulf Stream","miss_gulfstream",1],["Commissions","commissions"],["excused (offshore wind)","commissions_excused",1],["Shaded days","shaded"],["High water days","high_water_days"]];
+  const sc=[["CSI","CSI_old"],["CSI, weather-adjusted","CSI_weather"],["CSI, + Gulf Stream","CSI_weather_GS"],["King days with high water","king_reached_pct","%"],["Amplified days with high water","amplified_reached_pct","%"],["Unshaded days with high water","unshaded_reached_pct","%"]];
+  const bt=(a,b,hi)=>a==null||b==null||a==b?["",""]:((a>b)==hi?[' class="better"',""]:["",' class="better"']);
+  let h='<h2>'+g.name+' So Far</h2><p class="note" style="margin:4px 0 0">Graded against '+(y=="L"?"10.5 ft":"9.2 ft")+' | '+s.days+' days, Jan 1 to '+new Date(D.graded_through+"T12:00Z").toLocaleDateString("en-US",{month:"short",day:"numeric",timeZone:"UTC"})+'</p><div class="tablewrap"><table><thead><tr><th></th><th>Original</th><th>10.5 ft</th></tr></thead><tbody>';
+  for(const [lab,k] of sc){const hi=k!="unshaded_reached_pct"; const [x,z]=bt(s[k],d[k],hi); h+='<tr><td>'+lab+'</td><td'+x+'>'+pct(s[k])+'</td><td'+z+'>'+pct(d[k])+'</td></tr>'}
+  for(const [lab,k,sub] of rows) h+='<tr'+(sub?' class="sub2"':'')+'><td>'+lab+'</td><td>'+s[k]+'</td><td>'+d[k]+'</td></tr>';
+  h+='</tbody></table></div>';
+  document.getElementById("score").innerHTML=h;
+}
+function pool(){
+  const t=document.getElementById("pool"), S=D.stats[D.gauges[0].id], g=D.gauges[0];
+  const f=v=>v==null?"—":v.toFixed(0);
+  const cell=s=>'<td>'+f(s.CSI_old)+'</td><td>'+f(s.CSI_weather_GS)+'</td><td>'+s.shaded+'</td><td>'+s.high_water_days+'</td><td>'+s.hits+'</td><td>'+s.misses+'</td><td>'+s.commissions+(s.commissions_excused?' (+'+s.commissions_excused+')':'')+'</td>';
+  let h='<thead><tr><th>Calendar</th><th>Graded against</th><th>CSI</th><th>Weather + GS</th><th>Shaded days</th><th>Days water reached it</th><th>Hits</th><th>Misses</th><th>Commissions (excused)</th></tr></thead><tbody>';
+  for(const [vk,vn] of [["static","Original (King "+g.static_king_ft.toFixed(2)+", Amplified "+g.static_amp_ft.toFixed(2)+" ft)"],["dynamic","10.5 ft version (King "+g.king.toFixed(2)+", Amplified "+g.amp.toFixed(2)+" ft)"]])
+    for(const [yk,yn] of [["fm","9.2 ft, NWS action"],["L","10.5 ft, The Landings"]]){
+      const own=(vk=="static"&&yk=="fm")||(vk=="dynamic"&&yk=="L");
+      h+='<tr'+(own?' style="font-weight:700"':'')+'><td>'+vn+'</td><td>'+yn+(own?' (its own level)':'')+'</td>'+cell(S[vk+"_"+yk])+'</tr>'}
+  t.innerHTML=h+'</tbody>';
+  document.getElementById("poolNote").textContent="Fort Pulaski, NOAA 8670870. CSI out of 100, higher is better; a dash means no shaded days and no high water days, so nothing to score. Bold rows grade each calendar against its own flood level; the other rows judge one calendar by the other's level.";
+}
+function drawMap(){
+  const svg=document.getElementById("map"), M=MAP; if(!M){svg.closest(".card").style.display="none";return}
+  svg.setAttribute("viewBox","0 0 "+M.W+" "+M.H);
+  const mer=y=>Math.asinh(Math.tan(y*Math.PI/180));
+  const X=v=>(v-M.LON0)/(M.LON1-M.LON0)*M.W, Y=v=>(mer(M.LAT1)-mer(v))/(mer(M.LAT1)-mer(M.LAT0))*M.H;
+  const i=st.sel??0, ds=iso(days[i]), gr=graded(ds);
+  let h='<rect class="water" x="0" y="0" width="'+M.W+'" height="'+M.H+'"/><image href="'+M.base+'" x="0" y="0" width="'+M.W+'" height="'+M.H+'" preserveAspectRatio="none"/>';
+  h+=D.gauges.map(g=>'<path class="reg'+(st.g==g.id?' on':'')+'" data-g="'+g.id+'" d="'+(M.regions[g.id]||"")+'"><title>'+g.name+' region</title></path>').join("");
+  h+='<image href="'+M.water+'" x="0" y="0" width="'+M.W+'" height="'+M.H+'" preserveAspectRatio="none" style="pointer-events:none"/>';
+  if(M.regions[st.g])h+='<path class="reg on" style="fill:none;pointer-events:none" d="'+M.regions[st.g]+'"/>';
+  h+=D.gauges.map(g=>{const t=tier(g.id,i), k=cls(g.id,i), r=R(g.id,i), on=st.g==g.id, L=M.labels[g.id]||[10,4,"start"];
+    const f=t==2?"var(--king)":t==1?"var(--amp)":"var(--paper)", ring=k?GRADE[k][1]:"var(--navy)";
+    const val=k?(r[F.obs_max]!=null?r[F.obs_max].toFixed(1)+' ft':''):(gr?'':(chance(g.id,i)!=null?chance(g.id,i)+'%':''));
+    return '<g data-g="'+g.id+'" tabindex="0" role="button" aria-label="'+g.name+(k?', '+GRADE[k][0]:'')+'"><circle cx="'+X(g.lon)+'" cy="'+Y(g.lat)+'" r="'+(on?8:6.5)+'" fill="'+f+'" stroke="'+(k&&k!="N"?ring:on?"var(--tide)":"var(--navy)")+'" stroke-width="'+(k&&k!="N"?3.5:on?3:1.5)+'"'+(k=="X"?' stroke-dasharray="3 2"':'')+'/><text x="'+(X(g.lon)+L[0])+'" y="'+(Y(g.lat)+L[1])+'" font-size="11" font-weight="'+(on?700:400)+'" text-anchor="'+L[2]+'">'+(M.names[g.id]||g.name)+(val?' '+val:'')+'</text></g>'}).join("");
+  svg.innerHTML=h;
+  svg.querySelectorAll("[data-g]").forEach(el=>{const f=()=>{st.g=el.dataset.g;document.getElementById("gSel").value=st.g;save();render()}; el.onclick=f; el.onkeydown=e=>{if(e.key=="Enter")f()}});
+  document.getElementById("mapNote").textContent=(gr?"Fort Pulaski on "+MON[days[i].getUTCMonth()]+" "+days[i].getUTCDate()+": fill = the calendar's shading, ring = its grade, number = observed high (ft MLLW).":"Fort Pulaski on "+MON[days[i].getUTCMonth()]+" "+days[i].getUTCDate()+": fill = the calendar's shading, number = chance of reaching "+lvl().toFixed(1)+" ft.")+" Fort Pulaski is the NOAA gauge at the mouth of the Savannah River, 8 to 14 miles from the Skidaway Island tide stations.";
+}
+function setVer(v){st.ver=v;st.yard=(v=="static"?"fm":"L");document.getElementById("ySel").value=st.yard;document.getElementById("vStatic").setAttribute("aria-pressed",v=="static");document.getElementById("vDynamic").setAttribute("aria-pressed",v=="dynamic");save();render()}
+async function init(){
+  restore(); TODAY=etToday();
+  const r=await fetch("data/calendar.json",{cache:"no-cache"}); D=await r.json();
+  [CH,MAP]=await Promise.all(["data/chance.json","data/map.json"].map(u=>fetch(u).then(x=>x.ok?x.json():null).catch(()=>null)));
+  D.fields.forEach((k,j)=>F[k]=j);
+  for(let t=Date.UTC(2026,0,1);t<=Date.UTC(2026,11,31);t+=864e5) days.push(new Date(t));
+  if(!D.gauges.some(g=>g.id==st.g)) st.g=D.gauges[0].id;
+  const sel=document.getElementById("gSel");
+  const regs=[...new Set(D.gauges.map(g=>g.region))];
+  sel.innerHTML=regs.map(rg=>'<optgroup label="'+rg+'">'+D.gauges.filter(g=>g.region==rg).map(g=>'<option value="'+g.id+'">'+g.name+'</option>').join("")+'</optgroup>').join("");
+  sel.value=st.g; sel.onchange=()=>{st.g=sel.value;save();render()};
+  const ys=document.getElementById("ySel"); ys.value=st.yard; ys.onchange=()=>{st.yard=ys.value;save();render()};
+  document.getElementById("vStatic").onclick=()=>setVer("static"); document.getElementById("vDynamic").onclick=()=>setVer("dynamic");
+  document.getElementById("vStatic").setAttribute("aria-pressed",st.ver=="static"); document.getElementById("vDynamic").setAttribute("aria-pressed",st.ver=="dynamic");
+  const setVal=v=>{st.val=v;document.getElementById("vPct").setAttribute("aria-pressed",v=="pct");document.getElementById("vFt").setAttribute("aria-pressed",v=="ft")};
+  setVal(st.val||"pct"); for(const [id,v] of [["vPct","pct"],["vFt","ft"]]) document.getElementById(id).onclick=()=>{setVal(v);save();render()};
+  for(const [id,k] of [["tObs","obs"],["tPred","pred"]]){const b=document.getElementById(id); b.setAttribute("aria-pressed",st[k]); b.onclick=()=>{st[k]=!st[k];b.setAttribute("aria-pressed",st[k]);save();render()}}
+  const up=new Date(D.updated_utc.replace("Z",":00Z"));
+  document.getElementById("status").innerHTML='<span>Graded through <b>'+new Date(D.graded_through+"T12:00Z").toLocaleDateString("en-US",{month:"long",day:"numeric",year:"numeric",timeZone:"UTC"})+'</b></span><span>Last update '+up.toLocaleString("en-US",{timeZone:"America/New_York",month:"short",day:"numeric",hour:"numeric",minute:"2-digit"})+' ET</span><span>Updates daily at 12:30 pm ET</span>';
+  if(TODAY>"2026-12-31") document.getElementById("banner").innerHTML='<p class="banner">2026 is over: these are the final scores. <a href="'+document.getElementById("next").getAttribute("href")+'">Open the 2027 calendar</a>.</p>';
+  document.getElementById("howHigh").innerHTML="High water means Fort Pulaski's observed daily peak (6-minute NOAA data, ft MLLW) reached the level in <b>Score Against</b>: the NWS action level, 9.2 ft, or The Landings' nuisance flooding level, 10.5 ft (MHHW 7.50 ft + 3 ft, which is also the NWS major flood level at Fort Pulaski). Switching calendars switches to that calendar's own level; you can then switch it to grade either calendar by the other's level.";
+  document.getElementById("howCal").innerHTML="<b>Original</b>: the 2027 Skidaway Island calendar rules applied to 2026, as they would have been set at the end of 2025: King when the predicted high at Fort Pulaski plus its recent sea level offset (+0.67 ft, 2023 to 2025) has about a 50% chance of reaching the NWS action level, 9.2 ft (King "+D.gauges[0].static_king_ft.toFixed(2)+" ft predicted or higher), and Amplified up to 0.25 ft below that ("+D.gauges[0].static_amp_ft.toFixed(2)+" ft), the same rule as the Georgia Coast calendar. "+
+   "<b>10.5 ft version</b>: the same rules keyed to The Landings' 10.5 ft level (King "+D.gauges[0].king.toFixed(2)+" ft, Amplified "+D.gauges[0].amp.toFixed(2)+" ft, the 0.25 ft step scaled up in proportion to the higher level). No 2026 predicted tide comes near those heights (the year's highest at Fort Pulaski is 8.90 ft), so it shades no days.";
+  render();
+}
+init().catch(e=>{document.getElementById("year").innerHTML='<div class="loading">Could not load the calendar data ('+e.message+').</div>'});
+</script>
+</body>
+</html>

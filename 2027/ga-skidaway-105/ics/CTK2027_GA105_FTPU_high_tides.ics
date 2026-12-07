@@ -1,0 +1,603 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//VIMS CCRM//CTK Skidaway Island 10.5 ft Tidal Flooding Calendar 
+ 2027//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:2027 high tides (Skidaway 10.5 ft) - Fort Pulaski
+X-WR-TIMEZONE:America/New_York
+REFRESH-INTERVAL;VALUE=DURATION:P7D
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:ctk2027-ga105-FTPU-20270122@vims.edu
+DTSTAMP:20261207T000000Z
+DTSTART;TZID=America/New_York:20270122T063900
+DTEND;TZID=America/New_York:20270122T083900
+SUMMARY:Highest tides of the month near Fort Pulaski (0% chance of floodi
+ ng)
+DESCRIPTION:Predicted high tide 8.23 ft MLLW at 7:39 AM at NOAA tide stat
+ ion Fort Pulaski (8670870). Water at Fort Pulaski has been running about
+  0.60 ft above predictions. Flood level used 10.5 ft MLLW here (The Land
+ ings nuisance flooding level\, 10.5 ft at Fort Pulaski = MHHW + 3 ft). C
+ heck the National Weather Service water level forecast for Fort Pulaski 
+ before you go: https://water.noaa.gov/gauges/fpkg1 . Map flooding with t
+ he Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ga105-FTPU-20270123@vims.edu
+DTSTAMP:20261207T000000Z
+DTSTART;TZID=America/New_York:20270123T073100
+DTEND;TZID=America/New_York:20270123T093100
+SUMMARY:Highest tides of the month near Fort Pulaski (0% chance of floodi
+ ng)
+DESCRIPTION:Predicted high tide 8.26 ft MLLW at 8:31 AM at NOAA tide stat
+ ion Fort Pulaski (8670870). Water at Fort Pulaski has been running about
+  0.60 ft above predictions. Flood level used 10.5 ft MLLW here (The Land
+ ings nuisance flooding level\, 10.5 ft at Fort Pulaski = MHHW + 3 ft). C
+ heck the National Weather Service water level forecast for Fort Pulaski 
+ before you go: https://water.noaa.gov/gauges/fpkg1 . Map flooding with t
+ he Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ga105-FTPU-20270124@vims.edu
+DTSTAMP:20261207T000000Z
+DTSTART;TZID=America/New_York:20270124T082100
+DTEND;TZID=America/New_York:20270124T102100
+SUMMARY:Highest tides of the month near Fort Pulaski (0% chance of floodi
+ ng)
+DESCRIPTION:Predicted high tide 8.08 ft MLLW at 9:21 AM at NOAA tide stat
+ ion Fort Pulaski (8670870). Water at Fort Pulaski has been running about
+  0.60 ft above predictions. Flood level used 10.5 ft MLLW here (The Land
+ ings nuisance flooding level\, 10.5 ft at Fort Pulaski = MHHW + 3 ft). C
+ heck the National Weather Service water level forecast for Fort Pulaski 
+ before you go: https://water.noaa.gov/gauges/fpkg1 . Map flooding with t
+ he Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ga105-FTPU-20270220@vims.edu
+DTSTAMP:20261207T000000Z
+DTSTART;TZID=America/New_York:20270220T062300
+DTEND;TZID=America/New_York:20270220T082300
+SUMMARY:Highest tides of the month near Fort Pulaski (0% chance of floodi
+ ng)
+DESCRIPTION:Predicted high tide 8.04 ft MLLW at 7:23 AM at NOAA tide stat
+ ion Fort Pulaski (8670870). Water at Fort Pulaski has been running about
+  0.60 ft above predictions. Flood level used 10.5 ft MLLW here (The Land
+ ings nuisance flooding level\, 10.5 ft at Fort Pulaski = MHHW + 3 ft). C
+ heck the National Weather Service water level forecast for Fort Pulaski 
+ before you go: https://water.noaa.gov/gauges/fpkg1 . Map flooding with t
+ he Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ga105-FTPU-20270221@vims.edu
+DTSTAMP:20261207T000000Z
+DTSTART;TZID=America/New_York:20270221T071100
+DTEND;TZID=America/New_York:20270221T091100
+SUMMARY:Highest tides of the month near Fort Pulaski (0% chance of floodi
+ ng)
+DESCRIPTION:Predicted high tide 8.06 ft MLLW at 8:11 AM at NOAA tide stat
+ ion Fort Pulaski (8670870). Water at Fort Pulaski has been running about
+  0.60 ft above predictions. Flood level used 10.5 ft MLLW here (The Land
+ ings nuisance flooding level\, 10.5 ft at Fort Pulaski = MHHW + 3 ft). C
+ heck the National Weather Service water level forecast for Fort Pulaski 
+ before you go: https://water.noaa.gov/gauges/fpkg1 . Map flooding with t
+ he Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ga105-FTPU-20270222@vims.edu
+DTSTAMP:20261207T000000Z
+DTSTART;TZID=America/New_York:20270222T075800
+DTEND;TZID=America/New_York:20270222T095800
+SUMMARY:Highest tides of the month near Fort Pulaski (0% chance of floodi
+ ng)
+DESCRIPTION:Predicted high tide 7.87 ft MLLW at 8:58 AM at NOAA tide stat
+ ion Fort Pulaski (8670870). Water at Fort Pulaski has been running about
+  0.60 ft above predictions. Flood level used 10.5 ft MLLW here (The Land
+ ings nuisance flooding level\, 10.5 ft at Fort Pulaski = MHHW + 3 ft). C
+ heck the National Weather Service water level forecast for Fort Pulaski 
+ before you go: https://water.noaa.gov/gauges/fpkg1 . Map flooding with t
+ he Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ga105-FTPU-20270321@vims.edu
+DTSTAMP:20261207T000000Z
+DTSTART;TZID=America/New_York:20270321T193100
+DTEND;TZID=America/New_York:20270321T213100
+SUMMARY:Highest tides of the month near Fort Pulaski (0% chance of floodi
+ ng)
+DESCRIPTION:Predicted high tide 8.00 ft MLLW at 8:31 PM at NOAA tide stat
+ ion Fort Pulaski (8670870). Water at Fort Pulaski has been running about
+  0.60 ft above predictions. Flood level used 10.5 ft MLLW here (The Land
+ ings nuisance flooding level\, 10.5 ft at Fort Pulaski = MHHW + 3 ft). C
+ heck the National Weather Service water level forecast for Fort Pulaski 
+ before you go: https://water.noaa.gov/gauges/fpkg1 . Map flooding with t
+ he Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ga105-FTPU-20270322@vims.edu
+DTSTAMP:20261207T000000Z
+DTSTART;TZID=America/New_York:20270322T201600
+DTEND;TZID=America/New_York:20270322T221600
+SUMMARY:Highest tides of the month near Fort Pulaski (0% chance of floodi
+ ng)
+DESCRIPTION:Predicted high tide 8.16 ft MLLW at 9:16 PM at NOAA tide stat
+ ion Fort Pulaski (8670870). Water at Fort Pulaski has been running about
+  0.60 ft above predictions. Flood level used 10.5 ft MLLW here (The Land
+ ings nuisance flooding level\, 10.5 ft at Fort Pulaski = MHHW + 3 ft). C
+ heck the National Weather Service water level forecast for Fort Pulaski 
+ before you go: https://water.noaa.gov/gauges/fpkg1 . Map flooding with t
+ he Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ga105-FTPU-20270323@vims.edu
+DTSTAMP:20261207T000000Z
+DTSTART;TZID=America/New_York:20270323T205900
+DTEND;TZID=America/New_York:20270323T225900
+SUMMARY:Highest tides of the month near Fort Pulaski (0% chance of floodi
+ ng)
+DESCRIPTION:Predicted high tide 8.11 ft MLLW at 9:59 PM at NOAA tide stat
+ ion Fort Pulaski (8670870). Water at Fort Pulaski has been running about
+  0.60 ft above predictions. Flood level used 10.5 ft MLLW here (The Land
+ ings nuisance flooding level\, 10.5 ft at Fort Pulaski = MHHW + 3 ft). C
+ heck the National Weather Service water level forecast for Fort Pulaski 
+ before you go: https://water.noaa.gov/gauges/fpkg1 . Map flooding with t
+ he Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ga105-FTPU-20270419@vims.edu
+DTSTAMP:20261207T000000Z
+DTSTART;TZID=America/New_York:20270419T190800
+DTEND;TZID=America/New_York:20270419T210800
+SUMMARY:Highest tides of the month near Fort Pulaski (0% chance of floodi
+ ng)
+DESCRIPTION:Predicted high tide 8.22 ft MLLW at 8:08 PM at NOAA tide stat
+ ion Fort Pulaski (8670870). Water at Fort Pulaski has been running about
+  0.60 ft above predictions. Flood level used 10.5 ft MLLW here (The Land
+ ings nuisance flooding level\, 10.5 ft at Fort Pulaski = MHHW + 3 ft). C
+ heck the National Weather Service water level forecast for Fort Pulaski 
+ before you go: https://water.noaa.gov/gauges/fpkg1 . Map flooding with t
+ he Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ga105-FTPU-20270420@vims.edu
+DTSTAMP:20261207T000000Z
+DTSTART;TZID=America/New_York:20270420T195100
+DTEND;TZID=America/New_York:20270420T215100
+SUMMARY:Highest tides of the month near Fort Pulaski (0% chance of floodi
+ ng)
+DESCRIPTION:Predicted high tide 8.29 ft MLLW at 8:51 PM at NOAA tide stat
+ ion Fort Pulaski (8670870). Water at Fort Pulaski has been running about
+  0.60 ft above predictions. Flood level used 10.5 ft MLLW here (The Land
+ ings nuisance flooding level\, 10.5 ft at Fort Pulaski = MHHW + 3 ft). C
+ heck the National Weather Service water level forecast for Fort Pulaski 
+ before you go: https://water.noaa.gov/gauges/fpkg1 . Map flooding with t
+ he Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ga105-FTPU-20270421@vims.edu
+DTSTAMP:20261207T000000Z
+DTSTART;TZID=America/New_York:20270421T203200
+DTEND;TZID=America/New_York:20270421T223200
+SUMMARY:Highest tides of the month near Fort Pulaski (0% chance of floodi
+ ng)
+DESCRIPTION:Predicted high tide 8.18 ft MLLW at 9:32 PM at NOAA tide stat
+ ion Fort Pulaski (8670870). Water at Fort Pulaski has been running about
+  0.60 ft above predictions. Flood level used 10.5 ft MLLW here (The Land
+ ings nuisance flooding level\, 10.5 ft at Fort Pulaski = MHHW + 3 ft). C
+ heck the National Weather Service water level forecast for Fort Pulaski 
+ before you go: https://water.noaa.gov/gauges/fpkg1 . Map flooding with t
+ he Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ga105-FTPU-20270506@vims.edu
+DTSTAMP:20261207T000000Z
+DTSTART;TZID=America/New_York:20270506T195400
+DTEND;TZID=America/New_York:20270506T215400
+SUMMARY:Highest tides of the month near Fort Pulaski (0% chance of floodi
+ ng)
+DESCRIPTION:Predicted high tide 8.32 ft MLLW at 8:54 PM at NOAA tide stat
+ ion Fort Pulaski (8670870). Water at Fort Pulaski has been running about
+  0.60 ft above predictions. Flood level used 10.5 ft MLLW here (The Land
+ ings nuisance flooding level\, 10.5 ft at Fort Pulaski = MHHW + 3 ft). C
+ heck the National Weather Service water level forecast for Fort Pulaski 
+ before you go: https://water.noaa.gov/gauges/fpkg1 . Map flooding with t
+ he Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ga105-FTPU-20270507@vims.edu
+DTSTAMP:20261207T000000Z
+DTSTART;TZID=America/New_York:20270507T204000
+DTEND;TZID=America/New_York:20270507T224000
+SUMMARY:Highest tides of the month near Fort Pulaski (0% chance of floodi
+ ng)
+DESCRIPTION:Predicted high tide 8.37 ft MLLW at 9:40 PM at NOAA tide stat
+ ion Fort Pulaski (8670870). Water at Fort Pulaski has been running about
+  0.60 ft above predictions. Flood level used 10.5 ft MLLW here (The Land
+ ings nuisance flooding level\, 10.5 ft at Fort Pulaski = MHHW + 3 ft). C
+ heck the National Weather Service water level forecast for Fort Pulaski 
+ before you go: https://water.noaa.gov/gauges/fpkg1 . Map flooding with t
+ he Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ga105-FTPU-20270508@vims.edu
+DTSTAMP:20261207T000000Z
+DTSTART;TZID=America/New_York:20270508T212900
+DTEND;TZID=America/New_York:20270508T232900
+SUMMARY:Highest tides of the month near Fort Pulaski (0% chance of floodi
+ ng)
+DESCRIPTION:Predicted high tide 8.27 ft MLLW at 10:29 PM at NOAA tide sta
+ tion Fort Pulaski (8670870). Water at Fort Pulaski has been running abou
+ t 0.60 ft above predictions. Flood level used 10.5 ft MLLW here (The Lan
+ dings nuisance flooding level\, 10.5 ft at Fort Pulaski = MHHW + 3 ft). 
+ Check the National Weather Service water level forecast for Fort Pulaski
+  before you go: https://water.noaa.gov/gauges/fpkg1 . Map flooding with 
+ the Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ga105-FTPU-20270604@vims.edu
+DTSTAMP:20261207T000000Z
+DTSTART;TZID=America/New_York:20270604T193500
+DTEND;TZID=America/New_York:20270604T213500
+SUMMARY:Highest tides of the month near Fort Pulaski (0% chance of floodi
+ ng)
+DESCRIPTION:Predicted high tide 8.44 ft MLLW at 8:35 PM at NOAA tide stat
+ ion Fort Pulaski (8670870). Water at Fort Pulaski has been running about
+  0.60 ft above predictions. Flood level used 10.5 ft MLLW here (The Land
+ ings nuisance flooding level\, 10.5 ft at Fort Pulaski = MHHW + 3 ft). C
+ heck the National Weather Service water level forecast for Fort Pulaski 
+ before you go: https://water.noaa.gov/gauges/fpkg1 . Map flooding with t
+ he Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ga105-FTPU-20270605@vims.edu
+DTSTAMP:20261207T000000Z
+DTSTART;TZID=America/New_York:20270605T202700
+DTEND;TZID=America/New_York:20270605T222700
+SUMMARY:Highest tides of the month near Fort Pulaski (1% chance of floodi
+ ng)
+DESCRIPTION:Predicted high tide 8.49 ft MLLW at 9:27 PM at NOAA tide stat
+ ion Fort Pulaski (8670870). Water at Fort Pulaski has been running about
+  0.60 ft above predictions. Flood level used 10.5 ft MLLW here (The Land
+ ings nuisance flooding level\, 10.5 ft at Fort Pulaski = MHHW + 3 ft). C
+ heck the National Weather Service water level forecast for Fort Pulaski 
+ before you go: https://water.noaa.gov/gauges/fpkg1 . Map flooding with t
+ he Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ga105-FTPU-20270606@vims.edu
+DTSTAMP:20261207T000000Z
+DTSTART;TZID=America/New_York:20270606T212100
+DTEND;TZID=America/New_York:20270606T232100
+SUMMARY:Highest tides of the month near Fort Pulaski (0% chance of floodi
+ ng)
+DESCRIPTION:Predicted high tide 8.39 ft MLLW at 10:21 PM at NOAA tide sta
+ tion Fort Pulaski (8670870). Water at Fort Pulaski has been running abou
+ t 0.60 ft above predictions. Flood level used 10.5 ft MLLW here (The Lan
+ dings nuisance flooding level\, 10.5 ft at Fort Pulaski = MHHW + 3 ft). 
+ Check the National Weather Service water level forecast for Fort Pulaski
+  before you go: https://water.noaa.gov/gauges/fpkg1 . Map flooding with 
+ the Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ga105-FTPU-20270703@vims.edu
+DTSTAMP:20261207T000000Z
+DTSTART;TZID=America/New_York:20270703T191900
+DTEND;TZID=America/New_York:20270703T211900
+SUMMARY:Highest tides of the month near Fort Pulaski (1% chance of floodi
+ ng)
+DESCRIPTION:Predicted high tide 8.48 ft MLLW at 8:19 PM at NOAA tide stat
+ ion Fort Pulaski (8670870). Water at Fort Pulaski has been running about
+  0.60 ft above predictions. Flood level used 10.5 ft MLLW here (The Land
+ ings nuisance flooding level\, 10.5 ft at Fort Pulaski = MHHW + 3 ft). C
+ heck the National Weather Service water level forecast for Fort Pulaski 
+ before you go: https://water.noaa.gov/gauges/fpkg1 . Map flooding with t
+ he Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ga105-FTPU-20270704@vims.edu
+DTSTAMP:20261207T000000Z
+DTSTART;TZID=America/New_York:20270704T201400
+DTEND;TZID=America/New_York:20270704T221400
+SUMMARY:Highest tides of the month near Fort Pulaski (1% chance of floodi
+ ng)
+DESCRIPTION:Predicted high tide 8.56 ft MLLW at 9:14 PM at NOAA tide stat
+ ion Fort Pulaski (8670870). Water at Fort Pulaski has been running about
+  0.60 ft above predictions. Flood level used 10.5 ft MLLW here (The Land
+ ings nuisance flooding level\, 10.5 ft at Fort Pulaski = MHHW + 3 ft). C
+ heck the National Weather Service water level forecast for Fort Pulaski 
+ before you go: https://water.noaa.gov/gauges/fpkg1 . Map flooding with t
+ he Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ga105-FTPU-20270705@vims.edu
+DTSTAMP:20261207T000000Z
+DTSTART;TZID=America/New_York:20270705T210900
+DTEND;TZID=America/New_York:20270705T230900
+SUMMARY:Highest tides of the month near Fort Pulaski (1% chance of floodi
+ ng)
+DESCRIPTION:Predicted high tide 8.48 ft MLLW at 10:09 PM at NOAA tide sta
+ tion Fort Pulaski (8670870). Water at Fort Pulaski has been running abou
+ t 0.60 ft above predictions. Flood level used 10.5 ft MLLW here (The Lan
+ dings nuisance flooding level\, 10.5 ft at Fort Pulaski = MHHW + 3 ft). 
+ Check the National Weather Service water level forecast for Fort Pulaski
+  before you go: https://water.noaa.gov/gauges/fpkg1 . Map flooding with 
+ the Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ga105-FTPU-20270829@vims.edu
+DTSTAMP:20261207T000000Z
+DTSTART;TZID=America/New_York:20270829T175100
+DTEND;TZID=America/New_York:20270829T195100
+SUMMARY:Highest tides of the month near Fort Pulaski (1% chance of floodi
+ ng)
+DESCRIPTION:Predicted high tide 8.53 ft MLLW at 6:51 PM at NOAA tide stat
+ ion Fort Pulaski (8670870). Water at Fort Pulaski has been running about
+  0.60 ft above predictions. Flood level used 10.5 ft MLLW here (The Land
+ ings nuisance flooding level\, 10.5 ft at Fort Pulaski = MHHW + 3 ft). C
+ heck the National Weather Service water level forecast for Fort Pulaski 
+ before you go: https://water.noaa.gov/gauges/fpkg1 . Map flooding with t
+ he Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ga105-FTPU-20270830@vims.edu
+DTSTAMP:20261207T000000Z
+DTSTART;TZID=America/New_York:20270830T184700
+DTEND;TZID=America/New_York:20270830T204700
+SUMMARY:Highest tides of the month near Fort Pulaski (1% chance of floodi
+ ng)
+DESCRIPTION:Predicted high tide 8.74 ft MLLW at 7:47 PM at NOAA tide stat
+ ion Fort Pulaski (8670870). Water at Fort Pulaski has been running about
+  0.60 ft above predictions. Flood level used 10.5 ft MLLW here (The Land
+ ings nuisance flooding level\, 10.5 ft at Fort Pulaski = MHHW + 3 ft). C
+ heck the National Weather Service water level forecast for Fort Pulaski 
+ before you go: https://water.noaa.gov/gauges/fpkg1 . Map flooding with t
+ he Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ga105-FTPU-20270831@vims.edu
+DTSTAMP:20261207T000000Z
+DTSTART;TZID=America/New_York:20270831T193900
+DTEND;TZID=America/New_York:20270831T213900
+SUMMARY:Highest tides of the month near Fort Pulaski (1% chance of floodi
+ ng)
+DESCRIPTION:Predicted high tide 8.79 ft MLLW at 8:39 PM at NOAA tide stat
+ ion Fort Pulaski (8670870). Water at Fort Pulaski has been running about
+  0.60 ft above predictions. Flood level used 10.5 ft MLLW here (The Land
+ ings nuisance flooding level\, 10.5 ft at Fort Pulaski = MHHW + 3 ft). C
+ heck the National Weather Service water level forecast for Fort Pulaski 
+ before you go: https://water.noaa.gov/gauges/fpkg1 . Map flooding with t
+ he Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ga105-FTPU-20270928@vims.edu
+DTSTAMP:20261207T000000Z
+DTSTART;TZID=America/New_York:20270928T182700
+DTEND;TZID=America/New_York:20270928T202700
+SUMMARY:Highest tides of the month near Fort Pulaski (1% chance of floodi
+ ng)
+DESCRIPTION:Predicted high tide 8.63 ft MLLW at 7:27 PM at NOAA tide stat
+ ion Fort Pulaski (8670870). Water at Fort Pulaski has been running about
+  0.60 ft above predictions. Flood level used 10.5 ft MLLW here (The Land
+ ings nuisance flooding level\, 10.5 ft at Fort Pulaski = MHHW + 3 ft). C
+ heck the National Weather Service water level forecast for Fort Pulaski 
+ before you go: https://water.noaa.gov/gauges/fpkg1 . Map flooding with t
+ he Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ga105-FTPU-20270929@vims.edu
+DTSTAMP:20261207T000000Z
+DTSTART;TZID=America/New_York:20270929T065900
+DTEND;TZID=America/New_York:20270929T085900
+SUMMARY:Highest tides of the month near Fort Pulaski (1% chance of floodi
+ ng)
+DESCRIPTION:Predicted high tide 8.64 ft MLLW at 7:59 AM at NOAA tide stat
+ ion Fort Pulaski (8670870). Water at Fort Pulaski has been running about
+  0.60 ft above predictions. Flood level used 10.5 ft MLLW here (The Land
+ ings nuisance flooding level\, 10.5 ft at Fort Pulaski = MHHW + 3 ft). C
+ heck the National Weather Service water level forecast for Fort Pulaski 
+ before you go: https://water.noaa.gov/gauges/fpkg1 . Map flooding with t
+ he Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ga105-FTPU-20270930@vims.edu
+DTSTAMP:20261207T000000Z
+DTSTART;TZID=America/New_York:20270930T074800
+DTEND;TZID=America/New_York:20270930T094800
+SUMMARY:Highest tides of the month near Fort Pulaski (2% chance of floodi
+ ng)
+DESCRIPTION:Predicted high tide 8.87 ft MLLW at 8:48 AM at NOAA tide stat
+ ion Fort Pulaski (8670870). Water at Fort Pulaski has been running about
+  0.60 ft above predictions. Flood level used 10.5 ft MLLW here (The Land
+ ings nuisance flooding level\, 10.5 ft at Fort Pulaski = MHHW + 3 ft). C
+ heck the National Weather Service water level forecast for Fort Pulaski 
+ before you go: https://water.noaa.gov/gauges/fpkg1 . Map flooding with t
+ he Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ga105-FTPU-20271028@vims.edu
+DTSTAMP:20261207T000000Z
+DTSTART;TZID=America/New_York:20271028T064000
+DTEND;TZID=America/New_York:20271028T084000
+SUMMARY:Highest tides of the month near Fort Pulaski (1% chance of floodi
+ ng)
+DESCRIPTION:Predicted high tide 8.73 ft MLLW at 7:40 AM at NOAA tide stat
+ ion Fort Pulaski (8670870). Water at Fort Pulaski has been running about
+  0.60 ft above predictions. Flood level used 10.5 ft MLLW here (The Land
+ ings nuisance flooding level\, 10.5 ft at Fort Pulaski = MHHW + 3 ft). C
+ heck the National Weather Service water level forecast for Fort Pulaski 
+ before you go: https://water.noaa.gov/gauges/fpkg1 . Map flooding with t
+ he Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ga105-FTPU-20271029@vims.edu
+DTSTAMP:20261207T000000Z
+DTSTART;TZID=America/New_York:20271029T072700
+DTEND;TZID=America/New_York:20271029T092700
+SUMMARY:Highest tides of the month near Fort Pulaski (2% chance of floodi
+ ng)
+DESCRIPTION:Predicted high tide 8.85 ft MLLW at 8:27 AM at NOAA tide stat
+ ion Fort Pulaski (8670870). Water at Fort Pulaski has been running about
+  0.60 ft above predictions. Flood level used 10.5 ft MLLW here (The Land
+ ings nuisance flooding level\, 10.5 ft at Fort Pulaski = MHHW + 3 ft). C
+ heck the National Weather Service water level forecast for Fort Pulaski 
+ before you go: https://water.noaa.gov/gauges/fpkg1 . Map flooding with t
+ he Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ga105-FTPU-20271030@vims.edu
+DTSTAMP:20261207T000000Z
+DTSTART;TZID=America/New_York:20271030T081200
+DTEND;TZID=America/New_York:20271030T101200
+SUMMARY:Highest tides of the month near Fort Pulaski (1% chance of floodi
+ ng)
+DESCRIPTION:Predicted high tide 8.78 ft MLLW at 9:12 AM at NOAA tide stat
+ ion Fort Pulaski (8670870). Water at Fort Pulaski has been running about
+  0.60 ft above predictions. Flood level used 10.5 ft MLLW here (The Land
+ ings nuisance flooding level\, 10.5 ft at Fort Pulaski = MHHW + 3 ft). C
+ heck the National Weather Service water level forecast for Fort Pulaski 
+ before you go: https://water.noaa.gov/gauges/fpkg1 . Map flooding with t
+ he Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ga105-FTPU-20271114@vims.edu
+DTSTAMP:20261207T000000Z
+DTSTART;TZID=America/New_York:20271114T063300
+DTEND;TZID=America/New_York:20271114T083300
+SUMMARY:Highest tides of the month near Fort Pulaski (0% chance of floodi
+ ng)
+DESCRIPTION:Predicted high tide 8.32 ft MLLW at 7:33 AM at NOAA tide stat
+ ion Fort Pulaski (8670870). Water at Fort Pulaski has been running about
+  0.60 ft above predictions. Flood level used 10.5 ft MLLW here (The Land
+ ings nuisance flooding level\, 10.5 ft at Fort Pulaski = MHHW + 3 ft). C
+ heck the National Weather Service water level forecast for Fort Pulaski 
+ before you go: https://water.noaa.gov/gauges/fpkg1 . Map flooding with t
+ he Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ga105-FTPU-20271115@vims.edu
+DTSTAMP:20261207T000000Z
+DTSTART;TZID=America/New_York:20271115T071700
+DTEND;TZID=America/New_York:20271115T091700
+SUMMARY:Highest tides of the month near Fort Pulaski (0% chance of floodi
+ ng)
+DESCRIPTION:Predicted high tide 8.41 ft MLLW at 8:17 AM at NOAA tide stat
+ ion Fort Pulaski (8670870). Water at Fort Pulaski has been running about
+  0.60 ft above predictions. Flood level used 10.5 ft MLLW here (The Land
+ ings nuisance flooding level\, 10.5 ft at Fort Pulaski = MHHW + 3 ft). C
+ heck the National Weather Service water level forecast for Fort Pulaski 
+ before you go: https://water.noaa.gov/gauges/fpkg1 . Map flooding with t
+ he Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ga105-FTPU-20271116@vims.edu
+DTSTAMP:20261207T000000Z
+DTSTART;TZID=America/New_York:20271116T080400
+DTEND;TZID=America/New_York:20271116T100400
+SUMMARY:Highest tides of the month near Fort Pulaski (0% chance of floodi
+ ng)
+DESCRIPTION:Predicted high tide 8.38 ft MLLW at 9:04 AM at NOAA tide stat
+ ion Fort Pulaski (8670870). Water at Fort Pulaski has been running about
+  0.60 ft above predictions. Flood level used 10.5 ft MLLW here (The Land
+ ings nuisance flooding level\, 10.5 ft at Fort Pulaski = MHHW + 3 ft). C
+ heck the National Weather Service water level forecast for Fort Pulaski 
+ before you go: https://water.noaa.gov/gauges/fpkg1 . Map flooding with t
+ he Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ga105-FTPU-20271214@vims.edu
+DTSTAMP:20261207T000000Z
+DTSTART;TZID=America/New_York:20271214T070400
+DTEND;TZID=America/New_York:20271214T090400
+SUMMARY:Highest tides of the month near Fort Pulaski (0% chance of floodi
+ ng)
+DESCRIPTION:Predicted high tide 8.25 ft MLLW at 8:04 AM at NOAA tide stat
+ ion Fort Pulaski (8670870). Water at Fort Pulaski has been running about
+  0.60 ft above predictions. Flood level used 10.5 ft MLLW here (The Land
+ ings nuisance flooding level\, 10.5 ft at Fort Pulaski = MHHW + 3 ft). C
+ heck the National Weather Service water level forecast for Fort Pulaski 
+ before you go: https://water.noaa.gov/gauges/fpkg1 . Map flooding with t
+ he Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ga105-FTPU-20271215@vims.edu
+DTSTAMP:20261207T000000Z
+DTSTART;TZID=America/New_York:20271215T075400
+DTEND;TZID=America/New_York:20271215T095400
+SUMMARY:Highest tides of the month near Fort Pulaski (0% chance of floodi
+ ng)
+DESCRIPTION:Predicted high tide 8.27 ft MLLW at 8:54 AM at NOAA tide stat
+ ion Fort Pulaski (8670870). Water at Fort Pulaski has been running about
+  0.60 ft above predictions. Flood level used 10.5 ft MLLW here (The Land
+ ings nuisance flooding level\, 10.5 ft at Fort Pulaski = MHHW + 3 ft). C
+ heck the National Weather Service water level forecast for Fort Pulaski 
+ before you go: https://water.noaa.gov/gauges/fpkg1 . Map flooding with t
+ he Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ctk2027-ga105-FTPU-20271216@vims.edu
+DTSTAMP:20261207T000000Z
+DTSTART;TZID=America/New_York:20271216T084700
+DTEND;TZID=America/New_York:20271216T104700
+SUMMARY:Highest tides of the month near Fort Pulaski (0% chance of floodi
+ ng)
+DESCRIPTION:Predicted high tide 8.14 ft MLLW at 9:47 AM at NOAA tide stat
+ ion Fort Pulaski (8670870). Water at Fort Pulaski has been running about
+  0.60 ft above predictions. Flood level used 10.5 ft MLLW here (The Land
+ ings nuisance flooding level\, 10.5 ft at Fort Pulaski = MHHW + 3 ft). C
+ heck the National Weather Service water level forecast for Fort Pulaski 
+ before you go: https://water.noaa.gov/gauges/fpkg1 . Map flooding with t
+ he Sea Level Rise app for Catch the King: https://www.vims.edu/kingtide/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

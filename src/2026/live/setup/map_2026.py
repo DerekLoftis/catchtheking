@@ -3,7 +3,7 @@ state (2027/va/ and 2027/nc/ have the same gauges): basemap and water-mask image
 regions and label offsets. Rerun only if the 2027 VA or NC map changes.  Usage: python setup/map_2026.py"""
 import json, pathlib, re
 ROOT = pathlib.Path(__file__).resolve().parents[4]
-for st in ("va", "nc"):
+for st in ("va", "nc", "ga"):   # ga = Skidaway Island map (2027/ga), Fort Pulaski is the only graded gauge
     h = (ROOT / "2027" / st / "index.html").read_text(encoding="utf-8")
     i = h.index("const A=") + 8
     A = json.loads(h[i:h.index("; const SUBS=", i)])
