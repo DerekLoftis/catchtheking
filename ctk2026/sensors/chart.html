@@ -10,7 +10,7 @@
 *{box-sizing:border-box;min-width:0}
 html,body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.5 "Avenir Next","Segoe UI",Arial,sans-serif}
 .ptop{display:flex;align-items:center;gap:14px;background:var(--navy);color:#fff;padding:8px 14px;flex-wrap:wrap}
-.ptop img{height:40px;width:auto;background:#fff;border-radius:4px;padding:2px 6px}
+.ptop img{height:40px;width:auto;filter:drop-shadow(0 0 .6px #fff) drop-shadow(0 0 .6px #fff) drop-shadow(0 0 1px rgba(255,255,255,.9))}
 .ptop h1{font-size:17px;margin:0;flex:1;line-height:1.25}
 .ptop h1 small{display:block;font-weight:400;opacity:.8;font-size:13px}
 .tabs{display:flex;gap:6px;flex-wrap:wrap}
@@ -35,7 +35,8 @@ html,body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.5 "Avenir N
 .ramp i{display:inline-block;width:22px;height:10px}
 .ctl{display:flex;gap:10px;align-items:center;margin-top:8px;flex-wrap:wrap;font-size:13px}
 .warn{background:#fff6e0;border:1px solid #f0d28a;border-radius:6px;padding:8px 12px;font-size:13.5px;margin:0 0 10px}
-.leaflet-image-layer.dep{image-rendering:pixelated;opacity:.85}
+.leaflet-image-layer.dep{image-rendering:pixelated}
+.ctl input[type=range]{width:140px;vertical-align:middle}
 </style>
 </head>
 <body>
@@ -60,7 +61,7 @@ html,body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.5 "Avenir N
       <div class="stat"><div>Buildings flooded</div><b id="sB">&ndash;</b></div>
     </div>
     <div class="ramp" id="ramp"></div>
-    <div class="ctl"><label><input type="checkbox" id="cMk" checked> <span id="mkLab">CTK 2026 GPS marks</span></label></div>
+    <div class="ctl"><label><input type="checkbox" id="cMk" checked> <span id="mkLab">CTK 2026 GPS marks</span></label><label>Flood layer transparency <input type="range" id="op" min="0" max="100" step="5" value="25" aria-describedby="opv"> <span id="opv">25%</span></label></div>
     <p class="note" id="mapnote"></p>
   </div>
 </div>
@@ -162,6 +163,8 @@ const CanvasOverlay=L.ImageOverlay.extend({_initImage(){const c=this._image=this
 function img(u){return new Promise((ok,no)=>{const i=new Image();i.crossOrigin="anonymous";i.onload=()=>ok(i);i.onerror=no;i.src=u})}
 const cols=DEPTH.map(h=>{const n=parseInt(h.slice(1),16);return (235<<24|(n&255)<<16|(n>>8&255)<<8|n>>16)>>>0});
 const LAYERS=[];let LV=null,last=null;
+const opac=()=>1-(+$("op").value)/100;
+$("op").oninput=()=>{$("opv").textContent=$("op").value+"%";LAYERS.forEach(A=>A.lay.setOpacity(opac()))};
 async function loadArea(a){
   const r=a.raster,ov=r.overview,cell=r.cell_m*ov.factor,x0=+a.x0,yt=+a.ytop,Wd=ov.width,Hd=ov.height;
   const zi=await img(SS+a.name+"/"+ov.file);
@@ -177,7 +180,7 @@ async function loadArea(a){
     const sx=Math.floor((gx[q]*(1-fx)+gx[q+1]*fx)*(1-fy)+(gx[q+gw]*(1-fx)+gx[q+gw+1]*fx)*fy),sy=Math.floor((gy[q]*(1-fx)+gy[q+1]*fx)*(1-fy)+(gy[q+gw]*(1-fx)+gy[q+gw+1]*fx)*fy);
     if(sx<0||sy<0||sx>=Wd||sy>=Hd)continue;const k=(sy*Wd+sx)*4,lev=px[k],z=px[k+1];if(lev<=WI||lev>=maxL||z===r.no_zone)continue;I.push(oy*OW+ox);Lv.push(lev);Gn.push(px[k+2])}}
   const out=document.createElement("canvas");out.width=OW;out.height=OH;
-  const lay=new CanvasOverlay(out,bnds,{interactive:false}).addTo(map);
+  const lay=new CanvasOverlay(out,bnds,{interactive:false,opacity:opac()}).addTo(map);
   LAYERS.push({a,out,ctx:out.getContext("2d"),OW,OH,n:I.length,i:Uint32Array.from(I),lev:Uint8Array.from(Lv),g:Uint8Array.from(Gn),lay});
   flood(last);
 }
