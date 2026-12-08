@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CTK 2026 sensor chart</title>
+<link rel="stylesheet" href="lib/leaflet.css">
+<style>
+:root{color-scheme:light;--bg:#eef2f5;--ink:#1d2730;--muted:#5b6b78;--line:#d7dee4;--navy:#0b2545;--link:#0079c1}
+*{box-sizing:border-box;min-width:0}
+html,body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.5 "Avenir Next","Segoe UI",Arial,sans-serif}
+.ptop{display:flex;align-items:center;gap:14px;background:var(--navy);color:#fff;padding:8px 14px;flex-wrap:wrap}
+.ptop img{height:40px;width:auto;background:#fff;border-radius:4px;padding:2px 6px}
+.ptop h1{font-size:17px;margin:0;flex:1;line-height:1.25}
+.ptop h1 small{display:block;font-weight:400;opacity:.8;font-size:13px}
+.tabs{display:flex;gap:6px;flex-wrap:wrap}
+.tabs button,.ptop select{font:inherit;font-size:14px;border:1px solid rgba(255,255,255,.45);background:transparent;color:#fff;border-radius:16px;padding:6px 14px;min-height:36px;cursor:pointer}
+.ptop select option{color:#000}
+.tabs button[aria-pressed=true]{background:#fff;color:var(--navy);font-weight:600}
+.cols{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);background:#fff;min-height:calc(100vh - 56px)}
+@media(max-width:1100px){.cols{grid-template-columns:minmax(0,1fr)}}
+.chartbox{padding:12px 14px;border-right:1px solid var(--line)}
+.fig{position:relative;height:min(60vh,520px);min-height:320px}
+.fig>svg{position:absolute;inset:0;width:100%;height:100%;touch-action:none}
+.read{min-height:44px;font-size:14px;margin:6px 0 0}
+.read b{font-variant-numeric:tabular-nums}
+.note{font-size:12.5px;color:var(--muted);margin:6px 0 0}
+.mapbox{padding:12px 14px}
+#map{height:min(62vh,560px);min-height:340px;border-radius:6px;background:#1b2a33}
+.stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin:10px 0 6px}
+.stat{background:var(--bg);border-radius:6px;padding:6px 10px}
+.stat div{font-size:12px;color:var(--muted)}
+.stat b{font-size:20px;font-variant-numeric:tabular-nums}
+.ramp{display:flex;align-items:center;gap:2px;font-size:11.5px;color:var(--muted);flex-wrap:wrap}
+.ramp i{display:inline-block;width:22px;height:10px}
+.ctl{display:flex;gap:10px;align-items:center;margin-top:8px;flex-wrap:wrap;font-size:13px}
+.warn{background:#fff6e0;border:1px solid #f0d28a;border-radius:6px;padding:8px 12px;font-size:13.5px;margin:0 0 10px}
+.leaflet-image-layer.dep{image-rendering:pixelated;opacity:.85}
+</style>
+</head>
+<body>
+<div class="ptop">
+  <img id="plogo" src="assets/tidewatch_charts_logo.png" alt="">
+  <h1 id="ptitle">Loading&hellip;<small></small></h1>
+  <select id="ev" aria-label="Event"></select>
+  <div class="tabs"><button id="bTw" aria-pressed="true">Tidewatch</button><button id="bSs" aria-pressed="false">StormSense</button></div>
+</div>
+<div class="cols">
+  <div class="chartbox">
+    <div class="warn" id="warn" hidden></div>
+    <div class="fig"><svg id="chart" role="img" aria-label="Water level chart"></svg></div>
+    <p class="read" id="read">Hover or tap a line.</p>
+    <p class="note">Bold black: observed water level. Rainbow-Colored lines: each forecast run, every 6 hours. Click to hold a level; click again to release. Window is the event &plusmn;1 day, times in EDT/EST.</p>
+  </div>
+  <div class="mapbox">
+    <div id="map"></div>
+    <div class="stats">
+      <div class="stat"><div>Roads flooded (&gt;0.5 ft)</div><b id="sF">&ndash;</b></div>
+      <div class="stat"><div>Roads ponded</div><b id="sP">&ndash;</b></div>
+      <div class="stat"><div>Buildings flooded</div><b id="sB">&ndash;</b></div>
+    </div>
+    <div class="ramp" id="ramp"></div>
+    <div class="ctl"><label><input type="checkbox" id="cMk" checked> <span id="mkLab">CTK 2026 GPS marks</span></label></div>
+    <p class="note" id="mapnote"></p>
+  </div>
+</div>
+<script src="lib/leaflet.js"></script>
+<script src="lib/proj4.js"></script>
+<script>
+{
+const SS="https://derekloftis.github.io/StormSense-archive/inundation/";
+const MARKS="https://services1.arcgis.com/QHK2l9cSYhemgg5s/arcgis/rest/services/CTK2026_All_Marks_Anonymized/FeatureServer/0/query";
+const EVENTS={wr:[1,"Wet Run"],sfm:[2,"September Full Moon tides"],fst:[5,"Fall Storm Tides"],ctk:[3,"Catch the King"],ofm:[4,"October Full Moon tides"],tg:[6,"Thanksgiving nor'easter"]};
+const $=id=>document.getElementById(id);
+const Q=new URLSearchParams(location.search);
+let ID=(Q.get("id")||"SWPT").toUpperCase().replace(/[^A-Z0-9_]/g,""),EV=EVENTS[Q.get("event")]?Q.get("event"):"ctk",key=Q.get("model")==="ss"?"ss":"tw";
+const DEPTH=["#bfe6f5","#a6d5ef","#8cc3e9","#73b0e2","#5c9bd9","#4885cf","#386fc2","#2b59b2","#20449f","#172f8a","#0f1c73"];
+$("ramp").innerHTML="Depth over ground, ft "+DEPTH.map(c=>`<i style="background:${c}"></i>`).join("")+" 0.5 &rarr; 10+";
+const fT=new Intl.DateTimeFormat("en-US",{timeZone:"America/New_York",weekday:"short",month:"short",day:"numeric",hour:"numeric",minute:"2-digit",timeZoneName:"short"});
+const fD=new Intl.DateTimeFormat("en-US",{timeZone:"America/New_York",month:"short",day:"numeric"});
+const MON=["Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"];
+const fI=s=>s.replace(/^\d{4}-(\d\d)-(\d\d)T(\d\d).*$/,(m,mo,d,h)=>`${MON[+mo-1]} ${+d}, ${h}Z`);
+Object.entries(EVENTS).forEach(([k,v])=>{const o=document.createElement("option");o.value=k;o.textContent=v[1];$("ev").appendChild(o)});
+let D=null,ST=null,AR=null,hold=null,cur=null,G=null;
+const pts=s=>{if(!s)return[];const out=[];s.v.forEach((v,i)=>out.push([s.t0+i*s.dt,v]));return out};
+function series(){if(!D)return null;const runs=(D[key]||[]).map(r=>({id:r.id,pts:pts(r)}));return {obs:pts(D.obs),runs}}
+function interp(p,t){if(!p.length||t<p[0][0]||t>p[p.length-1][0])return null;let lo=0,hi=p.length-1;while(hi-lo>1){const m=(lo+hi)>>1;if(p[m][0]<=t)lo=m;else hi=m}const a=p[lo],b=p[hi];if(a[1]==null||b[1]==null)return null;return b[0]===a[0]?a[1]:a[1]+(b[1]-a[1])*(t-a[0])/(b[0]-a[0])}
+const svg=$("chart");
+function hsl(f){return `hsl(${270*f} 85% 50%)`}
+function draw(){
+  const S=series();if(!S){svg.innerHTML="";return}
+  const W=svg.clientWidth,H=svg.clientHeight,m={l:44,r:86,t:10,b:28};
+  let lo=1e9,hi=-1e9;[S.obs].concat(S.runs.map(r=>r.pts)).forEach(p=>p.forEach(q=>{if(q[1]!=null){lo=Math.min(lo,q[1]);hi=Math.max(hi,q[1])}}));
+  if(lo>hi){lo=0;hi=4}
+  if(D.levels&&D.levels.minor!=null)hi=Math.max(hi,D.levels.minor+.3);lo=Math.floor(lo*2)/2;hi=Math.ceil(hi*2)/2;
+  const X=t=>m.l+(t-D.w0)/(D.w1-D.w0)*(W-m.l-m.r),Y=v=>m.t+(hi-v)/(hi-lo)*(H-m.t-m.b);
+  const path=p=>{let s="",pen=false;for(const q of p){if(q[1]==null||q[0]<D.w0||q[0]>D.w1){pen=false;continue}s+=(pen?"L":"M")+X(q[0]).toFixed(1)+" "+Y(q[1]).toFixed(1);pen=true}return s};
+  let s="";const step=hi-lo>8?2:1;
+  for(let v=Math.ceil(lo);v<=hi;v+=step)s+=`<line x1="${m.l}" x2="${W-m.r}" y1="${Y(v)}" y2="${Y(v)}" stroke="#e3e8ec"/><text x="${m.l-6}" y="${Y(v)+4}" text-anchor="end" font-size="11" fill="#5b6b78">${v}</text>`;
+  const days=(D.w1-D.w0)/864e5,lab=days>12?7:days>7?2:1;let di=0;
+  for(let t=D.w0;t<=D.w1;t+=864e5,di++){s+=`<line x1="${X(t)}" x2="${X(t)}" y1="${m.t}" y2="${H-m.b}" stroke="#eef1f4"/>`;if(t<D.w1&&di%lab===0)s+=`<text x="${lab>1?X(t):X(t+432e5)}" y="${H-8}" text-anchor="middle" font-size="11" fill="#5b6b78">${fD.format(t+3*36e5)}</text>`}
+  if(D.levels)[["action","#e8a33d"],["minor","#f06c00"],["moderate","#d62728"]].forEach(([k,c])=>{const v=D.levels[k];if(v==null||v>hi||v<lo)return;s+=`<line x1="${m.l}" x2="${W-m.r}" y1="${Y(v)}" y2="${Y(v)}" stroke="${c}" stroke-dasharray="5 4"/><text x="${W-m.r+4}" y="${Y(v)+4}" font-size="11" fill="${c}">${k[0].toUpperCase()+k.slice(1)} ${v.toFixed(1)}</text>`});
+  s+=`<text transform="translate(12 ${(H-m.b+m.t)/2}) rotate(-90)" text-anchor="middle" font-size="11" fill="#5b6b78">ft above MLLW</text>`;
+  const n=S.runs.length;S.runs.forEach((r,i)=>{s+=`<path id="r${i}" d="${path(r.pts)}" fill="none" stroke="${hsl(i/Math.max(1,n-1))}" stroke-opacity=".65" stroke-width="1.6"/>`});
+  s+=`<path d="${path(S.obs)}" fill="none" stroke="#000" stroke-width="3"/>`;
+  // legend, bottom right of plot area
+  const lx=W-m.r-200,ly=H-m.b-(n?44:24);
+  s+=`<defs><linearGradient id="rb">${[0,.25,.5,.75,1].map(f=>`<stop offset="${f}" stop-color="${hsl(f)}"/>`).join("")}</linearGradient></defs><rect x="${lx-8}" y="${ly-14}" width="206" height="${n?44:24}" fill="#fff" fill-opacity=".85" stroke="#ccc"/>`;
+  s+=`<line x1="${lx}" x2="${lx+26}" y1="${ly-2}" y2="${ly-2}" stroke="#000" stroke-width="3"/><text x="${lx+32}" y="${ly+2}" font-size="11.5">Observed</text>`;
+  if(n)s+=`<rect x="${lx}" y="${ly+16}" width="26" height="2.5" fill="url(#rb)"/><text x="${lx+32}" y="${ly+21}" font-size="11.5">${n} ${key==="tw"?"Tidewatch":"StormSense"} Forecasts</text>`;
+  s+=`<line id="cx" y1="${m.t}" y2="${H-m.b}" stroke="#333" stroke-width="1" visibility="hidden"/><circle id="cd" r="5" fill="#fff" stroke="#000" stroke-width="2" visibility="hidden"/>`;
+  svg.innerHTML=s;G={X,Y,m,W,H,S};if(cur)mark(cur);
+}
+function pick(ev){
+  if(!G)return null;const S=G.S,r=svg.getBoundingClientRect(),x=ev.clientX-r.left,y=ev.clientY-r.top;
+  const t=D.w0+(x-G.m.l)/(G.W-G.m.l-G.m.r)*(D.w1-D.w0);if(t<D.w0||t>D.w1)return null;
+  let best={d:1e9};const ov=interp(S.obs,t);if(ov!=null)best={d:Math.abs(G.Y(ov)-y),i:-1,v:ov};
+  S.runs.forEach((q,i)=>{const v=interp(q.pts,t);if(v!=null){const d=Math.abs(G.Y(v)-y);if(d<best.d-2)best={d,i,v}}});
+  return best.v==null?null:{t,i:best.i,v:best.v,ov};
+}
+function mark(p){
+  svg.querySelectorAll("path[id^=r]").forEach(e=>{e.setAttribute("stroke-opacity",".65");e.setAttribute("stroke-width","1.6")});
+  if(p.i>=0){const e=$("r"+p.i);if(e){e.setAttribute("stroke-opacity","1");e.setAttribute("stroke-width","3.2");e.parentNode.appendChild(e);svg.appendChild($("cx"));svg.appendChild($("cd"))}}
+  const cx=$("cx"),cd=$("cd");cx.setAttribute("x1",G.X(p.t));cx.setAttribute("x2",G.X(p.t));cx.setAttribute("visibility","visible");cd.setAttribute("cx",G.X(p.t));cd.setAttribute("cy",G.Y(p.v));cd.setAttribute("visibility","visible");
+  const who=p.i<0?"Observed":(key==="tw"?"Tidewatch":"StormSense")+" run issued "+fI(G.S.runs[p.i].id);
+  const nv=D.navd!=null?` (${(p.v-D.navd).toFixed(2)} ft NAVD88)`:"";
+  $("read").innerHTML=`<b>${fT.format(p.t)}</b> | ${who}:<br><b>${p.v.toFixed(2)} ft MLLW</b>${nv}`+(p.i>=0&&p.ov!=null?` | observed then <b>${p.ov.toFixed(2)}</b>`:"")+(hold?" | held":"");
+  flood(D.navd!=null?p.v-D.navd:null);
+}
+svg.addEventListener("pointermove",e=>{if(hold)return;const p=pick(e);if(p){cur=p;mark(p)}});
+svg.addEventListener("click",e=>{if(hold){hold=null;const p=pick(e);if(p){cur=p;mark(p)}return}const p=pick(e);if(p){hold=cur=p;mark(p)}});
+new ResizeObserver(()=>draw()).observe(svg);
+
+function setUrl(){const u=new URL(location.href);u.searchParams.set("id",ID);u.searchParams.set("event",EV);u.searchParams.set("model",key);history.replaceState(null,"",u)}
+function header(){
+  $("bTw").setAttribute("aria-pressed",key==="tw");$("bSs").setAttribute("aria-pressed",key==="ss");
+  $("plogo").src=key==="tw"?"assets/tidewatch_charts_logo.png":"assets/stormsense_prediction_plots_logo.png";
+  $("plogo").alt=key==="tw"?"Tidewatch Charts":"StormSense Prediction Plots";
+  const nm=ST&&ST[ID]?ST[ID].name:ID;$("ptitle").innerHTML=`${ID}: ${nm}<small>${EVENTS[EV][1]} 2026 | ${key==="tw"?"Tidewatch":"StormSense"} forecasts vs observed</small>`;
+  document.title=`${ID} | ${EVENTS[EV][1]} 2026 | CTK sensor chart`;$("ev").value=EV;
+  const w=[];if(D){if(!D.obs)w.push("No observed water levels archived for this sensor in this window.");if(!(D[key]||[]).length)w.push(`No ${key==="tw"?"Tidewatch":"StormSense"} forecast runs are archived for this sensor in this window${key==="ss"?" (the StormSense archive starts Oct 16; hindcasts so far cover Oct 8–12)":""}.`);if(D.navd==null)w.push("No NAVD88 offset on file for this sensor, so the flood map can't be painted.")}
+  $("warn").hidden=!w.length;$("warn").textContent=w.join(" ");
+}
+async function loadData(){
+  hold=null;cur=null;D=null;draw();$("read").textContent="Loading…";
+  try{const r=await fetch(`data/${ID}_${EV}.json`);D=r.ok?await r.json():null}catch(e){D=null}
+  if(!D){$("read").textContent="No chart data for this sensor and event.";header();return}
+  header();draw();$("read").textContent="Hover or tap a line.";flood(null);setUrl();loadMarks();
+}
+$("bTw").onclick=()=>{key="tw";hold=cur=null;header();draw();flood(null);setUrl()};
+$("bSs").onclick=()=>{key="ss";hold=cur=null;header();draw();flood(null);setUrl()};
+$("ev").onchange=()=>{EV=$("ev").value;loadData()};
+
+/* ---------- map ---------- */
+const map=L.map("map",{zoomControl:true,preferCanvas:true});
+L.tileLayer("https://services.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/{z}/{y}/{x}",{maxZoom:19,maxNativeZoom:19,attribution:"Esri, Maxar, Earthstar Geographics"}).addTo(map);
+map.createPane("labels");map.getPane("labels").style.zIndex=450;map.getPane("labels").style.pointerEvents="none";
+L.tileLayer("https://services.arcgisonline.com/ArcGIS/rest/services/Reference/World_Boundaries_and_Places/MapServer/tile/{z}/{y}/{x}",{pane:"labels",maxZoom:19}).addTo(map);
+proj4.defs("EPSG:26918","+proj=utm +zone=18 +datum=NAD83 +units=m +no_defs");
+const toUtm=proj4("EPSG:4326","EPSG:26918");
+const CanvasOverlay=L.ImageOverlay.extend({_initImage(){const c=this._image=this._url;L.DomUtil.addClass(c,"leaflet-image-layer");L.DomUtil.addClass(c,"dep");if(this._zoomAnimated)L.DomUtil.addClass(c,"leaflet-zoom-animated");c.onselectstart=L.Util.falseFn;c.onmousemove=L.Util.falseFn}});
+function img(u){return new Promise((ok,no)=>{const i=new Image();i.crossOrigin="anonymous";i.onload=()=>ok(i);i.onerror=no;i.src=u})}
+const cols=DEPTH.map(h=>{const n=parseInt(h.slice(1),16);return (235<<24|(n&255)<<16|(n>>8&255)<<8|n>>16)>>>0});
+const LAYERS=[];let LV=null,last=null;
+async function loadArea(a){
+  const r=a.raster,ov=r.overview,cell=r.cell_m*ov.factor,x0=+a.x0,yt=+a.ytop,Wd=ov.width,Hd=ov.height;
+  const zi=await img(SS+a.name+"/"+ov.file);
+  const c=document.createElement("canvas");c.width=Wd;c.height=Hd;const x=c.getContext("2d");x.drawImage(zi,0,0);const px=x.getImageData(0,0,Wd,Hd).data;
+  // output canvas in Web Mercator over area bbox
+  const [w,s,e,n]=a.bbox,bnds=L.latLngBounds([s,w],[n,e]);
+  const P0=L.CRS.EPSG3857.project(L.latLng(n,w)),P1=L.CRS.EPSG3857.project(L.latLng(s,e));
+  const res=cell/Math.cos((s+n)/2*Math.PI/180),OW=Math.ceil((P1.x-P0.x)/res),OH=Math.ceil((P0.y-P1.y)/res);
+  const K=16,gw=Math.ceil(OW/K)+1,gh=Math.ceil(OH/K)+1,gx=new Float64Array(gw*gh),gy=new Float64Array(gw*gh);
+  for(let j=0;j<gh;j++)for(let i=0;i<gw;i++){const ll=L.CRS.EPSG3857.unproject(L.point(P0.x+i*K*res,P0.y-j*K*res));const u=toUtm.forward([ll.lng,ll.lat]);gx[j*gw+i]=(u[0]-x0)/cell;gy[j*gw+i]=(yt-u[1])/cell}
+  const I=[],Lv=[],Gn=[],WI=r.water_index,maxL=LV.n;
+  for(let oy=0;oy<OH;oy++){const j=Math.floor(oy/K),fy=oy/K-j;for(let ox=0;ox<OW;ox++){const i=Math.floor(ox/K),fx=ox/K-i,q=j*gw+i;
+    const sx=Math.floor((gx[q]*(1-fx)+gx[q+1]*fx)*(1-fy)+(gx[q+gw]*(1-fx)+gx[q+gw+1]*fx)*fy),sy=Math.floor((gy[q]*(1-fx)+gy[q+1]*fx)*(1-fy)+(gy[q+gw]*(1-fx)+gy[q+gw+1]*fx)*fy);
+    if(sx<0||sy<0||sx>=Wd||sy>=Hd)continue;const k=(sy*Wd+sx)*4,lev=px[k],z=px[k+1];if(lev<=WI||lev>=maxL||z===r.no_zone)continue;I.push(oy*OW+ox);Lv.push(lev);Gn.push(px[k+2])}}
+  const out=document.createElement("canvas");out.width=OW;out.height=OH;
+  const lay=new CanvasOverlay(out,bnds,{interactive:false}).addTo(map);
+  LAYERS.push({a,out,ctx:out.getContext("2d"),OW,OH,n:I.length,i:Uint32Array.from(I),lev:Uint8Array.from(Lv),g:Uint8Array.from(Gn),lay});
+  flood(last);
+}
+function flood(navd){
+  last=navd;
+  for(const A of LAYERS){const r=A.a.raster,im=A.ctx.createImageData(A.OW,A.OH),u=new Uint32Array(im.data.buffer);
+    if(navd!=null){const K=Math.floor((navd-LV.start)/LV.step+1e-9),Lc=Math.round(navd*100),g0=r.ground0_ft*100,gs=r.ground_step_ft*100;
+      if(K>=0)for(let j=0;j<A.n;j++){if(A.lev[j]>K)continue;const d=Lc-(g0+(A.g[j]-1)*gs);if(d<=0)continue;u[A.i[j]]=cols[d<=50?0:d<=100?1:d>=1000?10:Math.ceil(d/100)]}}
+    A.ctx.putImageData(im,0,0)}
+  let F=0,P=0,B=0,have=false;
+  if(navd!=null&&AR)for(const a of AR){const c=a.curves&&a.curves[ID];if(!c)continue;have=true;const q=(navd-LV.start)/LV.step;const f=x=>{if(q<0)return 0;const i0=Math.min(Math.floor(q),LV.n-1),i1=Math.min(i0+1,LV.n-1),w=q-i0;return c[x][i0]+(c[x][i1]-c[x][i0])*w};F+=f("f");P+=f("p");B+=f("b")}
+  $("sF").textContent=have?F.toFixed(2)+" mi":"–";$("sP").textContent=have?P.toFixed(2)+" mi":"–";$("sB").textContent=have?Math.round(B).toLocaleString():"–";
+}
+/* CTK marks: canvas pins with 1 px white halo, loaded from the AGOL layer */
+let sprite=null,MK=[];const PIN=15;
+async function makeSprite(u){const im=await img(u),dpr=window.devicePixelRatio||1,h=Math.round(PIN*dpr),w=Math.round(h*im.width/im.height),pad=Math.ceil(dpr),c=document.createElement("canvas");c.width=w+2*pad;c.height=h+2*pad;const x=c.getContext("2d");
+  const t=document.createElement("canvas");t.width=w;t.height=h;const tx=t.getContext("2d");tx.drawImage(im,0,0,w,h);tx.globalCompositeOperation="source-in";tx.fillStyle="#fff";tx.fillRect(0,0,w,h);
+  for(let k=0;k<16;k++)x.drawImage(t,pad+Math.cos(k*Math.PI/8)*pad,pad+Math.sin(k*Math.PI/8)*pad);x.drawImage(im,pad,pad,w,h);return {c,w:c.width/dpr,h:c.height/dpr}}
+const mk=L.DomUtil.create("canvas","",map.getContainer());mk.style.cssText="position:absolute;inset:0;width:100%;height:100%;pointer-events:none;z-index:420";
+function pins(){const dpr=window.devicePixelRatio||1,sz=map.getSize();mk.width=Math.round(sz.x*dpr);mk.height=Math.round(sz.y*dpr);const x=mk.getContext("2d");x.setTransform(dpr,0,0,dpr,0,0);x.clearRect(0,0,sz.x,sz.y);
+  if(sprite&&$("cMk").checked)for(const p of MK){const q=map.latLngToContainerPoint(p);if(q.x<-20||q.y<-20||q.x>sz.x+20||q.y>sz.y+20)continue;x.drawImage(sprite.c,q.x-sprite.w/2,q.y-sprite.h+1,sprite.w,sprite.h)}}
+map.on("move zoom resize viewreset",pins);$("cMk").onchange=pins;
+let mkReq=0;
+async function loadMarks(){
+  const my=++mkReq;MK=[];pins();const n=EVENTS[EV][0],b=map.getBounds().pad(1.5);
+  $("mkLab").textContent=`${EVENTS[EV][1]} GPS marks (loading…)`;
+  try{let off=0,all=[];for(;;){const u=new URLSearchParams({where:`Event_Num=${n}`,geometry:[b.getWest(),b.getSouth(),b.getEast(),b.getNorth()].join(","),geometryType:"esriGeometryEnvelope",inSR:4326,spatialRel:"esriSpatialRelIntersects",outFields:"OBJECTID",returnGeometry:true,outSR:4326,resultOffset:off,resultRecordCount:2000,f:"json"});
+      const j=await (await fetch(MARKS+"?"+u)).json();if(j.error)throw j.error;all=all.concat(j.features.map(f=>[f.geometry.y,f.geometry.x]));if(!j.exceededTransferLimit||off>40000)break;off+=2000}
+    if(my!==mkReq)return;MK=all;$("mkLab").textContent=`${EVENTS[EV][1]} GPS marks nearby (${all.length.toLocaleString()})`;pins();
+  }catch(e){if(my!==mkReq)return;$("mkLab").textContent="CTK 2026 GPS marks (layer not shared publicly yet)"}
+}
+(async()=>{
+  try{ST=await (await fetch("stations.json")).json()}catch(e){ST={}}
+  const s=ST[ID];map.setView(s?[s.lat,s.lon]:[37.0,-76.3],s?13:9);
+  if(s)L.circleMarker([s.lat,s.lon],{radius:8,color:"#0b2545",weight:3,fillColor:"#fff",fillOpacity:1,pane:"markerPane"}).bindTooltip(ID,{permanent:true,direction:"right",className:""}).addTo(map);
+  header();loadData();sprite=await makeSprite("assets/ctk_pin.png");pins();
+  try{const A=await (await fetch(SS+"areas.json")).json();LV=A.levels;AR=A.areas.filter(a=>s&&s.areas&&s.areas.includes(a.name));
+    $("mapnote").textContent=AR.length?`Depth over ground from the StormSense inundation grid for ${AR.map(a=>a.title).join(", ")} (10–20 m overview of the CoNED 1 m DEM, connected to tidal water). One water level is applied across the area, so this is a bathtub view of the hovered line. Counts are for the zones that follow ${ID}.`:`${ID} is outside the StormSense inundation areas, so no flood depth is painted here.`;
+    for(const a of AR)await loadArea(a);
+  }catch(e){$("mapnote").textContent="Couldn't load the StormSense inundation grid."}
+})();
+}
+</script>
+</body>
+</html>
