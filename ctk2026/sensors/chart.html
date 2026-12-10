@@ -17,9 +17,14 @@ html,body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.5 "Avenir N
 .tabs button,.ptop select{font:inherit;font-size:14px;border:1px solid rgba(255,255,255,.45);background:transparent;color:#fff;border-radius:16px;padding:6px 14px;min-height:36px;cursor:pointer}
 .ptop select option{color:#000}
 .tabs button[aria-pressed=true]{background:#fff;color:var(--navy);font-weight:600}
-.cols{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);background:#fff;min-height:calc(100vh - 56px)}
-@media(max-width:1100px){.cols{grid-template-columns:minmax(0,1fr)}}
-.chartbox{padding:12px 14px;border-right:1px solid var(--line)}
+.cols{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.35fr);background:#fff;min-height:calc(100vh - 56px)}
+.mapbox{order:-1;border-right:1px solid var(--line)}
+@media(max-width:1100px){.cols{grid-template-columns:minmax(0,1fr)}.mapbox{order:1;border-right:0}}
+.chartbox{padding:12px 14px}
+.fl{background:rgba(255,255,255,.92);border-radius:4px;padding:4px 8px;font-size:12px;line-height:1.35;max-width:260px;box-shadow:0 1px 4px rgba(0,0,0,.4)}
+.fl b{display:block}
+body.embed #ev{display:none}
+.empty{padding:40px 24px;font-size:17px;color:var(--muted);text-align:center}
 .fig{position:relative;height:min(60vh,520px);min-height:320px}
 .fig>svg{position:absolute;inset:0;width:100%;height:100%;touch-action:none}
 .read{min-height:44px;font-size:14px;margin:6px 0 0}
@@ -46,12 +51,13 @@ html,body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.5 "Avenir N
   <select id="ev" aria-label="Event"></select>
   <div class="tabs"><button id="bTw" aria-pressed="true">Tidewatch</button><button id="bSs" aria-pressed="false">StormSense</button></div>
 </div>
-<div class="cols">
+<div class="empty" id="empty" hidden>Click a sensor on the map to see its water level charts and flood map here.</div>
+<div class="cols" id="cols">
   <div class="chartbox">
     <div class="warn" id="warn" hidden></div>
     <div class="fig"><svg id="chart" role="img" aria-label="Water level chart"></svg></div>
     <p class="read" id="read">Hover or tap a line.</p>
-    <p class="note">Bold black: observed water level. Rainbow-Colored lines: each forecast run, every 6 hours. Click to hold a level; click again to release. Window is the event &plusmn;1 day, times in EDT/EST.</p>
+    <p class="note">Bold black: observed water level. Rainbow-Colored lines: each forecast run, every 6 hours. Click a line to hold it: the held forecast is outlined in black and its water level is the one flood layer drawn on the map. Click again to release. Window is the event &plusmn;1 day, times in EDT/EST.</p>
   </div>
   <div class="mapbox">
     <div id="map"></div>
@@ -74,6 +80,8 @@ const MARKS="https://services1.arcgis.com/QHK2l9cSYhemgg5s/arcgis/rest/services/
 const EVENTS={wr:[1,"Wet Run"],sfm:[2,"September Full Moon tides"],fst:[5,"Fall Storm Tides"],ctk:[3,"Catch the King"],ofm:[4,"October Full Moon tides"],tg:[6,"Thanksgiving nor'easter"]};
 const $=id=>document.getElementById(id);
 const Q=new URLSearchParams(location.search);
+const EMBED=Q.get("embed")==="1";if(EMBED)document.body.classList.add("embed");
+const NOID=EMBED&&!(Q.get("id")||"").trim();
 let ID=(Q.get("id")||"SWPT").toUpperCase().replace(/[^A-Z0-9_]/g,""),EV=EVENTS[Q.get("event")]?Q.get("event"):"ctk",key=Q.get("model")==="ss"?"ss":"tw";
 const DEPTH=["#bfe6f5","#a6d5ef","#8cc3e9","#73b0e2","#5c9bd9","#4885cf","#386fc2","#2b59b2","#20449f","#172f8a","#0f1c73"];
 $("ramp").innerHTML="Depth over ground, ft "+DEPTH.map(c=>`<i style="background:${c}"></i>`).join("")+" 0.5 &rarr; 10+";
@@ -121,18 +129,20 @@ function pick(ev){
 }
 function mark(p){
   svg.querySelectorAll("path[id^=r]").forEach(e=>{e.setAttribute("stroke-opacity",".65");e.setAttribute("stroke-width","1.6")});
-  if(p.i>=0){const e=$("r"+p.i);if(e){e.setAttribute("stroke-opacity","1");e.setAttribute("stroke-width","3.2");e.parentNode.appendChild(e);svg.appendChild($("cx"));svg.appendChild($("cd"))}}
+  const oh=$("halo");if(oh)oh.remove();
+  if(p.i>=0){const e=$("r"+p.i);if(e){e.setAttribute("stroke-opacity","1");e.setAttribute("stroke-width","3");const h=e.cloneNode();h.id="halo";h.setAttribute("stroke","#000");h.setAttribute("stroke-width","5");h.setAttribute("stroke-linejoin","round");e.parentNode.appendChild(h);e.parentNode.appendChild(e);svg.appendChild($("cx"));svg.appendChild($("cd"))}}
   const cx=$("cx"),cd=$("cd");cx.setAttribute("x1",G.X(p.t));cx.setAttribute("x2",G.X(p.t));cx.setAttribute("visibility","visible");cd.setAttribute("cx",G.X(p.t));cd.setAttribute("cy",G.Y(p.v));cd.setAttribute("visibility","visible");
   const who=p.i<0?"Observed":(key==="tw"?"Tidewatch":"StormSense")+" run issued "+fI(G.S.runs[p.i].id);
   const nv=D.navd!=null?` (${(p.v-D.navd).toFixed(2)} ft NAVD88)`:"";
   $("read").innerHTML=`<b>${fT.format(p.t)}</b> | ${who}:<br><b>${p.v.toFixed(2)} ft MLLW</b>${nv}`+(p.i>=0&&p.ov!=null?` | observed then <b>${p.ov.toFixed(2)}</b>`:"")+(hold?" | held":"");
+  floodLabel(D.navd!=null?`<b>Flood layer on the map</b>${who}<br>${fT.format(p.t)}<br>${p.v.toFixed(2)} ft MLLW (${(p.v-D.navd).toFixed(2)} ft NAVD88)`+(hold?"<br><i>held</i>":""):null);
   flood(D.navd!=null?p.v-D.navd:null);
 }
 svg.addEventListener("pointermove",e=>{if(hold)return;const p=pick(e);if(p){cur=p;mark(p)}});
 svg.addEventListener("click",e=>{if(hold){hold=null;const p=pick(e);if(p){cur=p;mark(p)}return}const p=pick(e);if(p){hold=cur=p;mark(p)}});
 new ResizeObserver(()=>draw()).observe(svg);
 
-function setUrl(){const u=new URL(location.href);u.searchParams.set("id",ID);u.searchParams.set("event",EV);u.searchParams.set("model",key);history.replaceState(null,"",u)}
+function setUrl(){if(EMBED)return;const u=new URL(location.href);u.searchParams.set("id",ID);u.searchParams.set("event",EV);u.searchParams.set("model",key);history.replaceState(null,"",u)}
 function header(){
   $("bTw").setAttribute("aria-pressed",key==="tw");$("bSs").setAttribute("aria-pressed",key==="ss");
   $("plogo").src=key==="tw"?"assets/tidewatch_charts_logo.png":"assets/stormsense_prediction_plots_logo.png";
@@ -148,8 +158,8 @@ async function loadData(){
   if(!D){$("read").textContent="No chart data for this sensor and event.";header();return}
   header();draw();$("read").textContent="Hover or tap a line.";flood(null);setUrl();loadMarks();
 }
-$("bTw").onclick=()=>{key="tw";hold=cur=null;header();draw();flood(null);setUrl()};
-$("bSs").onclick=()=>{key="ss";hold=cur=null;header();draw();flood(null);setUrl()};
+$("bTw").onclick=()=>{key="tw";hold=cur=null;header();draw();flood(null);floodLabel(null);setUrl()};
+$("bSs").onclick=()=>{key="ss";hold=cur=null;header();draw();flood(null);floodLabel(null);setUrl()};
 $("ev").onchange=()=>{EV=$("ev").value;loadData()};
 
 /* ---------- map ---------- */
@@ -163,6 +173,8 @@ const CanvasOverlay=L.ImageOverlay.extend({_initImage(){const c=this._image=this
 function img(u){return new Promise((ok,no)=>{const i=new Image();i.crossOrigin="anonymous";i.onload=()=>ok(i);i.onerror=no;i.src=u})}
 const cols=DEPTH.map(h=>{const n=parseInt(h.slice(1),16);return (235<<24|(n&255)<<16|(n>>8&255)<<8|n>>16)>>>0});
 const LAYERS=[];let LV=null,last=null;
+const FL=L.control({position:"topright"});FL.onAdd=()=>{const d=L.DomUtil.create("div","fl");d.id="fl";d.innerHTML="<b>Flood layer on the map</b>none yet: hover or click a line";return d};FL.addTo(map);
+function floodLabel(h){const e=$("fl");if(e)e.innerHTML=h||"<b>Flood layer on the map</b>none: hover or click a line"}
 const opac=()=>1-(+$("op").value)/100;
 $("op").oninput=()=>{$("opv").textContent=$("op").value+"%";LAYERS.forEach(A=>A.lay.setOpacity(opac()))};
 async function loadArea(a){
@@ -176,11 +188,12 @@ async function loadArea(a){
   const K=16,gw=Math.ceil(OW/K)+1,gh=Math.ceil(OH/K)+1,gx=new Float64Array(gw*gh),gy=new Float64Array(gw*gh);
   for(let j=0;j<gh;j++)for(let i=0;i<gw;i++){const ll=L.CRS.EPSG3857.unproject(L.point(P0.x+i*K*res,P0.y-j*K*res));const u=toUtm.forward([ll.lng,ll.lat]);gx[j*gw+i]=(u[0]-x0)/cell;gy[j*gw+i]=(yt-u[1])/cell}
   const I=[],Lv=[],Gn=[],WI=r.water_index,maxL=LV.n;
-  for(let oy=0;oy<OH;oy++){const j=Math.floor(oy/K),fy=oy/K-j;for(let ox=0;ox<OW;ox++){const i=Math.floor(ox/K),fx=ox/K-i,q=j*gw+i;
+  for(let oy=0;oy<OH;oy++){const cy=(oy+.5)/K,j=Math.floor(cy),fy=cy-j;for(let ox=0;ox<OW;ox++){const cx=(ox+.5)/K,i=Math.floor(cx),fx=cx-i,q=j*gw+i;
     const sx=Math.floor((gx[q]*(1-fx)+gx[q+1]*fx)*(1-fy)+(gx[q+gw]*(1-fx)+gx[q+gw+1]*fx)*fy),sy=Math.floor((gy[q]*(1-fx)+gy[q+1]*fx)*(1-fy)+(gy[q+gw]*(1-fx)+gy[q+gw+1]*fx)*fy);
     if(sx<0||sy<0||sx>=Wd||sy>=Hd)continue;const k=(sy*Wd+sx)*4,lev=px[k],z=px[k+1];if(lev<=WI||lev>=maxL||z===r.no_zone)continue;I.push(oy*OW+ox);Lv.push(lev);Gn.push(px[k+2])}}
   const out=document.createElement("canvas");out.width=OW;out.height=OH;
-  const lay=new CanvasOverlay(out,bnds,{interactive:false,opacity:opac()}).addTo(map);
+  const exact=L.latLngBounds(L.CRS.EPSG3857.unproject(L.point(P0.x,P0.y-OH*res)),L.CRS.EPSG3857.unproject(L.point(P0.x+OW*res,P0.y)));
+  const lay=new CanvasOverlay(out,exact,{interactive:false,opacity:opac()}).addTo(map);
   LAYERS.push({a,out,ctx:out.getContext("2d"),OW,OH,n:I.length,i:Uint32Array.from(I),lev:Uint8Array.from(Lv),g:Uint8Array.from(Gn),lay});
   flood(last);
 }
@@ -213,6 +226,7 @@ async function loadMarks(){
   }catch(e){if(my!==mkReq)return;$("mkLab").textContent="CTK 2026 GPS marks (layer not shared publicly yet)"}
 }
 (async()=>{
+  if(NOID){$("empty").hidden=false;$("cols").style.display="none";$("ptitle").innerHTML=`${EVENTS[EV][1]} 2026<small>Sensor water level charts</small>`;$("ev").value=EV;return}
   try{ST=await (await fetch("stations.json")).json()}catch(e){ST={}}
   const s=ST[ID];map.setView(s?[s.lat,s.lon]:[37.0,-76.3],s?13:9);
   if(s)L.circleMarker([s.lat,s.lon],{radius:8,color:"#0b2545",weight:3,fillColor:"#fff",fillOpacity:1,pane:"markerPane"}).bindTooltip(ID,{permanent:true,direction:"right",className:""}).addTo(map);
