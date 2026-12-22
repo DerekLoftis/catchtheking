@@ -1,12 +1,10 @@
 {
- "date": "2026-12-21",
- "utc": "2026-12-21T23:55Z",
- "graded_through": "2026-12-20",
+ "date": "2026-12-22",
+ "utc": "2026-12-22T21:39Z",
+ "graded_through": "2026-12-21",
  "log": [
-  "WARN asos hourly SAV failed https://mesonet.agron.iastate.edu/cgi-bin/request/asos.py?station=SAV&data=sknt&data=drct&year1=2026&month1=12&day1=16&year2=2026&month2=12&day2=22&tz=America/New_York&format=onlycomma&latlon=no&missing=M&trace=T&direct=no&report_type=3&report_type=4: HTTP Error 429: Too Many Requests",
-  "WARN asos hourly NGU failed https://mesonet.agron.iastate.edu/cgi-bin/request/asos.py?station=NGU&data=sknt&data=drct&year1=2026&month1=12&day1=16&year2=2026&month2=12&day2=22&tz=America/New_York&format=onlycomma&latlon=no&missing=M&trace=T&direct=no&report_type=3&report_type=4: Remote end closed connection without response",
-  "va graded through 2026-12-20 {'static_fm': (28.6, 35.6), 'static_L': (24.5, 30.2), 'dynamic_fm': (26.8, 32.2), 'dynamic_L': (27.0, 32.0)}",
-  "nc graded through 2026-12-20 {'static_fm': (41.2, 50.6), 'static_L': (37.7, 46.4), 'dynamic_fm': (39.4, 46.0), 'dynamic_L': (37.4, 43.5)}",
-  "ga graded through 2026-12-20 {'static_fm': (42.1, 54.5), 'static_L': (35.3, 43.9), 'dynamic_fm': (47.7, 65.6), 'dynamic_L': (43.2, 57.1)}"
+  "va graded through 2026-12-21 {'static_fm': (28.4, 35.4), 'static_L': (24.3, 30.0), 'dynamic_fm': (26.8, 32.2), 'dynamic_L': (27.0, 32.0)}",
+  "nc graded through 2026-12-21 {'static_fm': (41.2, 50.6), 'static_L': (37.7, 46.4), 'dynamic_fm': (39.4, 46.0), 'dynamic_L': (37.4, 43.5)}",
+  "ga graded through 2026-12-21 {'static_fm': (42.1, 54.5), 'static_L': (35.3, 43.9), 'dynamic_fm': (47.7, 65.6), 'dynamic_L': (43.2, 57.1)}"
  ]
 }
