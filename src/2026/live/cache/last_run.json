@@ -1,23 +1,10 @@
 {
- "date": "2026-12-30",
- "utc": "2026-12-30T22:37Z",
- "graded_through": "2026-12-29",
+ "date": "2026-12-31",
+ "utc": "2026-12-31T22:10Z",
+ "graded_through": "2026-12-30",
  "log": [
-  "WARN obs WMPT 2026-11 failed https://api.tidesandcurrents.noaa.gov/api/prod/datagetter?format=json&application=ctk_calendar&product=water_level&datum=MLLW&units=english&time_zone=lst_ldt&station=8636580&begin_date=20261101&end_date=20261130: HTTP Error 504: Gateway Timeout",
-  "WARN obs SWPT 2026-11 failed https://api.tidesandcurrents.noaa.gov/api/prod/datagetter?format=json&application=ctk_calendar&product=water_level&datum=MLLW&units=english&time_zone=lst_ldt&station=8638610&begin_date=20261101&end_date=20261130: HTTP Error 504: Gateway Timeout",
-  "WARN obs DUCK 2026-12 failed https://api.tidesandcurrents.noaa.gov/api/prod/datagetter?format=json&application=ctk_calendar&product=water_level&datum=MLLW&units=english&time_zone=lst_ldt&station=8651370&begin_date=20261201&end_date=20261230: HTTP Error 502: Bad Gateway",
-  "WARN obs ORIN 2026-12 failed https://api.tidesandcurrents.noaa.gov/api/prod/datagetter?format=json&application=ctk_calendar&product=water_level&datum=MLLW&units=english&time_zone=lst_ldt&station=8652587&begin_date=20261201&end_date=20261230: HTTP Error 502: Bad Gateway",
-  "WARN obs WACH 2026-12 failed https://api.tidesandcurrents.noaa.gov/api/prod/datagetter?format=json&application=ctk_calendar&product=water_level&datum=MLLW&units=english&time_zone=lst_ldt&station=8631044&begin_date=20261201&end_date=20261230: HTTP Error 504: Gateway Timeout",
-  "WARN obs SLIM 2026-12 failed https://api.tidesandcurrents.noaa.gov/api/prod/datagetter?format=json&application=ctk_calendar&product=water_level&datum=MLLW&units=english&time_zone=lst_ldt&station=8577330&begin_date=20261201&end_date=20261230: HTTP Error 504: Gateway Timeout",
-  "WARN obs BFT 2026-12 failed https://api.tidesandcurrents.noaa.gov/api/prod/datagetter?format=json&application=ctk_calendar&product=water_level&datum=MLLW&units=english&time_zone=lst_ldt&station=8656483&begin_date=20261201&end_date=20261230: HTTP Error 504: Gateway Timeout",
-  "WARN obs SWPT 2026-12 failed https://api.tidesandcurrents.noaa.gov/api/prod/datagetter?format=json&application=ctk_calendar&product=water_level&datum=MLLW&units=english&time_zone=lst_ldt&station=8638610&begin_date=20261201&end_date=20261230: HTTP Error 504: Gateway Timeout",
-  "WARN obs WRBB 2026-12 failed https://api.tidesandcurrents.noaa.gov/api/prod/datagetter?format=json&application=ctk_calendar&product=water_level&datum=MLLW&units=english&time_zone=lst_ldt&station=8658163&begin_date=20261201&end_date=20261230: HTTP Error 502: Bad Gateway",
-  "WARN obs FTPU 2026-11 failed https://api.tidesandcurrents.noaa.gov/api/prod/datagetter?format=json&application=ctk_calendar&product=water_level&datum=MLLW&units=english&time_zone=lst_ldt&station=8670870&begin_date=20261101&end_date=20261130: HTTP Error 502: Bad Gateway",
-  "WARN obs WILM 2026-12 failed https://api.tidesandcurrents.noaa.gov/api/prod/datagetter?format=json&application=ctk_calendar&product=water_level&datum=MLLW&units=english&time_zone=lst_ldt&station=8658120&begin_date=20261201&end_date=20261230: HTTP Error 502: Bad Gateway",
-  "WARN obs HATT 2026-12 failed https://api.tidesandcurrents.noaa.gov/api/prod/datagetter?format=json&application=ctk_calendar&product=water_level&datum=MLLW&units=english&time_zone=lst_ldt&station=8654467&begin_date=20261201&end_date=20261230: HTTP Error 504: Gateway Timeout",
-  "WARN wind CBBT failed https://api.tidesandcurrents.noaa.gov/api/prod/datagetter?format=json&application=ctk_calendar&product=wind&interval=h&units=english&time_zone=lst_ldt&station=8638901&begin_date=20261225&end_date=20261230: HTTP Error 504: Gateway Timeout",
-  "va graded through 2026-12-29 {'static_fm': (28.1, 35.1), 'static_L': (24.1, 29.7), 'dynamic_fm': (26.6, 32.4), 'dynamic_L': (26.8, 32.2)}",
-  "nc graded through 2026-12-29 {'static_fm': (40.9, 50.0), 'static_L': (37.2, 45.7), 'dynamic_fm': (39.5, 46.1), 'dynamic_L': (37.3, 43.4)}",
-  "ga graded through 2026-12-29 {'static_fm': (39.3, 51.1), 'static_L': (32.7, 40.9), 'dynamic_fm': (45.7, 63.6), 'dynamic_L': (41.0, 55.2)}"
+  "va graded through 2026-12-30 {'static_fm': (28.1, 35.1), 'static_L': (24.0, 29.7), 'dynamic_fm': (26.6, 32.4), 'dynamic_L': (26.8, 32.1)}",
+  "nc graded through 2026-12-30 {'static_fm': (40.8, 49.8), 'static_L': (37.1, 45.4), 'dynamic_fm': (39.4, 46.0), 'dynamic_L': (37.1, 43.2)}",
+  "ga graded through 2026-12-30 {'static_fm': (39.3, 51.1), 'static_L': (32.7, 40.9), 'dynamic_fm': (45.7, 63.6), 'dynamic_L': (41.0, 55.2)}"
  ]
 }
