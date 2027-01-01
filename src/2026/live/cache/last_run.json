@@ -1,10 +1,12 @@
 {
- "date": "2026-12-31",
- "utc": "2026-12-31T22:10Z",
- "graded_through": "2026-12-30",
+ "date": "2027-01-01",
+ "utc": "2027-01-01T22:34Z",
+ "graded_through": "2026-12-31",
  "log": [
-  "va graded through 2026-12-30 {'static_fm': (28.1, 35.1), 'static_L': (24.0, 29.7), 'dynamic_fm': (26.6, 32.4), 'dynamic_L': (26.8, 32.1)}",
-  "nc graded through 2026-12-30 {'static_fm': (40.8, 49.8), 'static_L': (37.1, 45.4), 'dynamic_fm': (39.4, 46.0), 'dynamic_L': (37.1, 43.2)}",
-  "ga graded through 2026-12-30 {'static_fm': (39.3, 51.1), 'static_L': (32.7, 40.9), 'dynamic_fm': (45.7, 63.6), 'dynamic_L': (41.0, 55.2)}"
+  "WARN lakeworth failed https://api.tidesandcurrents.noaa.gov/api/prod/datagetter?format=json&application=ctk_calendar&product=water_level&datum=MSL&units=metric&time_zone=gmt&station=8722670&begin_date=20261226&end_date=20261231: HTTP Error 504: Gateway Timeout",
+  "WARN lakeworth failed https://api.tidesandcurrents.noaa.gov/api/prod/datagetter?format=json&application=ctk_calendar&product=water_level&datum=MSL&units=metric&time_zone=gmt&station=8722670&begin_date=20270101&end_date=20270101: HTTP Error 504: Gateway Timeout",
+  "va graded through 2026-12-31 {'static_fm': (28.1, 35.1), 'static_L': (24.0, 29.7), 'dynamic_fm': (26.6, 32.4), 'dynamic_L': (26.8, 32.1)}",
+  "nc graded through 2026-12-31 {'static_fm': (40.8, 49.8), 'static_L': (37.1, 45.4), 'dynamic_fm': (39.4, 46.0), 'dynamic_L': (37.1, 43.2)}",
+  "ga graded through 2026-12-31 {'static_fm': (39.3, 51.1), 'static_L': (32.7, 40.9), 'dynamic_fm': (45.7, 63.6), 'dynamic_L': (41.0, 55.2)}"
  ]
 }
